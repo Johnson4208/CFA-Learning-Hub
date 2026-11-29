@@ -36,3 +36,7 @@ Each subsequent batch: map exact outcomes privately against official outline; wr
 ## Batch 4 — Level I portfolio mathematics, simulation, regression and financial data science
 - 14 bilingual sections, 25 linked concept entries, 21 formulas, 32 original questions; practical spreadsheet steps and worked ANOVA/CAPM cases.
 - All nine internal Quantitative audit groups now developed (not independently verified). Modules 8–11 mapped to 11 outcome areas in the 2027 outline. Next: cumulative Quantitative audit, fix numerical/LOS gaps and add integrated practice before Ethics.
+
+## Batch 5 — Quantitative cumulative audit
+- Mapped all 30 outcome areas across 11 modules to current material and original assessment questions. Compared public 2027 outline and errata. Added 7 supplements, 7 concepts, 8 formulas, 30 original questions with module scoring, and six standalone question wording fixes. Prior 79 retained.
+- Internal alignment only, not independent verification against licensed curriculum. Browser testing, full Node suite, timed mocks and PSM remain. Next batch: Ethics / Handbook v12, ethics and trust, Code, then Standards separately.

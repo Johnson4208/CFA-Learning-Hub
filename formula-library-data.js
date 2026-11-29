@@ -1260,6 +1260,86 @@ window.CFA_FORMULA_DATA={
       "vars": "n>0, matched predicted/actual.|n>0, matched predicted/actual.",
       "example": "Errors−1,3:√5≈2,236.|Errors−1,3:√5≈2.236.",
       "trap": "Out-of-sample and matched horizon.|Out-of-sample and matched horizon."
+    },
+    {
+      "u": "tvm",
+      "c": "quantitative",
+      "id": "q-cagr-terminal",
+      "name": "CAGR từ giá trị cuối|CAGR from terminal wealth",
+      "eq": "G=(frac(V_T;V₀))^{1/T}−1",
+      "vars": "V₀>0,V_T≥0,T>0, không intermediate flows.|V₀>0,V_T≥0,T>0,no intermediate flows.",
+      "example": "100→133,1 sau3 năm:10%.|100→133.1 in3 years:10%.",
+      "trap": "Không dùng với dòng vốn ngoài chưa xử lý.|Not with unadjusted external flows."
+    },
+    {
+      "u": "tvm",
+      "c": "quantitative",
+      "id": "q-currency-adjusted",
+      "name": "Lợi suất quy đổi|Home-currency return",
+      "eq": "R_home=(1+R_local)(1+R_FX)−1",
+      "vars": "S home units per foreign unit.|S home units per foreign unit.",
+      "example": "8%,FX−5%:2,6%.|8%,FX−5%:2.6%.",
+      "trap": "Không cộng đơn.|Do not simply add."
+    },
+    {
+      "u": "tvm",
+      "c": "quantitative",
+      "id": "q-loan-pmt",
+      "name": "Khoản trả nợ đều|Level loan payment",
+      "eq": "PMT=frac(PV×r;1−(1+r)^{−n})",
+      "vars": "r effective kỳ, n>0, r=0 dùng PV/n.|Effective periodic r,n>0, at r=0 use PV/n.",
+      "example": "10.000,10%,2 năm:5.761,90.|10,000,10%,2 years:5,761.90.",
+      "trap": "End-period payment.|End-period payment."
+    },
+    {
+      "u": "tvm",
+      "c": "quantitative",
+      "id": "q-growth-d0",
+      "name": "Tăng trưởng hàm ý D₀|Implied growth from D₀",
+      "eq": "g=frac(P₀k−D₀;P₀+D₀)",
+      "vars": "Gordon, D₀ current dividend,k>g.|Gordon,current dividend D₀,k>g.",
+      "example": "50,10%,2:5,7692%.|50,10%,2:5.7692%.",
+      "trap": "Khác D₁ cố định.|Different from fixed D₁."
+    },
+    {
+      "u": "probability",
+      "c": "quantitative",
+      "id": "q-total-expectation",
+      "name": "Luật tổng kỳ vọng|Total expectation",
+      "eq": "E(X)=Σp(Sᵢ)E(X given Sᵢ)",
+      "vars": "Sᵢ partition đầy đủ.|Sᵢ exhaustive partition.",
+      "example": "60%×15%+40%×(−5%)=7%.|60%×15%+40%×(−5%)=7%.",
+      "trap": "Không thay mean bằng probability.|Do not substitute probabilities for means."
+    },
+    {
+      "u": "sampling",
+      "c": "quantitative",
+      "id": "q-welch-df",
+      "name": "Bậc tự do Welch|Welch degrees of freedom",
+      "eq": "df=frac((a+b)²;frac(a²;n₁−1)+frac(b²;n₂−1))",
+      "vars": "a=s₁²/n₁,b=s₂²/n₂,nᵢ>1, denominator dương.|a=s₁²/n₁,b=s₂²/n₂,nᵢ>1,positive denominator.",
+      "example": "n10/20,var4/9: 25,41|n10/20,var4/9: 25.41",
+      "trap": "Không dùng pooled df tùy ý.|Do not arbitrarily use pooled df."
+    },
+    {
+      "u": "regression",
+      "c": "quantitative",
+      "id": "q-coefficient-ci",
+      "name": "Khoảng tin cậy hệ số|Coefficient confidence interval",
+      "eq": "CI=b̂±t*×SE(b̂)",
+      "vars": "Critical theo df/confidence, appropriate SE.|Critical by df/confidence, appropriate SE.",
+      "example": "β1,2,SE0,1,t2,048: [0,9952;1,4048].|β1.2,SE0.1,t2.048: [0.9952,1.4048].",
+      "trap": "Không dùng SEE thay SE.|Do not substitute SEE."
+    },
+    {
+      "u": "model-governance",
+      "c": "quantitative",
+      "id": "q-interp-percentile",
+      "name": "Nội suy phân vị|Linear percentile interpolation",
+      "eq": "x=x₁+frac(p−p₁;p₂−p₁)×(x₂−x₁)",
+      "vars": "p₁≤p≤p₂,p₂>p₁,cùng convention.|p₁≤p≤p₂,p₂>p₁,same convention.",
+      "example": "p80%=1000,p100%=4000,p90%=2500.|p80%=1000,p100%=4000,p90%=2500.",
+      "trap": "Không trộn rank conventions.|Do not mix rank conventions."
     }
   ],
   "meta": {

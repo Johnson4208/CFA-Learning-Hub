@@ -2364,7 +2364,8 @@ window.CFA_CONCEPT_DEPTH=[
     "preview": "Bootstrap ước lượng sampling distribution bằng resampling; IID cần giả định phù hợp, block bootstrap xử lý một số dependence.|Bootstrap estimates sampling distributions by resampling; IID needs suitable assumptions, block bootstrap handles some dependence.",
     "aliases": [
       "bootstrap resampling",
-      "bootstrap"
+      "bootstrap",
+      "IID bootstrap"
     ]
   },
   {
@@ -6588,8 +6589,7 @@ window.CFA_CONCEPT_DEPTH=[
     "text": "Block bootstrap lấy các đoạn liên tiếp thay vì từng observation độc lập. Bảo toàn dependence trong block, không toàn bộ process; block length trade-off. Multivariate dùng đồng bộ rows. Không sửa bias hoặc thiếu tail.|Block bootstrap resamples consecutive blocks rather than individual observations. Preserves within-block dependence, not the entire process; block length trades off. Multivariate samples matched rows. Does not cure bias or missing tails.",
     "example": "Returns theo tuần có serial dependence: lấy blocks ngày liên tiếp.|Weekly returns with serial dependence: resample consecutive blocks.",
     "aliases": [
-      "block bootstrap",
-      "IID bootstrap"
+      "block bootstrap"
     ],
     "related": [
       "bootstrap-resampling",
@@ -7007,6 +7007,176 @@ window.CFA_CONCEPT_DEPTH=[
     "related": [
       "nlp-llm",
       "data-lineage"
+    ],
+    "refs": [
+      [
+        "CFA Institute · 2027 Level I outline",
+        "https://www.cfainstitute.org/sites/default/files/2027levelitopicoutline_online.pdf"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "lesson": "tvm",
+    "course": "quantitative",
+    "id": "currency-adjusted-return",
+    "title": "Currency-adjusted return · Lợi suất quy đổi|Currency-adjusted return",
+    "preview": "Lợi suất quy đổi kết hợp gross returns tài sản và FX.|Home return compounds asset and FX gross returns.",
+    "text": "Lợi suất quy đổi kết hợp gross returns tài sản và FX. R_home=(1+R_local)(1+R_FX)−1. S là home units per foreign unit; đảo quote lấy nghịch đảo.|Home return compounds asset and FX gross returns. R_home=(1+R_local)(1+R_FX)−1. S is home units per foreign unit; inverse quotes require reciprocals.",
+    "example": "8% và FX−5%:2,6%.|8% and FX−5%:2.6%.",
+    "aliases": [
+      "home-currency return",
+      "currency-adjusted return"
+    ],
+    "related": [
+      "holding-period-return",
+      "annualized-return"
+    ],
+    "refs": [
+      [
+        "CFA Institute · 2027 Level I outline",
+        "https://www.cfainstitute.org/sites/default/files/2027levelitopicoutline_online.pdf"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "lesson": "tvm",
+    "course": "quantitative",
+    "id": "index-reconstitution",
+    "title": "Index reconstitution · Thay thành phần chỉ số|Index reconstitution",
+    "preview": "Reconstitution thay constituents, rebalancing khôi phục weights.|Reconstitution changes constituents, rebalancing restores weights.",
+    "text": "Reconstitution thay constituents, rebalancing khôi phục weights. Cùng ngày có thể làm cả hai; tracking portfolio chịu turnover costs, divisor xử lý corporate actions.|Reconstitution changes constituents, rebalancing restores weights. Both may occur together; tracking portfolios bear turnover costs and divisors handle corporate actions.",
+    "example": "60/45 về đều: bán7,5 A mua7,5 B.|60/45 to equal: sell7.5 A, buy7.5 B.",
+    "aliases": [
+      "reconstitution",
+      "index maintenance"
+    ],
+    "related": [
+      "index-weighting",
+      "index-divisor"
+    ],
+    "refs": [
+      [
+        "CFA Institute · 2027 Level I outline",
+        "https://www.cfainstitute.org/sites/default/files/2027levelitopicoutline_online.pdf"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "lesson": "tvm",
+    "course": "quantitative",
+    "id": "loan-amortization",
+    "title": "Loan amortization · Lịch trả nợ dần|Loan amortization",
+    "preview": "Payment gồm interest và principal repayment.|Payment comprises interest and principal reduction.",
+    "text": "Payment gồm interest và principal repayment. Interest=opening balance×rate; principal=PMT−interest; balance giảm theo principal. Rate/kỳ cố định cho PMT đều.|Payment comprises interest and principal reduction. Interest=opening balance×rate; principal=PMT−interest; balance falls by principal. Fixed rates/periods give level PMT.",
+    "example": "10.000,10%,2 năm: PMT5.761,90.|10,000,10%,2 years: PMT5,761.90.",
+    "aliases": [
+      "loan amortization",
+      "principal repayment"
+    ],
+    "related": [
+      "annuity-perpetuity",
+      "present-future-value"
+    ],
+    "refs": [
+      [
+        "CFA Institute · 2027 Level I outline",
+        "https://www.cfainstitute.org/sites/default/files/2027levelitopicoutline_online.pdf"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "lesson": "tvm",
+    "course": "quantitative",
+    "id": "implied-growth",
+    "title": "Implied dividend growth · Tăng trưởng cổ tức hàm ý|Implied dividend growth",
+    "preview": "Growth hàm ý làm giá mô hình khớp giá quan sát.|Implied growth makes model value match observed price.",
+    "text": "Growth hàm ý làm giá mô hình khớp giá quan sát. Gordon D₀ cố định: g=(P₀k−D₀)/(P₀+D₀); D₁ biết: g=k−D₁/P₀. Cần k>g, không phải forecast.|Implied growth makes model value match observed price. Gordon fixed D₀: g=(P₀k−D₀)/(P₀+D₀); known D₁: g=k−D₁/P₀. Require k>g; not a forecast.",
+    "example": "D₀2,P₀50,k10%:5,7692%.|D₀2,P₀50,k10%:5.7692%.",
+    "aliases": [
+      "implied growth",
+      "implied dividend growth"
+    ],
+    "related": [
+      "required-return",
+      "present-future-value"
+    ],
+    "refs": [
+      [
+        "CFA Institute · 2027 Level I outline",
+        "https://www.cfainstitute.org/sites/default/files/2027levelitopicoutline_online.pdf"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "lesson": "sampling",
+    "course": "quantitative",
+    "id": "welch-degrees-freedom",
+    "title": "Welch–Satterthwaite degrees of freedom · Bậc tự do Welch|Welch–Satterthwaite degrees of freedom",
+    "preview": "Welch df điều chỉnh variance không bằng nhau của hai mẫu độc lập.|Welch df accounts for unequal variances in independent samples.",
+    "text": "Welch df điều chỉnh variance không bằng nhau của hai mẫu độc lập. a=s₁²/n₁,b=s₂²/n₂; df=(a+b)²/[a²/(n₁−1)+b²/(n₂−1)]. Không dùng pooled df tùy ý.|Welch df accounts for unequal variances in independent samples. a=s₁²/n₁,b=s₂²/n₂; df=(a+b)²/[a²/(n₁−1)+b²/(n₂−1)]. Do not arbitrarily use pooled df.",
+    "example": "n10/20,var4/9: df25,41.|n10/20,var4/9: df25.41.",
+    "aliases": [
+      "Welch df",
+      "Welch–Satterthwaite"
+    ],
+    "related": [
+      "paired-welch-test",
+      "student-t"
+    ],
+    "refs": [
+      [
+        "CFA Institute · 2027 Level I outline",
+        "https://www.cfainstitute.org/sites/default/files/2027levelitopicoutline_online.pdf"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "lesson": "regression",
+    "course": "quantitative",
+    "id": "coefficient-confidence",
+    "title": "Coefficient confidence interval · Khoảng tin cậy hệ số|Coefficient confidence interval",
+    "preview": "CI hệ số dùng estimate±critical×SE hệ số.|Coefficient CI uses estimate±critical×coefficient SE.",
+    "text": "CI hệ số dùng estimate±critical×SE hệ số. Khác mean-response CI, individual prediction interval. Kiểm H₀ beta=1 nếu hỏi sensitivity ngang thị trường.|Coefficient CI uses estimate±critical×coefficient SE. Distinct from mean-response CI and prediction interval. Test H₀ beta=1 for market-level sensitivity.",
+    "example": "β1,2,SE0,1,t2,048: [0,9952;1,4048].|β1.2,SE0.1,t2.048: [0.9952,1.4048].",
+    "aliases": [
+      "beta coefficient CI",
+      "coefficient confidence interval"
+    ],
+    "related": [
+      "market-regression",
+      "confidence-interval-detail",
+      "prediction-interval"
+    ],
+    "refs": [
+      [
+        "CFA Institute · 2027 Level I outline",
+        "https://www.cfainstitute.org/sites/default/files/2027levelitopicoutline_online.pdf"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "lesson": "model-governance",
+    "course": "quantitative",
+    "id": "historical-quantile",
+    "title": "Empirical quantile conventions · Quy ước phân vị thực nghiệm|Empirical quantile conventions",
+    "preview": "Phân vị phụ thuộc rank convention và nội suy.|Quantiles depend on rank convention and interpolation.",
+    "text": "Phân vị phụ thuộc rank convention và nội suy. Nearest rank ceil(np), rank i/n interpolation và inclusive 1+(n−1)p khác nhau. Ghi convention và loss sign.|Quantiles depend on rank convention and interpolation. Nearest rank ceil(np), rank i/n interpolation and inclusive 1+(n−1)p differ. State convention and loss sign.",
+    "example": "Losses −3000,−2000,0,1000,4000: p90 cho4000/2500/2800.|Losses −3000,−2000,0,1000,4000: p90 gives4000/2500/2800.",
+    "aliases": [
+      "nearest rank",
+      "nearest-rank",
+      "linear interpolation"
+    ],
+    "related": [
+      "historical-simulation",
+      "quantile"
     ],
     "refs": [
       [

@@ -12,63 +12,63 @@ window.CFA_CURRICULUM_AUDIT={
           "title": "Lợi suất và lãi kép|Return conventions",
           "status": "developed",
           "unit": "tvm",
-          "next": "Đợt 2: đã bổ sung bài giảng, ví dụ, công thức và câu hỏi gốc; còn cần kiểm định độc lập và luyện thi tích lũy.|Batch 2: lessons, examples, formulas and original practice added; independent review and cumulative exam practice remain."
+          "next": "Đợt 5: đối chiếu LOS và errata, thêm đánh giá 30 câu; còn kiểm định độc lập và thi thử.|Batch 5: LOS and errata mapping, 30-question assessment; independent review and mocks pending."
         },
         {
           "key": "quantitative-benchmark",
           "title": "Đo hiệu quả theo dòng tiền và chỉ số|Cash-flow-adjusted and benchmark returns",
           "status": "developed",
           "unit": "tvm",
-          "next": "Đợt 2: đã bổ sung bài giảng, ví dụ, công thức và câu hỏi gốc; còn cần kiểm định độc lập và luyện thi tích lũy.|Batch 2: lessons, examples, formulas and original practice added; independent review and cumulative exam practice remain."
+          "next": "Đợt 5: đối chiếu LOS và errata, thêm đánh giá 30 câu; còn kiểm định độc lập và thi thử.|Batch 5: LOS and errata mapping, 30-question assessment; independent review and mocks pending."
         },
         {
           "key": "quantitative-tvm",
           "title": "Định giá dòng tiền và không chênh lệch giá|Cash-flow valuation and no-arbitrage",
           "status": "developed",
           "unit": "tvm",
-          "next": "Đợt 2: đã bổ sung bài giảng, ví dụ, công thức và câu hỏi gốc; còn cần kiểm định độc lập và luyện thi tích lũy.|Batch 2: lessons, examples, formulas and original practice added; independent review and cumulative exam practice remain."
+          "next": "Đợt 5: đối chiếu LOS và errata, thêm đánh giá 30 câu; còn kiểm định độc lập và thi thử.|Batch 5: LOS and errata mapping, 30-question assessment; independent review and mocks pending."
         },
         {
           "key": "quantitative-stats",
           "title": "Thống kê mô tả và phân phối|Descriptive statistics and distributions",
           "status": "developed",
           "unit": "probability",
-          "next": "Đợt 3: thêm thống kê, distributions, conditional moments và kiểm định có bài tập; còn kiểm định độc lập.|Batch 3: statistics, distributions, conditional moments and inference with practice added; independent review pending."
+          "next": "Đợt 5: đối chiếu LOS và errata, thêm đánh giá 30 câu; còn kiểm định độc lập và thi thử.|Batch 5: LOS and errata mapping, 30-question assessment; independent review and mocks pending."
         },
         {
           "key": "quantitative-inference",
           "title": "Ước lượng và kiểm định|Inference and testing",
           "status": "developed",
           "unit": "sampling",
-          "next": "Đợt 3: thêm thống kê, distributions, conditional moments và kiểm định có bài tập; còn kiểm định độc lập.|Batch 3: statistics, distributions, conditional moments and inference with practice added; independent review pending."
+          "next": "Đợt 5: đối chiếu LOS và errata, thêm đánh giá 30 câu; còn kiểm định độc lập và thi thử.|Batch 5: LOS and errata mapping, 30-question assessment; independent review and mocks pending."
         },
         {
           "key": "quantitative-optimization",
           "title": "Tối ưu danh mục|Portfolio optimization",
           "status": "developed",
           "unit": "probability",
-          "next": "Đợt 4: thêm lý thuyết, ví dụ, thực hành bảng tính, công thức và câu hỏi gốc; còn rà soát tổng hợp.|Batch 4: theory, examples, spreadsheet exercises, formulas and original practice added; cumulative review remains."
+          "next": "Đợt 5: đối chiếu LOS và errata, thêm đánh giá 30 câu; còn kiểm định độc lập và thi thử.|Batch 5: LOS and errata mapping, 30-question assessment; independent review and mocks pending."
         },
         {
           "key": "quantitative-simulation",
           "title": "Mô phỏng lợi suất|Return simulation",
           "status": "developed",
           "unit": "model-governance",
-          "next": "Đợt 4: thêm lý thuyết, ví dụ, thực hành bảng tính, công thức và câu hỏi gốc; còn rà soát tổng hợp.|Batch 4: theory, examples, spreadsheet exercises, formulas and original practice added; cumulative review remains."
+          "next": "Đợt 5: đối chiếu LOS và errata, thêm đánh giá 30 câu; còn kiểm định độc lập và thi thử.|Batch 5: LOS and errata mapping, 30-question assessment; independent review and mocks pending."
         },
         {
           "key": "quantitative-regression",
           "title": "Hồi quy đơn trong tài chính|Applied simple regression",
           "status": "developed",
           "unit": "regression",
-          "next": "Đợt 4: thêm lý thuyết, ví dụ, thực hành bảng tính, công thức và câu hỏi gốc; còn rà soát tổng hợp.|Batch 4: theory, examples, spreadsheet exercises, formulas and original practice added; cumulative review remains."
+          "next": "Đợt 5: đối chiếu LOS và errata, thêm đánh giá 30 câu; còn kiểm định độc lập và thi thử.|Batch 5: LOS and errata mapping, 30-question assessment; independent review and mocks pending."
         },
         {
           "key": "quantitative-data-science",
           "title": "Dữ liệu và AI tài chính|Financial data science and AI",
           "status": "developed",
           "unit": "model-governance",
-          "next": "Đợt 4: thêm lý thuyết, ví dụ, thực hành bảng tính, công thức và câu hỏi gốc; còn rà soát tổng hợp.|Batch 4: theory, examples, spreadsheet exercises, formulas and original practice added; cumulative review remains."
+          "next": "Đợt 5: đối chiếu LOS và errata, thêm đánh giá 30 câu; còn kiểm định độc lập và thi thử.|Batch 5: LOS and errata mapping, 30-question assessment; independent review and mocks pending."
         }
       ]
     },
@@ -543,5 +543,5 @@ window.CFA_CURRICULUM_AUDIT={
     "psm": "https://www.cfainstitute.org/programs/cfa-program/candidate-resources/practical-skills-modules",
     "errata": "https://www.cfainstitute.org/programs/candidate-resources/submit-errata"
   },
-  "stage": "batch-4"
+  "stage": "batch-5"
 };
