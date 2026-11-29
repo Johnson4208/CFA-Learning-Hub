@@ -1,0 +1,25 @@
+# CFA Learning Hub — 2027 development ledger
+
+Independent study aid. Official outlines and errata remain authoritative. No readiness guarantee.
+
+## Batch 1 — baseline
+- 2027 topic weights corrected; previous exam-ready label replaced.
+- 66 internal Level I audit groups; 59 need more depth; 7 need dedicated material. These are NOT counts of official LOS.
+- Level II and III detailed mapping pending. All existing content and learning progress retained.
+- Source: https://www.cfainstitute.org/programs/cfa-program/candidate-resources/level-i-exam; https://www.cfainstitute.org/programs/cfa-program/candidate-resources/level-ii-exam; https://www.cfainstitute.org/programs/cfa-program/candidate-resources/level-iii-exam; https://www.cfainstitute.org/sites/default/files/2027levelitopicoutline_online.pdf; https://www.cfainstitute.org/programs/candidate-resources/submit-errata.
+
+## Release gates
+Each subsequent batch: map exact outcomes privately against official outline; write original bilingual lessons with prerequisites, theory, assumptions, exceptions, examples, practice and citations; add linked concepts and formulas; check numerical regressions and data integrity; publish commit; report unresolved outcomes. Never mark verified purely because content exists. Exam readiness requires cumulative practice and timed mocks. PSM must be completed separately with CFA Institute.
+
+## Next batches (split further as needed)
+2. Level I Quantitative: return measurement, discounting and benchmarking.
+3. Quantitative: statistics, distributions, inference.
+4. Quantitative: portfolio optimization, regression, simulation and data science.
+5. Level I Ethics: all standards and applications.
+6. Level I FSA (multiple batches).
+7. Level I Economics and Corporate Finance (separate batches).
+8. Level I Equities, Fixed Income, Derivatives, Alternatives, Portfolio (separate batches).
+9. Level I question bank and mock exam center; independent audit.
+10. Level II independent curriculum, topic batches, item sets and mocks.
+11. Level III core, separate pathways, constructed responses and mocks.
+12. Final review against exam-year outlines and errata.

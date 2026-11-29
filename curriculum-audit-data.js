@@ -1,0 +1,547 @@
+window.CFA_CURRICULUM_AUDIT={
+  "year": 2027,
+  "baselineCommit": "c33b73eb9bfcb890579deec3e4e6ca3236851e0f",
+  "topics": [
+    {
+      "id": "quantitative",
+      "title": "Phương pháp định lượng|Quantitative Methods",
+      "weight": "11–14%",
+      "items": [
+        {
+          "key": "quantitative-returns",
+          "title": "Lợi suất và lãi kép|Return conventions",
+          "status": "partial",
+          "unit": "tvm",
+          "next": "So sánh các cách đo lợi suất, quy đổi kỳ hạn và giải lợi suất hàm ý.|Extend return conversions and implied returns."
+        },
+        {
+          "key": "quantitative-benchmark",
+          "title": "Đo hiệu quả theo dòng tiền và chỉ số|Cash-flow-adjusted and benchmark returns",
+          "status": "partial",
+          "unit": "probability",
+          "next": "Thêm TWR/MWR, cách xây chỉ số và ví dụ có dòng tiền giữa kỳ.|Add TWR/MWR, index calculations and intermediate cash flows."
+        },
+        {
+          "key": "quantitative-tvm",
+          "title": "Định giá dòng tiền và không chênh lệch giá|Cash-flow valuation and no-arbitrage",
+          "status": "partial",
+          "unit": "tvm",
+          "next": "Bổ sung cash-flow additivity, implied growth, forward và quyền chọn.|Develop additivity, implied growth, forwards and options."
+        },
+        {
+          "key": "quantitative-stats",
+          "title": "Thống kê mô tả và phân phối|Descriptive statistics and distributions",
+          "status": "partial",
+          "unit": "probability",
+          "next": "Bổ sung quantiles, skewness, kurtosis, semi-deviation, CV và moments có điều kiện.|Expand quantiles, higher moments, downside measures and conditional moments."
+        },
+        {
+          "key": "quantitative-inference",
+          "title": "Ước lượng và kiểm định|Inference and testing",
+          "status": "partial",
+          "unit": "sampling",
+          "next": "Thêm lựa chọn kiểm định, giả định, test statistic và bài tính.|Add test selection, assumptions, statistics and calculation practice."
+        },
+        {
+          "key": "quantitative-optimization",
+          "title": "Tối ưu danh mục|Portfolio optimization",
+          "status": "partial",
+          "unit": "probability",
+          "next": "Tính minimum variance, efficient frontier và lựa chọn theo utility.|Calculate minimum variance, frontier and utility-based selection."
+        },
+        {
+          "key": "quantitative-simulation",
+          "title": "Mô phỏng lợi suất|Return simulation",
+          "status": "partial",
+          "unit": "model-governance",
+          "next": "Thêm historical simulation, bootstrap và Monte Carlo bằng bảng tính.|Add spreadsheet-based historical, bootstrap and Monte Carlo exercises."
+        },
+        {
+          "key": "quantitative-regression",
+          "title": "Hồi quy đơn trong tài chính|Applied simple regression",
+          "status": "partial",
+          "unit": "regression",
+          "next": "Thêm ANOVA, SEE, prediction intervals, functional forms và ước lượng CAPM.|Develop ANOVA, SEE, prediction intervals, functional forms and CAPM estimates."
+        },
+        {
+          "key": "quantitative-data-science",
+          "title": "Dữ liệu và AI tài chính|Financial data science and AI",
+          "status": "gap",
+          "unit": "model-governance",
+          "next": "Thêm data types, ML, AI, LLM, validation và rủi ro dữ liệu.|Add data types, ML, AI, LLMs, validation and data risks."
+        }
+      ]
+    },
+    {
+      "id": "ethics",
+      "title": "Đạo đức nghề nghiệp|Ethical and Professional Standards",
+      "weight": "10–15%",
+      "items": [
+        {
+          "key": "ethics-trust",
+          "title": "Niềm tin và phán đoán đạo đức|Trust and ethical judgment",
+          "status": "partial",
+          "unit": "ethical-framework",
+          "next": "Thêm cấu trúc Code, Professional Conduct Program và quy trình xử lý.|Expand the Code, conduct program and enforcement process."
+        },
+        {
+          "key": "ethics-std-i",
+          "title": "Standard I: Professionalism|Standard I: Professionalism",
+          "status": "partial",
+          "unit": "ethical-framework",
+          "next": "Giải từng tiểu chuẩn và các tình huống đối chiếu Handbook v12.|Teach each subsection with scenarios against Handbook v12."
+        },
+        {
+          "key": "ethics-std-ii",
+          "title": "Standard II: Integrity of Capital Markets|Standard II: Integrity of Capital Markets",
+          "status": "partial",
+          "unit": "mnpi",
+          "next": "Thêm thao túng thị trường và kiểm soát thông tin.|Expand manipulation and information controls."
+        },
+        {
+          "key": "ethics-std-iii",
+          "title": "Standard III: Duties to Clients|Standard III: Duties to Clients",
+          "status": "partial",
+          "unit": "client-duties",
+          "next": "Bổ sung performance presentation, confidentiality và case tích hợp.|Add presentation, confidentiality and integrated cases."
+        },
+        {
+          "key": "ethics-std-iv",
+          "title": "Standard IV: Duties to Employers|Standard IV: Duties to Employers",
+          "status": "gap",
+          "unit": "conflicts",
+          "next": "Tách loyalty, additional compensation và supervisor duties.|Separate loyalty, additional compensation and supervisory duties."
+        },
+        {
+          "key": "ethics-std-v",
+          "title": "Standard V: Investment Analysis|Standard V: Investment Analysis",
+          "status": "partial",
+          "unit": "research-basis",
+          "next": "Thêm quy trình nghiên cứu, truyền thông, lưu hồ sơ và tình huống.|Develop research, communication and recordkeeping scenarios."
+        },
+        {
+          "key": "ethics-std-vi",
+          "title": "Standard VI: Conflicts of Interest|Standard VI: Conflicts of Interest",
+          "status": "partial",
+          "unit": "conflicts",
+          "next": "Đào sâu disclosure, priority và referral fees.|Expand disclosure, priority and referral fees."
+        },
+        {
+          "key": "ethics-std-vii",
+          "title": "Standard VII: CFA responsibilities|Standard VII: CFA responsibilities",
+          "status": "gap",
+          "unit": "ethical-framework",
+          "next": "Tách hành vi trong chương trình CFA và cách sử dụng designation.|Add conduct in the CFA Program and designation usage."
+        }
+      ]
+    },
+    {
+      "id": "economics",
+      "title": "Kinh tế học|Economics",
+      "weight": "6–9%",
+      "items": [
+        {
+          "key": "economics-firm",
+          "title": "Cạnh tranh và quyết định sản xuất|Firm decisions under competition",
+          "status": "partial",
+          "unit": "market-structure",
+          "next": "Thêm economies of scale, concentration và pricing theo cấu trúc.|Expand scale, concentration and pricing."
+        },
+        {
+          "key": "economics-cycle",
+          "title": "Chu kỳ và chỉ báo|Cycles and indicators",
+          "status": "partial",
+          "unit": "business-cycle",
+          "next": "Phân tích housing, employment, trade và credit theo pha.|Compare housing, employment, trade and credit through phases."
+        },
+        {
+          "key": "economics-policy",
+          "title": "Công cụ và truyền dẫn chính sách|Policy instruments and transmission",
+          "status": "partial",
+          "unit": "policy",
+          "next": "Thêm giới hạn tài khóa, mục tiêu ngân hàng trung ương và độ trễ.|Expand fiscal limits, central-bank objectives and lags."
+        },
+        {
+          "key": "economics-trade",
+          "title": "Thương mại và địa chính trị|Trade and geopolitics",
+          "status": "gap",
+          "unit": "business-cycle",
+          "next": "Thêm lợi ích, rào cản thương mại và rủi ro địa chính trị.|Develop trade benefits, barriers and geopolitical risks."
+        },
+        {
+          "key": "economics-fx",
+          "title": "Dòng vốn, chế độ tỷ giá và cross-rates|Capital flows, FX regimes and cross-rates",
+          "status": "partial",
+          "unit": "fx",
+          "next": "Thêm capital restrictions, cross-rate và forward points.|Add capital restrictions, cross-rates and forward points."
+        }
+      ]
+    },
+    {
+      "id": "fsa",
+      "title": "Phân tích báo cáo tài chính|Financial Statement Analysis",
+      "weight": "11–14%",
+      "items": [
+        {
+          "key": "fsa-reporting",
+          "title": "Nguồn và quy trình phân tích|Reporting evidence and analysis",
+          "status": "partial",
+          "unit": "framework",
+          "next": "Thêm filings, audit opinion, notes và so sánh chuẩn mực.|Add filings, audit opinions, notes and standards comparisons."
+        },
+        {
+          "key": "fsa-income",
+          "title": "Thu nhập, chi phí và EPS|Income, expenses and EPS",
+          "status": "partial",
+          "unit": "revenue-tax",
+          "next": "Bổ sung basic/diluted EPS và chất lượng các khoản bất thường.|Expand basic/diluted EPS and nonrecurring items."
+        },
+        {
+          "key": "fsa-balance",
+          "title": "Tài sản, nợ và vốn|Balance-sheet classification",
+          "status": "partial",
+          "unit": "assets-debt",
+          "next": "Thêm intangible assets, financial instruments và ratio analysis.|Expand intangible assets, instruments and ratios."
+        },
+        {
+          "key": "fsa-cash",
+          "title": "Phân tích dòng tiền|Cash flow analysis",
+          "status": "partial",
+          "unit": "cash-quality",
+          "next": "Luyện phương pháp trực tiếp, gián tiếp, phân loại và FCFF/FCFE.|Practice direct/indirect methods, classification and free cash flows."
+        },
+        {
+          "key": "fsa-inventory",
+          "title": "Tồn kho và tài sản dài hạn|Inventory and long-lived assets",
+          "status": "partial",
+          "unit": "assets-debt",
+          "next": "Thêm phép tính IFRS/US GAAP, impairment, disposal và ratio effects.|Develop accounting comparisons, impairment, disposal and ratio effects."
+        },
+        {
+          "key": "fsa-debt-tax",
+          "title": "Nợ dài hạn, thuê và thuế|Long-term debt, leases and tax",
+          "status": "partial",
+          "unit": "revenue-tax",
+          "next": "Thêm deferred tax valuation, lease schedules và disclosure.|Add deferred-tax analysis, lease schedules and disclosures."
+        },
+        {
+          "key": "fsa-forecast",
+          "title": "Chất lượng và dự báo báo cáo|Reporting quality and forecasts",
+          "status": "partial",
+          "unit": "forecast",
+          "next": "Xây mô hình sales-based, forecast bias và forecast horizon.|Build sales-based models, bias checks and horizon analysis."
+        }
+      ]
+    },
+    {
+      "id": "corporate-finance",
+      "title": "Tài chính doanh nghiệp|Corporate Finance",
+      "weight": "6–9%",
+      "items": [
+        {
+          "key": "corporate-finance-organization",
+          "title": "Loại hình và chủ thể doanh nghiệp|Ownership and organizational forms",
+          "status": "partial",
+          "unit": "governance",
+          "next": "Liên kết Foundation vào yêu cầu Corporate Finance và thêm bài thi.|Map foundation material and add exam practice."
+        },
+        {
+          "key": "corporate-finance-stakeholders",
+          "title": "Lợi ích, ESG và quản trị|Stakeholders, ESG and governance",
+          "status": "partial",
+          "unit": "governance",
+          "next": "Thêm cơ chế quản trị, ESG và xung đột claim.|Expand governance, ESG and claim conflicts."
+        },
+        {
+          "key": "corporate-finance-liquidity",
+          "title": "Vốn lưu động và thanh khoản|Liquidity and working capital",
+          "status": "partial",
+          "unit": "working-capital",
+          "next": "So sánh doanh nghiệp bằng CCC và tình huống tài trợ.|Compare issuers using CCC and funding cases."
+        },
+        {
+          "key": "corporate-finance-capital-investment",
+          "title": "Đầu tư và phân bổ vốn|Investment and capital allocation",
+          "status": "partial",
+          "unit": "npv",
+          "next": "Luyện NPV/IRR/ROIC, các loại dự án, real options và traps.|Practice project types, valuation metrics, real options and pitfalls."
+        },
+        {
+          "key": "corporate-finance-capital-structure",
+          "title": "Cơ cấu vốn và MM|Capital structure and MM",
+          "status": "partial",
+          "unit": "wacc",
+          "next": "Thêm MM I/II với và không thuế, target/optimal structure.|Add MM I/II with and without taxes and target structure."
+        },
+        {
+          "key": "corporate-finance-models",
+          "title": "Mô hình kinh doanh|Business model comparison",
+          "status": "partial",
+          "unit": "governance",
+          "next": "Tích hợp 8 mô hình Foundation và bài tập so sánh.|Connect foundation models to comparative exercises."
+        }
+      ]
+    },
+    {
+      "id": "equity",
+      "title": "Đầu tư cổ phiếu|Equities",
+      "weight": "11–14%",
+      "items": [
+        {
+          "key": "equity-rights",
+          "title": "Chứng khoán, quyền sở hữu và biểu quyết|Equity instruments and voting",
+          "status": "partial",
+          "unit": "markets-indexes",
+          "next": "Thêm proxy voting, proxy advisors và khác biệt quyền theo lớp cổ phần.|Add proxy process, advisors and class rights."
+        },
+        {
+          "key": "equity-trading",
+          "title": "Phát hành, giao dịch và thanh khoản|Issuance, trading and liquidity",
+          "status": "partial",
+          "unit": "markets-indexes",
+          "next": "Tính float, ADV, spread và phân biệt venue.|Calculate float, ADV and spreads; compare venues."
+        },
+        {
+          "key": "equity-returns",
+          "title": "Nguồn lợi suất cổ phiếu|Sources of equity returns",
+          "status": "partial",
+          "unit": "markets-indexes",
+          "next": "Thêm dividend chronology, splits và buybacks.|Add dividend dates, splits and buybacks."
+        },
+        {
+          "key": "equity-industry",
+          "title": "Phân tích ngành và doanh nghiệp|Industry and business analysis",
+          "status": "partial",
+          "unit": "industry-moat",
+          "next": "Gắn PESTLE và Five Forces với drivers định giá.|Tie external and competitive analysis to valuation drivers."
+        },
+        {
+          "key": "equity-valuation",
+          "title": "Mô hình định giá và dự báo|Valuation and statement forecasting",
+          "status": "partial",
+          "unit": "valuation",
+          "next": "Tăng bài tập dự báo tách drivers, xác suất kịch bản và định giá.|Expand driver forecasts, probability-weighted scenarios and valuation."
+        },
+        {
+          "key": "equity-research",
+          "title": "Báo cáo nghiên cứu|Equity research reports",
+          "status": "partial",
+          "unit": "memo-risk",
+          "next": "Thêm buy-side/sell-side, initiating coverage và short research.|Add report audiences, initiating coverage and short research."
+        },
+        {
+          "key": "equity-factors",
+          "title": "Mô hình nhân tố|Equity factor models",
+          "status": "partial",
+          "unit": "forecast-roic",
+          "next": "Thêm market model, APT và ước lượng cost of equity.|Develop market model, APT and cost-of-equity estimates."
+        }
+      ]
+    },
+    {
+      "id": "fixed-income",
+      "title": "Thu nhập cố định|Fixed Income",
+      "weight": "11–14%",
+      "items": [
+        {
+          "key": "fixed-income-features",
+          "title": "Điều khoản và dòng tiền trái phiếu|Bond terms and cash flows",
+          "status": "partial",
+          "unit": "structures-yields",
+          "next": "Thêm covenants, floating-rate, sinking funds, thuế và issuer types.|Add covenants, floaters, sinking funds, taxes and issuer types."
+        },
+        {
+          "key": "fixed-income-markets",
+          "title": "Thị trường và nguồn tài trợ|Bond markets and financing",
+          "status": "partial",
+          "unit": "structures-yields",
+          "next": "Thêm primary/secondary, repo, money markets và issuer financing.|Expand issuance, repo, money markets and funding."
+        },
+        {
+          "key": "fixed-income-valuation",
+          "title": "Giá, yield và đường cong|Pricing, yields and curves",
+          "status": "partial",
+          "unit": "spot-curve",
+          "next": "Luyện full/clean price, yield conventions, spread và forward curve.|Expand price, yield conventions, spreads and forward curves."
+        },
+        {
+          "key": "fixed-income-risk",
+          "title": "Rủi ro lãi suất|Rate risk and sensitivity",
+          "status": "partial",
+          "unit": "duration-convexity",
+          "next": "Thêm horizon return, empirical duration và portfolio sensitivities.|Expand horizon return, empirical duration and portfolio sensitivities."
+        },
+        {
+          "key": "fixed-income-credit",
+          "title": "Phân tích tín dụng|Credit analysis",
+          "status": "partial",
+          "unit": "credit",
+          "next": "Tách sovereign và corporate analysis, recovery và rating migration.|Separate sovereign/corporate analysis, recovery and rating migration."
+        },
+        {
+          "key": "fixed-income-securitization",
+          "title": "Chứng khoán hóa, ABS và MBS|Securitization, ABS and MBS",
+          "status": "gap",
+          "unit": "structures-yields",
+          "next": "Thêm cash-flow waterfall, tranches, prepayment, RMBS/CMBS.|Develop waterfalls, tranches, prepayment and mortgage securities."
+        }
+      ]
+    },
+    {
+      "id": "derivatives",
+      "title": "Phái sinh và quản trị rủi ro|Derivatives and Risk Management",
+      "weight": "6–9%",
+      "items": [
+        {
+          "key": "derivatives-instruments",
+          "title": "Hợp đồng và thị trường phái sinh|Contract types and markets",
+          "status": "partial",
+          "unit": "payoff-arbitrage",
+          "next": "Thêm credit derivatives và phân biệt OTC/cleared exposure.|Add credit derivatives and OTC/cleared exposure."
+        },
+        {
+          "key": "derivatives-forward",
+          "title": "Forward, futures và carry|Forward, futures and carry",
+          "status": "partial",
+          "unit": "forwards-futures",
+          "next": "Luyện định giá giữa kỳ, interest-rate forwards và futures basis.|Practice interim values, rate forwards and futures basis."
+        },
+        {
+          "key": "derivatives-swaps",
+          "title": "Hoán đổi|Swap pricing",
+          "status": "partial",
+          "unit": "swaps",
+          "next": "Mở rộng định giá hai legs và phân biệt price/value.|Expand two-leg valuation and price/value distinctions."
+        },
+        {
+          "key": "derivatives-options",
+          "title": "Quyền chọn và parity|Options and parity",
+          "status": "partial",
+          "unit": "options-greeks",
+          "next": "Thêm put-call forward parity, giá trị thời gian và sensitivities.|Add forward parity, time value and sensitivities."
+        },
+        {
+          "key": "derivatives-binomial",
+          "title": "Định giá cây nhị thức|Binomial valuation",
+          "status": "gap",
+          "unit": "options-greeks",
+          "next": "Xây replication, hedge ratio, risk-neutral pricing và bài tập.|Build replication, hedge ratio and risk-neutral valuation."
+        },
+        {
+          "key": "derivatives-hedges",
+          "title": "Ứng dụng phòng hộ|Hedge applications",
+          "status": "partial",
+          "unit": "hedge-design",
+          "next": "Thêm issuer/investor use cases, chi phí và giới hạn hedge.|Expand issuer/investor cases, costs and hedge limits."
+        }
+      ]
+    },
+    {
+      "id": "alternatives",
+      "title": "Đầu tư thay thế|Alternative Investments",
+      "weight": "6–9%",
+      "items": [
+        {
+          "key": "alternatives-vehicles",
+          "title": "Cấu trúc quỹ, phí và lợi suất|Fund structures, fees and returns",
+          "status": "partial",
+          "unit": "features-fees",
+          "next": "Thêm direct/co-investment, waterfall và gross/net calculations.|Expand direct/co-investment, waterfalls and fee calculations."
+        },
+        {
+          "key": "alternatives-private",
+          "title": "Private equity và private debt|Private equity and debt",
+          "status": "partial",
+          "unit": "private-capital",
+          "next": "Thêm đặc điểm, financing, diversification và risk.|Expand characteristics, financing, diversification and risk."
+        },
+        {
+          "key": "alternatives-property",
+          "title": "Bất động sản và hạ tầng|Property and infrastructure",
+          "status": "partial",
+          "unit": "real-assets",
+          "next": "Đào sâu investment vehicles, cash flow và risk drivers.|Expand vehicles, cash flows and risks."
+        },
+        {
+          "key": "alternatives-natural",
+          "title": "Tài nguyên tự nhiên|Natural resources",
+          "status": "partial",
+          "unit": "hedge-commodities",
+          "next": "Thêm raw land, timberland và farmland.|Add land, timber and agricultural assets."
+        },
+        {
+          "key": "alternatives-hedge",
+          "title": "Chiến lược hedge fund|Hedge fund strategies",
+          "status": "partial",
+          "unit": "hedge-commodities",
+          "next": "Thêm strategy taxonomy, vehicles và leverage/liquidity risk.|Expand strategies, vehicles and leverage/liquidity risk."
+        },
+        {
+          "key": "alternatives-digital",
+          "title": "Tài sản số|Digital assets",
+          "status": "gap",
+          "unit": "valuation-risk",
+          "next": "Thêm DLT, custody, vehicles, nguồn lợi suất và rủi ro.|Develop DLT, custody, vehicles, return drivers and risks."
+        }
+      ]
+    },
+    {
+      "id": "portfolio",
+      "title": "Xây dựng danh mục|Portfolio Construction",
+      "weight": "8–12%",
+      "items": [
+        {
+          "key": "portfolio-risk",
+          "title": "Rủi ro, lợi suất và utility|Risk, return and utility",
+          "status": "partial",
+          "unit": "risk-return",
+          "next": "Thêm efficient frontier, GMV và optimal allocation.|Develop efficient frontier, GMV and optimal allocation."
+        },
+        {
+          "key": "portfolio-capm",
+          "title": "CAPM và đánh giá hiệu quả|CAPM and appraisal",
+          "status": "partial",
+          "unit": "capm",
+          "next": "Thêm CAL/CML, Treynor, M² và Jensen alpha.|Expand capital allocation lines and performance measures."
+        },
+        {
+          "key": "portfolio-investors",
+          "title": "Nhà đầu tư và quỹ|Investors and pooled vehicles",
+          "status": "partial",
+          "unit": "ips",
+          "next": "Thêm pension DB/DC, fund structures và management process.|Add pension types, vehicles and management process."
+        },
+        {
+          "key": "portfolio-ips",
+          "title": "IPS và phân bổ|IPS and allocation",
+          "status": "partial",
+          "unit": "ips",
+          "next": "Luyện objectives, constraints, ESG và construction.|Practice objectives, constraints, ESG and construction."
+        },
+        {
+          "key": "portfolio-behavior",
+          "title": "Tài chính hành vi|Behavioral finance",
+          "status": "partial",
+          "unit": "wealth-risk",
+          "next": "Tách cognitive errors, emotional biases và mitigation.|Separate cognitive errors, emotional biases and mitigation."
+        },
+        {
+          "key": "portfolio-governance",
+          "title": "Quản trị rủi ro|Risk governance",
+          "status": "partial",
+          "unit": "rebalancing",
+          "next": "Thêm risk budgeting, governance, financial/nonfinancial risk.|Develop risk budgeting, governance and risk categories."
+        }
+      ]
+    }
+  ],
+  "sources": {
+    "I": "https://www.cfainstitute.org/programs/cfa-program/candidate-resources/level-i-exam",
+    "II": "https://www.cfainstitute.org/programs/cfa-program/candidate-resources/level-ii-exam",
+    "III": "https://www.cfainstitute.org/programs/cfa-program/candidate-resources/level-iii-exam",
+    "outline": "https://www.cfainstitute.org/sites/default/files/2027levelitopicoutline_online.pdf",
+    "psm": "https://www.cfainstitute.org/programs/cfa-program/candidate-resources/practical-skills-modules",
+    "errata": "https://www.cfainstitute.org/programs/candidate-resources/submit-errata"
+  },
+  "stage": "baseline"
+};

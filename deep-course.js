@@ -966,11 +966,11 @@
       mode:'Câu hỏi độc lập · ưu tiên breadth và tốc độ|Standalone questions · breadth and speed',
       psm:'PSM: Financial Modeling hoặc Python Programming Fundamentals|PSM: Financial Modeling or Python Programming Fundamentals',
       plan:'Mốc tham khảo: 300+ giờ, Ethics học xuyên suốt|Reference plan: 300+ hours, with Ethics throughout',
-      weights:'Ethics 15–20% · FSA/Equity/Fixed Income 11–14% mỗi môn|Ethics 15–20% · FSA/Equity/Fixed Income 11–14% each'
+      weights:'2027: Ethics 10–15% · Quant/FSA/Equities/Fixed Income 11–14% mỗi môn|2027: Ethics 10–15% · Quant/FSA/Equities/Fixed Income 11–14% each'
     },
     II:{
       mode:'Item set · chọn đúng mô hình từ vignette|Item sets · select the right model from a vignette',
-      psm:'PSM: Python I, Python II hoặc Analyst Skills|PSM: Python I, Python II or Analyst Skills',
+      psm:'PSM: Python I, Python II hoặc Equity Analyst Skills (không lặp module đã hoàn thành)|PSM: Python I, Python II or Equity Analyst Skills (do not repeat a completed module)',
       plan:'Trọng tâm: normalize dữ liệu, valuation và timed item sets|Focus: data normalization, valuation and timed item sets',
       weights:'FSA/Equity/Fixed Income/Portfolio 10–15% mỗi môn|FSA/Equity/Fixed Income/Portfolio 10–15% each'
     },
@@ -985,14 +985,14 @@
     'business-foundations':{I:'Nền tảng|Foundation',II:'Nền tảng|Foundation',III:'Nền tảng|Foundation'},
     'corporate-law':{I:'Nền tảng|Foundation',II:'Nền tảng|Foundation',III:'Nền tảng|Foundation'},
     'accounting-foundations':{I:'Nền tảng|Foundation',II:'Nền tảng|Foundation',III:'Nền tảng|Foundation'},
-    ethics:{I:'15–20%',II:'10–15%',III:'10–15%'},quantitative:{I:'6–9%',II:'5–10%'},economics:{I:'6–9%',II:'5–10%'},
+    ethics:{I:'10–15%',II:'10–15%',III:'10–15%'},quantitative:{I:'11–14%',II:'5–10%'},economics:{I:'6–9%',II:'5–10%'},
     fsa:{I:'11–14%',II:'10–15%'},'corporate-finance':{I:'6–9%',II:'5–10%'},equity:{I:'11–14%',II:'10–15%'},
-    'fixed-income':{I:'11–14%',II:'10–15%',III:'Tích hợp|Integrated'},derivatives:{I:'5–8%',II:'5–10%',III:'10–15%'},
-    alternatives:{I:'7–10%',II:'5–10%'},portfolio:{I:'8–12%',II:'10–15%',III:'15–20%'},
+    'fixed-income':{I:'11–14%',II:'10–15%',III:'Tích hợp|Integrated'},derivatives:{I:'6–9%',II:'5–10%',III:'10–15%'},
+    alternatives:{I:'6–9%',II:'5–10%'},portfolio:{I:'8–12%',II:'10–15%',III:'15–20%'},
     'asset-allocation':{III:'15–20%'},performance:{III:'5–10%'},pathways:{III:'30–35%'}
   };
   const courseWeight=course=>courseWeights[course.id]?.[studyLevel]||tr('Tích hợp|Integrated');
-  const depthLabel=course=>course.group==='foundation'?tr('NỀN TẢNG|FOUNDATION'):(studyLevel==='III'?tr('TÍCH HỢP + ESSAY|INTEGRATION + ESSAY'):tr('EXAM-READY|EXAM-READY'));
+  const depthLabel=course=>course.group==='foundation'?tr('NỀN TẢNG|FOUNDATION'):(studyLevel==='III'?tr('TÍCH HỢP + ESSAY|INTEGRATION + ESSAY'):tr('ĐANG KIỂM ĐỊNH|UNDER REVIEW'));
 
 
   const businessModelMeta=[
@@ -1111,6 +1111,7 @@
     let html='<section class="course-roadmap-intro"><div><span class="lesson-kicker">'+esc(tr('HỌC CÓ HỆ THỐNG · VIỆT–ANH|STRUCTURED LEARNING · VIETNAMESE–ENGLISH'))+'</span><h2>'+esc(tr('Hiểu từ gốc, tính có căn cứ, ra quyết định rõ ràng|Understand the foundations, calculate and decide'))+'</h2><p>'+esc(tr('Bắt đầu ba khóa nền tảng: doanh nghiệp và quyền sở hữu, pháp lý và quản trị, rồi kế toán. Mỗi bài có các tiểu mục giải thích, ví dụ có lời giải và câu hỏi để tự viết lập luận. Nội dung hỗ trợ học CFA; dùng curriculum và learning outcomes chính thức của kỳ thi bạn chọn để kiểm tra phạm vi ôn thi.|Start with the three foundations: businesses and ownership, law and governance, then accounting. Each lesson has explanatory sections, worked examples and a written reasoning exercise. These notes support CFA study; check the official curriculum and learning outcomes for your exam year when planning exam coverage.'))+'</p></div>'+
       '<div class="course-roadmap-summary"><strong>'+list.length+'</strong><span>'+esc(tr('khóa trong roadmap Level '+studyLevel+'|courses in the Level '+studyLevel+' roadmap'))+'</span><strong>'+totalUnits+'</strong><span>'+esc(tr('bài chuyên sâu đã sẵn sàng|deep units currently ready'))+'</span></div></section>';
     html+='<section class="exam-blueprint"><div class="exam-blueprint-main"><span class="lesson-kicker">'+esc(tr('BẢN ĐỒ KỲ THI · LEVEL '+studyLevel+'|EXAM BLUEPRINT · LEVEL '+studyLevel))+'</span><h3>'+esc(tr(blueprint.mode))+'</h3><p>'+esc(tr(blueprint.weights))+'</p></div><div class="exam-blueprint-facts"><span>'+esc(tr(blueprint.plan))+'</span><span>'+esc(tr(blueprint.psm))+'</span></div><div class="mastery-gates"><span>01 · '+esc(tr('HIỂU|EXPLAIN'))+'</span><span>02 · '+esc(tr('TÍNH|CALCULATE'))+'</span><span>03 · '+esc(tr('BẪY|DIAGNOSE'))+'</span><span>04 · '+esc(tr('ÁP DỤNG|APPLY'))+'</span></div></section>';
+    html+=window.CFA_CURRICULUM_AUDIT_UI?.render(studyLevel,state.lang,Object.fromEntries(courses.map(c=>[c.id,c.units.map(u=>u.id)])))||'';
     for(const group of ['foundation','core','advanced']){
       const items=list.filter(course=>course.group===group&&courseMatches(course));
       if(!items.length)continue;
