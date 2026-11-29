@@ -28,8 +28,8 @@ function render(text,c,u,i=lang()){
   return html.replace(/<mark class="inline-study-keyword">([\s\S]*?)<\/mark>/g,(whole,inside)=>{if(highlightCount>=3)return inside;highlightCount++;return whole});
  }
  for(const {match:v,concept:x} of matches){
-  if(!x||seen.has(x.id))continue;
-  out+=gap(text.slice(last,v.index))+chip(x,v[0],i);last=v.index+v[0].length;seen.add(x.id);
+  if(!x||seen.has(norm(v[0])))continue;
+  out+=gap(text.slice(last,v.index))+chip(x,v[0],i);last=v.index+v[0].length;seen.add(norm(v[0]));
  }
  return out+gap(text.slice(last));
 }

@@ -13,6 +13,7 @@ for(const [c,units] of Object.entries(book))for(const [u,chapter] of Object.entr
 }
 const sample=inline.render('Contributed capital is one component of equity.','business-foundations','business-model',1);
 assert.match(sample,/data-concept-key="contributed-capital"/);assert.match(sample,/>Contributed capital<\/span><\/span> is one component of /);
+assert.ok(inline.render('Share capital and share premium','business-foundations','business-model',1).match(/data-concept-key="share-premium"/g).length===2);
 assert.ok(!inline.render('uncontributed capitalism','business-foundations','business-model',1).includes('data-concept-key'));
 assert.ok(inline.render('<img src=x> Contributed capital','business-foundations','business-model',1).includes('&lt;img src=x&gt;'));
 new vm.Script(read('concept-preview.js'));new vm.Script(read('deep-course.js'));
