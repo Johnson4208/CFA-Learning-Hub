@@ -173,7 +173,140 @@
  .cfa-mobile-nav{display:flex!important}
 }
 </style>
-<link href="mobile-layout.css?v=20261129-mobile2" rel="stylesheet">
+<link href="mobile-layout.css?v=20261129-mobile3" rel="stylesheet">
+<style id="cfa-mobile-critical">/* Dedicated narrow-screen experience; the desktop layout stays unchanged. */
+.mobile-unit-picker,.cfa-pen-touch-apply{display:none}
+.cd-touch-actions[hidden]{display:none!important}
+@media (max-width:767px), (max-device-width:767px) and (any-pointer:coarse), (max-width:1199px) and (pointer:coarse) {
+ :root{--cfa-mobile-nav:calc(66px + env(safe-area-inset-bottom,0px));}
+ html,body{max-width:100%;min-width:0}
+ body{min-height:100dvh}
+ body>header{height:auto!important;min-height:0;padding-top:env(safe-area-inset-top,0px);background:#fff}
+ .cfa-header-row{display:grid!important;grid-template-columns:minmax(0,1fr) auto;gap:8px 10px;height:auto!important;padding:10px max(14px,env(safe-area-inset-right,0px)) 9px max(14px,env(safe-area-inset-left,0px))}
+ .cfa-header-row>div:first-child{display:contents}
+ .cfa-header-row>div:first-child>button{grid-area:1/1;justify-self:start;min-height:38px}
+ .cfa-header-row>div:first-child>div{grid-area:2/1/3/3;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));width:100%;padding:3px}
+ .cfa-header-row .lvl-pill{min-height:34px;text-align:center}
+ .cfa-header-row>div:last-child{grid-area:1/2;justify-self:end;gap:6px}
+ .cfa-header-row #lang-btn-vi,.cfa-header-row #lang-btn-en{min-height:34px;min-width:34px}
+ #quick-access-button{min-height:38px;min-width:42px;justify-content:center;padding:8px}
+ .cfa-desktop-nav,.cfa-header-search{display:none!important}
+ .cfa-mobile-nav{position:fixed!important;bottom:0;left:0;right:0;z-index:35;display:grid!important;grid-template-columns:repeat(6,minmax(0,1fr));gap:2px;padding:5px max(4px,env(safe-area-inset-right,0px)) calc(5px + env(safe-area-inset-bottom,0px)) max(4px,env(safe-area-inset-left,0px));border:0;border-top:1px solid #e4e4e7;box-shadow:0 -3px 14px #18181b0b;overflow:visible;background:#fff}
+ .cfa-mobile-nav .m-nav-btn{display:flex;flex-direction:column;align-items:center;justify-content:center;min-width:0;min-height:54px;gap:4px;padding:4px 1px;border-radius:8px;font-size:10px;line-height:1.15;text-align:center;font-weight:550;white-space:normal;overflow-wrap:normal}
+ .cfa-mobile-nav svg{width:22px;height:22px;flex:none}
+ .cfa-mobile-nav .m-nav-btn[aria-current="page"]{background:#e9eff7;color:#1e4268}
+ .mobile-nav-accessible{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap}
+ body>main{width:100%;max-width:100%;padding:16px max(12px,env(safe-area-inset-right,0px)) calc(var(--cfa-mobile-nav) + 18px) max(12px,env(safe-area-inset-left,0px))!important;min-width:0}
+ body>main>section{min-width:0;max-width:100%}
+ #toast-container{bottom:calc(var(--cfa-mobile-nav) + 8px)!important;right:12px;max-width:calc(100vw - 24px)}
+ input:not([type=radio]):not([type=checkbox]):not([type=range]),textarea,select{font-size:16px!important}
+ .course-roadmap-intro,.exam-blueprint{padding:17px;gap:14px}
+ .course-grid,.cl-grid,.fl-grid{grid-template-columns:minmax(0,1fr)!important}
+ .course-card{min-height:0;padding:16px}
+ .course-card h4{font-size:18px}
+ .course-card-footer{flex-wrap:wrap;gap:10px}
+ .course-open{min-height:44px;padding:8px 12px;background:#f1f3f6;border-radius:7px}
+ .course-section-head p{font-size:13px}
+ .course-progress{flex:1}
+ .lib-filter-pill,.cl-levels button,.cl-modes button,.fl-levels button,.cl-pagination button,.fl-icon,.cl-course-options button,.fl-subjects button{min-height:42px}
+ #los-drawer{padding:0!important;align-items:stretch!important;justify-content:stretch!important;background:#fff;backdrop-filter:none}
+ #los-drawer .module-modal-card{width:100%;max-width:none!important;height:100%;height:100dvh;max-height:none!important;border:0;border-radius:0;box-shadow:none;padding-top:env(safe-area-inset-top,0px)}
+ #los-drawer .module-modal-card>div:first-child{padding:10px 14px;gap:8px}
+ #drawer-module-title{font-size:17px;line-height:1.3;overflow-wrap:anywhere}
+ #los-drawer .module-modal-card>div:first-child>button{min-width:44px;min-height:44px;display:grid;place-items:center;flex:none}
+ #los-drawer .module-modal-card>div:nth-child(2){padding:7px 14px;gap:10px;font-size:11px}
+ #drawer-los-list{padding:0!important;min-height:0;overflow:hidden}
+ #drawer-los-list:not(:has(.course-modal-layout)){overflow:auto;padding:12px!important}
+ .course-modal-layout{display:grid!important;grid-template-columns:minmax(0,1fr)!important;grid-template-rows:auto minmax(0,1fr)!important;height:100%!important;min-height:0!important;overflow:hidden}
+ .course-modal-layout>.course-unit-nav{display:none!important}
+ .mobile-unit-picker{display:grid;grid-template-columns:auto minmax(0,1fr);align-items:center;gap:9px;padding:8px 12px;border-bottom:1px solid #e4e4e7;background:#f8fafc;min-width:0}
+ .mobile-unit-picker label{font-size:11px;font-weight:650;white-space:nowrap;color:#475569}
+ .mobile-unit-picker select{min-width:0;width:100%;height:44px;padding:6px 8px;border:1px solid #cbd5e1;border-radius:7px;background:white;color:#182435;font-size:16px!important}
+ .course-unit-detail{min-width:0;min-height:0;padding:18px 15px calc(114px + env(safe-area-inset-bottom,0px))!important;overflow-y:auto;overflow-x:hidden;scrollbar-gutter:auto;overscroll-behavior:contain;-webkit-overflow-scrolling:touch}
+ .course-unit-detail h3{font-size:23px;line-height:1.25}
+ .textbook-section p,.textbook-models p,.textbook-worked p,.textbook-recall>p,.textbook-recall details p,.core-seminar p,.core-seminar dd,.lesson-lead,.lesson-block p{font-size:16px;line-height:1.8;overflow-wrap:break-word}
+ .textbook-toc{max-width:100%;display:flex;flex-wrap:wrap;gap:6px}
+ .textbook-toc button{min-height:40px;max-width:100%;white-space:normal}
+ .lesson-depth-lens,.lesson-points,.theory-grid,.lesson-practitioner{grid-template-columns:minmax(0,1fr)!important}
+ .textbook-worked,.textbook-recall,.core-seminar,.lesson-objectives,.textbook-models article{padding:15px}
+ .textbook-table-wrap,.lesson-formula,.core-model-formula,.fl-equation,.fl-equation-large{max-width:100%;overflow-x:auto;overscroll-behavior-x:contain}
+ .lesson-actions{flex-wrap:wrap}
+ .lesson-actions-group{flex-wrap:wrap}
+ .lesson-actions button,.lesson-actions-group button,.lesson-question button,.quiz-switch button{min-height:44px}
+ .lesson-question fieldset label{min-height:48px;padding:12px;overflow-wrap:anywhere}
+ .cl-dialog,.fl-dialog,dialog.business-model-dialog{inset:0!important;width:100%!important;height:100dvh!important;max-width:none!important;max-height:none!important;margin:0!important;border:0!important;border-radius:0!important;padding-top:env(safe-area-inset-top,0px)!important;padding-bottom:env(safe-area-inset-bottom,0px)!important;overscroll-behavior:contain}
+ .cl-detail header,.fl-detail header{position:sticky;top:0;background:#fff;z-index:2;padding:14px;gap:8px}
+ .cl-close,.fl-close,.business-model-close{min-width:44px;min-height:44px;flex:none}
+ .cl-detail-body,.fl-detail-body{padding:16px}
+ .cl-detail p,.fl-detail p{font-size:16px;line-height:1.75}
+ .cl-open-lesson{min-height:46px}
+ .cl-card p,.fl-open>p{font-size:14px;line-height:1.6}
+ .cl-search-row,.fl-search-row{flex-wrap:wrap}
+ .cl-search-row>*,.fl-search-row>*{min-width:0}
+ .dl-scene{grid-template-columns:minmax(0,1fr)!important;padding:12px 8px 18px;min-height:0}
+ .dl-monitor{min-width:0;width:100%;padding:12px;border-width:4px;overflow:visible;max-height:none}
+ .dl-office-top,.dl-hud{min-width:0;flex-wrap:wrap}
+ .dl-options button,.dl-primary,.dl-course-trigger{min-height:48px;max-width:100%;white-space:normal;overflow-wrap:anywhere}
+ .dl-library-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+ body>.cfa-study-tools{display:none!important}
+ #los-drawer>.cfa-study-tools:not(.is-inline){position:fixed!important;top:auto!important;left:0!important;right:0!important;bottom:0!important;width:100%;transform:none;display:flex;justify-content:center;gap:8px;padding:6px 12px calc(6px + env(safe-area-inset-bottom,0px));border:0;border-top:1px solid #e4e4e7;border-radius:0;background:#fff}
+ #los-drawer>.cfa-study-tools .cfa-tool-button{flex:1;max-width:130px;min-height:48px;width:auto}
+ #los-drawer>.cfa-study-tools .cfa-tools-heading{display:none}
+ .cfa-pen-toolbar{bottom:calc(67px + env(safe-area-inset-bottom,0px))!important;left:8px!important;right:8px!important;width:auto!important;max-width:calc(100% - 16px);flex-wrap:wrap;justify-content:center}
+ .cfa-pen-label{display:none}
+ .cfa-pen-touch-apply{display:inline-flex;align-items:center;min-height:40px;padding:6px 10px;border-radius:5px;background:#fff;color:#18181b;font-size:12px;font-weight:650}
+ .cfa-pen-color,.cfa-pen-close{min-width:32px;min-height:32px}
+ .cfa-pen-menu{max-width:calc(100vw - 16px)}
+ .cd-preview-pop.is-touch-preview{top:auto!important;left:8px!important;right:8px!important;bottom:calc(68px + env(safe-area-inset-bottom,0px))!important;width:auto;max-width:none;max-height:55dvh;padding:16px;box-shadow:0 6px 30px #17283b40}
+ .cd-preview-pop.is-touch-preview strong{font-size:16px}.cd-preview-pop.is-touch-preview p{font-size:15px;line-height:1.65}
+ .cd-touch-actions{display:flex;gap:8px;margin-top:13px}.cd-touch-actions button{flex:1;min-height:44px;border:1px solid #cbd5e1;border-radius:7px;font-size:13px;font-weight:650}.cd-touch-actions button:last-child{background:#24476d;color:#fff;border-color:#24476d}
+}
+@media(max-width:360px){.cfa-mobile-nav .m-nav-btn{font-size:9px}.mobile-unit-picker{grid-template-columns:minmax(0,1fr);gap:3px}.dl-library-grid{grid-template-columns:1fr}.course-unit-detail{padding-inline:12px!important}}
+@media(max-width:767px) and (max-height:480px) and (orientation:landscape){.cfa-header-row{padding-block:5px}.cfa-header-row>div:first-child>div{grid-area:1/1;display:flex;justify-self:end;width:auto}.cfa-header-row>div:first-child>button{display:none}.course-unit-detail{padding-bottom:100px!important}}
+
+/* The fixed mobile bar must not inherit a backdrop-filter containing block. */
+@media (max-width:767px), (max-device-width:767px) and (any-pointer:coarse), (max-width:1199px) and (pointer:coarse) {body>header{backdrop-filter:none!important;-webkit-backdrop-filter:none!important;transform:none!important;filter:none!important}}
+@media(min-width:768px){.cfa-mobile-nav svg,.cfa-mobile-nav .mobile-nav-label{display:none}.cfa-mobile-nav .mobile-nav-accessible{position:static;width:auto;height:auto;overflow:visible;clip:auto;white-space:nowrap}}
+@media(min-width:768px) and (hover:none) and (pointer:coarse){.cd-preview-pop.is-touch-preview{top:auto!important;bottom:24px;left:50%!important;transform:translateX(-50%);width:min(480px,calc(100vw - 24px));max-width:none}.cd-touch-actions{display:flex;gap:8px;margin-top:12px}.cd-touch-actions button{flex:1;min-height:44px;border:1px solid #cbd5e1;border-radius:7px}.cd-touch-actions button:last-child{background:#24476d;color:white}.cfa-pen-touch-apply{display:inline-flex;align-items:center;min-height:40px;padding:6px 10px;background:white;color:#18181b;border-radius:5px}}
+/* A closed lesson must not leave the bottom tools in the visible viewport. */
+#los-drawer.hidden>.cfa-study-tools{display:none!important}
+
+.cd-touch-actions:not([hidden]){display:flex;gap:8px;margin-top:12px}.cd-touch-actions button{flex:1;min-height:44px;border:1px solid #cbd5e1;border-radius:7px;padding:6px}.cd-touch-actions button:last-child{background:#24476d;color:#fff;border-color:#24476d}
+
+/* Keep mobile navigation outside the sticky header and viewport clipping at the root. */
+@media (max-width:767px), (max-device-width:767px) and (any-pointer:coarse), (max-width:1199px) and (pointer:coarse) {
+ html{width:100%;max-width:100%;overflow-x:clip;-webkit-text-size-adjust:100%;text-size-adjust:100%}
+ body{width:100%;max-width:100%;margin:0;overflow-x:clip}
+ body>header{position:sticky;top:0;z-index:30;width:100%;max-width:100%;background:white!important;backdrop-filter:none!important;-webkit-backdrop-filter:none!important;filter:none!important}
+ .cfa-header-row{width:100%;max-width:100%;box-sizing:border-box}
+ .cfa-header-row>*{min-width:0}
+ body>.cfa-mobile-nav{position:fixed!important;inset:auto 0 0!important;display:grid!important;grid-template-columns:repeat(6,minmax(0,1fr))!important;width:100%;max-width:100%;box-sizing:border-box;z-index:35;padding:5px 4px calc(5px + env(safe-area-inset-bottom,0px));gap:2px;overflow:visible!important;background:white;border-top:1px solid #e4e4e7}
+ body>.cfa-mobile-nav .m-nav-btn{min-width:0;width:100%;display:flex!important;align-items:center;justify-content:center;flex-direction:column;min-height:54px;padding:4px 1px;white-space:normal;font-size:10px;line-height:1.2}
+ body>.cfa-mobile-nav svg{display:block!important;width:22px;height:22px}
+ body>.cfa-mobile-nav .mobile-nav-label{display:block!important}
+ body>.cfa-mobile-nav .mobile-nav-accessible{position:absolute!important;width:1px!important;height:1px!important;overflow:hidden!important;clip:rect(0,0,0,0)!important;white-space:nowrap}
+ body>main{box-sizing:border-box;min-width:0;width:100%!important;max-width:100%!important;margin:0!important;padding:16px 12px calc(86px + env(safe-area-inset-bottom,0px))!important}
+ #modules-list-container,.course-section,.course-grid,.course-card,.course-roadmap-intro,.exam-blueprint{min-width:0;max-width:100%;box-sizing:border-box}
+ .course-grid,.course-roadmap-intro,.exam-blueprint{grid-template-columns:minmax(0,1fr)!important}
+ .course-roadmap-summary,.exam-blueprint-facts{border-left:0;padding-left:0;border-top:1px solid #d4d4d8;padding-top:12px}
+ .course-card{width:100%;overflow-wrap:anywhere}
+ .course-card-top,.course-card-footer,.course-meta-row{flex-wrap:wrap;min-width:0}
+ .course-card h4,.course-card p,.course-section-head>*{min-width:0;max-width:100%;overflow-wrap:anywhere}
+ .course-section-head{flex-direction:column;align-items:flex-start}
+ .course-section-head p{text-align:left}
+ body>.cfa-study-tools{display:none!important;visibility:hidden!important;pointer-events:none!important}
+ #los-drawer{background:#fff!important;backdrop-filter:none!important;padding:0!important}
+ #los-drawer .module-modal-card{animation:none!important;transform:none!important;width:100%!important;max-width:none!important;max-height:none!important;height:100dvh!important}
+ #los-drawer .module-modal-card #drawer-los-list{padding:0!important}
+ #los-drawer .course-modal-layout{min-width:0;max-width:100%;height:100%!important}
+ #los-drawer .course-unit-detail{max-width:100%;min-width:0}
+ .course-unit-detail img,.course-unit-detail svg,.course-unit-detail canvas{max-width:100%;height:auto}
+ .course-unit-detail pre,.course-unit-detail .textbook-table-wrap{max-width:100%;overflow-x:auto}
+ .cd-preview-pop.is-touch-preview{top:auto!important;left:8px!important;right:8px!important;bottom:calc(68px + env(safe-area-inset-bottom,0px))!important;transform:none!important;width:auto!important;max-width:none!important}
+}
+@media(min-width:768px) and (max-width:1199px) and (pointer:fine){body>.cfa-mobile-nav{position:sticky;top:56px;z-index:29}}
+@media(min-width:1200px) and (pointer:fine){body>.cfa-mobile-nav{display:none!important}}
+</style>
 </head>
 <body class="bg-base-white text-ink-primary font-sans min-h-screen flex flex-col">
 
@@ -256,6 +389,8 @@
     </div>
 
     <!-- Thanh điều hướng cuộn ngang trên thiết bị di động -->
+
+  </header>
     <nav aria-label="Mobile navigation" class="cfa-mobile-nav md:hidden bg-base-white border-b border-base-border px-4 py-1.5 flex items-center gap-1 overflow-x-auto">
       <button onclick="switchTab('library')" id="m-tab-library" class="m-nav-btn px-2.5 py-1 rounded text-xs font-medium bg-ink-primary text-base-white shrink-0" data-mobile-label="library" aria-label="Thư viện"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg><span class="mobile-nav-label" data-mobile-vi="Học" data-mobile-en="Learn">Học</span><span class="mobile-nav-accessible" data-i18n="navLibrary">Thư viện</span></button>
       <button onclick="switchTab('quiz')" id="m-tab-quiz" class="m-nav-btn px-2.5 py-1 rounded text-xs font-medium text-ink-secondary shrink-0" data-mobile-label="quiz" aria-label="Luyện tập"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="3" width="16" height="18" rx="2"/><path d="m8 12 2 2 5-5"/></svg><span class="mobile-nav-label" data-mobile-vi="Quiz" data-mobile-en="Quiz">Quiz</span><span class="mobile-nav-accessible" data-i18n="navQuiz">Luyện tập</span></button>
@@ -264,7 +399,6 @@
       <button onclick="switchTab('formulas')" id="m-tab-formulas" class="m-nav-btn px-2.5 py-1 rounded text-xs font-medium text-ink-secondary shrink-0" data-mobile-label="formulas" aria-label="Công thức"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 4H6l7 8-7 8h12"/></svg><span class="mobile-nav-label" data-mobile-vi="Công thức" data-mobile-en="Formula">Công thức</span><span class="mobile-nav-accessible" data-i18n="navFormulas">Công thức</span></button>
       <button onclick="switchTab('concepts')" id="m-tab-concepts" class="m-nav-btn px-2.5 py-1 rounded text-xs font-medium text-ink-secondary shrink-0" data-mobile-label="concepts" aria-label="Kho Concepts"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="10" cy="10" r="6"/><path d="m15 15 5 5"/></svg><span class="mobile-nav-label" data-mobile-vi="Tra cứu" data-mobile-en="Concepts">Tra cứu</span><span class="mobile-nav-accessible" data-i18n="navConcepts">Kho Concepts</span></button>
     </nav>
-  </header>
 
   <!-- ==================== MAIN WORKSPACE (CENTERED MAX-WIDTH 960PX) ==================== -->
   <main class="flex-1 w-full max-w-[960px] mx-auto px-4 sm:px-6 pt-14 md:pt-8 pb-16">
@@ -2059,11 +2193,11 @@ function setLevel(value){studyLevel=value.split(' ').pop();state.level='LVL '+st
   <script src="inline-concepts.js?v=20261129-foundations1"></script>
   <script src="deep-course.js?v=20261129-mobile1"></script>
   <script src="concept-library.js?v=20261129-foundations2"></script>
-  <script src="concept-preview.js?v=20261129-mobile2"></script>
+  <script src="concept-preview.js?v=20261129-mobile3"></script>
   <script src="formula-library-data.js?v=20261129-boundaries1"></script>
   <script src="formula-applications.js?v=20261128-accuracy3"></script>
   <script src="formula-library.js?v=20261128-audit2"></script>
-  <script src="note-pen.js?v=20261129-mobile1"></script>
+  <script src="note-pen.js?v=20261129-mobile3"></script>
   <script src="decision-lab-cases.js?v=20261129-numerics2"></script>
   <script src="decision-lab.js?v=20261129-numerics2"></script>
 </body></html>

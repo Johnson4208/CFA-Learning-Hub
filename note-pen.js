@@ -67,6 +67,7 @@ function togglePen(){
 function drawFab(){
  railEl?.remove();railEl=null;fab=null;
  if(!canUseTools())return;
+ if(!activeScope()&&window.matchMedia('(max-width:767px), (max-device-width:767px) and (any-pointer:coarse), (max-width:1199px) and (pointer:coarse)').matches)return;
  const root=activeScope(),dialog=root?.closest('dialog[open]');
  const rail=document.createElement('div');rail.className='cfa-study-tools';rail.setAttribute('role','group');rail.setAttribute('aria-label',T('Công cụ học tập|Study tools'));
  const heading=document.createElement('span');heading.className='cfa-tools-heading';heading.textContent=T('Công cụ|Tools');rail.append(heading);

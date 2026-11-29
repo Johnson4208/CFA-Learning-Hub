@@ -2,7 +2,7 @@
 (function(){
 'use strict';
 let active=null,tip=null,hideTimer=0,touchMode=false;
-const coarse=()=>window.matchMedia('(hover: none) and (pointer: coarse)').matches;
+const coarse=()=>window.matchMedia('(pointer: coarse), (any-pointer: coarse) and (max-device-width:767px)').matches;
 const chipOf=node=>node?.closest?.('.cd-concept-chip')||null;
 const clear=()=>{if(hideTimer)clearTimeout(hideTimer);hideTimer=0};
 function hide(){
