@@ -6,6 +6,7 @@ const regexEscape=s=>s.replace(/[.*+?^${}()|[\]\\]/g,'\\$&');
 const norm=s=>String(s).normalize('NFC').toLocaleLowerCase();
 const lang=()=>document.documentElement.lang==='en'?1:0;
 const local=(c,u)=>(window.CFA_CONCEPT_DEPTH||[]).filter(x=>x.course===c&&x.lesson===u);
+const available=(c,u)=>[...(window.CFA_CONCEPT_DEPTH||[]).filter(x=>x.crossLink),...local(c,u).filter(x=>!x.crossLink)];
 const part=(s,i)=>String(s??'').split('|')[i]??String(s??'').split('|')[0];
 const tokenize=s=>norm(s).match(/[\p{L}\p{N}]+/gu)||[];
 function matcher(items){
@@ -19,7 +20,7 @@ function chip(x,label,i){
  return '<span class="cd-concept-chip cd-inline-concept" role="link" tabindex="0" data-concept-key="'+esc(x.id)+'" data-concept-title="'+esc(part(x.title,i))+'" data-concept-preview="'+esc(part(x.preview||x.text,i))+'"><span class="cd-chip-label">'+esc(label)+'</span></span>';
 }
 function render(text,c,u,i=lang()){
- text=String(text??'');const m=matcher(local(c,u)),matches=hits(text,m);
+ text=String(text??'');const m=matcher(available(c,u)),matches=hits(text,m);
  if(!matches.length)return window.CFA_HIGHLIGHT?window.CFA_HIGHLIGHT(text):esc(text);
  let out='',last=0,seen=new Set(),highlightCount=0;
  function gap(t){
@@ -41,7 +42,7 @@ function sectionScore(x,s){
  return titleTokens.reduce((n,w)=>n+(tokens.has(w)?4:0),0)+previewTokens.reduce((n,w)=>n+(tokens.has(w)?1:0),0);
 }
 function sections(chapter,c,u,i=lang()){
- const items=local(c,u),m=matcher(items),parts=chapter.sections||[];
+ const items=local(c,u),m=matcher(available(c,u)),parts=chapter.sections||[];
  const present=new Set(parts.flatMap(p=>hits(part(p.text,i),m).map(h=>h.concept?.id)));
  const missing=items.filter(x=>!present.has(x.id)),extras=parts.map(()=>[]);
  for(const x of missing){

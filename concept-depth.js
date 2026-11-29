@@ -248,21 +248,21 @@ window.CFA_CONCEPT_DEPTH=[
     "course": "corporate-law",
     "lesson": "legal-forms",
     "id": "entity-separateness",
-    "title": "Separate legal personality & limited liability|Separate legal personality & limited liability",
+    "title": "Separate legal personality · Tư cách pháp nhân độc lập|Separate legal personality",
     "text": "Công ty là pháp nhân sở hữu tài sản và nghĩa vụ riêng. Limited liability không xóa bảo lãnh cá nhân, sai phạm hoặc ngoại lệ theo luật.|An entity owns its own property and liabilities. Limited liability does not remove personal guarantees, wrongdoing or legal exceptions.",
     "example": "Founder góp20k, bảo lãnh vay50k: exposure cá nhân không nhất thiết dừng ở20k.|Founder contributes20k, guarantees loan50k: personal exposure may exceed20k.",
     "related": [
       "agency-authority",
       "capital-stack",
-      "holding-subsidiary"
+      "holding-subsidiary",
+      "limited-liability",
+      "corporate-veil"
     ],
     "refs": [],
     "preview": "Công ty là pháp nhân sở hữu tài sản và nghĩa vụ riêng. Limited liability không xóa bảo lãnh cá nhân, sai phạm hoặc ngoại lệ theo luật.|An entity owns its own property and liabilities. Limited liability does not remove personal guarantees, wrongdoing or legal exceptions.",
     "aliases": [
       "separate legal personality",
-      "limited liability",
       "legal entity",
-      "trách nhiệm hữu hạn",
       "tư cách pháp nhân"
     ]
   },
@@ -3198,5 +3198,822 @@ window.CFA_CONCEPT_DEPTH=[
       "tax residency",
       "cư trú thuế"
     ]
+  },
+  {
+    "course": "corporate-law",
+    "lesson": "legal-forms",
+    "id": "limited-liability",
+    "title": "Limited liability · Trách nhiệm hữu hạn|Limited liability",
+    "text": "Trách nhiệm hữu hạn thường bảo vệ chủ khỏi trách nhiệm cá nhân đối với nợ của pháp nhân. Công ty vẫn chịu nợ bằng tài sản của mình; chủ có thể mất toàn bộ vốn đầu tư. Nghĩa vụ góp vốn chưa thanh toán, bảo lãnh cá nhân, sai phạm của chính mình và ngoại lệ theo luật có thể tạo trách nhiệm thêm. Tư cách pháp nhân nói ai sở hữu tài sản; limited liability nói ai chịu nghĩa vụ. Không phải bảo đảm hoàn vốn.|Limited liability generally shields owners from personal liability for entity debts. The entity remains liable with its assets; owners can lose the entire investment. Unpaid capital, personal guarantees, personal wrongdoing and statutory exceptions can create further exposure. Separate personality identifies who owns assets; limited liability identifies who bears obligations. It is not capital protection.",
+    "preview": "Trách nhiệm hữu hạn thường bảo vệ chủ khỏi trách nhiệm cá nhân đối với nợ của pháp nhân.|Limited liability generally shields owners from personal liability for entity debts.",
+    "example": "Chủ góp $20k; sau thanh lý còn nợ $80k. Nếu đã góp đủ và không có ngoại lệ, nợ không tự chuyển sang chủ. Nếu bảo lãnh $30k, có thể trả thêm theo giới hạn hợp đồng.|Owner invests $20k; $80k debt remains after liquidation. With fully paid capital and no exception, the debt does not automatically become personal. A $30k guarantee may add exposure up to its contractual cap.",
+    "aliases": [
+      "limited liability",
+      "limited-liability",
+      "limited shareholder liability",
+      "trách nhiệm hữu hạn"
+    ],
+    "related": [
+      "entity-separateness",
+      "unlimited-liability",
+      "personal-guarantee",
+      "corporate-veil",
+      "llc",
+      "capital-stack"
+    ],
+    "refs": [
+      [
+        "CFA Institute · Organizational forms",
+        "https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/organizational-forms-corporate-issuer-features-and-ownership"
+      ],
+      [
+        "SBA · US business structures",
+        "https://legacy.sba.gov/business-guide/launch-your-business/choose-business-structure"
+      ],
+      [
+        "Cornell LII · US limited liability",
+        "https://www.law.cornell.edu/wex/limited_liability"
+      ],
+      [
+        "Cornell LII · US veil piercing",
+        "https://www.law.cornell.edu/wex/piercing_the_veil"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "corporate-law",
+    "lesson": "legal-forms",
+    "id": "unlimited-liability",
+    "title": "Unlimited liability · Trách nhiệm vô hạn|Unlimited liability",
+    "text": "Nghĩa vụ kinh doanh có thể vượt vốn đầu tư và ảnh hưởng tài sản cá nhân theo luật. Thường gặp ở sole proprietor và general partner truyền thống. Phạm vi, liên đới, tài sản miễn trừ và thủ tục phá sản tùy luật; không bao gồm nợ không liên quan.|Business obligations may exceed invested capital and reach personal assets under applicable law. Common for sole proprietors and traditional general partners. Scope, joint liability, exemptions and insolvency procedure depend on law; unrelated debts are not covered.",
+    "preview": "Nghĩa vụ kinh doanh có thể vượt vốn đầu tư và ảnh hưởng tài sản cá nhân theo luật.|Business obligations may exceed invested capital and reach personal assets under applicable law.",
+    "example": "Chủ góp $10k, sau thanh lý còn nợ hợp lệ $25k: tài sản riêng có thể dùng để trả khoản thiếu theo luật.|Owner invests $10k; after liquidation $25k of valid debt remains: personal assets may satisfy that amount under law.",
+    "aliases": [
+      "unlimited liability",
+      "unlimited personal liability",
+      "trách nhiệm vô hạn"
+    ],
+    "related": [
+      "limited-liability",
+      "sole-proprietorship",
+      "general-partnership"
+    ],
+    "refs": [
+      [
+        "CFA Institute · Organizational forms",
+        "https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/organizational-forms-corporate-issuer-features-and-ownership"
+      ],
+      [
+        "SBA · US business structures",
+        "https://legacy.sba.gov/business-guide/launch-your-business/choose-business-structure"
+      ],
+      [
+        "Cornell LII · US limited liability",
+        "https://www.law.cornell.edu/wex/limited_liability"
+      ],
+      [
+        "Cornell LII · US veil piercing",
+        "https://www.law.cornell.edu/wex/piercing_the_veil"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "corporate-law",
+    "lesson": "legal-forms",
+    "id": "personal-guarantee",
+    "title": "Personal guarantee · Bảo lãnh cá nhân|Personal guarantee",
+    "text": "Bảo lãnh là cam kết riêng trả nghĩa vụ của bên vay khi điều kiện hợp đồng phát sinh. Xem cap, thời hạn, lãi/phí, điều kiện truy đòi và release. Không tự xóa tư cách pháp nhân hoặc chuyển mọi nợ thành nợ cá nhân. Phân tích borrower và guarantor riêng.|A personal guarantee is a separate promise to satisfy the borrower's obligation when contractual triggers arise. Review cap, duration, interest/fees, enforcement triggers and release. It neither removes separate personality nor converts all debts into personal debts. Analyze borrower and guarantor separately.",
+    "preview": "Bảo lãnh là cam kết riêng trả nghĩa vụ của bên vay khi điều kiện hợp đồng phát sinh.|A personal guarantee is a separate promise to satisfy the borrower's obligation when contractual triggers arise.",
+    "example": "Vay 100k, collateral thu hồi 70k, bảo lãnh phần thiếu tối đa 20k: exposure 20k nếu đủ điều kiện, bỏ qua phí.|Loan 100k, collateral recovery 70k, deficiency guarantee capped at 20k: exposure 20k if triggered, ignoring fees.",
+    "aliases": [
+      "personal guarantee",
+      "personally guarantee",
+      "bảo lãnh cá nhân"
+    ],
+    "related": [
+      "limited-liability",
+      "corporate-veil",
+      "capital-stack"
+    ],
+    "refs": [
+      [
+        "CFA Institute · Organizational forms",
+        "https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/organizational-forms-corporate-issuer-features-and-ownership"
+      ],
+      [
+        "SBA · US business structures",
+        "https://legacy.sba.gov/business-guide/launch-your-business/choose-business-structure"
+      ],
+      [
+        "Cornell LII · US limited liability",
+        "https://www.law.cornell.edu/wex/limited_liability"
+      ],
+      [
+        "Cornell LII · US veil piercing",
+        "https://www.law.cornell.edu/wex/piercing_the_veil"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "corporate-law",
+    "lesson": "legal-forms",
+    "id": "corporate-veil",
+    "title": "Corporate veil and veil piercing · Bức màn pháp nhân|Corporate veil and veil piercing",
+    "text": "Corporate veil là phân tách pháp lý chủ và công ty; veil piercing là ngoại lệ khi tòa bỏ qua phân tách đó. Lạm dụng pháp nhân, gian lận hoặc trộn tài sản có thể liên quan tùy luật. Thua lỗ hoặc sở hữu 100% không tự đủ. Bảo lãnh là căn cứ hợp đồng riêng.|The corporate veil is legal separation of entity and owner; veil piercing is exceptional judicial disregard of it. Abuse, fraud or commingling may matter depending on law. Losses or 100% ownership alone are insufficient. Guarantees are a separate contractual basis.",
+    "preview": "Corporate veil là phân tách pháp lý chủ và công ty; veil piercing là ngoại lệ khi tòa bỏ qua phân tách đó.|The corporate veil is legal separation of entity and owner; veil piercing is exceptional judicial disregard of it.",
+    "example": "Chủ che giấu tài sản qua tài khoản công ty: phải điều tra và xem luật trước khi kết luận trách nhiệm cá nhân.|Owner conceals assets through company accounts: investigate evidence and law before concluding personal liability.",
+    "aliases": [
+      "corporate veil",
+      "piercing the corporate veil",
+      "veil piercing",
+      "bức màn pháp nhân"
+    ],
+    "related": [
+      "limited-liability",
+      "entity-separateness",
+      "personal-guarantee"
+    ],
+    "refs": [
+      [
+        "CFA Institute · Organizational forms",
+        "https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/organizational-forms-corporate-issuer-features-and-ownership"
+      ],
+      [
+        "SBA · US business structures",
+        "https://legacy.sba.gov/business-guide/launch-your-business/choose-business-structure"
+      ],
+      [
+        "Cornell LII · US limited liability",
+        "https://www.law.cornell.edu/wex/limited_liability"
+      ],
+      [
+        "Cornell LII · US veil piercing",
+        "https://www.law.cornell.edu/wex/piercing_the_veil"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "corporate-law",
+    "lesson": "legal-forms",
+    "id": "sole-proprietorship",
+    "title": "Sole proprietorship · Kinh doanh cá thể|Sole proprietorship",
+    "text": "Doanh nghiệp do cá nhân sở hữu, thường không có pháp nhân tách biệt. Chủ quản lý và hưởng phần còn lại nhưng thường chịu trách nhiệm cá nhân. Không phát hành shares công ty nếu chưa đổi hình thức; thuế và đăng ký tùy nước. Công ty một thành viên không đồng nghĩa sole proprietorship.|A business owned by an individual, generally without separate legal personality. Owner controls residual earnings but commonly bears personal liability. Corporate share issuance requires a different form; tax and registration vary. A single-member company is distinct.",
+    "preview": "Doanh nghiệp do cá nhân sở hữu, thường không có pháp nhân tách biệt.|A business owned by an individual, generally without separate legal personality.",
+    "example": "Cửa hàng cá nhân vay 15k không mặc nhiên được bảo vệ như công ty một thành viên.|An individual-owned shop borrowing 15k does not automatically have single-member-company protection.",
+    "aliases": [
+      "sole proprietorship",
+      "sole proprietor",
+      "sole ownership",
+      "kinh doanh cá thể",
+      "kinh doanh cá nhân"
+    ],
+    "related": [
+      "unlimited-liability",
+      "llc",
+      "corporation"
+    ],
+    "refs": [
+      [
+        "CFA Institute · Organizational forms",
+        "https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/organizational-forms-corporate-issuer-features-and-ownership"
+      ],
+      [
+        "SBA · US business structures",
+        "https://legacy.sba.gov/business-guide/launch-your-business/choose-business-structure"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "corporate-law",
+    "lesson": "legal-forms",
+    "id": "general-partnership",
+    "title": "General partnership · Hợp danh thông thường|General partnership",
+    "text": "Các đối tác cùng kinh doanh, thường có quyền quản lý và trách nhiệm cá nhân theo luật. Thỏa thuận định vốn, lợi nhuận, đại diện và rút khỏi nhóm. Liên đới tùy luật; tỷ lệ chia lợi nhuận không nhất thiết bằng tỷ lệ trách nhiệm với chủ nợ. Phân biệt LP và LLP.|Partners carry on business together, commonly with management rights and personal liability. Agreements define capital, profit shares, authority and exit. Joint liability varies by law; profit shares need not equal creditor recourse. Distinguish LP and LLP.",
+    "preview": "Các đối tác cùng kinh doanh, thường có quyền quản lý và trách nhiệm cá nhân theo luật.|Partners carry on business together, commonly with management rights and personal liability.",
+    "example": "Hai partners chia 60/40 nhưng chủ nợ có thể đòi một người hơn 60% theo quy tắc liên đới; hoàn trả nội bộ là vấn đề riêng.|Partners split profit 60/40, yet joint liability may allow pursuit of one for more than 60%; internal contribution is separate.",
+    "aliases": [
+      "general partnership",
+      "general partnerships",
+      "hợp danh thông thường"
+    ],
+    "related": [
+      "unlimited-liability",
+      "limited-partnership",
+      "general-partner",
+      "llp"
+    ],
+    "refs": [
+      [
+        "CFA Institute · Organizational forms",
+        "https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/organizational-forms-corporate-issuer-features-and-ownership"
+      ],
+      [
+        "SBA · US business structures",
+        "https://legacy.sba.gov/business-guide/launch-your-business/choose-business-structure"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "corporate-law",
+    "lesson": "legal-forms",
+    "id": "limited-partnership",
+    "title": "Limited partnership (LP) · Hợp danh hữu hạn|Limited partnership (LP)",
+    "text": "LP thường có general partner và limited partner với quyền quản lý và trách nhiệm khác nhau. Phổ biến trong quỹ tư nhân. GP có thể là pháp nhân hữu hạn; LP cung cấp vốn nhưng vẫn có quyền hợp đồng và cam kết chưa gọi. Luật và partnership agreement quyết định phạm vi.|An LP typically has general and limited partners with different management and liability rights. Common in private funds. GP may itself be a limited-liability entity; LPs supply capital but retain contractual rights and uncalled commitments. Governing law and agreement determine scope.",
+    "preview": "LP thường có general partner và limited partner với quyền quản lý và trách nhiệm khác nhau.|An LP typically has general and limited partners with different management and liability rights.",
+    "example": "LP cam kết 1m, góp 400k: 600k còn lại có thể bị gọi vốn hợp lệ dù có limited liability.|LP commits 1m and pays 400k: remaining 600k may be callable despite limited liability.",
+    "aliases": [
+      "limited partnership",
+      "limited partnerships",
+      "hợp danh hữu hạn"
+    ],
+    "related": [
+      "general-partner",
+      "limited-partner",
+      "limited-liability",
+      "committed-called-capital"
+    ],
+    "refs": [
+      [
+        "CFA Institute · Organizational forms",
+        "https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/organizational-forms-corporate-issuer-features-and-ownership"
+      ],
+      [
+        "SBA · US business structures",
+        "https://legacy.sba.gov/business-guide/launch-your-business/choose-business-structure"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "corporate-law",
+    "lesson": "legal-forms",
+    "id": "general-partner",
+    "title": "General partner (GP) · Thành viên hợp danh|General partner (GP)",
+    "text": "GP thường quản lý và chịu trách nhiệm theo cấu trúc partnership và luật. Trong LP truyền thống, trách nhiệm thường vô hạn ở cấp GP; nếu GP là LLC thì không suy ra cá nhân đứng sau đều vô hạn. Fund manager và GP có thể là pháp nhân khác nhau.|A GP commonly manages and bears responsibility under partnership structure and law. In traditional LPs liability commonly is unlimited at GP level; a corporate GP does not automatically expose individuals behind it. Fund manager and GP may be separate entities.",
+    "preview": "GP thường quản lý và chịu trách nhiệm theo cấu trúc partnership và luật.|A GP commonly manages and bears responsibility under partnership structure and law.",
+    "example": "GP là LLC: xem nghĩa vụ, tài sản, bảo lãnh của GP thay vì mặc định manager cá nhân trả mọi nợ.|GP is an LLC: examine GP obligations, assets and guarantees rather than assuming personal manager liability.",
+    "aliases": [
+      "general partner",
+      "general partners",
+      "thành viên hợp danh"
+    ],
+    "related": [
+      "limited-partnership",
+      "limited-partner",
+      "llc",
+      "unlimited-liability"
+    ],
+    "refs": [
+      [
+        "CFA Institute · Organizational forms",
+        "https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/organizational-forms-corporate-issuer-features-and-ownership"
+      ],
+      [
+        "SBA · US business structures",
+        "https://legacy.sba.gov/business-guide/launch-your-business/choose-business-structure"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "corporate-law",
+    "lesson": "legal-forms",
+    "id": "limited-partner",
+    "title": "Limited partner · Thành viên góp vốn|Limited partner",
+    "text": "Limited partner thường cung cấp vốn, có bảo vệ trách nhiệm nhưng vẫn chịu cam kết hợp đồng. Quyền thông tin, voting, advisory committee và chuyển nhượng phụ thuộc luật và agreement. Không mặc định LP không có quyền quản trị; phân biệt người và cấu trúc.|A limited partner typically supplies capital with liability protection but remains subject to contractual commitments. Information, voting, advisory and transfer rights depend on law and agreement. LPs are not necessarily without governance rights; distinguish partner and partnership form.",
+    "preview": "Limited partner thường cung cấp vốn, có bảo vệ trách nhiệm nhưng vẫn chịu cam kết hợp đồng.|A limited partner typically supplies capital with liability protection but remains subject to contractual commitments.",
+    "example": "Cam kết 500k, đã góp 300k: có thể phải góp thêm 200k khi có capital call hợp lệ.|Commitment 500k, paid 300k: a valid capital call may require another 200k.",
+    "aliases": [
+      "limited partner",
+      "limited partners",
+      "thành viên góp vốn"
+    ],
+    "related": [
+      "limited-partnership",
+      "general-partner",
+      "committed-called-capital"
+    ],
+    "refs": [
+      [
+        "CFA Institute · Organizational forms",
+        "https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/organizational-forms-corporate-issuer-features-and-ownership"
+      ],
+      [
+        "SBA · US business structures",
+        "https://legacy.sba.gov/business-guide/launch-your-business/choose-business-structure"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "corporate-law",
+    "lesson": "legal-forms",
+    "id": "llc",
+    "title": "Limited liability company (LLC) · Công ty trách nhiệm hữu hạn|Limited liability company (LLC)",
+    "text": "LLC là hình thức công ty hữu hạn trong một số hệ thống, thường có quản trị linh hoạt. LLC Mỹ và công ty TNHH Việt Nam không hoàn toàn tương đương. Ownership có thể là membership interest thay vì listed shares; thuế, quản lý, chuyển nhượng và số thành viên tùy luật.|An LLC is a limited-liability business form in some systems, often with flexible governance. US LLCs and Vietnamese limited-liability companies are not legally identical. Ownership may be membership interests rather than listed shares; tax, management, transfers and membership depend on law.",
+    "preview": "LLC là hình thức công ty hữu hạn trong một số hệ thống, thường có quản trị linh hoạt.|An LLC is a limited-liability business form in some systems, often with flexible governance.",
+    "example": "Muốn thêm nhà đầu tư: kiểm tra operating agreement và luật admission, voting, transfer.|To admit an investor, review the operating agreement and admission, voting and transfer rules.",
+    "aliases": [
+      "limited liability company",
+      "limited-liability company",
+      "limited-liability companies",
+      "LLC",
+      "công ty trách nhiệm hữu hạn",
+      "công ty TNHH"
+    ],
+    "related": [
+      "limited-liability",
+      "sole-proprietorship",
+      "corporation",
+      "llp"
+    ],
+    "refs": [
+      [
+        "CFA Institute · Organizational forms",
+        "https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/organizational-forms-corporate-issuer-features-and-ownership"
+      ],
+      [
+        "SBA · US business structures",
+        "https://legacy.sba.gov/business-guide/launch-your-business/choose-business-structure"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "corporate-law",
+    "lesson": "legal-forms",
+    "id": "llp",
+    "title": "Limited liability partnership (LLP) · Hợp danh trách nhiệm hữu hạn|Limited liability partnership (LLP)",
+    "text": "LLP là partnership có bảo vệ trách nhiệm theo luật, thường dùng trong dịch vụ chuyên môn. Phạm vi bảo vệ nợ chung, sai phạm partner khác và lỗi cá nhân khác nhau. Không đồng nhất với LP có GP/LP; không miễn trách nhiệm mọi sai phạm cá nhân.|An LLP is a partnership with statutory liability protections, often used in professional services. Protection for general debts, another partner's conduct and own wrongdoing varies. Unlike an LP with GP/LP roles, LLP status does not excuse all personal misconduct.",
+    "preview": "LLP là partnership có bảo vệ trách nhiệm theo luật, thường dùng trong dịch vụ chuyên môn.|An LLP is a partnership with statutory liability protections, often used in professional services.",
+    "example": "Partner gây lỗi nghề nghiệp: xét trách nhiệm cá nhân, LLP, bảo hiểm và luật trước khi kết luận.|A partner commits negligence: examine personal liability, LLP liability, insurance and law before concluding.",
+    "aliases": [
+      "limited liability partnership",
+      "limited-liability partnership",
+      "LLP",
+      "hợp danh trách nhiệm hữu hạn"
+    ],
+    "related": [
+      "general-partnership",
+      "limited-partnership",
+      "limited-liability"
+    ],
+    "refs": [
+      [
+        "CFA Institute · Organizational forms",
+        "https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/organizational-forms-corporate-issuer-features-and-ownership"
+      ],
+      [
+        "SBA · US business structures",
+        "https://legacy.sba.gov/business-guide/launch-your-business/choose-business-structure"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "corporate-law",
+    "lesson": "legal-forms",
+    "id": "corporation",
+    "title": "Corporation · Công ty cổ phần/pháp nhân công ty|Corporation",
+    "text": "Corporation thường là pháp nhân riêng, quyền sở hữu qua shares và quản trị theo luật. Thường có limited liability, continuity, tiếp cận vốn và tách ownership/management. Không phải mọi corporation đều public/listed; thuế hai tầng không phổ quát. Tên và quy định theo nước.|A corporation is typically a separate entity with share ownership and statutory governance. It commonly offers limited liability, continuity, access to capital and ownership-management separation. Not all corporations are public/listed; double taxation is not universal. Rules vary by jurisdiction.",
+    "preview": "Corporation thường là pháp nhân riêng, quyền sở hữu qua shares và quản trị theo luật.|A corporation is typically a separate entity with share ownership and statutory governance.",
+    "example": "Công ty ba cổ đông chưa niêm yết vẫn có thể là corporation; chuyển nhượng tuân charter và luật.|An unlisted company with three shareholders can be a corporation; transfers follow charter and law.",
+    "aliases": [
+      "corporation",
+      "corporations",
+      "share company",
+      "share companies",
+      "công ty cổ phần"
+    ],
+    "related": [
+      "limited-liability",
+      "public-private-company",
+      "shareholder",
+      "board-directors"
+    ],
+    "refs": [
+      [
+        "CFA Institute · Organizational forms",
+        "https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/organizational-forms-corporate-issuer-features-and-ownership"
+      ],
+      [
+        "SBA · US business structures",
+        "https://legacy.sba.gov/business-guide/launch-your-business/choose-business-structure"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "corporate-law",
+    "lesson": "legal-forms",
+    "id": "public-private-company",
+    "title": "Public vs private company · Công ty đại chúng và tư nhân|Public vs private company",
+    "text": "Public/private liên quan sở hữu và công bố; listing là được chấp nhận giao dịch trên sàn. Công ty public có thể chưa niêm yết; private có thể có nhiều cổ đông. Tiêu chí public tùy luật, không đồng nghĩa sở hữu nhà nước. Thanh khoản phụ thuộc thị trường.|Public/private concerns ownership and disclosure regimes; listing is admission to exchange trading. A public company may be unlisted; a private company may have many shareholders. Public-status criteria depend on law and do not imply state ownership. Liquidity depends on trading conditions.",
+    "preview": "Public/private liên quan sở hữu và công bố; listing là được chấp nhận giao dịch trên sàn.|Public/private concerns ownership and disclosure regimes; listing is admission to exchange trading.",
+    "example": "Phát hành riêng lẻ không tự làm công ty được niêm yết; IPO và listing có thể là hai bước khác nhau.|A private placement does not automatically list a company; IPO and listing can be distinct steps.",
+    "aliases": [
+      "public company",
+      "private company",
+      "publicly traded",
+      "listed company",
+      "unlisted company",
+      "công ty đại chúng",
+      "công ty niêm yết"
+    ],
+    "related": [
+      "corporation",
+      "primary-secondary",
+      "free-float"
+    ],
+    "refs": [
+      [
+        "CFA Institute · Organizational forms",
+        "https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/organizational-forms-corporate-issuer-features-and-ownership"
+      ],
+      [
+        "SBA · US business structures",
+        "https://legacy.sba.gov/business-guide/launch-your-business/choose-business-structure"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "corporate-law",
+    "lesson": "legal-forms",
+    "id": "pass-through-tax",
+    "title": "Pass-through taxation · Thuế chuyển qua chủ|Pass-through taxation",
+    "text": "Thu nhập chịu thuế được phân bổ cho chủ thay vì thuế thu nhập ở cấp thực thể theo chế độ đó. Thuế có thể phát sinh dù chưa phân phối tiền; các thuế khác vẫn tồn tại. Hình thức pháp lý và chế độ thuế là hai trục riêng; không mặc định mọi partnership hoặc LLC đều pass-through.|Taxable income is allocated to owners rather than entity-level income tax under that regime. Tax can arise without distributions; other taxes remain. Legal form and taxation are separate axes; not every partnership or LLC is pass-through worldwide.",
+    "preview": "Thu nhập chịu thuế được phân bổ cho chủ thay vì thuế thu nhập ở cấp thực thể theo chế độ đó.|Taxable income is allocated to owners rather than entity-level income tax under that regime.",
+    "example": "Partner được phân bổ 30k taxable income dù nhận 10k cash; thuế có thể dựa 30k theo luật.|Partner is allocated 30k taxable income but receives 10k cash; tax may be based on 30k under law.",
+    "aliases": [
+      "pass-through taxation",
+      "pass-through tax",
+      "pass-through",
+      "thuế chuyển qua chủ"
+    ],
+    "related": [
+      "double-taxation",
+      "llc",
+      "limited-partnership"
+    ],
+    "refs": [
+      [
+        "CFA Institute · Organizational forms",
+        "https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/organizational-forms-corporate-issuer-features-and-ownership"
+      ],
+      [
+        "SBA · US business structures",
+        "https://legacy.sba.gov/business-guide/launch-your-business/choose-business-structure"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "corporate-law",
+    "lesson": "legal-forms",
+    "id": "double-taxation",
+    "title": "Double taxation · Đánh thuế hai tầng|Double taxation",
+    "text": "Lợi nhuận có thể chịu thuế công ty rồi cổ tức chịu thuế ở cấp cổ đông. Không phổ quát: relief, imputation, withholding và treaty khác nhau. Áp dụng thuế suất lên từng cơ sở, không cộng trực tiếp hai tỷ lệ.|Corporate profit may be taxed and distributions then taxed at shareholder level. Not universal: relief, imputation, withholding and treaties differ. Apply rates to their respective bases, not simply add rates.",
+    "preview": "Lợi nhuận có thể chịu thuế công ty rồi cổ tức chịu thuế ở cấp cổ đông.|Corporate profit may be taxed and distributions then taxed at shareholder level.",
+    "example": "Lãi trước thuế 100, thuế công ty 25%, thuế cổ tức 20% trên 75: còn 60, tổng thuế 40 theo giả định.|Pretax profit 100, corporate tax 25%, dividend tax 20% on 75: shareholder retains 60; combined tax 40 under assumptions.",
+    "aliases": [
+      "double taxation",
+      "double-taxation",
+      "đánh thuế hai lần",
+      "đánh thuế hai tầng"
+    ],
+    "related": [
+      "pass-through-tax",
+      "corporation",
+      "dividend"
+    ],
+    "refs": [
+      [
+        "CFA Institute · Organizational forms",
+        "https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/organizational-forms-corporate-issuer-features-and-ownership"
+      ],
+      [
+        "SBA · US business structures",
+        "https://legacy.sba.gov/business-guide/launch-your-business/choose-business-structure"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "business-foundations",
+    "lesson": "business-model",
+    "id": "equity-residual",
+    "title": "Equity · Vốn chủ sở hữu|Equity",
+    "text": "Equity là quyền lợi còn lại trên tài sản sau nợ phải trả, không phải tiền mặt. Book equity tại ngày báo cáo khác market equity. Gồm vốn góp, lợi nhuận giữ lại và điều chỉnh phù hợp, có thể âm. Consolidation cần phân biệt quyền cổ đông mẹ và NCI.|Equity is residual interest in assets after liabilities, not cash. Book equity at a reporting date differs from market equity. It includes contributions, retained earnings and relevant adjustments and can be negative. Consolidation distinguishes parent claims from NCI.",
+    "preview": "Equity là quyền lợi còn lại trên tài sản sau nợ phải trả, không phải tiền mặt.|Equity is residual interest in assets after liabilities, not cash.",
+    "example": "Assets 100, liabilities 70, equity 30; vay thêm 20 làm assets và liabilities tăng 20, equity không đổi nếu không phí.|Assets 100, liabilities 70, equity 30; borrowing 20 raises assets and liabilities by 20 without changing equity absent costs.",
+    "aliases": [
+      "equity",
+      "vốn chủ sở hữu",
+      "vốn chủ"
+    ],
+    "related": [
+      "book-equity",
+      "contributed-capital",
+      "retained-earnings",
+      "shareholder"
+    ],
+    "refs": [
+      [
+        "CFA Institute · Organizational forms",
+        "https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/organizational-forms-corporate-issuer-features-and-ownership"
+      ],
+      [
+        "SBA · US business structures",
+        "https://legacy.sba.gov/business-guide/launch-your-business/choose-business-structure"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "business-foundations",
+    "lesson": "business-model",
+    "id": "shareholder",
+    "title": "Shareholder · Cổ đông|Shareholder",
+    "text": "Cổ đông nắm cổ phần và quyền kinh tế/quản trị theo loại cổ phần. Không trực tiếp sở hữu tài sản công ty. Cổ tức không tự động là nghĩa vụ nếu chưa đủ điều kiện; voting và ưu tiên khác theo class. Mua shares thứ cấp thường trả người bán, không trả công ty.|A shareholder holds shares and economic/governance rights according to their class. Shareholders do not directly own company assets. Dividends are not automatically payable absent required conditions; voting and priority vary by class. Secondary purchases normally pay sellers, not issuers.",
+    "preview": "Cổ đông nắm cổ phần và quyền kinh tế/quản trị theo loại cổ phần.|A shareholder holds shares and economic/governance rights according to their class.",
+    "example": "Nắm 10/100 common shares cùng quyền là 10% lợi ích trong lớp đó, không được tự rút 10% cash công ty.|Holding 10/100 equal common shares gives 10% economic interest in that class, not permission to take 10% company cash.",
+    "aliases": [
+      "shareholder",
+      "shareholders",
+      "cổ đông"
+    ],
+    "related": [
+      "equity-residual",
+      "common-stock",
+      "preferred-stock",
+      "stakeholder",
+      "creditor"
+    ],
+    "refs": [
+      [
+        "CFA Institute · Organizational forms",
+        "https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/organizational-forms-corporate-issuer-features-and-ownership"
+      ],
+      [
+        "SBA · US business structures",
+        "https://legacy.sba.gov/business-guide/launch-your-business/choose-business-structure"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "business-foundations",
+    "lesson": "business-model",
+    "id": "stakeholder",
+    "title": "Stakeholder · Bên liên quan|Stakeholder",
+    "text": "Stakeholder có lợi ích hoặc chịu ảnh hưởng bởi doanh nghiệp, rộng hơn shareholder. Nhân viên, khách hàng, nhà cung cấp, chủ nợ, cộng đồng có quyền và lợi ích khác nhau. Stakeholder không mặc nhiên là owner hay có quyền vote.|A stakeholder has an interest in or is affected by the business, broader than shareholder. Employees, customers, suppliers, creditors and communities have different interests and rights. Stakeholder status does not automatically grant ownership or votes.",
+    "preview": "Stakeholder có lợi ích hoặc chịu ảnh hưởng bởi doanh nghiệp, rộng hơn shareholder.|A stakeholder has an interest in or is affected by the business, broader than shareholder.",
+    "example": "Ngân hàng cho vay là stakeholder và creditor, chưa phải shareholder nếu không nắm cổ phần.|A lender is a stakeholder and creditor, not a shareholder unless it holds shares.",
+    "aliases": [
+      "stakeholder",
+      "stakeholders",
+      "bên liên quan"
+    ],
+    "related": [
+      "shareholder",
+      "creditor",
+      "agency-cost"
+    ],
+    "refs": [
+      [
+        "CFA Institute · Organizational forms",
+        "https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/organizational-forms-corporate-issuer-features-and-ownership"
+      ],
+      [
+        "SBA · US business structures",
+        "https://legacy.sba.gov/business-guide/launch-your-business/choose-business-structure"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "business-foundations",
+    "lesson": "business-model",
+    "id": "creditor",
+    "title": "Creditor · Chủ nợ|Creditor",
+    "text": "Chủ nợ có quyền đòi thanh toán theo nghĩa vụ, không mặc nhiên sở hữu công ty. Nợ có thể secured/unsecured; priority, covenant và recovery theo hợp đồng và luật. Có thể chuyển nợ thành cổ phần, nhưng khoản vay thông thường không tạo voting rights.|A creditor holds a payment claim, not automatic ownership. Debt may be secured or unsecured; priority, covenants and recovery depend on contract and law. Debt may convert into equity, but ordinary lending grants no shareholder votes.",
+    "preview": "Chủ nợ có quyền đòi thanh toán theo nghĩa vụ, không mặc nhiên sở hữu công ty.|A creditor holds a payment claim, not automatic ownership.",
+    "example": "Ngân hàng cho vay 40 trên tổng assets 100 không tự động sở hữu 40% doanh nghiệp.|A lender providing 40 against assets of 100 does not thereby own 40% of the business.",
+    "aliases": [
+      "creditor",
+      "creditors",
+      "chủ nợ"
+    ],
+    "related": [
+      "shareholder",
+      "capital-stack",
+      "debt-for-stock",
+      "secured-debt"
+    ],
+    "refs": [
+      [
+        "CFA Institute · Organizational forms",
+        "https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/organizational-forms-corporate-issuer-features-and-ownership"
+      ],
+      [
+        "SBA · US business structures",
+        "https://legacy.sba.gov/business-guide/launch-your-business/choose-business-structure"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "business-foundations",
+    "lesson": "business-model",
+    "id": "common-stock",
+    "title": "Common stock · Cổ phần phổ thông|Common stock",
+    "text": "Common thường có quyền hưởng phần còn lại và voting theo điều lệ, đứng sau claim ưu tiên. Dividend không bảo đảm; voting khác theo class. Khi thanh lý common chỉ nhận phần còn lại sau senior claims; giá có thể về 0.|Common stock generally provides residual claims and charter-defined voting rights behind senior claims. Dividends are not guaranteed; voting varies by class. Common receives residual liquidation value after senior claims and can become worthless.",
+    "preview": "Common thường có quyền hưởng phần còn lại và voting theo điều lệ, đứng sau claim ưu tiên.|Common stock generally provides residual claims and charter-defined voting rights behind senior claims.",
+    "example": "Tài sản thanh lý 100, nợ 70, preferred 20: common còn 10 theo thứ tự giả định.|Liquidation proceeds 100, debt 70, preferred 20: common receives 10 under assumed priority.",
+    "aliases": [
+      "common stock",
+      "common shares",
+      "ordinary shares",
+      "ordinary share",
+      "cổ phần phổ thông",
+      "cổ phiếu phổ thông"
+    ],
+    "related": [
+      "preferred-stock",
+      "shareholder",
+      "capital-stack"
+    ],
+    "refs": [
+      [
+        "CFA Institute · Organizational forms",
+        "https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/organizational-forms-corporate-issuer-features-and-ownership"
+      ],
+      [
+        "SBA · US business structures",
+        "https://legacy.sba.gov/business-guide/launch-your-business/choose-business-structure"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "business-foundations",
+    "lesson": "business-model",
+    "id": "preferred-stock",
+    "title": "Preferred stock · Cổ phần ưu đãi|Preferred stock",
+    "text": "Preferred có quyền ưu tiên kinh tế hoặc quyền khác so với common theo điều khoản. Có thể có cumulative dividends, conversion, redemption, participation. Không phải mọi preferred là equity kế toán; xem nghĩa vụ hợp đồng và IAS 32. Thường trước common, sau debt.|Preferred stock has economic or other preferences relative to common under its terms. May include cumulative dividends, conversion, redemption or participation. Not all preferred instruments are accounting equity; examine contractual obligations and IAS 32. Typically ahead of common, below debt.",
+    "preview": "Preferred có quyền ưu tiên kinh tế hoặc quyền khác so với common theo điều khoản.|Preferred stock has economic or other preferences relative to common under its terms.",
+    "example": "Preferred ưu tiên 50 nhưng chỉ còn 30 sau nợ, không có claim ngang hàng: preferred nhận 30, common 0 theo giả định.|Preferred preference 50 but only 30 remains after debt, no equal-ranking claims: preferred receives 30, common zero under assumptions.",
+    "aliases": [
+      "preferred stock",
+      "preferred shares",
+      "preference shares",
+      "cổ phần ưu đãi",
+      "cổ phiếu ưu đãi"
+    ],
+    "related": [
+      "common-stock",
+      "liquidation-preference",
+      "capital-stack"
+    ],
+    "refs": [
+      [
+        "CFA Institute · Organizational forms",
+        "https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/organizational-forms-corporate-issuer-features-and-ownership"
+      ],
+      [
+        "SBA · US business structures",
+        "https://legacy.sba.gov/business-guide/launch-your-business/choose-business-structure"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "business-foundations",
+    "lesson": "business-model",
+    "id": "board-directors",
+    "title": "Board of directors · Hội đồng quản trị|Board of directors",
+    "text": "Board giám sát chiến lược, quản lý và rủi ro theo luật và điều lệ. Board không đồng nhất CEO; board thường giám sát và bổ nhiệm/đánh giá management, management thực thi. Cơ cấu một tầng/hai tầng và nghĩa vụ khác theo luật.|The board oversees strategy, management and risk under law and charter. The board differs from CEO; it commonly oversees and appoints/evaluates management, which executes. One-tier/two-tier structures and duties vary by law.",
+    "preview": "Board giám sát chiến lược, quản lý và rủi ro theo luật và điều lệ.|The board oversees strategy, management and risk under law and charter.",
+    "example": "CEO đề xuất M&A có lợi ích cá nhân: board cần disclosure và đánh giá độc lập phù hợp.|CEO proposes an acquisition involving a personal interest: the board needs disclosure and appropriate independent review.",
+    "aliases": [
+      "board of directors",
+      "boards of directors",
+      "hội đồng quản trị"
+    ],
+    "related": [
+      "board-independence",
+      "agency-cost",
+      "shareholder"
+    ],
+    "refs": [
+      [
+        "CFA Institute · Organizational forms",
+        "https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/organizational-forms-corporate-issuer-features-and-ownership"
+      ],
+      [
+        "SBA · US business structures",
+        "https://legacy.sba.gov/business-guide/launch-your-business/choose-business-structure"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "business-foundations",
+    "lesson": "business-model",
+    "id": "dividend",
+    "title": "Dividend · Cổ tức|Dividend",
+    "text": "Cổ tức là phân phối cho người nắm cổ phần theo quyền và điều kiện áp dụng, không phải chi phí hoạt động. Tiền mặt, shares và phân phối khác xử lý khác nhau; authorization, solvency, covenant ảnh hưởng chi trả. Dividend yield không phải total return.|A dividend distributes value to shareholders under their rights and applicable conditions, not ordinary operating expense. Cash, stock and other distributions differ; authorization, solvency and covenants affect payment. Dividend yield is not total return.",
+    "preview": "Cổ tức là phân phối cho người nắm cổ phần theo quyền và điều kiện áp dụng, không phải chi phí hoạt động.|A dividend distributes value to shareholders under their rights and applicable conditions, not ordinary operating expense.",
+    "example": "Cổ tức cash 10 giảm equity khi ghi nhận và giảm cash khi trả; nếu đã có payable thì trả giảm payable, không ghi expense.|A cash dividend of 10 reduces equity on recognition and cash on settlement; if payable recorded, settlement reduces payable, not expense.",
+    "aliases": [
+      "dividend",
+      "dividends",
+      "cổ tức"
+    ],
+    "related": [
+      "retained-earnings",
+      "common-stock",
+      "double-taxation"
+    ],
+    "refs": [
+      [
+        "CFA Institute · Organizational forms",
+        "https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/organizational-forms-corporate-issuer-features-and-ownership"
+      ],
+      [
+        "SBA · US business structures",
+        "https://legacy.sba.gov/business-guide/launch-your-business/choose-business-structure"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "business-foundations",
+    "lesson": "business-model",
+    "id": "capital-structure",
+    "title": "Capital structure · Cơ cấu vốn|Capital structure",
+    "text": "Cơ cấu vốn là tổ hợp nguồn vốn dài hạn như debt, preferred và common equity. Ownership structure hỏi ai sở hữu; capital structure hỏi nguồn tài trợ và priority. WACC thường dùng market-value target weights; tax shield có điều kiện, nợ tăng distress risk.|Capital structure is the mix of long-term financing claims such as debt, preferred and common equity. Ownership structure asks who owns; capital structure asks financing and priority. WACC generally uses market-value target weights; tax shields are conditional and debt increases distress risk.",
+    "preview": "Cơ cấu vốn là tổ hợp nguồn vốn dài hạn như debt, preferred và common equity.|Capital structure is the mix of long-term financing claims such as debt, preferred and common equity.",
+    "example": "Debt 60, equity 40 theo market value: debt weight 60%, D/E 1.5×, không phải tỷ lệ cổ đông sở hữu.|Debt 60, equity 40 at market value: debt weight 60%, D/E 1.5×, not a shareholder ownership percentage.",
+    "aliases": [
+      "capital structure",
+      "cơ cấu vốn"
+    ],
+    "related": [
+      "capital-stack",
+      "equity-residual",
+      "project-hurdle"
+    ],
+    "refs": [
+      [
+        "CFA Institute · Organizational forms",
+        "https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/organizational-forms-corporate-issuer-features-and-ownership"
+      ],
+      [
+        "SBA · US business structures",
+        "https://legacy.sba.gov/business-guide/launch-your-business/choose-business-structure"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "corporate-law",
+    "lesson": "distress-priority",
+    "id": "secured-debt",
+    "title": "Secured vs unsecured debt · Nợ có/không bảo đảm|Secured vs unsecured debt",
+    "preview": "Nợ secured có quyền đối với collateral; unsecured thường có quyền đòi chung.|Secured debt has rights over collateral; unsecured debt generally has a general claim.",
+    "text": "Nợ secured có quyền đối với collateral; unsecured thường có quyền đòi chung. Không bảo đảm thu hồi 100%; xem priority, đăng ký, chi phí xử lý và luật phá sản. Khoản thiếu sau xử lý collateral có thể là unsecured nếu luật cho phép.|Secured debt has rights over collateral; unsecured debt generally has a general claim. Full recovery is not guaranteed; review priority, perfection, enforcement costs and insolvency law. A deficiency may be unsecured if permitted.",
+    "example": "Nợ 100, collateral thu ròng 65: thiếu 35, quyền đòi phụ thuộc luật.|Debt 100, net collateral 65: deficiency 35, recourse depends on law.",
+    "aliases": [
+      "secured debt",
+      "unsecured debt",
+      "secured creditor",
+      "unsecured creditor",
+      "nợ có bảo đảm",
+      "nợ không bảo đảm"
+    ],
+    "related": [
+      "capital-stack",
+      "creditor",
+      "personal-guarantee"
+    ],
+    "refs": [
+      [
+        "CFA Institute · Organizational forms",
+        "https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/organizational-forms-corporate-issuer-features-and-ownership"
+      ],
+      [
+        "SBA · US business structures",
+        "https://legacy.sba.gov/business-guide/launch-your-business/choose-business-structure"
+      ]
+    ],
+    "crossLink": true
   }
 ];
