@@ -12,7 +12,7 @@ function hide(){
 function delayedHide(){clear();hideTimer=setTimeout(hide,160)}
 function position(){
  if(!active||!tip||tip.hidden)return;
- if(touchMode){if(!active.isConnected)hide();return}
+ if(touchMode&&(coarse()||window.matchMedia('(max-width:767px)').matches)){if(!active.isConnected)hide();return}
  const r=active.getBoundingClientRect(),vw=document.documentElement.clientWidth,vh=document.documentElement.clientHeight;
  if(!active.isConnected||r.bottom<0||r.top>vh||r.right<0||r.left>vw){hide();return}
  const host=active.closest('#course-unit-detail');

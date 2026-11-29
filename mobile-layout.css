@@ -87,3 +87,12 @@
 }
 @media(max-width:360px){.cfa-mobile-nav .m-nav-btn{font-size:9px}.mobile-unit-picker{grid-template-columns:minmax(0,1fr);gap:3px}.dl-library-grid{grid-template-columns:1fr}.course-unit-detail{padding-inline:12px!important}}
 @media(max-width:767px) and (max-height:480px) and (orientation:landscape){.cfa-header-row{padding-block:5px}.cfa-header-row>div:first-child>div{grid-area:1/1;display:flex;justify-self:end;width:auto}.cfa-header-row>div:first-child>button{display:none}.course-unit-detail{padding-bottom:100px!important}}
+
+/* The fixed mobile bar must not inherit a backdrop-filter containing block. */
+@media(max-width:767px){body>header{backdrop-filter:none!important;-webkit-backdrop-filter:none!important;transform:none!important;filter:none!important}}
+@media(min-width:768px){.cfa-mobile-nav svg,.cfa-mobile-nav .mobile-nav-label{display:none}.cfa-mobile-nav .mobile-nav-accessible{position:static;width:auto;height:auto;overflow:visible;clip:auto;white-space:nowrap}}
+@media(min-width:768px) and (hover:none) and (pointer:coarse){.cd-preview-pop.is-touch-preview{top:auto!important;bottom:24px;left:50%!important;transform:translateX(-50%);width:min(480px,calc(100vw - 24px));max-width:none}.cd-touch-actions{display:flex;gap:8px;margin-top:12px}.cd-touch-actions button{flex:1;min-height:44px;border:1px solid #cbd5e1;border-radius:7px}.cd-touch-actions button:last-child{background:#24476d;color:white}.cfa-pen-touch-apply{display:inline-flex;align-items:center;min-height:40px;padding:6px 10px;background:white;color:#18181b;border-radius:5px}}
+/* A closed lesson must not leave the bottom tools in the visible viewport. */
+#los-drawer.hidden>.cfa-study-tools{display:none!important}
+
+.cd-touch-actions:not([hidden]){display:flex;gap:8px;margin-top:12px}.cd-touch-actions button{flex:1;min-height:44px;border:1px solid #cbd5e1;border-radius:7px;padding:6px}.cd-touch-actions button:last-child{background:#24476d;color:#fff;border-color:#24476d}
