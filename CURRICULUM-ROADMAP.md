@@ -32,3 +32,7 @@ Each subsequent batch: map exact outcomes privately against official outline; wr
 ## Batch 3 — Level I statistics, distributions, inference
 - 14 bilingual sections covering the 11 outcome areas in modules 5–7 of the 2027 outline, 28 new linked concepts, 28 formulas and 31 original questions. Existing 80 lessons retained.
 - Two audit groups developed, not independently verified. Next: portfolio optimization, simulation, regression and financial data science.
+
+## Batch 4 — Level I portfolio mathematics, simulation, regression and financial data science
+- 14 bilingual sections, 25 linked concept entries, 21 formulas, 32 original questions; practical spreadsheet steps and worked ANOVA/CAPM cases.
+- All nine internal Quantitative audit groups now developed (not independently verified). Modules 8–11 mapped to 11 outcome areas in the 2027 outline. Next: cumulative Quantitative audit, fix numerical/LOS gaps and add integrated practice before Ethics.

@@ -6380,5 +6380,640 @@ window.CFA_CONCEPT_DEPTH=[
       ]
     ],
     "crossLink": true
+  },
+  {
+    "lesson": "probability",
+    "course": "quantitative",
+    "id": "portfolio-variance",
+    "title": "Portfolio variance · Phương sai danh mục|Portfolio variance",
+    "preview": "Phương sai danh mục là wᵀΣw, tính cả covariance.|Portfolio variance is wᵀΣw, including covariances.",
+    "text": "Phương sai danh mục là wᵀΣw, tính cả covariance. Weights phải khớp universe và horizon; covariance matrix cần positive semidefinite. Không lấy weighted SD trừ điều kiện đặc biệt.|Portfolio variance is wᵀΣw, including covariances. Match weights, universe and horizon; covariance matrix must be positive semidefinite. Weighted SD is generally incorrect.",
+    "example": "A SD20%, B10%, corr0,25, weight đều: variance0,015.|A SD20%, B10%, corr0.25, equal weights: variance0.015.",
+    "aliases": [
+      "portfolio variance",
+      "phương sai danh mục"
+    ],
+    "related": [
+      "covariance-correlation",
+      "variance-std"
+    ],
+    "refs": [
+      [
+        "CFA Institute · 2027 Level I outline",
+        "https://www.cfainstitute.org/sites/default/files/2027levelitopicoutline_online.pdf"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "lesson": "probability",
+    "course": "quantitative",
+    "id": "covariance-matrix",
+    "title": "Covariance matrix · Ma trận hiệp phương sai|Covariance matrix",
+    "preview": "Ma trận chứa variances trên diagonal và covariances ngoài diagonal.|Matrix of variances on the diagonal and covariances off-diagonal.",
+    "text": "Ma trận chứa variances trên diagonal và covariances ngoài diagonal. Đối xứng, positive semidefinite với covariance hợp lệ; singular khi features dependent, có thể không đảo được. Dữ liệu thiếu theo cặp có thể phá PSD.|Matrix of variances on the diagonal and covariances off-diagonal. Symmetric and positive semidefinite for valid covariance; singular under linear dependence. Pairwise missing data may break PSD.",
+    "example": "Σ=[[0,04;0,005],[0,005;0,01]].|Σ has diagonal0.04,0.01 and off-diagonal0.005.",
+    "aliases": [
+      "covariance matrix",
+      "ma trận hiệp phương sai"
+    ],
+    "related": [
+      "portfolio-variance",
+      "covariance-correlation"
+    ],
+    "refs": [
+      [
+        "CFA Institute · 2027 Level I outline",
+        "https://www.cfainstitute.org/sites/default/files/2027levelitopicoutline_online.pdf"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "lesson": "probability",
+    "course": "quantitative",
+    "id": "minimum-variance-portfolio",
+    "title": "Global minimum-variance portfolio (GMV) · Danh mục phương sai nhỏ nhất|Global minimum-variance portfolio (GMV)",
+    "preview": "GMV tối thiểu variance trong feasible set.|GMV minimizes variance over the feasible set.",
+    "text": "GMV tối thiểu variance trong feasible set. Hai assets wA=(varB−cov)/(varA+varB−2cov); long-only clip nếu denominator dương. N assets dùng inverse covariance nếu positive definite; constraints cần optimizer.|GMV minimizes variance over the feasible set. Two assets wA=(varB−cov)/(varA+varB−2cov); clip for long-only if denominator positive. N assets use inverse covariance if positive definite; constraints require optimization.",
+    "example": "varA0,04,varB0,01,cov0,005: A12,5%.|varA0.04,varB0.01,cov0.005: A12.5%.",
+    "aliases": [
+      "global minimum variance",
+      "minimum-variance portfolio",
+      "GMV"
+    ],
+    "related": [
+      "portfolio-variance",
+      "efficient-frontier"
+    ],
+    "refs": [
+      [
+        "CFA Institute · 2027 Level I outline",
+        "https://www.cfainstitute.org/sites/default/files/2027levelitopicoutline_online.pdf"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "lesson": "probability",
+    "course": "quantitative",
+    "id": "efficient-frontier",
+    "title": "Efficient frontier · Đường biên hiệu quả|Efficient frontier",
+    "preview": "Danh mục không bị dominated về expected return và variance.|Portfolios not dominated in expected return and variance.",
+    "text": "Danh mục không bị dominated về expected return và variance. Minimum-variance frontier có nhánh kém hiệu quả; GMV là điểm variance thấp nhất. Frontier phụ thuộc inputs và constraints, không bảo đảm lợi suất thực tế.|Portfolios not dominated in expected return and variance. Minimum-variance frontier includes an inefficient branch; GMV is the lowest variance point. Frontier depends on inputs and constraints, not guaranteed realized returns.",
+    "example": "Cùng variance, danh mục mean8% dominates mean6%.|At equal variance, mean8% dominates mean6%.",
+    "aliases": [
+      "efficient frontier",
+      "mean-variance frontier",
+      "đường biên hiệu quả"
+    ],
+    "related": [
+      "minimum-variance-portfolio",
+      "portfolio-variance"
+    ],
+    "refs": [
+      [
+        "CFA Institute · 2027 Level I outline",
+        "https://www.cfainstitute.org/sites/default/files/2027levelitopicoutline_online.pdf"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "lesson": "probability",
+    "course": "quantitative",
+    "id": "mean-variance-utility",
+    "title": "Mean-variance utility and risk aversion · Hữu dụng và ngại rủi ro|Mean-variance utility and risk aversion",
+    "preview": "U=E(R)−0,5Aσ² với A>0 cho risk aversion.|U=E(R)−0.5Aσ² with A>0 for risk aversion.",
+    "text": "U=E(R)−0,5Aσ² với A>0 cho risk aversion. Returns dùng decimal, A đo trade-off. A lớn tăng penalty variance. Utility model không mô tả đầy đủ tail preferences; chọn feasible max utility.|U=E(R)−0.5Aσ² with A>0 for risk aversion. Use decimal returns; A measures trade-off. Larger A penalizes variance more. Utility does not fully capture tail preferences; maximize over feasible set.",
+    "example": "Mean8%, SD15%, A3: U4,625%.|Mean8%, SD15%, A3: U4.625%.",
+    "aliases": [
+      "mean-variance utility",
+      "risk aversion",
+      "risk-averse",
+      "indifference curve"
+    ],
+    "related": [
+      "efficient-frontier",
+      "capital-allocation-line"
+    ],
+    "refs": [
+      [
+        "CFA Institute · 2027 Level I outline",
+        "https://www.cfainstitute.org/sites/default/files/2027levelitopicoutline_online.pdf"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "lesson": "probability",
+    "course": "quantitative",
+    "id": "capital-allocation-line",
+    "title": "Capital allocation line (CAL) · Đường phân bổ vốn|Capital allocation line (CAL)",
+    "preview": "CAL nối risk-free với risky portfolio theo tỷ trọng y.|CAL combines risk-free with a risky portfolio via weight y.",
+    "text": "CAL nối risk-free với risky portfolio theo tỷ trọng y. E=Rf+y(Ep−Rf), SD=abs(y)σp. Slope Sharpe trên nhánh y≥0. y>1 cần borrowing, y<0 short risky. Rates/constraints có thể làm đường gãy.|CAL combines risk-free with a risky portfolio via weight y. E=Rf+y(Ep−Rf), SD=abs(y)σp. Sharpe slope for y≥0. y>1 borrows, y<0 shorts risky. Different rates/constraints may kink the line.",
+    "example": "Rf2%, Ep8%, SD15%: slope0,4.|Rf2%, Ep8%, SD15%: slope0.4.",
+    "aliases": [
+      "capital allocation line",
+      "CAL"
+    ],
+    "related": [
+      "mean-variance-utility",
+      "capital-market-line",
+      "sharpe-ratio"
+    ],
+    "refs": [
+      [
+        "CFA Institute · 2027 Level I outline",
+        "https://www.cfainstitute.org/sites/default/files/2027levelitopicoutline_online.pdf"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "lesson": "probability",
+    "course": "quantitative",
+    "id": "capital-market-line",
+    "title": "Capital market line (CML) · Đường thị trường vốn|Capital market line (CML)",
+    "preview": "CML là CAL với market portfolio theo CAPM equilibrium.|CML is the CAL using the market portfolio in CAPM equilibrium.",
+    "text": "CML là CAL với market portfolio theo CAPM equilibrium. Chỉ efficient combinations risk-free/market; dùng total SD, khác SML dùng beta cho mọi assets. Điều kiện frictionless/common rates cần được hiểu.|CML is the CAL using the market portfolio in CAPM equilibrium. Only efficient risk-free/market combinations; uses total SD unlike beta-based SML for all assets. Depends on frictionless/common-rate assumptions.",
+    "example": "Rf2%, market8%, SD15%, y0,5: return5%, SD7,5%.|Rf2%, market8%, SD15%, y0.5: return5%, SD7.5%.",
+    "aliases": [
+      "capital market line",
+      "CML"
+    ],
+    "related": [
+      "capital-allocation-line",
+      "capm-detail",
+      "security-market-line"
+    ],
+    "refs": [
+      [
+        "CFA Institute · 2027 Level I outline",
+        "https://www.cfainstitute.org/sites/default/files/2027levelitopicoutline_online.pdf"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "lesson": "model-governance",
+    "course": "quantitative",
+    "id": "historical-simulation",
+    "title": "Historical simulation · Mô phỏng lịch sử|Historical simulation",
+    "preview": "Tái sử dụng observed shocks cho current exposures.|Reuses observed shocks on current exposures.",
+    "text": "Tái sử dụng observed shocks cho current exposures. Giữ whole vectors cùng ngày; khác strategy backtest. Empirical quantiles phụ thuộc window và convention; không tự sinh crisis chưa quan sát.|Reuses observed shocks on current exposures. Retain whole same-date vectors; distinct from strategy backtest. Empirical quantiles depend on window/convention and omit unseen crises.",
+    "example": "Five losses sorted −3000,−2000,0,1000,4000: nearest-rank 80% VaR1000.|Five losses −3000,−2000,0,1000,4000: nearest-rank 80% VaR1000.",
+    "aliases": [
+      "historical simulation",
+      "mô phỏng lịch sử"
+    ],
+    "related": [
+      "tail-risk",
+      "monte-carlo"
+    ],
+    "refs": [
+      [
+        "CFA Institute · 2027 Level I outline",
+        "https://www.cfainstitute.org/sites/default/files/2027levelitopicoutline_online.pdf"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "lesson": "model-governance",
+    "course": "quantitative",
+    "id": "block-bootstrap",
+    "title": "Block bootstrap · Bootstrap theo khối|Block bootstrap",
+    "preview": "Block bootstrap lấy các đoạn liên tiếp thay vì từng observation độc lập.|Block bootstrap resamples consecutive blocks rather than individual observations.",
+    "text": "Block bootstrap lấy các đoạn liên tiếp thay vì từng observation độc lập. Bảo toàn dependence trong block, không toàn bộ process; block length trade-off. Multivariate dùng đồng bộ rows. Không sửa bias hoặc thiếu tail.|Block bootstrap resamples consecutive blocks rather than individual observations. Preserves within-block dependence, not the entire process; block length trades off. Multivariate samples matched rows. Does not cure bias or missing tails.",
+    "example": "Returns theo tuần có serial dependence: lấy blocks ngày liên tiếp.|Weekly returns with serial dependence: resample consecutive blocks.",
+    "aliases": [
+      "block bootstrap",
+      "IID bootstrap"
+    ],
+    "related": [
+      "bootstrap-resampling",
+      "historical-simulation"
+    ],
+    "refs": [
+      [
+        "CFA Institute · 2027 Level I outline",
+        "https://www.cfainstitute.org/sites/default/files/2027levelitopicoutline_online.pdf"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "lesson": "model-governance",
+    "course": "quantitative",
+    "id": "geometric-brownian-motion",
+    "title": "Geometric Brownian motion (GBM) · Chuyển động Brown hình học|Geometric Brownian motion (GBM)",
+    "preview": "GBM tạo giá dương từ lognormal diffusion với drift và volatility cố định.|GBM generates positive prices through lognormal diffusion with constant drift and volatility.",
+    "text": "GBM tạo giá dương từ lognormal diffusion với drift và volatility cố định. S_T=S₀exp((μ−0.5σ²)T+σ√T Z). Physical drift dự báo khác risk-neutral pricing. Không mô tả jumps hay volatility clustering tự động.|GBM generates positive prices through lognormal diffusion with constant drift and volatility. S_T=S₀exp((μ−0.5σ²)T+σ√T Z). Physical forecasting drift differs from risk-neutral pricing. No automatic jumps or volatility clustering.",
+    "example": "S₀100,μ6%,σ20%,T1,Z0:104,08.|S₀100,μ6%,σ20%,T1,Z0:104.08.",
+    "aliases": [
+      "geometric Brownian motion",
+      "GBM"
+    ],
+    "related": [
+      "lognormal-distribution",
+      "monte-carlo"
+    ],
+    "refs": [
+      [
+        "CFA Institute · 2027 Level I outline",
+        "https://www.cfainstitute.org/sites/default/files/2027levelitopicoutline_online.pdf"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "lesson": "model-governance",
+    "course": "quantitative",
+    "id": "simulation-error",
+    "title": "Monte Carlo sampling error · Sai số mô phỏng|Monte Carlo sampling error",
+    "preview": "SE(mean)=s/√N cho IID paths.|SE(mean)=s/√N for IID paths.",
+    "text": "SE(mean)=s/√N cho IID paths. SE(prob)=√(p(1−p)/N); N lớn giảm noise nhưng không sửa model risk, parameter uncertainty. Seed/frozen draws giúp reproduce.|SE(mean)=s/√N for IID paths. SE(prob)=√(p(1−p)/N); more paths reduce noise, not model risk or parameter uncertainty. Seeds/frozen draws aid reproduction.",
+    "example": "p18%, N10000: SE0,3842 pp.|p18%, N10000: SE0.3842 pp.",
+    "aliases": [
+      "Monte Carlo SE",
+      "simulation error",
+      "simulation noise"
+    ],
+    "related": [
+      "monte-carlo",
+      "sampling-distribution"
+    ],
+    "refs": [
+      [
+        "CFA Institute · 2027 Level I outline",
+        "https://www.cfainstitute.org/sites/default/files/2027levelitopicoutline_online.pdf"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "lesson": "regression",
+    "course": "quantitative",
+    "id": "ols-criterion",
+    "title": "Ordinary least squares (OLS) · Bình phương tối thiểu|Ordinary least squares (OLS)",
+    "preview": "OLS chọn coefficients tối thiểu tổng squared residuals.|OLS chooses coefficients minimizing squared residuals.",
+    "text": "OLS chọn coefficients tối thiểu tổng squared residuals. Slope Sxy/Sxx, intercept ȳ−slope x̄. Cần Sxx>0; exogeneity cho unbiased inference. Residual khác unobserved error.|OLS chooses coefficients minimizing squared residuals. Slope Sxy/Sxx, intercept ȳ−slope x̄. Requires Sxx>0; exogeneity for unbiased estimates. Residual differs from unobserved error.",
+    "example": "X1,2,3,4;Y2,3,5,6: slope1,4, intercept0,5.|X1,2,3,4;Y2,3,5,6: slope1.4, intercept0.5.",
+    "aliases": [
+      "least squares criterion",
+      "ordinary least squares",
+      "OLS minimize"
+    ],
+    "related": [
+      "regression-fit",
+      "regression-diagnostics"
+    ],
+    "refs": [
+      [
+        "CFA Institute · 2027 Level I outline",
+        "https://www.cfainstitute.org/sites/default/files/2027levelitopicoutline_online.pdf"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "lesson": "regression",
+    "course": "quantitative",
+    "id": "anova-regression",
+    "title": "Regression ANOVA · Phân tích phương sai hồi quy|Regression ANOVA",
+    "preview": "ANOVA tách SST thành SSR và SSE với OLS có intercept.|ANOVA decomposes SST into SSR and SSE in OLS with intercept.",
+    "text": "ANOVA tách SST thành SSR và SSE với OLS có intercept. Simple regression df1,n−2,n−1. F=MSR/MSE; F=t² cho một slope theo cùng assumptions. R² không kiểm causality.|ANOVA decomposes SST into SSR and SSE in OLS with intercept. Simple regression df1,n−2,n−1. F=MSR/MSE; F=t² for one slope under matched assumptions. R² does not test causality.",
+    "example": "SST10,SSR9,8,SSE0,2,n4: F98.|SST10,SSR9.8,SSE0.2,n4: F98.",
+    "aliases": [
+      "ANOVA",
+      "analysis of variance",
+      "ANOVA regression"
+    ],
+    "related": [
+      "ols-criterion",
+      "standard-error-estimate"
+    ],
+    "refs": [
+      [
+        "CFA Institute · 2027 Level I outline",
+        "https://www.cfainstitute.org/sites/default/files/2027levelitopicoutline_online.pdf"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "lesson": "regression",
+    "course": "quantitative",
+    "id": "standard-error-estimate",
+    "title": "Standard error of estimate (SEE) · Sai số chuẩn hồi quy|Standard error of estimate (SEE)",
+    "preview": "SEE=√(SSE/(n−2)) trong simple regression có intercept.|SEE=√(SSE/(n−2)) in simple regression with intercept.",
+    "text": "SEE=√(SSE/(n−2)) trong simple regression có intercept. Ước residual SD, khác SE của slope hoặc mean. Conventional SE cần assumptions. Đơn vị giống Y.|SEE=√(SSE/(n−2)) in simple regression with intercept. Estimates residual SD, not slope or mean SE. Conventional SE requires assumptions. Units match Y.",
+    "example": "n4,SSE0,2: SEE0,3162.|n4,SSE0.2: SEE0.3162.",
+    "aliases": [
+      "standard error of estimate",
+      "SEE"
+    ],
+    "related": [
+      "anova-regression",
+      "prediction-interval"
+    ],
+    "refs": [
+      [
+        "CFA Institute · 2027 Level I outline",
+        "https://www.cfainstitute.org/sites/default/files/2027levelitopicoutline_online.pdf"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "lesson": "regression",
+    "course": "quantitative",
+    "id": "prediction-interval",
+    "title": "Prediction interval · Khoảng dự báo|Prediction interval",
+    "preview": "Khoảng cho một future observation, rộng hơn mean response CI.|Interval for a future observation, wider than mean-response CI.",
+    "text": "Khoảng cho một future observation, rộng hơn mean response CI. SEpred=SEE√(1+1/n+(x*−x̄)²/Sxx), thêm noise observation. Normal IID errors và model đúng cho exact t interval; extrapolation risk còn tồn tại.|Interval for a future observation, wider than mean-response CI. SEpred=SEE√(1+1/n+(x*−x̄)²/Sxx), adding observation noise. Exact t interval needs normal IID errors and correct model; extrapolation risk remains.",
+    "example": "Ŷ7,5, SEpred0,5, t4,303: [5,3485;9,6515].|Ŷ7.5, SEpred0.5, t4.303: [5.3485,9.6515].",
+    "aliases": [
+      "prediction interval",
+      "prediction intervals",
+      "khoảng dự báo"
+    ],
+    "related": [
+      "standard-error-estimate",
+      "confidence-interval-detail"
+    ],
+    "refs": [
+      [
+        "CFA Institute · 2027 Level I outline",
+        "https://www.cfainstitute.org/sites/default/files/2027levelitopicoutline_online.pdf"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "lesson": "regression",
+    "course": "quantitative",
+    "id": "functional-forms",
+    "title": "Regression functional forms · Dạng hàm hồi quy|Regression functional forms",
+    "preview": "Dạng log thay cách diễn giải slope và yêu cầu dữ liệu dương.|Log forms change slope interpretation and require positive data.",
+    "text": "Dạng log thay cách diễn giải slope và yêu cầu dữ liệu dương. Log-log elasticity; level-log ΔY≈b×%ΔX dạng decimal; log-level multiplier exp(bΔX) cho predicted median/geometric mean. Arithmetic mean retransform cần correction.|Log forms change slope interpretation and require positive data. Log-log elasticity; level-log ΔY≈b×decimal change in X; log-level multiplier exp(bΔX) for predicted median/geometric mean. Arithmetic mean needs retransformation correction.",
+    "example": "Log-log slope1,2: X+1% thì Y median khoảng+1,2%.|Log-log slope1.2: X+1% implies median Y about+1.2%.",
+    "aliases": [
+      "functional forms",
+      "log-log",
+      "log-level",
+      "level-log",
+      "level-level"
+    ],
+    "related": [
+      "ols-criterion",
+      "lognormal-distribution"
+    ],
+    "refs": [
+      [
+        "CFA Institute · 2027 Level I outline",
+        "https://www.cfainstitute.org/sites/default/files/2027levelitopicoutline_online.pdf"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "lesson": "regression",
+    "course": "quantitative",
+    "id": "market-regression",
+    "title": "CAPM market regression and alpha · Hồi quy CAPM và alpha|CAPM market regression and alpha",
+    "preview": "Regress asset excess returns trên market excess returns để ước alpha/beta.|Regress asset excess returns on market excess returns to estimate alpha and beta.",
+    "text": "Regress asset excess returns trên market excess returns để ước alpha/beta. Beta=Cov(Y,X)/Var(X); alpha=meanY−beta×meanX. Alpha historical khác CAPM required return, không chứng minh skill. Match benchmark, horizon và Rf.|Regress asset excess returns on market excess returns to estimate alpha and beta. Beta=Cov(Y,X)/Var(X); alpha=meanY−beta×meanX. Historical alpha differs from CAPM required return and does not prove skill. Match benchmark, horizon and Rf.",
+    "example": "MeanX1%,meanY2%,beta1,3: alpha0,7 pp.|MeanX1%,meanY2%,beta1.3: alpha0.7 pp.",
+    "aliases": [
+      "market regression",
+      "empirical alpha",
+      "CAPM market regression"
+    ],
+    "related": [
+      "capm-detail",
+      "ols-criterion"
+    ],
+    "refs": [
+      [
+        "CFA Institute · 2027 Level I outline",
+        "https://www.cfainstitute.org/sites/default/files/2027levelitopicoutline_online.pdf"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "lesson": "model-governance",
+    "course": "quantitative",
+    "id": "big-data",
+    "title": "Big data and alternative data · Dữ liệu lớn và thay thế|Big data and alternative data",
+    "preview": "Big data gồm volume, velocity, variety, veracity, value.|Big data includes volume, velocity, variety, veracity and value.",
+    "text": "Big data gồm volume, velocity, variety, veracity, value. Structured tables khác text/images; alternative data cần license, privacy, timestamp và MNPI checks. Missing không bằng zero.|Big data includes volume, velocity, variety, veracity and value. Tables differ from text/images; alternative data requires licensing, privacy, timestamps and MNPI checks. Missing is not zero.",
+    "example": "Foot traffic công khai có thể hỗ trợ sales forecast sau quality review.|Authorized foot traffic data may support sales forecasts after quality review.",
+    "aliases": [
+      "big data",
+      "alternative data",
+      "structured data",
+      "semi-structured",
+      "unstructured data"
+    ],
+    "related": [
+      "model-validation",
+      "data-lineage"
+    ],
+    "refs": [
+      [
+        "CFA Institute · 2027 Level I outline",
+        "https://www.cfainstitute.org/sites/default/files/2027levelitopicoutline_online.pdf"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "lesson": "model-governance",
+    "course": "quantitative",
+    "id": "data-lineage",
+    "title": "Data lineage and point-in-time data · Nguồn gốc và dữ liệu theo thời điểm|Data lineage and point-in-time data",
+    "preview": "Data lineage lưu nguồn, transformations và version; point-in-time giữ thông tin biết tại decision date.|Lineage records sources, transformations and versions; point-in-time preserves information known at decision date.",
+    "text": "Data lineage lưu nguồn, transformations và version; point-in-time giữ thông tin biết tại decision date. Không dùng revised data hay current constituents cho historical decision nếu chưa biết lúc đó. Audit access, quality, license.|Lineage records sources, transformations and versions; point-in-time preserves information known at decision date. Do not use revisions or current constituents for historical decisions if unknown then. Audit access, quality and licensing.",
+    "example": "Lưu cả filing date và restatement date.|Store both filing and restatement dates.",
+    "aliases": [
+      "data lineage",
+      "point-in-time data",
+      "point-in-time",
+      "publication timestamp"
+    ],
+    "related": [
+      "big-data",
+      "model-validation",
+      "data-leakage"
+    ],
+    "refs": [
+      [
+        "CFA Institute · 2027 Level I outline",
+        "https://www.cfainstitute.org/sites/default/files/2027levelitopicoutline_online.pdf"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "lesson": "model-governance",
+    "course": "quantitative",
+    "id": "ml-learning-types",
+    "title": "Machine learning learning types · Các loại học máy|Machine learning learning types",
+    "preview": "Supervised có labels, unsupervised tìm cấu trúc, reinforcement học policy từ reward.|Supervised uses labels, unsupervised finds structure, reinforcement learns policies from rewards.",
+    "text": "Supervised có labels, unsupervised tìm cấu trúc, reinforcement học policy từ reward. Regression/classification khác clustering/PCA; deep learning dùng neural nets nhiều layers. Model complexity không bảo đảm performance.|Supervised uses labels, unsupervised finds structure, reinforcement learns policies from rewards. Regression/classification differ from clustering/PCA; deep learning uses multilayer neural nets. Complexity does not guarantee performance.",
+    "example": "Default labels: supervised classification; nhóm stocks: clustering.|Default labels: supervised classification; grouping stocks: clustering.",
+    "aliases": [
+      "machine learning",
+      "supervised learning",
+      "unsupervised learning",
+      "reinforcement learning",
+      "deep learning"
+    ],
+    "related": [
+      "big-data",
+      "model-validation"
+    ],
+    "refs": [
+      [
+        "CFA Institute · 2027 Level I outline",
+        "https://www.cfainstitute.org/sites/default/files/2027levelitopicoutline_online.pdf"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "lesson": "model-governance",
+    "course": "quantitative",
+    "id": "data-leakage",
+    "title": "Data leakage · Rò rỉ dữ liệu|Data leakage",
+    "preview": "Leakage dùng dữ liệu không sẵn tại thời điểm dự báo hoặc thông tin test trong train.|Leakage uses information unavailable at prediction or test information in training.",
+    "text": "Leakage dùng dữ liệu không sẵn tại thời điểm dự báo hoặc thông tin test trong train. Fit preprocessing chỉ train; chronological split cho finance; test untouched. Không chữa bằng tăng dataset.|Leakage uses information unavailable at prediction or test information in training. Fit preprocessing on train only; chronological splits for finance; keep test untouched. More data does not fix leakage.",
+    "example": "Dùng EPS công bố sau decision là look-ahead leakage.|Using EPS released after decision is look-ahead leakage.",
+    "aliases": [
+      "data leakage",
+      "target-derived features",
+      "future information"
+    ],
+    "related": [
+      "model-validation",
+      "data-lineage"
+    ],
+    "refs": [
+      [
+        "CFA Institute · 2027 Level I outline",
+        "https://www.cfainstitute.org/sites/default/files/2027levelitopicoutline_online.pdf"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "lesson": "model-governance",
+    "course": "quantitative",
+    "id": "classification-metrics",
+    "title": "Confusion matrix, precision and recall · Ma trận nhầm lẫn và chỉ số phân loại|Confusion matrix, precision and recall",
+    "preview": "Precision=TP/(TP+FP), recall=TP/(TP+FN), accuracy=(TP+TN)/N.|Precision=TP/(TP+FP), recall=TP/(TP+FN), accuracy=(TP+TN)/N.",
+    "text": "Precision=TP/(TP+FP), recall=TP/(TP+FN), accuracy=(TP+TN)/N. Undefined nếu denominator0; imbalance làm accuracy gây hiểu lầm. Chọn threshold theo cost và calibration.|Precision=TP/(TP+FP), recall=TP/(TP+FN), accuracy=(TP+TN)/N. Undefined at zero denominator; imbalance makes accuracy misleading. Select thresholds by cost and calibration.",
+    "example": "TP8 FP12 TN78 FN2: precision40%, recall80%, accuracy86%.|TP8 FP12 TN78 FN2: precision40%, recall80%, accuracy86%.",
+    "aliases": [
+      "confusion matrix",
+      "precision",
+      "recall",
+      "classification metrics"
+    ],
+    "related": [
+      "ml-learning-types",
+      "model-validation"
+    ],
+    "refs": [
+      [
+        "CFA Institute · 2027 Level I outline",
+        "https://www.cfainstitute.org/sites/default/files/2027levelitopicoutline_online.pdf"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "lesson": "model-governance",
+    "course": "quantitative",
+    "id": "forecast-error-metrics",
+    "title": "MAE and RMSE · Sai số dự báo MAE và RMSE|MAE and RMSE",
+    "preview": "MAE trung bình absolute errors, RMSE căn mean squared errors.|MAE averages absolute errors; RMSE roots mean squared errors.",
+    "text": "MAE trung bình absolute errors, RMSE căn mean squared errors. Cùng units target, RMSE phạt large errors mạnh hơn; đánh giá out-of-sample và so baseline. Không trộn horizon.|MAE averages absolute errors; RMSE roots mean squared errors. Same units as target; RMSE penalizes large errors more. Evaluate out of sample against baseline. Match horizons.",
+    "example": "Errors −1,3: MAE2, RMSE√5≈2,236.|Errors −1,3: MAE2, RMSE√5≈2.236.",
+    "aliases": [
+      "MAE",
+      "RMSE",
+      "mean absolute error",
+      "root mean squared error"
+    ],
+    "related": [
+      "model-validation",
+      "ml-learning-types"
+    ],
+    "refs": [
+      [
+        "CFA Institute · 2027 Level I outline",
+        "https://www.cfainstitute.org/sites/default/files/2027levelitopicoutline_online.pdf"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "lesson": "model-governance",
+    "course": "quantitative",
+    "id": "nlp-llm",
+    "title": "Natural language processing and large language models · Xử lý ngôn ngữ và mô hình ngôn ngữ lớn|Natural language processing and large language models",
+    "preview": "NLP xử lý văn bản; LLM dự đoán token dựa context.|NLP processes text; LLMs predict tokens from context.",
+    "text": "NLP xử lý văn bản; LLM dự đoán token dựa context. LLM có thể hallucinate hoặc sai số học. Embedding biểu diễn similarity; attention kết nối tokens. Kiểm source, timestamp và confidential data.|NLP processes text; LLMs predict tokens from context. LLMs may hallucinate or miscalculate. Embeddings represent similarity; attention relates tokens. Verify sources, timestamps and confidentiality.",
+    "example": "Trích guidance từ earnings transcript, đối chiếu nguồn gốc.|Extract earnings guidance and verify original transcript.",
+    "aliases": [
+      "natural language processing",
+      "NLP",
+      "large language model",
+      "LLM",
+      "LLMs",
+      "transformer",
+      "embedding"
+    ],
+    "related": [
+      "big-data",
+      "rag-grounding"
+    ],
+    "refs": [
+      [
+        "CFA Institute · 2027 Level I outline",
+        "https://www.cfainstitute.org/sites/default/files/2027levelitopicoutline_online.pdf"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "lesson": "model-governance",
+    "course": "quantitative",
+    "id": "rag-grounding",
+    "title": "Retrieval-augmented generation (RAG) · Sinh nội dung có truy xuất|Retrieval-augmented generation (RAG)",
+    "preview": "RAG đưa retrieved documents vào context; không bảo đảm factual accuracy.|RAG inserts retrieved documents into context; factual accuracy is not guaranteed.",
+    "text": "RAG đưa retrieved documents vào context; không bảo đảm factual accuracy. Kiểm citations, passage, date, deterministic math; untrusted docs có thể chứa prompt injection. Không gửi MNPI vào tool không được phép.|RAG inserts retrieved documents into context; factual accuracy is not guaranteed. Verify citations, passages, dates and deterministic math; untrusted documents may contain prompt injection. Do not send MNPI to unauthorized tools.",
+    "example": "LLM báo revenue120, filing102: kiểm và sửa trước forecast.|LLM reports revenue120, filing102: verify and correct before forecasting.",
+    "aliases": [
+      "retrieval-augmented generation",
+      "RAG",
+      "hallucination",
+      "prompt injection"
+    ],
+    "related": [
+      "nlp-llm",
+      "data-lineage"
+    ],
+    "refs": [
+      [
+        "CFA Institute · 2027 Level I outline",
+        "https://www.cfainstitute.org/sites/default/files/2027levelitopicoutline_online.pdf"
+      ]
+    ],
+    "crossLink": true
   }
 ];

@@ -45,30 +45,30 @@ window.CFA_CURRICULUM_AUDIT={
         {
           "key": "quantitative-optimization",
           "title": "Tối ưu danh mục|Portfolio optimization",
-          "status": "partial",
+          "status": "developed",
           "unit": "probability",
-          "next": "Tính minimum variance, efficient frontier và lựa chọn theo utility.|Calculate minimum variance, frontier and utility-based selection."
+          "next": "Đợt 4: thêm lý thuyết, ví dụ, thực hành bảng tính, công thức và câu hỏi gốc; còn rà soát tổng hợp.|Batch 4: theory, examples, spreadsheet exercises, formulas and original practice added; cumulative review remains."
         },
         {
           "key": "quantitative-simulation",
           "title": "Mô phỏng lợi suất|Return simulation",
-          "status": "partial",
+          "status": "developed",
           "unit": "model-governance",
-          "next": "Thêm historical simulation, bootstrap và Monte Carlo bằng bảng tính.|Add spreadsheet-based historical, bootstrap and Monte Carlo exercises."
+          "next": "Đợt 4: thêm lý thuyết, ví dụ, thực hành bảng tính, công thức và câu hỏi gốc; còn rà soát tổng hợp.|Batch 4: theory, examples, spreadsheet exercises, formulas and original practice added; cumulative review remains."
         },
         {
           "key": "quantitative-regression",
           "title": "Hồi quy đơn trong tài chính|Applied simple regression",
-          "status": "partial",
+          "status": "developed",
           "unit": "regression",
-          "next": "Thêm ANOVA, SEE, prediction intervals, functional forms và ước lượng CAPM.|Develop ANOVA, SEE, prediction intervals, functional forms and CAPM estimates."
+          "next": "Đợt 4: thêm lý thuyết, ví dụ, thực hành bảng tính, công thức và câu hỏi gốc; còn rà soát tổng hợp.|Batch 4: theory, examples, spreadsheet exercises, formulas and original practice added; cumulative review remains."
         },
         {
           "key": "quantitative-data-science",
           "title": "Dữ liệu và AI tài chính|Financial data science and AI",
-          "status": "gap",
+          "status": "developed",
           "unit": "model-governance",
-          "next": "Thêm data types, ML, AI, LLM, validation và rủi ro dữ liệu.|Add data types, ML, AI, LLMs, validation and data risks."
+          "next": "Đợt 4: thêm lý thuyết, ví dụ, thực hành bảng tính, công thức và câu hỏi gốc; còn rà soát tổng hợp.|Batch 4: theory, examples, spreadsheet exercises, formulas and original practice added; cumulative review remains."
         }
       ]
     },
@@ -543,5 +543,5 @@ window.CFA_CURRICULUM_AUDIT={
     "psm": "https://www.cfainstitute.org/programs/cfa-program/candidate-resources/practical-skills-modules",
     "errata": "https://www.cfainstitute.org/programs/candidate-resources/submit-errata"
   },
-  "stage": "batch-3"
+  "stage": "batch-4"
 };

@@ -1273,5 +1273,439 @@
   sources.quantInference=['CFA Institute · Estimation and Inference (2026 reference)','https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/estimation-and-inference'];
   sources.quantTesting=['CFA Institute · Hypothesis Testing (2026 reference)','https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/hypothesis-testing'];
   sources.quantIndependence=['CFA Institute · Tests of Independence (2026 reference)','https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/parametric-and-non-parametric-tests-of-independence'];
+  // Batch 4: original portfolio, simulation, regression and data-science material.
+  const quant4Sections={
+  "probability": [
+    {
+      "title": "8.1 Toán danh mục từ covariance matrix|8.1 Portfolio mathematics from the covariance matrix",
+      "text": "Danh mục fully invested có Σw=1, short positions có weight âm; leverage và cash phải được ghi rõ. Portfolio expected return=wᵀμ; portfolio variance=wᵀΣw=ΣᵢΣⱼwᵢwⱼCov(Rᵢ,Rⱼ). Với hai tài sản: w²σA²+(1−w)²σB²+2w(1−w)ρABσAσB. A mean10%, SD20%; B mean5%, SD10%; ρ=0,25, covariance=0,005. Weight50/50: expected return7,5%, variance0,015, SD12,2474%. Không lấy trung bình SD (15%) trừ điều kiện đặc biệt. Covariance giữa hai danh mục w,v cùng universe là wᵀΣv, correlation chia SD hai danh mục. Nếu covariance matrix không positive semidefinite, variance có thể âm: kiểm dữ liệu, missingness và estimation. Portfolio risk contribution theo Euler: RCᵢ=wᵢ(Σw)ᵢ/σp khi σp>0; tổng RC=σp. RC có thể âm với hedge.|A fully invested portfolio has Σw=1; short positions have negative weights, and leverage/cash must be stated. Portfolio expected return=wᵀμ; portfolio variance=wᵀΣw=ΣᵢΣⱼwᵢwⱼCov(Rᵢ,Rⱼ). With two assets: w²σA²+(1−w)²σB²+2w(1−w)ρABσAσB. A mean10%, SD20%; B mean5%, SD10%; ρ0.25, covariance0.005. Equal weights: expected return7.5%, variance0.015, SD12.2474%. Do not average SDs (15%) except in special cases. Covariance of portfolios w,v on the same universe is wᵀΣv, correlation divides by their SDs. A non-positive-semidefinite covariance matrix can imply negative variance: check missingness and estimation. Euler risk contribution RCᵢ=wᵢ(Σw)ᵢ/σp for positive portfolio SD; contributions sum to σp and may be negative for hedges."
+    },
+    {
+      "title": "8.2 Global minimum variance và efficient frontier|8.2 Global minimum variance and efficient frontier",
+      "text": "Minimize variance theo w với full investment. Hai tài sản, không constraint short: wA*=(σB²−CovAB)/(σA²+σB²−2CovAB), wB=1−wA; denominator=Var(A−B)>0. Ví dụ trên wA=(0,01−0,005)/(0,04+0,01−0,01)=0,125, wB=0,875. Expected return5,625%, variance0,009375, SD9,6825%. Long-only: clip wA vào [0,1]; nếu denominator=0 cần xét degeneracy, không chia0. N assets với positive definite Σ: wGMV=Σ⁻¹1/(1ᵀΣ⁻¹1). Efficient frontier là phần danh mục khả thi không bị dominated về mean/variance; minimum-variance frontier chứa cả nhánh không hiệu quả. Target return μt cho hai tài sản khác mean: wA=(μt−μB)/(μA−μB), ví dụ 8% cần60% A, variance0,0184, SD13,5647%. N assets: minimize wᵀΣw với 1ᵀw=1, μᵀw=μt, và bounds nếu có. Matrix singular, estimation error, fees, turnover, liquidity và short constraints ảnh hưởng nghiệm. Thực hành bảng tính: weights ở B2:B3, means C2:C3, covariance E2:F3; return=SUMPRODUCT(B2:B3,C2:C3), variance=SUMPRODUCT(B2:B3,MMULT(E2:F3,B2:B3)); Solver tối thiểu variance với sum=1, target return tùy bài, bounds ≥0 nếu long-only. So sánh với grid weights từ0 đến1 để kiểm tra.|Minimize variance over fully invested weights. Two assets without short constraints: wA*=(σB²−CovAB)/(σA²+σB²−2CovAB), wB=1−wA; denominator=Var(A−B)>0. Above example wA=(0.01−0.005)/(0.04+0.01−0.01)=0.125, wB0.875. Expected return5.625%, variance0.009375, SD9.6825%. Long-only: clip wA to [0,1]; zero denominator requires examining degeneracy, not division. N assets with positive definite Σ: wGMV=Σ⁻¹1/(1ᵀΣ⁻¹1). The efficient frontier is the feasible mean–variance nondominated set; the minimum-variance frontier also includes an inefficient branch. Target return μt for two unequal means: wA=(μt−μB)/(μA−μB); target8% requires60% A, variance0.0184, SD13.5647%. For N assets minimize wᵀΣw subject to 1ᵀw=1, μᵀw=μt and bounds if applicable. Singularity, estimation error, fees, turnover, liquidity and short constraints matter. Spreadsheet: weights B2:B3, means C2:C3, covariance E2:F3; return=SUMPRODUCT(B2:B3,C2:C3), variance=SUMPRODUCT(B2:B3,MMULT(E2:F3,B2:B3)); use Solver to minimize variance with sum=1, optional target return and nonnegative bounds for long-only. Cross-check against a grid of weights from0 to1."
+    },
+    {
+      "title": "8.3 Utility, risk aversion, CAL và CML|8.3 Utility, risk aversion, CAL and CML",
+      "text": "Mean-variance utility U=E(R)−0,5Aσ² với returns dạng decimal và A>0 risk aversion; A=0 risk neutral, A<0 risk seeking trong mô hình. Indifference curve nối danh mục cùng utility, risk-averse đòi expected return cao hơn khi risk tăng. Với risk-free Rf=2%, risky portfolio mean8%, SD15%, tỷ trọng y risky: E(Rc)=Rf+y(E(Rp)−Rf), SD=abs(y)σp. CAL slope (Sharpe)=0,06/0,15=0,4 cho y≥0. Unconstrained optimal risky weight y*=(E(Rp)−Rf)/(Aσp²); A=3 →0,8889, expected return7,3333%, SD13,3333%, U4,6667%. Nếu A=1, y*=2,6667 cần vay; giới hạn no borrowing thì y=1 nếu excess positive. CAL tangent với risky efficient frontier là CAL tối ưu dưới assumptions common borrowing/lending rate, no frictions. CML là CAL dùng market portfolio trong CAPM equilibrium; chỉ áp dụng efficient combinations với risk-free, không cho mọi individual securities. SML dùng beta và expected return mọi tài sản theo CAPM. Với covariance ước lượng không ổn định, max Sharpe có thể tạo extreme weights; constraints và stress tests cần thiết.|Mean-variance utility U=E(R)−0.5Aσ² with decimal returns and A>0 risk aversion; A=0 is risk neutral, A<0 risk seeking in the model. Indifference curves connect equal utility portfolios; risk-averse investors demand higher expected return for higher risk. With risk-free Rf2%, risky mean8%, SD15%, risky weight y: E(Rc)=Rf+y(E(Rp)−Rf), SD=abs(y)σp. CAL slope (Sharpe)=0.06/0.15=0.4 for y≥0. Unconstrained optimal risky weight y*=(E(Rp)−Rf)/(Aσp²); A3 gives0.8889, mean7.3333%, SD13.3333%, U4.6667%. A1 gives y*=2.6667 requiring borrowing; no-borrowing constraint caps at1 for positive excess. The tangent CAL is optimal under a common borrowing/lending rate and frictionless assumptions. CML is the CAL using the market portfolio in CAPM equilibrium; it applies to efficient risk-free/market combinations, not arbitrary securities. SML uses beta and expected returns for all assets under CAPM. Unstable covariance estimates may produce extreme max-Sharpe weights; constraints and stress tests help."
+    }
+  ],
+  "regression": [
+    {
+      "title": "10.1 OLS từ dữ liệu gốc|10.1 OLS from raw observations",
+      "text": "Simple linear regression Yᵢ=b₀+b₁Xᵢ+εᵢ, OLS minimize SSE=Σ(Y−Ŷ)². b̂₁=Sxy/Sxx với Sxy=Σ(X−x̄)(Y−ȳ), Sxx=Σ(X−x̄)²>0, b̂₀=ȳ−b̂₁x̄. Dữ liệu minh họa X=1,2,3,4; Y=2,3,5,6. x̄2,5, ȳ4, Sxx5, Sxy7, slope1,4, intercept0,5. Predictions 1,9;3,3;4,7;6,1, residuals0,1;−0,3;0,3;−0,1. SSE0,2. Residual khác unobservable population error; intercept có thể không có ý nghĩa kinh tế nếu X=0 ngoài domain. Với intercept, residuals sum0 và orthogonal X trong sample, không chứng minh exogeneity. Đổi units X đổi slope. Sheet X A2:A5, Y B2:B5: SLOPE(B2:B5,A2:A5), INTERCEPT(B2:B5,A2:A5), C2=intercept+slope*A2, D2=B2-C2. Không đảo X/Y.|Simple linear regression Yᵢ=b₀+b₁Xᵢ+εᵢ, OLS minimizes SSE=Σ(Y−Ŷ)². b̂₁=Sxy/Sxx with Sxy=Σ(X−x̄)(Y−ȳ), Sxx=Σ(X−x̄)²>0; b̂₀=ȳ−b̂₁x̄. Data X=1,2,3,4; Y=2,3,5,6. Means2.5 and4, Sxx5, Sxy7, slope1.4, intercept0.5. Predictions1.9,3.3,4.7,6.1; residuals0.1,−0.3,0.3,−0.1; SSE0.2. Residuals differ from unobservable population errors. Intercept may lack economic meaning outside observed X. With intercept residuals sum to zero and are orthogonal to X in sample; this does not prove exogeneity. Units change slope. Spreadsheet X A2:A5, Y B2:B5: SLOPE(B2:B5,A2:A5), INTERCEPT(B2:B5,A2:A5), C2=intercept+slope*A2, D2=B2-C2. Do not reverse X and Y."
+    },
+    {
+      "title": "10.2 ANOVA, goodness-of-fit và kiểm định hệ số|10.2 ANOVA, fit and coefficient inference",
+      "text": "Với OLS có intercept: SST=Σ(Y−ȳ)²=10, SSR=Σ(Ŷ−ȳ)²=9,8, SSE=0,2, SST=SSR+SSE. ANOVA regression df1, residual df=n−2=2, total df=n−1=3; MSR=9,8, MSE=0,1, F=98. R²=SSR/SST=0,98, adjusted R²=1−(SSE/(n−2))/(SST/(n−1))=0,97. SEE=√MSE=0,31623. SE(slope)=SEE/√Sxx=0,14142. t kiểm H0 slope0 =1,4/0,14142≈9,8995; F=t² trong simple regression một slope với cùng assumptions. df2 critical t hai phía5%≈4,303 nên reject. Intercept SE=SEE√(1/n+x̄²/Sxx)=0,3873, t≈1,291, không reject5%. R² cao không bảo đảm causal, forecast tốt hoặc significance mọi coefficient. Khi SST=0 R² thông thường undefined; mô hình không intercept có decomposition khác. Dùng actual data, không chọn model chỉ vì R².|For OLS with intercept: SST=Σ(Y−ȳ)²=10, SSR=Σ(Ŷ−ȳ)²=9.8, SSE0.2, SST=SSR+SSE. ANOVA regression df1, residual df=n−2=2, total df=n−1=3; MSR9.8, MSE0.1, F98. R²=SSR/SST=0.98, adjusted R²=1−(SSE/(n−2))/(SST/(n−1))=0.97. SEE=√MSE=0.31623. SE(slope)=SEE/√Sxx=0.14142. t for H0 slope0=1.4/0.14142≈9.8995; F=t² for one slope under matching assumptions. df2 two-sided5% critical≈4.303, reject. Intercept SE=SEE√(1/n+x̄²/Sxx)=0.3873, t≈1.291, fail to reject5%. High R² does not establish causality, forecasting performance or significance of every coefficient. Constant Y makes conventional R² undefined; no-intercept decomposition differs. Do not select solely by R²."
+    },
+    {
+      "title": "10.3 Residual diagnostics và giả định|10.3 Residual diagnostics and assumptions",
+      "text": "OLS cần functional form phù hợp, variation X và E(ε given X)=0 cho unbiased conditional estimates. Homoskedasticity và independent/un correlated errors hỗ trợ conventional SE; normal errors cần cho exact small-sample t/F, không cần để tính OLS. Residual versus fitted: fan shape gợi heteroskedasticity; curvature gợi misspecification; time plot clusters gợi autocorrelation; Q-Q plot gợi departures from normality; outliers và high leverage có thể ảnh hưởng slope. Heteroskedasticity không tự bias slope nếu exogeneity giữ; conventional SE có thể sai, dùng robust SE. Autocorrelation cần xem dynamic model và HAC/cluster SE phù hợp; endogeneity từ omitted variable, reverse causality, measurement error có thể bias coefficient, robust SE không sửa bias đó. Structural break và nonstationary prices có thể tạo spurious regression. Diagnostics là evidence chứ không chứng minh assumptions. Thực hành vẽ residual plot và so holdout forecast với baseline.|OLS requires appropriate functional form, variation in X and E(ε given X)=0 for unbiased conditional estimates. Homoskedasticity and uncorrelated errors support conventional SE; normal errors enable exact small-sample t/F, not computation of OLS itself. Residual versus fitted fan shapes suggest heteroskedasticity; curvature suggests misspecification; time clusters suggest autocorrelation; Q-Q plots suggest nonnormality; outliers and high leverage can affect slope. Heteroskedasticity need not bias slope under exogeneity, but conventional SE can fail; use suitable robust SE. Autocorrelation calls for dynamic specification and suitable HAC/cluster SE; endogeneity from omitted variables, reverse causality or measurement error may bias coefficients and robust SE cannot fix that. Structural breaks and nonstationary prices may yield spurious regression. Diagnostics are evidence, not proof of assumptions. Plot residuals and compare holdout forecast to a baseline."
+    },
+    {
+      "title": "10.4 Forecast, confidence interval và prediction interval|10.4 Forecast and prediction intervals",
+      "text": "Tại X*=5, fitted value0,5+1,4×5=7,5. Mean-response SE=SEE√(1/n+(X*−x̄)²/Sxx)=√0,1×√1,5=0,38730. Individual prediction SE=SEE√(1+1/n+(X*−x̄)²/Sxx)=0,5. Dưới normal IID homoskedastic errors, correct linear model, fixed new X, t*4,303: mean CI95%≈[5,833,9,167], prediction interval≈[5,3485,9,6515]. Prediction interval rộng hơn vì thêm new observation noise. X*=5 ngoài sample range1–4, extrapolation làm model risk lớn, interval chỉ đúng nếu model giữ. Functional forms: level-level slope ΔY/ΔX; log-level lnY=a+bX, tăng X một đơn vị nhân predicted conditional median (hoặc geometric mean) exp(b), percent change100(exp(b)−1); level-log Y=a+b lnX, tăng X1% cho ΔY≈0,01b; log-log slope elasticity, tăng X1% cho predicted median/geometric mean Y tăng khoảng b%. Log yêu cầu positive values. Đổi ngược lnY không tự cho arithmetic conditional mean; normal log error variance s² thì conditional mean exp(fitted+s²/2) dưới assumptions, hoặc dùng smearing phù hợp.|At X*=5, fitted value0.5+1.4×5=7.5. Mean-response SE=SEE√(1/n+(X*−x̄)²/Sxx)=√0.1×√1.5=0.38730. Individual prediction SE=SEE√(1+1/n+(X*−x̄)²/Sxx)=0.5. Under normal IID homoskedastic errors, correct linear model and fixed new X, t*4.303: mean95% CI≈[5.833,9.167], prediction interval≈[5.3485,9.6515]. Prediction is wider due to new observation noise. X*=5 is outside observed1–4; extrapolation adds model risk, intervals assume model validity. Functional forms: level-level slope ΔY/ΔX; log-level lnY=a+bX, a unit increase in X multiplies predicted conditional median (or geometric mean) by exp(b), percent change100(exp(b)−1); level-log Y=a+b lnX, 1% X rise gives ΔY≈0.01b; log-log slope is elasticity, 1% X rise changes predicted median/geometric mean Y about b%. Logs require positive values. Exponentiating fitted lnY does not yield arithmetic conditional mean automatically; with normal log error variance s², mean exp(fitted+s²/2) under assumptions, or use suitable smearing."
+    },
+    {
+      "title": "10.5 Ước lượng CAPM từ excess returns|10.5 Estimating CAPM from excess returns",
+      "text": "CAPM expected relation E(Ri)=Rf+βi[E(Rm)−Rf]. Empirical market regression: Yi=Ri−Rf, Xi=Rm−Rf, Yi=α+βXi+εi. Beta=Cov(Y,X)/Var(X), với Rf constant tương đương raw return covariance ratio; nếu Rf thay đổi cần đồng bộ excess returns từng kỳ. Ví dụ Xi=−2%,0%,2%,4%, Yi=−2%,1%,3%,6%: x̄1%, ȳ2%, Sxx20 pp², Sxy26 pp², β1,3, α0,7 điểm % mỗi kỳ. Với Rf3%/năm, market expected8%/năm và beta phù hợp horizon, CAPM required return9,5%; empirical alpha không mặc nhiên cộng vào CAPM required return. Beta>1 là sensitivity thị trường, không phải total risk; residual variance phản ánh variation ngoài factor trong sample. R² không phải tỷ lệ xác suất thắng. Test alpha bằng SE phù hợp; alpha estimate dương không chứng minh skill. Benchmark, currency, horizon, stale prices, changing beta và fees ảnh hưởng kết luận.|CAPM expected relation E(Ri)=Rf+βi[E(Rm)−Rf]. Empirical market regression: Yi=Ri−Rf, Xi=Rm−Rf, Yi=α+βXi+εi. Beta=Cov(Y,X)/Var(X); with constant Rf this equals raw-return covariance ratio, while variable Rf requires matched excess returns per period. Xi=−2%,0%,2%,4%, Yi=−2%,1%,3%,6%: means1%,2%, Sxx20 squared pp, Sxy26 squared pp, β1.3, α0.7 pp per period. For annual Rf3%, market expected8% and horizon-appropriate beta, CAPM required return9.5%; empirical alpha is not automatically added to CAPM required return. Beta>1 is market sensitivity, not total risk; residual variance captures variation outside the factor in sample. R² is not win probability. Test alpha with suitable SE; positive alpha estimate does not establish skill. Benchmark, currency, horizon, stale prices, changing beta and fees affect conclusions."
+    }
+  ],
+  "model-governance": [
+    {
+      "title": "9.1 Historical simulation và empirical VaR|9.1 Historical simulation and empirical VaR",
+      "text": "Historical simulation tái sử dụng các vector returns hoặc shocks thực tế, áp vào exposure hiện tại, giữ cross-asset dependence cùng ngày. Không đồng nhất với backtest chiến lược vốn thay đổi theo thời gian. Ví dụ current value100.000, returns 5 ngày −4%,−1%,0%,2%,3% cho P/L −4000,−1000,0,2000,3000; losses L=−P/L. Empirical 80% VaR theo nearest-rank ceil(0,8×5)=4 trong loss đã sort −3000,−2000,0,1000,4000 →1000; 95% →4000, tail quá ít để ước lượng tin cậy. VaR là quantile loss, không phải maximum loss hoặc average tail loss (ES). Sheet: returns A2:A6, current value D1=100000, B2=−$D$1*A2 kéo xuống; =SMALL(B2:B6,ROUNDUP(0.8*COUNT(B2:B6),0)) cho nearest rank. PERCENTILE.INC dùng interpolation khác; không trộn conventions. Với bonds/options, revalue theo shocks thay vì nhân return tuyến tính nếu cần. Historical window có thể thiếu crisis, cấu trúc portfolio mới khác lịch sử; stress scenarios bổ sung.|Historical simulation reuses observed return or shock vectors on current exposures, preserving contemporaneous cross-asset dependence. It is not a strategy backtest with historical position changes. Current value100,000; five daily returns −4%,−1%,0%,2%,3% yield P/L −4000,−1000,0,2000,3000; loss L=−P/L. Empirical 80% VaR under nearest rank ceil(0.8×5)=4 of sorted losses −3000,−2000,0,1000,4000 is1000; 95% is4000, too few tails for reliable estimation. VaR is a loss quantile, not maximum loss or expected shortfall. Spreadsheet: returns A2:A6, value D1=100000, B2=−$D$1*A2 fill down; =SMALL(B2:B6,ROUNDUP(0.8*COUNT(B2:B6),0)) implements nearest rank. PERCENTILE.INC interpolates differently; state the convention. Revalue nonlinear options/bonds under shocks where needed. Historical windows may omit crises and current holdings may differ; supplement with stress scenarios."
+    },
+    {
+      "title": "9.2 Bootstrap resampling|9.2 Bootstrap resampling",
+      "text": "Bootstrap lấy lại n observations có hoàn lại từ empirical sample, tính statistic mỗi replicate, lặp B lần để ước sampling distribution. Ví dụ mẫu returns −4%,−1%,0%,2%,3% có mean0%; một resample −4%,−4%,0%,3%,3% có mean−0,4%. Có thể lặp giá trị và bỏ sót giá trị khác. Sheet: A2:A6 raw returns; B2=INDEX($A$2:$A$6,RANDBETWEEN(1,ROWS($A$2:$A$6))) fill B2:F2 để lấy5 draws, G2=AVERAGE(B2:F2); fill xuống nhiều replicate; STDEV.S(G2:G1001) ước bootstrap SE, PERCENTILE.INC hai đầu 0.025/0.975 cho percentile CI. Freeze random values khi ghi kết quả, vì RAND/RANDBETWEEN volatile. IID bootstrap không giữ serial correlation; block bootstrap lấy blocks, còn multivariate resampling phải lấy toàn row để bảo toàn dependence. Bootstrap không sinh tail chưa có ngoài dữ liệu (đối với resample thô). CI phụ thuộc sample, statistic và assumptions; B lớn giảm simulation noise không sửa sampling bias.|Bootstrap resamples n observations with replacement from the empirical sample, computes a statistic per replicate, and repeats B times to estimate its sampling distribution. Returns −4%,−1%,0%,2%,3% have mean0%; one resample −4%,−4%,0%,3%,3% has mean−0.4%. Repeated and omitted values are expected. Spreadsheet: A2:A6 raw returns; B2=INDEX($A$2:$A$6,RANDBETWEEN(1,ROWS($A$2:$A$6))) fill B2:F2 for five draws; G2=AVERAGE(B2:F2); fill down; STDEV.S(G2:G1001) estimates bootstrap SE, PERCENTILE.INC at0.025/0.975 gives percentile CI. Freeze random values when recording results since RAND/RANDBETWEEN are volatile. IID bootstrap loses serial dependence; block bootstrap samples blocks, and multivariate resampling takes whole rows to retain dependence. Raw resampling cannot create unseen tails. CI depends on sample, statistic and assumptions; more replicates reduce simulation noise, not sample bias."
+    },
+    {
+      "title": "9.3 Monte Carlo: tạo đường giá và kiểm tra hội tụ|9.3 Monte Carlo: price paths and convergence",
+      "text": "Chọn model và inputs, draw random shocks, tính payoffs/P&L, lặp N paths, summarize distribution và stress assumptions. Geometric Brownian motion: S_T=S₀exp((μ−0,5σ²)T+σ√T Z), Z~N(0,1), μ drift continuous, σ annual volatility, T năm; E(S_T)=S₀exp(μT). Với S₀100, μ6%, σ20%, T1, Z=−1 →85,2144; Z=0 →104,0811; Z=1 →127,1249. Sheet A2=RAND(), B2=NORM.S.INV(MAX(1E-12,MIN(1-1E-12,A2))), C2=100*EXP((0.06-0.5*0.2^2)+0.2*B2), D2=C2/100-1; fill 10000 paths, AVERAGE(C2:C10001) đối chiếu analytic mean106,1837, COUNTIF(D2:D10001,\"<0\")/10000 ước P(loss). Với correlated normals ZB=ρZA+√(1−ρ²)ε; ZA, ε independent standard normal. N assets dùng Cholesky factor L với LLᵀ=Σ. Monte Carlo SE(mean)=s/√N nếu IID; probability SE=√(p(1−p)/N). 1800/10000 losses: p18%, SE0,3842 điểm %, xấp xỉ 95% simulation interval17,247–18,753%. Không bao gồm model risk. Physical drift dùng forecast, risk-neutral drift dùng pricing phù hợp, không thay thế lẫn nhau. Random seed hoặc freeze draws để reproduce; tăng N và kiểm convergence.|Specify model and inputs, draw shocks, compute payoffs/P&L, repeat N paths, summarize distributions and stress assumptions. Geometric Brownian motion: S_T=S₀exp((μ−0.5σ²)T+σ√T Z), Z standard normal, μ continuous drift, σ annual volatility, T years; E(S_T)=S₀exp(μT). S₀100, μ6%, σ20%, T1: Z−1 gives85.2144; Z0 gives104.0811; Z1 gives127.1249. Spreadsheet A2=RAND(), B2=NORM.S.INV(MAX(1E-12,MIN(1-1E-12,A2))), C2=100*EXP((0.06-0.5*0.2^2)+0.2*B2), D2=C2/100-1; fill10000 paths, compare AVERAGE(C2:C10001) with analytic mean106.1837; COUNTIF(D2:D10001,\"<0\")/10000 estimates P(loss). Correlated normals ZB=ρZA+√(1−ρ²)ε for independent standard normal ZA,ε. N assets use Cholesky L with LLᵀ=Σ. Monte Carlo SE(mean)=s/√N for IID paths; probability SE=√(p(1−p)/N). 1800/10000 losses give18%, SE0.3842 pp, approximate95% simulation interval17.247–18.753%. This excludes model risk. Physical drift is for forecasts; risk-neutral drift for appropriate pricing. Use a seed or freeze draws for reproduction, increase N and check convergence."
+    },
+    {
+      "title": "11.1 Big data và financial data pipeline|11.1 Big data and financial data pipeline",
+      "text": "Big data thường mô tả volume, velocity, variety, veracity và value. Structured data như bảng giá và filings XBRL; semi-structured như JSON/XML; unstructured như transcript, ảnh và tin. Alternative data như foot traffic hoặc satellite data cần kiểm license, privacy, representativeness, timestamp và MNPI. Pipeline: collect→validate schema→deduplicate→align timestamps/currency→handle missingness→feature engineering→train→validate→deploy→monitor. Missing value khác zero; forward-fill chỉ khi thông tin đã thực sự biết. Point-in-time data lưu publication timestamp, revisions và historical universe, tránh look-ahead/survivorship. Fintech ứng dụng fraud detection, credit scoring, robo-advice, execution và compliance. Ví dụ dự báo earnings surprise: dùng transcript công khai trước decision, không dùng actual EPS chỉ công bố sau; so baseline consensus, đo error và net economic value. Data lineage ghi nguồn, transformations, quyền truy cập và version.|Big data is often described by volume, velocity, variety, veracity and value. Structured data include prices and XBRL tables; semi-structured JSON/XML; unstructured transcripts, images and news. Alternative data such as foot traffic or satellite data require licensing, privacy, representativeness, timestamps and MNPI checks. Pipeline: collect→validate schema→deduplicate→align dates/currency→handle missingness→feature engineering→train→validate→deploy→monitor. Missing is not zero; forward-fill only when information was available. Point-in-time data record publication timestamps, revisions and historical universe to avoid look-ahead/survivorship. Fintech applications include fraud detection, credit scoring, robo-advice, execution and compliance. For earnings-surprise forecasts, use public transcripts available before decision, not later realized EPS; compare consensus baseline, errors and net economic value. Data lineage records sources, transformations, access and versions."
+    },
+    {
+      "title": "11.2 Machine learning và model evaluation|11.2 Machine learning and model evaluation",
+      "text": "AI rộng hơn ML; machine learning học patterns từ data, deep learning dùng neural networks nhiều layers. Supervised learning có labels: regression dự báo continuous (EPS), classification dự báo class (default). Unsupervised learning không labels: clustering nhóm cổ phiếu, dimensionality reduction như PCA; reinforcement learning tối ưu policy theo rewards qua interactions, có rủi ro simulator mismatch. Linear/logistic models dễ diễn giải hơn nhiều tree ensembles; decision trees split features, random forest kết hợp trees để giảm variance, boosting học tuần tự sửa errors. Không mặc định complex model tốt hơn. Train fit parameters, validation chọn hyperparameters, test untouched đánh giá cuối; financial time series dùng chronological/walk-forward split, fit scaling/imputation chỉ trên train. Data leakage là dùng future hoặc target-derived features không có lúc dự báo. Overfitting train tốt nhưng test kém; underfitting cả hai kém; regularization, simpler features và cross-validation phù hợp giúp. Regression metrics MAE=mean abs error, RMSE=sqrt(mean squared error); RMSE phạt large errors mạnh hơn. Classification: TP,FP,TN,FN; precision=TP/(TP+FP), recall=TP/(TP+FN), accuracy=(TP+TN)/N. 100 cases, TP8 FP12 TN78 FN2: accuracy86%, precision40%, recall80%; baseline all-negative90% accuracy nên accuracy không đủ với imbalance. Chọn threshold theo cost, calibration, fairness, explainability và monitoring drift; net strategy performance phải tính fees/slippage.|AI is broader than ML; machine learning learns patterns from data, deep learning uses multilayer neural networks. Supervised learning has labels: regression for continuous EPS, classification for default classes. Unsupervised learning lacks labels: clustering stocks, dimensionality reduction such as PCA; reinforcement learning optimizes policies through rewards and interactions, with simulator mismatch risk. Linear/logistic models are often more interpretable than tree ensembles; trees split features, random forests combine trees to reduce variance, boosting sequentially corrects errors. Complexity is not automatically better. Train fits parameters, validation chooses hyperparameters, untouched test evaluates final performance; financial series use chronological/walk-forward splits, fitting scaling/imputation only on train. Data leakage uses future or target-derived information unavailable at prediction. Overfitting is strong train/weak test, underfitting weak both; regularization, simpler features and appropriate cross-validation help. Regression MAE=mean absolute error, RMSE=sqrt(mean squared error); RMSE penalizes large errors more. Classification TP,FP,TN,FN; precision=TP/(TP+FP), recall=TP/(TP+FN), accuracy=(TP+TN)/N. 100 cases, TP8 FP12 TN78 FN2: accuracy86%, precision40%, recall80%; all-negative baseline achieves90% accuracy, so imbalance matters. Choose thresholds by costs, calibration, fairness, explainability and drift; net strategies require costs/slippage."
+    },
+    {
+      "title": "11.3 LLM, NLP và kiểm soát rủi ro|11.3 LLMs, NLP and risk controls",
+      "text": "Natural language processing (NLP) xử lý văn bản: sentiment, entity extraction, topic classification, summarization. Large language model (LLM) dự đoán token từ context đã học; tokens không nhất thiết là từ, context window có giới hạn. Transformer attention mô hình quan hệ tokens; embedding là vector biểu diễn similarity. Retrieval-augmented generation (RAG) lấy tài liệu liên quan đưa vào context; không bảo đảm câu trả lời đúng, cần verify passages, as-of date, citations và calculations. Hallucination là output có vẻ hợp lý nhưng không có căn cứ; prompt injection từ tài liệu không đáng tin có thể làm model làm sai nhiệm vụ. Financial use: trích management guidance từ earnings call, so tone qua quý, hỗ trợ research draft, không tự động xem narrative là fact hoặc trade signal. Quy trình: chỉ input dữ liệu được phép, giữ source citation, dùng deterministic calculation cho ratios, analyst review, record versions, access controls, redaction, test bias và monitor drift. Không nhập MNPI hoặc confidential client data vào công cụ không được cấp phép. Model-generated recommendation cần suitability và compliance; người chịu trách nhiệm vẫn phải review. Ví dụ LLM ghi revenue 120 khi filing thực ghi 102: đối chiếu source table, sửa trước dùng forecast, log lỗi. PSM chính thức là yêu cầu riêng, bài thực hành này không thay thế.|Natural language processing (NLP) handles text: sentiment, entity extraction, topic classification and summarization. A large language model (LLM) predicts tokens given learned context; tokens need not be words and context windows are finite. Transformer attention models token relationships; embeddings are vector similarity representations. Retrieval-augmented generation (RAG) adds retrieved material to context; it does not guarantee accuracy, so verify passages, as-of dates, citations and calculations. Hallucinations are plausible unsupported outputs; prompt injection from untrusted documents can divert tasks. Finance uses include extracting guidance, comparing quarterly tone, drafting research, not automatically treating narratives as facts or trading signals. Workflow: authorized inputs, source citations, deterministic ratio calculations, analyst review, version records, access controls, redaction, bias tests and drift monitoring. Never put MNPI or confidential client data into unauthorized tools. Recommendations need suitability and compliance review. If an LLM reports revenue120 when filing says102, verify the table, correct before forecasting and log the error. Official PSM completion remains a separate requirement."
+    }
+  ]
+};
+  const quant4Questions={
+  "probability": [
+    {
+      "id": "q2027-advancedquant-1",
+      "question": "A mean10%, B5%, weights60/40. Expected return?|A mean10%, B5%, weights60/40. Expected return?",
+      "options": [
+        "7%",
+        "8%",
+        "9%"
+      ],
+      "correct": 1,
+      "explanation": "0,6×10+0,4×5=8%.|0.6×10+0.4×5=8%."
+    },
+    {
+      "id": "q2027-advancedquant-2",
+      "question": "SD20%/10%, corr0,25. Covariance?|SD20%/10%, corr0.25. Covariance?",
+      "options": [
+        "0.005",
+        "0.05",
+        "0.025"
+      ],
+      "correct": 0,
+      "explanation": "0,25×0,2×0,1=0,005.|0.25×0.2×0.1=0.005."
+    },
+    {
+      "id": "q2027-advancedquant-3",
+      "question": "Cùng dữ liệu, weights50/50. Portfolio SD?|Same data, equal weights. Portfolio SD?",
+      "options": [
+        "15%",
+        "10%",
+        "12.25%"
+      ],
+      "correct": 2,
+      "explanation": "Variance0,015, căn bậc hai.|Variance0.015, take square root."
+    },
+    {
+      "id": "q2027-advancedquant-4",
+      "question": "GMV weight A với variance0,04/0,01, cov0,005?|GMV weight A with variances0.04/0.01, cov0.005?",
+      "options": [
+        "25%",
+        "12.5%",
+        "50%"
+      ],
+      "correct": 1,
+      "explanation": "(0,01−0,005)/(0,04+0,01−0,01).|(0.01−0.005)/(0.04+0.01−0.01)."
+    },
+    {
+      "id": "q2027-advancedquant-5",
+      "question": "GMV variance với A12,5%, B87,5%?|GMV variance with A12.5%, B87.5%?",
+      "options": [
+        "0.009375",
+        "0.015",
+        "0.005"
+      ],
+      "correct": 0,
+      "explanation": "Tính cả cross term.|Include cross term."
+    },
+    {
+      "id": "q2027-advancedquant-6",
+      "question": "Rf2%, risky mean8%, SD15%. CAL slope?|Rf2%, risky mean8%, SD15%. CAL slope?",
+      "options": [
+        "0.5333",
+        "0.15",
+        "0.4"
+      ],
+      "correct": 2,
+      "explanation": "(0,08−0,02)/0,15.|(0.08−0.02)/0.15."
+    },
+    {
+      "id": "q2027-advancedquant-7",
+      "question": "Cùng CAL, A=3. Optimal risky weight?|Same CAL, A=3. Optimal risky weight?",
+      "options": [
+        "88.89%",
+        "66.67%",
+        "100%"
+      ],
+      "correct": 0,
+      "explanation": "0,06/(3×0,15²).|0.06/(3×0.15²)."
+    },
+    {
+      "id": "q2027-advancedquant-8",
+      "question": "CML dùng thước đo risk nào?|Which risk measure does CML use?",
+      "options": [
+        "Beta",
+        "Total portfolio SD",
+        "Residual variance"
+      ],
+      "correct": 1,
+      "explanation": "CML dùng SD cho efficient portfolios, SML dùng beta.|CML uses SD for efficient portfolios; SML uses beta."
+    }
+  ],
+  "regression": [
+    {
+      "id": "q2027-advancedquant-15",
+      "question": "X1,2,3,4; Y2,3,5,6. OLS slope?|X1,2,3,4; Y2,3,5,6. OLS slope?",
+      "options": [
+        "0.5",
+        "2",
+        "1.4"
+      ],
+      "correct": 2,
+      "explanation": "Sxy7/Sxx5.|Sxy7/Sxx5."
+    },
+    {
+      "id": "q2027-advancedquant-16",
+      "question": "Cùng dữ liệu, intercept?|Same data, intercept?",
+      "options": [
+        "0.5",
+        "1.4",
+        "4"
+      ],
+      "correct": 0,
+      "explanation": "4−1,4×2,5=0,5.|4−1.4×2.5=0.5."
+    },
+    {
+      "id": "q2027-advancedquant-17",
+      "question": "SST10, SSE0,2. R²?|SST10, SSE0.2. R²?",
+      "options": [
+        "0.02",
+        "0.98",
+        "0.8"
+      ],
+      "correct": 1,
+      "explanation": "1−0,2/10.|1−0.2/10."
+    },
+    {
+      "id": "q2027-advancedquant-18",
+      "question": "n4, SSE0,2. SEE?|n4, SSE0.2. SEE?",
+      "options": [
+        "0.1",
+        "0.2236",
+        "0.3162"
+      ],
+      "correct": 2,
+      "explanation": "√(0,2/(4−2)).|√(0.2/(4−2))."
+    },
+    {
+      "id": "q2027-advancedquant-19",
+      "question": "MSR9,8, MSE0,1. F statistic?|MSR9.8, MSE0.1. F statistic?",
+      "options": [
+        "98",
+        "9.8",
+        "0.01"
+      ],
+      "correct": 0,
+      "explanation": "MSR/MSE.|MSR/MSE."
+    },
+    {
+      "id": "q2027-advancedquant-20",
+      "question": "Slope1,4, SEE0,31623, Sxx5. t for slope0?|Slope1.4, SEE0.31623, Sxx5. t for slope0?",
+      "options": [
+        "4.43",
+        "9.90",
+        "1.4"
+      ],
+      "correct": 1,
+      "explanation": "Slope/(SEE/√Sxx).|Slope/(SEE/√Sxx)."
+    },
+    {
+      "id": "q2027-advancedquant-21",
+      "question": "Predict X=5 với intercept0,5, slope1,4?|Predict X=5 with intercept0.5, slope1.4?",
+      "options": [
+        "5.5",
+        "7",
+        "7.5"
+      ],
+      "correct": 2,
+      "explanation": "0,5+1,4×5.|0.5+1.4×5."
+    },
+    {
+      "id": "q2027-advancedquant-22",
+      "question": "Prediction interval cho observation mới so với CI của mean?|New-observation prediction interval versus mean CI?",
+      "options": [
+        "Rộng hơn|Wider",
+        "Hẹp hơn|Narrower",
+        "Bằng nhau|Equal"
+      ],
+      "correct": 0,
+      "explanation": "Có thêm residual noise.|Includes new residual noise."
+    },
+    {
+      "id": "q2027-advancedquant-23",
+      "question": "Residual fan shape gợi ý?|Residual fan shape suggests?",
+      "options": [
+        "Perfect fit",
+        "Heteroskedasticity",
+        "Zero slope"
+      ],
+      "correct": 1,
+      "explanation": "Conditional error variance thay đổi.|Conditional error variance varies."
+    },
+    {
+      "id": "q2027-advancedquant-24",
+      "question": "Log-log slope1,2. X tăng1%, median Y tăng xấp xỉ?|Log-log slope1.2. X rises1%, median Y rises approximately?",
+      "options": [
+        "0.12%",
+        "12%",
+        "1.2%"
+      ],
+      "correct": 2,
+      "explanation": "Slope là elasticity.|Slope is elasticity."
+    },
+    {
+      "id": "q2027-advancedquant-25",
+      "question": "Rf3%, market mean8%, beta1,3. CAPM return?|Rf3%, market mean8%, beta1.3. CAPM return?",
+      "options": [
+        "9.5%",
+        "10.4%",
+        "6.5%"
+      ],
+      "correct": 0,
+      "explanation": "3%+1,3×5%=9,5%.|3%+1.3×5%=9.5%."
+    },
+    {
+      "id": "q2027-advancedquant-26",
+      "question": "Excess return means X1%,Y2%, beta1,3. Alpha?|Excess-return means X1%,Y2%, beta1.3. Alpha?",
+      "options": [
+        "1.3%",
+        "0.7%",
+        "2%"
+      ],
+      "correct": 1,
+      "explanation": "2−1,3×1=0,7%.|2−1.3×1=0.7%."
+    }
+  ],
+  "model-governance": [
+    {
+      "id": "q2027-advancedquant-9",
+      "question": "Losses −3000,−2000,0,1000,4000. Nearest-rank 80% VaR?|Losses −3000,−2000,0,1000,4000. Nearest-rank 80% VaR?",
+      "options": [
+        "4000",
+        "0",
+        "1000"
+      ],
+      "correct": 2,
+      "explanation": "Rank ceil(0,8×5)=4.|Rank ceil(0.8×5)=4."
+    },
+    {
+      "id": "q2027-advancedquant-10",
+      "question": "Bootstrap thông thường lấy mẫu thế nào?|How does ordinary bootstrap sample?",
+      "options": [
+        "Không hoàn lại|Without replacement",
+        "Có hoàn lại|With replacement",
+        "Chỉ lấy tails|Only tails"
+      ],
+      "correct": 1,
+      "explanation": "Cho phép quan sát lặp lại.|Repeated observations are allowed."
+    },
+    {
+      "id": "q2027-advancedquant-11",
+      "question": "Resample −4,−4,0,3,3%. Mean?|Resample −4,−4,0,3,3%. Mean?",
+      "options": [
+        "−0.4%",
+        "0%",
+        "−1%"
+      ],
+      "correct": 0,
+      "explanation": "Tổng−2 chia5.|Sum−2 divided by5."
+    },
+    {
+      "id": "q2027-advancedquant-12",
+      "question": "GBM S0=100, μ6%, σ20%, T1, Z0. Price?|GBM S0=100, μ6%, σ20%, T1, Z0. Price?",
+      "options": [
+        "106.18",
+        "100",
+        "104.08"
+      ],
+      "correct": 2,
+      "explanation": "100exp(0,06−0,02).|100exp(0.06−0.02)."
+    },
+    {
+      "id": "q2027-advancedquant-13",
+      "question": "Monte Carlo p18%, N10000. Simulation SE in pp?|Monte Carlo p18%, N10000. Simulation SE in pp?",
+      "options": [
+        "1.8",
+        "0.384",
+        "0.18"
+      ],
+      "correct": 1,
+      "explanation": "100√(0,18×0,82/10000).|100√(0.18×0.82/10000)."
+    },
+    {
+      "id": "q2027-advancedquant-14",
+      "question": "Tăng paths gấp4, Monte Carlo SE?|Quadruple IID paths, Monte Carlo SE?",
+      "options": [
+        "Giảm nửa|Halves",
+        "Giảm còn 1/4|Quarters",
+        "Không đổi|Unchanged"
+      ],
+      "correct": 0,
+      "explanation": "SE tỷ lệ 1/√N.|SE scales with 1/√N."
+    },
+    {
+      "id": "q2027-advancedquant-27",
+      "question": "Dự báo default có labels là loại ML nào?|Default prediction with labels is which ML type?",
+      "options": [
+        "Unsupervised",
+        "Reinforcement",
+        "Supervised classification"
+      ],
+      "correct": 2,
+      "explanation": "Nhãn default/nondefault là target class.|Default/nondefault is a class label."
+    },
+    {
+      "id": "q2027-advancedquant-28",
+      "question": "TP8 FP12 TN78 FN2. Precision?|TP8 FP12 TN78 FN2. Precision?",
+      "options": [
+        "40%",
+        "80%",
+        "86%"
+      ],
+      "correct": 0,
+      "explanation": "8/(8+12)=40%.|8/(8+12)=40%."
+    },
+    {
+      "id": "q2027-advancedquant-29",
+      "question": "Cùng confusion matrix, recall?|Same confusion matrix, recall?",
+      "options": [
+        "40%",
+        "80%",
+        "90%"
+      ],
+      "correct": 1,
+      "explanation": "8/(8+2)=80%.|8/(8+2)=80%."
+    },
+    {
+      "id": "q2027-advancedquant-30",
+      "question": "Feature dùng EPS công bố sau decision date là gì?|Feature uses EPS published after decision date. What issue?",
+      "options": [
+        "Regularization",
+        "Clustering",
+        "Data leakage"
+      ],
+      "correct": 2,
+      "explanation": "Thông tin tương lai không sẵn lúc dự báo.|Future information unavailable at prediction."
+    },
+    {
+      "id": "q2027-advancedquant-31",
+      "question": "Test set dùng để tune liên tục thì sao?|What if the test set is repeatedly used for tuning?",
+      "options": [
+        "Mất đánh giá độc lập|Loses independence",
+        "Tăng tính độc lập|Improves independence",
+        "Không ảnh hưởng|No effect"
+      ],
+      "correct": 0,
+      "explanation": "Test đã trở thành validation.|Test becomes validation."
+    },
+    {
+      "id": "q2027-advancedquant-32",
+      "question": "LLM có RAG thì điều gì đúng?|Which is true of an LLM with RAG?",
+      "options": [
+        "Không thể sai|Cannot err",
+        "Vẫn phải kiểm nguồn và số học|Verify sources and arithmetic",
+        "Thay thế compliance|Replaces compliance"
+      ],
+      "correct": 1,
+      "explanation": "Retrieval không bảo đảm grounding đúng.|Retrieval does not guarantee correct grounding."
+    }
+  ]
+};
+  for(const u of Object.keys(quant4Sections)){
+    chapters.quantitative[u].sections.push(...quant4Sections[u]);
+    chapters.quantitative[u].practice=[...(chapters.quantitative[u].practice||[]),...quant4Questions[u]];
+    chapters.quantitative[u].refs=[...new Set([...(chapters.quantitative[u].refs||[]),'quant2027','quantPortfolio','quantSimulation','quantRegression','quant2027Update'])];
+  }
+  sources.quantPortfolio=['CFA Institute · Portfolio Mathematics (2026 reference)','https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/portfolio-mathematics'];
+  sources.quantSimulation=['CFA Institute · Simulation Methods (2026 reference)','https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/simulation-methods'];
+  sources.quantRegression=['CFA Institute · Simple Linear Regression (2026 reference)','https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/simple-linear-regression'];
+  sources.quant2027Update=['CFA Institute · 2027 curriculum updates','https://www.cfainstitute.org/sites/default/files/curriculum-update-2027.pdf'];
   window.CFA_TEXTBOOK={chapters,sources,formulas,formatEquation};
 })();

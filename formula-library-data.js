@@ -1050,6 +1050,216 @@ window.CFA_FORMULA_DATA={
       "vars": "β tại alternative cụ thể.|β at a specific alternative.",
       "example": "β0,2:80%.|β0.2:80%.",
       "trap": "Không là 1−alpha.|Not 1−alpha."
+    },
+    {
+      "u": "probability",
+      "c": "quantitative",
+      "id": "q-port-mean",
+      "name": "Kỳ vọng danh mục|Portfolio expected return",
+      "eq": "E(R_p)=ΣwᵢE(Rᵢ)",
+      "vars": "Weights và returns cùng horizon.|Matched weights and return horizons.",
+      "example": "60%×10%+40%×5%=8%.|60%×10%+40%×5%=8%.",
+      "trap": "Không dùng average thiếu weights.|Do not ignore weights."
+    },
+    {
+      "u": "probability",
+      "c": "quantitative",
+      "id": "q-port-var2",
+      "name": "Phương sai hai tài sản|Two-asset variance",
+      "eq": "σ_p²=w_A²σ_A²+w_B²σ_B²+2w_Aw_BCov_AB",
+      "vars": "Weights full investment, matched moments.|Fully invested weights, matched moments.",
+      "example": "Equal weights, var0,04/0,01,cov0,005:0,015.|Equal weights, var0.04/0.01,cov0.005:0.015.",
+      "trap": "Có cross term.|Include cross term."
+    },
+    {
+      "u": "probability",
+      "c": "quantitative",
+      "id": "q-port-matrix",
+      "name": "Phương sai dạng ma trận|Portfolio variance matrix",
+      "eq": "σ_p²=wᵀΣw",
+      "vars": "Σ covariance positive semidefinite.|Σ covariance positive semidefinite.",
+      "example": "Hai assets equal weights:0,015 theo ví dụ.|Two assets equal weights:0.015 in example.",
+      "trap": "Không nhầm covariance và correlation matrix.|Do not confuse covariance and correlation matrices."
+    },
+    {
+      "u": "probability",
+      "c": "quantitative",
+      "id": "q-gmv2",
+      "name": "Trọng số GMV hai tài sản|Two-asset GMV weight",
+      "eq": "w_A=frac(σ_B²−Cov_AB;σ_A²+σ_B²−2Cov_AB)",
+      "vars": "Denominator dương; unconstrained full investment.|Positive denominator; unconstrained full investment.",
+      "example": "0,005/0,04=12,5%.|0.005/0.04=12.5%.",
+      "trap": "Long-only clip, không chia0.|Clip for long-only; no zero division."
+    },
+    {
+      "u": "probability",
+      "c": "quantitative",
+      "id": "q-target-weight",
+      "name": "Trọng số theo lợi suất mục tiêu|Target-return weight",
+      "eq": "w_A=frac(μ_t−μ_B;μ_A−μ_B)",
+      "vars": "Two assets, unequal means.|Two assets, unequal means.",
+      "example": "Target8%, means10%/5%:60%.|Target8%, means10%/5%:60%.",
+      "trap": "Target có thể infeasible long-only.|Target may be infeasible long-only."
+    },
+    {
+      "u": "probability",
+      "c": "quantitative",
+      "id": "q-utility",
+      "name": "Hữu dụng mean-variance|Mean-variance utility",
+      "eq": "U=E(R)−0.5Aσ²",
+      "vars": "Decimal returns, A risk aversion.|Decimal returns, A risk aversion.",
+      "example": "E8%,SD15%,A3:4,625%.|E8%,SD15%,A3:4.625%.",
+      "trap": "Không dùng số 8 thay0,08.|Use decimals."
+    },
+    {
+      "u": "probability",
+      "c": "quantitative",
+      "id": "q-cal",
+      "name": "Đường phân bổ vốn|Capital allocation line",
+      "eq": "E(R_c)=R_f+y(E(R_p)−R_f)",
+      "vars": "y risky weight, risk-free remainder.|y risky weight, risk-free remainder.",
+      "example": "Rf2%,Ep8%,y0,5:5%.|Rf2%,Ep8%,y0.5:5%.",
+      "trap": "Borrowing costs may differ.|Borrowing costs may differ."
+    },
+    {
+      "u": "probability",
+      "c": "quantitative",
+      "id": "q-opt-risky",
+      "name": "Tỷ trọng risky tối ưu|Optimal risky weight",
+      "eq": "y*=frac(E(R_p)−R_f;Aσ_p²)",
+      "vars": "A>0, variance>0, unconstrained mean-variance.|A>0, variance>0, unconstrained mean-variance.",
+      "example": "0,06/(3×0,15²)=88,89%.|0.06/(3×0.15²)=88.89%.",
+      "trap": "Áp bounds nếu có.|Apply bounds if required."
+    },
+    {
+      "u": "model-governance",
+      "c": "quantitative",
+      "id": "q-gbm",
+      "name": "Giá cuối kỳ GBM|GBM terminal price",
+      "eq": "S_T=S₀exp((μ−0.5σ²)T+σ√T Z)",
+      "vars": "Z standard normal, σ annual, T years.|Z standard normal, σ annual, T years.",
+      "example": "S₀100,μ6%,σ20%,T1,Z0:104,08.|S₀100,μ6%,σ20%,T1,Z0:104.08.",
+      "trap": "Physical vs risk-neutral drift.|Physical vs risk-neutral drift."
+    },
+    {
+      "u": "model-governance",
+      "c": "quantitative",
+      "id": "q-mc-prob-se",
+      "name": "Sai số chuẩn xác suất mô phỏng|Monte Carlo probability SE",
+      "eq": "SE=√(frac(p(1−p);N))",
+      "vars": "IID paths; p estimated probability.|IID paths; p estimated probability.",
+      "example": "p18%,N10000:0,3842 pp.|p18%,N10000:0.3842 pp.",
+      "trap": "Không bao gồm model risk.|Excludes model risk."
+    },
+    {
+      "u": "regression",
+      "c": "quantitative",
+      "id": "q-ols-slope",
+      "name": "Hệ số góc OLS|OLS slope",
+      "eq": "b₁=frac(Σ(Xᵢ−x̄)(Yᵢ−ȳ);Σ(Xᵢ−x̄)²)",
+      "vars": "Simple regression with intercept, Sxx>0.|Simple regression with intercept, Sxx>0.",
+      "example": "7/5=1,4.|7/5=1.4.",
+      "trap": "Không đảo X/Y.|Do not reverse X/Y."
+    },
+    {
+      "u": "regression",
+      "c": "quantitative",
+      "id": "q-ols-intercept",
+      "name": "Hệ số chặn OLS|OLS intercept",
+      "eq": "b₀=ȳ−b₁x̄",
+      "vars": "Sample means and slope.|Sample means and slope.",
+      "example": "4−1,4×2,5=0,5.|4−1.4×2.5=0.5.",
+      "trap": "X0 có thể ngoài sample.|X0 may be outside sample."
+    },
+    {
+      "u": "regression",
+      "c": "quantitative",
+      "id": "q-rsquare",
+      "name": "Hệ số xác định|Coefficient of determination",
+      "eq": "R²=1−frac(SSE;SST)",
+      "vars": "OLS intercept, SST>0.|OLS intercept, SST>0.",
+      "example": "1−0,2/10=0,98.|1−0.2/10=0.98.",
+      "trap": "Không chứng minh forecast/causality.|Not proof of forecast or causality."
+    },
+    {
+      "u": "regression",
+      "c": "quantitative",
+      "id": "q-see",
+      "name": "Sai số chuẩn hồi quy|Standard error of estimate",
+      "eq": "SEE=√(frac(SSE;n−2))",
+      "vars": "Simple regression intercept, n>2.|Simple regression intercept, n>2.",
+      "example": "√(0,2/2)=0,3162.|√(0.2/2)=0.3162.",
+      "trap": "Không dùng n−1.|Do not use n−1."
+    },
+    {
+      "u": "regression",
+      "c": "quantitative",
+      "id": "q-anova-f",
+      "name": "Thống kê F hồi quy|Regression F statistic",
+      "eq": "F=frac(MSR;MSE)",
+      "vars": "Simple regression df1,n−2, classical errors for exact F.|Simple regression df1,n−2, classical errors for exact F.",
+      "example": "9,8/0,1=98.|9.8/0.1=98.",
+      "trap": "F=t² chỉ one slope cùng assumptions.|F=t² for one slope under matched assumptions."
+    },
+    {
+      "u": "regression",
+      "c": "quantitative",
+      "id": "q-slope-se",
+      "name": "Sai số chuẩn hệ số góc|Slope standard error",
+      "eq": "SE(b₁)=frac(SEE;√Sxx)",
+      "vars": "Classical homoskedastic simple regression.|Classical homoskedastic simple regression.",
+      "example": "0,31623/√5=0,14142.|0.31623/√5=0.14142.",
+      "trap": "Robust SE khác công thức này.|Robust SE differs."
+    },
+    {
+      "u": "regression",
+      "c": "quantitative",
+      "id": "q-prediction-se",
+      "name": "Sai số chuẩn dự báo quan sát|Individual prediction SE",
+      "eq": "SE_pred=SEE×√(1+frac(1;n)+frac((x*−x̄)²;Sxx))",
+      "vars": "Independent new observation, valid model.|Independent new observation, valid model.",
+      "example": "SEE√2,5=0,5.|SEE√2.5=0.5.",
+      "trap": "Mean CI bỏ số1 đầu.|Mean CI omits leading1."
+    },
+    {
+      "u": "regression",
+      "c": "quantitative",
+      "id": "q-capm-alpha",
+      "name": "Alpha hồi quy thị trường|Market regression alpha",
+      "eq": "α=ȳ−βx̄",
+      "vars": "X market excess, Y asset excess.|X market excess, Y asset excess.",
+      "example": "2%−1,3×1%=0,7%.|2%−1.3×1%=0.7%.",
+      "trap": "Không tự cộng alpha vào CAPM hurdle.|Do not automatically add alpha to CAPM hurdle."
+    },
+    {
+      "u": "model-governance",
+      "c": "quantitative",
+      "id": "q-precision",
+      "name": "Độ chính xác dự báo dương|Classification precision",
+      "eq": "Precision=frac(TP;TP+FP)",
+      "vars": "Denominator>0.|Denominator>0.",
+      "example": "8/20=40%.|8/20=40%.",
+      "trap": "Khác recall.|Not recall."
+    },
+    {
+      "u": "model-governance",
+      "c": "quantitative",
+      "id": "q-recall",
+      "name": "Độ bao phủ dương|Classification recall",
+      "eq": "Recall=frac(TP;TP+FN)",
+      "vars": "Denominator>0.|Denominator>0.",
+      "example": "8/10=80%.|8/10=80%.",
+      "trap": "Khác accuracy.|Not accuracy."
+    },
+    {
+      "u": "model-governance",
+      "c": "quantitative",
+      "id": "q-rmse",
+      "name": "Căn sai số bình phương trung bình|Root mean squared error",
+      "eq": "RMSE=√(frac(Σ(yᵢ−ŷᵢ)²;n))",
+      "vars": "n>0, matched predicted/actual.|n>0, matched predicted/actual.",
+      "example": "Errors−1,3:√5≈2,236.|Errors−1,3:√5≈2.236.",
+      "trap": "Out-of-sample and matched horizon.|Out-of-sample and matched horizon."
     }
   ],
   "meta": {
