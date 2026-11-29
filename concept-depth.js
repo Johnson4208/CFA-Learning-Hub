@@ -15,7 +15,8 @@ window.CFA_CONCEPT_DEPTH=[
       "noncash-financing",
       "book-equity"
     ],
-    "refs": []
+    "refs": [],
+    "preview": "Vốn góp (paid-in capital) là phần vốn do chủ sở hữu đóng góp, ví dụ tiền, tài sản hoặc đối giá đủ điều kiện khi phát hành cổ phần.|Contributed (paid-in) capital represents capital contributed by owners, for example cash, assets or qualifying consideration on share issuance."
   },
   {
     "course": "business-foundations",
@@ -38,7 +39,8 @@ window.CFA_CONCEPT_DEPTH=[
         "IAS 7",
         "https://www.ifrs.org/issued-standards/list-of-standards/ias-7-statement-of-cash-flows/"
       ]
-    ]
+    ],
+    "preview": "Doanh nghiệp nhận PPE hoặc tài sản phi tiền mặt để đổi lấy cổ phần của chính mình.|A company receives PPE or other noncash assets in exchange for its own shares."
   },
   {
     "course": "business-foundations",
@@ -59,7 +61,8 @@ window.CFA_CONCEPT_DEPTH=[
         "IFRIC 19",
         "https://www.ifrs.org/issued-standards/list-of-standards/ifric-19-extinguishing-financial-liabilities-with-equity-instruments/"
       ]
-    ]
+    ],
+    "preview": "Chủ nợ nhận equity instruments để xóa một phần/toàn bộ nợ tài chính.|A creditor accepts equity instruments to extinguish financial debt in whole or part."
   },
   {
     "course": "business-foundations",
@@ -73,7 +76,8 @@ window.CFA_CONCEPT_DEPTH=[
       "primary-secondary",
       "retained-earnings"
     ],
-    "refs": []
+    "refs": [],
+    "preview": "Share capital thường ghi theo par/stated value; share premium/APIC là phần góp vượt số đó trong hệ thống phù hợp.|Share capital commonly records par/stated value; share premium/APIC captures contributions above that in applicable systems."
   },
   {
     "course": "business-foundations",
@@ -87,7 +91,8 @@ window.CFA_CONCEPT_DEPTH=[
       "oci",
       "treasury-stock"
     ],
-    "refs": []
+    "refs": [],
+    "preview": "Lợi nhuận tích lũy trừ phân phối và các điều chỉnh liên quan; không phải tiền mặt.|Accumulated earnings less distributions and related adjustments; not cash. OCI and treasury shares can change equity without immediately passing through retained earnings."
   },
   {
     "course": "business-foundations",
@@ -106,7 +111,8 @@ window.CFA_CONCEPT_DEPTH=[
         "IAS 32",
         "https://www.ifrs.org/issued-standards/list-of-standards/ias-32-financial-instruments-presentation/"
       ]
-    ]
+    ],
+    "preview": "Mua lại cổ phần của mình thường giảm cash và equity. IAS 32 khấu trừ treasury shares khỏi equity và không ghi lãi/lỗ từ mua bán/hủy equity của chính mình vào P&L.|Repurchasing own shares generally reduces cash and equity."
   },
   {
     "course": "business-foundations",
@@ -120,7 +126,8 @@ window.CFA_CONCEPT_DEPTH=[
       "incremental-cash-flow",
       "gmv-take-rate"
     ],
-    "refs": []
+    "refs": [],
+    "preview": "Gross margin dựa trên doanh thu trừ COGS; contribution margin dựa trên doanh thu trừ biến phí liên quan quyết định.|Gross margin uses revenue less COGS; contribution margin uses revenue less decision-relevant variable costs."
   },
   {
     "course": "business-foundations",
@@ -134,7 +141,8 @@ window.CFA_CONCEPT_DEPTH=[
       "incremental-roic",
       "vertical-integration"
     ],
-    "refs": []
+    "refs": [],
+    "preview": "Switching cost là chi phí đổi nhà cung cấp; network effect làm sản phẩm có giá trị hơn khi thêm người dùng; scale giảm chi phí đơn vị.|Switching costs impede changing suppliers; network effects increase user value as users join; scale lowers unit cost."
   },
   {
     "course": "business-foundations",
@@ -148,7 +156,8 @@ window.CFA_CONCEPT_DEPTH=[
       "incremental-cash-flow",
       "shutdown-exit"
     ],
-    "refs": []
+    "refs": [],
+    "preview": "Định phí chỉ cố định trong phạm vi công suất; vượt ngưỡng có thể phát sinh định phí bậc thang.|Fixed costs are fixed within relevant capacity; expansion can add step costs. DOL depends on current EBIT."
   },
   {
     "course": "business-foundations",
@@ -161,7 +170,8 @@ window.CFA_CONCEPT_DEPTH=[
       "capital-stack",
       "terminal-value"
     ],
-    "refs": []
+    "refs": [],
+    "preview": "Từ operating EV trừ debt/preferred claims, cộng nonoperating assets chưa tính, xử lý NCI nhất quán.|From operating EV deduct debt/preferred claims, add excluded nonoperating assets and handle NCI consistently."
   },
   {
     "course": "corporate-law",
@@ -175,7 +185,8 @@ window.CFA_CONCEPT_DEPTH=[
       "capital-stack",
       "holding-subsidiary"
     ],
-    "refs": []
+    "refs": [],
+    "preview": "Công ty là pháp nhân sở hữu tài sản và nghĩa vụ riêng. Limited liability không xóa bảo lãnh cá nhân, sai phạm hoặc ngoại lệ theo luật.|An entity owns its own property and liabilities. Limited liability does not remove personal guarantees, wrongdoing or legal exceptions."
   },
   {
     "course": "corporate-law",
@@ -189,7 +200,8 @@ window.CFA_CONCEPT_DEPTH=[
       "board-independence",
       "ratification"
     ],
-    "refs": []
+    "refs": [],
+    "preview": "Actual authority là ủy quyền thực tế; apparent authority có thể phát sinh từ biểu hiện của principal khiến bên thứ ba tin hợp lý, tùy luật.|Actual authority arises from authorization; apparent authority may arise from principal manifestations inducing reasonable third-party belief, subject to law."
   },
   {
     "course": "corporate-law",
@@ -203,7 +215,8 @@ window.CFA_CONCEPT_DEPTH=[
       "agency-authority",
       "segregation-duties"
     ],
-    "refs": []
+    "refs": [],
+    "preview": "Independent directors giúp giám sát; giao dịch bên liên quan cần review giá, phê duyệt và disclosure phù hợp.|Independent directors support oversight; related-party transactions need terms, approval and disclosure review."
   },
   {
     "course": "corporate-law",
@@ -220,7 +233,8 @@ window.CFA_CONCEPT_DEPTH=[
       "pre-post-money",
       "anti-dilution"
     ],
-    "refs": []
+    "refs": [],
+    "preview": "Pha loãng tỷ lệ khác pha loãng giá trị; quyền ưu tiên mua phụ thuộc điều lệ/luật.|Percentage dilution differs from value dilution; pre-emption depends on charter/law."
   },
   {
     "course": "corporate-law",
@@ -235,7 +249,8 @@ window.CFA_CONCEPT_DEPTH=[
       "liquidation-preference",
       "going-concern"
     ],
-    "refs": []
+    "refs": [],
+    "preview": "Secured, unsecured, subordinated debt, preferred và common có thứ tự quyền đòi khác nhau; collateral, hợp đồng và luật quyết định.|Secured, unsecured, subordinated debt, preferred and common have different claim priorities; collateral, contract and law govern."
   },
   {
     "course": "accounting-foundations",
@@ -250,7 +265,8 @@ window.CFA_CONCEPT_DEPTH=[
       "capitalization",
       "contra-account"
     ],
-    "refs": []
+    "refs": [],
+    "preview": "Debit/Credit là hai bên bút toán, không phải tốt/xấu hay tiền vào/ra. Assets/expenses thường tăng debit; liabilities/equity/revenue tăng credit; contra-account có số dư ngược.|Debit/credit are entry sides, not good/bad or cash flows."
   },
   {
     "course": "accounting-foundations",
@@ -269,7 +285,8 @@ window.CFA_CONCEPT_DEPTH=[
         "IAS 7",
         "https://www.ifrs.org/issued-standards/list-of-standards/ias-7-statement-of-cash-flows/"
       ]
-    ]
+    ],
+    "preview": "IAS 7 loại giao dịch đầu tư/tài trợ không dùng tiền/cash equivalents khỏi báo cáo dòng tiền, công bố thích hợp nơi khác.|IAS 7 excludes investing/financing transactions without cash/equivalents from cash-flow statement and requires appropriate disclosure elsewhere."
   },
   {
     "course": "accounting-foundations",
@@ -282,7 +299,8 @@ window.CFA_CONCEPT_DEPTH=[
       "retained-earnings",
       "financial-instrument-classification"
     ],
-    "refs": []
+    "refs": [],
+    "preview": "OCI là thu nhập/chi phí ngoài P&L theo chuẩn mực; accumulated OCI thuộc equity. Một số khoản recycle về P&L, số khác không.|OCI records income/expense outside P&L as standards require; accumulated OCI is equity."
   },
   {
     "course": "accounting-foundations",
@@ -296,7 +314,8 @@ window.CFA_CONCEPT_DEPTH=[
       "cash-conversion",
       "revenue-cutoff"
     ],
-    "refs": []
+    "refs": [],
+    "preview": "Receivable là quyền thu vô điều kiện ngoài passage of time; contract asset phụ thuộc điều kiện khác; contract liability khi nhận/đến hạn tiền trước transfer.|Receivable is unconditional except time; contract asset depends on more conditions; contract liability arises when payment is received/due before transfer."
   },
   {
     "course": "accounting-foundations",
@@ -313,7 +332,8 @@ window.CFA_CONCEPT_DEPTH=[
       "estimate-vs-error",
       "rou-lease"
     ],
-    "refs": []
+    "refs": [],
+    "preview": "Vốn hóa khi đủ điều kiện ghi nhận tài sản; khấu hao PPE khi sẵn sàng sử dụng. Repair thường expense; impairment khác depreciation, xử lý theo recoverable amount và chuẩn mực.|Capitalize qualifying assets; depreciate PPE when available for use. Repairs normally expensed; impairment differs from depreciation and follows recoverable amount/standards."
   },
   {
     "course": "accounting-foundations",
@@ -326,7 +346,8 @@ window.CFA_CONCEPT_DEPTH=[
       "cash-conversion",
       "valuation-multiples"
     ],
-    "refs": []
+    "refs": [],
+    "preview": "Chuẩn hóa loại khoản thực sự bất thường, nhưng restructuring lặp lại có thể recurring; stock compensation có chi phí kinh tế/dilution dù phi tiền mặt.|Normalize genuinely unusual items; repeated restructuring may be recurring; stock compensation has economic cost/dilution despite being noncash."
   },
   {
     "course": "ethics",
@@ -340,7 +361,8 @@ window.CFA_CONCEPT_DEPTH=[
       "mosaic-theory",
       "dissociation"
     ],
-    "refs": []
+    "refs": [],
+    "preview": "Xác định facts, affected parties, quy định và conflict; dùng yêu cầu nghiêm hơn khi luật và CFA Standards khác nhau nếu áp dụng; dissociate nếu không thể ngăn vi phạm.|Identify facts, parties, rules and conflicts; follow more stringent applicable requirement when law and Standards differ; dissociate if violations cannot be prevented."
   },
   {
     "course": "ethics",
@@ -354,7 +376,8 @@ window.CFA_CONCEPT_DEPTH=[
       "research-records",
       "public-dissemination"
     ],
-    "refs": []
+    "refs": [],
+    "preview": "Có thể kết hợp public và immaterial nonpublic để suy luận; không dùng MNPI. Materiality xét ảnh hưởng với reasonable investor.|Combine public and immaterial nonpublic information to infer conclusions; do not use MNPI."
   },
   {
     "course": "ethics",
@@ -367,7 +390,8 @@ window.CFA_CONCEPT_DEPTH=[
       "trade-priority",
       "ips-constraints"
     ],
-    "refs": []
+    "refs": [],
+    "preview": "Cơ hội công bằng trong khuyến nghị/phân bổ, không nhất thiết dịch vụ giống nhau.|Fair opportunities in recommendations/allocation, not necessarily identical services."
   },
   {
     "course": "ethics",
@@ -380,7 +404,8 @@ window.CFA_CONCEPT_DEPTH=[
       "model-validation",
       "terminal-value"
     ],
-    "refs": []
+    "refs": [],
+    "preview": "Khuyến nghị cần nguồn đáng tin, research đủ và phân biệt fact/opinion. Vendor model không miễn trách nhiệm; lưu hồ sơ theo yêu cầu.|Recommendations need reliable sources, adequate research and fact/opinion distinction."
   },
   {
     "course": "ethics",
@@ -393,7 +418,8 @@ window.CFA_CONCEPT_DEPTH=[
       "fair-dealing",
       "mosaic-theory"
     ],
-    "refs": []
+    "refs": [],
+    "preview": "Giao dịch khách/employer ưu tiên hơn cá nhân theo Standards. Front-running tận dụng lệnh/recommendation chưa công bố; disclosure không tự hợp thức hóa.|Client/employer trades take priority over personal under Standards. Front-running exploits pending orders/recommendations; disclosure alone does not legitimize."
   },
   {
     "course": "quantitative",
@@ -406,7 +432,8 @@ window.CFA_CONCEPT_DEPTH=[
       "fisher-effect",
       "project-hurdle"
     ],
-    "refs": []
+    "refs": [],
+    "preview": "APR danh nghĩa khác EAR hiệu dụng; chiết khấu dòng tiền danh nghĩa bằng lãi suất danh nghĩa, dòng tiền thực bằng lãi suất thực.|APR differs from EAR; discount nominal cash flows at nominal rates and real cash flows at real rates."
   },
   {
     "course": "quantitative",
@@ -419,7 +446,8 @@ window.CFA_CONCEPT_DEPTH=[
       "expected-loss",
       "model-validation"
     ],
-    "refs": []
+    "refs": [],
+    "preview": "P(A given B) khác P(B given A). Bayes kết hợp prior, likelihood, marginal evidence; độc lập khác loại trừ nhau.|P(A given B) differs from P(B given A). Bayes combines prior, likelihood and marginal evidence; independence differs from mutual exclusivity."
   },
   {
     "course": "quantitative",
@@ -433,7 +461,8 @@ window.CFA_CONCEPT_DEPTH=[
       "model-validation",
       "bootstrap-resampling"
     ],
-    "refs": []
+    "refs": [],
+    "preview": "SD đo độ phân tán dữ liệu, SE đo bất định của ước lượng; mẫu lớn không tự loại bỏ selection bias.|SD measures data dispersion; SE measures estimator uncertainty; larger samples do not eliminate selection bias."
   },
   {
     "course": "quantitative",
@@ -447,7 +476,8 @@ window.CFA_CONCEPT_DEPTH=[
       "model-validation",
       "type-errors"
     ],
-    "refs": []
+    "refs": [],
+    "preview": "OLS cần exogeneity cho unbiasedness phù hợp. Heteroskedasticity/autocorrelation làm conventional SE sai; robust SE không sửa omitted-variable bias.|OLS needs suitable exogeneity for unbiasedness. Heteroskedasticity/autocorrelation can invalidate SE; robust SE cannot fix omitted-variable bias."
   },
   {
     "course": "quantitative",
@@ -461,7 +491,8 @@ window.CFA_CONCEPT_DEPTH=[
       "regression-diagnostics",
       "monte-carlo"
     ],
-    "refs": []
+    "refs": [],
+    "preview": "Backtest dùng point-in-time universe, dữ liệu sẵn tại trade date, phí và split thời gian.|Backtests need point-in-time universe, data available at trade date, costs and temporal split."
   },
   {
     "course": "economics",
@@ -475,7 +506,8 @@ window.CFA_CONCEPT_DEPTH=[
       "market-power",
       "cross-income-elasticity"
     ],
-    "refs": []
+    "refs": [],
+    "preview": "Elasticity đo phản ứng lượng theo giá ceteris paribus. Revenue khác profit; tối đa profit nội điểm MR=MC dưới điều kiện phù hợp.|Elasticity measures quantity response to price ceteris paribus. Revenue differs from profit; interior profit maximum MR=MC under conditions."
   },
   {
     "course": "economics",
@@ -488,7 +520,8 @@ window.CFA_CONCEPT_DEPTH=[
       "moat-evidence",
       "elasticity-margin"
     ],
-    "refs": []
+    "refs": [],
+    "preview": "Market power là khả năng định giá trên MC bền vững; concentration chỉ chỉ báo, còn substitutes, entry và buyer power.|Market power is sustainable pricing above MC; concentration is only an indicator, alongside substitutes, entry and buyer power."
   },
   {
     "course": "economics",
@@ -502,7 +535,8 @@ window.CFA_CONCEPT_DEPTH=[
       "credit-spread",
       "output-gap"
     ],
-    "refs": []
+    "refs": [],
+    "preview": "Leading indicators thường đi trước activity; coincident cùng lúc; lagging sau. Tight credit có thể giảm refinancing và investment trước sales; không dự báo chắc chắn.|Leading indicators precede activity, coincident move with it, lagging follow. Tight credit may reduce refinancing and investment before sales; not certain forecast."
   },
   {
     "course": "economics",
@@ -515,7 +549,8 @@ window.CFA_CONCEPT_DEPTH=[
       "discount-rate",
       "curve-forward"
     ],
-    "refs": []
+    "refs": [],
+    "preview": "Real rate=(1+i)/(1+π)−1; ex ante dùng kỳ vọng, ex post dùng thực tế. Chính sách truyền qua rates, credit, FX với độ trễ.|Real rate=(1+i)/(1+π)−1; ex ante expected inflation, ex post realized. Policy transmits through rates, credit, FX with lags."
   },
   {
     "course": "economics",
@@ -529,7 +564,8 @@ window.CFA_CONCEPT_DEPTH=[
       "forward-value-basis",
       "fx-exposures"
     ],
-    "refs": []
+    "refs": [],
+    "preview": "Covered parity liên hệ spot/forward/rates khi hedge trong no-arbitrage; uncovered là giả thuyết expected spot, không đảm bảo.|Covered parity links spot/forward/rates under hedged no-arbitrage; uncovered is expected-spot hypothesis, not guarantee."
   },
   {
     "course": "fsa",
@@ -543,7 +579,8 @@ window.CFA_CONCEPT_DEPTH=[
       "earnings-normalization",
       "common-size"
     ],
-    "refs": []
+    "refs": [],
+    "preview": "Flow cả kỳ chia stock thường cần average balance; match earnings với equity claims; âm/gần0 denominator có thể vô nghĩa.|Period flows over stocks usually need averages; match earnings with equity claims; negative/near-zero denominator can be uninformative."
   },
   {
     "course": "fsa",
@@ -556,7 +593,8 @@ window.CFA_CONCEPT_DEPTH=[
       "contract-assets",
       "deferred-tax"
     ],
-    "refs": []
+    "refs": [],
+    "preview": "IFRS15 nhận biết hợp đồng, obligations, price, allocation, ghi revenue khi/as chuyển control.|IFRS15 identifies contract, obligations, price, allocation and recognizes revenue when/as control transfers."
   },
   {
     "course": "fsa",
@@ -569,7 +607,8 @@ window.CFA_CONCEPT_DEPTH=[
       "capitalization",
       "performance-obligations"
     ],
-    "refs": []
+    "refs": [],
+    "preview": "Temporary differences carrying amount/tax base có thể tạo DTA/DTL; permanent differences không.|Temporary carrying/tax base differences may create DTA/DTL; permanent differences do not."
   },
   {
     "course": "fsa",
@@ -582,7 +621,8 @@ window.CFA_CONCEPT_DEPTH=[
       "capitalization",
       "ratio-denominator"
     ],
-    "refs": []
+    "refs": [],
+    "preview": "FIFO/weighted average và LIFO (US GAAP) là cost-flow assumptions. IFRS không cho LIFO; IAS2 lower cost/NRV, có thể reverse trong giới hạn.|FIFO/weighted average and US-GAAP LIFO are cost-flow assumptions. IFRS prohibits LIFO; IAS2 lower cost/NRV, limited reversal allowed."
   },
   {
     "course": "fsa",
@@ -596,7 +636,8 @@ window.CFA_CONCEPT_DEPTH=[
       "expected-loss",
       "sppi"
     ],
-    "refs": []
+    "refs": [],
+    "preview": "IFRS9 debt assets dựa business model/SPPI. Equity thường FVTPL; lựa chọn FVOCI không recycling cho equity đủ điều kiện không trading.|IFRS9 debt assets depend on business model/SPPI. Equity usually FVTPL; nonrecycling FVOCI election for eligible nontrading equity."
   },
   {
     "course": "fsa",
@@ -612,7 +653,8 @@ window.CFA_CONCEPT_DEPTH=[
       "factoring-recourse",
       "supplier-finance"
     ],
-    "refs": []
+    "refs": [],
+    "preview": "CFO khác profit vì accrual, noncash và classification. CFO/NI thấp có thể là tăng trưởng working capital hoặc thu nợ yếu; không chứng minh fraud.|CFO differs from profit through accruals, noncash items and classification. Low CFO/NI may reflect growth or poor collection; not proof of fraud."
   },
   {
     "course": "fsa",
@@ -625,7 +667,8 @@ window.CFA_CONCEPT_DEPTH=[
       "working-capital-cycle",
       "terminal-value"
     ],
-    "refs": []
+    "refs": [],
+    "preview": "Forecast sales từ volume×price; nối costs, working capital, capex, depreciation, debt/tax.|Forecast sales from volume×price; link costs, WC, capex, depreciation, debt/tax."
   },
   {
     "course": "corporate-finance",
@@ -639,7 +682,8 @@ window.CFA_CONCEPT_DEPTH=[
       "treasury-stock",
       "capital-allocation"
     ],
-    "refs": []
+    "refs": [],
+    "preview": "Agency costs do khác lợi ích principal/agent; monitoring, bonding, residual loss.|Agency costs arise from principal/agent conflicts; monitoring, bonding, residual loss."
   },
   {
     "course": "corporate-finance",
@@ -654,7 +698,8 @@ window.CFA_CONCEPT_DEPTH=[
       "incremental-cash-flow",
       "trade-credit-discount"
     ],
-    "refs": []
+    "refs": [],
+    "preview": "Accounting WC=CA−CL; valuation operating NWC thường loại cash, securities, interest-bearing debt và gồm operating receivables/inventory/payables.|Accounting WC=CA−CL; valuation operating NWC typically excludes cash, securities and interest-bearing debt, includes operating receivables/inventory/payables."
   },
   {
     "course": "corporate-finance",
@@ -668,7 +713,8 @@ window.CFA_CONCEPT_DEPTH=[
       "working-capital-cycle",
       "real-options"
     ],
-    "refs": []
+    "refs": [],
+    "preview": "Dùng cash flows sau thuế có và không có dự án. Loại sunk costs, gồm opportunity cost/cannibalization; không trừ interest nếu discount FCFF bằng WACC.|Use incremental after-tax with/without project flows. Exclude sunk costs, include opportunity cost/cannibalization; do not deduct interest with FCFF/WACC."
   },
   {
     "course": "corporate-finance",
@@ -683,7 +729,8 @@ window.CFA_CONCEPT_DEPTH=[
       "capital-allocation",
       "apv"
     ],
-    "refs": []
+    "refs": [],
+    "preview": "WACC target market weights dùng cho cash flow hoạt động rủi ro tương đương; cost of debt cận biên, tax shield sử dụng được.|Target market-weight WACC applies to comparable-risk operating flows; marginal debt cost, usable tax shield."
   },
   {
     "course": "corporate-finance",
@@ -699,7 +746,8 @@ window.CFA_CONCEPT_DEPTH=[
       "change-of-control",
       "eps-accretion"
     ],
-    "refs": []
+    "refs": [],
+    "preview": "Tái cấu trúc nợ thay đổi kỳ hạn, coupon hoặc chuyển nợ thành vốn chủ; giá trị M&A phụ thuộc synergy sau chi phí và premium.|Debt restructuring changes maturity, coupon or converts debt into equity; M&A value depends on synergy net of premium and integration costs."
   },
   {
     "course": "equity",
@@ -714,7 +762,8 @@ window.CFA_CONCEPT_DEPTH=[
       "trade-execution",
       "free-float"
     ],
-    "refs": []
+    "refs": [],
+    "preview": "Primary issuer phát hành nhận đối giá; secondary investors trao đổi cổ phần hiện có, issuer thường không thu tiền.|Primary issuer receives consideration; secondary investors trade existing shares, issuer generally receives no cash."
   },
   {
     "course": "equity",
@@ -728,7 +777,8 @@ window.CFA_CONCEPT_DEPTH=[
       "incremental-roic",
       "terminal-value"
     ],
-    "refs": []
+    "refs": [],
+    "preview": "Excess ROIC có thể fade do cạnh tranh. CAP là thời gian economic return vượt cost of capital; không giả định moat vĩnh viễn trong terminal.|Excess ROIC may fade with competition. CAP is period of economic return above capital cost; do not assume perpetual moat in terminal."
   },
   {
     "course": "equity",
@@ -742,7 +792,8 @@ window.CFA_CONCEPT_DEPTH=[
       "project-hurdle",
       "capital-allocation"
     ],
-    "refs": []
+    "refs": [],
+    "preview": "Average ROIC đo vốn hiện hữu; incremental ROIC=ΔNOPAT/Δcapital với lag thích hợp.|Average ROIC measures installed capital; incremental ROIC=ΔNOPAT/Δcapital with suitable lag."
   },
   {
     "course": "equity",
@@ -757,7 +808,8 @@ window.CFA_CONCEPT_DEPTH=[
       "ev-bridge",
       "reverse-dcf"
     ],
-    "refs": []
+    "refs": [],
+    "preview": "Terminal value là giá trị dòng tiền sau giai đoạn dự báo; mô hình tăng trưởng đều dùng FCF kỳ sau/(r−g), với r>g.|Terminal value captures cash flows beyond the forecast; perpetual growth uses next-period FCF/(r−g), with r>g."
   },
   {
     "course": "equity",
@@ -770,7 +822,8 @@ window.CFA_CONCEPT_DEPTH=[
       "ev-bridge",
       "earnings-normalization"
     ],
-    "refs": []
+    "refs": [],
+    "preview": "P/E,P/B match common equity và earnings/book common; EV/EBITDA match operating value với prefinancing earnings.|P/E,P/B match common equity to common earnings/book; EV/EBITDA matches operating value to prefinancing earnings."
   },
   {
     "course": "equity",
@@ -783,7 +836,8 @@ window.CFA_CONCEPT_DEPTH=[
       "competitive-advantage-period",
       "position-risk"
     ],
-    "refs": []
+    "refs": [],
+    "preview": "Thesis giải thích price/value gap, catalyst có thể đóng gap, falsification là dữ kiện khiến thesis sai, khác price stop.|Thesis explains price/value gap; catalyst may close it; falsification identifies facts invalidating thesis, distinct from price stop."
   },
   {
     "course": "fixed-income",
@@ -797,7 +851,8 @@ window.CFA_CONCEPT_DEPTH=[
       "capital-stack",
       "option-greeks"
     ],
-    "refs": []
+    "refs": [],
+    "preview": "Convertible có quyền đổi equity theo contract; thường straight bond+option, phân loại IAS32/IFRS9 theo terms.|Convertible grants contractual equity conversion; often straight bond+option, IAS32/IFRS9 classification follows terms."
   },
   {
     "course": "fixed-income",
@@ -813,7 +868,8 @@ window.CFA_CONCEPT_DEPTH=[
       "clean-dirty",
       "bootstrapping"
     ],
-    "refs": []
+    "refs": [],
+    "preview": "Spot discount một maturity, par yield khiến coupon bond giá par, implied forward từ spot no-arbitrage.|Spot discounts maturity, par yield prices coupon bond at par, implied forward derives from spots under no-arbitrage."
   },
   {
     "course": "fixed-income",
@@ -828,7 +884,8 @@ window.CFA_CONCEPT_DEPTH=[
       "ldi-surplus",
       "macaulay-duration"
     ],
-    "refs": []
+    "refs": [],
+    "preview": "Modified cho fixed cash flows; effective repricing khi curve/option thay đổi; key-rate từng nút curve.|Modified for fixed flows; effective reprices with curve/option changes; key-rate isolates curve nodes."
   },
   {
     "course": "fixed-income",
@@ -842,7 +899,8 @@ window.CFA_CONCEPT_DEPTH=[
       "capital-stack",
       "credit-spread"
     ],
-    "refs": []
+    "refs": [],
+    "preview": "PD là xác suất vỡ nợ, LGD là tỷ lệ tổn thất khi vỡ nợ, EAD là mức phơi nhiễm lúc vỡ nợ; EL đơn giản = PD × LGD × EAD.|PD is default probability, LGD is loss fraction on default, EAD is exposure at default; simplified EL = PD × LGD × EAD."
   },
   {
     "course": "fixed-income",
@@ -855,7 +913,8 @@ window.CFA_CONCEPT_DEPTH=[
       "expected-loss",
       "credit-cycle"
     ],
-    "refs": []
+    "refs": [],
+    "preview": "Spread gồm expected loss, risk premium, liquidity, technicals và option effects.|Spread includes expected loss, risk premium, liquidity, technicals and options. OAS adjusts options under a model, not pure default spread."
   },
   {
     "course": "fixed-income",
@@ -871,7 +930,8 @@ window.CFA_CONCEPT_DEPTH=[
       "ctd",
       "cash-flow-matching"
     ],
-    "refs": []
+    "refs": [],
+    "preview": "Immunization cần PV đủ, dollar-duration match, convexity và timing; duration bằng nhau không đủ nếu A≠L.|Immunization needs sufficient PV, dollar-duration match, convexity and timing; equal duration insufficient if A≠L."
   },
   {
     "course": "derivatives",
@@ -884,7 +944,8 @@ window.CFA_CONCEPT_DEPTH=[
       "option-greeks",
       "forward-value-basis"
     ],
-    "refs": []
+    "refs": [],
+    "preview": "Cash flows giống mọi state phải cùng giá trong thị trường no-arbitrage khả thi. Payoff khác profit; risk-neutral probabilities khác real-world.|Identical state cash flows same price under executable no-arbitrage. Payoff differs from profit; risk-neutral probabilities differ from real-world."
   },
   {
     "course": "derivatives",
@@ -899,7 +960,8 @@ window.CFA_CONCEPT_DEPTH=[
       "hedge-basis",
       "cost-of-carry"
     ],
-    "refs": []
+    "refs": [],
+    "preview": "Delivery price làm forward initial value thường0; contract value sau đó dựa forward mới và discount.|Delivery price makes initial forward value typically zero; subsequent value depends on new forward and discount."
   },
   {
     "course": "derivatives",
@@ -914,7 +976,8 @@ window.CFA_CONCEPT_DEPTH=[
       "convertible-bond",
       "option-moneyness"
     ],
-    "refs": []
+    "refs": [],
+    "preview": "Delta đạo hàm theo underlying, gamma theo delta, vega theo volatility, theta theo thời gian.|Delta derivative to underlying, gamma derivative of delta, vega to volatility, theta to time."
   },
   {
     "course": "derivatives",
@@ -929,7 +992,8 @@ window.CFA_CONCEPT_DEPTH=[
       "hedge-basis",
       "notional-exposure"
     ],
-    "refs": []
+    "refs": [],
+    "preview": "Plain vanilla IRS trao đổi lãi trên notional, thường không principal; project floating và discount với curves/collateral thích hợp.|Plain vanilla IRS exchanges interest on notional, usually not principal; project floating and discount with appropriate curves/collateral."
   },
   {
     "course": "derivatives",
@@ -943,7 +1007,8 @@ window.CFA_CONCEPT_DEPTH=[
       "liquidity-waterfall",
       "immunization"
     ],
-    "refs": []
+    "refs": [],
+    "preview": "Cross-hedge để lại basis risk. Nếu ratio ρσΔS/σΔF dùng thay đổi giá theo đơn vị tương thích thì số hợp đồng=ratio×quantity exposed/contract quantity.|Cross-hedging leaves basis risk. If ratio ρσΔS/σΔF uses compatible per-unit price changes, contract count equals ratio×quantity exposed/contract quantity."
   },
   {
     "course": "alternatives",
@@ -957,7 +1022,8 @@ window.CFA_CONCEPT_DEPTH=[
       "liquidation-preference",
       "catch-up-clawback"
     ],
-    "refs": []
+    "refs": [],
+    "preview": "Hurdle là threshold ưu tiên, HWM tránh fee lại khi recovery, carry là phần GP theo waterfall; catch-up/clawback và hard/soft hurdle khác nhau.|Hurdle is preferred threshold, HWM avoids repeated fees on recovery, carry is GP share per waterfall; catch-up/clawback and hard/soft hurdles differ."
   },
   {
     "course": "alternatives",
@@ -970,7 +1036,8 @@ window.CFA_CONCEPT_DEPTH=[
       "terminal-value",
       "capital-stack"
     ],
-    "refs": []
+    "refs": [],
+    "preview": "NOI trước financing/income tax/thường capex; cap rate=stabilized NOI/value khác IRR; leverage ảnh hưởng equity cash yield, không tự đổi asset cap rate.|NOI before financing/income tax/typically capex; cap rate=stabilized NOI/value not IRR; leverage affects equity cash yield, not automatic asset cap rate."
   },
   {
     "course": "alternatives",
@@ -985,7 +1052,8 @@ window.CFA_CONCEPT_DEPTH=[
       "lbo-bridge",
       "committed-called-capital"
     ],
-    "refs": []
+    "refs": [],
+    "preview": "DPI=distributions/paid-in; RVPI=residual NAV/paid-in; TVPI=sum; IRR xét timing. MOIC gross deal/net fund có thể khác; subscription lines đổi timing.|DPI=distributions/paid-in; RVPI=residual NAV/paid-in; TVPI=sum; IRR includes timing."
   },
   {
     "course": "alternatives",
@@ -998,7 +1066,8 @@ window.CFA_CONCEPT_DEPTH=[
       "forward-value-basis",
       "hedge-basis"
     ],
-    "refs": []
+    "refs": [],
+    "preview": "Contango curve futures tăng theo maturity; backwardation giảm. Total return gồm spot-related, roll, collateral; curve shape không bảo đảm realized roll outcome.|Contango rising futures curve; backwardation falling. Total return includes spot-related, roll and collateral; shape does not guarantee realized roll outcome."
   },
   {
     "course": "alternatives",
@@ -1011,7 +1080,8 @@ window.CFA_CONCEPT_DEPTH=[
       "liquidity-waterfall",
       "private-fund-metrics"
     ],
-    "refs": []
+    "refs": [],
+    "preview": "Private marks thưa có thể giảm reported volatility/correlation giả tạo; lockup/gates/unfunded commitments.|Infrequent marks may damp reported volatility/correlation; lockup/gates/unfunded commitments."
   },
   {
     "course": "portfolio",
@@ -1026,7 +1096,8 @@ window.CFA_CONCEPT_DEPTH=[
       "goal-buckets",
       "human-capital"
     ],
-    "refs": []
+    "refs": [],
+    "preview": "Tolerance willingness; capacity khả năng tài chính chịu lỗ theo horizon/liabilities.|Tolerance willingness; capacity financial ability given horizon/liabilities. IPS documents objectives, liquidity, tax/legal, governance."
   },
   {
     "course": "portfolio",
@@ -1039,7 +1110,8 @@ window.CFA_CONCEPT_DEPTH=[
       "risk-budget",
       "systematic-specific-risk"
     ],
-    "refs": []
+    "refs": [],
+    "preview": "Portfolio volatility phụ thuộc weights và covariance. Marginal risk là đạo hàm volatility theo weight; component risk=weight×marginal risk, có đơn vị volatility.|Portfolio volatility depends on weights and covariance."
   },
   {
     "course": "portfolio",
@@ -1054,7 +1126,8 @@ window.CFA_CONCEPT_DEPTH=[
       "factor-attribution",
       "security-market-line"
     ],
-    "refs": []
+    "refs": [],
+    "preview": "Systematic risk theo market factors, khó diversify; idiosyncratic giảm qua diversification.|Systematic risk co-moves with market factors, hard to diversify; idiosyncratic diversifiable."
   },
   {
     "course": "portfolio",
@@ -1068,7 +1141,8 @@ window.CFA_CONCEPT_DEPTH=[
       "trade-execution",
       "tax-basis"
     ],
-    "refs": []
+    "refs": [],
+    "preview": "Calendar theo lịch, threshold khi drift vượt band. Trade-off tracking risk, spread, market impact, tax; tax lot phụ thuộc basis/luật; tận dụng flows mới.|Calendar follows dates, threshold triggers drift. Trade off tracking risk, spread, impact, tax; tax lots depend on basis/law; use new flows."
   },
   {
     "course": "portfolio",
@@ -1081,7 +1155,8 @@ window.CFA_CONCEPT_DEPTH=[
       "position-risk",
       "liquidity-waterfall"
     ],
-    "refs": []
+    "refs": [],
+    "preview": "VaR loss quantile không max loss; ES trung bình đuôi xấu theo distribution convention.|VaR loss quantile not maximum; ES averages worst tail under distribution convention."
   },
   {
     "course": "asset-allocation",
@@ -1094,7 +1169,8 @@ window.CFA_CONCEPT_DEPTH=[
       "credit-cycle",
       "mean-variance"
     ],
-    "refs": []
+    "refs": [],
+    "preview": "Kỳ vọng thị trường vốn là ước tính lợi suất, rủi ro và tương quan dài hạn; chúng có thể thay đổi theo chế độ kinh tế.|Capital market expectations estimate long-term returns, risk and correlations; these can shift across economic regimes."
   },
   {
     "course": "asset-allocation",
@@ -1108,7 +1184,8 @@ window.CFA_CONCEPT_DEPTH=[
       "risk-budget",
       "shrinkage"
     ],
-    "refs": []
+    "refs": [],
+    "preview": "MVO trade mean/variance dưới constraints; expected return nhiễu gây weights cực đoan.|MVO trades mean/variance subject to constraints; noisy expected returns drive extreme weights."
   },
   {
     "course": "asset-allocation",
@@ -1123,7 +1200,8 @@ window.CFA_CONCEPT_DEPTH=[
       "information-appraisal",
       "active-weight"
     ],
-    "refs": []
+    "refs": [],
+    "preview": "Ngân sách rủi ro chủ động giới hạn rủi ro so với benchmark; information ratio = lợi suất chủ động trung bình / tracking error.|An active risk budget limits benchmark-relative risk; information ratio is mean active return divided by tracking error."
   },
   {
     "course": "asset-allocation",
@@ -1137,7 +1215,8 @@ window.CFA_CONCEPT_DEPTH=[
       "key-rate-duration",
       "goal-buckets"
     ],
-    "refs": []
+    "refs": [],
+    "preview": "Funded ratio=A/PV(L), surplus=A−L; mismatch duration làm surplus biến động. Dollar-duration match khác duration match nếu A≠L; liability rate/inflation linkage khác.|Funded ratio=A/PV(L), surplus=A−L; mismatch moves surplus. Dollar-duration match differs from duration if A≠L; liability rate/inflation linkage may differ."
   },
   {
     "course": "asset-allocation",
@@ -1152,7 +1231,8 @@ window.CFA_CONCEPT_DEPTH=[
       "tail-risk",
       "haircut"
     ],
-    "refs": []
+    "refs": [],
+    "preview": "Sắp cash, liquid assets, committed facilities, illiquid assets; stress margin, capital calls, redemptions, haircuts cùng lúc.|Prioritize cash, liquid assets, committed facilities, illiquid assets; stress margin, calls, redemptions, haircuts jointly."
   },
   {
     "course": "performance",
@@ -1167,7 +1247,8 @@ window.CFA_CONCEPT_DEPTH=[
       "geometric-return",
       "modified-dietz"
     ],
-    "refs": []
+    "refs": [],
+    "preview": "TWR nối returns giữa external flows; MWR là investor cash-flow IRR nhạy timing/size.|TWR links returns between external flows; MWR investor cash-flow IRR sensitive to timing/size."
   },
   {
     "course": "performance",
@@ -1181,7 +1262,8 @@ window.CFA_CONCEPT_DEPTH=[
       "information-appraisal",
       "interaction-effect"
     ],
-    "refs": []
+    "refs": [],
+    "preview": "Brinson tách allocation/selection/interaction; factor attribution tách exposures market/value/size.|Brinson separates allocation/selection/interaction; factor attribution separates market/value/size exposures."
   },
   {
     "course": "performance",
@@ -1196,7 +1278,8 @@ window.CFA_CONCEPT_DEPTH=[
       "factor-attribution",
       "downside-deviation"
     ],
-    "refs": []
+    "refs": [],
+    "preview": "Sharpe excess return/volatility phù hợp; IR mean active/TE; appraisal alpha/residual SD.|Sharpe excess return/appropriate volatility; IR mean active/TE; appraisal alpha/residual SD."
   },
   {
     "course": "performance",
@@ -1210,7 +1293,8 @@ window.CFA_CONCEPT_DEPTH=[
       "manager-due-diligence",
       "verification"
     ],
-    "refs": []
+    "refs": [],
+    "preview": "Composite nhóm portfolios theo mandate/strategy dưới GIPS áp dụng; tránh cherry-picking.|Composite groups portfolios by mandate/strategy under applicable GIPS; avoid cherry-picking."
   },
   {
     "course": "performance",
@@ -1224,7 +1308,8 @@ window.CFA_CONCEPT_DEPTH=[
       "trade-execution",
       "composite-gips"
     ],
-    "refs": []
+    "refs": [],
+    "preview": "Xem people/process/philosophy/performance/risk/capacity/operations; returns có thể factor/luck.|Assess people/process/philosophy/performance/risk/capacity/operations; returns may be factor/luck."
   },
   {
     "course": "pathways",
@@ -1237,7 +1322,8 @@ window.CFA_CONCEPT_DEPTH=[
       "immunization",
       "research-records"
     ],
-    "refs": []
+    "refs": [],
+    "preview": "Identify nêu đáp án; justify lý do từ facts; calculate phép tính/đơn vị; recommend hành động và mandate.|Identify names answer; justify fact-based reasons; calculate shows work/units; recommend action and mandate."
   },
   {
     "course": "pathways",
@@ -1252,7 +1338,8 @@ window.CFA_CONCEPT_DEPTH=[
       "primary-secondary",
       "vwap-twap"
     ],
-    "refs": []
+    "refs": [],
+    "preview": "Market order ưu tiên thực thi, limit kiểm soát giá nhưng nonexecution risk. VWAP/TWAP khác shortfall; impact phụ thuộc size/liquidity/urgency.|Market order prioritizes execution, limit controls price with nonexecution risk."
   },
   {
     "course": "pathways",
@@ -1266,7 +1353,8 @@ window.CFA_CONCEPT_DEPTH=[
       "capital-stack",
       "private-fund-metrics"
     ],
-    "refs": []
+    "refs": [],
+    "preview": "Exit equity=exit EV−net debt và điều chỉnh claims. MOIC/IRR phụ thuộc EBITDA, multiple, deleveraging/timing; leverage khuếch đại gains/losses.|Exit equity=exit EV−net debt and claim adjustments. MOIC/IRR depend on EBITDA, multiple, deleveraging/timing; leverage magnifies gains/losses."
   },
   {
     "course": "pathways",
@@ -1280,7 +1368,8 @@ window.CFA_CONCEPT_DEPTH=[
       "dilution-rights",
       "fee-waterfall"
     ],
-    "refs": []
+    "refs": [],
+    "preview": "Preferred có preference trước common; nonparticipating thường chọn preference hoặc as-converted, participating có thể nhận preference rồi residual theo terms/cap.|Preferred has priority before common; nonparticipating generally chooses preference or as-converted, participating may receive preference plus residual per terms/cap."
   },
   {
     "course": "pathways",
@@ -1294,7 +1383,8 @@ window.CFA_CONCEPT_DEPTH=[
       "goal-buckets",
       "tax-residence"
     ],
-    "refs": []
+    "refs": [],
+    "preview": "Basis theo luật và adjustments; lots khác basis/holding period; after-tax return tùy realization, rates, relief và jurisdiction, không có công thức chung.|Basis follows law/adjustments; lots differ basis/holding period; after-tax return depends on realization, rates, relief and jurisdiction, no universal formula."
   },
   {
     "course": "pathways",
@@ -1308,7 +1398,8 @@ window.CFA_CONCEPT_DEPTH=[
       "ldi-surplus",
       "liquidity-waterfall"
     ],
-    "refs": []
+    "refs": [],
+    "preview": "Chia mục tiêu theo priority/horizon/shortfall; sequence risk khi có withdrawals/contributions, cùng compound return nhưng wealth khác.|Group goals by priority/horizon/shortfall; sequence risk with withdrawals/contributions, same compound return different wealth."
   },
   {
     "course": "pathways",
@@ -1323,7 +1414,8 @@ window.CFA_CONCEPT_DEPTH=[
       "agency-cost",
       "liquidity-waterfall"
     ],
-    "refs": []
+    "refs": [],
+    "preview": "So reinvestment,M&A,debt reduction,dividend,buyback theo risk-adjusted value/liquidity.|Compare reinvestment,M&A,debt reduction,dividend,buyback by risk-adjusted value/liquidity."
   },
   {
     "course": "business-foundations",
@@ -1335,7 +1427,8 @@ window.CFA_CONCEPT_DEPTH=[
     "related": [
       "contributed-capital",
       "valuation-multiples"
-    ]
+    ],
+    "preview": "Total book equity = assets trừ liabilities; trên báo cáo hợp nhất có thể gồm NCI và các quyền lợi ưu đãi.|Total book equity equals assets less liabilities; consolidated equity may include NCI and preferred claims."
   },
   {
     "course": "business-foundations",
@@ -1349,7 +1442,8 @@ window.CFA_CONCEPT_DEPTH=[
       "performance-obligations",
       "franchise-royalty",
       "principal-agent"
-    ]
+    ],
+    "preview": "GMV là tổng giá trị giao dịch theo định nghĩa nền tảng, take rate là phí liên quan/GMV.|GMV is total transaction value under the platform definition; take rate is relevant fees/GMV."
   },
   {
     "course": "business-foundations",
@@ -1361,7 +1455,8 @@ window.CFA_CONCEPT_DEPTH=[
     "related": [
       "gmv-take-rate",
       "agency-authority"
-    ]
+    ],
+    "preview": "Franchise thường cấp hệ thống kinh doanh/brand; licensing cấp quyền IP theo hợp đồng; royalty là phí theo terms.|Franchising usually grants a business system/brand; licensing grants IP rights under contract; royalties follow terms."
   },
   {
     "course": "business-foundations",
@@ -1373,7 +1468,8 @@ window.CFA_CONCEPT_DEPTH=[
     "related": [
       "moat-evidence",
       "incremental-roic"
-    ]
+    ],
+    "preview": "Tích hợp dọc sở hữu thêm khâu trong value chain; thuê ngoài mua dịch vụ ngoài. So control, capital và dependency.|Vertical integration owns more value-chain stages; outsourcing buys external services."
   },
   {
     "course": "corporate-law",
@@ -1385,7 +1481,8 @@ window.CFA_CONCEPT_DEPTH=[
     "related": [
       "entity-separateness",
       "capital-stack"
-    ]
+    ],
+    "preview": "Holding company nắm quyền lợi ở doanh nghiệp khác; theo IFRS 10, control cần đồng thời power, exposure/quyền đối với variable returns và khả năng dùng power để ảnh hưởng returns.|A holding company owns interests in other companies. IFRS 10 control requires power, exposure or rights to variable returns, and ability to use power to affect returns."
   },
   {
     "course": "corporate-law",
@@ -1397,7 +1494,8 @@ window.CFA_CONCEPT_DEPTH=[
     "related": [
       "agency-authority",
       "entity-separateness"
-    ]
+    ],
+    "preview": "Principal có thể phê chuẩn hành vi ban đầu vượt thẩm quyền nếu đủ điều kiện theo luật.|A principal may ratify initially unauthorized acts if legal conditions are met. Not all defects are curable."
   },
   {
     "course": "corporate-law",
@@ -1409,7 +1507,8 @@ window.CFA_CONCEPT_DEPTH=[
     "related": [
       "debt-restructuring",
       "agency-authority"
-    ]
+    ],
+    "preview": "Có thể yêu cầu consent, acceleration hoặc termination khi control đổi; đọc trigger cụ thể.|May require consent, acceleration or termination when control changes; read the specific triggers."
   },
   {
     "course": "corporate-law",
@@ -1421,7 +1520,8 @@ window.CFA_CONCEPT_DEPTH=[
     "related": [
       "board-independence",
       "agency-cost"
-    ]
+    ],
+    "preview": "Tách authorization, custody, recording, reconciliation để giảm sai sót/lạm dụng.|Separate authorization, custody, recording and reconciliation to reduce errors/abuse."
   },
   {
     "course": "corporate-law",
@@ -1433,7 +1533,8 @@ window.CFA_CONCEPT_DEPTH=[
     "related": [
       "capital-stack",
       "debt-for-stock"
-    ]
+    ],
+    "preview": "Going concern giả định tiếp tục hoạt động; liquidation dựa proceeds bán tài sản sau chi phí.|Going concern assumes continued operation; liquidation reflects sale proceeds net of costs."
   },
   {
     "course": "accounting-foundations",
@@ -1445,7 +1546,8 @@ window.CFA_CONCEPT_DEPTH=[
     "related": [
       "double-entry",
       "capitalization"
-    ]
+    ],
+    "preview": "Contra asset có số dư ngược tài sản; accumulated depreciation không phải tiền dành riêng.|A contra asset has the opposite normal balance to assets; accumulated depreciation is not cash reserved."
   },
   {
     "course": "accounting-foundations",
@@ -1457,7 +1559,8 @@ window.CFA_CONCEPT_DEPTH=[
     "related": [
       "capitalization",
       "noncash-financing"
-    ]
+    ],
+    "preview": "Nối opening balance với additions, depreciation, disposal, impairment và adjustments.|Bridge opening balance through additions, depreciation, disposal, impairment and adjustments."
   },
   {
     "course": "accounting-foundations",
@@ -1469,7 +1572,8 @@ window.CFA_CONCEPT_DEPTH=[
     "related": [
       "contract-assets",
       "performance-obligations"
-    ]
+    ],
+    "preview": "Ghi giao dịch đúng kỳ theo transfer/performance, không chỉ invoice; xét returns cuối kỳ.|Recognize in correct period based on transfer/performance, not merely invoice; review year-end returns."
   },
   {
     "course": "accounting-foundations",
@@ -1481,7 +1585,8 @@ window.CFA_CONCEPT_DEPTH=[
     "related": [
       "capitalization",
       "earnings-normalization"
-    ]
+    ],
+    "preview": "Ước tính cập nhật vì thông tin mới thường prospective; sai sót trọng yếu kỳ trước thường hồi tố nếu khả thi theo IAS 8.|New-information estimates generally prospective; material prior-period errors generally retrospective when practicable under IAS 8."
   },
   {
     "course": "ethics",
@@ -1493,7 +1598,8 @@ window.CFA_CONCEPT_DEPTH=[
     "related": [
       "ethical-escalation",
       "research-records"
-    ]
+    ],
+    "preview": "Nếu không thể ngăn vi phạm, ngừng tham gia và tách khỏi hành vi phù hợp; escalation tùy trường hợp.|If violations cannot be prevented, cease participation and appropriately dissociate; escalate as circumstances require."
   },
   {
     "course": "ethics",
@@ -1505,7 +1611,8 @@ window.CFA_CONCEPT_DEPTH=[
     "related": [
       "mosaic-theory",
       "ethical-escalation"
-    ]
+    ],
+    "preview": "Thông tin không thành public chỉ vì vài analyst biết. Xét mức tiếp cận rộng và hỏi compliance khi không chắc.|Information is not public merely because several analysts know it. Assess broad availability; consult compliance if uncertain."
   },
   {
     "course": "quantitative",
@@ -1517,7 +1624,8 @@ window.CFA_CONCEPT_DEPTH=[
     "related": [
       "sampling-distribution",
       "model-validation"
-    ]
+    ],
+    "preview": "Bootstrap ước lượng sampling distribution bằng resampling; IID cần giả định phù hợp, block bootstrap xử lý một số dependence.|Bootstrap estimates sampling distributions by resampling; IID needs suitable assumptions, block bootstrap handles some dependence."
   },
   {
     "course": "quantitative",
@@ -1529,7 +1637,8 @@ window.CFA_CONCEPT_DEPTH=[
     "related": [
       "regression-diagnostics",
       "sampling-distribution"
-    ]
+    ],
+    "preview": "Type I bác bỏ H0 đúng (α); Type II không bác bỏ H0 sai tại alternative cụ thể (β); power=1−β.|Type I rejects true H0 (α); Type II fails to reject false H0 at a specified alternative (β); power=1−β."
   },
   {
     "course": "quantitative",
@@ -1541,7 +1650,8 @@ window.CFA_CONCEPT_DEPTH=[
     "related": [
       "model-validation",
       "tail-risk"
-    ]
+    ],
+    "preview": "Lấy mẫu từ phân phối/dependence giả định để ước lượng output. Nhiều paths giảm simulation error, không sửa model sai.|Sample modeled distributions/dependence to estimate output. More paths reduce simulation error, not misspecification."
   },
   {
     "course": "economics",
@@ -1553,7 +1663,8 @@ window.CFA_CONCEPT_DEPTH=[
     "related": [
       "elasticity-margin",
       "market-power"
-    ]
+    ],
+    "preview": "Cross-price=%Δquantity A/%Δprice B; dương thường substitutes, âm complements. Income elasticity=%Δquantity/%Δincome.|Cross-price=%Δquantity A/%Δprice B; positive often substitutes, negative complements."
   },
   {
     "course": "economics",
@@ -1565,7 +1676,8 @@ window.CFA_CONCEPT_DEPTH=[
     "related": [
       "break-even-range",
       "elasticity-margin"
-    ]
+    ],
+    "preview": "Ngắn hạn mô hình cạnh tranh: sản xuất nếu price cover AVC tại output tối ưu; dài hạn cần cover economic cost.|Short-run competitive model: operate if price covers AVC at optimal output; long run requires economic costs covered."
   },
   {
     "course": "economics",
@@ -1577,7 +1689,8 @@ window.CFA_CONCEPT_DEPTH=[
     "related": [
       "credit-cycle",
       "fisher-effect"
-    ]
+    ],
+    "preview": "Actual GDP trừ potential GDP, thường chia potential. Potential là ước lượng; gap âm gợi ý slack, không quyết định inflation một mình.|Actual minus potential GDP, usually scaled by potential. Potential is estimated; negative gap suggests slack, not sufficient for inflation forecast."
   },
   {
     "course": "economics",
@@ -1589,7 +1702,8 @@ window.CFA_CONCEPT_DEPTH=[
     "related": [
       "fx-parity",
       "hedge-basis"
-    ]
+    ],
+    "preview": "Transaction là contractual foreign flows; translation là quy đổi báo cáo; economic exposure tác động cạnh tranh/cash flows dài hạn.|Transaction is contracted foreign flows; translation is reporting conversion; economic exposure affects long-run competitiveness/cash flows."
   },
   {
     "course": "fsa",
@@ -1601,7 +1715,8 @@ window.CFA_CONCEPT_DEPTH=[
     "related": [
       "ratio-denominator",
       "contribution-margin"
-    ]
+    ],
+    "preview": "Income statement chia revenue; balance sheet thường chia assets. So khác quy mô nhưng cần nhất quán classification.|Income statement scales by revenue; balance sheet generally by assets. Compare sizes with consistent classifications."
   },
   {
     "course": "fsa",
@@ -1613,7 +1728,8 @@ window.CFA_CONCEPT_DEPTH=[
     "related": [
       "gmv-take-rate",
       "performance-obligations"
-    ]
+    ],
+    "preview": "Principal kiểm soát hàng/dịch vụ trước transfer và ghi gross revenue; agent sắp xếp cung cấp và ghi fee.|Principal controls specified goods/services before transfer and records gross revenue; agent arranges provision and records fees."
   },
   {
     "course": "fsa",
@@ -1631,7 +1747,8 @@ window.CFA_CONCEPT_DEPTH=[
         "IFRS 9",
         "https://www.ifrs.org/issued-standards/list-of-standards/ifrs-9-financial-instruments/"
       ]
-    ]
+    ],
+    "preview": "IFRS 9 đánh giá contractual flows phù hợp basic lending; kết hợp business model để phân loại debt assets.|IFRS 9 assesses cash flows against basic lending; combine with business model for debt classification."
   },
   {
     "course": "fsa",
@@ -1649,7 +1766,8 @@ window.CFA_CONCEPT_DEPTH=[
         "IFRS 16",
         "https://www.ifrs.org/issued-standards/list-of-standards/ifrs-16-leases/"
       ]
-    ]
+    ],
+    "preview": "IFRS 16 lessee thường ghi ROU và lease liability, trừ ngoại lệ đủ điều kiện. EBITDA/leverage có thể đổi do presentation.|IFRS 16 lessee generally recognizes ROU and lease liability, subject to qualifying exemptions."
   },
   {
     "course": "fsa",
@@ -1661,7 +1779,8 @@ window.CFA_CONCEPT_DEPTH=[
     "related": [
       "cash-conversion",
       "financial-instrument-classification"
-    ]
+    ],
+    "preview": "Chuyển receivables lấy cash sớm; recourse có thể giữ credit risk ở seller. Derecognition và cash-flow classification phụ thuộc terms/chuẩn mực.|Transfer receivables for early cash; recourse may leave credit risk with seller."
   },
   {
     "course": "fsa",
@@ -1679,7 +1798,8 @@ window.CFA_CONCEPT_DEPTH=[
         "IAS 7",
         "https://www.ifrs.org/issued-standards/list-of-standards/ias-7-statement-of-cash-flows/"
       ]
-    ]
+    ],
+    "preview": "Funder trả supplier, buyer trả funder sau; có thể kéo dài DPO. Xét liability, cash-flow classification và disclosures.|Funder pays supplier, buyer repays funder later; may extend DPO. Assess liability, cash-flow classification and disclosures."
   },
   {
     "course": "corporate-finance",
@@ -1691,7 +1811,8 @@ window.CFA_CONCEPT_DEPTH=[
     "related": [
       "working-capital-cycle",
       "discount-rate"
-    ]
+    ],
+    "preview": "2/10 net 30 nghĩa là giảm 2% khi trả trong 10 ngày, nếu không phải trả đủ trong 30 ngày.|2/10 net 30 means a 2% discount for payment within 10 days, otherwise full payment is due within 30 days."
   },
   {
     "course": "corporate-finance",
@@ -1703,7 +1824,8 @@ window.CFA_CONCEPT_DEPTH=[
     "related": [
       "incremental-cash-flow",
       "replication"
-    ]
+    ],
+    "preview": "Linh hoạt delay, expand, abandon có giá trị khi có thông tin mới. Không cộng lại flexibility đã có trong scenarios.|Flexibility to delay, expand or abandon can add value under new information. Avoid double counting flexibility already in scenarios."
   },
   {
     "course": "corporate-finance",
@@ -1715,7 +1837,8 @@ window.CFA_CONCEPT_DEPTH=[
     "related": [
       "project-hurdle",
       "incremental-cash-flow"
-    ]
+    ],
+    "preview": "APV cộng PV financing effects vào unlevered value: usable tax shields trừ financing costs phù hợp.|APV adds PV financing effects to unlevered value: usable shields less relevant financing costs."
   },
   {
     "course": "corporate-finance",
@@ -1727,7 +1850,8 @@ window.CFA_CONCEPT_DEPTH=[
     "related": [
       "debt-restructuring",
       "dilution-rights"
-    ]
+    ],
+    "preview": "Pro forma EPS cao hơn standalone buyer là accretion; financing/multiple có thể tạo accretion dù NPV âm.|Pro forma EPS above standalone buyer is accretion; financing/multiples can produce accretion despite negative NPV."
   },
   {
     "course": "equity",
@@ -1739,7 +1863,8 @@ window.CFA_CONCEPT_DEPTH=[
     "related": [
       "primary-secondary",
       "trade-execution"
-    ]
+    ],
+    "preview": "Free float là cổ phần sẵn cho public trading theo index methodology; float cap=price×eligible shares, khác full cap.|Free float is shares available for public trading under index methodology; float cap=price×eligible shares, not full cap."
   },
   {
     "course": "equity",
@@ -1751,7 +1876,8 @@ window.CFA_CONCEPT_DEPTH=[
     "related": [
       "dilution-rights",
       "convertible-bond"
-    ]
+    ],
+    "preview": "Basic dùng weighted-average common shares; diluted xét dilutive potential shares theo chuẩn mực, không cộng mọi option/convertible máy móc.|Basic uses weighted-average common shares; diluted includes dilutive potential shares under standards, not every option/convertible mechanically."
   },
   {
     "course": "equity",
@@ -1763,7 +1889,8 @@ window.CFA_CONCEPT_DEPTH=[
     "related": [
       "terminal-value",
       "thesis-falsification"
-    ]
+    ],
+    "preview": "Giải ngược growth/margin từ market price. Nhiều bộ assumptions phù hợp cùng giá; không là forecast thị trường duy nhất.|Solve implied growth/margin from market price. Multiple assumptions fit one price; not a unique market forecast."
   },
   {
     "course": "fixed-income",
@@ -1775,7 +1902,8 @@ window.CFA_CONCEPT_DEPTH=[
     "related": [
       "curve-forward",
       "credit-spread"
-    ]
+    ],
+    "preview": "Full/dirty=clean+accrued interest theo day count, trừ ngoại lệ thị trường. Yield pricing nhất quán settlement price.|Full/dirty=clean+accrued interest under day count, subject to market exceptions."
   },
   {
     "course": "fixed-income",
@@ -1793,7 +1921,8 @@ window.CFA_CONCEPT_DEPTH=[
         "CFA Institute · Term Structure",
         "https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/term-structure-and-interest-rate-dynamics"
       ]
-    ]
+    ],
+    "preview": "Giải lần lượt discount factors từ giá/cash flows liquid instruments dùng các kỳ đã biết.|Sequentially solve discount factors from liquid instrument prices/cash flows using known maturities."
   },
   {
     "course": "fixed-income",
@@ -1805,7 +1934,8 @@ window.CFA_CONCEPT_DEPTH=[
     "related": [
       "key-rate-duration",
       "immunization"
-    ]
+    ],
+    "preview": "Bình quân thời điểm cash flows theo PV weights; modified=Macaulay/(1+y/m) nếu y nominal annual, m kỳ coupon/năm và fixed flows.|PV-weighted average cash-flow time; modified=Macaulay/(1+y/m) for annual nominal y, m coupon periods/year and fixed flows."
   },
   {
     "course": "fixed-income",
@@ -1817,7 +1947,8 @@ window.CFA_CONCEPT_DEPTH=[
     "related": [
       "immunization",
       "hedge-basis"
-    ]
+    ],
+    "preview": "Một số bond futures cho giao nhiều bonds; short chọn delivery tối ưu. DV01 hedge dùng CTD exposure điều chỉnh conversion factor khi phù hợp.|Some bond futures allow several deliverables; short chooses optimal delivery. DV01 hedge uses CTD exposure adjusted by conversion factor where appropriate."
   },
   {
     "course": "fixed-income",
@@ -1829,7 +1960,8 @@ window.CFA_CONCEPT_DEPTH=[
     "related": [
       "immunization",
       "ldi-surplus"
-    ]
+    ],
+    "preview": "Chọn cash flows khớp amount/timing liabilities; khác duration matching xấp xỉ price sensitivity.|Select flows matching liability amounts/timing; unlike duration matching's price sensitivity approximation."
   },
   {
     "course": "derivatives",
@@ -1841,7 +1973,8 @@ window.CFA_CONCEPT_DEPTH=[
     "related": [
       "swap-curves",
       "position-risk"
-    ]
+    ],
+    "preview": "Notional scale payment, không là vốn bỏ ra, fair value hay max loss. Exposure phụ thuộc delta/duration/terms.|Notional scales payments, not invested capital, fair value or max loss. Exposure depends on delta/duration/terms."
   },
   {
     "course": "derivatives",
@@ -1853,7 +1986,8 @@ window.CFA_CONCEPT_DEPTH=[
     "related": [
       "forward-value-basis",
       "futures-roll"
-    ]
+    ],
+    "preview": "Carry gồm financing/storage trừ income/benefits; convenience yield là lợi ích giữ vật chất, không nhất thiết cash.|Carry includes financing/storage less income/benefits; convenience yield is physical holding benefit, not necessarily cash."
   },
   {
     "course": "derivatives",
@@ -1866,7 +2000,8 @@ window.CFA_CONCEPT_DEPTH=[
       "option-greeks",
       "replication",
       "american-european"
-    ]
+    ],
+    "preview": "Call ITM nếu S>K, put nếu S<K. Intrinsic là exercise amount không premium; time value thường premium−intrinsic, có European caveats.|Call ITM if S>K, put if S<K. Intrinsic is exercise amount excluding premium; time value often premium−intrinsic, with European caveats."
   },
   {
     "course": "derivatives",
@@ -1878,7 +2013,8 @@ window.CFA_CONCEPT_DEPTH=[
     "related": [
       "option-moneyness",
       "replication"
-    ]
+    ],
+    "preview": "American exercise trong contract life; European chỉ expiry. Không phải địa lý; early exercise phụ thuộc dividends, rates, payoff/time value.|American exercisable during contract life; European only at expiry. Not geography; early exercise depends on dividends, rates and payoff/time value."
   },
   {
     "course": "alternatives",
@@ -1890,7 +2026,8 @@ window.CFA_CONCEPT_DEPTH=[
     "related": [
       "private-fund-metrics",
       "liquidity-waterfall"
-    ]
+    ],
+    "preview": "Commitment nghĩa vụ hợp đồng; called vốn được yêu cầu, paid-in thực góp; unfunded xét recallable distributions và terms.|Commitment is contractual obligation; called requested, paid-in actually contributed; unfunded depends on recallable distributions and terms."
   },
   {
     "course": "alternatives",
@@ -1902,7 +2039,8 @@ window.CFA_CONCEPT_DEPTH=[
     "related": [
       "fee-waterfall",
       "private-fund-metrics"
-    ]
+    ],
+    "preview": "Catch-up phân phối để GP đạt agreed profit share sau preferred return; clawback hoàn carry vượt entitlement theo agreement.|Catch-up distributes to GP toward agreed profit share after preferred return; clawback returns excess carry under agreement."
   },
   {
     "course": "alternatives",
@@ -1914,7 +2052,8 @@ window.CFA_CONCEPT_DEPTH=[
     "related": [
       "dilution-rights",
       "liquidation-preference"
-    ]
+    ],
+    "preview": "Post-money=pre-money+primary cash trong round đơn giản; secondary proceeds không tăng cash công ty.|Post-money=pre-money+primary cash in simple round; secondary proceeds do not fund company."
   },
   {
     "course": "alternatives",
@@ -1926,7 +2065,8 @@ window.CFA_CONCEPT_DEPTH=[
     "related": [
       "dilution-rights",
       "liquidation-preference"
-    ]
+    ],
+    "preview": "Điều chỉnh conversion terms preferred khi down round theo contract. Full ratchet khác weighted average; không đảm bảo không mất value.|Adjust preferred conversion terms in down rounds under contract. Full ratchet differs from weighted average; no guarantee against value loss."
   },
   {
     "course": "portfolio",
@@ -1938,7 +2078,8 @@ window.CFA_CONCEPT_DEPTH=[
     "related": [
       "return-cashflows",
       "position-risk"
-    ]
+    ],
+    "preview": "Arithmetic mô tả mean một kỳ; geometric đo compound growth. Geometric thường thấp hơn khi biến động.|Arithmetic describes one-period mean; geometric measures compound growth. Geometric usually lower with volatility."
   },
   {
     "course": "portfolio",
@@ -1950,7 +2091,8 @@ window.CFA_CONCEPT_DEPTH=[
     "related": [
       "systematic-specific-risk",
       "mean-variance"
-    ]
+    ],
+    "preview": "SML nối expected return với beta; CML nối expected return với total volatility của efficient portfolios gồm risk-free và market.|SML relates expected return to beta; CML relates expected return to total volatility of efficient risk-free/market portfolios."
   },
   {
     "course": "portfolio",
@@ -1962,7 +2104,8 @@ window.CFA_CONCEPT_DEPTH=[
     "related": [
       "ips-constraints",
       "position-risk"
-    ]
+    ],
+    "preview": "PV future labor income theo risk/horizon; xét correlation với investments, liabilities, không coi là cash liquid.|PV of future labor income under risk/horizon assumptions; consider correlations with investments/liabilities, not liquid cash."
   },
   {
     "course": "asset-allocation",
@@ -1974,7 +2117,8 @@ window.CFA_CONCEPT_DEPTH=[
     "related": [
       "mean-variance",
       "position-risk"
-    ]
+    ],
+    "preview": "Blend sample covariance với structured target để giảm estimation error; justify strength.|Blend sample covariance with structured target to reduce estimation error; justify strength."
   },
   {
     "course": "asset-allocation",
@@ -1986,7 +2130,8 @@ window.CFA_CONCEPT_DEPTH=[
     "related": [
       "risk-budget",
       "position-risk"
-    ]
+    ],
+    "preview": "Active weight=wp−wb; active share=.5 tổng trị tuyệt đối chênh lệch với long-only fully invested cùng universe.|Active weight=wp−wb; active share=.5 sum absolute differences for comparable fully invested long-only portfolios."
   },
   {
     "course": "asset-allocation",
@@ -1998,7 +2143,8 @@ window.CFA_CONCEPT_DEPTH=[
     "related": [
       "liquidity-waterfall",
       "hedge-basis"
-    ]
+    ],
+    "preview": "Haircut giảm collateral value được công nhận. Tăng haircut có thể gây margin call dù giá không đổi.|Haircut reduces recognized collateral value. Rising haircut may trigger margin calls at unchanged price."
   },
   {
     "course": "performance",
@@ -2010,7 +2156,8 @@ window.CFA_CONCEPT_DEPTH=[
     "related": [
       "return-cashflows",
       "composite-gips"
-    ]
+    ],
+    "preview": "R=(end−begin−Σflows)/(begin+Σweighted flows), contributions dương, weight phần kỳ còn lại.|R=(end−begin−sum flows)/(begin+sum weighted flows), contributions positive, weight fraction of period remaining."
   },
   {
     "course": "performance",
@@ -2022,7 +2169,8 @@ window.CFA_CONCEPT_DEPTH=[
     "related": [
       "factor-attribution",
       "risk-budget"
-    ]
+    ],
+    "preview": "Brinson-Fachler allocation=(wp−wb)(rb−Rb), selection=wb(rp−rb), interaction=(wp−wb)(rp−rb).|Brinson-Fachler allocation=(wp−wb)(rb−Rb), selection=wb(rp−rb), interaction=(wp−wb)(rp−rb)."
   },
   {
     "course": "performance",
@@ -2034,7 +2182,8 @@ window.CFA_CONCEPT_DEPTH=[
     "related": [
       "information-appraisal",
       "tail-risk"
-    ]
+    ],
+    "preview": "Downside deviation đo độ lớn shortfall dưới MAR: căn trung bình bình phương min(return−MAR,0).|Downside deviation measures shortfalls below MAR: root mean squared min(return−MAR,0)."
   },
   {
     "course": "performance",
@@ -2046,7 +2195,8 @@ window.CFA_CONCEPT_DEPTH=[
     "related": [
       "composite-gips",
       "manager-due-diligence"
-    ]
+    ],
+    "preview": "Verification xét firm-wide policies/processes theo scope GIPS; không bảo đảm accuracy từng composite.|Verification examines firm-wide policies/processes within GIPS scope; not assurance of each composite's accuracy."
   },
   {
     "course": "pathways",
@@ -2058,7 +2208,8 @@ window.CFA_CONCEPT_DEPTH=[
     "related": [
       "trade-execution",
       "manager-due-diligence"
-    ]
+    ],
+    "preview": "VWAP=Σprice×volume/Σvolume; TWAP average giá theo time convention. Không đo missed trades như implementation shortfall.|VWAP=sum price×volume/sum volume; TWAP averages prices by time convention. Neither measures missed trades like implementation shortfall."
   },
   {
     "course": "pathways",
@@ -2070,6 +2221,7 @@ window.CFA_CONCEPT_DEPTH=[
     "related": [
       "tax-basis",
       "goal-buckets"
-    ]
+    ],
+    "preview": "Tax residence khác citizenship/asset situs; treaties và cross-border rules ảnh hưởng withholding, estate, gains.|Tax residence differs from citizenship/asset situs; treaties and cross-border rules affect withholding, estate and gains."
   }
 ];

@@ -1136,13 +1136,10 @@
   };
 
   function linkedConceptDepth(course,unit){
-    const all=window.CFA_CONCEPT_DEPTH||[],items=all.filter(x=>x.course===course.id&&x.lesson===unit.id);
+    const items=(window.CFA_CONCEPT_DEPTH||[]).filter(x=>x.course===course.id&&x.lesson===unit.id);
     if(!items.length)return '';
-    const related=x=>x.related.map(id=>all.find(v=>v.id===id)).filter(Boolean).map(v=>{
-      const owner=courses.find(c=>c.id===v.course),lesson=owner?.units.find(u=>u.id===v.lesson);
-      return '<button type="button" class="cd-link" onclick="window.CFA_CONCEPT_LIBRARY?.openKey(\''+esc(v.id)+'\')"><span>'+esc(tr(v.title))+'</span><small>'+esc(tr(lesson?.title||owner?.title||''))+' ↗</small></button>';
-    }).join('');
-    return '<section class="cd-lesson" id="concept-depth"><span class="lesson-section-kicker">'+esc(tr('MỞ RỘNG KHÁI NIỆM · LIÊN KẾT KIẾN THỨC|CONCEPT DEEP DIVE · CONNECTED KNOWLEDGE'))+'</span><h4>'+esc(tr('Hiểu bản chất và thuật ngữ liên quan|Understand the mechanism and related terms'))+'</h4>'+items.map(x=>'<article class="cd-entry"><h5>'+esc(tr(x.title))+'</h5><p>'+rich(x.text)+'</p><div class="cd-example"><strong>'+esc(tr('Ví dụ thực tế mô phỏng|Illustrative practical example'))+'</strong><p>'+rich(x.example)+'</p></div><details class="cd-related"><summary>'+esc(tr('Khái niệm liên quan / học sâu hơn|Related concepts / study further'))+' ('+x.related.length+')</summary><div>'+related(x)+'</div></details>'+(x.refs?.length?'<p class="cd-refs">'+x.refs.map(([label,url])=>'<a href="'+esc(url)+'" target="_blank" rel="noopener noreferrer">'+esc(label)+' ↗</a>').join(' · ')+'</p>':'')+'</article>').join('')+'</section>';
+    const hint=tr('Di chuột để xem định nghĩa ngắn · Bấm để mở Concept Library|Hover for a brief definition · Click to open Concept Library');
+    return '<section class="cd-lesson" id="concept-depth"><span class="lesson-section-kicker">'+esc(tr('MỞ RỘNG KHÁI NIỆM · LIÊN KẾT KIẾN THỨC|CONCEPT DEEP DIVE · CONNECTED KNOWLEDGE'))+'</span><h4>'+esc(tr('Hiểu bản chất và thuật ngữ liên quan|Understand the mechanism and related terms'))+'</h4><p class="cd-chip-hint">'+esc(hint)+'</p><div class="cd-chip-grid">'+items.map(x=>'<button type="button" class="cd-concept-chip" data-concept-key="'+esc(x.id)+'" data-concept-preview="'+esc(tr(x.preview||x.text))+'"><span class="cd-chip-label">'+esc(tr(x.title))+'</span><span class="cd-chip-arrow" aria-hidden="true">↗</span></button>').join('')+'</div></section>';
   }
   function textbookHtml(course,unit){
     const chapter=window.CFA_TEXTBOOK?.chapters[course.id]?.[unit.id];
@@ -1224,6 +1221,7 @@
     ];
     const nav='<nav class="course-unit-nav" aria-label="'+esc(tr('Năm bài trong khóa học|Five course units'))+'"><div class="course-map-head"><span>'+esc(tr('BẢN ĐỒ KHÓA HỌC|COURSE MAP'))+'</span><strong>'+courseDone(course)+' / '+course.units.length+'</strong><div><i style="width:'+(courseDone(course)/course.units.length*100)+'%"></i></div></div>'+phaseDefs.map((phase,phaseIndex)=>'<section class="course-nav-phase" data-phase="'+phaseIndex+'"><h4>'+esc(phase.label)+'</h4>'+phase.indexes.map(index=>{const item=course.units[index],shortTitle=course.id==='business-foundations'?businessMapTitles[item.id]||item.title:item.title,finished=complete.has(completionKey(course,item));return '<button class="course-unit-button" title="'+esc(tr(item.title))+'" aria-label="'+esc(tr(item.title))+'" aria-current="'+(index===current.unitIndex)+'" onclick="selectDeepUnit('+index+')"><span class="course-unit-number">'+String(index+1).padStart(2,'0')+'</span><span class="course-unit-copy"><span class="course-unit-name">'+esc(tr(shortTitle))+'</span></span><span class="course-unit-check">'+(finished?'✓':'')+'</span></button>'}).join('')+'</section>').join('')+'</nav>';
     if(businessModelState.trigger)window.closeBusinessModel();
+    window.CFA_CONCEPT_PREVIEW?.hide();
     drawer.innerHTML='<div class="course-modal-layout">'+nav+lessonHtml(course,unit,current.unitIndex)+'</div>';
     renderedCourseMapId=course.id;
     window.CFA_NOTE_PEN?.sync();
@@ -1287,7 +1285,7 @@
   window.refreshWorkspace=function(){priorRefresh();if(current.courseId)renderCourseModal()};
 
   const priorClose=window.closeLosDrawer;
-  window.closeLosDrawer=function(){if(businessModelState.trigger)window.closeBusinessModel();current.courseId=null;renderedCourseMapId=null;priorClose();window.CFA_NOTE_PEN?.stop()};
+  window.closeLosDrawer=function(){window.CFA_CONCEPT_PREVIEW?.hide();if(businessModelState.trigger)window.closeBusinessModel();current.courseId=null;renderedCourseMapId=null;priorClose();window.CFA_NOTE_PEN?.stop()};
 })();
 
 

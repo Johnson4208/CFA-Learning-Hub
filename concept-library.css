@@ -54,3 +54,15 @@
 .cd-link:hover{border-color:#71717a;background:#fafafa}.cd-link span{font-size:12px;font-weight:650;line-height:1.4}.cd-link small{font-size:10px;color:#62626b;line-height:1.4}
 .cd-link:focus-visible{outline:2px solid #52525b;outline-offset:2px}.cd-refs{font-size:11px!important;color:#62626b;line-height:1.6}.cd-refs a{text-decoration:underline;text-underline-offset:2px}
 @media(max-width:500px){.cd-lesson{padding:12px}.cd-entry>p,.cd-example p{font-size:13px}}
+
+/* Compact connected-knowledge chips, with a viewport-positioned preview. */
+.cd-lesson .cd-chip-hint{font-size:12px;line-height:1.5;color:#71717a;margin:0 0 14px}
+.cd-chip-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,235px),1fr));gap:9px}
+.cd-concept-chip{min-width:0;display:flex;align-items:center;justify-content:space-between;gap:10px;padding:12px 14px;border:1px solid #dfe4eb;border-radius:8px;background:#f8fafc;color:#20344c;text-align:left;font-size:13px;font-weight:600;line-height:1.45;cursor:pointer;transition:background .15s,border-color .15s,box-shadow .15s}
+.cd-concept-chip:hover,.cd-concept-chip:focus-visible{background:#eef4fb;border-color:#98b0ce;box-shadow:0 2px 7px #20344c12}
+.cd-concept-chip:focus-visible{outline:2px solid #52759b;outline-offset:2px}
+.cd-chip-label{min-width:0;overflow-wrap:anywhere}.cd-chip-arrow{flex:none;color:#71859e;font-size:15px;font-weight:500}
+.cd-preview-pop{position:fixed;z-index:100000;max-width:min(330px,calc(100vw - 24px));width:max-content;max-height:calc(100dvh - 24px);overflow:auto;padding:13px 15px;border:1px solid #d9e1eb;border-radius:9px;background:#fff;color:#18283b;box-shadow:0 10px 30px #17283b24;font-family:inherit;font-size:13px;line-height:1.55;overflow-wrap:anywhere}
+.cd-preview-pop[hidden]{display:none!important}.cd-preview-pop strong{display:block;font-size:13px;font-weight:700;margin-bottom:6px}.cd-preview-pop p{margin:0;color:#405066}.cd-preview-pop small{display:block;margin-top:9px;padding-top:8px;border-top:1px solid #edf0f4;font-size:11px;color:#65778c}
+@media(max-width:540px){.cd-chip-grid{grid-template-columns:1fr}.cd-concept-chip{padding:11px 12px}}
+@media(prefers-reduced-motion:reduce){.cd-concept-chip{transition:none}}
