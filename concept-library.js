@@ -20,7 +20,7 @@ function buildIndex(courses,book){
  }
  for(const x of window.CFA_CONCEPT_DEPTH||[]){
   const c=courses.find(c=>c.id===x.course),u=c?.units.find(u=>u.id===x.lesson);
-  if(c&&u){add(c,u,'depth',x.title,x.text,x.example);const e=out[out.length-1];e.id='depth-'+x.id;e.key=x.id;e.related=x.related;e.refs=x.refs;}
+  if(c&&u){add(c,u,'depth',x.title,x.text,x.example);const e=out[out.length-1];e.id='depth-'+x.id;e.key=x.id;e.related=x.related;e.refs=x.refs;e.alias=x.aliases||[];e.standalone=!!x.crossLink;}
  }
  return out;
 }
@@ -29,8 +29,8 @@ let index=null;
 const entries=()=>index??=buildIndex(courses(),window.CFA_TEXTBOOK);
 function filtered(){
  const words=norm(query).trim().split(/\s+/).filter(Boolean);
- return entries().filter(e=>(level==='all'||e.levels.includes(level))&&(course==='all'||e.course===course)&&(mode==='all'||e.kind==='quick'||e.kind==='depth')&&words.every(w=>norm([e.title,e.text,e.extra,e.courseTitle,e.unitTitle].flat(Infinity).join(' ')).includes(w))).sort((a,b)=>{
-  const rank=e=>{const title=norm(e.title),q=norm(query).trim();return (e.kind==='depth'?6:e.kind==='quick'?4:0)+(q&&title.includes(q)?12:0)+(q&&title.startsWith(q)?4:0)};
+ return entries().filter(e=>(level==='all'||e.levels.includes(level))&&(course==='all'||e.course===course)&&(mode==='all'||e.kind==='quick'||e.kind==='depth')&&words.every(w=>norm([e.title,e.text,e.extra,e.courseTitle,e.unitTitle,e.alias].flat(Infinity).join(' ')).includes(w))).sort((a,b)=>{
+  const rank=e=>{const title=norm(e.title),q=norm(query).trim();return (e.standalone?10:e.kind==='depth'?6:e.kind==='quick'?4:0)+(q&&title.includes(q)?12:0)+(q&&title.startsWith(q)?4:0)};
   return rank(b)-rank(a);
  });
 }

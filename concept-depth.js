@@ -4015,5 +4015,861 @@ window.CFA_CONCEPT_DEPTH=[
       ]
     ],
     "crossLink": true
+  },
+  {
+    "course": "accounting-foundations",
+    "lesson": "accounting-equation",
+    "id": "accounting-equation-detail",
+    "title": "Accounting equation · Phương trình kế toán|Accounting equation",
+    "text": "Assets = liabilities + equity, phản ánh nguồn lực và quyền lợi tại một ngày. Bút toán kép giữ cân bằng nhưng không bảo đảm đo lường đúng. Revenue/expense thay đổi equity qua profit; vốn góp và phân phối là giao dịch chủ sở hữu.|Assets = liabilities + equity relates resources and claims at a date. Double entry maintains balance but does not guarantee correct measurement. Revenue and expenses affect equity through profit; contributions and distributions are owner transactions.",
+    "preview": "Assets = liabilities + equity, phản ánh nguồn lực và quyền lợi tại một ngày.|Assets = liabilities + equity relates resources and claims at a date.",
+    "example": "Mua máy 60 bằng cash: PPE +60, cash −60, tổng assets không đổi.|Buy equipment for 60 cash: PPE +60, cash −60; total assets unchanged.",
+    "aliases": [
+      "accounting equation",
+      "phương trình kế toán"
+    ],
+    "related": [
+      "double-entry",
+      "equity-residual",
+      "capitalization"
+    ],
+    "refs": [
+      [
+        "IFRS Foundation · Standards",
+        "https://www.ifrs.org/issued-standards/list-of-standards/"
+      ],
+      [
+        "CFA Institute · Financial analysis",
+        "https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/financial-analysis-techniques"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "accounting-foundations",
+    "lesson": "accounting-equation",
+    "id": "asset-liability",
+    "title": "Assets vs liabilities · Tài sản và nợ phải trả|Assets vs liabilities",
+    "text": "Asset là nguồn lực kinh tế hiện tại được kiểm soát; liability là nghĩa vụ hiện tại chuyển giao nguồn lực do sự kiện quá khứ. Theo IFRS, resource là quyền có tiềm năng lợi ích. Recognition và measurement theo chuẩn mực; debt là tập con của liabilities. Không phải mọi chi tiêu tạo asset hay mọi dự định chi tiền tạo liability.|An asset is a controlled present economic resource; a liability is a present obligation to transfer an economic resource from past events. Under IFRS, a resource is a right with potential economic benefits. Recognition and measurement follow standards; debt is a subset of liabilities. Not every expenditure creates an asset or spending plan creates a liability.",
+    "preview": "Asset là nguồn lực kinh tế hiện tại được kiểm soát; liability là nghĩa vụ hiện tại chuyển giao nguồn lực do sự kiện quá khứ.|An asset is a controlled present economic resource; a liability is a present obligation to transfer an economic resource from past events.",
+    "example": "Nhận hàng 40 chưa trả: inventory và payable tăng 40 nếu đủ ghi nhận, cash không đổi.|Receive inventory 40 on credit: inventory and payable rise 40 if recognized; cash unchanged.",
+    "aliases": [
+      "assets",
+      "liabilities",
+      "asset",
+      "liability",
+      "tài sản",
+      "nợ phải trả"
+    ],
+    "related": [
+      "accounting-equation-detail",
+      "contract-assets",
+      "equity-residual"
+    ],
+    "refs": [
+      [
+        "IFRS Foundation · Standards",
+        "https://www.ifrs.org/issued-standards/list-of-standards/"
+      ],
+      [
+        "CFA Institute · Financial analysis",
+        "https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/financial-analysis-techniques"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "accounting-foundations",
+    "lesson": "accrual-working-capital",
+    "id": "accrual-accounting",
+    "title": "Accrual accounting · Kế toán dồn tích|Accrual accounting",
+    "text": "Dồn tích ghi ảnh hưởng giao dịch theo kỳ phát sinh, không chỉ thời điểm thu chi tiền. Revenue ghi khi/as đáp ứng nghĩa vụ thực hiện; expense theo tiêu dùng, nghĩa vụ hoặc suy giảm asset. Receivables, payables, prepayments và deferred revenue nối profit với cash. Dồn tích không tự là gian lận.|Accrual accounting recognizes transaction effects in the appropriate period rather than merely cash timing. Revenue is recognized when/as performance obligations are satisfied; expense follows consumption, obligations or asset impairment. Receivables, payables, prepayments and deferred revenue bridge profit and cash. Accrual is not inherently fraud.",
+    "preview": "Dồn tích ghi ảnh hưởng giao dịch theo kỳ phát sinh, không chỉ thời điểm thu chi tiền.|Accrual accounting recognizes transaction effects in the appropriate period rather than merely cash timing.",
+    "example": "Bán chịu 100, giá vốn 60: profit gộp 40, cash thu 0; thu tiền sau đó không ghi revenue lần nữa.|Credit sale 100, cost 60: gross profit 40, cash zero; subsequent collection does not repeat revenue.",
+    "aliases": [
+      "accrual accounting",
+      "accrual basis",
+      "accrual",
+      "kế toán dồn tích",
+      "dồn tích"
+    ],
+    "related": [
+      "contract-assets",
+      "revenue-cutoff",
+      "cash-conversion"
+    ],
+    "refs": [
+      [
+        "IFRS Foundation · Standards",
+        "https://www.ifrs.org/issued-standards/list-of-standards/"
+      ],
+      [
+        "CFA Institute · Financial analysis",
+        "https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/financial-analysis-techniques"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "accounting-foundations",
+    "lesson": "three-statements",
+    "id": "three-statements",
+    "title": "Three financial statements · Ba báo cáo tài chính|Three financial statements",
+    "text": "Balance sheet đo số dư tại một ngày; income statement đo kết quả theo kỳ; cash flow statement giải thích dòng tiền theo kỳ. Các báo cáo nối qua retained earnings, cash và noncash changes. Phân loại CFO/CFI/CFF theo chuẩn mực; còn cần statement of changes in equity và thuyết minh. Equity thay đổi không luôn là income.|Balance sheet measures stocks at a date; income statement measures period performance; cash flow statement explains period cash movements. Statements link through retained earnings, cash and noncash changes. Classify CFO/CFI/CFF under applicable standards; notes and equity changes also matter. Equity changes are not always income.",
+    "preview": "Balance sheet đo số dư tại một ngày; income statement đo kết quả theo kỳ; cash flow statement giải thích dòng tiền theo kỳ.|Balance sheet measures stocks at a date; income statement measures period performance; cash flow statement explains period cash movements.",
+    "example": "Profit 50, receivables tăng 50, không điều chỉnh khác: CFO 0, equity tăng 50 do profit.|Profit 50, receivables rise 50, no other adjustments: CFO zero, equity rises 50 from profit.",
+    "aliases": [
+      "balance sheet",
+      "income statement",
+      "cash flow statement",
+      "statement of cash flows",
+      "bảng cân đối",
+      "báo cáo kết quả kinh doanh",
+      "báo cáo lưu chuyển tiền tệ"
+    ],
+    "related": [
+      "accrual-accounting",
+      "noncash-financing",
+      "cash-conversion"
+    ],
+    "refs": [
+      [
+        "IFRS Foundation · Standards",
+        "https://www.ifrs.org/issued-standards/list-of-standards/"
+      ],
+      [
+        "CFA Institute · Financial analysis",
+        "https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/financial-analysis-techniques"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "business-foundations",
+    "lesson": "operating-leverage",
+    "id": "fixed-variable-cost",
+    "title": "Fixed vs variable cost · Định phí và biến phí|Fixed vs variable cost",
+    "text": "Định phí không đổi trong phạm vi hoạt động xác định; biến phí thay đổi theo cost driver. Công suất mới có thể tạo định phí bậc thang. Biến phí đơn vị có thể đổi theo giá đầu vào. Phân loại theo horizon và quyết định, khác phân loại COGS/opex.|Fixed costs stay constant within a relevant range; variable costs change with cost drivers. New capacity can add step costs; unit variable cost may change with input prices. Classify by horizon and decision, not simply COGS/opex.",
+    "preview": "Định phí không đổi trong phạm vi hoạt động xác định; biến phí thay đổi theo cost driver.|Fixed costs stay constant within a relevant range; variable costs change with cost drivers.",
+    "example": "Rent 1.000, materials 5/unit: 100 units tốn 1.500, 200 units tốn 2.000 trong phạm vi.|Rent 1,000, materials 5/unit: 100 units cost 1,500, 200 cost 2,000 within range.",
+    "aliases": [
+      "fixed cost",
+      "fixed costs",
+      "variable cost",
+      "variable costs",
+      "định phí",
+      "biến phí"
+    ],
+    "related": [
+      "break-even-range",
+      "contribution-margin",
+      "break-even-point"
+    ],
+    "refs": [
+      [
+        "CFA Institute · Curriculum",
+        "https://www.cfainstitute.org/programs/cfa-program/curriculum"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "business-foundations",
+    "lesson": "operating-leverage",
+    "id": "break-even-point",
+    "title": "Break-even point · Điểm hòa vốn|Break-even point",
+    "text": "Điểm hòa vốn EBIT tuyến tính bằng fixed costs chia contribution margin mỗi đơn vị. Giả định giá và biến phí đơn vị ổn định, contribution dương, cùng công suất. Cash break-even, accounting break-even và NPV break-even khác nhau; nhiều sản phẩm cần sales mix.|Linear EBIT break-even equals fixed costs divided by unit contribution margin. Assumes stable unit price/cost, positive contribution and relevant capacity. Cash, accounting and NPV break-even differ; multiple products require a sales mix.",
+    "preview": "Điểm hòa vốn EBIT tuyến tính bằng fixed costs chia contribution margin mỗi đơn vị.|Linear EBIT break-even equals fixed costs divided by unit contribution margin.",
+    "example": "Fixed costs 1.000, price 20, variable cost 10: hòa vốn 100 units.|Fixed costs 1,000, price 20, variable cost 10: break-even 100 units.",
+    "aliases": [
+      "break-even point",
+      "break-even",
+      "breakeven",
+      "điểm hòa vốn",
+      "hòa vốn"
+    ],
+    "related": [
+      "fixed-variable-cost",
+      "contribution-margin",
+      "break-even-range"
+    ],
+    "refs": [
+      [
+        "CFA Institute · Curriculum",
+        "https://www.cfainstitute.org/programs/cfa-program/curriculum"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "business-foundations",
+    "lesson": "unit-economics",
+    "id": "customer-acquisition",
+    "title": "Customer acquisition cost (CAC) · Chi phí thu hút khách hàng|Customer acquisition cost (CAC)",
+    "text": "CAC là chi phí thu hút khách mới chia số khách mới cùng phạm vi và cohort. Phân biệt blended và paid CAC; sales labor và timing ảnh hưởng đo lường. Không chia tổng users; không xác định nếu không có khách mới. So với LTV và payback.|CAC is acquisition spending divided by new customers on a consistent scope and cohort basis. Distinguish blended and paid CAC; sales labor and timing affect measurement. Do not divide by all users; undefined at zero new customers. Compare with LTV and payback.",
+    "preview": "CAC là chi phí thu hút khách mới chia số khách mới cùng phạm vi và cohort.|CAC is acquisition spending divided by new customers on a consistent scope and cohort basis.",
+    "example": "Chi 12k, thêm 100 khách: CAC 120; contribution 20/month thì payback 6 tháng chưa churn.|Spend 12k for 100 new customers: CAC 120; contribution 20/month gives six-month payback before churn.",
+    "aliases": [
+      "CAC",
+      "customer acquisition cost",
+      "chi phí thu hút khách hàng"
+    ],
+    "related": [
+      "customer-lifetime",
+      "contribution-margin"
+    ],
+    "refs": [
+      [
+        "CFA Institute · Curriculum",
+        "https://www.cfainstitute.org/programs/cfa-program/curriculum"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "business-foundations",
+    "lesson": "unit-economics",
+    "id": "customer-lifetime",
+    "title": "Customer lifetime value (LTV) & churn · Giá trị vòng đời khách hàng|Customer lifetime value (LTV) & churn",
+    "text": "LTV ước tính giá trị kinh tế khách tạo trong quan hệ; churn đo mất khách hoặc revenue theo kỳ. Nêu rõ LTV dựa gross profit, contribution hay discounted cash. ARPU×margin/churn là xấp xỉ chưa chiết khấu với churn cố định và cohort phù hợp; không trộn revenue LTV với profit.|LTV estimates economic value over a relationship; churn measures customer or revenue loss per period. Specify gross profit, contribution or discounted cash LTV. ARPU×margin/churn is an undiscounted approximation under constant churn and suitable cohorts; revenue LTV is not profit.",
+    "preview": "LTV ước tính giá trị kinh tế khách tạo trong quan hệ; churn đo mất khách hoặc revenue theo kỳ.|LTV estimates economic value over a relationship; churn measures customer or revenue loss per period.",
+    "example": "ARPU 50, margin 80%, churn tháng 4%: LTV đơn giản 1.000; CAC600 cho tỷ lệ 1,67×.|ARPU 50, margin 80%, monthly churn 4%: simple LTV 1,000; CAC600 gives 1.67×.",
+    "aliases": [
+      "LTV",
+      "customer lifetime value",
+      "churn",
+      "giá trị vòng đời khách hàng",
+      "tỷ lệ rời bỏ"
+    ],
+    "related": [
+      "customer-acquisition",
+      "contribution-margin"
+    ],
+    "refs": [
+      [
+        "CFA Institute · Curriculum",
+        "https://www.cfainstitute.org/programs/cfa-program/curriculum"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "ethics",
+    "lesson": "mnpi",
+    "id": "mnpi-detail",
+    "title": "Material nonpublic information (MNPI) · Thông tin trọng yếu chưa công khai|Material nonpublic information (MNPI)",
+    "text": "MNPI vừa trọng yếu đối với quyết định đầu tư vừa chưa được phổ biến đủ rộng. CFA II(A) cấm hành động hay khiến người khác hành động dựa trên MNPI. Materiality xét reasonable investor và bối cảnh; mosaic cho phép public và immaterial nonpublic, không phải MNPI.|MNPI is information both material to investment decisions and not adequately publicly disseminated. CFA II(A) prohibits acting or causing others to act on MNPI. Materiality depends on context and reasonable investors; mosaic permits public and immaterial nonpublic inputs, not MNPI.",
+    "preview": "MNPI vừa trọng yếu đối với quyết định đầu tư vừa chưa được phổ biến đủ rộng.|MNPI is information both material to investment decisions and not adequately publicly disseminated.",
+    "example": "Giám đốc tiết lộ riêng mất hợp đồng trọng yếu: không giao dịch, báo compliance, đợi công bố.|Director privately reveals material contract loss: refrain from trading, notify compliance and await dissemination.",
+    "aliases": [
+      "MNPI",
+      "material nonpublic information",
+      "thông tin trọng yếu chưa công khai"
+    ],
+    "related": [
+      "mosaic-theory",
+      "public-dissemination",
+      "ethical-escalation"
+    ],
+    "refs": [
+      [
+        "CFA Institute · Code and Standards",
+        "https://www.cfainstitute.org/standards/professionals/code-ethics-standards"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "quantitative",
+    "lesson": "tvm",
+    "id": "present-future-value",
+    "title": "Present value & future value · Hiện giá và giá trị tương lai|Present value & future value",
+    "text": "PV chiết khấu dòng tiền về ngày định giá; FV tích lũy đến ngày tương lai. PV=FV/(1+r)^n với r hiệu dụng mỗi kỳ, n số kỳ. Đồng bộ risk, currency, inflation và timing. Nhiều cash flows chiết khấu từng khoản.|PV discounts cash flows to a valuation date; FV compounds to a future date. PV=FV/(1+r)^n where r is effective periodic rate, n periods. Match risk, currency, inflation and timing. Discount multiple flows individually.",
+    "preview": "PV chiết khấu dòng tiền về ngày định giá; FV tích lũy đến ngày tương lai.|PV discounts cash flows to a valuation date; FV compounds to a future date.",
+    "example": "121 sau 2 năm, r10%/năm: PV100; nếu r0 thì PV121.|121 in two years at 10% annually: PV100; at zero rate PV121.",
+    "aliases": [
+      "present value",
+      "future value",
+      "PV",
+      "FV",
+      "hiện giá",
+      "giá trị hiện tại",
+      "giá trị tương lai"
+    ],
+    "related": [
+      "discount-rate",
+      "terminal-value"
+    ],
+    "refs": [
+      [
+        "CFA Institute · Curriculum",
+        "https://www.cfainstitute.org/programs/cfa-program/curriculum"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "quantitative",
+    "lesson": "probability",
+    "id": "expected-value",
+    "title": "Expected value · Giá trị kỳ vọng|Expected value",
+    "text": "Giá trị kỳ vọng là trung bình theo xác suất của kết quả, không phải kết quả chắc chắn. E(X)=Σpᵢxᵢ, p không âm, tổng bằng 1. Đơn vị giữ nguyên; không đo dispersion hay tail risk. Xác suất ước lượng có thể sai.|Expected value is the probability-weighted mean of outcomes, not a guarantee. E(X)=Σpᵢxᵢ with nonnegative probabilities summing to one. Units are preserved; it does not measure dispersion or tail risk. Estimated probabilities can be wrong.",
+    "preview": "Giá trị kỳ vọng là trung bình theo xác suất của kết quả, không phải kết quả chắc chắn.|Expected value is the probability-weighted mean of outcomes, not a guarantee.",
+    "example": "60% lãi100, 40% lỗ50: kỳ vọng40 dù không có kịch bản thực hiện đúng40.|60% gain100, 40% lose50: expectation40 even though neither outcome equals40.",
+    "aliases": [
+      "expected value",
+      "expected return",
+      "giá trị kỳ vọng",
+      "lợi suất kỳ vọng"
+    ],
+    "related": [
+      "conditional-probability",
+      "variance-std",
+      "tail-risk"
+    ],
+    "refs": [
+      [
+        "CFA Institute · Statistical measures",
+        "https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/statistical-measures-of-asset-returns"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "quantitative",
+    "lesson": "sampling",
+    "id": "variance-std",
+    "title": "Variance & standard deviation · Phương sai và độ lệch chuẩn|Variance & standard deviation",
+    "text": "Variance đo bình phương độ lệch quanh mean; SD là căn bậc hai, cùng đơn vị dữ liệu. Phân phối dùng Σp(x−μ)^2; sample variance thường dùng n−1. Volatility thường là SD return, không phải maximum loss. Quy đổi căn thời gian cần giả định dependence phù hợp.|Variance measures squared deviations around the mean; SD is its square root in original units. Distribution uses Σp(x−μ)^2; sample variance commonly uses n−1. Volatility is generally return SD, not maximum loss. Square-root-of-time scaling needs suitable dependence assumptions.",
+    "preview": "Variance đo bình phương độ lệch quanh mean; SD là căn bậc hai, cùng đơn vị dữ liệu.|Variance measures squared deviations around the mean; SD is its square root in original units.",
+    "example": "Hai return 0% và 20% đồng xác suất: mean10%, variance0.01 dạng decimal², SD10%.|Equally likely 0% and 20%: mean10%, variance0.01 in decimal², SD10%.",
+    "aliases": [
+      "variance",
+      "standard deviation",
+      "volatility",
+      "phương sai",
+      "độ lệch chuẩn"
+    ],
+    "related": [
+      "sampling-distribution",
+      "position-risk",
+      "expected-value"
+    ],
+    "refs": [
+      [
+        "CFA Institute · Statistical measures",
+        "https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/statistical-measures-of-asset-returns"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "quantitative",
+    "lesson": "regression",
+    "id": "p-value-detail",
+    "title": "p-value & statistical significance · Giá trị p và ý nghĩa thống kê|p-value & statistical significance",
+    "text": "p-value là xác suất dưới H0 và mô hình kiểm định thấy thống kê ít nhất cực đoan như quan sát. Không phải P(H0 đúng) hay xác suất do may mắn. So với alpha định trước; p thấp không chứng minh causality, economic significance hay skill; xét multiple testing.|A p-value is the probability under H0 and the test model of a statistic at least as extreme as observed. Not P(H0 true) or probability of luck. Compare with prespecified alpha; low p does not establish causality, economic significance or skill; examine multiple testing.",
+    "preview": "p-value là xác suất dưới H0 và mô hình kiểm định thấy thống kê ít nhất cực đoan như quan sát.|A p-value is the probability under H0 and the test model of a statistic at least as extreme as observed.",
+    "example": "p0.03, alpha0.05: bác bỏ H0 theo mô hình, không phải 97% khả năng có skill.|p0.03, alpha0.05: reject H0 under model, not a 97% probability of skill.",
+    "aliases": [
+      "p-value",
+      "p value",
+      "statistical significance",
+      "giá trị p",
+      "ý nghĩa thống kê"
+    ],
+    "related": [
+      "type-errors",
+      "regression-diagnostics",
+      "model-validation"
+    ],
+    "refs": [
+      [
+        "CFA Institute · Statistical measures",
+        "https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/statistical-measures-of-asset-returns"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "economics",
+    "lesson": "market-structure",
+    "id": "market-structures",
+    "title": "Market structures · Cấu trúc thị trường|Market structures",
+    "text": "Cấu trúc thị trường mô tả số đối thủ, khác biệt sản phẩm, rào cản và quyền định giá. Perfect competition là price-taker; monopolistic competition có khác biệt; oligopoly có tương tác chiến lược; monopoly đối mặt cầu thị trường. Thị phần không đủ kết luận market power; xét substitutes và entry.|Market structure describes rivalry, differentiation, entry barriers and pricing power. Perfect competition is price-taking; monopolistic competition differentiates; oligopoly involves strategic interaction; monopoly faces market demand. Share alone does not establish power; consider substitutes and entry.",
+    "preview": "Cấu trúc thị trường mô tả số đối thủ, khác biệt sản phẩm, rào cản và quyền định giá.|Market structure describes rivalry, differentiation, entry barriers and pricing power.",
+    "example": "Nhà cung cấp duy nhất địa phương vẫn có thể chịu cạnh tranh từ substitutes hoặc đối thủ mới.|A sole local supplier may still face substitutes or potential entrants.",
+    "aliases": [
+      "perfect competition",
+      "monopolistic competition",
+      "oligopoly",
+      "monopoly",
+      "cạnh tranh hoàn hảo",
+      "cạnh tranh độc quyền",
+      "độc quyền nhóm",
+      "độc quyền"
+    ],
+    "related": [
+      "market-power",
+      "elasticity-margin",
+      "shutdown-exit"
+    ],
+    "refs": [
+      [
+        "CFA Institute · Curriculum",
+        "https://www.cfainstitute.org/programs/cfa-program/curriculum"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "economics",
+    "lesson": "policy",
+    "id": "inflation-detail",
+    "title": "Inflation, deflation & disinflation · Lạm phát và giảm phát|Inflation, deflation & disinflation",
+    "text": "Inflation là mức giá chung tăng; deflation là giảm; disinflation là tốc độ lạm phát chậm lại. CPI đại diện giỏ hàng, không đo mọi giá. Real return điều chỉnh sức mua. Một giá riêng lẻ tăng không đủ kết luận inflation toàn nền kinh tế.|Inflation is rising general prices; deflation is falling prices; disinflation is slowing inflation. CPI represents a basket, not all prices. Real return adjusts purchasing power. A single price rise does not establish economy-wide inflation.",
+    "preview": "Inflation là mức giá chung tăng; deflation là giảm; disinflation là tốc độ lạm phát chậm lại.|Inflation is rising general prices; deflation is falling prices; disinflation is slowing inflation.",
+    "example": "CPI100→105→108.15: inflation5% rồi3%, mức giá vẫn tăng.|CPI100→105→108.15: inflation5% then3%, prices still rise.",
+    "aliases": [
+      "inflation",
+      "deflation",
+      "disinflation",
+      "lạm phát",
+      "giảm phát",
+      "giảm tốc lạm phát"
+    ],
+    "related": [
+      "fisher-effect",
+      "discount-rate",
+      "output-gap"
+    ],
+    "refs": [
+      [
+        "CFA Institute · Curriculum",
+        "https://www.cfainstitute.org/programs/cfa-program/curriculum"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "fsa",
+    "lesson": "framework",
+    "id": "liquidity-solvency",
+    "title": "Liquidity vs solvency ratios · Thanh khoản và khả năng thanh toán dài hạn|Liquidity vs solvency ratios",
+    "text": "Liquidity xét khả năng trả ngắn hạn; solvency xét nghĩa vụ và cơ cấu vốn dài hạn. Current ratio=CA/CL, quick ratio loại các khoản kém thanh khoản theo định nghĩa. Interest coverage không thay lịch đáo hạn; ratio không bảo đảm cash đúng ngày.|Liquidity assesses near-term payment capacity; solvency assesses longer-term obligations and capital structure. Current ratio=CA/CL; quick ratio excludes less-liquid items under its definition. Interest coverage does not replace maturity schedules; ratios do not guarantee cash timing.",
+    "preview": "Liquidity xét khả năng trả ngắn hạn; solvency xét nghĩa vụ và cơ cấu vốn dài hạn.|Liquidity assesses near-term payment capacity; solvency assesses longer-term obligations and capital structure.",
+    "example": "CA150, CL100, inventory80, quick assets70: current1.5×, quick0.7×.|CA150, CL100, inventory80, quick assets70: current1.5×, quick0.7×.",
+    "aliases": [
+      "liquidity ratio",
+      "solvency ratio",
+      "current ratio",
+      "quick ratio",
+      "interest coverage",
+      "hệ số thanh toán hiện hành",
+      "khả năng thanh toán dài hạn"
+    ],
+    "related": [
+      "ratio-denominator",
+      "working-capital-cycle",
+      "going-concern"
+    ],
+    "refs": [
+      [
+        "IFRS Foundation · Standards",
+        "https://www.ifrs.org/issued-standards/list-of-standards/"
+      ],
+      [
+        "CFA Institute · Financial analysis",
+        "https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/financial-analysis-techniques"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "fsa",
+    "lesson": "cash-quality",
+    "id": "free-cash-flow",
+    "title": "FCFF vs FCFE · Dòng tiền tự do|FCFF vs FCFE",
+    "text": "FCFF thuộc mọi nhà tài trợ vốn; FCFE thuộc cổ đông thường sau dòng tiền nợ và điều chỉnh phù hợp. FCFF đơn giản=EBIT(1−T)+D&A−CapEx−Δoperating NWC. FCFE từ common NI cộng noncash, trừ đầu tư, cộng net borrowing. Chiết khấu FCFF bằng WACC, FCFE bằng cost of equity; không trừ debt hai lần.|FCFF is cash flow to all capital providers; FCFE is cash flow to common equity after debt flows and relevant adjustments. Simplified FCFF=EBIT(1−T)+D&A−CapEx−Δoperating NWC. FCFE starts from common NI, adds noncash, subtracts investments, adds net borrowing. Discount FCFF at WACC and FCFE at equity cost; avoid double counting debt.",
+    "preview": "FCFF thuộc mọi nhà tài trợ vốn; FCFE thuộc cổ đông thường sau dòng tiền nợ và điều chỉnh phù hợp.|FCFF is cash flow to all capital providers; FCFE is cash flow to common equity after debt flows and relevant adjustments.",
+    "example": "EBIT100, T25%, D&A20, CapEx30, ΔNWC10: FCFF55. Common NI60, net borrowing5: FCFE45.|EBIT100, T25%, D&A20, CapEx30, ΔNWC10: FCFF55. Common NI60, net borrowing5: FCFE45.",
+    "aliases": [
+      "FCFF",
+      "FCFE",
+      "free cash flow to the firm",
+      "free cash flow to equity",
+      "dòng tiền tự do doanh nghiệp",
+      "dòng tiền tự do vốn chủ"
+    ],
+    "related": [
+      "working-capital-cycle",
+      "project-hurdle",
+      "terminal-value"
+    ],
+    "refs": [
+      [
+        "IFRS Foundation · Standards",
+        "https://www.ifrs.org/issued-standards/list-of-standards/"
+      ],
+      [
+        "CFA Institute · Financial analysis",
+        "https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/financial-analysis-techniques"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "corporate-finance",
+    "lesson": "npv",
+    "id": "npv-irr-detail",
+    "title": "NPV vs IRR · Hiện giá ròng và tỷ suất hoàn vốn nội bộ|NPV vs IRR",
+    "text": "NPV đo hiện giá dòng tiền tăng thêm ròng; IRR là nghiệm làm NPV bằng 0. NPV dương tạo giá trị theo giả định. IRR có thể nhiều hoặc không có nghiệm; khi dự án loại trừ lẫn nhau, NPV tại rate phù hợp thường là tiêu chí giá trị. IRR không bảo đảm realized return.|NPV measures present value of incremental net cash flows; IRR is a rate that sets NPV to zero. Positive NPV adds modeled value. IRR may have multiple or no roots; for mutually exclusive projects NPV at the appropriate rate is generally the value criterion. IRR is not guaranteed realized return.",
+    "preview": "NPV đo hiện giá dòng tiền tăng thêm ròng; IRR là nghiệm làm NPV bằng 0.|NPV measures present value of incremental net cash flows; IRR is a rate that sets NPV to zero.",
+    "example": "Chi100, thu110 sau một năm: IRR10%; tại r8%, NPV≈1.85.|Pay100, receive110 in one year: IRR10%; at r8%, NPV≈1.85.",
+    "aliases": [
+      "NPV",
+      "IRR",
+      "net present value",
+      "internal rate of return",
+      "giá trị hiện tại ròng",
+      "tỷ suất hoàn vốn nội bộ"
+    ],
+    "related": [
+      "incremental-cash-flow",
+      "project-hurdle",
+      "present-future-value"
+    ],
+    "refs": [
+      [
+        "CFA Institute · Curriculum",
+        "https://www.cfainstitute.org/programs/cfa-program/curriculum"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "equity",
+    "lesson": "valuation",
+    "id": "ddm-detail",
+    "title": "Dividend discount model (DDM) · Chiết khấu cổ tức|Dividend discount model (DDM)",
+    "text": "DDM định giá cổ phần từ hiện giá cổ tức kỳ vọng; Gordon là trường hợp tăng trưởng đều vĩnh viễn. V₀=D₁/(r−g) khi r>g và growth/payout bền vững. D₁ là cổ tức kỳ tới. Doanh nghiệp chưa trả cổ tức có thể cần mô hình nhiều giai đoạn hoặc cash flow khác.|DDM values shares as present value of expected dividends; Gordon is the constant perpetual-growth case. V₀=D₁/(r−g) when r>g and growth/payout is sustainable. D₁ is next-period dividend. Non-dividend firms may need multistage or other cash-flow models.",
+    "preview": "DDM định giá cổ phần từ hiện giá cổ tức kỳ vọng; Gordon là trường hợp tăng trưởng đều vĩnh viễn.|DDM values shares as present value of expected dividends; Gordon is the constant perpetual-growth case.",
+    "example": "D₁3, r10%, g4%: value50; r9% thì value60.|D₁3, r10%, g4%: value50; at r9%, value60.",
+    "aliases": [
+      "DDM",
+      "dividend discount model",
+      "Gordon growth model",
+      "mô hình chiết khấu cổ tức"
+    ],
+    "related": [
+      "dividend",
+      "terminal-value",
+      "present-future-value"
+    ],
+    "refs": [
+      [
+        "CFA Institute · Curriculum",
+        "https://www.cfainstitute.org/programs/cfa-program/curriculum"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "fixed-income",
+    "lesson": "structures-yields",
+    "id": "bond-coupon-par",
+    "title": "Bond, coupon & par value · Trái phiếu, coupon và mệnh giá|Bond, coupon & par value",
+    "text": "Bond là quyền đòi dòng tiền hợp đồng; coupon là lãi theo điều khoản; par là mệnh giá hợp đồng. Coupon rate khác current yield và YTM. Fixed coupon không làm giá cố định. Zero-coupon không trả coupon định kỳ nhưng vẫn có default risk. Par bond khác share par và market price.|A bond is a contractual cash-flow claim; coupon is contractual interest; par is the stated face amount. Coupon rate differs from current yield and YTM. Fixed coupon does not fix price. Zero-coupon bonds have no periodic coupon but retain default risk. Bond par differs from share par and market price.",
+    "preview": "Bond là quyền đòi dòng tiền hợp đồng; coupon là lãi theo điều khoản; par là mệnh giá hợp đồng.|A bond is a contractual cash-flow claim; coupon is contractual interest; par is the stated face amount.",
+    "example": "Par1.000, coupon5%, price950: coupon50, current yield5.26%, YTM còn tùy maturity.|Par1,000, coupon5%, price950: coupon50, current yield5.26%, YTM also depends on maturity.",
+    "aliases": [
+      "bond",
+      "bonds",
+      "coupon",
+      "par value",
+      "face value",
+      "trái phiếu",
+      "mệnh giá"
+    ],
+    "related": [
+      "yield-to-maturity",
+      "curve-forward",
+      "creditor"
+    ],
+    "refs": [
+      [
+        "CFA Institute · Curriculum",
+        "https://www.cfainstitute.org/programs/cfa-program/curriculum"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "fixed-income",
+    "lesson": "structures-yields",
+    "id": "yield-to-maturity",
+    "title": "Yield to maturity (YTM) · Lợi suất đáo hạn|Yield to maturity (YTM)",
+    "text": "YTM là IRR của giá bond và dòng tiền cam kết đến đáo hạn theo quy ước ghép lãi. Không bảo đảm realized return: default, sale trước hạn và reinvestment ảnh hưởng. Khi giữ đến hạn, thanh toán đủ và reinvest coupon tại YTM là điều kiện cho realized compounded return bằng YTM theo giả định thông thường.|YTM is the IRR linking bond price to promised cash flows through maturity under a compounding convention. Not guaranteed realized return: default, early sale and reinvestment matter. Full payment and coupon reinvestment at YTM are conditions for realized compounded return to equal YTM when held to maturity in the usual setting.",
+    "preview": "YTM là IRR của giá bond và dòng tiền cam kết đến đáo hạn theo quy ước ghép lãi.|YTM is the IRR linking bond price to promised cash flows through maturity under a compounding convention.",
+    "example": "Bond một năm cam kết105, price100: YTM5%; nếu chỉ thu90 thì realized return−10%.|One-year bond promises105, price100: YTM5%; if recovery only90, realized return−10%.",
+    "aliases": [
+      "YTM",
+      "yield to maturity",
+      "lợi suất đáo hạn"
+    ],
+    "related": [
+      "bond-coupon-par",
+      "credit-spread",
+      "expected-loss"
+    ],
+    "refs": [
+      [
+        "CFA Institute · Curriculum",
+        "https://www.cfainstitute.org/programs/cfa-program/curriculum"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "derivatives",
+    "lesson": "options-greeks",
+    "id": "call-put",
+    "title": "Call vs put option · Quyền chọn mua và bán|Call vs put option",
+    "text": "Call cho buyer quyền mua underlying tại strike; put cho quyền bán theo điều khoản exercise. Buyer trả premium; writer có nghĩa vụ. Expiry payoff long call=max(S−K,0), long put=max(K−S,0); profit trừ premium/chi phí. Naked short call có thể lỗ không giới hạn theo lý thuyết.|A call gives its buyer the right to buy at strike; a put gives the right to sell under exercise terms. Buyer pays premium; writer has an obligation. Expiry payoff long call=max(S−K,0), long put=max(K−S,0); profit subtracts premium/costs. Naked short call has theoretically unlimited loss.",
+    "preview": "Call cho buyer quyền mua underlying tại strike; put cho quyền bán theo điều khoản exercise.|A call gives its buyer the right to buy at strike; a put gives the right to sell under exercise terms.",
+    "example": "K100, S112, call premium4: payoff12, profit8 trước chi phí khác.|K100, S112, call premium4: payoff12, profit8 before other costs.",
+    "aliases": [
+      "call option",
+      "put option",
+      "calls",
+      "puts",
+      "quyền chọn mua",
+      "quyền chọn bán"
+    ],
+    "related": [
+      "option-moneyness",
+      "american-european",
+      "option-greeks"
+    ],
+    "refs": [
+      [
+        "CFA Institute · Curriculum",
+        "https://www.cfainstitute.org/programs/cfa-program/curriculum"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "derivatives",
+    "lesson": "forwards-futures",
+    "id": "forward-futures",
+    "title": "Forward vs futures · Hợp đồng kỳ hạn và tương lai|Forward vs futures",
+    "text": "Forward cam kết giao dịch tương lai theo điều khoản; futures thường chuẩn hóa và mark-to-market hằng ngày. Forward thường OTC có counterparty/collateral risk; futures clearing/margin không xóa mọi risk. Delivery price khác contract value; hedge còn basis và liquidity risk.|A forward commits parties to a future transaction; futures are typically standardized and marked to market daily. Forwards are often OTC with counterparty/collateral risk; futures clearing/margin does not eliminate all risk. Delivery price differs from contract value; hedges retain basis and liquidity risk.",
+    "preview": "Forward cam kết giao dịch tương lai theo điều khoản; futures thường chuẩn hóa và mark-to-market hằng ngày.|A forward commits parties to a future transaction; futures are typically standardized and marked to market daily.",
+    "example": "Long futures50, settlement58: gain8/unit trước phí; không có vị thế thì futures P/L=0.|Long futures50, settlement58: gain8/unit before fees; without a position futures P/L=0.",
+    "aliases": [
+      "forward contract",
+      "futures contract",
+      "forwards",
+      "futures",
+      "hợp đồng kỳ hạn",
+      "hợp đồng tương lai"
+    ],
+    "related": [
+      "forward-value-basis",
+      "hedge-basis",
+      "notional-exposure"
+    ],
+    "refs": [
+      [
+        "CFA Institute · Curriculum",
+        "https://www.cfainstitute.org/programs/cfa-program/curriculum"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "portfolio",
+    "lesson": "capm",
+    "id": "capm-detail",
+    "title": "Capital asset pricing model (CAPM) · Mô hình định giá tài sản vốn|Capital asset pricing model (CAPM)",
+    "text": "CAPM liên hệ expected return với risk-free rate và systematic risk đo bằng beta. E(Rᵢ)=Rf+βᵢ(E(Rm)−Rf) dưới giả định mô hình. Beta=covariance/market variance, không phải total volatility; alpha phụ thuộc benchmark/model, không tự chứng minh skill.|CAPM links expected return to the risk-free rate and systematic risk measured by beta. E(Rᵢ)=Rf+βᵢ(E(Rm)−Rf) under model assumptions. Beta=covariance/market variance, not total volatility; alpha depends on benchmark/model and does not prove skill.",
+    "preview": "CAPM liên hệ expected return với risk-free rate và systematic risk đo bằng beta.|CAPM links expected return to the risk-free rate and systematic risk measured by beta.",
+    "example": "Rf3%, E(Rm)8%, beta1.2: expected return9%.|Rf3%, E(Rm)8%, beta1.2: expected return9%.",
+    "aliases": [
+      "CAPM",
+      "capital asset pricing model",
+      "mô hình định giá tài sản vốn"
+    ],
+    "related": [
+      "systematic-specific-risk",
+      "security-market-line",
+      "position-risk"
+    ],
+    "refs": [
+      [
+        "CFA Institute · Curriculum",
+        "https://www.cfainstitute.org/programs/cfa-program/curriculum"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "portfolio",
+    "lesson": "risk-return",
+    "id": "diversification",
+    "title": "Diversification · Đa dạng hóa|Diversification",
+    "text": "Đa dạng hóa kết hợp exposures không hoàn toàn đồng biến để giảm rủi ro riêng hoặc tập trung. Portfolio variance phụ thuộc weights, variances và covariances. Nhiều mã cùng factor chưa chắc đa dạng; correlation có thể tăng khi stress. Không xóa mọi systematic risk hay bảo đảm không lỗ.|Diversification combines exposures not perfectly correlated to reduce specific or concentration risk. Portfolio variance depends on weights, variances and covariances. Many names sharing a factor may not diversify; correlations can rise in stress. It does not eliminate systematic risk or guarantee no losses.",
+    "preview": "Đa dạng hóa kết hợp exposures không hoàn toàn đồng biến để giảm rủi ro riêng hoặc tập trung.|Diversification combines exposures not perfectly correlated to reduce specific or concentration risk.",
+    "example": "Hai assets SD20%, correlation0, weight50/50: SD14.14%, không phải0%.|Two assets SD20%, zero correlation, 50/50 weights: SD14.14%, not zero.",
+    "aliases": [
+      "diversification",
+      "diversify",
+      "đa dạng hóa"
+    ],
+    "related": [
+      "position-risk",
+      "systematic-specific-risk",
+      "variance-std"
+    ],
+    "refs": [
+      [
+        "CFA Institute · Curriculum",
+        "https://www.cfainstitute.org/programs/cfa-program/curriculum"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "asset-allocation",
+    "lesson": "saa",
+    "id": "saa-taa",
+    "title": "Strategic vs tactical asset allocation · Phân bổ chiến lược và chiến thuật|Strategic vs tactical asset allocation",
+    "text": "SAA đặt target dài hạn; TAA là lệch chủ đích có kiểm soát so với SAA. SAA thay đổi khi assumptions/obligations đổi. TAA cần thesis, horizon, risk budget, benchmark và exit rule; rebalancing về target khác TAA.|SAA sets long-term targets; TAA deliberately deviates from SAA within controls. SAA changes when assumptions/obligations change. TAA needs thesis, horizon, risk budget, benchmark and exit rule; rebalancing to target differs from TAA.",
+    "preview": "SAA đặt target dài hạn; TAA là lệch chủ đích có kiểm soát so với SAA.|SAA sets long-term targets; TAA deliberately deviates from SAA within controls.",
+    "example": "SAA60/40, TAA65/35: equity active weight+5 pp, không tự là 5% active risk.|SAA60/40, TAA65/35: equity active weight+5 pp, not automatically 5% active risk.",
+    "aliases": [
+      "strategic asset allocation",
+      "tactical asset allocation",
+      "SAA",
+      "TAA",
+      "phân bổ tài sản chiến lược",
+      "phân bổ chiến thuật"
+    ],
+    "related": [
+      "risk-budget",
+      "active-weight",
+      "rebalance-bands"
+    ],
+    "refs": [
+      [
+        "CFA Institute · Curriculum",
+        "https://www.cfainstitute.org/programs/cfa-program/curriculum"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "performance",
+    "lesson": "appraisal",
+    "id": "sharpe-ratio",
+    "title": "Sharpe ratio · Tỷ số Sharpe|Sharpe ratio",
+    "text": "Sharpe đo mean excess return trên mỗi đơn vị volatility thích hợp. Ex ante với Rf cố định dùng (E(Rp)−Rf)/σp; ex post dùng mean excess return/SD excess returns cùng chuỗi. Zero denominator không xác định; ratio âm cần thận trọng, đồng bộ horizon.|Sharpe measures mean excess return per unit of appropriate volatility. Ex ante with constant Rf uses (E(Rp)−Rf)/σp; ex post uses mean excess return/SD excess returns. Zero denominator undefined; negative ratios need care; match horizons.",
+    "preview": "Sharpe đo mean excess return trên mỗi đơn vị volatility thích hợp.|Sharpe measures mean excess return per unit of appropriate volatility.",
+    "example": "Return10%, Rf2%, SD16%: Sharpe0.5.|Return10%, Rf2%, SD16%: Sharpe0.5.",
+    "aliases": [
+      "Sharpe ratio",
+      "Sharpe",
+      "tỷ số Sharpe"
+    ],
+    "related": [
+      "information-appraisal",
+      "variance-std",
+      "downside-deviation"
+    ],
+    "refs": [
+      [
+        "CFA Institute · Curriculum",
+        "https://www.cfainstitute.org/programs/cfa-program/curriculum"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "performance",
+    "lesson": "appraisal",
+    "id": "tracking-error-detail",
+    "title": "Tracking error · Sai lệch chuẩn chủ động|Tracking error",
+    "text": "Tracking error là SD chuỗi active returns Rp−Rb cùng kỳ. Không phải chênh lệch một kỳ hoặc volatility danh mục. Ex post thường dùng sample SD; ex ante dùng risk model. Đồng bộ benchmark, horizon, fee basis; IR dùng mean active return/TE.|Tracking error is the SD of matched-period active returns Rp−Rb. Not one-period return difference or portfolio volatility. Ex post commonly uses sample SD; ex ante uses risk models. Match benchmark, horizon and fee basis; IR uses mean active return/TE.",
+    "preview": "Tracking error là SD chuỗi active returns Rp−Rb cùng kỳ.|Tracking error is the SD of matched-period active returns Rp−Rb.",
+    "example": "Active returns 1%,−1%,3%,−3%: sample TE≈2.58% trên cơ sở kỳ đó.|Active returns 1%,−1%,3%,−3%: sample TE≈2.58% on that period basis.",
+    "aliases": [
+      "tracking error",
+      "tracking-error",
+      "sai lệch chuẩn chủ động"
+    ],
+    "related": [
+      "risk-budget",
+      "information-appraisal",
+      "active-weight"
+    ],
+    "refs": [
+      [
+        "CFA Institute · Curriculum",
+        "https://www.cfainstitute.org/programs/cfa-program/curriculum"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "alternatives",
+    "lesson": "features-fees",
+    "id": "capital-call-detail",
+    "title": "Capital call · Yêu cầu góp vốn|Capital call",
+    "text": "Capital call là yêu cầu nhà đầu tư góp vốn theo cam kết quỹ và điều khoản áp dụng. Commitment khác paid-in capital và NAV. Timing, notice, default remedies và recallable distributions theo agreement. LP có thể thiếu liquidity dù NAV cao.|A capital call requests investors to fund commitments under fund terms. Commitment differs from paid-in capital and NAV. Timing, notice, default remedies and recallable distributions follow the agreement. An LP may face liquidity stress despite high NAV.",
+    "preview": "Capital call là yêu cầu nhà đầu tư góp vốn theo cam kết quỹ và điều khoản áp dụng.|A capital call requests investors to fund commitments under fund terms.",
+    "example": "Cam kết1m, góp400k; giả định không recall: unfunded600k, call200k làm còn400k.|Commitment1m, paid400k; assuming no recall, unfunded600k, a 200k call leaves400k.",
+    "aliases": [
+      "capital call",
+      "capital calls",
+      "yêu cầu góp vốn"
+    ],
+    "related": [
+      "committed-called-capital",
+      "limited-partner",
+      "liquidity-waterfall"
+    ],
+    "refs": [
+      [
+        "CFA Institute · Curriculum",
+        "https://www.cfainstitute.org/programs/cfa-program/curriculum"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "pathways",
+    "lesson": "pm-path",
+    "id": "implementation-shortfall-detail",
+    "title": "Implementation shortfall · Thiếu hụt do thực thi|Implementation shortfall",
+    "text": "Implementation shortfall đo chênh lệch kết quả thực thi với danh mục giả định tại giá quyết định. Bao gồm explicit fees, delay/execution slippage và unfilled opportunity cost theo convention. Dấu mua/bán cần nhất quán; benchmark thời điểm quyết định khác VWAP. Chi phí có thể âm nếu thực thi thuận lợi.|Implementation shortfall compares actual execution with a hypothetical portfolio at the decision price. Includes explicit fees, delay/execution slippage and unfilled opportunity cost under the convention. Buy/sell signs must be consistent; decision benchmark differs from VWAP. Cost can be negative if execution is favorable.",
+    "preview": "Implementation shortfall đo chênh lệch kết quả thực thi với danh mục giả định tại giá quyết định.|Implementation shortfall compares actual execution with a hypothetical portfolio at the decision price.",
+    "example": "Mua10k shares, decision50, fill50.12, phí100: cost1.300, 26bp trên 500k.|Buy10k shares, decision50, fill50.12, fees100: cost1,300, 26bp on 500k.",
+    "aliases": [
+      "implementation shortfall",
+      "thiếu hụt do thực thi"
+    ],
+    "related": [
+      "trade-execution",
+      "vwap-twap",
+      "manager-due-diligence"
+    ],
+    "refs": [
+      [
+        "CFA Institute · Curriculum",
+        "https://www.cfainstitute.org/programs/cfa-program/curriculum"
+      ]
+    ],
+    "crossLink": true
   }
 ];
