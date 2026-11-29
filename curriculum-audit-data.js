@@ -10,23 +10,23 @@ window.CFA_CURRICULUM_AUDIT={
         {
           "key": "quantitative-returns",
           "title": "Lợi suất và lãi kép|Return conventions",
-          "status": "partial",
+          "status": "developed",
           "unit": "tvm",
-          "next": "So sánh các cách đo lợi suất, quy đổi kỳ hạn và giải lợi suất hàm ý.|Extend return conversions and implied returns."
+          "next": "Đợt 2: đã bổ sung bài giảng, ví dụ, công thức và câu hỏi gốc; còn cần kiểm định độc lập và luyện thi tích lũy.|Batch 2: lessons, examples, formulas and original practice added; independent review and cumulative exam practice remain."
         },
         {
           "key": "quantitative-benchmark",
           "title": "Đo hiệu quả theo dòng tiền và chỉ số|Cash-flow-adjusted and benchmark returns",
-          "status": "partial",
-          "unit": "probability",
-          "next": "Thêm TWR/MWR, cách xây chỉ số và ví dụ có dòng tiền giữa kỳ.|Add TWR/MWR, index calculations and intermediate cash flows."
+          "status": "developed",
+          "unit": "tvm",
+          "next": "Đợt 2: đã bổ sung bài giảng, ví dụ, công thức và câu hỏi gốc; còn cần kiểm định độc lập và luyện thi tích lũy.|Batch 2: lessons, examples, formulas and original practice added; independent review and cumulative exam practice remain."
         },
         {
           "key": "quantitative-tvm",
           "title": "Định giá dòng tiền và không chênh lệch giá|Cash-flow valuation and no-arbitrage",
-          "status": "partial",
+          "status": "developed",
           "unit": "tvm",
-          "next": "Bổ sung cash-flow additivity, implied growth, forward và quyền chọn.|Develop additivity, implied growth, forwards and options."
+          "next": "Đợt 2: đã bổ sung bài giảng, ví dụ, công thức và câu hỏi gốc; còn cần kiểm định độc lập và luyện thi tích lũy.|Batch 2: lessons, examples, formulas and original practice added; independent review and cumulative exam practice remain."
         },
         {
           "key": "quantitative-stats",
@@ -543,5 +543,5 @@ window.CFA_CURRICULUM_AUDIT={
     "psm": "https://www.cfainstitute.org/programs/cfa-program/candidate-resources/practical-skills-modules",
     "errata": "https://www.cfainstitute.org/programs/candidate-resources/submit-errata"
   },
-  "stage": "baseline"
+  "stage": "batch-2"
 };

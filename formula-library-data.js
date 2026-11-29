@@ -620,6 +620,156 @@ window.CFA_FORMULA_DATA={
       "vars": "R_p: lợi suất danh mục; R_b: benchmark cùng kỳ.|R_p: portfolio return; R_b: same-period benchmark return.",
       "example": "Rp 9%, Rb 7%: AR 2 điểm %.|Rp 9%, Rb 7%: AR 2 percentage points.",
       "trap": "Không nhầm với alpha điều chỉnh rủi ro.|Not risk-adjusted alpha."
+    },
+    {
+      "id": "q-hpr",
+      "c": "quantitative",
+      "u": "tvm",
+      "name": "Lợi suất nắm giữ|Holding period return",
+      "eq": "R=frac(P₁−P₀+D;P₀)",
+      "vars": "P₀>0, D phân phối cuối kỳ; không external flows.|P₀>0, D end-period distribution; no external flows.",
+      "example": "80→84, D2: 7,5%.|80→84, D2: 7.5%.",
+      "trap": "Không bỏ qua cổ tức.|Do not omit dividends."
+    },
+    {
+      "id": "q-arithmetic",
+      "c": "quantitative",
+      "u": "tvm",
+      "name": "Trung bình số học|Arithmetic mean",
+      "eq": "R̄=frac(ΣRₜ;n)",
+      "vars": "n>0, các kỳ cùng độ dài.|n>0, periods of equal length.",
+      "example": "25%,−20%: 2,5%.|25%,−20%: 2.5%.",
+      "trap": "Không đo compounded growth.|Does not measure compounded growth."
+    },
+    {
+      "id": "q-geometric",
+      "c": "quantitative",
+      "u": "tvm",
+      "name": "Trung bình hình học|Geometric mean",
+      "eq": "G=(Π(1+Rₜ))^{1/n}−1",
+      "vars": "Gross returns dương, n kỳ cùng độ dài.|Positive gross returns and n equal periods.",
+      "example": "25%,−20%: 0%.|25%,−20%: 0%.",
+      "trap": "Không cộng returns.|Do not sum returns."
+    },
+    {
+      "id": "q-harmonic",
+      "c": "quantitative",
+      "u": "tvm",
+      "name": "Trung bình điều hòa|Harmonic mean",
+      "eq": "H=frac(n;Σfrac(1;xᵢ))",
+      "vars": "xᵢ>0, n>0.|xᵢ>0, n>0.",
+      "example": "10 và40: 16.|10 and40: 16.",
+      "trap": "Không dùng signed returns.|Not for signed returns."
+    },
+    {
+      "id": "q-annual",
+      "c": "quantitative",
+      "u": "tvm",
+      "name": "Lợi suất quy năm|Annualized effective return",
+      "eq": "R_a=(1+R)^{1/T}−1",
+      "vars": "T>0 năm, gross return dương.|T>0 years, positive gross return.",
+      "example": "6 tháng 8%: 16,64%.|Six months8%: 16.64%.",
+      "trap": "Không dự báo tương lai.|Not a forecast."
+    },
+    {
+      "id": "q-log",
+      "c": "quantitative",
+      "u": "tvm",
+      "name": "Lợi suất log|Log return",
+      "eq": "r_c=ln(1+R)",
+      "vars": "R>−1.|R>−1.",
+      "example": "10%: 9,531%.|10%: 9.531%.",
+      "trap": "Không lấy weighted average log returns của holdings.|Do not weight constituent log returns like simple returns."
+    },
+    {
+      "id": "q-real",
+      "c": "quantitative",
+      "u": "tvm",
+      "name": "Lợi suất thực chính xác|Exact real return",
+      "eq": "R_real=frac(1+R_nominal;1+π)−1",
+      "vars": "Cùng kỳ, π>−1.|Matched periods, π>−1.",
+      "example": "8%, inflation5%: 2,857%.|8%, inflation5%: 2.857%.",
+      "trap": "R_nominal−π chỉ xấp xỉ.|R_nominal−π is only approximate."
+    },
+    {
+      "id": "q-leveraged",
+      "c": "quantitative",
+      "u": "tvm",
+      "name": "Lợi suất vốn chủ có đòn bẩy|Leveraged equity return",
+      "eq": "R_E=frac(A;E)×R_A−frac(D;E)×r_D",
+      "vars": "A=E+D, E>0, nợ và lãi cố định một kỳ; bỏ qua thuế/phí.|A=E+D, E>0, fixed debt and interest for one period; no taxes/fees.",
+      "example": "A150,E100,D50,RA10%,rD6%: RE12%.|A150,E100,D50,RA10%,rD6%: RE12%.",
+      "trap": "Leverage tăng cả downside.|Leverage magnifies downside too."
+    },
+    {
+      "id": "q-twr",
+      "c": "quantitative",
+      "u": "tvm",
+      "name": "Lợi suất theo thời gian|Time-weighted return",
+      "eq": "TWR=Π(1+rₜ)−1",
+      "vars": "rₜ giữa các external flows; định giá trước/sau dòng vốn.|rₜ between external flows; value before/after flows.",
+      "example": "10%,−10%: −1% lũy kế.|10%,−10%: −1% cumulative.",
+      "trap": "Không nhầm với annualized TWR.|Not annualized TWR."
+    },
+    {
+      "id": "q-mwr",
+      "c": "quantitative",
+      "u": "tvm",
+      "name": "Lợi suất theo dòng tiền|Money-weighted return",
+      "eq": "0=Σfrac(CFₜ;(1+r)^t)",
+      "vars": "Góc nhìn nhà đầu tư; contributions âm, proceeds dương; t năm.|Investor perspective; negative contributions and positive proceeds; t years.",
+      "example": "−100,−100,+231: 10% năm.|−100,−100,+231: 10% annually.",
+      "trap": "Có thể nhiều hoặc không có nghiệm.|Multiple or no roots possible."
+    },
+    {
+      "id": "q-index",
+      "c": "quantitative",
+      "u": "tvm",
+      "name": "Chỉ số theo giá|Price-weighted index",
+      "eq": "I=frac(ΣPᵢ;Divisor)",
+      "vars": "P giá, divisor điều chỉnh corporate actions.|P prices, divisor adjusts corporate actions.",
+      "example": "Sum80, divisor2: index40.|Sum80, divisor2: index40.",
+      "trap": "Split không tự tạo return.|Splits do not create return."
+    },
+    {
+      "id": "q-cap-index",
+      "c": "quantitative",
+      "u": "tvm",
+      "name": "Chỉ số theo vốn hóa|Capitalization-weighted index",
+      "eq": "I=frac(ΣPᵢ×Qᵢ;Divisor)",
+      "vars": "Q shares đủ điều kiện theo methodology, có thể float-adjusted.|Q eligible shares under methodology, possibly float-adjusted.",
+      "example": "P20,Q40 và P80,Q10: vốn hóa mỗi bên800.|P20,Q40 and P80,Q10: each cap800.",
+      "trap": "Không nhầm market cap với price weight.|Do not confuse cap and price weighting."
+    },
+    {
+      "id": "q-gordon-implied",
+      "c": "quantitative",
+      "u": "tvm",
+      "name": "Lợi suất yêu cầu hàm ý|Implied required return",
+      "eq": "k=frac(D₁;P₀)+g",
+      "vars": "Gordon constant growth, D₁ next dividend, P₀>0, k>g.|Gordon constant growth, next dividend D₁, P₀>0, k>g.",
+      "example": "D₁3, P₀50, g4%: 10%.|D₁3, P₀50, g4%: 10%.",
+      "trap": "Không dùng D₀ nếu chưa điều chỉnh.|Do not use unadjusted D₀."
+    },
+    {
+      "id": "q-binomial",
+      "c": "quantitative",
+      "u": "tvm",
+      "name": "Định giá quyền chọn nhị thức|Risk-neutral option valuation",
+      "eq": "C₀=frac(qC_u+(1−q)C_d;1+r)",
+      "vars": "q=(1+r−d)/(u−d), d<1+r<u, no dividends/frictions.|q=(1+r−d)/(u−d), d<1+r<u, no dividends/frictions.",
+      "example": "q0,625, payoffs20/0, r5%: 11,90.|q0.625, payoffs20/0, r5%: 11.90.",
+      "trap": "q không phải xác suất thực tế.|q is not a real-world probability."
+    },
+    {
+      "id": "q-cip",
+      "c": "quantitative",
+      "u": "tvm",
+      "name": "Ngang giá lãi suất có phòng hộ|Covered interest parity",
+      "eq": "F=S×frac(1+r_dom;1+r_for)",
+      "vars": "S đơn vị domestic trên một foreign; cùng kỳ và rate convention.|S domestic per foreign; matched periods and rate conventions.",
+      "example": "USD/EUR1,20, USD5%, EUR2%: 1,235294.|USD/EUR1.20, USD5%, EUR2%: 1.235294.",
+      "trap": "Đảo quote phải đảo công thức; không dự báo spot.|Invert formula for inverse quote; not spot forecast."
     }
   ],
   "meta": {

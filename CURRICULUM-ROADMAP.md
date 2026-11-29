@@ -23,3 +23,8 @@ Each subsequent batch: map exact outcomes privately against official outline; wr
 10. Level II independent curriculum, topic batches, item sets and mocks.
 11. Level III core, separate pathways, constructed responses and mocks.
 12. Final review against exam-year outlines and errata.
+
+## Batch 2 — Level I Quantitative returns and TVM
+- Original bilingual content appended to quantitative/tvm, covering the first four 2027 modules and eight outcome statements in paraphrased form.
+- 8 sections, 13 concept entries, 15 formula entries, 16 original standalone questions.
+- Three internal audit groups marked developed, NOT independently verified. Next: statistical characteristics, distributions, conditional expectations, Bayes, estimation and tests.

@@ -636,5 +636,223 @@
     "MeanActiveReturn là trung bình số học portfolio return−benchmark; TE là SD active return cùng chuỗi/kỳ hạn. IR khác appraisal ratio=alpha/residual risk.|MeanActiveReturn is arithmetic mean portfolio-minus-benchmark return; TE is SD of matched active returns. IR differs from appraisal ratio=alpha/residual risk."
   ]
 });
+  // Batch 2: original Level I 2027 return, benchmark and TVM learning sections.
+  const returnModule=chapters.quantitative.tvm;
+  returnModule.sections.push(...[
+  {
+    "title": "Lợi suất: phần thưởng cho thời gian và rủi ro|Returns: compensation for time and risk",
+    "text": "Lợi suất thực hiện (realized return) được quan sát sau đầu tư, expected return là kỳ vọng trước đầu tư và required return là mức tối thiểu nhà đầu tư đòi hỏi cho rủi ro và thời hạn. Discount rate dùng để quy dòng tiền về hiện tại; opportunity cost là lợi ích của phương án thay thế tốt nhất bị bỏ qua. Risk-free rate phải khớp tiền tệ và kỳ hạn, và không đồng nghĩa lợi suất thực không rủi ro nếu có lạm phát bất định. Có thể phân tích lãi suất danh nghĩa thành lãi thực phi rủi ro và phần bù lạm phát, tín dụng, thanh khoản, kỳ hạn; phép cộng là xấp xỉ, các premiums không nhất thiết độc lập. Nếu lãi thực 2% và lạm phát kỳ vọng 3%, nominal risk-free chính xác theo Fisher là 1,02×1,03−1=5,06%, trước các premium khác.|Realized return is observed after investment, expected return is a forward-looking estimate, and required return is the minimum compensation demanded for horizon and risk. A discount rate converts future cash to present value; opportunity cost is the benefit of the best forgone alternative. A risk-free rate must match currency and maturity and is not risk-free in real purchasing power when inflation is uncertain. Nominal yields can be analyzed through a real risk-free rate and inflation, credit, liquidity and maturity premia; adding components is an approximation, not a claim of independence. With real rate 2% and expected inflation 3%, exact Fisher nominal risk-free is 1.02×1.03−1=5.06%, before other premia."
+  },
+  {
+    "title": "Holding period return và các nguồn lợi suất|Holding period return and its components",
+    "text": "Holding period return (HPR) = (P₁−P₀+D)/P₀ khi cổ tức D nhận cuối kỳ, không có dòng vốn ngoài. Income yield = D/P₀; capital gain yield=(P₁−P₀)/P₀. Ví dụ mua 80, bán 84, cổ tức 2: HPR=7,5%, gồm 5% tăng giá và 2,5% thu nhập. Nếu nhận phân phối giữa kỳ, tổng giá trị cuối kỳ phụ thuộc giả định tái đầu tư; đo TWR bằng chia kỳ tại dòng vốn ngoài. Gross return trước phí quản lý khác net return; after-tax return phụ thuộc thuế từng nguồn và thời điểm. Nếu toàn bộ lợi suất 10% chịu thuế 20% ngay cuối kỳ, net after-tax=8%; đây không phải công thức phổ quát cho thuế hoãn lại. Với leverage đơn giản: tài sản 150, vốn chủ 100, vay 50 lãi 6%; tài sản tăng 10% tạo 15, trừ lãi 3 còn 12, tức equity return 12% trước thuế/phí. Nếu tài sản giảm 10%, equity return −18%.|Holding period return (HPR)=(P₁−P₀+D)/P₀ when distribution D arrives at period end and no external capital flows occur. Income yield=D/P₀; capital gain yield=(P₁−P₀)/P₀. Buy at 80, sell at 84, receive 2: HPR=7.5%, consisting of 5% capital gain and 2.5% income. Intermediate distributions require a reinvestment convention for terminal wealth; TWR splits at external flows. Gross return before management fees differs from net return; after-tax return depends on taxation of components and timing. If all 10% return is taxed at 20% at period end, after-tax return is 8%; deferred taxes require different treatment. Simple leverage: assets150, equity100, borrow50 at 6%; asset return10% generates15, less interest3 gives equity return12% before tax/fees. An asset loss of10% gives equity return−18%."
+  },
+  {
+    "title": "Trung bình số học, hình học và điều hòa|Arithmetic, geometric and harmonic means",
+    "text": "Arithmetic mean là tổng lợi suất chia số kỳ, thích hợp mô tả kỳ trung bình hoặc ước lượng kỳ vọng một kỳ trong điều kiện phù hợp. Geometric mean đo lãi kép: [Π(1+Rₜ)]^(1/n)−1, yêu cầu gross returns dương cho công thức thông thường. Hai năm +25% và −20%: arithmetic=2,5%, cumulative=1,25×0,8−1=0%, geometric=0%. Không lấy trung bình trực tiếp của phần trăm khi đo tăng trưởng tài sản. Harmonic mean = n/Σ(1/xᵢ) cho giá trị dương, phù hợp trung bình giá mua khi đầu tư số tiền bằng nhau. Đầu tư 120 tại giá 10 và 120 tại giá 20, mua 12+6=18 đơn vị; cost/unit=240/18=13,3333, không phải 15. Trọng số điều hòa dùng tỷ trọng số tiền nếu số tiền khác nhau. Không dùng harmonic mean của chuỗi signed returns như tốc độ tăng trưởng.|The arithmetic mean averages periodic returns and can describe a typical period or estimate one-period expectation under suitable conditions. The geometric mean measures compounding: [Π(1+Rₜ)]^(1/n)−1, with positive gross returns for the usual formula. Two years +25% and −20% yield arithmetic mean2.5%, cumulative return1.25×0.8−1=0%, and geometric mean0%. Do not directly average percentages to measure wealth growth. The harmonic mean=n/Σ(1/xᵢ) for positive observations is useful for average acquisition price with equal cash purchases. Invest120 at price10 and120 at price20: acquire12+6=18 units, cost/unit240/18=13.3333, not15. A weighted harmonic mean uses capital weights for unequal purchases. Do not use the harmonic mean of signed returns as a growth rate."
+  },
+  {
+    "title": "Annualization, log return và sức mua|Annualization, log returns and purchasing power",
+    "text": "Nếu HPR trong T năm, annualized effective return=(1+HPR)^(1/T)−1; không nhân tuyến tính trừ khi rõ là simple annualization. 6 tháng tăng 8% cho 16,64% năm theo giả định lặp lại, không phải dự báo. Continuously compounded return=ln(1+HPR), đổi ngược exp(r)−1; log returns cộng qua kỳ liên tiếp nhưng không cộng trọng số danh mục như simple returns. Gross return phải dương. Fisher exact: real return=(1+nominal)/(1+inflation)−1. Nominal 8%, lạm phát 5%: real=2,8571%, không phải chính xác 3%. APR 12% ghép tháng: periodic rate=1%, EAR=(1,01)^12−1=12,6825%; nếu 12% là EAR thì monthly=(1,12)^(1/12)−1. Continuous compounding FV=PV×exp(rT), annual effective=exp(r)−1 khi r là continuous annual rate.|For HPR over T years, annualized effective return=(1+HPR)^(1/T)−1; linear scaling is only a stated simple annualization. A six-month gain of8% annualizes to16.64% assuming repetition, not a forecast. Continuously compounded return=ln(1+HPR), reversed by exp(r)−1; log returns add across consecutive periods but portfolio log returns are not ordinary weighted averages of constituent log returns. Gross return must be positive. Exact Fisher real return=(1+nominal)/(1+inflation)−1. Nominal8%, inflation5% gives real2.8571%, not exactly3%. APR12% compounded monthly gives periodic1%, EAR=(1.01)^12−1=12.6825%; if12% is EAR, monthly rate=(1.12)^(1/12)−1. Continuous compounding FV=PV×exp(rT), effective annual rate=exp(r)−1 for continuous annual r."
+  },
+  {
+    "title": "TWR và MWR: ai quyết định dòng tiền?|TWR and MWR: who controls cash flows?",
+    "text": "Time-weighted return (TWR) chia danh mục tại mỗi external cash flow, tính lợi suất giữa giá trị ngay sau dòng vốn trước và ngay trước dòng vốn sau, rồi nhân gross returns. Money-weighted return (MWR) là IRR theo góc nhìn nhà đầu tư, tiền góp âm, tiền rút và terminal proceeds dương. Ví dụ đầu năm 1 góp100; cuối năm 1 danh mục110, góp thêm90 thành200; cuối năm 2 còn180. R₁=10%, R₂=−10%; TWR lũy kế=1,1×0,9−1=−1%, annualized≈−0,5013%. MWR năm giải −100−90/(1+r)+180/(1+r)^2=0, nghiệm hợp lệ≈−3,49%. MWR thấp hơn do thêm vốn trước kỳ xấu. TWR phù hợp đánh giá manager không kiểm soát dòng vốn; MWR mô tả trải nghiệm vốn nhà đầu tư. IRR có thể nhiều hoặc không có nghiệm, đặc biệt khi đổi dấu nhiều lần. Dòng tiền không đều cần thời gian thực theo quy ước day count.|Time-weighted return (TWR) splits the portfolio at external cash flows, measures returns from values just after the prior flow to just before the next, then links gross returns. Money-weighted return (MWR) is investor-perspective IRR, with contributions negative and withdrawals and terminal proceeds positive. Invest100 at year1 start; value110 at year1 end, add90 to reach200; year2 ends at180. R₁=10%, R₂=−10%; cumulative TWR=1.1×0.9−1=−1%, annualized≈−0.5013%. Annual MWR solves −100−90/(1+r)+180/(1+r)^2=0, valid root≈−3.49%. MWR is lower because more capital preceded the bad period. TWR suits manager evaluation when flows are outside control; MWR captures the investor's capital experience. IRR can have multiple or no solutions, especially with multiple sign changes. Irregular flows require actual elapsed times under a stated day-count convention."
+  },
+  {
+    "title": "Benchmark và xây dựng chỉ số|Benchmarks and index construction",
+    "text": "Benchmark phải khớp mandate, asset class, currency, risk và return convention. Price-weighted index=ΣP/divisor; market-cap-weighted index=Σ(P×shares)/divisor; float-adjusted dùng số cổ phần tự do giao dịch. Equal-weighted phân bổ cùng trọng số tại rebalance, sau đó weights drift; fundamental weighting dùng số liệu như sales/book value theo phương pháp công bố. Ví dụ A giá20 với 10 shares, B giá80 với 10 shares; giá cuối 22 và76, không cổ tức hay corporate action. Price weights 20%/80%; cap weights trùng vì shares bằng nhau; return=−2%. Equal-weight return=(10%−5%)/2=2,5%. Nếu A 40 shares, B 10 shares, cap ban đầu bằng nhau, cap-weight return=2,5%. Price index không tính cash dividends; total return index giả định tái đầu tư theo phương pháp index. Khi split hoặc thành phần thay đổi, điều chỉnh divisor để không tạo return giả. Ví dụ tổng giá100, divisor1, split B 2:1 làm tổng giá60; divisor mới0,6 giữ index100.|A benchmark should match mandate, asset class, currency, risk and return convention. Price-weighted index=ΣP/divisor; market-cap-weighted index=Σ(P×shares)/divisor; float adjustment uses eligible freely traded shares. Equal weights apply at rebalancing and subsequently drift; fundamental weighting uses metrics such as sales or book value under a stated method. A price20 with10 shares, B price80 with10 shares; closing prices22 and76, no dividends or corporate actions. Price weights20%/80%; cap weights coincide because share counts match; return−2%. Equal-weight return=(10%−5%)/2=2.5%. If A has40 shares and B10, initial caps are equal and cap-weight return=2.5%. Price indexes exclude cash dividends; total-return indexes reinvest under their methodology. Splits or constituent changes require divisor adjustment to avoid artificial returns. If summed prices100 with divisor1 and a 2-for-1 split of B lowers sum to60, new divisor0.6 preserves index100."
+  },
+  {
+    "title": "Định giá dòng tiền trái phiếu và cổ phiếu|Valuing bond and equity cash flows",
+    "text": "PV=Σ CFₜ/(1+rₜ)^t với rₜ là spot discount rate phù hợp kỳ hạn, currency và risk. Nếu flat annual effective 5%, bond 2 năm mệnh giá100, coupon6 mỗi năm: giá=6/1,05+106/1,05²=101,8594. YTM là nghiệm dùng một rate chung cho promised cash flows; với zero-coupon giá90, nhận100 sau 2 năm, y=(100/90)^(1/2)−1≈5,4093%. Gordon DDM P₀=D₁/(k−g) với k>g và tăng trưởng bền vững; P₀=50, D₁=3, g=4% cho implied k=10%; nếu k=9%, implied g=3% khi giữ D₁ cố định. Preferred perpetual không callable/nonconvertible, dividend cố định4, k8%: value50. Ordinary annuity PV=C[1−(1+r)^−n]/r; r=0 dùng nC; annuity due nhân (1+r). So sánh implied return với required return trên cùng basis, không xem implied return là realized return chắc chắn.|PV=Σ CFₜ/(1+rₜ)^t using spot discount rates matched to maturity, currency and risk. At flat annual effective5%, a two-year bond with par100 and annual coupon6 is worth6/1.05+106/1.05²=101.8594. YTM solves a single rate for promised cash flows; zero-coupon price90 and maturity100 in two years implies y=(100/90)^(1/2)−1≈5.4093%. Gordon DDM P₀=D₁/(k−g), requiring k>g and sustainable growth; price50, D₁3, g4% imply k10%; if k9%, implied g3% holding D₁ fixed. Noncallable, nonconvertible perpetual preferred paying4 at k8% is worth50. Ordinary annuity PV=C[1−(1+r)^−n]/r; at r=0 use nC; annuity due multiplies by (1+r). Compare implied and required returns on matching bases, not as guaranteed realized returns."
+  },
+  {
+    "title": "Cash-flow additivity, forward và quyền chọn|Cash-flow additivity, forwards and options",
+    "text": "Cash-flow additivity: hai danh mục có cùng dòng tiền ở mọi thời điểm và trạng thái phải cùng giá trong mô hình không arbitrage (bỏ qua ma sát, với khả năng giao dịch phù hợp). Spot 1 năm 4%, spot 2 năm 5%: forward năm thứ hai=(1,05²/1,04)−1=6,0096%, vì hai cách đầu tư risk-free đến năm2 phải tương đương. Covered interest parity với tỷ giá USD/EUR=1,20, lãi USD5%, EUR2%: forward USD/EUR=1,20×1,05/1,02=1,235294. Đây là giá khóa theo no-arbitrage, không phải dự báo spot. Một-period call: S₀=100, Sᵤ=120, S_d=80, K=100, risk-free gross1,05. Payoffs 20/0. Replicating portfolio giữ Δ=(20−0)/(120−80)=0,5 share; vay 40/1,05=38,0952 hôm nay để trả40 cuối kỳ. Call value=50−38,0952=11,9048. Risk-neutral q=(1,05−0,8)/(1,2−0,8)=0,625, chiết khấu expected payoff12,5/1,05=11,9048. Điều kiện d<1+r<u, không cổ tức và giao dịch không ma sát; q không phải xác suất thực tế.|Cash-flow additivity: portfolios with identical cash flows at every date and state have identical prices in a no-arbitrage model with feasible trading and no frictions. One-year spot4%, two-year spot5% imply year-two forward=(1.05²/1.04)−1=6.0096% because two risk-free investment routes to year2 must agree. Covered interest parity with USD/EUR1.20, USD rate5%, EUR rate2% gives forward USD/EUR=1.20×1.05/1.02=1.235294. This is a no-arbitrage locked price, not a spot forecast. One-period call: S₀100, Sᵤ120, S_d80, K100, risk-free gross1.05. Payoffs20/0. Replicate with Δ=(20−0)/(120−80)=0.5 share and borrow40/1.05=38.0952 today, repaying40 at maturity. Call value50−38.0952=11.9048. Risk-neutral q=(1.05−0.8)/(1.2−0.8)=0.625; discounted expected payoff12.5/1.05=11.9048. Requires d<1+r<u, no dividends and frictionless trading; q is not the real-world probability."
+  }
+]);
+  returnModule.practice=[
+  {
+    "id": "q2027-return-1",
+    "question": "Mua giá 50, cuối kỳ 47, cổ tức 4. HPR?|Buy at50, end47, dividend4. HPR?",
+    "options": [
+      "2%",
+      "−6%",
+      "8%"
+    ],
+    "correct": 0,
+    "explanation": "(47−50+4)/50=2%; −6% chỉ là price return.|(47−50+4)/50=2%; −6% is price-only return."
+  },
+  {
+    "id": "q2027-return-2",
+    "question": "Hai kỳ +20%, −20%. Lợi suất gộp?|Two periods +20%, −20%. Cumulative return?",
+    "options": [
+      "0%",
+      "−4%",
+      "4%"
+    ],
+    "correct": 1,
+    "explanation": "1,2×0,8−1=−4%.|1.2×0.8−1=−4%."
+  },
+  {
+    "id": "q2027-return-3",
+    "question": "Mua cùng số tiền tại giá 10 và 40. Giá vốn trung bình?|Equal cash purchases at prices10 and40. Average cost?",
+    "options": [
+      "25",
+      "16",
+      "20"
+    ],
+    "correct": 1,
+    "explanation": "Harmonic mean=2/(1/10+1/40)=16.|Harmonic mean=2/(1/10+1/40)=16."
+  },
+  {
+    "id": "q2027-return-4",
+    "question": "6 tháng tăng 10%, annualized effective?|Six-month gain10%, annualized effective?",
+    "options": [
+      "20%",
+      "21%",
+      "10%"
+    ],
+    "correct": 1,
+    "explanation": "1,10²−1=21%.|1.10²−1=21%."
+  },
+  {
+    "id": "q2027-return-5",
+    "question": "Nominal 12%, inflation 5%. Real return?|Nominal12%, inflation5%. Real return?",
+    "options": [
+      "7%",
+      "6.67%",
+      "7.35%"
+    ],
+    "correct": 1,
+    "explanation": "1,12/1,05−1≈6,67%.|1.12/1.05−1≈6.67%."
+  },
+  {
+    "id": "q2027-return-6",
+    "question": "APR 6% ghép tháng: EAR?|APR6% monthly: EAR?",
+    "options": [
+      "6%",
+      "6.17%",
+      "6.50%"
+    ],
+    "correct": 1,
+    "explanation": "1,005^12−1≈6,17%.|1.005^12−1≈6.17%."
+  },
+  {
+    "id": "q2027-return-7",
+    "question": "R₁=20%, R₂=−10%. TWR lũy kế?|R₁=20%, R₂=−10%. Cumulative TWR?",
+    "options": [
+      "10%",
+      "8%",
+      "12%"
+    ],
+    "correct": 1,
+    "explanation": "1,2×0,9−1=8%.|1.2×0.9−1=8%."
+  },
+  {
+    "id": "q2027-return-8",
+    "question": "Góp100 tại t0, góp100 tại t1, nhận231 tại t2. MWR năm?|Contribute100 at t0,100 at t1, receive231 at t2. Annual MWR?",
+    "options": [
+      "10%",
+      "15.5%",
+      "21%"
+    ],
+    "correct": 0,
+    "explanation": "−100−100/1,1+231/1,1²=0; nghiệm10%.|−100−100/1.1+231/1.1²=0; root10%."
+  },
+  {
+    "id": "q2027-return-9",
+    "question": "Hai cổ phiếu giá10/30 tăng 10% và giảm 10%, số shares bằng nhau. Price-weighted return?|Two stocks priced10/30 gain10% and lose10%; equal shares. Price-weighted return?",
+    "options": [
+      "0%",
+      "−5%",
+      "5%"
+    ],
+    "correct": 1,
+    "explanation": "0,25×10%+0,75×(−10%)=−5%.|0.25×10%+0.75×(−10%)=−5%."
+  },
+  {
+    "id": "q2027-return-10",
+    "question": "Tổng giá chỉ số80, divisor2. Split làm tổng giá60. Divisor mới?|Index price sum80, divisor2. Split lowers sum to60. New divisor?",
+    "options": [
+      "1.5",
+      "2",
+      "2.67"
+    ],
+    "correct": 0,
+    "explanation": "Mức chỉ số cũ40; divisor=60/40=1,5.|Prior index40; divisor=60/40=1.5."
+  },
+  {
+    "id": "q2027-return-11",
+    "question": "Zero coupon trả121 sau 2 năm, yield10%. PV?|Zero coupon pays121 in two years, yield10%. PV?",
+    "options": [
+      "100",
+      "110",
+      "99"
+    ],
+    "correct": 0,
+    "explanation": "121/1,1²=100.|121/1.1²=100."
+  },
+  {
+    "id": "q2027-return-12",
+    "question": "P₀=40, D₁=2, g=3%. Required return hàm ý?|P₀40, D₁2, g3%. Implied required return?",
+    "options": [
+      "5%",
+      "8%",
+      "3%"
+    ],
+    "correct": 1,
+    "explanation": "k=2/40+3%=8%.|k=2/40+3%=8%."
+  },
+  {
+    "id": "q2027-return-13",
+    "question": "Spot 1 năm 3%, 2 năm 4%. Forward năm thứ hai?|One-year spot3%, two-year spot4%. Year-two forward?",
+    "options": [
+      "5.01%",
+      "4%",
+      "1%"
+    ],
+    "correct": 0,
+    "explanation": "1,04²/1,03−1≈5,01%.|1.04²/1.03−1≈5.01%."
+  },
+  {
+    "id": "q2027-return-14",
+    "question": "USD/EUR 1.10, USD rate4%, EUR rate2%. Forward 1 năm?|USD/EUR1.10, USD rate4%, EUR rate2%. One-year forward?",
+    "options": [
+      "1.0788",
+      "1.1216",
+      "1.1000"
+    ],
+    "correct": 1,
+    "explanation": "1,10×1,04/1,02≈1,1216.|1.10×1.04/1.02≈1.1216."
+  },
+  {
+    "id": "q2027-return-15",
+    "question": "S₀100, Su120, Sd80, strike100, r5%. Giá call?|S₀100, Su120, Sd80, strike100, r5%. Call value?",
+    "options": [
+      "10",
+      "12.5",
+      "11.90"
+    ],
+    "correct": 2,
+    "explanation": "q=0,625; 20×0,625/1,05≈11,90.|q=0.625; 20×0.625/1.05≈11.90."
+  },
+  {
+    "id": "q2027-return-16",
+    "question": "Lợi suất log của HPR 10%?|Log return of HPR10%?",
+    "options": [
+      "9.53%",
+      "10%",
+      "10.52%"
+    ],
+    "correct": 0,
+    "explanation": "ln(1,1)=0,09531.|ln(1.1)=0.09531."
+  }
+];
+  returnModule.refs=['curriculum','quant2027','quantRates','quantTVM'];
+  sources.quant2027=['CFA Institute · 2027 Level I topic outline','https://www.cfainstitute.org/sites/default/files/2027levelitopicoutline_online.pdf'];
+  sources.quantRates=['CFA Institute · Rates and Returns (2026 reference)','https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/rates-and-returns'];
+  sources.quantTVM=['CFA Institute · Time Value of Money (2026 reference)','https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/time-value-money'];
   window.CFA_TEXTBOOK={chapters,sources,formulas,formatEquation};
 })();

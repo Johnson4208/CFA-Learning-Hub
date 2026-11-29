@@ -1818,16 +1818,16 @@ window.CFA_CONCEPT_DEPTH=[
       "private-fund-metrics",
       "composite-gips",
       "geometric-return",
-      "modified-dietz"
+      "modified-dietz",
+      "time-weighted-return",
+      "money-weighted-return"
     ],
     "refs": [],
     "preview": "TWR nối returns giữa external flows; MWR là investor cash-flow IRR nhạy timing/size.|TWR links returns between external flows; MWR investor cash-flow IRR sensitive to timing/size.",
     "aliases": [
-      "TWR",
-      "MWR",
-      "time-weighted return",
-      "money-weighted return",
-      "annualization"
+      "annualization",
+      "TWR vs MWR",
+      "time-weighted vs money-weighted return"
     ]
   },
   {
@@ -5303,6 +5303,356 @@ window.CFA_CONCEPT_DEPTH=[
       [
         "CFA Institute · Curriculum",
         "https://www.cfainstitute.org/programs/cfa-program/curriculum"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "id": "holding-period-return",
+    "course": "quantitative",
+    "lesson": "tvm",
+    "title": "Holding period return (HPR) · Lợi suất nắm giữ|Holding period return (HPR)",
+    "preview": "Tổng tăng/giảm giá và phân phối trên vốn đầu kỳ, với điều kiện dòng tiền phù hợp.|Price change plus distributions relative to opening investment, under matching cash-flow assumptions.",
+    "text": "Tổng tăng/giảm giá và phân phối trên vốn đầu kỳ, với điều kiện dòng tiền phù hợp. HPR=(P₁−P₀+D)/P₀ khi D cuối kỳ. Tách income yield và capital gain yield; nếu có external flows cần chia kỳ hoặc IRR. Không nhầm price return với total return.|Price change plus distributions relative to opening investment, under matching cash-flow assumptions. HPR=(P₁−P₀+D)/P₀ for end-period D. Separate income yield and capital gain yield; external flows require subperiods or IRR. Distinguish price and total return.",
+    "example": "80→84, dividend2: HPR7,5%.|80→84, dividend2: HPR7.5%.",
+    "aliases": [
+      "holding period return",
+      "HPR",
+      "lợi suất nắm giữ"
+    ],
+    "related": [
+      "geometric-return",
+      "return-cashflows",
+      "dividend"
+    ],
+    "refs": [
+      [
+        "CFA Institute · 2027 Level I outline",
+        "https://www.cfainstitute.org/sites/default/files/2027levelitopicoutline_online.pdf"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "id": "required-return",
+    "course": "quantitative",
+    "lesson": "tvm",
+    "title": "Required return vs realized return · Lợi suất yêu cầu và thực hiện|Required return vs realized return",
+    "preview": "Required return là mức bù tối thiểu phù hợp với rủi ro; realized return là kết quả đã quan sát.|Required return is compensation demanded for risk; realized return is the observed outcome.",
+    "text": "Required return là mức bù tối thiểu phù hợp với rủi ro; realized return là kết quả đã quan sát. Expected return là kỳ vọng có điều kiện hoặc xác suất; required return dùng làm hurdle/discount rate với claim phù hợp. Không có bảo đảm expected hoặc realized bằng required.|Required return is compensation demanded for risk; realized return is the observed outcome. Expected return is a conditional or probability-based estimate; required return is a claim-matched hurdle or discount rate. Expected or realized returns need not equal required return.",
+    "example": "Giá105, nhận110 sau 1 năm: implied4,76%, thấp hơn required10%.|Price105, receive110 after one year: implied4.76%, below required10%.",
+    "aliases": [
+      "required return",
+      "required rate of return",
+      "realized return",
+      "opportunity cost of capital",
+      "lợi suất yêu cầu",
+      "lợi suất thực hiện"
+    ],
+    "related": [
+      "discount-rate",
+      "expected-value",
+      "capm-detail"
+    ],
+    "refs": [
+      [
+        "CFA Institute · 2027 Level I outline",
+        "https://www.cfainstitute.org/sites/default/files/2027levelitopicoutline_online.pdf"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "id": "risk-premium",
+    "course": "quantitative",
+    "lesson": "tvm",
+    "title": "Risk-free rate and risk premia · Lãi phi rủi ro và phần bù rủi ro|Risk-free rate and risk premia",
+    "preview": "Risk premium là phần bù lợi suất yêu cầu vượt lãi phi rủi ro phù hợp.|Risk premium is required compensation above a matched risk-free rate.",
+    "text": "Risk premium là phần bù lợi suất yêu cầu vượt lãi phi rủi ro phù hợp. Đồng bộ maturity và currency. Phần bù credit, liquidity, maturity và market risk phụ thuộc công cụ; nominal risk-free chứa kỳ vọng lạm phát, không đồng nghĩa real risk-free. Các phần bù cộng chỉ là cách phân tích xấp xỉ.|Risk premium is required compensation above a matched risk-free rate. Match currency and maturity. Credit, liquidity, maturity and market premia depend on the instrument; nominal risk-free includes inflation expectations. Additive decomposition is approximate.",
+    "example": "Required8%, matched risk-free3%: excess required premium5 điểm %.|Required8%, matched risk-free3%: required premium5 percentage points.",
+    "aliases": [
+      "risk-free rate",
+      "risk premium",
+      "risk premia",
+      "risk-free rates",
+      "lãi suất phi rủi ro",
+      "phần bù rủi ro"
+    ],
+    "related": [
+      "required-return",
+      "fisher-effect",
+      "credit-spread"
+    ],
+    "refs": [
+      [
+        "CFA Institute · 2027 Level I outline",
+        "https://www.cfainstitute.org/sites/default/files/2027levelitopicoutline_online.pdf"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "id": "harmonic-mean",
+    "course": "quantitative",
+    "lesson": "tvm",
+    "title": "Harmonic mean · Trung bình điều hòa|Harmonic mean",
+    "preview": "Harmonic mean=n/Σ(1/xᵢ) cho x dương; phù hợp giá mua với số tiền bằng nhau.|Harmonic mean=n/Σ(1/xᵢ) for positive x; useful for equal-cash purchase prices.",
+    "text": "Harmonic mean=n/Σ(1/xᵢ) cho x dương; phù hợp giá mua với số tiền bằng nhau. Weighted harmonic dùng trọng số vốn. Không phải geometric mean của lợi suất; không dùng với chuỗi return có số âm. Giá vốn bình quân là tổng chi/tổng số đơn vị.|Harmonic mean=n/Σ(1/xᵢ) for positive x; useful for equal-cash purchase prices. Weighted harmonic mean uses capital weights. It is not geometric return; do not apply it to signed return series. Average acquisition cost equals total spending divided by units.",
+    "example": "Mua 120 tại10 và 120 tại20: 240/18=13,3333.|Buy120 at10 and120 at20: 240/18=13.3333.",
+    "aliases": [
+      "harmonic mean",
+      "trung bình điều hòa"
+    ],
+    "related": [
+      "geometric-return",
+      "holding-period-return"
+    ],
+    "refs": [
+      [
+        "CFA Institute · 2027 Level I outline",
+        "https://www.cfainstitute.org/sites/default/files/2027levelitopicoutline_online.pdf"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "id": "log-return",
+    "course": "quantitative",
+    "lesson": "tvm",
+    "title": "Continuously compounded return · Lợi suất ghép liên tục|Continuously compounded return",
+    "preview": "Log return=ln(1+R), với gross return dương.|Log return=ln(1+R) for positive gross return.",
+    "text": "Log return=ln(1+R), với gross return dương. Cộng log returns qua thời gian, sau đó exp(sum)−1 để về simple cumulative return. Không cộng theo trọng số danh mục như simple returns. Nếu mất 100%, log không hữu hạn.|Log return=ln(1+R) for positive gross return. Add log returns through time, then exp(sum)−1 for simple cumulative return. Do not aggregate by portfolio weights like simple returns. A total loss has no finite log return.",
+    "example": "R10% cho ln(1,1)=9,531%.|R10% gives ln(1.1)=9.531%.",
+    "aliases": [
+      "continuously compounded return",
+      "log returns",
+      "log return",
+      "lợi suất ghép liên tục"
+    ],
+    "related": [
+      "geometric-return",
+      "holding-period-return"
+    ],
+    "refs": [
+      [
+        "CFA Institute · 2027 Level I outline",
+        "https://www.cfainstitute.org/sites/default/files/2027levelitopicoutline_online.pdf"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "id": "annualized-return",
+    "course": "quantitative",
+    "lesson": "tvm",
+    "title": "Annualized effective return · Lợi suất hiệu dụng quy năm|Annualized effective return",
+    "preview": "Quy năm theo lãi kép: (1+R)^(1/T)−1, T tính theo năm.|Compound annualization: (1+R)^(1/T)−1, with T in years.",
+    "text": "Quy năm theo lãi kép: (1+R)^(1/T)−1, T tính theo năm. Không dự báo hiệu suất tương lai; ghi day count và kỳ hạn. Không nhân đơn khi muốn effective annual. T phải dương, gross return dương cho công thức chuẩn.|Compound annualization: (1+R)^(1/T)−1, with T in years. Not a prediction; state horizon and day count. Linear scaling is not effective compounding. T must be positive and gross return positive for standard formula.",
+    "example": "6 tháng 8% → 16,64% năm.|Six months8% →16.64% annualized.",
+    "aliases": [
+      "annualized effective return",
+      "annualized return",
+      "annualize",
+      "annualized",
+      "lợi suất quy năm"
+    ],
+    "related": [
+      "holding-period-return",
+      "log-return",
+      "discount-rate"
+    ],
+    "refs": [
+      [
+        "CFA Institute · 2027 Level I outline",
+        "https://www.cfainstitute.org/sites/default/files/2027levelitopicoutline_online.pdf"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "id": "leveraged-return",
+    "course": "quantitative",
+    "lesson": "tvm",
+    "title": "Leveraged return · Lợi suất có đòn bẩy|Leveraged return",
+    "preview": "Đòn bẩy khuếch đại lợi suất vốn chủ khi dùng nợ tài trợ tài sản.|Borrowing to fund assets amplifies equity returns.",
+    "text": "Đòn bẩy khuếch đại lợi suất vốn chủ khi dùng nợ tài trợ tài sản. Mô hình một kỳ R_E=(A/E)R_A−(D/E)r_D, bỏ qua thuế/phí và margin calls. Nợ cố định; vốn chủ có thể âm trong mô hình hoặc mất hết trong thực tế, tùy quyền truy đòi. Không suy ra rủi ro chỉ từ return trung bình.|Borrowing to fund assets amplifies equity returns. One-period model R_E=(A/E)R_A−(D/E)r_D, ignoring tax, fees and margin calls. Debt is fixed; model equity may become negative, and actual recourse depends on terms. Average return alone does not measure risk.",
+    "example": "A150, E100, D50, rD6%, RA−10%: RE−18%.|A150, E100, D50, rD6%, RA−10%: RE−18%.",
+    "aliases": [
+      "leveraged return",
+      "equity return with leverage",
+      "lợi suất có đòn bẩy"
+    ],
+    "related": [
+      "capital-structure",
+      "holding-period-return"
+    ],
+    "refs": [
+      [
+        "CFA Institute · 2027 Level I outline",
+        "https://www.cfainstitute.org/sites/default/files/2027levelitopicoutline_online.pdf"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "id": "time-weighted-return",
+    "course": "quantitative",
+    "lesson": "tvm",
+    "title": "Time-weighted return (TWR) · Lợi suất theo thời gian|Time-weighted return (TWR)",
+    "preview": "TWR nối gross returns từng kỳ con giữa các dòng vốn ngoài.|TWR links gross subperiod returns between external cash flows.",
+    "text": "TWR nối gross returns từng kỳ con giữa các dòng vốn ngoài. Định giá ngay trước/sau flow; external contributions không phải investment income. TWR lũy kế khác annualized. Phù hợp đánh giá manager khi không kiểm soát dòng vốn; không đo kết quả tiền vốn từng nhà đầu tư.|TWR links gross subperiod returns between external cash flows. Value just before/after external flows; contributions are not investment income. Cumulative TWR differs from annualized TWR. Useful for managers without flow control; not the investor-specific capital outcome.",
+    "example": "+10%,−10% → cumulative−1%.|+10%,−10% → cumulative−1%.",
+    "aliases": [
+      "time-weighted return",
+      "TWR",
+      "lợi suất theo thời gian"
+    ],
+    "related": [
+      "return-cashflows",
+      "money-weighted-return",
+      "annualized-return"
+    ],
+    "refs": [
+      [
+        "CFA Institute · 2027 Level I outline",
+        "https://www.cfainstitute.org/sites/default/files/2027levelitopicoutline_online.pdf"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "id": "money-weighted-return",
+    "course": "quantitative",
+    "lesson": "tvm",
+    "title": "Money-weighted return (MWR) · Lợi suất theo dòng tiền|Money-weighted return (MWR)",
+    "preview": "MWR là IRR của dòng tiền theo góc nhìn nhà đầu tư.|MWR is IRR of investor-perspective cash flows.",
+    "text": "MWR là IRR của dòng tiền theo góc nhìn nhà đầu tư. Tiền góp âm; tiền rút và terminal value dương. IRR giải NPV=0 với thời gian đúng. Nhạy với quy mô và timing; nhiều lần đổi dấu có thể nhiều nghiệm hoặc không có nghiệm. Không nhầm với average return.|MWR is IRR of investor-perspective cash flows. Contributions negative; withdrawals and ending value positive. IRR solves NPV=0 using actual timing. Sensitive to flow size/timing; multiple sign changes may produce multiple or no roots. Not average return.",
+    "example": "−100,−100,+231 theo năm: MWR10%.|−100,−100,+231 annually: MWR10%.",
+    "aliases": [
+      "money-weighted return",
+      "MWR",
+      "lợi suất theo dòng tiền"
+    ],
+    "related": [
+      "return-cashflows",
+      "time-weighted-return",
+      "npv-irr-detail"
+    ],
+    "refs": [
+      [
+        "CFA Institute · 2027 Level I outline",
+        "https://www.cfainstitute.org/sites/default/files/2027levelitopicoutline_online.pdf"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "id": "index-weighting",
+    "course": "quantitative",
+    "lesson": "tvm",
+    "title": "Index weighting methods · Phương pháp trọng số chỉ số|Index weighting methods",
+    "preview": "Chỉ số có thể dùng giá, vốn hóa, trọng số đều hoặc cơ sở fundamental.|Indexes may weight by price, market capitalization, equal weights or fundamentals.",
+    "text": "Chỉ số có thể dùng giá, vốn hóa, trọng số đều hoặc cơ sở fundamental. Price weighting nhạy nominal share price, cap weighting nhạy market cap, equal weighting cần rebalance về target, fundamental dùng quy tắc dữ liệu. Float adjustment loại holdings không đủ điều kiện; phương pháp có turnover và concentration khác.|Indexes may weight by price, market capitalization, equal weights or fundamentals. Price weighting is sensitive to nominal share price, cap weighting to market cap, equal weighting needs rebalancing, fundamentals use stated data rules. Float adjustment excludes ineligible shares; methods differ in turnover and concentration.",
+    "example": "Giá10/30, return+10%/−10%: price-weighted−5%, equal-weight0%.|Prices10/30, returns+10%/−10%: price-weighted−5%, equal-weight0%.",
+    "aliases": [
+      "price-weighted index",
+      "market-cap-weighted index",
+      "equal-weighted index",
+      "fundamental weighting",
+      "trọng số chỉ số"
+    ],
+    "related": [
+      "index-divisor",
+      "free-float",
+      "return-cashflows"
+    ],
+    "refs": [
+      [
+        "CFA Institute · 2027 Level I outline",
+        "https://www.cfainstitute.org/sites/default/files/2027levelitopicoutline_online.pdf"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "id": "index-divisor",
+    "course": "quantitative",
+    "lesson": "tvm",
+    "title": "Index divisor and total return index · Số chia chỉ số và chỉ số tổng lợi suất|Index divisor and total return index",
+    "preview": "Divisor chuẩn hóa mức chỉ số và điều chỉnh để corporate actions không tạo lợi suất giả.|Divisor scales index levels and adjusts for corporate actions to avoid artificial returns.",
+    "text": "Divisor chuẩn hóa mức chỉ số và điều chỉnh để corporate actions không tạo lợi suất giả. Price index không bao gồm cash distributions, total return index tái đầu tư theo methodology. Gross và net total return có khác biệt thuế giả định. Cần dùng return convention tương ứng với portfolio.|Divisor scales index levels and adjusts for corporate actions to avoid artificial returns. Price indexes exclude cash distributions; total-return indexes reinvest under their methodology. Gross and net total returns differ by assumed taxes. Match portfolio return convention.",
+    "example": "Tổng giá80/divisor2=40; split làm tổng60, divisor mới1,5.|Price sum80/divisor2=40; split lowers sum to60, new divisor1.5.",
+    "aliases": [
+      "index divisor",
+      "divisor",
+      "total return index",
+      "price index",
+      "số chia chỉ số",
+      "chỉ số tổng lợi suất"
+    ],
+    "related": [
+      "index-weighting",
+      "holding-period-return"
+    ],
+    "refs": [
+      [
+        "CFA Institute · 2027 Level I outline",
+        "https://www.cfainstitute.org/sites/default/files/2027levelitopicoutline_online.pdf"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "id": "cash-flow-additivity",
+    "course": "quantitative",
+    "lesson": "tvm",
+    "title": "Cash-flow additivity · Tính cộng dòng tiền|Cash-flow additivity",
+    "preview": "Giá trị danh mục bằng tổng giá trị thành phần khi dòng tiền và giá tương thích mô hình không arbitrage.|Portfolio value is the sum of component values under consistent no-arbitrage pricing.",
+    "text": "Giá trị danh mục bằng tổng giá trị thành phần khi dòng tiền và giá tương thích mô hình không arbitrage. So dòng tiền theo ngày và trạng thái, không chỉ expected cash. Replication xây cùng payoff bằng underlying và borrowing/lending; transaction costs, short-sale restrictions và funding khác nhau hạn chế giao dịch thật.|Portfolio value is the sum of component values under consistent no-arbitrage pricing. Match dates and states, not merely expected cash. Replication constructs matching payoffs from underlying and borrowing/lending; frictions and funding constraints limit real trades.",
+    "example": "Call payoff20/0 với stock120/80: giữ0,5 share và trả nợ40 cuối kỳ.|Call payoff20/0 with stock120/80: hold0.5 share and repay40 at maturity.",
+    "aliases": [
+      "cash-flow additivity",
+      "cash flow additivity",
+      "tính cộng dòng tiền"
+    ],
+    "related": [
+      "replication",
+      "binomial-risk-neutral",
+      "curve-forward"
+    ],
+    "refs": [
+      [
+        "CFA Institute · 2027 Level I outline",
+        "https://www.cfainstitute.org/sites/default/files/2027levelitopicoutline_online.pdf"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "id": "binomial-risk-neutral",
+    "course": "quantitative",
+    "lesson": "tvm",
+    "title": "One-period binomial valuation and risk-neutral probability · Định giá nhị thức và xác suất trung hòa rủi ro|One-period binomial valuation and risk-neutral probability",
+    "preview": "q=(1+r−d)/(u−d) là trọng số định giá không arbitrage trong mô hình một kỳ.|q=(1+r−d)/(u−d) is a no-arbitrage pricing weight in a one-period model.",
+    "text": "q=(1+r−d)/(u−d) là trọng số định giá không arbitrage trong mô hình một kỳ. u,d là hệ số giá, r hiệu dụng một kỳ. Điều kiện d<1+r<u; không cổ tức và ma sát. q không là forecast. Chiết khấu payoff kỳ vọng dưới q; kiểm tra bằng replicating portfolio. Nếu q ngoài [0,1], giả định giá/rate không phù hợp no-arbitrage.|q=(1+r−d)/(u−d) is a no-arbitrage pricing weight in a one-period model. u,d are price factors and r effective per period. Require d<1+r<u, no dividends or frictions. q is not a forecast. Discount q-weighted payoffs and verify via replication. q outside [0,1] indicates inconsistent no-arbitrage inputs.",
+    "example": "u1,2,d0,8,r5%: q0,625; payoff20/0 →11,90.|u1.2,d0.8,r5%: q0.625; payoff20/0 →11.90.",
+    "aliases": [
+      "binomial valuation",
+      "binomial model",
+      "risk-neutral probability",
+      "risk-neutral q",
+      "xác suất trung hòa rủi ro",
+      "định giá nhị thức"
+    ],
+    "related": [
+      "cash-flow-additivity",
+      "replication",
+      "call-put"
+    ],
+    "refs": [
+      [
+        "CFA Institute · 2027 Level I outline",
+        "https://www.cfainstitute.org/sites/default/files/2027levelitopicoutline_online.pdf"
       ]
     ],
     "crossLink": true
