@@ -2,7 +2,7 @@
 <html lang="vi">
 <head>
   <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
   <title>CFAnotes — Personal CFA Study Workspace</title>
   <!-- Tailwind CSS -->
   <script src="https://cdn.tailwindcss.com"></script>
@@ -173,6 +173,7 @@
  .cfa-mobile-nav{display:flex!important}
 }
 </style>
+<link href="mobile-layout.css?v=20261129-mobile1" rel="stylesheet">
 </head>
 <body class="bg-base-white text-ink-primary font-sans min-h-screen flex flex-col">
 
@@ -255,14 +256,14 @@
     </div>
 
     <!-- Thanh điều hướng cuộn ngang trên thiết bị di động -->
-    <div class="cfa-mobile-nav md:hidden bg-base-white border-b border-base-border px-4 py-1.5 flex items-center gap-1 overflow-x-auto">
-      <button onclick="switchTab('library')" id="m-tab-library" class="m-nav-btn px-2.5 py-1 rounded text-xs font-medium bg-ink-primary text-base-white shrink-0" data-i18n="navLibrary">Thư viện</button>
-      <button onclick="switchTab('quiz')" id="m-tab-quiz" class="m-nav-btn px-2.5 py-1 rounded text-xs font-medium text-ink-secondary shrink-0" data-i18n="navQuiz">Luyện tập</button>
-      <button onclick="switchTab('flashcards')" id="m-tab-flashcards" class="m-nav-btn px-2.5 py-1 rounded text-xs font-medium text-ink-secondary shrink-0" data-i18n="navFlashcards">Thẻ ghi nhớ</button>
-      <button onclick="switchTab('notes')" id="m-tab-notes" class="m-nav-btn px-2.5 py-1 rounded text-xs font-medium text-ink-secondary shrink-0" data-i18n="navNotes">Ghi chú</button>
-      <button onclick="switchTab('formulas')" id="m-tab-formulas" class="m-nav-btn px-2.5 py-1 rounded text-xs font-medium text-ink-secondary shrink-0" data-i18n="navFormulas">Công thức</button>
-      <button onclick="switchTab('concepts')" id="m-tab-concepts" class="m-nav-btn px-2.5 py-1 rounded text-xs font-medium text-ink-secondary shrink-0" data-i18n="navConcepts">Kho Concepts</button>
-    </div>
+    <nav aria-label="Mobile navigation" class="cfa-mobile-nav md:hidden bg-base-white border-b border-base-border px-4 py-1.5 flex items-center gap-1 overflow-x-auto">
+      <button onclick="switchTab('library')" id="m-tab-library" class="m-nav-btn px-2.5 py-1 rounded text-xs font-medium bg-ink-primary text-base-white shrink-0" data-mobile-label="library" aria-label="Thư viện"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg><span class="mobile-nav-label" data-mobile-vi="Học" data-mobile-en="Learn">Học</span><span class="mobile-nav-accessible" data-i18n="navLibrary">Thư viện</span></button>
+      <button onclick="switchTab('quiz')" id="m-tab-quiz" class="m-nav-btn px-2.5 py-1 rounded text-xs font-medium text-ink-secondary shrink-0" data-mobile-label="quiz" aria-label="Luyện tập"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="3" width="16" height="18" rx="2"/><path d="m8 12 2 2 5-5"/></svg><span class="mobile-nav-label" data-mobile-vi="Quiz" data-mobile-en="Quiz">Quiz</span><span class="mobile-nav-accessible" data-i18n="navQuiz">Luyện tập</span></button>
+      <button onclick="switchTab('flashcards')" id="m-tab-flashcards" class="m-nav-btn px-2.5 py-1 rounded text-xs font-medium text-ink-secondary shrink-0" data-mobile-label="flashcards" aria-label="Thẻ ghi nhớ"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="6" width="15" height="14" rx="2"/><path d="M7 3h12a2 2 0 0 1 2 2v11"/></svg><span class="mobile-nav-label" data-mobile-vi="Thẻ" data-mobile-en="Cards">Thẻ</span><span class="mobile-nav-accessible" data-i18n="navFlashcards">Thẻ ghi nhớ</span></button>
+      <button onclick="switchTab('notes')" id="m-tab-notes" class="m-nav-btn px-2.5 py-1 rounded text-xs font-medium text-ink-secondary shrink-0" data-mobile-label="notes" aria-label="Ghi chú"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="3" width="14" height="18" rx="2"/><path d="M9 8h6M9 12h6M9 16h4"/></svg><span class="mobile-nav-label" data-mobile-vi="Notes" data-mobile-en="Notes">Notes</span><span class="mobile-nav-accessible" data-i18n="navNotes">Ghi chú</span></button>
+      <button onclick="switchTab('formulas')" id="m-tab-formulas" class="m-nav-btn px-2.5 py-1 rounded text-xs font-medium text-ink-secondary shrink-0" data-mobile-label="formulas" aria-label="Công thức"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 4H6l7 8-7 8h12"/></svg><span class="mobile-nav-label" data-mobile-vi="Công thức" data-mobile-en="Formula">Công thức</span><span class="mobile-nav-accessible" data-i18n="navFormulas">Công thức</span></button>
+      <button onclick="switchTab('concepts')" id="m-tab-concepts" class="m-nav-btn px-2.5 py-1 rounded text-xs font-medium text-ink-secondary shrink-0" data-mobile-label="concepts" aria-label="Kho Concepts"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="10" cy="10" r="6"/><path d="m15 15 5 5"/></svg><span class="mobile-nav-label" data-mobile-vi="Tra cứu" data-mobile-en="Concepts">Tra cứu</span><span class="mobile-nav-accessible" data-i18n="navConcepts">Kho Concepts</span></button>
+    </nav>
   </header>
 
   <!-- ==================== MAIN WORKSPACE (CENTERED MAX-WIDTH 960PX) ==================== -->
@@ -518,7 +519,7 @@
           Loại hình doanh nghiệp, đặc điểm tổ chức phát hành và quyền sở hữu
         </h3>
       </div>
-      <button onclick="closeLosDrawer()" class="p-1.5 rounded-md text-ink-muted hover:text-ink-primary hover:bg-base-subtle transition">
+      <button aria-label="Close lesson" onclick="closeLosDrawer()" class="p-1.5 rounded-md text-ink-muted hover:text-ink-primary hover:bg-base-subtle transition">
         <i data-lucide="x" class="w-4 h-4"></i>
       </button>
     </div>
@@ -1232,6 +1233,7 @@
         activeMBtn.classList.remove('text-ink-secondary');
       }
 
+      document.querySelectorAll('.m-nav-btn').forEach(b=>b.setAttribute('aria-current',b.id==='m-tab-'+tab?'page':'false'));
       if (tab === 'quiz') renderQuizView();
       if (tab === 'flashcards') renderFlashcardView();
       if (tab === 'notes') renderNotesList();
@@ -1272,6 +1274,7 @@
         }
       });
 
+      document.querySelectorAll('.mobile-nav-label').forEach(el=>{el.textContent=el.dataset[lang==='en'?'mobileEn':'mobileVi'];const btn=el.closest('button');btn?.setAttribute('aria-label',btn.querySelector('.mobile-nav-accessible')?.textContent||el.textContent)});
       refreshWorkspace();
     }
 
@@ -2054,13 +2057,13 @@ function setLevel(value){studyLevel=value.split(' ').pop();state.level='LVL '+st
   <script src="course-keywords.js?v=20261128-term-audit2"></script>
   <script src="concept-depth.js?v=20261129-depth3"></script>
   <script src="inline-concepts.js?v=20261129-foundations1"></script>
-  <script src="deep-course.js?v=20261129-inline1"></script>
+  <script src="deep-course.js?v=20261129-mobile1"></script>
   <script src="concept-library.js?v=20261129-foundations2"></script>
-  <script src="concept-preview.js?v=20261129-inline1"></script>
+  <script src="concept-preview.js?v=20261129-mobile1"></script>
   <script src="formula-library-data.js?v=20261129-boundaries1"></script>
   <script src="formula-applications.js?v=20261128-accuracy3"></script>
   <script src="formula-library.js?v=20261128-audit2"></script>
-  <script src="note-pen.js?v=20261128-dismiss-discard1"></script>
+  <script src="note-pen.js?v=20261129-mobile1"></script>
   <script src="decision-lab-cases.js?v=20261129-numerics2"></script>
   <script src="decision-lab.js?v=20261129-numerics2"></script>
 </body></html>

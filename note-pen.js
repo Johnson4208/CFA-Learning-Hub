@@ -210,6 +210,7 @@ function drawToolbar(){
  const title=document.createElement('span');title.className='cfa-pen-label';title.textContent=T('Bút note|Note pen');toolbar.append(title);
  const swatches=document.createElement('div');swatches.className='cfa-pen-colors';
  colors(swatches,color,id=>{color=id;drawToolbar()});toolbar.append(swatches);
+ const apply=button(T('Tô đoạn đã chọn|Highlight selection'),()=>newDraft(),'cfa-pen-touch-apply');apply.addEventListener('pointerdown',e=>e.preventDefault());toolbar.append(apply);
  const close=button('×',()=>stop(),'cfa-pen-close');close.setAttribute('aria-label',T('Tắt bút note|Turn off note pen'));close.title=T('Tắt bút note (Esc)|Turn off note pen (Esc)');toolbar.append(close);
  hostFor(root).append(toolbar);
 }
@@ -304,12 +305,13 @@ document.addEventListener('keydown',e=>{
 document.addEventListener('keyup',e=>{if(e.key.toLowerCase()==='h'){held=false;clearHold()}},true);
 window.addEventListener('blur',()=>{held=false;clearHold()});
 document.addEventListener('visibilitychange',()=>{if(document.hidden){held=false;clearHold()}});
-document.addEventListener('mouseup',e=>{if(e.button===0&&active&&!e.target.closest?.('.cfa-pen-toolbar,.cfa-pen-menu,.cfa-study-tools'))newDraft()});
+document.addEventListener('mouseup',e=>{if(e.button===0&&active&&!window.matchMedia('(pointer: coarse)').matches&&!e.target.closest?.('.cfa-pen-toolbar,.cfa-pen-menu,.cfa-study-tools'))newDraft()});
 document.addEventListener('contextmenu',e=>{
  const mark=e.target.closest?.('.cfa-personal-mark');
  if(!mark||mark.closest(scopeSelector)!==activeScope())return;
  e.preventDefault();e.stopPropagation();showMenu(mark.dataset.noteId,e.clientX,e.clientY);
 });
+document.addEventListener('click',e=>{if(!window.matchMedia('(pointer: coarse)').matches)return;const mark=e.target.closest?.('.cfa-personal-mark');if(!mark||mark.closest(scopeSelector)!==activeScope()||window.getSelection()?.toString())return;e.preventDefault();e.stopPropagation();showMenu(mark.dataset.noteId,e.clientX,e.clientY)},true);
 document.addEventListener('pointerdown',e=>{if(menu&&!menu.contains(e.target))closeMenu()});
 document.addEventListener('scroll',()=>{if(menu)closeMenu()},true);
 window.addEventListener('resize',()=>{closeMenu();positionFab()});
