@@ -40,3 +40,6 @@ Each subsequent batch: map exact outcomes privately against official outline; wr
 ## Batch 5 — Quantitative cumulative audit
 - Mapped all 30 outcome areas across 11 modules to current material and original assessment questions. Compared public 2027 outline and errata. Added 7 supplements, 7 concepts, 8 formulas, 30 original questions with module scoring, and six standalone question wording fixes. Prior 79 retained.
 - Internal alignment only, not independent verification against licensed curriculum. Browser testing, full Node suite, timed mocks and PSM remain. Next batch: Ethics / Handbook v12, ethics and trust, Code, then Standards separately.
+
+## Batch 6 — Ethics foundations and Standard I
+- Original bilingual teaching: 13 sections, 20 new concept entries, 30 scenario and knowledge questions. Public 2027 outline and Handbook v12 guidance linked; mandatory duties distinguished from recommended procedures. Existing lessons preserved. Two internal ethics groups developed; not independently verified. Code overview maps all seven Standards; detailed II–VII and GIPS remain. Next: Standard II and III, including 2027 suitability errata.

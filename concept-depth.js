@@ -7185,5 +7185,508 @@ window.CFA_CONCEPT_DEPTH=[
       ]
     ],
     "crossLink": true
+  },
+  {
+    "course": "ethics",
+    "lesson": "ethical-framework",
+    "id": "ethics-profession-trust",
+    "title": "Professional trust · Niềm tin nghề nghiệp|Professional trust",
+    "preview": "Trust giúp khách giao quyền khi không thể giám sát mọi quyết định.|Trust supports delegation when clients cannot monitor each decision.",
+    "text": "Trust giúp khách giao quyền khi không thể giám sát mọi quyết định. Cần competence, integrity, accountability và controls; credential không tự bảo đảm conduct.|Trust supports delegation when clients cannot monitor each decision. Requires competence, integrity, accountability and controls; a credential is not a guarantee.",
+    "example": "Khách giao tiền cho manager cần báo cáo đáng tin.|A client entrusts funds and needs reliable reports.",
+    "aliases": [
+      "professional trust",
+      "trust",
+      "niềm tin nghề nghiệp"
+    ],
+    "related": [
+      "ethics-agency-conflict",
+      "ethics-code"
+    ],
+    "refs": [
+      [
+        "CFA Institute · 2027 Level I outline",
+        "https://www.cfainstitute.org/sites/default/files/2027levelitopicoutline_online.pdf"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "ethics",
+    "lesson": "ethical-framework",
+    "id": "ethics-agency-conflict",
+    "title": "Principal–agent problem · Xung đột người ủy quyền và đại diện|Principal–agent problem",
+    "preview": "Agent có quyền quyết định nhưng incentive có thể lệch principal.|Agent has delegated authority but may face divergent incentives.",
+    "text": "Agent có quyền quyết định nhưng incentive có thể lệch principal. Information asymmetry làm monitoring khó. Dùng disclosure, governance, suitability và incentive alignment; không phải mọi delegation đều xấu.|Agent has delegated authority but may face divergent incentives. Information asymmetry complicates monitoring. Use disclosure, governance, suitability and aligned incentives; delegation is not inherently wrong.",
+    "example": "Adviser được bonus bán note không phù hợp thanh khoản.|Adviser earns a bonus selling an unsuitable illiquid note.",
+    "aliases": [
+      "principal–agent problem",
+      "principal-agent problem",
+      "information asymmetry"
+    ],
+    "related": [
+      "ethics-profession-trust",
+      "fair-dealing"
+    ],
+    "refs": [
+      [
+        "CFA Institute · 2027 Level I outline",
+        "https://www.cfainstitute.org/sites/default/files/2027levelitopicoutline_online.pdf"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "ethics",
+    "lesson": "ethical-framework",
+    "id": "ethics-situational-influence",
+    "title": "Situational influence and rationalization · Áp lực tình huống và tự biện hộ|Situational influence and rationalization",
+    "preview": "Áp lực và bias có thể làm sai lệch ethical judgment.|Pressure and bias can distort ethical judgment.",
+    "text": "Áp lực và bias có thể làm sai lệch ethical judgment. Đặt controls trước khi áp lực phát sinh; tách người review khỏi incentive, tạo escalation an toàn.|Pressure and bias can distort ethical judgment. Design controls before pressure arises; independent review and safe escalation matter.",
+    "example": "Quota quý không biện minh sửa giá sai.|Quarterly quotas do not justify false valuations.",
+    "aliases": [
+      "situational influence",
+      "rationalization",
+      "conformity bias",
+      "incrementalism"
+    ],
+    "related": [
+      "ethical-escalation",
+      "ethics-decision-framework"
+    ],
+    "refs": [
+      [
+        "CFA Institute · Ethical decision making",
+        "https://www.cfainstitute.org/insights/professional-learning/ethics-resources/ethical-decision-making"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "ethics",
+    "lesson": "ethical-framework",
+    "id": "ethics-decision-framework",
+    "title": "Ethical decision-making framework · Khung quyết định đạo đức|Ethical decision-making framework",
+    "preview": "Identify, Consider, Act, Reflect.|Identify, Consider, Act, Reflect.",
+    "text": "Identify, Consider, Act, Reflect. Xác định facts/duties; so alternatives; hành động phù hợp; học từ outcome. Không dùng framework để bỏ qua rule cấm.|Identify, Consider, Act, Reflect. Identify facts/duties; compare alternatives; act compliantly; learn from outcomes. It cannot override prohibitions.",
+    "example": "Từ chối note khóa dài cho khoản học phí gần hạn.|Reject a long-lockup note for imminent tuition funds.",
+    "aliases": [
+      "ethical decision-making",
+      "Identify–Consider–Act–Reflect",
+      "ethical decision-making framework"
+    ],
+    "related": [
+      "ethical-escalation",
+      "ethics-situational-influence"
+    ],
+    "refs": [
+      [
+        "CFA Institute · Ethical decision making",
+        "https://www.cfainstitute.org/insights/professional-learning/ethics-resources/ethical-decision-making"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "ethics",
+    "lesson": "ethical-framework",
+    "id": "ethics-code",
+    "title": "Code of Ethics · Bộ quy tắc đạo đức|Code of Ethics",
+    "preview": "Code định hướng giá trị nghề nghiệp; Standards cụ thể hóa nghĩa vụ.|The Code sets values; Standards operationalize obligations.",
+    "text": "Code định hướng giá trị nghề nghiệp; Standards cụ thể hóa nghĩa vụ. Sáu nhóm nguyên tắc bao quát integrity, client priority, independent judgment, example-setting, markets và competence.|The Code sets values; Standards operationalize obligations. Six principle areas concern integrity, client priority, independent judgment, example-setting, markets and competence.",
+    "example": "Không thay target price vì doanh thu banking.|Do not change a target for banking revenue.",
+    "aliases": [
+      "Code of Ethics",
+      "CFA Code"
+    ],
+    "related": [
+      "ethics-profession-trust",
+      "ethics-standard-map"
+    ],
+    "refs": [
+      [
+        "CFA Institute · Code and Handbook v12",
+        "https://www.cfainstitute.org/standards/professionals/code-ethics-standards"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "ethics",
+    "lesson": "ethical-framework",
+    "id": "ethics-standard-map",
+    "title": "Standards of Professional Conduct · Chuẩn hành vi nghề nghiệp|Standards of Professional Conduct",
+    "preview": "Bảy Standards quy định các nhóm trách nhiệm nghề nghiệp.|Seven Standards organize professional responsibilities.",
+    "text": "Bảy Standards quy định các nhóm trách nhiệm nghề nghiệp. Từ professionalism đến market integrity, clients, employers, analysis, conflicts và CFA responsibilities. Một case có thể liên quan nhiều standards.|Seven Standards organize professional responsibilities. From professionalism to markets, clients, employers, analysis, conflicts and CFA responsibilities. Cases may implicate multiple standards.",
+    "example": "Báo cáo sai để lấy bonus: I(B), I(C) và có thể các chuẩn khác.|False report for bonus: I(B), I(C) and potentially others.",
+    "aliases": [
+      "Standards of Professional Conduct",
+      "Code/Standards"
+    ],
+    "related": [
+      "ethics-code",
+      "ethics-pcp"
+    ],
+    "refs": [
+      [
+        "CFA Institute · Code and Handbook v12",
+        "https://www.cfainstitute.org/standards/professionals/code-ethics-standards"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "ethics",
+    "lesson": "ethical-framework",
+    "id": "ethics-pcp",
+    "title": "Professional Conduct Program (PCP) · Chương trình xử lý hành vi nghề nghiệp|Professional Conduct Program (PCP)",
+    "preview": "PCP thực thi chuẩn mực theo thủ tục CFA Institute.|PCP enforces standards under CFA Institute procedures.",
+    "text": "PCP thực thi chuẩn mực theo thủ tục CFA Institute. Xem complaints, disclosures và evidence; không tự động kết tội. Review/hearing/appeal theo Rules hiện hành.|PCP enforces standards under CFA Institute procedures. Review complaints, disclosures and evidence; no automatic finding. Review, hearing and appeals follow current Rules.",
+    "example": "Complaint về báo cáo sai cần điều tra và phản hồi.|A complaint about false reports requires investigation and response.",
+    "aliases": [
+      "Professional Conduct Program",
+      "PCP",
+      "Professional Conduct staff"
+    ],
+    "related": [
+      "ethics-drc",
+      "ethics-pcs"
+    ],
+    "refs": [
+      [
+        "CFA Institute · Professional Conduct",
+        "https://www.cfainstitute.org/standards/professionals/conduct"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "ethics",
+    "lesson": "ethical-framework",
+    "id": "ethics-drc",
+    "title": "Disciplinary Review Committee (DRC) · Ủy ban rà soát kỷ luật|Disciplinary Review Committee (DRC)",
+    "preview": "DRC hỗ trợ peer review trong quy trình kỷ luật.|DRC supports peer review in discipline.",
+    "text": "DRC hỗ trợ peer review trong quy trình kỷ luật. Review Panel xem đề xuất đã chấp nhận; Hearing Panel xử lý tranh chấp theo Rules. Chế tài và appeal có điều kiện.|DRC supports peer review in discipline. Review Panels scrutinize accepted proposals; Hearing Panels address disputes under Rules. Sanctions and appeals have conditions.",
+    "example": "Không đồng nhất investigator với panel adjudication.|Do not equate investigation with panel adjudication.",
+    "aliases": [
+      "Disciplinary Review Committee",
+      "DRC",
+      "Review Panel",
+      "Hearing Panel"
+    ],
+    "related": [
+      "ethics-pcp",
+      "ethics-pcs"
+    ],
+    "refs": [
+      [
+        "CFA Institute · Disciplinary Review Committee",
+        "https://www.cfainstitute.org/about/governance/committees/disciplinary-review"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "ethics",
+    "lesson": "ethical-framework",
+    "id": "ethics-pcs",
+    "title": "Professional Conduct Statement (PCS) · Khai báo hành vi nghề nghiệp|Professional Conduct Statement (PCS)",
+    "preview": "Khai báo conduct theo câu hỏi và lịch áp dụng.|Disclose conduct matters as required by the form and schedule.",
+    "text": "Khai báo conduct theo câu hỏi và lịch áp dụng. Không bỏ qua investigation chỉ vì chưa kết luận. PCS cho members theo renewal và candidate requirements; PCI liên quan admission.|Disclose conduct matters as required by the form and schedule. Do not omit investigations merely because unresolved. PCS applies under member renewal and candidate requirements; PCI relates to admission.",
+    "example": "Khai đúng phạm vi investigation đang chờ xử lý.|Disclose pending investigations as requested.",
+    "aliases": [
+      "Professional Conduct Statement",
+      "PCS",
+      "Professional Conduct Inquiry",
+      "PCI"
+    ],
+    "related": [
+      "ethics-pcp",
+      "ethics-drc"
+    ],
+    "refs": [
+      [
+        "CFA Institute · Professional Conduct Statement",
+        "https://www.cfainstitute.org/standards/professionals/conduct/professional-conduct-statement"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "ethics",
+    "lesson": "ethical-framework",
+    "id": "ethics-applicable-law",
+    "title": "Applicable law and stricter requirement · Luật áp dụng và nghĩa vụ nghiêm hơn|Applicable law and stricter requirement",
+    "preview": "Xác định luật chi phối hoạt động và tuân nghĩa vụ nghiêm hơn.|Identify governing law and follow the stricter obligation.",
+    "text": "Xác định luật chi phối hoạt động và tuân nghĩa vụ nghiêm hơn. Không chọn luật theo nơi cư trú tùy ý. Nếu luật ít nghiêm hơn CFA, vẫn theo Standards; khi không chắc hỏi legal/compliance.|Identify governing law and follow the stricter obligation. Do not arbitrarily choose residence law. Less strict law does not override Standards; seek counsel when uncertain.",
+    "example": "Luật không buộc referral disclosure nhưng CFA yêu cầu.|Law omits referral disclosure but CFA requires it.",
+    "aliases": [
+      "applicable law",
+      "stricter applicable",
+      "jurisdiction"
+    ],
+    "related": [
+      "ethical-escalation",
+      "dissociation"
+    ],
+    "refs": [
+      [
+        "CFA Institute · Standard I(A)",
+        "https://www.cfainstitute.org/standards/professionals/code-ethics-standards/standards-of-practice-i-a"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "ethics",
+    "lesson": "ethical-framework",
+    "id": "ethics-whistleblowing",
+    "title": "Whistleblowing vs dissociation · Báo cáo bên ngoài và tách khỏi vi phạm|Whistleblowing vs dissociation",
+    "preview": "Dissociation bắt buộc khi liên quan vi phạm; external reporting tùy luật và facts.|Dissociation from violations is required; external reporting depends on law and facts.",
+    "text": "Dissociation bắt buộc khi liên quan vi phạm; external reporting tùy luật và facts. Báo supervisor không đủ nếu vẫn tham gia. CFA khuyến khích báo nhưng không bắt buộc báo regulator trong mọi case.|Dissociation from violations is required; external reporting depends on law and facts. Reporting internally is insufficient if participation continues. CFA encourages reporting but not universal regulatory reporting.",
+    "example": "Từ chối ký báo cáo giả, gỡ tên, hỏi compliance.|Refuse a false report, remove name and consult compliance.",
+    "aliases": [
+      "whistleblowing",
+      "external reporting",
+      "regulatory reporting"
+    ],
+    "related": [
+      "dissociation",
+      "ethics-applicable-law"
+    ],
+    "refs": [
+      [
+        "CFA Institute · Standard I(A)",
+        "https://www.cfainstitute.org/standards/professionals/code-ethics-standards/standards-of-practice-i-a"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "ethics",
+    "lesson": "ethical-framework",
+    "id": "ethics-independence-objectivity",
+    "title": "Independence and objectivity · Độc lập và khách quan|Independence and objectivity",
+    "preview": "Judgment không bị chi phối và dựa trên evidence.|Judgment is free of influence and evidence-based.",
+    "text": "Judgment không bị chi phối và dựa trên evidence. Không offer/solicit/accept lợi ích có thể ảnh hưởng judgment; disclosure không chữa incentive bị cấm.|Judgment is free of influence and evidence-based. Do not offer, solicit or accept benefits likely to distort judgment; disclosure does not cure improper incentives.",
+    "example": "Từ chối bonus chỉ trả nếu rating Buy.|Reject a bonus conditional on a Buy rating.",
+    "aliases": [
+      "independence and objectivity",
+      "independent judgment",
+      "objectivity"
+    ],
+    "related": [
+      "ethics-issuer-paid",
+      "ethics-gifts"
+    ],
+    "refs": [
+      [
+        "CFA Institute · Standard I(B)",
+        "https://www.cfainstitute.org/standards/professionals/code-ethics-standards/standards-of-practice-i-b"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "ethics",
+    "lesson": "ethical-framework",
+    "id": "ethics-issuer-paid",
+    "title": "Issuer-paid research · Nghiên cứu do doanh nghiệp tài trợ|Issuer-paid research",
+    "preview": "Research có thể do issuer trả phí nếu độc lập và minh bạch.|Issuer-funded research can be acceptable if independent and transparent.",
+    "text": "Research có thể do issuer trả phí nếu độc lập và minh bạch. Phí cố định không phụ thuộc kết luận; công bố tài trợ, conflicts và giữ adequate basis. Bonus gắn kết luận gây bias.|Issuer-funded research can be acceptable if independent and transparent. Fixed fee independent of conclusion; disclose sponsorship/conflicts and maintain basis. Outcome-linked bonus creates bias.",
+    "example": "40.000 fixed fee, không thêm thưởng Buy.|40,000 fixed fee, no Buy bonus.",
+    "aliases": [
+      "issuer-paid research",
+      "fixed-fee research",
+      "contingent bonus"
+    ],
+    "related": [
+      "ethics-independence-objectivity",
+      "research-records"
+    ],
+    "refs": [
+      [
+        "CFA Institute · Standard I(B)",
+        "https://www.cfainstitute.org/standards/professionals/code-ethics-standards/standards-of-practice-i-b"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "ethics",
+    "lesson": "ethical-framework",
+    "id": "ethics-gifts",
+    "title": "Gifts and inducements · Quà tặng và lợi ích gây ảnh hưởng|Gifts and inducements",
+    "preview": "Xét khả năng ảnh hưởng judgment, nguồn quà và policy.|Evaluate likely influence, gift source and policy.",
+    "text": "Xét khả năng ảnh hưởng judgment, nguồn quà và policy. Không có mức tiền CFA chung. Quà khách khác vendor; thông báo employer và consent IV(B) nếu phù hợp.|Evaluate likely influence, gift source and policy. No universal CFA amount. Client gifts differ from vendor inducements; notify employer and obtain IV(B) consent if applicable.",
+    "example": "Từ chối kỳ nghỉ vendor trước procurement.|Decline vendor holiday before procurement.",
+    "aliases": [
+      "inducement",
+      "issuer/vendor gifts",
+      "client gift",
+      "gifts"
+    ],
+    "related": [
+      "ethics-independence-objectivity",
+      "trade-priority"
+    ],
+    "refs": [
+      [
+        "CFA Institute · Standard I(B)",
+        "https://www.cfainstitute.org/standards/professionals/code-ethics-standards/standards-of-practice-i-b"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "ethics",
+    "lesson": "ethical-framework",
+    "id": "ethics-firewall",
+    "title": "Information barriers and research firewalls · Tường ngăn thông tin và nghiên cứu|Information barriers and research firewalls",
+    "preview": "Tách chức năng để giảm ảnh hưởng lên research.|Separate functions to reduce influence on research.",
+    "text": "Tách chức năng để giảm ảnh hưởng lên research. Reporting lines độc lập, access controls và restricted lists giúp ngăn conflict; không tự miễn individual duties.|Separate functions to reduce influence on research. Independent reporting, access controls and restricted lists reduce conflicts but do not remove individual duties.",
+    "example": "Banking không có quyền ép rating.|Banking cannot dictate a rating.",
+    "aliases": [
+      "research/IB firewall",
+      "firewall",
+      "information barrier",
+      "restricted list"
+    ],
+    "related": [
+      "ethics-independence-objectivity",
+      "mnpi-detail"
+    ],
+    "refs": [
+      [
+        "CFA Institute · Standard I(B)",
+        "https://www.cfainstitute.org/standards/professionals/code-ethics-standards/standards-of-practice-i-b"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "ethics",
+    "lesson": "ethical-framework",
+    "id": "ethics-misrepresentation",
+    "title": "Misrepresentation · Thông tin sai lệch|Misrepresentation",
+    "preview": "Phát biểu sai hoặc bỏ facts làm người nhận hiểu sai.|False statements or omissions create misleading impressions.",
+    "text": "Phát biểu sai hoặc bỏ facts làm người nhận hiểu sai. Xét knows/should know, context, communication medium. Sửa lỗi phát hiện; không hứa returns không căn cứ.|False statements or omissions create misleading impressions. Consider knows/should know, context and medium. Correct discovered errors; no unsupported guarantees.",
+    "example": "Backtest quảng cáo như actual fund return.|Backtest advertised as actual fund return.",
+    "aliases": [
+      "misrepresentation",
+      "misleading impression",
+      "misleading communications"
+    ],
+    "related": [
+      "ethics-plagiarism",
+      "research-records"
+    ],
+    "refs": [
+      [
+        "CFA Institute · Standard I(C)",
+        "https://www.cfainstitute.org/standards/professionals/code-ethics-standards/standards-of-practice-i-c"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "ethics",
+    "lesson": "ethical-framework",
+    "id": "ethics-plagiarism",
+    "title": "Plagiarism and attribution · Đạo văn và ghi nguồn|Plagiarism and attribution",
+    "preview": "Không tự nhận work người khác; ghi nguồn thích hợp.|Do not claim others' work; attribute appropriately.",
+    "text": "Không tự nhận work người khác; ghi nguồn thích hợp. Dùng actual source, không sao chép expression/biểu đồ độc đáo không ghi nhận. Common facts khác original work; employer-owned work theo policy.|Do not claim others' work; attribute appropriately. Use actual sources; do not copy distinctive expression/charts without acknowledgment. Common facts differ from original work; employer-owned work follows policy.",
+    "example": "Ghi nguồn chart nghiên cứu bên ngoài.|Attribute an external research chart.",
+    "aliases": [
+      "plagiarism",
+      "attribution",
+      "false authorship"
+    ],
+    "related": [
+      "ethics-misrepresentation",
+      "research-records"
+    ],
+    "refs": [
+      [
+        "CFA Institute · Standard I(C)",
+        "https://www.cfainstitute.org/standards/professionals/code-ethics-standards/standards-of-practice-i-c"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "ethics",
+    "lesson": "ethical-framework",
+    "id": "ethics-guaranteed-return",
+    "title": "Investment guarantees · Bảo đảm đầu tư|Investment guarantees",
+    "preview": "Không hứa outcome không chắc; mô tả guarantee thật chính xác.|Do not promise uncertain outcomes; accurately describe genuine guarantees.",
+    "text": "Không hứa outcome không chắc; mô tả guarantee thật chính xác. Nêu guarantor, terms, scope, credit risk. Guarantee một dòng tiền không đồng nghĩa bảo vệ toàn capital.|Do not promise uncertain outcomes; accurately describe genuine guarantees. State guarantor, terms, scope and credit risk. Guaranteed cash flow need not protect all capital.",
+    "example": "Không hứa cổ phiếu tăng8% chắc chắn.|Do not promise a certain8% equity gain.",
+    "aliases": [
+      "product guarantee",
+      "guaranteed return",
+      "guarantee"
+    ],
+    "related": [
+      "ethics-misrepresentation",
+      "required-return"
+    ],
+    "refs": [
+      [
+        "CFA Institute · Standard I(C)",
+        "https://www.cfainstitute.org/standards/professionals/code-ethics-standards/standards-of-practice-i-c"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "ethics",
+    "lesson": "ethical-framework",
+    "id": "ethics-misconduct",
+    "title": "Professional misconduct · Hành vi sai trái nghề nghiệp|Professional misconduct",
+    "preview": "Hành vi thiếu integrity hoặc ảnh hưởng trách nhiệm nghề nghiệp.|Conduct undermining integrity or professional duties.",
+    "text": "Hành vi thiếu integrity hoặc ảnh hưởng trách nhiệm nghề nghiệp. Đánh giá facts và liên quan nghề nghiệp; không tự động áp cho mọi tranh chấp cá nhân. Có thể đồng thời vi phạm I(C).|Conduct undermining integrity or professional duties. Assess facts and professional relevance; not every personal dispute qualifies. May overlap I(C).",
+    "example": "Giả hóa đơn expense để lấy tiền firm.|Falsify expense receipts to take firm money.",
+    "aliases": [
+      "misconduct",
+      "fitness for duty"
+    ],
+    "related": [
+      "ethics-misrepresentation",
+      "ethics-competence"
+    ],
+    "refs": [
+      [
+        "CFA Institute · Standard I(D)",
+        "https://www.cfainstitute.org/standards/professionals/code-ethics-standards/standards-of-practice-i-d"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "ethics",
+    "lesson": "ethical-framework",
+    "id": "ethics-competence",
+    "title": "Professional competence · Năng lực nghề nghiệp|Professional competence",
+    "preview": "Knowledge, skills và abilities phù hợp công việc.|Knowledge, skills and abilities suited to the role.",
+    "text": "Knowledge, skills và abilities phù hợp công việc. Duy trì khi trách nhiệm đổi; không yêu cầu CE program cụ thể; outcome xấu không tự chứng minh thiếu competence.|Knowledge, skills and abilities suited to the role. Maintain capability as responsibilities change; no mandated specific CE program; bad outcomes alone do not establish incompetence.",
+    "example": "Học payoff/model trước khi ký derivative recommendation.|Learn payoff/model before signing derivative recommendation.",
+    "aliases": [
+      "competence",
+      "role-specific competence",
+      "competency matrix",
+      "skill gap"
+    ],
+    "related": [
+      "research-records",
+      "ethics-code"
+    ],
+    "refs": [
+      [
+        "CFA Institute · Standard I(E)",
+        "https://www.cfainstitute.org/standards/professionals/code-ethics-standards/standards-of-practice-i-e"
+      ]
+    ],
+    "crossLink": true
   }
 ];

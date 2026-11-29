@@ -1751,5 +1751,474 @@
   sources.quantErrata2027=['CFA Institute · 2027 Level I errata','https://www.cfainstitute.org/sites/default/files/docs/programs/cfa-program/candidate-resources/2027-cfa-program-level-1-notice.pdf'];
   for(const [u,ss] of Object.entries(q5s)){const c=chapters.quantitative[u];c.sections.push(...ss);c.refs=[...new Set([...(c.refs||[]),'quantErrata2027'])];for(const q of c.practice||[])if(q5f[q.id])q.question=q5f[q.id];}
   chapters.quantitative['model-governance'].worked.facts='Gross return12%; phí/slippage bằng5% vốn đầu kỳ; benchmark8%.|Gross return12%; fees/slippage equal5% of initial capital; benchmark8%.';
+  // Batch 6 — original Ethics teaching and practice; official source links, not copied curriculum.
+  Object.assign(sources,{
+  "eth2027": [
+    "CFA Institute · 2027 Level I outline",
+    "https://www.cfainstitute.org/sites/default/files/2027levelitopicoutline_online.pdf"
+  ],
+  "ethCode": [
+    "CFA Institute · Code and Handbook v12",
+    "https://www.cfainstitute.org/standards/professionals/code-ethics-standards"
+  ],
+  "ethDecision": [
+    "CFA Institute · Ethical decision making",
+    "https://www.cfainstitute.org/insights/professional-learning/ethics-resources/ethical-decision-making"
+  ],
+  "ethPCP": [
+    "CFA Institute · Professional Conduct",
+    "https://www.cfainstitute.org/standards/professionals/conduct"
+  ],
+  "ethRules": [
+    "CFA Institute · Rules of Procedure",
+    "https://www.cfainstitute.org/standards/professionals/conduct/rules-procedure"
+  ],
+  "ethDRC": [
+    "CFA Institute · Disciplinary Review Committee",
+    "https://www.cfainstitute.org/about/governance/committees/disciplinary-review"
+  ],
+  "ethPCS": [
+    "CFA Institute · Professional Conduct Statement",
+    "https://www.cfainstitute.org/standards/professionals/conduct/professional-conduct-statement"
+  ],
+  "ethIA": [
+    "CFA Institute · Standard I(A)",
+    "https://www.cfainstitute.org/standards/professionals/code-ethics-standards/standards-of-practice-i-a"
+  ],
+  "ethIB": [
+    "CFA Institute · Standard I(B)",
+    "https://www.cfainstitute.org/standards/professionals/code-ethics-standards/standards-of-practice-i-b"
+  ],
+  "ethIC": [
+    "CFA Institute · Standard I(C)",
+    "https://www.cfainstitute.org/standards/professionals/code-ethics-standards/standards-of-practice-i-c"
+  ],
+  "ethID": [
+    "CFA Institute · Standard I(D)",
+    "https://www.cfainstitute.org/standards/professionals/code-ethics-standards/standards-of-practice-i-d"
+  ],
+  "ethIE": [
+    "CFA Institute · Standard I(E)",
+    "https://www.cfainstitute.org/standards/professionals/code-ethics-standards/standards-of-practice-i-e"
+  ]
+});
+  const eth1=chapters.ethics['ethical-framework'];
+  eth1.sections.push(...[
+  {
+    "title": "1.1 Ethics, trust và bản chất của nghề đầu tư|1.1 Ethics, trust and the investment profession",
+    "text": "Ethics là cách đánh giá lựa chọn dựa trên các nguyên tắc về đúng sai và trách nhiệm với người khác; không chỉ là sở thích cá nhân. Profession khác một công việc thuần túy ở tri thức chuyên môn, chuẩn hành vi, cơ chế duy trì năng lực và trách nhiệm trước người sử dụng dịch vụ. Trust cho phép khách giao tiền và quyết định cho chuyên gia dù không thể kiểm tra từng giao dịch. Information asymmetry: chuyên gia thường biết sản phẩm nhiều hơn khách. Principal–agent problem: khách (principal) giao quyền cho manager (agent), nhưng mục tiêu có thể lệch do phí hoặc thưởng. Ví dụ khách nghỉ hưu cần dòng tiền ổn định, adviser được thưởng khi bán quỹ khóa dài; nếu giấu lockup để đạt quota, khách mất khả năng đáp ứng nghĩa vụ. Hậu quả vượt ngoài một giao dịch: khách giảm tin tưởng, chi phí giám sát tăng, vốn có thể rời thị trường. Code of ethics định hướng giá trị chung; tiêu chuẩn cụ thể, đào tạo và kỷ luật tạo cơ chế accountability. Không xem việc có chứng chỉ là bằng chứng tự động rằng mọi quyết định đều đạo đức.|Ethics evaluates choices through principles of right conduct and responsibilities to others, not mere preference. A profession combines specialized knowledge, behavioral norms, continuing capability and accountability to users of its services. Trust enables clients to delegate money and decisions without monitoring each trade. Information asymmetry means the professional often understands products better than the client. A principal–agent problem arises when delegated decisions serve incentives different from the client's aims. Consider a retiree needing steady cash while an adviser earns a bonus selling long-lockup funds. Hiding the lockup to meet a quota threatens the client's obligations. Harm extends beyond one trade: reduced trust raises monitoring costs and may drive capital away. A code sets shared values; concrete standards, training and discipline create accountability. A credential alone is not proof that every decision is ethical."
+  },
+  {
+    "title": "1.2 Ethics versus law: phân biệt các tầng nghĩa vụ|1.2 Ethics versus law: layers of responsibility",
+    "text": "Law đặt nghĩa vụ có hiệu lực theo thẩm quyền; professional standards đặt nghĩa vụ nghề nghiệp; firm policy cụ thể hóa kiểm soát nội bộ. Ethical judgment xét hậu quả và quyền lợi ngay cả khi quy tắc chưa bao quát. Một hành động có thể hợp pháp nhưng trái chuẩn nghề nghiệp, hoặc được công ty cho phép nhưng vẫn sai. Ví dụ nước X không buộc công khai hoa hồng giới thiệu nhưng CFA yêu cầu disclosure thích hợp; adviser không thể dùng luật X để bỏ qua chuẩn. Ngược lại, khi luật áp dụng cấm giao dịch dù chuẩn không cấm rõ trường hợp đó, phải tuân luật. Không dùng đạo đức cá nhân để tự miễn trừ luật. Khi có xung đột phức tạp, dừng hành động, hỏi legal/compliance và xác định jurisdiction thực sự áp dụng. Không nhầm quy tắc bắt buộc (must) với best practice (recommended); policy công ty có thể bắt buộc điều vốn chỉ là khuyến nghị trong Handbook.|Law sets enforceable duties within a jurisdiction; professional standards establish occupational obligations; firm policies operationalize controls. Ethical judgment considers harms and rights even where rules leave gaps. An act may be legal yet professionally improper, or permitted by a firm but still wrong. If local law does not require disclosure of referral payments, a CFA obligation to disclose still applies. Conversely, an applicable trading ban must be followed even if the professional standard does not explicitly address that fact pattern. Personal morality does not excuse legal duties. Pause, consult legal/compliance and identify governing jurisdictions when conflicts are complex. Distinguish mandatory obligations from recommended best practices; firm policy may make a Handbook recommendation mandatory internally."
+  },
+  {
+    "title": "1.3 Behavioral pressures và ethical culture|1.3 Behavioral pressures and ethical culture",
+    "text": "Situational influence gồm quota, áp lực cấp trên, peer pressure, lợi ích tài chính và sợ mất việc. Overconfidence khiến người phân tích tin mình không thể sai; conformity bias khiến nhân viên làm theo tập thể; rationalization biến vi phạm thành lời biện hộ như chỉ làm lần này; incrementalism làm sai phạm nhỏ tích tụ. Self-serving bias khiến ta đánh giá quy tắc theo lợi ích mình. Ví dụ desk bỏ qua một lỗi giá nhỏ vì cuối quý, rồi dùng cùng cách sửa số mỗi tháng. Không chỉ trông chờ phẩm chất cá nhân: thiết kế incentive có cả chất lượng kiểm soát, independent review, protected escalation, review mẫu báo cáo, phân quyền và ghi audit trail. Psychological safety cho phép nhân viên nêu lo ngại mà không bị trả đũa; không đồng nghĩa được miễn trách nhiệm. Khi kiểm tra case, tìm tác nhân gây áp lực rồi chọn biện pháp loại bỏ nguồn bias, không chỉ yêu cầu mọi người trung thực.|Situational influences include quotas, managerial pressure, peers, personal incentives and job insecurity. Overconfidence reduces skepticism; conformity bias encourages imitation; rationalization excuses an exception; incrementalism turns small deviations into repeated violations. Self-serving bias interprets rules in one's own favor. A desk ignores a small valuation error at quarter-end and then repeats the adjustment each month. Controls should not rely solely on individual virtue: reward control quality, independent review, protected escalation, sample checks, separation of duties and audit trails. Psychological safety supports speaking up without retaliation, not immunity from responsibility. In cases, identify the source of pressure and design controls addressing the bias rather than simply demanding honesty."
+  },
+  {
+    "title": "1.4 Ethical decision-making: Identify–Consider–Act–Reflect|1.4 Ethical decision-making: Identify–Consider–Act–Reflect",
+    "text": "Identify: tách dữ kiện đã xác minh khỏi assumptions; xác định stakeholders, duties, conflicts và quy tắc. Consider: so phương án, tác động ngắn/dài hạn, khả năng giải thích công khai; xin ý kiến người độc lập khi cần. Act: chọn hành động phù hợp nghĩa vụ, không trì hoãn để tiếp tục sai phạm; lưu lý do, thông báo đúng kênh. Reflect: xem kết quả, rút kinh nghiệm, cải thiện controls. Case tự biên soạn: khách có khoản thanh toán học phí sau 6 tháng, adviser được thưởng bán note khóa 3 năm. Identify phát hiện mismatch và incentive; Consider so cash reserve với note; Act từ chối dùng tiền học phí, trao đổi lựa chọn phù hợp và disclosure; Reflect kiểm xem cơ chế thưởng có lặp lỗi ở khách khác. Framework hỗ trợ judgment chứ không biến hành vi cấm thành được phép nhờ phân tích lợi ích. Nếu dữ kiện chưa đủ, tìm thêm trước quyết định; không tự giả định kết quả thuận lợi.|Identify: separate verified facts from assumptions and locate stakeholders, duties, conflicts and rules. Consider: compare alternatives, short/long-run effects and explainability; consult an independent party where appropriate. Act: implement a compliant choice without delaying to continue misconduct, documenting reasons and communicating through appropriate channels. Reflect: review outcomes and improve controls. Original case: a client needs tuition in six months while an adviser receives a bonus on a three-year locked note. Identify liquidity mismatch and incentives; Consider cash reserves versus the note; Act by protecting tuition funds, discussing suitable alternatives and disclosing conflicts; Reflect on whether the bonus design creates repeated errors. The framework supports judgment but cannot override prohibitions through cost-benefit reasoning. Seek missing facts rather than assuming favorable outcomes."
+  },
+  {
+    "title": "2.1 CFA Code: sáu nhóm nguyên tắc|2.1 CFA Code: six principle areas",
+    "text": "Ghi nhớ sáu ý theo bản diễn giải học tập: (1) hành xử trung thực, có năng lực và tôn trọng những người liên quan; (2) đặt sự liêm chính nghề đầu tư và lợi ích khách lên trên lợi ích cá nhân; (3) dùng sự cẩn trọng và phán đoán độc lập trong nghiên cứu, tư vấn và hành động; (4) bản thân làm gương và thúc đẩy người khác hành nghề đúng mực; (5) bảo vệ tính toàn vẹn và khả năng hoạt động hữu ích của thị trường vốn toàn cầu; (6) duy trì, phát triển năng lực của mình và khuyến khích đồng nghiệp nâng cao năng lực. Đây là bản diễn giải, đọc Code gốc qua liên kết. Code mang tính định hướng toàn nghề; Standards cung cấp yêu cầu có thể áp vào tình huống. Ví dụ từ chối sửa target price chỉ để giành hợp đồng đồng thời bảo vệ nguyên tắc 2,3 và Standard I(B). Không chọn một nguyên tắc để miễn trừ nguyên tắc khác.|Study paraphrase of six principles: (1) behave honestly, capably and respectfully toward relevant parties; (2) place professional integrity and client interests above personal gain; (3) apply care and independent judgment in research, advice and action; (4) model and encourage proper professional behavior; (5) support the integrity and useful functioning of global capital markets; (6) maintain and develop one's competence and encourage colleagues to improve theirs. Read the original Code at the linked source; this is a teaching paraphrase. The Code sets profession-wide direction, whereas Standards make duties applicable to cases. Refusing to alter a price target merely to win a contract illustrates principles 2 and3 and Standard I(B). One principle does not cancel another."
+  },
+  {
+    "title": "2.2 Bản đồ bảy Standards và các tiểu chuẩn|2.2 Map of seven Standards and their subsections",
+    "text": "I Professionalism: A luật; B độc lập/khách quan; C thông tin sai lệch; D misconduct; E competence. II Capital Markets: A MNPI; B manipulation. III Clients: A loyalty/prudence/care; B fair dealing; C suitability; D performance presentation; E confidentiality. IV Employers: A loyalty; B additional compensation; C supervisors. V Analysis: A diligence/reasonable basis; B communication; C records. VI Conflicts: A avoid or disclose; B priority of transactions; C referral fees. VII CFA responsibilities: A program conduct; B references to CFA Institute, designation and program. Đây là bản đồ học trước, các nhóm II–VII sẽ được đào sâu ở các đợt sau; GIPS và application cases cũng chưa hoàn chỉnh. Một case có thể có nhiều vi phạm: research báo cáo sai để lấy bonus có thể liên quan I(B), I(C), V(A), VI(A). Đọc stem xem hỏi hành vi nào, tiêu chuẩn trực tiếp nào, và yêu cầu chọn most/least appropriate.|I Professionalism: A law; B independence/objectivity; C misrepresentation; D misconduct; E competence. II Capital Markets: A MNPI; B manipulation. III Clients: A loyalty/prudence/care; B fair dealing; C suitability; D performance presentation; E confidentiality. IV Employers: A loyalty; B additional compensation; C supervisors. V Analysis: A diligence/reasonable basis; B communication; C records. VI Conflicts: A avoid or disclose; B transaction priority; C referral fees. VII CFA responsibilities: A program conduct; B references to CFA Institute, designation and program. This is a roadmap, with detailed II–VII instruction to follow; GIPS and application cases are not complete. A misleading research report written to earn a bonus can implicate I(B), I(C), V(A), VI(A). Read the stem for the specific conduct, most directly relevant rule and most/least appropriate wording."
+  },
+  {
+    "title": "2.3 Professional Conduct Program và quy trình kỷ luật|2.3 Professional Conduct Program and disciplinary process",
+    "text": "Professional Conduct Program (PCP) thực thi Code và quy tắc chương trình theo Bylaws/Rules of Procedure. Professional Conduct staff xem xét thông tin từ self-disclosure, khiếu nại, nguồn công khai hoặc giám sát kỳ thi; điều tra, yêu cầu phản hồi và thu thập bằng chứng. DRC là cơ chế peer review với các charterholders tình nguyện tham gia panels. Không phải mọi khiếu nại đều là vi phạm: có thể kết thúc không xử lý, đưa cáo buộc và đề xuất chế tài khi có căn cứ. Khi người bị xem xét chấp nhận đề xuất, Review Panel xem tính hợp lý; khi tranh chấp, Hearing Panel xem bằng chứng và quyết định theo thủ tục. Appeal chỉ theo điều kiện Rules, không phải quyền tự động vô hạn. Sanctions có thể gồm khiển trách, đình chỉ hoặc thu hồi quyền thành viên/designation, hạn chế tham gia kỳ thi. PCS/PCI dùng khai báo conduct theo yêu cầu; không giấu điều tra vì chưa có kết luận. Quy trình thi và nghề nghiệp có chi tiết khác nhau; xem Rules hiện hành, không dùng sơ đồ này thay tư vấn pháp lý.|The Professional Conduct Program (PCP) enforces the Code and program rules under Bylaws and Rules of Procedure. Staff examine disclosures, complaints, public information or exam monitoring, gather evidence and seek a response. The DRC provides peer review through volunteer charterholder panels. A complaint is not a finding: a case may close without action or lead to charges and a proposed sanction when supported. Accepted proposals are subject to Review Panel scrutiny; disputed matters go through a Hearing Panel under the applicable procedure. Appeals depend on the Rules, not an unlimited automatic entitlement. Sanctions can include reprimands, suspension or revocation of membership/designation rights, and exam-program restrictions. PCS/PCI disclosures apply as required; a pending investigation cannot be concealed simply because it is unresolved. Exam and professional matters have procedural differences; consult current Rules rather than treating this overview as legal advice."
+  },
+  {
+    "title": "3.1 Standard I(A) — Knowledge of the Law|3.1 Standard I(A) — Knowledge of the Law",
+    "text": "Quy tắc: hiểu các yêu cầu chi phối công việc, áp dụng nghĩa vụ nghiêm hơn giữa luật thực sự áp dụng và Code/Standards; không knowingly hỗ trợ vi phạm, phải dissociate khi liên quan hành vi sai. Case vi phạm: analyst biết team đưa phí giả vào báo cáo, báo quản lý nhưng vẫn ký và phát hành; báo nội bộ không thay thế việc tách khỏi hành vi. Case phù hợp: từ chối ký, yêu cầu gỡ tên, báo compliance, xin chuyển nhiệm vụ; nếu không thể tách thực sự, có thể phải nghỉ việc. Không cần tự động từ chức ngay trong mọi case. External reporting: CFA khuyến khích báo vi phạm nhưng không mặc định bắt buộc báo cơ quan nhà nước nếu luật không yêu cầu; nếu luật bắt buộc, phải báo. Không đồng nhất country of residence với applicable law. Kiểm soát: cập nhật regulatory register theo chức năng/thị trường, legal review sản phẩm cross-border, training, escalation log và quy trình ngừng tham gia. Bẫy đề: supervisor cho phép không miễn trách nhiệm; không biết facts thật khác cố tình né hiểu luật.|Rule: understand requirements governing the work, meet the stricter applicable obligation, avoid knowing assistance in violations and dissociate from wrongdoing. Violation case: an analyst reports fabricated fees to a manager but still signs and releases the report. Internal reporting does not replace separation from the act. Compliant case: refuse signature, remove one's name, notify compliance and seek reassignment; resignation may be necessary if genuine separation is impossible, but is not automatically the first step. External reporting is encouraged by CFA; reporting to authorities is not invariably mandatory unless governing law requires it. Residence does not determine applicable law by itself. Controls: a role/market regulatory register, cross-border legal review, training, escalation logs and a stop-participation process. Exam traps: supervisor permission does not remove responsibility; lacking facts differs from avoiding knowledge of relevant law."
+  },
+  {
+    "title": "3.2 Standard I(B) — Independence and Objectivity|3.2 Standard I(B) — Independence and Objectivity",
+    "text": "Độc lập là khả năng không bị chi phối; khách quan là đánh giá dựa vào bằng chứng thay vì kết luận định sẵn. Phải chống cả offer, solicitation và acceptance có thể làm lệch judgment của mình hoặc người khác. Case vi phạm: issuer trả bonus nếu research đưa Buy hoặc gọi vốn thành công; analyst không thể chữa bằng disclosure. Case phù hợp: hợp đồng research trả phí cố định không phụ thuộc kết luận, phân tích độc lập, công bố nguồn tài trợ và conflicts, kiểm chất lượng. Investment banking, sales, issuer access, credit ratings và manager selection đều có thể gây pressure; research/IB firewall, independent reporting lines, restricted list và compensation review là biện pháp giảm risk. Gift từ issuer/vendor có giá trị hoặc có khả năng ảnh hưởng: từ chối; quà nhỏ thông thường có thể phù hợp khi xét context, policy và law. Quà từ khách sau performance tốt khác quà của bên muốn được khuyến nghị: thông báo employer trước nếu có thể, nếu không thì sau khi nhận; nếu tạo additional compensation conflict, xem IV(B) và consent. Chuyến khảo sát nên tự chi trả commercial travel khi khả thi; logistics đặc biệt có thể cho phép tài trợ hợp lý, không phải luxury vacation. Không có một ngưỡng quà tặng CFA áp dụng mọi nước.|Independence concerns freedom from influence; objectivity concerns evidence-based judgment. Guard against offering, soliciting or accepting benefits likely to compromise anyone's judgment. Violation: issuer pays a success bonus for a Buy recommendation or capital raised; disclosure cannot cure the incentive. Compliant case: fixed-fee research independent of conclusions, unbiased work, disclosed sponsorship/conflicts and quality checks. Banking, sales, issuer access, credit ratings and procurement can exert pressure; research/banking firewalls, separate reporting lines, restricted lists and compensation review reduce risk. Decline influential issuer/vendor gifts; modest customary gifts may be acceptable given context, policy and law. A client's reward after good performance differs from inducement by a party seeking coverage: notify the employer before acceptance if possible, otherwise afterward; consider IV(B) written consent for conflicting additional compensation. Pay commercial travel where feasible; necessary reasonable site logistics may be acceptable, unlike luxury holidays. There is no universal CFA monetary gift threshold."
+  },
+  {
+    "title": "3.3 Standard I(C) — Misrepresentation|3.3 Standard I(C) — Misrepresentation",
+    "text": "Misrepresentation gồm cố ý hoặc đáng lẽ phải biết việc truyền đạt sai, bỏ thông tin quan trọng hay tạo ấn tượng sai trong công việc. Áp dụng email, slide, website, AI output, lời nói, credentials, firm services, characteristics và performance. Case vi phạm: quảng cáo backtest 18% như realized fund return, giấu phí và lỗ tối đa; dù số18% tính đúng trong backtest, cách trình bày sai. Case phù hợp: phân biệt hypothetical/gross/net, nêu kỳ hạn, assumptions, limitations và benchmark thích hợp. Không hứa lợi suất cổ phiếu chắc chắn; được mô tả bảo đảm thật của sản phẩm nếu nói rõ guarantor, phạm vi, điều kiện và credit risk. Plagiarism: trích dẫn nguồn và tác giả thực sự khi dùng văn bản, biểu đồ, proprietary model/ideas của người khác; không giả vờ đọc nghiên cứu gốc nếu chỉ đọc bản tóm tắt. Facts thống kê thông thường từ nguồn chuẩn được công bố có thể không cần gán tác giả cho từng con số, nhưng không sao chép cách diễn đạt độc đáo. Firm research thuộc employer có thể được sử dụng theo chính sách mà không gán tên mọi cựu nhân viên, không tự nhận công lao cá nhân sai. Khi phát hiện lỗi vô ý, sửa, báo bên nhận cần thiết và lưu correction; không tự kết luận mọi lỗi vô ý vi phạm I(C), nhưng biết sai rồi không sửa có thể vi phạm. Kiểm soát: source log, review quảng cáo, version history, AI verification.|Misrepresentation covers knowing or should-have-known false communications, meaningful omissions or misleading impressions in professional work. It applies to email, slides, websites, AI output, speech, credentials, services, product traits and performance. Violation: promote an18% backtest as realized fund return while hiding costs and drawdowns; the number may be correctly computed but the presentation is false. Compliant: distinguish hypothetical/gross/net results and disclose periods, assumptions, limitations and suitable benchmarks. Never promise certain equity returns; accurately describe a genuine product guarantee including provider, scope, conditions and credit risk. Plagiarism: attribute actual sources and authors for borrowed text, charts and proprietary ideas/models; do not pretend to have read original research if only a summary was reviewed. Widely published standard statistical facts may not require individual attribution, but distinctive expression cannot be copied. Employer-owned research may be used under firm policy without naming every former employee; do not falsely claim individual authorship. Correct inadvertent errors promptly, notify affected recipients where necessary and log the correction. An honest mistake is not automatically I(C), but knowingly leaving it uncorrected may be. Controls: source logs, marketing review, version history and AI verification."
+  },
+  {
+    "title": "3.4 Standard I(D) — Misconduct|3.4 Standard I(D) — Misconduct",
+    "text": "I(D) bảo vệ integrity, reputation và competence trong hành vi nghề nghiệp. Case vi phạm: người quản lý làm giả hóa đơn chi phí để lấy tiền firm, hoặc nhân viên đến nơi làm việc mất khả năng thực hiện nhiệm vụ vì say; hành vi không cần trực tiếp là khuyến nghị đầu tư mới liên quan. Case không tự động vi phạm: analyst tham gia biểu tình ôn hòa ngoài giờ hoặc tranh chấp cá nhân không liên quan integrity nghề nghiệp. Không phải mọi hành vi ngoài giờ hay mọi vi phạm pháp luật đều là I(D), nhưng gian lận ngoài giờ có thể phản ánh trực tiếp sự thiếu trung thực và cần đánh giá facts. Không nhầm với I(C) tập trung vào communication sai lệch; làm giả dữ liệu nghề nghiệp có thể đồng thời thuộc cả hai. Biện pháp: quy trình báo gian lận, kiểm tra expense, phân tách phê duyệt, quy tắc fitness for duty và xử lý nhất quán, không dùng PCP để trả đũa cá nhân. Đánh giá bằng evidence và liên hệ với nghĩa vụ nghề nghiệp, không dùng tin đồn để kết tội.|I(D) protects professional integrity, reputation and competence. Violation: a manager falsifies expense receipts to take firm money or an employee arrives unfit to perform duties due to intoxication; the conduct need not be an investment recommendation itself. Not automatically a violation: peaceful off-duty advocacy or a personal dispute unrelated to professional integrity. Not every private act or legal infraction triggers I(D), but off-duty fraud may directly indicate dishonesty and requires factual assessment. Distinguish I(C)'s misleading communications; fabricated professional data may implicate both. Controls: fraud reporting, expense checks, separated approvals, fitness-for-duty procedures and consistent discipline, not retaliatory PCP use. Assess evidence and relevance to professional duties rather than treating rumors as findings."
+  },
+  {
+    "title": "3.5 Standard I(E) — Competence|3.5 Standard I(E) — Competence",
+    "text": "Năng lực phụ thuộc role: knowledge (biết nguyên tắc), skills (làm được), abilities (vận dụng trong hoàn cảnh thật). Phải đạt và duy trì competence phù hợp trách nhiệm mới hoặc thay đổi sản phẩm/quy định. Case vi phạm: equity analyst được giao định giá exotic derivative, không hiểu payoff hay model, ký recommendation chỉ vì đã đỗ CFA. Case phù hợp: xin đào tạo, chuyên gia hỗ trợ, giới hạn phạm vi và không tự ký tới khi đủ năng lực; cập nhật khi thị trường/quy định đổi. Negative outcome không tự chứng minh thiếu competence: một recommendation nghiên cứu thận trọng có thể lỗ vì cú sốc bất ngờ. Bằng cấp, passing exam hay số năm kinh nghiệm không tự đủ cho nhiệm vụ mới. Handbook không yêu cầu một chương trình CE riêng hay số giờ chung cho I(E); công ty/licensing law có thể có yêu cầu riêng. Kiểm soát: role competency matrix, skill gap assessment, mentoring, training, documented review và periodic evaluation. I(E) hỏi năng lực làm nhiệm vụ; V(A) hỏi cơ sở nghiên cứu của quyết định cụ thể; IV(C) hỏi giám sát. Một người có năng lực vẫn có thể vi phạm V(A) nếu bỏ qua research.|Competence is role-specific: knowledge, practical skills and the ability to apply them. Achieve and maintain capability as responsibilities, products and regulations change. Violation: an equity analyst signs an exotic-derivative recommendation without understanding payoff or model merely because of passing CFA exams. Compliant: obtain training and expert support, limit scope and refrain from independent approval until qualified; update skills when conditions change. A negative outcome alone does not establish incompetence; diligent research can lose money after an unforeseen shock. Credentials, passing a test and years of experience do not automatically qualify someone for a new task. I(E) mandates no particular CE program or universal hour count; employers/licensing rules may impose their own. Controls: role competency matrix, gap assessment, mentoring, training, documented review and periodic evaluation. I(E) asks about capacity for the role, V(A) the basis of a particular decision, IV(C) supervision. A capable analyst may still violate V(A) by skipping research."
+  },
+  {
+    "title": "3.6 Tình huống tích hợp: research dưới áp lực doanh thu|3.6 Integrated case: research under revenue pressure",
+    "text": "Case tự biên soạn: công ty tư vấn nhận hợp đồng cố định 40.000 để phân tích doanh nghiệp pin. Sales đề nghị thêm 10.000 nếu rating Buy; analyst mới chưa hiểu accounting for warranties; dùng AI tạo báo cáo copy biểu đồ không nguồn. Supervisor bảo xuất bản vì khách ký sáng mai. Phân tích: fixed fee không tự sai, bonus phụ thuộc rating gây I(B); biểu đồ và số liệu chưa kiểm có rủi ro I(C), V(A); analyst thiếu kỹ năng về warranty cần I(E) remediation trước ký; biết sai và vẫn ký liên quan I(A), hành vi cố ý gian lận có thể I(D). Cách xử lý: từ chối contingent bonus, rà soát nguồn và assumptions với người có năng lực, disclose sponsorship, đưa conclusions độc lập, dừng phát hành nếu không thể sửa, báo compliance và tách khỏi hoạt động sai. Không tự động kết luận tất cả standards đã vi phạm nếu dữ kiện chỉ nêu nguy cơ. Đọc kỹ thời điểm hành vi, mức nhận biết, loại compensation và vai trò. Bài tập: nếu bonus bỏ, nguồn đã kiểm và analyst được hỗ trợ đúng mức, việc nhận issuer-paid research vẫn có thể phù hợp; disclosure không thay thế research.|Original case: a consulting firm receives a fixed40,000 contract to analyze a battery company. Sales proposes another10,000 for a Buy rating; a new analyst lacks warranty-accounting knowledge and AI drafts a report with unattributed charts. The supervisor wants publication before tomorrow's client meeting. Analysis: a fixed fee is not inherently improper; rating-linked bonus raises I(B); unverified data and charts raise I(C)/V(A); the analyst needs I(E) remediation before signing; knowing participation implicates I(A), and deliberate fraud may implicate I(D). Response: refuse contingent compensation, verify sources and assumptions with competent help, disclose sponsorship, maintain independent conclusions, stop publication if defects remain, escalate and dissociate. Do not declare every standard violated where facts establish only a risk. Examine timing, knowledge, compensation and role. If the bonus is removed, sources checked and capability supported, issuer-paid research may be acceptable; disclosure cannot replace research."
+  }
+]);
+  eth1.practice=[...(eth1.practice||[]),...[
+  {
+    "id": "q2027-eth1-01",
+    "question": "Vì sao trust đặc biệt quan trọng khi quản lý tiền khách?|Why is trust especially important in delegated investment management?",
+    "options": [
+      "Mọi khoản đầu tư được bảo đảm|All investments are guaranteed",
+      "Khách không thể giám sát mọi quyết định|Clients cannot monitor every decision",
+      "Trust thay thế kiểm soát|Trust replaces controls"
+    ],
+    "correct": 1,
+    "explanation": "Information asymmetry và delegation cần accountability.|Information asymmetry and delegation require accountability.",
+    "standard": "trust"
+  },
+  {
+    "id": "q2027-eth1-02",
+    "question": "Adviser chọn quỹ có bonus cao dù khách cần thanh khoản. Đây là ví dụ gì?|Adviser chooses a high-bonus fund despite a client's liquidity need. What does this illustrate?",
+    "options": [
+      "Diversification",
+      "Market efficiency",
+      "Principal–agent conflict"
+    ],
+    "correct": 2,
+    "explanation": "Incentive agent lệch mục tiêu principal.|Agent incentives diverge from principal objectives.",
+    "standard": "trust"
+  },
+  {
+    "id": "q2027-eth1-03",
+    "question": "Một hành vi hợp pháp nhưng CFA cấm. Chọn hành động?|An act is legal but prohibited by the applicable CFA Standards. What should a candidate do?",
+    "options": [
+      "Không thực hiện|Do not perform it",
+      "Chỉ theo luật|Follow law only",
+      "Theo supervisor|Follow supervisor"
+    ],
+    "correct": 0,
+    "explanation": "Hợp pháp không đủ nếu nghĩa vụ CFA nghiêm hơn.|Legality alone is insufficient if CFA imposes a stricter duty.",
+    "standard": "I(A)"
+  },
+  {
+    "id": "q2027-eth1-04",
+    "question": "Nhân viên nói 'ai cũng làm thế' để biện hộ. Bias nào gần nhất?|Employee justifies misconduct by saying everyone does it. Closest bias?",
+    "options": [
+      "Duration risk",
+      "Conformity / rationalization",
+      "Sampling error"
+    ],
+    "correct": 1,
+    "explanation": "Áp lực tập thể không làm vi phạm hợp lệ.|Peer behavior does not validate misconduct.",
+    "standard": "trust"
+  },
+  {
+    "id": "q2027-eth1-05",
+    "question": "Bước đầu trong ethical framework khi facts chưa rõ?|First step in the ethical framework when facts are unclear?",
+    "options": [
+      "Identify facts, duties and conflicts",
+      "Act immediately",
+      "Reflect only"
+    ],
+    "correct": 0,
+    "explanation": "Xác định dữ kiện trước khi so phương án.|Identify facts before comparing alternatives.",
+    "standard": "framework"
+  },
+  {
+    "id": "q2027-eth1-06",
+    "question": "Sau khi xử lý conflict, xem kết quả và sửa quy trình thuộc bước nào?|After resolving a conflict, review the outcome and improve controls. Which step?",
+    "options": [
+      "Identify",
+      "Consider",
+      "Reflect"
+    ],
+    "correct": 2,
+    "explanation": "Reflect học từ outcome.|Reflect learns from outcomes.",
+    "standard": "framework"
+  },
+  {
+    "id": "q2027-eth1-07",
+    "question": "Code và Standards khác nhau chủ yếu ở đâu?|Key distinction between the Code and Standards?",
+    "options": [
+      "Code chỉ cho khách|Code applies only to clients",
+      "Standards không bắt buộc|Standards are optional",
+      "Code định hướng; Standards cụ thể hóa nghĩa vụ|Code sets direction; Standards operationalize duties"
+    ],
+    "correct": 2,
+    "explanation": "Cả hai có vai trò trong trách nhiệm nghề nghiệp.|Both shape professional obligations.",
+    "standard": "code"
+  },
+  {
+    "id": "q2027-eth1-08",
+    "question": "Số nhóm nguyên tắc Code và số Standards chính?|Number of Code principle areas and main Standards?",
+    "options": [
+      "6 và 7|6 and 7",
+      "7 và 6|7 and 6",
+      "5 và 7|5 and 7"
+    ],
+    "correct": 0,
+    "explanation": "Sáu Code principles, bảy Standards.|Six Code principles and seven Standards.",
+    "standard": "code"
+  },
+  {
+    "id": "q2027-eth1-09",
+    "question": "Một complaint gửi PCP có tự chứng minh vi phạm không?|Does a complaint to Professional Conduct establish a violation?",
+    "options": [
+      "Có, luôn luôn|Yes, always",
+      "Không, cần review/evidence|No, evidence and review are required",
+      "Có nếu người gửi là khách|Yes if submitted by a client"
+    ],
+    "correct": 1,
+    "explanation": "Complaint khởi đầu xem xét, không phải finding.|A complaint initiates review, not a finding.",
+    "standard": "PCP"
+  },
+  {
+    "id": "q2027-eth1-10",
+    "question": "Vai trò DRC gần nhất?|Closest role of the Disciplinary Review Committee?",
+    "options": [
+      "Quản lý portfolio|Manage portfolios",
+      "Peer review theo Rules",
+      "Ban hành luật quốc gia|Enact national law"
+    ],
+    "correct": 1,
+    "explanation": "DRC hỗ trợ quy trình kỷ luật nghề nghiệp.|DRC supports professional disciplinary review.",
+    "standard": "PCP"
+  },
+  {
+    "id": "q2027-eth1-11",
+    "question": "PCS hỏi investigation chưa có kết luận. Cách phù hợp?|PCS asks about a pending investigation. Appropriate response?",
+    "options": [
+      "Chờ kết án mới khai|Wait for conviction",
+      "Luôn bỏ qua|Always omit",
+      "Khai đúng phạm vi câu hỏi|Disclose as the question requires"
+    ],
+    "correct": 2,
+    "explanation": "Disclosure không phụ thuộc tự đánh giá innocence.|Disclosure does not depend on one's own innocence assessment.",
+    "standard": "PCP"
+  },
+  {
+    "id": "q2027-eth1-12",
+    "question": "Luật áp dụng nghiêm hơn CFA, phải theo gì?|Applicable law is stricter than CFA Standards. What governs?",
+    "options": [
+      "Applicable stricter law",
+      "Code only",
+      "Firm custom"
+    ],
+    "correct": 0,
+    "explanation": "Áp dụng nghĩa vụ nghiêm hơn.|Meet the stricter obligation.",
+    "standard": "I(A)"
+  },
+  {
+    "id": "q2027-eth1-13",
+    "question": "Analyst đã báo supervisor về báo cáo giả nhưng vẫn ký. Kết luận?|Analyst reports fabricated data to supervisor but still signs. Conclusion?",
+    "options": [
+      "Tuân thủ vì đã báo|Compliant because reported",
+      "Không liên quan I(A)|I(A) irrelevant",
+      "Vi phạm do tiếp tục tham gia|Violation through continued participation"
+    ],
+    "correct": 2,
+    "explanation": "Escalation không thay dissociation.|Escalation does not replace dissociation.",
+    "standard": "I(A)"
+  },
+  {
+    "id": "q2027-eth1-14",
+    "question": "Luật không bắt buộc báo regulator; đã tách khỏi vi phạm. CFA có luôn bắt buộc external reporting không?|Law does not require regulatory reporting; analyst dissociates. Is external reporting always mandatory under CFA?",
+    "options": [
+      "Có|Yes",
+      "Không; xét hoàn cảnh và luật|No; consider facts and law",
+      "Không bao giờ được báo|Reporting is never allowed"
+    ],
+    "correct": 1,
+    "explanation": "CFA khuyến khích, nhưng không mặc định bắt buộc báo regulator.|CFA encourages reporting but does not invariably mandate reporting to regulators.",
+    "standard": "I(A)"
+  },
+  {
+    "id": "q2027-eth1-15",
+    "question": "Issuer trả bonus nếu analyst đưa Buy. Disclosure đầy đủ có chữa được không?|Issuer pays a bonus conditional on Buy. Does full disclosure cure it?",
+    "options": [
+      "Không|No",
+      "Có|Yes",
+      "Chỉ nếu bonus nhỏ|Only if small"
+    ],
+    "correct": 0,
+    "explanation": "Incentive lệch judgment, cần từ chối.|The incentive compromises judgment; decline it.",
+    "standard": "I(B)"
+  },
+  {
+    "id": "q2027-eth1-16",
+    "question": "Issuer-paid research nào phù hợp nhất?|Which issuer-paid research arrangement is most appropriate?",
+    "options": [
+      "Fixed fee, independent conclusion, disclose sponsor",
+      "Bonus for positive report",
+      "Hide issuer payment"
+    ],
+    "correct": 0,
+    "explanation": "Fixed fee không tự vi phạm; independence/disclosure vẫn cần.|A fixed fee is not inherently improper; independence and disclosure remain necessary.",
+    "standard": "I(B)"
+  },
+  {
+    "id": "q2027-eth1-17",
+    "question": "Vendor tặng kỳ nghỉ sang trọng trước khi xét thầu. Hành động?|Vendor offers a luxury holiday before procurement. Appropriate action?",
+    "options": [
+      "Accept secretly",
+      "Accept if not cash",
+      "Decline and document"
+    ],
+    "correct": 2,
+    "explanation": "Benefit có thể ảnh hưởng lựa chọn dù không phải tiền.|Benefits may influence selection even if noncash.",
+    "standard": "I(B)"
+  },
+  {
+    "id": "q2027-eth1-18",
+    "question": "Quà khách sau năm tốt. Cách tốt nhất khi chưa rõ policy?|Client offers a gift after a good year. Best action if policy is unclear?",
+    "options": [
+      "Không cần nói|No need to inform",
+      "Consult policy, notify employer and obtain consent if required",
+      "Mọi quà đều bị cấm|All gifts are prohibited"
+    ],
+    "correct": 1,
+    "explanation": "Quà khách khác inducement vendor; xét thêm IV(B).|Client gifts differ from vendor inducements; consider IV(B).",
+    "standard": "I(B)"
+  },
+  {
+    "id": "q2027-eth1-19",
+    "question": "Backtest18% được quảng cáo như realized return. Standard trực tiếp?|An18% backtest is advertised as realized return. Most direct standard?",
+    "options": [
+      "I(E) only",
+      "II(A)",
+      "I(C)"
+    ],
+    "correct": 2,
+    "explanation": "Thông tin tạo impression sai về performance.|Presentation misleads about performance.",
+    "standard": "I(C)"
+  },
+  {
+    "id": "q2027-eth1-20",
+    "question": "Công bố guarantee có thật từ bên thứ ba. Điều nào đúng?|A genuine third-party product guarantee is described. Which is correct?",
+    "options": [
+      "Có thể mô tả đúng phạm vi và điều kiện|May accurately describe scope and conditions",
+      "Mọi guarantee đều cấm|All guarantees prohibited",
+      "Có thể nói không còn risk|May claim no remaining risk"
+    ],
+    "correct": 0,
+    "explanation": "Guarantee có thật khác lời hứa lợi suất không căn cứ.|A genuine guarantee differs from unsupported return promises.",
+    "standard": "I(C)"
+  },
+  {
+    "id": "q2027-eth1-21",
+    "question": "Analyst sao chép biểu đồ research có bản quyền mà không ghi nguồn, tự nhận tác giả. Vi phạm?|Analyst copies a proprietary research chart without attribution and claims authorship. Violation?",
+    "options": [
+      "No",
+      "Yes, I(C)",
+      "Only if chart wrong"
+    ],
+    "correct": 1,
+    "explanation": "Plagiarism và false authorship.|Plagiarism and false authorship.",
+    "standard": "I(C)"
+  },
+  {
+    "id": "q2027-eth1-22",
+    "question": "Phát hiện typo vô ý trong báo cáo đã gửi. Hành động phù hợp nhất?|Discover an inadvertent typo in a distributed report. Most appropriate action?",
+    "options": [
+      "Leave it because unintentional",
+      "Correct promptly and notify affected recipients as appropriate",
+      "Delete evidence"
+    ],
+    "correct": 1,
+    "explanation": "Sửa và lưu correction, không duy trì thông tin sai.|Correct and document; do not perpetuate errors.",
+    "standard": "I(C)"
+  },
+  {
+    "id": "q2027-eth1-23",
+    "question": "Manager làm giả expense receipts để lấy tiền firm. Standard trực tiếp?|Manager falsifies expense receipts to take firm money. Direct standard?",
+    "options": [
+      "I(D) Misconduct",
+      "II(A) only",
+      "No standard"
+    ],
+    "correct": 0,
+    "explanation": "Dishonesty liên quan trách nhiệm nghề nghiệp.|Dishonesty relates to professional responsibilities.",
+    "standard": "I(D)"
+  },
+  {
+    "id": "q2027-eth1-24",
+    "question": "Analyst tham gia hoạt động ôn hòa ngoài giờ không ảnh hưởng công việc. I(D) tự động vi phạm?|Analyst engages in peaceful off-duty activity unrelated to work. Automatic I(D) violation?",
+    "options": [
+      "Yes",
+      "Yes if unpopular",
+      "No, evaluate professional relevance"
+    ],
+    "correct": 2,
+    "explanation": "Không dùng I(D) xử lý bất đồng cá nhân không liên quan.|Do not use I(D) for unrelated personal disagreements.",
+    "standard": "I(D)"
+  },
+  {
+    "id": "q2027-eth1-25",
+    "question": "Có CFA nhưng chưa hiểu exotic options, được giao ký recommendation. Nên làm gì?|Credentialed analyst lacks exotic-option knowledge but is asked to sign. What should they do?",
+    "options": [
+      "Sign because credential suffices",
+      "Obtain competence/support before independent approval",
+      "Sign if fee is high"
+    ],
+    "correct": 1,
+    "explanation": "Competence phụ thuộc nhiệm vụ.|Competence is role-specific.",
+    "standard": "I(E)"
+  },
+  {
+    "id": "q2027-eth1-26",
+    "question": "Recommendation nghiên cứu cẩn trọng nhưng lỗ sau cú sốc. Kết luận I(E)?|Diligently researched recommendation loses money after a shock. I(E) conclusion?",
+    "options": [
+      "Always violation",
+      "Always proof of competence",
+      "Loss alone is insufficient"
+    ],
+    "correct": 2,
+    "explanation": "Outcome không tự xác định competence.|Outcome alone does not establish competence.",
+    "standard": "I(E)"
+  },
+  {
+    "id": "q2027-eth1-27",
+    "question": "I(E) có bắt buộc một khóa CE cụ thể không?|Does I(E) mandate a specific continuing education course?",
+    "options": [
+      "No; maintain role-specific competence",
+      "Yes, for all roles",
+      "Yes, only for analysts"
+    ],
+    "correct": 0,
+    "explanation": "Có nhiều cách duy trì năng lực; luật/policy có thể yêu cầu riêng.|Multiple ways to maintain competence; law/policy may separately require training.",
+    "standard": "I(E)"
+  },
+  {
+    "id": "q2027-eth1-28",
+    "question": "Analyst có năng lực nhưng bỏ qua toàn bộ research trước khi khuyến nghị. Standard trực tiếp hơn?|Capable analyst skips research before recommendation. More directly relevant standard?",
+    "options": [
+      "I(E) necessarily",
+      "VII(B)",
+      "V(A) reasonable basis"
+    ],
+    "correct": 2,
+    "explanation": "Capability khác diligence của một quyết định.|Capability differs from diligence for a specific decision.",
+    "standard": "I(E)"
+  },
+  {
+    "id": "q2027-eth1-29",
+    "question": "Sales yêu cầu research Buy để giành deal; analyst từ chối và vẫn viết đúng facts. Hành vi?|Sales demands Buy to win a deal; analyst refuses and writes evidence-based research. Conduct?",
+    "options": [
+      "Violation because refused supervisor",
+      "Consistent with I(B)",
+      "Violation because result negative"
+    ],
+    "correct": 1,
+    "explanation": "Judgment độc lập được bảo vệ.|Independent judgment is preserved.",
+    "standard": "I(B)"
+  },
+  {
+    "id": "q2027-eth1-30",
+    "question": "Công ty yêu cầu phát hành báo cáo sai, analyst không thể ngăn hoặc tách tên. Phương án cuối cùng có thể cần?|Firm insists on false report and analyst cannot stop or separate from it. Last-resort option?",
+    "options": [
+      "Leave the role or employment",
+      "Continue signing",
+      "Wait for profit"
+    ],
+    "correct": 0,
+    "explanation": "Dissociation thực chất có thể cần rời việc.|Genuine dissociation may require leaving employment.",
+    "standard": "I(A)"
+  }
+]];
+  eth1.refs=[...new Set([...(eth1.refs||[]),...["eth2027","ethCode","ethDecision","ethPCP","ethRules","ethDRC","ethPCS","ethIA","ethIB","ethIC","ethID","ethIE"]])];
   window.CFA_TEXTBOOK={chapters,sources,formulas,formatEquation};
 })();

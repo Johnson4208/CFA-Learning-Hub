@@ -80,16 +80,16 @@ window.CFA_CURRICULUM_AUDIT={
         {
           "key": "ethics-trust",
           "title": "Niềm tin và phán đoán đạo đức|Trust and ethical judgment",
-          "status": "partial",
+          "status": "developed",
           "unit": "ethical-framework",
-          "next": "Thêm cấu trúc Code, Professional Conduct Program và quy trình xử lý.|Expand the Code, conduct program and enforcement process."
+          "next": "Đợt 6: bài giảng, tình huống, kiểm soát và câu hỏi song ngữ; còn kiểm định độc lập.|Batch 6: bilingual teaching, scenarios, controls and questions; independent review remains."
         },
         {
           "key": "ethics-std-i",
           "title": "Standard I: Professionalism|Standard I: Professionalism",
-          "status": "partial",
+          "status": "developed",
           "unit": "ethical-framework",
-          "next": "Giải từng tiểu chuẩn và các tình huống đối chiếu Handbook v12.|Teach each subsection with scenarios against Handbook v12."
+          "next": "Đợt 6: bài giảng, tình huống, kiểm soát và câu hỏi song ngữ; còn kiểm định độc lập.|Batch 6: bilingual teaching, scenarios, controls and questions; independent review remains."
         },
         {
           "key": "ethics-std-ii",
@@ -543,5 +543,5 @@ window.CFA_CURRICULUM_AUDIT={
     "psm": "https://www.cfainstitute.org/programs/cfa-program/candidate-resources/practical-skills-modules",
     "errata": "https://www.cfainstitute.org/programs/candidate-resources/submit-errata"
   },
-  "stage": "batch-5"
+  "stage": "batch-6"
 };
