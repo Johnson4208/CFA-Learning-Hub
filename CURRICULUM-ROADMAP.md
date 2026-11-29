@@ -46,3 +46,6 @@ Each subsequent batch: map exact outcomes privately against official outline; wr
 
 ## Batch 7 — Ethics Standards II and III
 - 15 bilingual sections, 26 concept entries, 30 original questions; seven subsections developed, with allocation, portfolio suitability, confidentiality, research and market integrity examples. Official Handbook guidance links. Six arithmetic checks and all 80 lesson mappings in both languages passed in isolated evaluation. No independent validation or full browser/Node suite. Next: IV and V, then VI/VII and GIPS.
+
+## Batch 8 — Ethics Standards IV and V
+- 16 original bilingual sections, 25 concept entries, 30 original questions across six subsections. Topics: departing employees, outside compensation, reasonable supervision, external research, model validation, costs and risks, evidence retention. Public CFA Institute guidance linked. Isolated structural and arithmetic checks; independent review and full browser/Node suite remain. Next: VI/VII, GIPS and cumulative Ethics review.

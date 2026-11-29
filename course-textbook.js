@@ -2683,5 +2683,466 @@
   ]
 };
   for(const u of Object.keys(eth2Sections)){const c=chapters.ethics[u];c.sections.push(...eth2Sections[u]);c.practice=[...(c.practice||[]),...eth2Practice[u]];c.refs=[...new Set([...(c.refs||[]),'eth2027',...["ethIIA","ethIIB","ethIIIA","ethIIIB","ethIIIC","ethIIID","ethIIIE"].filter(k=>u==='mnpi'?/^ethII[AB]$/.test(k):/^ethIII[ABCDE]$/.test(k))])];}
+
+  // Batch 8: employer duties and investment analysis.
+  Object.assign(sources,{
+  "ethIVA": [
+    "CFA Institute · Standard IV(A)",
+    "https://www.cfainstitute.org/standards/professionals/code-ethics-standards/standards-of-practice-iv-a"
+  ],
+  "ethIVB": [
+    "CFA Institute · Standard IV(B)",
+    "https://www.cfainstitute.org/standards/professionals/code-ethics-standards/standards-of-practice-iv-b"
+  ],
+  "ethIVC": [
+    "CFA Institute · Standard IV(C)",
+    "https://www.cfainstitute.org/standards/professionals/code-ethics-standards/standards-of-practice-iv-c"
+  ],
+  "ethVA": [
+    "CFA Institute · Standard V(A)",
+    "https://www.cfainstitute.org/standards/professionals/code-ethics-standards/standards-of-practice-v-a"
+  ],
+  "ethVB": [
+    "CFA Institute · Standard V(B)",
+    "https://www.cfainstitute.org/standards/professionals/code-ethics-standards/standards-of-practice-v-b"
+  ],
+  "ethVC": [
+    "CFA Institute · Standard V(C)",
+    "https://www.cfainstitute.org/standards/professionals/code-ethics-standards/standards-of-practice-v-c"
+  ]
+});
+  const eth3Sections={
+  "conflicts": [
+    {
+      "title": "IV(A) — Employer loyalty và giới hạn|IV(A) — Employer loyalty and its boundaries",
+      "text": "Employer loyalty áp dụng trong công việc: dùng thời gian, kỹ năng và tài sản theo nhiệm vụ, không chuyển cơ hội kinh doanh của công ty sang cá nhân. Không có nghĩa phải hy sinh gia đình hay làm theo chỉ đạo trái luật. Nếu lợi ích khách và firm xung đột trong nghiệp vụ đầu tư, lợi ích khách được ưu tiên. Case: nhân viên dành giờ làm để bí mật phân tích cho quỹ riêng có thể vi phạm dù chưa có doanh thu. Kiểm hợp đồng, phạm vi công việc, policy, Standard I(A) và III(A).|Employer loyalty concerns employment-related conduct: devote agreed work resources to assigned duties rather than diverting firm opportunities. It does not require sacrificing family responsibilities or obeying unlawful instructions. In investment practice, client interests come ahead of firm interests. Case: an employee secretly researches for a personal fund during paid work hours even before earning revenue. Check employment terms, scope, policy, Standards I(A) and III(A)."
+    },
+    {
+      "title": "IV(A) — Independent practice và rời công ty|IV(A) — Independent practice and departure",
+      "text": "Independent practice cạnh tranh với firm cần thông báo bản chất, thời gian, thù lao và nhận consent của employer trước khi cung cấp dịch vụ. Có thể thuê văn phòng, lập công ty mới hoặc chuẩn bị tài chính trước khi nghỉ nếu không hại employer. Client solicitation cho firm mới trước ngày rời đi không được phép; sau thông báo nghỉ có thể thông tin việc chuyển công tác mà không lôi kéo. Sau khi nghỉ, dùng public contacts nếu không bị thỏa thuận cấm; không lấy database, file hoặc danh sách khách khi chưa có written permission. General skills và kinh nghiệm khác với firm property.|Before providing competing independent practice, explain scope, timing and remuneration and obtain employer consent. Leasing an office or organizing a future company before leaving can be permissible if loyalty is preserved. Do not solicit clients for the new firm while employed; after giving notice, factual departure announcements without solicitation can be permissible. After departure, public contacts may be used absent a restrictive agreement; do not remove client databases or files without written permission. General skills differ from firm property."
+    },
+    {
+      "title": "IV(A) — Social media, firm property và escalation|IV(A) — Social media, firm property and escalation",
+      "text": "Social media account có thể thuộc firm, cá nhân hoặc dùng hỗn hợp; xác định quyền sở hữu và quy định khi nghỉ việc. Không sao chép CRM về máy riêng để giữ mạng lưới. Whistleblowing vì bảo vệ khách hoặc thị trường có thể phù hợp dù firm chịu bất lợi; phân biệt với trả đũa hay kiếm lợi. Dùng kênh báo cáo hợp pháp, bảo vệ dữ liệu, không tự ý đăng hồ sơ khách lên mạng. Tình huống: manager yêu cầu sửa giá NAV để đạt bonus; từ chối, lưu dấu vết qua kênh được phép và escalate.|A social media account may be firm-owned, personal or mixed; identify ownership and departure rules. Do not export the CRM for personal networking. Whistleblowing aimed at protecting clients or market integrity may be appropriate despite harm to the firm; distinguish it from retaliation or personal gain. Use lawful reporting channels and protect records. Case: a manager requests an artificial NAV to reach a bonus threshold; refuse, preserve evidence appropriately and escalate."
+    },
+    {
+      "title": "IV(B) — Additional compensation và written consent|IV(B) — Additional compensation and written consent",
+      "text": "Additional compensation có thể là tiền, chuyến du lịch, quyền mua, dịch vụ miễn phí hoặc benefit gián tiếp. Nếu khoản đó cạnh tranh hoặc có thể tạo conflict với employer, phải có written consent từ mọi bên liên quan trước khi nhận. Email lưu được có thể đáp ứng dạng văn bản. Ví dụ khách đề nghị trả thêm 2% lợi nhuận vượt benchmark: phải trình điều khoản, giá trị, thời gian và điều kiện cho employer; không bắt đầu nhận rồi xin duyệt sau. Consent không hợp thức hóa quà làm mất independence theo I(B).|Additional compensation may be cash, travel, options, free services or an indirect benefit. A benefit that competes with or could create an employer conflict requires documented agreement from every involved party before acceptance. A retrievable email can qualify. Example: a client offers 2% of profits above a benchmark; specify terms, approximate value, duration and triggers before acceptance. Consent does not cure a benefit that compromises independence under I(B)."
+    },
+    {
+      "title": "IV(B) — Phân biệt quà khách, issuer và referral|IV(B) — Client gifts, issuer gifts and referrals",
+      "text": "Một khách thưởng bất ngờ sau kỳ đầu tư và không có thỏa thuận trước: xem I(B), policy, disclosure với employer và khả năng ảnh hưởng tương lai; nếu có conflict thuộc IV(B), cần consent trước khi nhận. Bonus do issuer gắn với Buy rating đe dọa tính khách quan và không thể chỉ dựa vào consent. Referral fee liên quan VI(C) đòi công bố phù hợp; nếu đồng thời là additional compensation xung đột employer thì áp dụng cả IV(B). Đề thi thường phân biệt disclosure, prior approval và cấm hành vi.|An unexpected client gift after a completed period with no prior arrangement calls for I(B), firm policy, employer disclosure and an assessment of future influence; if IV(B) applies, obtain consent before accepting. An issuer bonus conditional on a Buy rating threatens objectivity; approval alone cannot cure it. Referral fees implicate VI(C); conflicting additional compensation can trigger IV(B) too. Exam questions often distinguish disclosure, advance permission and prohibited conduct."
+    },
+    {
+      "title": "IV(C) — Supervisory responsibility và compliance design|IV(C) — Supervisory responsibility and compliance design",
+      "text": "Supervisory responsibility đi theo quyền giám sát, kể cả nhân viên không có CFA. Reasonable efforts không phải bảo đảm không có bất kỳ vi phạm nào. Thiết kế risk-based controls: quy định pre-trade, phê duyệt research, hạn chế truy cập, kiểm tra exception, training và audit. Phân công kiểm tra không xóa trách nhiệm: hướng dẫn người được giao và kiểm hiệu lực. Nếu hệ thống không đủ, báo lãnh đạo và đề xuất sửa; nếu rõ ràng không thể giám sát hợp lý, nên từ chối nhận trách nhiệm cho đến khi có quy trình thích hợp.|Supervisory responsibility follows authority, including over staff who are not CFA members. Reasonable efforts are not a guarantee of zero misconduct. Build risk-based controls: trade rules, research approval, access restrictions, exception checks, training and audits. Delegation does not erase accountability; instruct delegates and assess control effectiveness. Raise inadequate systems with senior management and propose corrections; decline supervisory responsibility when adequate supervision is clearly impossible until procedures improve."
+    },
+    {
+      "title": "IV(C) — Xử lý red flags và phân quyền|IV(C) — Red flags and delegation",
+      "text": "Red flags như override liên tục, tài khoản được lợi bất thường hoặc research đăng ngoài quy trình là lý do để điều tra, không phải bằng chứng kết tội ngay. Case: ba lần allocation sửa sau khi giá chạy; supervisor không thể chỉ hỏi trader rồi tin lời giải thích. Hạn chế khả năng tái diễn trong khi điều tra, giữ log, xác định phạm vi ảnh hưởng, báo cấp phù hợp và sửa control. Incentive alignment đánh giá cả cách đạt kết quả, không chỉ P&L. Nếu đã có control hợp lý và phản ứng phù hợp, việc cấp dưới lén vi phạm không tự động chứng minh supervisor vi phạm.|Red flags such as repeated overrides, unusually favored accounts or unauthorized publications warrant inquiry, not automatic conclusions. Case: three allocations are edited after prices move; a supervisor cannot merely accept a trader's reassurance. Restrict recurrence during investigation, preserve logs, assess impact, escalate and repair controls. Incentive alignment rewards how results are achieved, not only P&L. A concealed violation does not by itself prove supervisory failure if reasonable controls and response were in place."
+    }
+  ],
+  "research-basis": [
+    {
+      "title": "V(A) — Diligence, reasonable basis và outcome bias|V(A) — Diligence, reasonable basis and outcome bias",
+      "text": "Diligence là mức nỗ lực phù hợp; reasonable basis là chất lượng cơ sở cho quyết định tại thời điểm ra quyết định. Phạm vi phụ thuộc sản phẩm, vai trò, chiến lược và nguồn lực; thiếu thời gian không phải lý do đưa kết luận không đủ bằng chứng. Outcome bias là đánh giá quá trình bằng kết quả đã biết: cổ phiếu tăng không chữa nghiên cứu yếu, lỗ không chứng minh nghiên cứu sai. Quy trình: xác định câu hỏi, lấy dữ liệu, kiểm tra nguồn, mô hình, phản biện, cập nhật và ghi lại cơ sở. Khi thiếu evidence quan trọng, thu hẹp kết luận hoặc hoãn hành động.|Diligence describes appropriate effort; a reasonable basis describes the quality of support at decision time. Scope depends on product, role, strategy and resources; deadlines do not justify unsupported conclusions. Outcome bias judges process by hindsight: gains do not cure weak research, losses do not prove a breach. Define the question, gather data, verify sources, model, challenge, update and document. Narrow or postpone action when key evidence is missing."
+    },
+    {
+      "title": "V(A) — Third-party research và external manager due diligence|V(A) — Third-party research and external manager due diligence",
+      "text": "Third-party research không cần tự làm lại toàn bộ nhưng phải đánh giá phương pháp thu thập, độ cập nhật, tính khách quan, xung đột, lịch sử sai số và phù hợp với nhiệm vụ. Nếu dựa vào bộ phận thẩm định có năng lực của firm, không cần lặp vô ích nhưng phải xử lý dấu hiệu đáng ngờ. External manager due diligence xem team, strategy, compliance, internal controls, performance quality, fees, liquidity và mandate adherence. Case: quỹ từng có Sharpe cao nhưng toàn bộ team đổi; không tiếp tục dựa vào hồ sơ cũ như không có gì thay đổi.|Third-party research need not be reproduced completely, but assess collection methods, currency, objectivity, conflicts, error history and relevance. A competent internal review may be relied on without pointless duplication, while red flags require attention. External manager due diligence covers team, strategy, compliance, internal controls, performance quality, fees, liquidity and mandate adherence. Case: a high-Sharpe fund replaces its entire investment team; reassess instead of treating the old record as unchanged."
+    },
+    {
+      "title": "V(A) — Model validation, sensitivity analysis và AI|V(A) — Model validation, sensitivity analysis and AI",
+      "text": "Model validation kiểm data lineage, đơn vị, công thức, logic kinh tế, giới hạn, dữ liệu ngoài mẫu và tình huống bất lợi. Sensitivity analysis thay input để đo ảnh hưởng; scenario analysis thay nhóm input nhất quán. Case perpetuity đơn giản: FCF năm tới 10, WACC 10%, g 2%, EV=125; nếu WACC 12%, EV=100, giảm 20%; đòi WACC lớn hơn g. Không dùng kết quả như chắc chắn. AI-generated research phải kiểm nguồn, timestamp, phép tính, giả định và confidential data; trách nhiệm thuộc analyst. Backtest phải xét look-ahead bias, phí và khả năng triển khai.|Model validation checks data lineage, units, formulas, economic logic, limitations, out-of-sample behavior and adverse conditions. Sensitivity analysis varies inputs; scenario analysis changes a coherent group of inputs. Simplified perpetuity: next-year FCF 10, WACC 10%, growth 2%, EV 125; WACC 12% gives EV 100, a 20% decline; WACC must exceed growth. Do not present estimates as certainty. AI-generated research requires source, timestamp, calculation, assumption and confidentiality checks; the analyst remains responsible. Backtests need look-ahead, cost and implementability checks."
+    },
+    {
+      "title": "V(A) — Group research và dissent|V(A) — Group research and dissent",
+      "text": "Group research có thể ra kết luận khác quan điểm của thành viên. Nếu kết luận chung độc lập, khách quan và có reasonable basis, không bắt buộc rút tên chỉ vì khác opinion. Nếu majority bỏ data bất lợi để đạt rating do sales yêu cầu, phải phản đối và dissociate phù hợp. Ghi rõ dissent, cơ sở, review và quyết định; không nhầm consensus với bằng chứng. Case: analyst dùng growth 4%, committee chọn 3% có cơ sở do capacity; khác nhau hợp lý, không tự động vi phạm.|Group research may reach a conclusion different from one member's view. If the collective conclusion is independent, objective and adequately supported, disagreement alone does not require removing one's name. If a majority suppresses adverse data to reach a sales-driven rating, object and dissociate appropriately. Document dissent, rationale, review and decision; consensus is not evidence. Case: analyst uses 4% growth while the committee supports 3% due to capacity constraints; reasonable disagreement is not automatically a violation."
+    },
+    {
+      "title": "V(B) — Scope of services, fee disclosure và process|V(B) — Scope of services, fee disclosure and process",
+      "text": "Scope of services giải thích client nhận gì: tư vấn, discretionary management hay execution; giới hạn quyền và trách nhiệm. Fee disclosure gồm loại chi phí liên quan dịch vụ và thông tin đủ hiểu cách tính, kể cả chi phí chưa biết chính xác thì giải thích estimate hoặc cơ chế. Ví dụ account 200.000 USD, management fee 0,8% và phí giao dịch giả định 0,2% cùng base: 1.600+400=2.000 USD/năm; không nói all-in nếu còn custody hoặc fund expense. Nêu investment process, selection và construction; cập nhật kịp thời khi thay đổi trọng yếu. Điều chỉnh độ chi tiết theo người đọc, không giấu cost.|Scope of services explains advice, discretionary management or execution and the boundaries of authority. Fee disclosure explains relevant charges and how they are determined; estimate or describe mechanics where exact costs are unknown. On a USD 200,000 account, assuming a common base, a 0.8% management fee plus 0.2% trading costs equals USD 1,600 + 400 = 2,000 per year; do not label this all-in if custody or fund expenses remain. Describe investment process, selection and construction; promptly communicate material changes. Tailor detail, not transparency."
+    },
+    {
+      "title": "V(B) — Risk disclosure, limitations và material changes|V(B) — Risk disclosure, limitations and material changes",
+      "text": "Risk disclosure không chỉ nói đầu tư có thể lỗ. Nêu leverage, liquidity, capacity, counterparty, concentration và hạn chế model nếu quan trọng với chiến lược. Case: quỹ 100 vốn tự có vay 100 mua tài sản 200; tài sản giảm 10%, equity còn 80 trước lãi/phí, tức giảm 20%. Nếu chuyển từ long-only sang leveraged strategy, cần thông báo thay đổi trọng yếu kịp thời; có thể cần rà suitability. Rủi ro thật sự không thể biết lúc disclosure không tự chứng minh vi phạm V(B); thiếu thẩm định có thể thuộc V(A).|Risk disclosure must go beyond generic loss warnings. Explain material leverage, liquidity, capacity, counterparty, concentration and model limitations. Case: a fund with 100 equity borrows 100 to own 200 assets; a 10% asset decline leaves equity at 80 before interest and fees, a 20% decline. Moving from long-only to leveraged strategy warrants prompt communication of material changes and possibly a suitability review. A risk genuinely unknown at disclosure does not automatically establish a V(B) breach; inadequate research may implicate V(A)."
+    },
+    {
+      "title": "V(B) — Fact versus opinion, forecast và report scope|V(B) — Fact versus opinion, forecast and report scope",
+      "text": "Fact versus opinion: doanh thu đã báo cáo 100 là dữ kiện có nguồn, forecast 115 là ước tính dựa trên giả định; mức tăng kỳ vọng 15% không phải fact về tương lai. Price target cần nêu horizon và drivers, không đảm bảo. Nếu báo cáo chỉ cập nhật tác động của một nhà máy, ghi rõ report scope thay vì ngụ ý đánh giá toàn diện. Trình bày yếu tố quan trọng để người đọc tự phản biện; sửa sai và thông báo thay đổi đáng kể, phân biệt research recommendation với lời khuyên cá nhân theo III(C).|Fact versus opinion: reported revenue of 100 is sourced evidence, forecast revenue of 115 is an assumption-dependent estimate; expected 15% growth is not a future fact. A price target needs a horizon and drivers, not guarantees. If a note only updates one factory, state report scope rather than implying comprehensive coverage. Include key factors so readers can challenge reasoning; correct errors and communicate significant changes. Distinguish general research from personalized advice under III(C)."
+    },
+    {
+      "title": "V(C) — Audit trail, digital records và retention period|V(C) — Audit trail, digital records and retention period",
+      "text": "Audit trail nối nguồn dữ liệu, model version, giả định, review, quyết định, order và thông tin khách nhận. Record retention áp dụng cả email, chat, social posts và file phân tích, không chỉ báo cáo PDF. Tuân quy định và firm policy hợp lệ; nếu cả hai không hướng dẫn, CFA Institute khuyến nghị tối thiểu 7 năm, không phải luật chung bắt buộc 7 năm. Chọn approved channels, lưu timestamp, quyền truy cập, version và backup; không xóa bằng chứng theo yêu cầu sales. Bảo vệ dữ liệu khi lưu theo III(E).|An audit trail connects source data, model versions, assumptions, reviews, decisions, orders and client communications. Record retention covers email, chat, social posts and analytical files, not just PDF reports. Follow applicable rules and firm policy; without either, CFA Institute recommends at least seven years, not a universal statutory rule. Use approved channels, timestamps, access controls, versions and backups; do not delete evidence at sales' request. Protect retained information under III(E)."
+    },
+    {
+      "title": "V(C) — Reconstruct records và tích hợp IV–V|V(C) — Reconstructing records and integrating IV–V",
+      "text": "Firm records thường là tài sản công ty, không phải của analyst vì họ tạo ra. Khi chuyển việc không mang bản sao nếu chưa được phép; để dùng lại kết luận phải có tài liệu hỗ trợ hợp lệ, nếu không thì reconstruct records từ nguồn được phép tại firm mới. Case: analyst chuyển công ty, dùng lại model từ trí nhớ, xây dữ liệu public mới và lưu nguồn; cần xét hợp đồng/IP và chất lượng cơ sở. Chuỗi kiểm tra: IV(A) quyền sử dụng, IV(C) giám sát, V(A) cơ sở, V(B) giao tiếp, V(C) lưu chứng cứ. Không một bước nào thay thế bước khác.|Firm records ordinarily belong to the firm rather than the analyst who produced them. Do not transfer copies without permission; reuse a conclusion only with appropriate supporting records, otherwise reconstruct records from authorized sources at the new firm. Case: an analyst changes firms and rebuilds a model from general knowledge with new public data and documented sources; assess contractual/IP constraints and research quality. Check IV(A) use rights, IV(C) supervision, V(A) basis, V(B) communication and V(C) evidence. No step substitutes for another."
+    }
+  ]
+};
+  const eth3Practice=[
+  {
+    "id": "q2027-eth3-01",
+    "standard": "IV(A)",
+    "question": "Analyst thuê văn phòng trước khi nghỉ, không dùng giờ làm hoặc tài sản firm. Hành vi?|Analyst rents office before departure without using firm time or assets. Conduct?",
+    "options": [
+      "Có thể phù hợp|May be permissible",
+      "Luôn vi phạm|Always violates",
+      "Chỉ được sau khi có CFA|Only after CFA charter"
+    ],
+    "correct": 0,
+    "explanation": "Chuẩn bị không đồng nghĩa cạnh tranh gây hại.|Preparation is not necessarily harmful competition."
+  },
+  {
+    "id": "q2027-eth3-02",
+    "standard": "IV(A)",
+    "question": "Nhân viên mời khách ký hợp đồng firm mới trước ngày rời đi. Đánh giá?|Employee invites clients to sign with new firm before leaving. Assessment?",
+    "options": [
+      "Được nếu chưa thu phí|Allowed if unpaid",
+      "Vi phạm loyalty|Breaches loyalty",
+      "Được nếu ngoài giờ|Allowed after hours"
+    ],
+    "correct": 1,
+    "explanation": "Không lôi kéo khách khi còn làm việc.|No solicitation during employment."
+  },
+  {
+    "id": "q2027-eth3-03",
+    "standard": "IV(A)",
+    "question": "Analyst muốn lấy model file của firm cũ. Cần gì?|Analyst wants former firm's model files. What is needed?",
+    "options": [
+      "Tự ký vì tự viết|Self-approval as author",
+      "Chỉ đổi tên file|Rename files only",
+      "Quyền bằng văn bản từ firm cũ|Written permission from former firm"
+    ],
+    "correct": 2,
+    "explanation": "Tạo file không tự trao quyền sở hữu.|Authorship does not confer ownership."
+  },
+  {
+    "id": "q2027-eth3-04",
+    "standard": "IV(A)",
+    "question": "Firm yêu cầu cố ý báo NAV sai. Hành động?|Firm demands intentionally false NAV. Action?",
+    "options": [
+      "Từ chối và escalate qua kênh phù hợp|Refuse and escalate appropriately",
+      "Làm vì loyalty|Obey due to loyalty",
+      "Đăng hồ sơ khách công khai|Publish client files"
+    ],
+    "correct": 0,
+    "explanation": "Loyalty không lấn luật, đạo đức và quyền lợi khách.|Loyalty does not override law, ethics or clients."
+  },
+  {
+    "id": "q2027-eth3-05",
+    "standard": "IV(A)",
+    "question": "Analyst muốn nhận việc tư vấn cạnh tranh có phí ngoài giờ. Cần gì trước khi làm?|Analyst seeks paid competing consulting after hours. Before work?",
+    "options": [
+      "Chỉ báo sau khi làm|Notify after work",
+      "Thông báo điều khoản, nhận consent employer|Disclose terms and obtain employer consent",
+      "Không cần vì ngoài giờ|None because after hours"
+    ],
+    "correct": 1,
+    "explanation": "Ngoài giờ không tự loại conflict.|After-hours work does not eliminate conflict."
+  },
+  {
+    "id": "q2027-eth3-06",
+    "standard": "IV(B)",
+    "question": "Khách hứa thưởng kỳ nghỉ nếu portfolio đạt mục tiêu; có conflict. Trước khi nhận?|Client offers vacation for hitting target; conflict exists. Before acceptance?",
+    "options": [
+      "Chỉ nói với đồng nghiệp|Tell colleague",
+      "Nhận rồi khai sau|Accept then disclose",
+      "Written consent mọi bên liên quan|Written consent from all involved parties"
+    ],
+    "correct": 2,
+    "explanation": "Benefit phi tiền cũng thuộc IV(B).|Noncash benefits can trigger IV(B)."
+  },
+  {
+    "id": "q2027-eth3-07",
+    "standard": "IV(B)",
+    "question": "Employer đồng ý miệng về bonus ngoài. Đủ chưa?|Employer orally approves outside bonus. Sufficient?",
+    "options": [
+      "Chưa, cần chấp thuận có thể lưu bằng văn bản|No; documented consent required",
+      "Đủ nếu bonus nhỏ|Yes if small",
+      "Đủ nếu client giàu|Yes if client wealthy"
+    ],
+    "correct": 0,
+    "explanation": "IV(B) yêu cầu written consent.|IV(B) requires written consent."
+  },
+  {
+    "id": "q2027-eth3-08",
+    "standard": "IV(B)",
+    "question": "Issuer trả bonus khi analyst ra Buy; employer đồng ý. Hành động?|Issuer pays bonus conditional on Buy; employer agrees. Action?",
+    "options": [
+      "Nhận vì employer đồng ý|Accept due to employer consent",
+      "Từ chối arrangement làm lệch judgment|Reject arrangement compromising judgment",
+      "Nhận nếu chia cho team|Accept if shared"
+    ],
+    "correct": 1,
+    "explanation": "I(B) không được chữa bằng consent.|Consent does not cure I(B)."
+  },
+  {
+    "id": "q2027-eth3-09",
+    "standard": "IV(B)",
+    "question": "Bonus khách đã đồng ý trước nhưng chưa xin employer; chưa nhận tiền. Bước tiếp theo?|Client bonus agreed in principle but employer not consulted; unpaid. Next step?",
+    "options": [
+      "Đợi nhận mới báo|Wait until paid",
+      "Chỉ ghi trong note cá nhân|Record personal note only",
+      "Xin consent đầy đủ trước khi nhận|Obtain required consent before acceptance"
+    ],
+    "correct": 2,
+    "explanation": "Xử lý trước khi nhận benefit.|Address before accepting benefit."
+  },
+  {
+    "id": "q2027-eth3-10",
+    "standard": "IV(B)",
+    "question": "Referral fee cạnh tranh lợi ích employer. Tiêu chuẩn nào cần xét?|Referral fee conflicts with employer interests. Which duties?",
+    "options": [
+      "Cả IV(B) và VI(C)|Both IV(B) and VI(C)",
+      "Chỉ V(C)|Only V(C)",
+      "Chỉ III(D)|Only III(D)"
+    ],
+    "correct": 0,
+    "explanation": "Một arrangement có thể kích hoạt nhiều chuẩn.|One arrangement can trigger multiple standards."
+  },
+  {
+    "id": "q2027-eth3-11",
+    "standard": "IV(C)",
+    "question": "Supervisor giám sát intern không có CFA. Có trách nhiệm không?|Supervisor oversees intern without CFA. Responsibility?",
+    "options": [
+      "Không vì intern|No, intern",
+      "Có, theo quyền giám sát|Yes, based on authority",
+      "Không vì chưa thi|No, not candidate"
+    ],
+    "correct": 1,
+    "explanation": "Phạm vi không giới hạn CFA holders.|Scope is not limited to charterholders."
+  },
+  {
+    "id": "q2027-eth3-12",
+    "standard": "IV(C)",
+    "question": "Supervisor giao kiểm trade cho cấp dưới. Có hết trách nhiệm không?|Supervisor delegates trade checks. Accountability gone?",
+    "options": [
+      "Có khi giao bằng email|Yes if delegated by email",
+      "Có nếu người kia giỏi|Yes if delegate skilled",
+      "Không, phải hướng dẫn và giám sát hiệu lực|No; instruct and monitor effectiveness"
+    ],
+    "correct": 2,
+    "explanation": "Delegation không xóa duty.|Delegation does not erase duty."
+  },
+  {
+    "id": "q2027-eth3-13",
+    "standard": "IV(C)",
+    "question": "Không có hệ thống compliance; supervisor rõ ràng không thể giám sát. Hành động?|No compliance system; adequate supervision clearly impossible. Action?",
+    "options": [
+      "Báo lãnh đạo, đề xuất sửa và từ chối trách nhiệm đến khi đủ|Escalate, recommend improvements and decline until adequate",
+      "Nhận chức rồi chờ|Accept and wait",
+      "Chỉ yêu cầu staff tự hứa|Ask staff to promise"
+    ],
+    "correct": 0,
+    "explanation": "Không nhận trách nhiệm không thể thực thi hợp lý.|Do not accept impossible supervisory duties."
+  },
+  {
+    "id": "q2027-eth3-14",
+    "standard": "IV(C)",
+    "question": "Có log sửa allocation sau trade nhiều lần. Supervisor nên?|Repeated post-trade allocation edits. Supervisor should?",
+    "options": [
+      "Bỏ qua vì desk lãi|Ignore because desk profitable",
+      "Điều tra và hạn chế tái diễn|Investigate and restrict recurrence",
+      "Kết luận ngay không kiểm|Conclude without checking"
+    ],
+    "correct": 1,
+    "explanation": "Red flags cần kiểm tra và kiểm soát.|Red flags require inquiry and controls."
+  },
+  {
+    "id": "q2027-eth3-15",
+    "standard": "IV(C)",
+    "question": "Nhân viên lén vi phạm dù có control hợp lý; supervisor xử lý kịp thời. Tự động vi phạm?|Employee evades reasonable controls; supervisor responds promptly. Automatic breach?",
+    "options": [
+      "Có vì mọi sai phạm đều do supervisor|Yes, all staff errors imply supervisor breach",
+      "Không bao giờ có duty|Never has a duty",
+      "Không, đánh giá reasonable efforts|No; assess reasonable efforts"
+    ],
+    "correct": 2,
+    "explanation": "Không phải strict liability.|Not strict liability."
+  },
+  {
+    "id": "q2027-eth3-16",
+    "standard": "V(A)",
+    "question": "Cổ phiếu tăng 30% sau report dựa tin đồn chưa kiểm. Có chữa thiếu diligence?|Stock rises 30% after unchecked rumor report. Does gain cure diligence?",
+    "options": [
+      "Không|No",
+      "Có vì đúng dự báo|Yes, prediction correct",
+      "Có nếu khách vui|Yes if client happy"
+    ],
+    "correct": 0,
+    "explanation": "Kết quả không thay bằng chứng lúc quyết định.|Outcome does not replace ex ante support."
+  },
+  {
+    "id": "q2027-eth3-17",
+    "standard": "V(A)",
+    "question": "Third-party research có thẩm định định kỳ, không red flag. Có thể sử dụng?|Third-party research periodically reviewed with no red flags. May rely?",
+    "options": [
+      "Không bao giờ|Never",
+      "Có nếu phù hợp nhiệm vụ|Yes if relevant",
+      "Có mà không cần xem relevance|Yes without checking relevance"
+    ],
+    "correct": 1,
+    "explanation": "Thẩm định hợp lý cho phép reliance.|Reasonable review permits reliance."
+  },
+  {
+    "id": "q2027-eth3-18",
+    "standard": "V(A)",
+    "question": "Committee chọn growth 3% có cơ sở, analyst chọn 4%. Phải rút tên?|Committee supports 3% growth; analyst prefers 4%. Must withdraw name?",
+    "options": [
+      "Có vì khác ý|Yes due to disagreement",
+      "Không dù report cố ý sai|No even if knowingly false",
+      "Không bắt buộc nếu kết luận độc lập và đủ cơ sở|Not required if objective and adequately based"
+    ],
+    "correct": 2,
+    "explanation": "Dissent khác thiếu reasonable basis.|Dissent differs from inadequate basis."
+  },
+  {
+    "id": "q2027-eth3-19",
+    "standard": "V(A)",
+    "question": "FCF1=10, WACC=10%, g=2%. Perpetuity EV?|FCF1=10, WACC=10%, g=2%. Perpetuity EV?",
+    "options": [
+      "125",
+      "100",
+      "50"
+    ],
+    "correct": 0,
+    "explanation": "10/(0.10−0.02)=125; chỉ khi WACC lớn hơn g.|10/(0.10−0.02)=125; requires WACC greater than g."
+  },
+  {
+    "id": "q2027-eth3-20",
+    "standard": "V(A)",
+    "question": "AI forecast không có nguồn, deadline hôm nay. Bước tiếp theo?|AI forecast lacks sources; deadline today. Next step?",
+    "options": [
+      "Xuất vì AI có tự tin cao|Publish due to AI confidence",
+      "Kiểm nguồn hoặc hoãn kết luận|Verify sources or delay conclusion",
+      "Thêm disclaimer rồi dùng vô điều kiện|Add disclaimer and rely unconditionally"
+    ],
+    "correct": 1,
+    "explanation": "Disclaimer không thay reasonable basis.|Disclaimer cannot replace a reasonable basis."
+  },
+  {
+    "id": "q2027-eth3-21",
+    "standard": "V(B)",
+    "question": "Account 200.000 USD; phí 0,8% và 0,2% cùng base. Tổng hai phí?|USD 200,000 account; fees 0.8% and 0.2% same base. Combined fees?",
+    "options": [
+      "1.600 USD|USD 1,600",
+      "400 USD|USD 400",
+      "2.000 USD|USD 2,000"
+    ],
+    "correct": 2,
+    "explanation": "200000×0,01=2000, chưa gồm phí khác.|200000×0.01=2000, excluding other costs."
+  },
+  {
+    "id": "q2027-eth3-22",
+    "standard": "V(B)",
+    "question": "Đổi strategy từ long-only sang leverage trọng yếu. Cần gì?|Material strategy change from long-only to leverage. Required?",
+    "options": [
+      "Thông báo kịp thời và rà suitability nếu phù hợp|Prompt communication and suitability review if applicable",
+      "Chờ báo cáo năm|Wait for annual report",
+      "Không báo vì lợi suất có thể cao|No notice because returns may rise"
+    ],
+    "correct": 0,
+    "explanation": "Thay đổi process trọng yếu cần được truyền đạt.|Material process changes require communication."
+  },
+  {
+    "id": "q2027-eth3-23",
+    "standard": "V(B)",
+    "question": "100 equity, 100 debt, tài sản giảm 10%; bỏ qua lãi/phí. Equity return?|100 equity, 100 debt, assets decline 10%; ignore interest/fees. Equity return?",
+    "options": [
+      "−10%",
+      "−20%",
+      "0%"
+    ],
+    "correct": 1,
+    "explanation": "180−100=80; 80/100−1=−20%.|180−100=80; 80/100−1=−20%."
+  },
+  {
+    "id": "q2027-eth3-24",
+    "standard": "V(B)",
+    "question": "Revenue lịch sử 100; forecast 115. Trình bày nào đúng?|Historical revenue 100; forecast 115. Correct presentation?",
+    "options": [
+      "Cả hai là fact|Both facts",
+      "115 là bảo đảm|115 is guaranteed",
+      "100 là dữ kiện có nguồn; 115 là ước tính|100 is sourced fact; 115 is estimate"
+    ],
+    "correct": 2,
+    "explanation": "Phân biệt forecast và dữ kiện.|Separate forecasts and facts."
+  },
+  {
+    "id": "q2027-eth3-25",
+    "standard": "V(B)",
+    "question": "Rủi ro thực sự chưa biết khi disclosure nhưng xảy ra sau đó. Có tự động vi phạm V(B)?|Genuinely unknown risk at disclosure later materializes. Automatic V(B) breach?",
+    "options": [
+      "Không, xét knowledge và V(A) nếu nghiên cứu thiếu|No; assess knowledge and V(A) if diligence deficient",
+      "Có mọi trường hợp|Yes always",
+      "Không cần xem xét gì|No assessment needed"
+    ],
+    "correct": 0,
+    "explanation": "Xác định rủi ro đã biết và chất lượng nghiên cứu.|Assess knowledge and research quality."
+  },
+  {
+    "id": "q2027-eth3-26",
+    "standard": "V(C)",
+    "question": "Không luật hoặc policy quy định retention. CFA khuyến nghị?|No regulatory or firm retention guidance. CFA recommendation?",
+    "options": [
+      "Bắt buộc đúng 7 năm|Exactly seven years mandatory",
+      "Tối thiểu 7 năm|At least seven years",
+      "Không lưu|No records"
+    ],
+    "correct": 1,
+    "explanation": "7 năm là khuyến nghị trong trường hợp này.|Seven years is guidance in this case."
+  },
+  {
+    "id": "q2027-eth3-27",
+    "standard": "V(C)",
+    "question": "Luật yêu cầu 10 năm, không có policy dài hơn. Lưu bao lâu?|Law requires ten years, no longer firm policy. Retention?",
+    "options": [
+      "7 năm|Seven years",
+      "1 năm|One year",
+      "Theo luật 10 năm|Ten years per law"
+    ],
+    "correct": 2,
+    "explanation": "Khuyến nghị không lấn quy định.|Guidance does not override regulation."
+  },
+  {
+    "id": "q2027-eth3-28",
+    "standard": "V(C)",
+    "question": "Recommendation gửi qua chat thay email. Cần lưu không?|Recommendation sent via chat rather than email. Retain?",
+    "options": [
+      "Có, lưu qua quy trình được phép|Yes, archive through approved process",
+      "Không vì chat|No, chat",
+      "Không nếu xóa trong ngày|No if deleted same day"
+    ],
+    "correct": 0,
+    "explanation": "Format không bỏ duty.|Format does not remove duty."
+  },
+  {
+    "id": "q2027-eth3-29",
+    "standard": "V(C)",
+    "question": "Analyst chuyển firm, không được phép lấy hồ sơ cũ. Muốn dùng lại kết luận?|Analyst changes firms without permission to take old records. Reuse conclusion?",
+    "options": [
+      "Dùng kết luận cũ không cần record|Use old conclusion without records",
+      "Tái lập cơ sở hợp lệ tại firm mới|Rebuild authorized supporting evidence at new firm",
+      "Copy bí mật vào USB|Secretly copy to USB"
+    ],
+    "correct": 1,
+    "explanation": "Phải có supporting documentation hợp lệ.|Valid supporting records are required."
+  },
+  {
+    "id": "q2027-eth3-30",
+    "standard": "V(C)",
+    "question": "Model version mới ghi đè input cũ đã dùng ra recommendation. Cần cải thiện gì?|New model version overwrites inputs used for recommendation. Improvement?",
+    "options": [
+      "Chỉ lưu kết quả mới|Keep only latest result",
+      "Chỉ chụp chart cuối|Keep final chart screenshot only",
+      "Versioned audit trail và lưu input liên quan|Versioned audit trail and retained relevant inputs"
+    ],
+    "correct": 2,
+    "explanation": "Cần tái lập cơ sở quyết định.|Preserve decision support for reconstruction."
+  }
+];
+  for(const [u,ss] of Object.entries(eth3Sections)){const c=chapters.ethics[u];c.sections.push(...ss);c.practice=[...(c.practice||[]),...eth3Practice.filter(q=>u==='conflicts'?q.standard.startsWith('IV'):q.standard.startsWith('V'))];c.refs=[...new Set([...(c.refs||[]),'eth2027',...Object.keys({"ethIVA":["CFA Institute · Standard IV(A)","https://www.cfainstitute.org/standards/professionals/code-ethics-standards/standards-of-practice-iv-a"],"ethIVB":["CFA Institute · Standard IV(B)","https://www.cfainstitute.org/standards/professionals/code-ethics-standards/standards-of-practice-iv-b"],"ethIVC":["CFA Institute · Standard IV(C)","https://www.cfainstitute.org/standards/professionals/code-ethics-standards/standards-of-practice-iv-c"],"ethVA":["CFA Institute · Standard V(A)","https://www.cfainstitute.org/standards/professionals/code-ethics-standards/standards-of-practice-v-a"],"ethVB":["CFA Institute · Standard V(B)","https://www.cfainstitute.org/standards/professionals/code-ethics-standards/standards-of-practice-v-b"],"ethVC":["CFA Institute · Standard V(C)","https://www.cfainstitute.org/standards/professionals/code-ethics-standards/standards-of-practice-v-c"]}).filter(k=>u==='conflicts'?k.startsWith('ethIV'):!k.startsWith('ethIV'))])];}
   window.CFA_TEXTBOOK={chapters,sources,formulas,formatEquation};
 })();

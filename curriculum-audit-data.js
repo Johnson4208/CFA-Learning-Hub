@@ -108,16 +108,16 @@ window.CFA_CURRICULUM_AUDIT={
         {
           "key": "ethics-std-iv",
           "title": "Standard IV: Duties to Employers|Standard IV: Duties to Employers",
-          "status": "gap",
+          "status": "developed",
           "unit": "conflicts",
-          "next": "Tách loyalty, additional compensation và supervisor duties.|Separate loyalty, additional compensation and supervisory duties."
+          "next": "Đợt 8: sáu tiểu chuẩn, tình huống, kiểm soát và câu hỏi song ngữ; còn kiểm định độc lập.|Batch 8: six subsections, cases, controls and bilingual questions; independent review pending."
         },
         {
           "key": "ethics-std-v",
           "title": "Standard V: Investment Analysis|Standard V: Investment Analysis",
-          "status": "partial",
+          "status": "developed",
           "unit": "research-basis",
-          "next": "Thêm quy trình nghiên cứu, truyền thông, lưu hồ sơ và tình huống.|Develop research, communication and recordkeeping scenarios."
+          "next": "Đợt 8: sáu tiểu chuẩn, tình huống, kiểm soát và câu hỏi song ngữ; còn kiểm định độc lập.|Batch 8: six subsections, cases, controls and bilingual questions; independent review pending."
         },
         {
           "key": "ethics-std-vi",
@@ -543,5 +543,5 @@ window.CFA_CURRICULUM_AUDIT={
     "psm": "https://www.cfainstitute.org/programs/cfa-program/candidate-resources/practical-skills-modules",
     "errata": "https://www.cfainstitute.org/programs/candidate-resources/submit-errata"
   },
-  "stage": "batch-7"
+  "stage": "batch-8"
 };

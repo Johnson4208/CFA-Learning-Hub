@@ -8335,5 +8335,566 @@ window.CFA_CONCEPT_DEPTH=[
       ]
     ],
     "crossLink": true
+  },
+  {
+    "course": "ethics",
+    "lesson": "conflicts",
+    "id": "ethics-employer-loyalty",
+    "title": "Employer loyalty · Trung thành với chủ lao động|Employer loyalty",
+    "preview": "Nghĩa vụ trong công việc, không chuyển lợi ích hay tài sản firm cho mình; không lấn luật và lợi ích khách.|Employment-related loyalty; do not divert firm resources, subject to law and client duties.",
+    "text": "Nghĩa vụ trong công việc, không chuyển lợi ích hay tài sản firm cho mình; không lấn luật và lợi ích khách.|Employment-related loyalty; do not divert firm resources, subject to law and client duties.",
+    "example": "Dùng giờ làm để phục vụ quỹ cạnh tranh bí mật.|Use paid work hours for a secret competing fund.",
+    "aliases": [
+      "employer loyalty"
+    ],
+    "related": [
+      "ethics-loyalty-prudence"
+    ],
+    "refs": [
+      [
+        "CFA Institute · Standard IV(A)",
+        "https://www.cfainstitute.org/standards/professionals/code-ethics-standards/standards-of-practice-iv-a"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "ethics",
+    "lesson": "conflicts",
+    "id": "ethics-independent-practice",
+    "title": "Independent practice · Hành nghề độc lập|Independent practice",
+    "preview": "Công việc cạnh tranh ngoài firm; thông báo và xin phép employer trước khi cung cấp dịch vụ.|Competing outside work; inform employer and obtain consent before providing services.",
+    "text": "Công việc cạnh tranh ngoài firm; thông báo và xin phép employer trước khi cung cấp dịch vụ.|Competing outside work; inform employer and obtain consent before providing services.",
+    "example": "Tư vấn có phí cho quỹ cạnh tranh.|Paid advice to a competing fund.",
+    "aliases": [
+      "independent practice"
+    ],
+    "related": [
+      "ethics-employer-loyalty"
+    ],
+    "refs": [
+      [
+        "CFA Institute · Standard IV(A)",
+        "https://www.cfainstitute.org/standards/professionals/code-ethics-standards/standards-of-practice-iv-a"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "ethics",
+    "lesson": "conflicts",
+    "id": "ethics-client-solicitation",
+    "title": "Client solicitation · Lôi kéo khách|Client solicitation",
+    "preview": "Mời khách chuyển dịch vụ; phân biệt chuẩn bị nghỉ, thông báo trung tính và lôi kéo trong khi còn làm.|Seeking client business; distinguish departure preparation and neutral notice from solicitation during employment.",
+    "text": "Mời khách chuyển dịch vụ; phân biệt chuẩn bị nghỉ, thông báo trung tính và lôi kéo trong khi còn làm.|Seeking client business; distinguish departure preparation and neutral notice from solicitation during employment.",
+    "example": "Email mời khách ký với firm mới trước khi nghỉ.|Email inviting clients to sign with new firm before departure.",
+    "aliases": [
+      "client solicitation",
+      "solicitation"
+    ],
+    "related": [
+      "ethics-employer-loyalty"
+    ],
+    "refs": [
+      [
+        "CFA Institute · Standard IV(A)",
+        "https://www.cfainstitute.org/standards/professionals/code-ethics-standards/standards-of-practice-iv-a"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "ethics",
+    "lesson": "conflicts",
+    "id": "ethics-firm-property",
+    "title": "Firm property · Tài sản doanh nghiệp|Firm property",
+    "preview": "Dữ liệu, file và tài sản trí tuệ của firm theo quyền áp dụng; kỹ năng cá nhân không đồng nghĩa sở hữu hồ sơ.|Firm data, files and intellectual property subject to applicable rights; personal skills do not confer record ownership.",
+    "text": "Dữ liệu, file và tài sản trí tuệ của firm theo quyền áp dụng; kỹ năng cá nhân không đồng nghĩa sở hữu hồ sơ.|Firm data, files and intellectual property subject to applicable rights; personal skills do not confer record ownership.",
+    "example": "Không export CRM sang máy cá nhân.|Do not export CRM to personal device.",
+    "aliases": [
+      "firm property",
+      "firm-owned"
+    ],
+    "related": [
+      "research-records"
+    ],
+    "refs": [
+      [
+        "CFA Institute · Standard IV(A)",
+        "https://www.cfainstitute.org/standards/professionals/code-ethics-standards/standards-of-practice-iv-a"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "ethics",
+    "lesson": "conflicts",
+    "id": "ethics-additional-compensation",
+    "title": "Additional compensation · Thù lao bổ sung|Additional compensation",
+    "preview": "Benefit ngoài lương có thể xung đột employer; consent của mọi bên liên quan trước khi nhận nếu IV(B) áp dụng.|Benefits beyond employment pay may create conflicts; obtain all involved parties' consent before acceptance when IV(B) applies.",
+    "text": "Benefit ngoài lương có thể xung đột employer; consent của mọi bên liên quan trước khi nhận nếu IV(B) áp dụng.|Benefits beyond employment pay may create conflicts; obtain all involved parties' consent before acceptance when IV(B) applies.",
+    "example": "Thưởng hiệu suất trực tiếp từ khách.|Direct client performance bonus.",
+    "aliases": [
+      "additional compensation"
+    ],
+    "related": [
+      "ethics-gifts"
+    ],
+    "refs": [
+      [
+        "CFA Institute · Standard IV(B)",
+        "https://www.cfainstitute.org/standards/professionals/code-ethics-standards/standards-of-practice-iv-b"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "ethics",
+    "lesson": "conflicts",
+    "id": "ethics-written-consent",
+    "title": "Written consent · Chấp thuận bằng văn bản|Written consent",
+    "preview": "Chấp thuận có thể lưu và chứng minh; không chỉ thông báo hoặc nói miệng.|Documentable agreement; notification or oral permission alone is insufficient.",
+    "text": "Chấp thuận có thể lưu và chứng minh; không chỉ thông báo hoặc nói miệng.|Documentable agreement; notification or oral permission alone is insufficient.",
+    "example": "Email chấp thuận có lưu điều khoản.|Retained email approval of terms.",
+    "aliases": [
+      "written consent"
+    ],
+    "related": [
+      "ethics-additional-compensation"
+    ],
+    "refs": [
+      [
+        "CFA Institute · Standard IV(B)",
+        "https://www.cfainstitute.org/standards/professionals/code-ethics-standards/standards-of-practice-iv-b"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "ethics",
+    "lesson": "conflicts",
+    "id": "ethics-supervisory-responsibility",
+    "title": "Supervisory responsibility · Trách nhiệm giám sát|Supervisory responsibility",
+    "preview": "Nỗ lực hợp lý để người thuộc quyền tuân thủ; quyền hạn quan trọng hơn CFA status của cấp dưới.|Reasonable compliance efforts over those under one's authority regardless of subordinate CFA status.",
+    "text": "Nỗ lực hợp lý để người thuộc quyền tuân thủ; quyền hạn quan trọng hơn CFA status của cấp dưới.|Reasonable compliance efforts over those under one's authority regardless of subordinate CFA status.",
+    "example": "Giám sát trader không có CFA.|Supervise a trader without CFA designation.",
+    "aliases": [
+      "supervisory responsibility",
+      "supervisory duties"
+    ],
+    "related": [
+      "ethics-employer-loyalty"
+    ],
+    "refs": [
+      [
+        "CFA Institute · Standard IV(C)",
+        "https://www.cfainstitute.org/standards/professionals/code-ethics-standards/standards-of-practice-iv-c"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "ethics",
+    "lesson": "conflicts",
+    "id": "ethics-risk-based-controls",
+    "title": "Risk-based controls · Kiểm soát dựa trên rủi ro|Risk-based controls",
+    "preview": "Thiết kế kiểm soát theo mức độ và xác suất sai phạm; có thực thi và kiểm hiệu lực.|Controls proportionate to misconduct likelihood and impact, with enforcement and effectiveness checks.",
+    "text": "Thiết kế kiểm soát theo mức độ và xác suất sai phạm; có thực thi và kiểm hiệu lực.|Controls proportionate to misconduct likelihood and impact, with enforcement and effectiveness checks.",
+    "example": "Kiểm allocation sau trade và override log.|Review post-trade allocation and override logs.",
+    "aliases": [
+      "risk-based controls"
+    ],
+    "related": [
+      "ethics-supervisory-responsibility"
+    ],
+    "refs": [
+      [
+        "CFA Institute · Standard IV(C)",
+        "https://www.cfainstitute.org/standards/professionals/code-ethics-standards/standards-of-practice-iv-c"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "ethics",
+    "lesson": "conflicts",
+    "id": "ethics-red-flags",
+    "title": "Red flags · Dấu hiệu cảnh báo|Red flags",
+    "preview": "Tín hiệu cần kiểm tra, không tự chứng minh vi phạm; cần phản ứng phù hợp.|Signals warranting investigation rather than proof of misconduct; respond proportionately.",
+    "text": "Tín hiệu cần kiểm tra, không tự chứng minh vi phạm; cần phản ứng phù hợp.|Signals warranting investigation rather than proof of misconduct; respond proportionately.",
+    "example": "Giá NAV lệch bất thường so với holdings.|NAV unusually deviates from holdings.",
+    "aliases": [
+      "red flags",
+      "red flag"
+    ],
+    "related": [
+      "ethics-risk-based-controls"
+    ],
+    "refs": [
+      [
+        "CFA Institute · Standard IV(C)",
+        "https://www.cfainstitute.org/standards/professionals/code-ethics-standards/standards-of-practice-iv-c"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "ethics",
+    "lesson": "conflicts",
+    "id": "ethics-incentive-alignment",
+    "title": "Incentive alignment · Căn chỉnh động lực|Incentive alignment",
+    "preview": "Thiết kế thưởng gắn cả hành vi, risk và kết quả, tránh thúc ép sai phạm.|Align rewards with conduct, risk and outcomes rather than encouraging misconduct.",
+    "text": "Thiết kế thưởng gắn cả hành vi, risk và kết quả, tránh thúc ép sai phạm.|Align rewards with conduct, risk and outcomes rather than encouraging misconduct.",
+    "example": "Bonus có compliance review.|Bonus with compliance review.",
+    "aliases": [
+      "incentive alignment"
+    ],
+    "related": [
+      "ethics-agency-conflict"
+    ],
+    "refs": [
+      [
+        "CFA Institute · Standard IV(C)",
+        "https://www.cfainstitute.org/standards/professionals/code-ethics-standards/standards-of-practice-iv-c"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "ethics",
+    "lesson": "research-basis",
+    "id": "ethics-reasonable-basis",
+    "title": "Reasonable basis · Cơ sở hợp lý|Reasonable basis",
+    "preview": "Cơ sở nghiên cứu đủ phù hợp với quyết định tại thời điểm thực hiện, không phải lời bảo đảm.|Research support appropriate at decision time, not a guarantee.",
+    "text": "Cơ sở nghiên cứu đủ phù hợp với quyết định tại thời điểm thực hiện, không phải lời bảo đảm.|Research support appropriate at decision time, not a guarantee.",
+    "example": "Kiểm assumptions trước khi đưa rating.|Check assumptions before rating.",
+    "aliases": [
+      "reasonable basis",
+      "adequate basis"
+    ],
+    "related": [
+      "ethics-competence"
+    ],
+    "refs": [
+      [
+        "CFA Institute · Standard V(A)",
+        "https://www.cfainstitute.org/standards/professionals/code-ethics-standards/standards-of-practice-v-a"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "ethics",
+    "lesson": "research-basis",
+    "id": "ethics-outcome-bias",
+    "title": "Outcome bias · Thiên kiến kết quả|Outcome bias",
+    "preview": "Đánh giá chất lượng quyết định theo kết quả đã biết, thay vì thông tin có lúc quyết định.|Judging decision quality by hindsight instead of information available at the time.",
+    "text": "Đánh giá chất lượng quyết định theo kết quả đã biết, thay vì thông tin có lúc quyết định.|Judging decision quality by hindsight instead of information available at the time.",
+    "example": "Lãi nhờ may mắn không chữa quy trình yếu.|Lucky gains do not cure weak process.",
+    "aliases": [
+      "outcome bias"
+    ],
+    "related": [
+      "ethics-reasonable-basis"
+    ],
+    "refs": [
+      [
+        "CFA Institute · Standard V(A)",
+        "https://www.cfainstitute.org/standards/professionals/code-ethics-standards/standards-of-practice-v-a"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "ethics",
+    "lesson": "research-basis",
+    "id": "ethics-third-party-research",
+    "title": "Third-party research · Nghiên cứu bên thứ ba|Third-party research",
+    "preview": "Dữ liệu hoặc phân tích ngoài firm; kiểm reliability, conflict, cập nhật và relevance.|External analysis or data; assess reliability, conflicts, currency and relevance.",
+    "text": "Dữ liệu hoặc phân tích ngoài firm; kiểm reliability, conflict, cập nhật và relevance.|External analysis or data; assess reliability, conflicts, currency and relevance.",
+    "example": "Rà vendor research định kỳ.|Periodically assess vendor research.",
+    "aliases": [
+      "third-party research",
+      "external research"
+    ],
+    "related": [
+      "ethics-reasonable-basis"
+    ],
+    "refs": [
+      [
+        "CFA Institute · Standard V(A)",
+        "https://www.cfainstitute.org/standards/professionals/code-ethics-standards/standards-of-practice-v-a"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "ethics",
+    "lesson": "research-basis",
+    "id": "ethics-manager-diligence",
+    "title": "External manager due diligence · Thẩm định nhà quản lý|External manager due diligence",
+    "preview": "Đánh giá người quản lý thuê ngoài theo quy trình, người, risk, phí, controls và mandate.|Review external managers' process, people, risk, fees, controls and mandate.",
+    "text": "Đánh giá người quản lý thuê ngoài theo quy trình, người, risk, phí, controls và mandate.|Review external managers' process, people, risk, fees, controls and mandate.",
+    "example": "Đánh giá lại sau khi CIO rời firm.|Reassess after CIO departure.",
+    "aliases": [
+      "external manager due diligence",
+      "manager due diligence"
+    ],
+    "related": [
+      "ethics-third-party-research"
+    ],
+    "refs": [
+      [
+        "CFA Institute · Standard V(A)",
+        "https://www.cfainstitute.org/standards/professionals/code-ethics-standards/standards-of-practice-v-a"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "ethics",
+    "lesson": "research-basis",
+    "id": "ethics-model-validation",
+    "title": "Model validation · Kiểm định mô hình|Model validation",
+    "preview": "Kiểm đầu vào, logic, output, giới hạn và robustness; code chạy không đủ.|Check inputs, logic, outputs, limitations and robustness; running code is insufficient.",
+    "text": "Kiểm đầu vào, logic, output, giới hạn và robustness; code chạy không đủ.|Check inputs, logic, outputs, limitations and robustness; running code is insufficient.",
+    "example": "Stress WACC và growth.|Stress WACC and growth.",
+    "aliases": [
+      "model validation"
+    ],
+    "related": [
+      "ethics-reasonable-basis"
+    ],
+    "refs": [
+      [
+        "CFA Institute · Standard V(A)",
+        "https://www.cfainstitute.org/standards/professionals/code-ethics-standards/standards-of-practice-v-a"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "ethics",
+    "lesson": "research-basis",
+    "id": "ethics-data-lineage",
+    "title": "Data lineage · Nguồn gốc dữ liệu|Data lineage",
+    "preview": "Dấu vết từ nguồn ban đầu qua biến đổi đến output, giúp tái lập phân tích.|Trace data from origin through transformations to outputs for reproducibility.",
+    "text": "Dấu vết từ nguồn ban đầu qua biến đổi đến output, giúp tái lập phân tích.|Trace data from origin through transformations to outputs for reproducibility.",
+    "example": "Lưu ngày lấy báo cáo và currency conversion.|Save report date and currency conversion.",
+    "aliases": [
+      "data lineage"
+    ],
+    "related": [
+      "ethics-model-validation"
+    ],
+    "refs": [
+      [
+        "CFA Institute · Standard V(A)",
+        "https://www.cfainstitute.org/standards/professionals/code-ethics-standards/standards-of-practice-v-a"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "ethics",
+    "lesson": "research-basis",
+    "id": "ethics-group-research",
+    "title": "Group research · Nghiên cứu nhóm|Group research",
+    "preview": "Kết luận tập thể có thể khác quan điểm cá nhân nếu có cơ sở và khách quan.|Collective conclusions may differ from personal views if supported and objective.",
+    "text": "Kết luận tập thể có thể khác quan điểm cá nhân nếu có cơ sở và khách quan.|Collective conclusions may differ from personal views if supported and objective.",
+    "example": "Committee chọn growth hợp lý khác analyst.|Committee selects a defensible growth rate differing from analyst's.",
+    "aliases": [
+      "group research"
+    ],
+    "related": [
+      "dissociation"
+    ],
+    "refs": [
+      [
+        "CFA Institute · Standard V(A)",
+        "https://www.cfainstitute.org/standards/professionals/code-ethics-standards/standards-of-practice-v-a"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "ethics",
+    "lesson": "research-basis",
+    "id": "ethics-scope-services",
+    "title": "Scope of services · Phạm vi dịch vụ|Scope of services",
+    "preview": "Dịch vụ cung cấp, quyền hạn và giới hạn trách nhiệm đối với khách.|Services delivered, authority and boundaries of client engagement.",
+    "text": "Dịch vụ cung cấp, quyền hạn và giới hạn trách nhiệm đối với khách.|Services delivered, authority and boundaries of client engagement.",
+    "example": "Execution-only khác discretionary mandate.|Execution-only differs from discretionary mandate.",
+    "aliases": [
+      "scope of services"
+    ],
+    "related": [
+      "ethics-suitability"
+    ],
+    "refs": [
+      [
+        "CFA Institute · Standard V(B)",
+        "https://www.cfainstitute.org/standards/professionals/code-ethics-standards/standards-of-practice-v-b"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "ethics",
+    "lesson": "research-basis",
+    "id": "ethics-fee-disclosure",
+    "title": "Fee disclosure · Công bố chi phí|Fee disclosure",
+    "preview": "Thông tin chi phí liên quan và cơ chế tính để khách hiểu tổng nghĩa vụ.|Relevant cost information and charging mechanics to understand obligations.",
+    "text": "Thông tin chi phí liên quan và cơ chế tính để khách hiểu tổng nghĩa vụ.|Relevant cost information and charging mechanics to understand obligations.",
+    "example": "Tách advisory fee và trading costs.|Separate advisory fee from trading costs.",
+    "aliases": [
+      "fee disclosure"
+    ],
+    "related": [
+      "ethics-scope-services"
+    ],
+    "refs": [
+      [
+        "CFA Institute · Standard V(B)",
+        "https://www.cfainstitute.org/standards/professionals/code-ethics-standards/standards-of-practice-v-b"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "ethics",
+    "lesson": "research-basis",
+    "id": "ethics-risk-disclosure",
+    "title": "Risk disclosure · Công bố rủi ro|Risk disclosure",
+    "preview": "Nêu rủi ro và hạn chế quan trọng đã biết, phù hợp chiến lược và khách.|Explain known significant risks and limitations relevant to strategy and client.",
+    "text": "Nêu rủi ro và hạn chế quan trọng đã biết, phù hợp chiến lược và khách.|Explain known significant risks and limitations relevant to strategy and client.",
+    "example": "Nêu leverage và redemption limits.|Explain leverage and redemption limits.",
+    "aliases": [
+      "risk disclosure"
+    ],
+    "related": [
+      "ethics-scope-services"
+    ],
+    "refs": [
+      [
+        "CFA Institute · Standard V(B)",
+        "https://www.cfainstitute.org/standards/professionals/code-ethics-standards/standards-of-practice-v-b"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "ethics",
+    "lesson": "research-basis",
+    "id": "ethics-fact-opinion",
+    "title": "Fact versus opinion · Dữ kiện và nhận định|Fact versus opinion",
+    "preview": "Fact kiểm chứng được; opinion/forecast phụ thuộc phán đoán và giả định.|Facts are verifiable; opinions and forecasts depend on judgment and assumptions.",
+    "text": "Fact kiểm chứng được; opinion/forecast phụ thuộc phán đoán và giả định.|Facts are verifiable; opinions and forecasts depend on judgment and assumptions.",
+    "example": "Revenue lịch sử khác forecast năm sau.|Historical revenue differs from next-year forecast.",
+    "aliases": [
+      "fact versus opinion",
+      "fact and opinion"
+    ],
+    "related": [
+      "ethics-misrepresentation"
+    ],
+    "refs": [
+      [
+        "CFA Institute · Standard V(B)",
+        "https://www.cfainstitute.org/standards/professionals/code-ethics-standards/standards-of-practice-v-b"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "ethics",
+    "lesson": "research-basis",
+    "id": "ethics-report-scope",
+    "title": "Report scope · Phạm vi báo cáo|Report scope",
+    "preview": "Giới hạn câu hỏi, dữ liệu và thời kỳ report thực sự đánh giá.|Boundaries of the question, evidence and period actually evaluated.",
+    "text": "Giới hạn câu hỏi, dữ liệu và thời kỳ report thực sự đánh giá.|Boundaries of the question, evidence and period actually evaluated.",
+    "example": "Note về nhà máy không phải full valuation.|Factory note is not a full valuation.",
+    "aliases": [
+      "report scope"
+    ],
+    "related": [
+      "ethics-fact-opinion"
+    ],
+    "refs": [
+      [
+        "CFA Institute · Standard V(B)",
+        "https://www.cfainstitute.org/standards/professionals/code-ethics-standards/standards-of-practice-v-b"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "ethics",
+    "lesson": "research-basis",
+    "id": "ethics-audit-trail",
+    "title": "Audit trail · Dấu vết kiểm toán|Audit trail",
+    "preview": "Chuỗi bằng chứng có thời gian và version từ nguồn đến quyết định và giao tiếp.|Timestamped, versioned evidence from sources through decisions and communication.",
+    "text": "Chuỗi bằng chứng có thời gian và version từ nguồn đến quyết định và giao tiếp.|Timestamped, versioned evidence from sources through decisions and communication.",
+    "example": "Lưu inputs, review và recommendation version.|Save inputs, review and recommendation version.",
+    "aliases": [
+      "audit trail"
+    ],
+    "related": [
+      "research-records"
+    ],
+    "refs": [
+      [
+        "CFA Institute · Standard V(C)",
+        "https://www.cfainstitute.org/standards/professionals/code-ethics-standards/standards-of-practice-v-c"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "ethics",
+    "lesson": "research-basis",
+    "id": "ethics-retention-period",
+    "title": "Retention period · Thời hạn lưu hồ sơ|Retention period",
+    "preview": "Theo quy định và policy áp dụng; nếu đều không có, 7 năm là khuyến nghị CFA.|Follow applicable rules and policy; absent both, seven years is CFA guidance.",
+    "text": "Theo quy định và policy áp dụng; nếu đều không có, 7 năm là khuyến nghị CFA.|Follow applicable rules and policy; absent both, seven years is CFA guidance.",
+    "example": "Giữ record theo quy định 10 năm nếu áp dụng.|Retain records for ten years if required.",
+    "aliases": [
+      "retention period",
+      "seven years"
+    ],
+    "related": [
+      "research-records"
+    ],
+    "refs": [
+      [
+        "CFA Institute · Standard V(C)",
+        "https://www.cfainstitute.org/standards/professionals/code-ethics-standards/standards-of-practice-v-c"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "ethics",
+    "lesson": "research-basis",
+    "id": "ethics-reconstruct-records",
+    "title": "Reconstruct records · Tái lập hồ sơ|Reconstruct records",
+    "preview": "Xây lại tài liệu hỗ trợ từ nguồn được phép, không lấy bí mật firm cũ.|Rebuild supporting evidence from authorized sources, not former firm secrets.",
+    "text": "Xây lại tài liệu hỗ trợ từ nguồn được phép, không lấy bí mật firm cũ.|Rebuild supporting evidence from authorized sources, not former firm secrets.",
+    "example": "Tái lập model với public data mới.|Rebuild model with new public data.",
+    "aliases": [
+      "reconstruct records",
+      "reconstructing records"
+    ],
+    "related": [
+      "ethics-firm-property",
+      "ethics-audit-trail"
+    ],
+    "refs": [
+      [
+        "CFA Institute · Standard V(C)",
+        "https://www.cfainstitute.org/standards/professionals/code-ethics-standards/standards-of-practice-v-c"
+      ]
+    ],
+    "crossLink": true
   }
 ];
