@@ -33,7 +33,7 @@ function show(chip){
   tip.addEventListener('pointerenter',clear);
   tip.addEventListener('pointerleave',()=>{if(document.activeElement!==active)delayedHide()});
  }
- tip.children[0].textContent=chip.querySelector('.cd-chip-label').textContent;
+ tip.children[0].textContent=chip.dataset.conceptTitle||chip.querySelector('.cd-chip-label').textContent;
  tip.children[1].textContent=chip.dataset.conceptPreview;
  tip.children[2].textContent=document.documentElement.lang==='en'?'Click the concept for full explanation and examples.':'Bấm vào khái niệm để xem giải thích đầy đủ và ví dụ.';
  tip.hidden=false;chip.setAttribute('aria-describedby',tip.id);position();
@@ -42,7 +42,9 @@ document.addEventListener('pointerover',event=>{const chip=chipOf(event.target);
 document.addEventListener('pointerout',event=>{const chip=chipOf(event.target);if(chip&&active===chip&&!chip.contains(event.relatedTarget)&&document.activeElement!==chip)delayedHide()});
 document.addEventListener('focusin',event=>{const chip=chipOf(event.target);if(chip)show(chip);else if(active&&!tip?.contains(event.target))hide()});
 document.addEventListener('focusout',event=>{if(chipOf(event.target)===active&&!tip?.contains(event.relatedTarget))hide()});
-document.addEventListener('click',event=>{const chip=chipOf(event.target);if(!chip)return;hide();window.CFA_CONCEPT_LIBRARY?.openKey(chip.dataset.conceptKey)});
+function open(chip){hide();window.CFA_CONCEPT_LIBRARY?.openKey(chip.dataset.conceptKey)}
+document.addEventListener('click',event=>{const chip=chipOf(event.target);if(!chip||window.getSelection?.()?.toString())return;open(chip)});
+document.addEventListener('keydown',event=>{const chip=chipOf(event.target);if(chip&&(event.key==='Enter'||event.key===' ')){event.preventDefault();open(chip)}});
 document.addEventListener('keydown',event=>{if(event.key==='Escape'&&active){hide();event.preventDefault();event.stopImmediatePropagation()}},true);
 document.addEventListener('scroll',position,true);window.addEventListener('resize',position);
 window.CFA_CONCEPT_PREVIEW={hide};

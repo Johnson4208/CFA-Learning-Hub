@@ -66,3 +66,9 @@
 .cd-preview-pop[hidden]{display:none!important}.cd-preview-pop strong{display:block;font-size:13px;font-weight:700;margin-bottom:6px}.cd-preview-pop p{margin:0;color:#405066}.cd-preview-pop small{display:block;margin-top:9px;padding-top:8px;border-top:1px solid #edf0f4;font-size:11px;color:#65778c}
 @media(max-width:540px){.cd-chip-grid{grid-template-columns:1fr}.cd-concept-chip{padding:11px 12px}}
 @media(prefers-reduced-motion:reduce){.cd-concept-chip{transition:none}}
+
+/* Inline concept frames: no standalone grid, no extra line height. */
+.cd-inline-concept.cd-concept-chip{display:inline;box-decoration-break:clone;-webkit-box-decoration-break:clone;vertical-align:baseline;padding:.03em .24em;margin:0 .035em;border:1px solid #aebfd2;border-radius:4px;background:#edf4fc;color:#24476d;font:inherit;font-weight:600;line-height:inherit;white-space:normal;overflow-wrap:normal;cursor:pointer;text-decoration:none;user-select:text}
+.cd-inline-concept .cd-chip-label{overflow-wrap:normal}
+.cd-inline-concept.cd-concept-chip:hover,.cd-inline-concept.cd-concept-chip:focus-visible{background:#dceafa;border-color:#7298c2;box-shadow:none}
+.cd-inline-concept:focus-visible{outline:2px solid #52759b;outline-offset:2px}
