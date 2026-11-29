@@ -207,7 +207,7 @@ window.CFA_CONCEPT_DEPTH=[
     "lesson": "operating-leverage",
     "id": "break-even-range",
     "title": "Relevant range & step-fixed costs|Relevant range & step-fixed costs",
-    "text": "Định phí chỉ cố định trong phạm vi công suất; vượt ngưỡng có thể phát sinh định phí bậc thang. DOL phụ thuộc EBIT hiện tại.|Fixed costs are fixed within relevant capacity; expansion can add step costs. DOL depends on current EBIT.",
+    "text": "Định phí chỉ cố định trong phạm vi công suất; vượt ngưỡng có thể phát sinh định phí bậc thang. DOL phụ thuộc EBIT hiện tại. Tính Q*=F/(P−v) cho từng cấu hình, rồi kiểm tra Q* nằm trong relevant range của cấu hình đó. Nếu điểm hòa vốn vượt capacity, không thể sử dụng như một mức sản lượng khả thi. Khi thêm fixed cost, DOL và profit sensitivity đổi gián đoạn. Mô hình nhiều sản phẩm cần sales mix.|Fixed costs are fixed within relevant capacity; expansion can add step costs. DOL depends on current EBIT. Calculate Q*=F/(P−v) for each configuration, then verify Q* lies within that configuration's relevant range. A break-even beyond capacity is not feasible. Added fixed costs create discontinuous changes in DOL and profit sensitivity. Multiple products require a sales mix.",
     "example": "F100k, contribution20: hòa vốn 5.000; vượt 6.000 cần thêm F40k, cấu hình mới hòa vốn 7.000.|F100k, contribution20: break-even 5,000; above 6,000 add F40k, new configuration break-even 7,000.",
     "related": [
       "contribution-margin",
@@ -341,7 +341,7 @@ window.CFA_CONCEPT_DEPTH=[
     "lesson": "distress-priority",
     "id": "capital-stack",
     "title": "Capital stack & claim seniority|Capital stack & claim seniority",
-    "text": "Secured, unsecured, subordinated debt, preferred và common có thứ tự quyền đòi khác nhau; collateral, hợp đồng và luật quyết định.|Secured, unsecured, subordinated debt, preferred and common have different claim priorities; collateral, contract and law govern.",
+    "text": "Secured, unsecured, subordinated debt, preferred và common có thứ tự quyền đòi khác nhau; collateral, hợp đồng và luật quyết định. Priority applies to recoveries under law and contracts, not simply labels. Secured claims are paid from collateral subject to higher priority costs/claims; deficiencies may rank unsecured. Pari passu claims often share pro rata; preferred/common rights follow terms after debt. Distinguish structural subordination at holding-company level and contractual subordination.|Secured, unsecured, subordinated debt, preferred and common have different claim priorities; collateral, contract and law govern. Priority follows law and contracts rather than labels alone. Secured claims recover from collateral subject to prior costs/claims; deficiencies may rank unsecured. Pari passu claims often share pro rata; preferred/common rights follow terms after debt. Distinguish holding-company structural subordination from contractual subordination.",
     "example": "Thu hồi80, senior60, junior30: senior60, junior20, equity0 nếu không claim/chi phí khác.|Recover80, senior60, junior30: senior60, junior20, equity0 absent other claims/costs.",
     "related": [
       "debt-for-stock",
@@ -416,7 +416,7 @@ window.CFA_CONCEPT_DEPTH=[
     "lesson": "three-statements",
     "id": "oci",
     "title": "Other comprehensive income (OCI) · Thu nhập toàn diện khác|Other comprehensive income (OCI) · Thu nhập toàn diện khác",
-    "text": "OCI là thu nhập/chi phí ngoài P&L theo chuẩn mực; accumulated OCI thuộc equity. Một số khoản recycle về P&L, số khác không.|OCI records income/expense outside P&L as standards require; accumulated OCI is equity. Some items recycle, others do not.",
+    "text": "OCI là thu nhập/chi phí ngoài P&L theo chuẩn mực; accumulated OCI thuộc equity. Một số khoản recycle về P&L, số khác không. Total comprehensive income=profit or loss+OCI, khác total change in equity do còn owner transactions. Các khoản OCI và recycling theo chuẩn mực từng loại; ví dụ debt FVOCI thường recycle khi derecognized, equity FVOCI election thường không recycle vào P&L. Không tự loại OCI khỏi phân tích rủi ro vốn.|OCI records income/expense outside P&L as standards require; accumulated OCI is equity. Some items recycle, others do not. Total comprehensive income=profit or loss+OCI, unlike total equity change which also includes owner transactions. OCI items and recycling follow individual standards; for example debt FVOCI generally recycles upon derecognition whereas elected equity FVOCI generally does not recycle to P&L. Do not ignore OCI in equity risk analysis.",
     "example": "NI100, OCI loss15: total comprehensive income85, bỏ qua owner transactions; OCI không tự là cash outflow.|NI100, OCI loss15: total comprehensive income85, ignoring owner transactions; OCI is not automatically a cash outflow.",
     "related": [
       "retained-earnings",
@@ -608,7 +608,7 @@ window.CFA_CONCEPT_DEPTH=[
     "lesson": "tvm",
     "id": "discount-rate",
     "title": "Nominal, effective & real discount rates|Nominal, effective & real discount rates",
-    "text": "APR danh nghĩa khác EAR ghép lãi. Cash flow nominal đi với nominal rate, real đi với real rate; đồng nhất kỳ, currency và risk.|Nominal APR differs from EAR. Match nominal cash flows to nominal rates, real to real; align period, currency and risk.",
+    "text": "APR danh nghĩa khác EAR ghép lãi. Cash flow nominal đi với nominal rate, real đi với real rate; đồng nhất kỳ, currency và risk. APR là nominal annual rate; nếu ghép m lần/năm, periodic rate=APR/m và EAR=(1+APR/m)^m−1. Real rate liên kết nominal bằng Fisher relation, không chỉ trừ lạm phát khi mức cao. Dòng tiền firm/equity dùng discount rate phù hợp claim; không tự chọn lãi vay làm mọi hurdle.|Nominal APR differs from EAR. Match nominal cash flows to nominal rates, real to real; align period, currency and risk. APR is nominal annual rate; with m compounding periods, periodic rate=APR/m and EAR=(1+APR/m)^m−1. The Fisher relation connects nominal and real rates, rather than simple subtraction at high rates. Firm/equity cash flows require claim-matched rates; borrowing cost is not a universal hurdle.",
     "example": "APR12% monthly: EAR12,68%. $100 thực với lạm phát3% thành $103 nominal; không discount $103 bằng real rate.|APR12% monthly: EAR12.68%. $100 real with3% inflation becomes $103 nominal; do not discount $103 at real rate.",
     "related": [
       "fisher-effect",
@@ -653,7 +653,7 @@ window.CFA_CONCEPT_DEPTH=[
     "lesson": "sampling",
     "id": "sampling-distribution",
     "title": "Standard deviation, standard error & bias|Standard deviation, standard error & bias",
-    "text": "SD mô tả dispersion dữ liệu; SE uncertainty của estimator. n lớn giảm sampling variance dưới giả định độc lập, không xóa selection bias.|SD measures data dispersion; SE estimator uncertainty. Large n reduces sampling variance under independence, not selection bias.",
+    "text": "SD mô tả dispersion dữ liệu; SE uncertainty của estimator. n lớn giảm sampling variance dưới giả định độc lập, không xóa selection bias. Sampling distribution là phân phối estimator qua các mẫu lặp lại, khác distribution của observations. Với IID observations và finite variance, SE(mean)=σ/√n; khi σ chưa biết dùng s/√n và t inference khi điều kiện phù hợp. Autocorrelation/cluster có thể cần robust SE; CLT không đảm bảo mẫu nhỏ luôn normal.|SD measures data dispersion; SE estimator uncertainty. Large n reduces sampling variance under independence, not selection bias. A sampling distribution is the distribution of an estimator over repeated samples, not the observation distribution. For IID observations with finite variance, SE(mean)=σ/√n; estimate with s/√n and use t inference when appropriate. Serial correlation or clustering may require robust SE; CLT does not guarantee normality in small samples.",
     "example": "SD20%, n100: SE2pp; chỉ lấy quỹ sống sót vẫn survivorship bias dù SE nhỏ.|SD20%, n100: SE2pp; sampling only surviving funds remains biased despite small SE.",
     "related": [
       "regression-diagnostics",
@@ -831,7 +831,7 @@ window.CFA_CONCEPT_DEPTH=[
     "lesson": "framework",
     "id": "ratio-denominator",
     "title": "Average balances & denominator consistency|Average balances & denominator consistency",
-    "text": "Flow cả kỳ chia stock thường cần average balance; match earnings với equity claims; âm/gần0 denominator có thể vô nghĩa.|Period flows over stocks usually need averages; match earnings with equity claims; negative/near-zero denominator can be uninformative.",
+    "text": "Flow cả kỳ chia stock thường cần average balance; match earnings với equity claims; âm/gần0 denominator có thể vô nghĩa. Stock như assets đo tại một thời điểm, flow như net income đo qua kỳ. Average opening/closing là xấp xỉ; nếu acquisitions, seasonality hoặc thay đổi vốn lớn, dùng time-weighted balance phù hợp nếu có. So sánh ROE common cần earnings thuộc common và common equity; vốn âm/gần 0 có thể làm tỷ số vô nghĩa.|Period flows over stocks usually need averages; match earnings with equity claims; negative/near-zero denominator can be uninformative. Stocks such as assets are point-in-time, flows such as net income span a period. Opening/closing averages are approximations; acquisitions, seasonality or major capital changes may require time-weighted balances when available. Common ROE matches common earnings and equity; negative or tiny equity can make the ratio misleading.",
     "example": "NI20, equity đầu80 cuối120: ROE20/100=20%, không16,67% từ cuối kỳ.|NI20, opening80 closing120: ROE20/100=20%, not16.67% using closing only.",
     "related": [
       "incremental-roic",
@@ -901,7 +901,7 @@ window.CFA_CONCEPT_DEPTH=[
     "lesson": "assets-debt",
     "id": "inventory-cost",
     "title": "Inventory cost flow & write-down|Inventory cost flow & write-down",
-    "text": "FIFO/weighted average và LIFO (US GAAP) là cost-flow assumptions. IFRS không cho LIFO; IAS2 lower cost/NRV, có thể reverse trong giới hạn.|FIFO/weighted average and US-GAAP LIFO are cost-flow assumptions. IFRS prohibits LIFO; IAS2 lower cost/NRV, limited reversal allowed.",
+    "text": "FIFO/weighted average và LIFO (US GAAP) là cost-flow assumptions. IFRS không cho LIFO; IAS2 lower cost/NRV, có thể reverse trong giới hạn. FIFO và weighted average phân bổ cost, không nhất thiết là physical flow. Khi giá tăng, FIFO thường cho COGS thấp hơn LIFO và inventory cao hơn nếu các điều kiện khác giữ nguyên. IAS 2 đo lower of cost and NRV (estimated selling price less completion/selling costs); reversal giới hạn write-down trước. US GAAP có quy tắc khác theo cost method.|FIFO/weighted average and US-GAAP LIFO are cost-flow assumptions. IFRS prohibits LIFO; IAS2 lower cost/NRV, limited reversal allowed. FIFO and weighted average allocate cost, not necessarily physical flow. With rising prices FIFO often yields lower COGS and higher inventory than LIFO, other things equal. IAS 2 measures lower of cost and NRV (estimated selling price less completion/selling costs); reversals are limited to prior write-downs. US GAAP rules vary by cost method.",
     "example": "Mua1 giá10,1 giá14, bán1 giá20: FIFO COGS10/closing14; average COGS12/closing12.|Buy one10, one14, sell one20: FIFO COGS10/closing14; average COGS12/closing12.",
     "related": [
       "capitalization",
@@ -2187,7 +2187,7 @@ window.CFA_CONCEPT_DEPTH=[
     "lesson": "authority-contracts",
     "id": "change-of-control",
     "title": "Change-of-control clause · Điều khoản thay đổi kiểm soát|Change-of-control clause",
-    "text": "Có thể yêu cầu consent, acceleration hoặc termination khi control đổi; đọc trigger cụ thể.|May require consent, acceleration or termination when control changes; read the specific triggers.",
+    "text": "Có thể yêu cầu consent, acceleration hoặc termination khi control đổi; đọc trigger cụ thể. Trigger có thể là thay đổi quyền biểu quyết, beneficial ownership hoặc control gián tiếp; không đồng nhất với mọi thay đổi cổ đông. Xem điều khoản consent, waiver, put hoặc acceleration, thời hạn thông báo và cross-default. Khi định giá M&A, đưa chi phí tái tài trợ hoặc mất hợp đồng vào kịch bản chứ không mặc định tất cả nợ đáo hạn.|May require consent, acceleration or termination when control changes; read the specific triggers. Triggers may involve voting rights, beneficial ownership or indirect control, not every shareholder change. Examine consent, waiver, put, acceleration, notice periods and cross-defaults. In M&A valuation model refinancing costs or lost contracts as scenarios rather than assuming all debt matures.",
     "example": "Loan has change-of-control put: budget refinancing before closing.|Loan has change-of-control put: budget refinancing before closing.",
     "related": [
       "debt-restructuring",
@@ -2205,7 +2205,7 @@ window.CFA_CONCEPT_DEPTH=[
     "lesson": "board-duties",
     "id": "segregation-duties",
     "title": "Segregation of duties · Phân tách nhiệm vụ|Segregation of duties",
-    "text": "Tách authorization, custody, recording, reconciliation để giảm sai sót/lạm dụng.|Separate authorization, custody, recording and reconciliation to reduce errors/abuse.",
+    "text": "Tách authorization, custody, recording, reconciliation để giảm sai sót/lạm dụng. Bốn nhiệm vụ khác nhau: authorization phê duyệt, custody nắm tài sản, recording ghi sổ, reconciliation đối chiếu. Doanh nghiệp nhỏ có thể dùng kiểm soát bù như chủ độc lập xem sao kê. Không loại bỏ thông đồng hoặc management override. Khi thẩm định, thử một giao dịch từ đề nghị mua đến thanh toán và kiểm tra bằng chứng phê duyệt.|Separate authorization, custody, recording and reconciliation to reduce errors/abuse. Four distinct duties are authorization, custody, recording and reconciliation. Small entities may use compensating controls such as independent owner review of bank statements. Segregation cannot eliminate collusion or management override. Trace a transaction from purchase request to settlement and verify evidence of approval.",
     "example": "Người đặt hàng không tự duyệt thanh toán.|Purchaser does not approve own payment.",
     "related": [
       "board-independence",
@@ -2241,7 +2241,7 @@ window.CFA_CONCEPT_DEPTH=[
     "lesson": "accounting-equation",
     "id": "contra-account",
     "title": "Contra asset and accumulated depreciation · Tài khoản điều chỉnh giảm tài sản|Contra asset and accumulated depreciation",
-    "text": "Contra asset có số dư ngược tài sản; accumulated depreciation không phải tiền dành riêng.|A contra asset has the opposite normal balance to assets; accumulated depreciation is not cash reserved.",
+    "text": "Contra asset có số dư ngược tài sản; accumulated depreciation không phải tiền dành riêng. Contra account giảm số dư tài khoản liên quan nhưng vẫn ghi riêng để bảo toàn gross balance. Accumulated depreciation thường có credit balance; allowance for credit losses cũng giảm carrying amount của receivables. Không đồng nhất contra asset với liability hay quỹ tiền dự trữ. Khi bán PPE, xóa cả gross cost và accumulated depreciation rồi xác định gain/loss theo proceeds so với carrying amount.|A contra asset has the opposite normal balance to assets; accumulated depreciation is not cash reserved. A contra account offsets a related balance while preserving gross balances. Accumulated depreciation normally has a credit balance; a loss allowance reduces receivable carrying amounts. A contra asset is neither a liability nor reserved cash. On disposal of PPE, remove gross cost and accumulated depreciation and compare proceeds with carrying amount.",
     "example": "PPE cost100−accumulated depreciation30−impairment5=65.|PPE cost100−accumulated depreciation30−impairment5=65.",
     "related": [
       "double-entry",
@@ -2280,7 +2280,7 @@ window.CFA_CONCEPT_DEPTH=[
     "lesson": "accrual-working-capital",
     "id": "revenue-cutoff",
     "title": "Revenue cutoff · Ghi nhận đúng kỳ|Revenue cutoff",
-    "text": "Ghi giao dịch đúng kỳ theo transfer/performance, không chỉ invoice; xét returns cuối kỳ.|Recognize in correct period based on transfer/performance, not merely invoice; review year-end returns.",
+    "text": "Ghi giao dịch đúng kỳ theo transfer/performance, không chỉ invoice; xét returns cuối kỳ. Cutoff kiểm tra giao dịch trước/sau ngày khóa sổ có vào đúng kỳ hay không. Đối chiếu hợp đồng, điều kiện chuyển giao, chứng từ vận chuyển, nghiệm thu, returns và credit notes sau kỳ. Hóa đơn hoặc tiền thu không tự chứng minh revenue; với dịch vụ ghi nhận theo thời gian nếu đủ điều kiện.|Recognize in correct period based on transfer/performance, not merely invoice; review year-end returns. Cutoff tests transactions around period-end against the correct accounting period. Reconcile contracts, transfer terms, shipping evidence, acceptance, subsequent returns and credit notes. An invoice or cash receipt alone does not establish revenue; qualifying services may be recognized over time.",
     "example": "Invoice tháng12, control chuyển tháng1: chưa ghi revenue tháng12 nếu chưa đủ điều kiện.|December invoice, January control transfer: no December revenue if criteria unmet.",
     "related": [
       "contract-assets",
@@ -2372,7 +2372,7 @@ window.CFA_CONCEPT_DEPTH=[
     "lesson": "regression",
     "id": "type-errors",
     "title": "Type I error, Type II error and power · Sai lầm loại I, II và lực kiểm định|Type I error, Type II error and power",
-    "text": "Type I bác bỏ H0 đúng (α); Type II không bác bỏ H0 sai tại alternative cụ thể (β); power=1−β.|Type I rejects true H0 (α); Type II fails to reject false H0 at a specified alternative (β); power=1−β.",
+    "text": "Type I bác bỏ H0 đúng (α); Type II không bác bỏ H0 sai tại alternative cụ thể (β); power=1−β. Alpha là xác suất bác bỏ H0 khi H0 đúng dưới thiết kế test; beta phụ thuộc alternative cụ thể, sample size, variance và critical value. Với cùng cỡ mẫu, hạ alpha thường làm giảm power. Tăng cỡ mẫu có thể cải thiện power nhưng không sửa bias. Không nhầm alpha của kiểm định với alpha trong CAPM.|Type I rejects true H0 (α); Type II fails to reject false H0 at a specified alternative (β); power=1−β. Alpha is the probability of rejecting a true H0 under the test design; beta depends on a specific alternative, sample size, variance and critical value. At fixed sample size, lowering alpha generally lowers power. Larger samples can improve power but do not remove bias. Do not confuse test alpha with CAPM alpha.",
     "example": "α5%, β20% at specified effect: power80%.|α5%, β20% at specified effect: power80%.",
     "related": [
       "regression-diagnostics",
@@ -2392,7 +2392,7 @@ window.CFA_CONCEPT_DEPTH=[
     "lesson": "model-governance",
     "id": "monte-carlo",
     "title": "Monte Carlo simulation · Mô phỏng Monte Carlo|Monte Carlo simulation",
-    "text": "Lấy mẫu từ phân phối/dependence giả định để ước lượng output. Nhiều paths giảm simulation error, không sửa model sai.|Sample modeled distributions/dependence to estimate output. More paths reduce simulation error, not misspecification.",
+    "text": "Lấy mẫu từ phân phối/dependence giả định để ước lượng output. Nhiều paths giảm simulation error, không sửa model sai. Chọn distribution cho từng driver và dependence, mô phỏng paths, tính output distribution rồi kiểm tra convergence, sensitivity và tail assumptions. Với 1.800/10.000 paths âm, sampling SE≈0,38 điểm phần trăm nếu paths IID; đó chỉ là sai số mô phỏng, không bao gồm model risk. Không suy ra xác suất thực tế chỉ từ số lần mô phỏng.|Sample modeled distributions/dependence to estimate output. More paths reduce simulation error, not misspecification. Specify driver distributions and dependence, simulate paths, compute the output distribution and check convergence, sensitivities and tails. For 1,800/10,000 negative IID paths, Monte Carlo sampling SE≈0.38 percentage points; this excludes model risk. Simulation frequencies alone do not establish real-world probabilities.",
     "example": "10,000 NPV paths, 1,800 negative: model-estimated probability18%.|10,000 NPV paths, 1,800 negative: model-estimated probability18%.",
     "related": [
       "model-validation",
@@ -2485,7 +2485,7 @@ window.CFA_CONCEPT_DEPTH=[
     "lesson": "framework",
     "id": "common-size",
     "title": "Common-size statements · Báo cáo tỷ trọng|Common-size statements",
-    "text": "Income statement chia revenue; balance sheet thường chia assets. So khác quy mô nhưng cần nhất quán classification.|Income statement scales by revenue; balance sheet generally by assets. Compare sizes with consistent classifications.",
+    "text": "Income statement chia revenue; balance sheet thường chia assets. So khác quy mô nhưng cần nhất quán classification. Vertical analysis chuẩn hóa từng khoản theo một mẫu số cùng kỳ, horizontal analysis theo thời gian đo thay đổi so với kỳ gốc. Tỷ lệ không xác định nếu mẫu số 0, và rất khó diễn giải khi mẫu số âm hoặc nhỏ. Mix sản phẩm, principal-agent revenue recognition và seasonality có thể làm thay đổi tỷ lệ mà không đổi hiệu quả thực.|Income statement scales by revenue; balance sheet generally by assets. Compare sizes with consistent classifications. Vertical analysis scales line items by a same-period base; horizontal analysis tracks changes relative to a base period. Ratios are undefined at zero denominators and difficult with negative or tiny bases. Product mix, principal-agent revenue recognition and seasonality can change ratios without changing underlying efficiency.",
     "example": "COGS60/sales100 and COGS600/sales1000 both60%.|COGS60/sales100 and COGS600/sales1000 both60%.",
     "related": [
       "ratio-denominator",
@@ -2589,7 +2589,7 @@ window.CFA_CONCEPT_DEPTH=[
     "lesson": "cash-quality",
     "id": "supplier-finance",
     "title": "Supplier finance (reverse factoring) · Tài trợ nhà cung cấp|Supplier finance (reverse factoring)",
-    "text": "Funder trả supplier, buyer trả funder sau; có thể kéo dài DPO. Xét liability, cash-flow classification và disclosures.|Funder pays supplier, buyer repays funder later; may extend DPO. Assess liability, cash-flow classification and disclosures.",
+    "text": "Funder trả supplier, buyer trả funder sau; có thể kéo dài DPO. Xét liability, cash-flow classification và disclosures. Đọc liệu trade payable cũ được thay bằng nghĩa vụ với funder hay không, kỳ hạn có khác thông thường không và tài sản bảo đảm nào được cấp. Phân loại balance sheet/CFO/CFF dựa bản chất và chuẩn mực, không mặc định CFO. Thuyết minh liquidity risk, concentration và facility withdrawal; so DPO đã điều chỉnh với peers.|Funder pays supplier, buyer repays funder later; may extend DPO. Assess liability, cash-flow classification and disclosures. Assess whether the old trade payable is replaced by a funder obligation, whether terms exceed normal trade terms and whether collateral is granted. Balance-sheet/CFO/CFF classification follows substance and standards, not automatic CFO. Review liquidity disclosures, concentration and facility withdrawal; compare adjusted DPO with peers.",
     "example": "Supplier paid day10, buyer pays bank day90: stress facility withdrawal.|Supplier paid day10, buyer pays bank day90: stress facility withdrawal.",
     "related": [
       "cash-conversion",
@@ -2613,7 +2613,7 @@ window.CFA_CONCEPT_DEPTH=[
     "lesson": "working-capital",
     "id": "trade-credit-discount",
     "title": "Trade credit (2/10 net 30) · Tín dụng thương mại và chiết khấu|Trade credit (2/10 net 30)",
-    "text": "Giảm2% nếu trả ngày10, nếu không trả đủ ngày30. Forgone discount cost 20 ngày=2/98; annualize nhất quán.|2% discount by day10, full payment day30 otherwise. Forgone discount cost over20 days=2/98; annualize consistently.",
+    "text": "Giảm2% nếu trả ngày10, nếu không trả đủ ngày30. Forgone discount cost 20 ngày=2/98; annualize nhất quán. Chi phí cơ hội cho 20 ngày là 2/98≈2,0408%, không phải 2% vì số vốn giữ lại là 98. Annualized simple=2/98×365/20≈37,24%; effective annual=(1+2/98)^(365/20)−1≈44,59% nếu lặp lại và tái ghép. So sánh funding cùng basis, kiểm tra khả năng trả đúng hạn; không ngoại suy nếu điều khoản không lặp lại.|2% discount by day10, full payment day30 otherwise. Forgone discount cost over20 days=2/98; annualize consistently. The 20-day opportunity cost is 2/98≈2.0408%, not 2%, because retained financing is 98. Simple annualization is about 37.24% using 365 days; effective annual cost is (1+2/98)^(365/20)−1≈44.59% if repeatedly compounded. Compare funding on the same basis, check payment capacity and avoid extrapolation if terms are not repeatable.",
     "example": "Invoice100: pay98 day10 or100 day30; simple annualized cost≈37.24% using365 days.|Invoice100: pay98 day10 or100 day30; simple annualized cost≈37.24% using365 days.",
     "related": [
       "working-capital-cycle",
@@ -2667,7 +2667,7 @@ window.CFA_CONCEPT_DEPTH=[
     "lesson": "restructuring",
     "id": "eps-accretion",
     "title": "EPS accretion/dilution · Tăng giảm EPS sau M&A|EPS accretion/dilution",
-    "text": "Pro forma EPS cao hơn standalone buyer là accretion; financing/multiple có thể tạo accretion dù NPV âm. Xét synergy và premium.|Pro forma EPS above standalone buyer is accretion; financing/multiples can produce accretion despite negative NPV. Assess synergy and premium.",
+    "text": "Pro forma EPS cao hơn standalone buyer là accretion; financing/multiple có thể tạo accretion dù NPV âm. Xét synergy và premium. Pro forma EPS=(combined earnings after financing/tax and integration adjustments)/(post-deal weighted-average shares). Accretion can occur by buying lower P/E assets using higher P/E shares or cheap debt, without enough economic synergy. Assess incremental NPV, dilution, one-off costs and downside scenario; accretion is not a substitute for value creation.|Pro forma EPS above standalone buyer is accretion; financing/multiples can produce accretion despite negative NPV. Assess synergy and premium. Pro forma EPS equals combined earnings after financing, tax and integration adjustments divided by post-deal weighted-average shares. Buying lower-P/E assets with higher-P/E shares or cheap debt can be accretive without adequate economic synergy. Assess incremental NPV, dilution, one-off costs and downside scenarios; accretion does not establish value creation.",
     "example": "EPS2→2.1: accretion5%, not proof of value creation.|EPS2→2.1: accretion5%, not proof of value creation.",
     "related": [
       "debt-restructuring",
@@ -2685,7 +2685,7 @@ window.CFA_CONCEPT_DEPTH=[
     "lesson": "markets-indexes",
     "id": "free-float",
     "title": "Free-float market capitalization · Vốn hóa điều chỉnh free float|Free-float market capitalization",
-    "text": "Free float là cổ phần sẵn cho public trading theo index methodology; float cap=price×eligible shares, khác full cap.|Free float is shares available for public trading under index methodology; float cap=price×eligible shares, not full cap.",
+    "text": "Free float là cổ phần sẵn cho public trading theo index methodology; float cap=price×eligible shares, khác full cap. Shares outstanding không gồm treasury shares theo quy ước thường gặp; float loại holdings hạn chế theo index provider như strategic stakes. Float-adjusted weight bằng float cap chia tổng float cap của index (trước caps/adjustments). Free float không đồng nghĩa giao dịch nhiều hoặc bid-ask spread thấp.|Free float is shares available for public trading under index methodology; float cap=price×eligible shares, not full cap. Shares outstanding commonly excludes treasury shares; float excludes restricted holdings under index-provider rules, such as strategic stakes. Float-adjusted weight is float cap divided by total index float cap before caps or adjustments. Float does not guarantee trading volume or tight bid-ask spreads.",
     "example": "100m shares, price10, float60%: full cap1bn; float cap600m.|100m shares, price10, float60%: full cap1bn; float cap600m.",
     "related": [
       "primary-secondary",
@@ -2722,7 +2722,7 @@ window.CFA_CONCEPT_DEPTH=[
     "lesson": "memo-risk",
     "id": "reverse-dcf",
     "title": "Reverse DCF · Chiết khấu dòng tiền ngược|Reverse DCF",
-    "text": "Giải ngược growth/margin từ market price. Nhiều bộ assumptions phù hợp cùng giá; không là forecast thị trường duy nhất.|Solve implied growth/margin from market price. Multiple assumptions fit one price; not a unique market forecast.",
+    "text": "Giải ngược growth/margin từ market price. Nhiều bộ assumptions phù hợp cùng giá; không là forecast thị trường duy nhất. Giữ giả định khác cố định để giải một biến hàm ý, rồi stress đồng thời growth, margin, reinvestment và discount rate. Perpetual model cần r>g và tăng trưởng khả thi. Giá thị trường có thể phản ánh risk premium hoặc thanh khoản chứ không chỉ growth. Không gọi implied growth là dự báo đồng thuận duy nhất.|Solve implied growth/margin from market price. Multiple assumptions fit one price; not a unique market forecast. Hold other assumptions fixed to solve for one implied variable, then stress growth, margin, reinvestment and discount rate jointly. A perpetuity requires r>g and feasible growth. Price can reflect risk premia or liquidity, not growth alone. Do not call implied growth a unique consensus forecast.",
     "example": "EV1000, next-year perpetual FCFF50, WACC8%: implied g3%.|EV1000, next-year perpetual FCFF50, WACC8%: implied g3%.",
     "related": [
       "terminal-value",
@@ -2739,7 +2739,7 @@ window.CFA_CONCEPT_DEPTH=[
     "lesson": "structures-yields",
     "id": "clean-dirty",
     "title": "Clean price, dirty price and accrued interest · Giá sạch, giá đầy đủ và lãi dồn tích|Clean price, dirty price and accrued interest",
-    "text": "Full/dirty=clean+accrued interest theo day count, trừ ngoại lệ thị trường. Yield pricing nhất quán settlement price.|Full/dirty=clean+accrued interest under day count, subject to market exceptions. Align yield pricing with settlement price.",
+    "text": "Full/dirty=clean+accrued interest theo day count, trừ ngoại lệ thị trường. Yield pricing nhất quán settlement price. Accrued interest thường bằng coupon kỳ nhân phần thời gian đã tích lũy theo day-count convention; settlement cash dùng full price. Với zero-coupon thường không có accrued coupon. Quoting và ex-coupon rules khác thị trường. Không so clean price với full discounted PV mà bỏ qua accrued interest.|Full/dirty=clean+accrued interest under day count, subject to market exceptions. Align yield pricing with settlement price. Accrued interest generally equals the periodic coupon multiplied by elapsed fraction under the day-count convention; settlement uses full price. Zero-coupon bonds ordinarily have no accrued coupon. Quoting and ex-coupon rules vary. Do not compare clean price with full discounted PV without the accrual adjustment.",
     "example": "Clean980 + accrued12 = settlement992 before fees.|Clean980 + accrued12 = settlement992 before fees.",
     "related": [
       "curve-forward",
@@ -2783,7 +2783,7 @@ window.CFA_CONCEPT_DEPTH=[
     "lesson": "duration-convexity",
     "id": "macaulay-duration",
     "title": "Macaulay duration · Kỳ hạn bình quân Macaulay|Macaulay duration",
-    "text": "Bình quân thời điểm cash flows theo PV weights; modified=Macaulay/(1+y/m) nếu y nominal annual, m kỳ coupon/năm và fixed flows.|PV-weighted average cash-flow time; modified=Macaulay/(1+y/m) for annual nominal y, m coupon periods/year and fixed flows.",
+    "text": "Bình quân thời điểm cash flows theo PV weights; modified=Macaulay/(1+y/m) nếu y nominal annual, m kỳ coupon/năm và fixed flows. Macaulay D=Σt×PV(CF_t)/P, t tính bằng năm. Modified duration chuyển thành xấp xỉ ΔP/P≈−Dmod Δy cho bond fixed cash flows. Convexity cải thiện xấp xỉ cú sốc lớn; callable bonds cần effective duration. DV01≈Dmod×P×0.0001 là độ lớn thay đổi giá cho 1 bp, tùy quy ước dấu.|PV-weighted average cash-flow time; modified=Macaulay/(1+y/m) for annual nominal y, m coupon periods/year and fixed flows. Macaulay D=Σt×PV(CF_t)/P, with t in years. Modified duration gives ΔP/P≈−Dmod Δy for fixed cash flows. Convexity improves large-shock approximations; callable bonds need effective duration. DV01≈Dmod×P×0.0001 is the magnitude of the price move per bp, subject to sign convention.",
     "example": "Zero-coupon3y, annual yield5%, m1: Macaulay3y; modified≈2.857y.|Zero-coupon3y, annual yield5%, m1: Macaulay3y; modified≈2.857y.",
     "related": [
       "key-rate-duration",
@@ -2835,7 +2835,7 @@ window.CFA_CONCEPT_DEPTH=[
     "lesson": "payoff-arbitrage",
     "id": "notional-exposure",
     "title": "Notional amount vs market value · Giá trị danh nghĩa và thị trường|Notional amount vs market value",
-    "text": "Notional scale payment, không là vốn bỏ ra, fair value hay max loss. Exposure phụ thuộc delta/duration/terms.|Notional scales payments, not invested capital, fair value or max loss. Exposure depends on delta/duration/terms.",
+    "text": "Notional scale payment, không là vốn bỏ ra, fair value hay max loss. Exposure phụ thuộc delta/duration/terms. Notional là cơ sở quy mô hợp đồng; market value là PV các quyền/nghĩa vụ còn lại. Gross notional cộng trị tuyệt đối; net notional chỉ hữu ích khi exposures thực sự offset, còn delta, DV01, collateral và counterparty netting đo khía cạnh khác. Hai swaps cùng notional có thể có rủi ro khác do maturity/rate.|Notional scales payments, not invested capital, fair value or max loss. Exposure depends on delta/duration/terms. Notional scales the contract; market value is PV of remaining rights and obligations. Gross notional sums absolute amounts; net notional is informative only when exposures actually offset. Delta, DV01, collateral and enforceable counterparty netting measure different aspects. Equal-notional swaps can differ in risk through maturity and rates.",
     "example": "Swap notional10m, accrual.25, net rate1%: payment25k, not entire fair value.|Swap notional10m, accrual.25, net rate1%: payment25k, not entire fair value.",
     "related": [
       "swap-curves",
@@ -2987,7 +2987,7 @@ window.CFA_CONCEPT_DEPTH=[
     "lesson": "risk-return",
     "id": "geometric-return",
     "title": "Arithmetic vs geometric return · Trung bình số học và hình học|Arithmetic vs geometric return",
-    "text": "Arithmetic mô tả mean một kỳ; geometric đo compound growth. Geometric thường thấp hơn khi biến động.|Arithmetic describes one-period mean; geometric measures compound growth. Geometric usually lower with volatility.",
+    "text": "Arithmetic mô tả mean một kỳ; geometric đo compound growth. Geometric thường thấp hơn khi biến động. Với n kỳ và gross returns dương, geometric mean=[Π(1+R)]^(1/n)−1. Arithmetic mean phù hợp ước lượng kỳ vọng một kỳ, geometric phản ánh tốc độ tăng trưởng lịch sử khi không có external flows. Khi mất 100%, vốn về 0 và không thể hồi phục bằng lợi suất phần trăm thông thường nếu không góp thêm. Không thay MWR bằng geometric mean.|Arithmetic describes one-period mean; geometric measures compound growth. Geometric usually lower with volatility. For n periods with positive gross returns, geometric mean=[Π(1+R)]^(1/n)−1. Arithmetic mean estimates one-period expectation; geometric mean reflects historical compounded growth without external flows. A 100% loss wipes out capital, which cannot recover through ordinary percentage returns without new funds. Geometric mean does not replace MWR.",
     "example": "+50%,−50%: arithmetic0%, compound−25%, geometric per period≈−13.4%.|+50%,−50%: arithmetic0%, compound−25%, geometric per period≈−13.4%.",
     "related": [
       "return-cashflows",
@@ -3061,7 +3061,7 @@ window.CFA_CONCEPT_DEPTH=[
     "lesson": "taa",
     "id": "active-weight",
     "title": "Active weight and active share · Tỷ trọng chủ động và mức khác biệt|Active weight and active share",
-    "text": "Active weight=wp−wb; active share=.5 tổng trị tuyệt đối chênh lệch với long-only fully invested cùng universe. Khác tracking error.|Active weight=wp−wb; active share=.5 sum absolute differences for comparable fully invested long-only portfolios. Unlike tracking error.",
+    "text": "Active weight=wp−wb; active share=.5 tổng trị tuyệt đối chênh lệch với long-only fully invested cùng universe. Khác tracking error. Active weights sum to zero for matched fully invested portfolios. Active share measures holdings difference, not covariance risk; same active share may produce different TE. For leveraged/short portfolios the usual 0–100% interpretation need not hold. Evaluate factor concentration and risk contribution separately.|Active weight=wp−wb; active share=.5 sum absolute differences for comparable fully invested long-only portfolios. Unlike tracking error. Active weights sum to zero for matched fully invested portfolios. Active share measures holdings differences, not covariance risk; equal active share can yield different TE. Leveraged/short portfolios need not obey the usual 0–100% interpretation. Assess factor concentration and risk contribution separately.",
     "example": "Portfolio60/40, benchmark50/50: active weights+10/−10pp; active share10%.|Portfolio60/40, benchmark50/50: active weights+10/−10pp; active share10%.",
     "related": [
       "risk-budget",
@@ -3079,7 +3079,7 @@ window.CFA_CONCEPT_DEPTH=[
     "lesson": "liquidity-stress",
     "id": "haircut",
     "title": "Collateral haircut · Khấu trừ tài sản bảo đảm|Collateral haircut",
-    "text": "Haircut giảm collateral value được công nhận. Tăng haircut có thể gây margin call dù giá không đổi.|Haircut reduces recognized collateral value. Rising haircut may trigger margin calls at unchanged price.",
+    "text": "Haircut giảm collateral value được công nhận. Tăng haircut có thể gây margin call dù giá không đổi. Nếu collateral market value V và haircut h, recognized collateral=V(1−h). Với requirement C, giá trị cần thế chấp=C/(1−h) khi h<1. Haircut khác LTV, margin requirement và loss given default; eligibility, FX mismatch, concentration limits và liquidation costs cũng ảnh hưởng.|Haircut reduces recognized collateral value. Rising haircut may trigger margin calls at unchanged price. For market value V and haircut h, recognized collateral=V(1−h). To meet requirement C, pledged value=C/(1−h) for h<1. Haircut differs from LTV, margin requirement and LGD; eligibility, currency mismatch, concentration limits and liquidation costs also matter.",
     "example": "Collateral100, haircut10%: eligible90; haircut20%:80; requirement90 implies shortfall10.|Collateral100, haircut10%: eligible90; haircut20%:80; requirement90 implies shortfall10.",
     "related": [
       "liquidity-waterfall",
@@ -4863,6 +4863,441 @@ window.CFA_CONCEPT_DEPTH=[
       "trade-execution",
       "vwap-twap",
       "manager-due-diligence"
+    ],
+    "refs": [
+      [
+        "CFA Institute · Curriculum",
+        "https://www.cfainstitute.org/programs/cfa-program/curriculum"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "accounting-foundations",
+    "lesson": "accounting-equation",
+    "id": "revenue-expense",
+    "title": "Revenue, expenses and profit · Doanh thu, chi phí và lợi nhuận|Revenue, expenses and profit",
+    "text": "Revenue là thu nhập từ hoạt động thông thường; expense giảm lợi ích kinh tế theo kỳ, khác phân phối vốn. Profit là phần thu nhập trừ chi phí theo cơ sở kế toán; revenue không đồng nghĩa cash collections. Borrowing và equity contributions không phải revenue; principal repayments không phải expense. Gross profit, operating profit và net income có phạm vi khác nhau.|Revenue is income from ordinary activities; expenses reduce economic benefits in the period, distinct from owner distributions. Profit is income less expenses under the accounting basis; revenue is not cash collected. Borrowing and equity contributions are not revenue; principal repayments are not expenses. Gross, operating and net profit have different scopes.",
+    "preview": "Revenue là thu nhập từ hoạt động thông thường; expense giảm lợi ích kinh tế theo kỳ, khác phân phối vốn.|Revenue is income from ordinary activities; expenses reduce economic benefits in the period, distinct from owner distributions.",
+    "example": "Bán chịu 100, COGS60, opex20, interest5, tax3: gross profit40, operating profit20, net income12.|Credit sale100, COGS60, opex20, interest5, tax3: gross profit40, operating profit20, net income12.",
+    "aliases": [
+      "revenue",
+      "expenses",
+      "expense",
+      "profit",
+      "doanh thu",
+      "chi phí",
+      "lợi nhuận"
+    ],
+    "related": [
+      "asset-liability",
+      "accrual-accounting",
+      "equity-residual"
+    ],
+    "refs": [
+      [
+        "CFA Institute · Analyzing Income Statements",
+        "https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/analyzing-income-statements"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "accounting-foundations",
+    "lesson": "cost-allocation",
+    "id": "ppe-detail",
+    "title": "Property, plant and equipment (PPE) · Tài sản cố định hữu hình|Property, plant and equipment (PPE)",
+    "text": "PPE là tài sản hữu hình dùng sản xuất, cung cấp, cho thuê hoặc quản lý, dự kiến dùng hơn một kỳ. IAS 16 ghi nhận khi lợi ích tương lai probable và cost đo đáng tin. Initial cost gồm giá mua và chi phí trực tiếp để sẵn sàng dùng, cùng nghĩa vụ tháo dỡ đủ điều kiện. Subsequent depreciation bắt đầu khi available for use; land thường không depreciate. Impairment khác depreciation.|PPE comprises tangible assets held for production, supply, rental or administration, expected to be used for more than one period. IAS 16 recognizes PPE when future benefits are probable and cost reliably measurable. Initial cost includes purchase and directly attributable preparation costs plus qualifying dismantling obligations. Depreciation begins when available for use; land usually is not depreciated. Impairment differs from depreciation.",
+    "preview": "PPE là tài sản hữu hình dùng sản xuất, cung cấp, cho thuê hoặc quản lý, dự kiến dùng hơn một kỳ.|PPE comprises tangible assets held for production, supply, rental or administration, expected to be used for more than one period.",
+    "example": "Máy100, installation10, residual10, useful life5 năm: cost110, straight-line depreciation20/năm, giả định đủ điều kiện.|Machine100, installation10, residual10, five-year life: cost110 and straight-line depreciation20/year assuming recognition criteria met.",
+    "aliases": [
+      "PPE",
+      "PP&E",
+      "property, plant and equipment",
+      "fixed assets",
+      "tài sản cố định hữu hình"
+    ],
+    "related": [
+      "capitalization",
+      "ppe-rollforward",
+      "contra-account"
+    ],
+    "refs": [
+      [
+        "IFRS Foundation · IAS 16",
+        "https://www.ifrs.org/issued-standards/list-of-standards/ias-16-property-plant-and-equipment/"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "accounting-foundations",
+    "lesson": "cost-allocation",
+    "id": "depreciation-impairment",
+    "title": "Depreciation vs impairment · Khấu hao và suy giảm giá trị|Depreciation vs impairment",
+    "text": "Depreciation phân bổ depreciable amount có hệ thống; impairment ghi giảm khi carrying amount vượt recoverable amount theo chuẩn mực. Straight-line=(cost−residual)/useful life; component depreciation nếu cần; estimates thay đổi prospectively. Impairment theo IAS 36 dựa recoverable amount, không phải chỉ giá bán thị trường. Không nhầm expense phi tiền mặt với cash reserve.|Depreciation systematically allocates depreciable amount; impairment reduces carrying amount when it exceeds recoverable amount under applicable standards. Straight-line=(cost−residual)/useful life; component depreciation where required; estimate changes apply prospectively. IAS 36 impairment uses recoverable amount, not just market sale price. Noncash expense does not create cash reserves.",
+    "preview": "Depreciation phân bổ depreciable amount có hệ thống; impairment ghi giảm khi carrying amount vượt recoverable amount theo chuẩn mực.|Depreciation systematically allocates depreciable amount; impairment reduces carrying amount when it exceeds recoverable amount under applicable standards.",
+    "example": "Cost100, residual10, life5: depreciation18/năm; sau năm1 carrying82. Nếu recoverable70 và IAS36 áp dụng, impairment12.|Cost100, residual10, life5: depreciation18/year; after year1 carrying82. If recoverable amount70 and IAS36 applies, impairment12.",
+    "aliases": [
+      "depreciation",
+      "impairment",
+      "straight-line depreciation",
+      "khấu hao",
+      "suy giảm giá trị"
+    ],
+    "related": [
+      "ppe-detail",
+      "contra-account",
+      "estimate-vs-error"
+    ],
+    "refs": [
+      [
+        "IFRS Foundation · IAS 16",
+        "https://www.ifrs.org/issued-standards/list-of-standards/ias-16-property-plant-and-equipment/"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "accounting-foundations",
+    "lesson": "accrual-working-capital",
+    "id": "receivable-payable",
+    "title": "Accounts receivable vs accounts payable · Khoản phải thu và phải trả|Accounts receivable vs accounts payable",
+    "text": "Receivable là quyền thu tiền; payable là nghĩa vụ trả tiền, thường do giao dịch tín dụng thương mại. Phải thu khác contract asset còn điều kiện ngoài thời gian; phải trả khác loan dù đều liabilities. Aging, expected credit losses, disputes và payment terms ảnh hưởng khả năng thu/trả. Tăng receivable thường giảm CFO so với profit, ceteris paribus.|A receivable is a right to collect cash; a payable is an obligation to pay, often arising from trade credit. Receivables differ from conditional contract assets; payables differ from loans though both are liabilities. Aging, expected credit losses, disputes and terms affect collectability and settlement. Rising receivables generally reduce CFO relative to profit, all else equal.",
+    "preview": "Receivable là quyền thu tiền; payable là nghĩa vụ trả tiền, thường do giao dịch tín dụng thương mại.|A receivable is a right to collect cash; a payable is an obligation to pay, often arising from trade credit.",
+    "example": "Bán chịu100 tăng AR100; thu60 giảm AR60, cash tăng60. Mua chịu40 tăng AP40; trả25 còn AP15.|Credit sale100 raises AR100; collect60 leaves AR40. Credit purchase40 raises AP40; pay25 leaves AP15.",
+    "aliases": [
+      "accounts receivable",
+      "accounts payable",
+      "trade receivables",
+      "trade payables",
+      "receivables",
+      "payables",
+      "khoản phải thu",
+      "khoản phải trả"
+    ],
+    "related": [
+      "contract-assets",
+      "accrual-accounting",
+      "working-capital-cycle"
+    ],
+    "refs": [
+      [
+        "CFA Institute · Working Capital and Liquidity",
+        "https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/working-capital-and-liquidity"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "corporate-finance",
+    "lesson": "working-capital",
+    "id": "cash-conversion-cycle-detail",
+    "title": "Cash conversion cycle (CCC) · Chu kỳ chuyển đổi tiền|Cash conversion cycle (CCC)",
+    "text": "CCC = DIO + DSO − DPO, xấp xỉ số ngày vốn bị giữ trong chu kỳ hoạt động. DIO=average inventory/COGS×days; DSO=average trade receivables/revenue×days; DPO=average trade payables/purchases×days theo quy ước CFA (credit purchases trong quản trị; COGS là proxy). Đồng bộ kỳ; CCC âm không mặc nhiên tốt nếu suppliers bị trì hoãn bất thường.|CCC = DIO + DSO − DPO approximates days of cash tied up in the operating cycle. DIO=average inventory/COGS×days; DSO=average trade receivables/revenue×days; DPO=average trade payables/purchases×days under CFA convention (credit purchases operationally; COGS only a proxy). Match periods; negative CCC is not automatically good if suppliers are unusually delayed.",
+    "preview": "CCC = DIO + DSO − DPO, xấp xỉ số ngày vốn bị giữ trong chu kỳ hoạt động.|CCC = DIO + DSO − DPO approximates days of cash tied up in the operating cycle.",
+    "example": "DIO40, DSO35, DPO50: CCC25 ngày. DSO giảm10, các biến khác giữ nguyên: CCC15 ngày.|DIO40, DSO35, DPO50: CCC25 days. DSO down10, others unchanged: CCC15 days.",
+    "aliases": [
+      "cash conversion cycle",
+      "CCC",
+      "DSO",
+      "DIO",
+      "DPO",
+      "days sales outstanding",
+      "days inventory outstanding",
+      "days payable outstanding",
+      "chu kỳ chuyển đổi tiền"
+    ],
+    "related": [
+      "working-capital-cycle",
+      "receivable-payable",
+      "trade-credit-discount"
+    ],
+    "refs": [
+      [
+        "CFA Institute · Working Capital and Liquidity",
+        "https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/working-capital-and-liquidity"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "fsa",
+    "lesson": "framework",
+    "id": "dupont-detail",
+    "title": "DuPont analysis & ROE · Phân rã ROE|DuPont analysis & ROE",
+    "text": "DuPont 3 bước phân rã ROE thành net profit margin × asset turnover × equity multiplier. Dùng NI/sales × sales/average assets × average assets/average equity. Bản 5 bước tách tax burden và interest burden từ margin, với denominators phù hợp. Nếu EBIT, EBT hoặc equity không dương, diễn giải khó. Leverage tăng ROE không tự tăng hiệu quả hoạt động.|Three-step DuPont decomposes ROE into net profit margin × asset turnover × equity multiplier. Use NI/sales × sales/average assets × average assets/average equity. Five-step analysis splits tax and interest burdens from margin with appropriate denominators. Nonpositive EBIT, EBT or equity complicates interpretation. Higher leverage can increase ROE without improving operations.",
+    "preview": "DuPont 3 bước phân rã ROE thành net profit margin × asset turnover × equity multiplier.|Three-step DuPont decomposes ROE into net profit margin × asset turnover × equity multiplier.",
+    "example": "NI10, sales100, avg assets50, avg equity25: 10%×2×2=40%.|NI10, sales100, avg assets50, avg equity25: 10%×2×2=40%.",
+    "aliases": [
+      "DuPont",
+      "ROE",
+      "return on equity",
+      "tỷ suất sinh lời vốn chủ"
+    ],
+    "related": [
+      "ratio-denominator",
+      "capital-structure",
+      "equity-residual"
+    ],
+    "refs": [
+      [
+        "CFA Institute · Financial Analysis Techniques",
+        "https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/financial-analysis-techniques"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "fsa",
+    "lesson": "framework",
+    "id": "profit-margins",
+    "title": "Gross, operating and net margin · Biên lợi nhuận gộp, hoạt động và ròng|Gross, operating and net margin",
+    "text": "Các margin đo phần revenue còn lại sau các lớp chi phí khác nhau. Gross margin=(revenue−COGS)/revenue; operating margin=operating profit/revenue; net margin=net income/revenue với basis nhất quán. Operating profit và EBIT không luôn giống nếu có nonoperating items. Revenue bằng 0 làm tỷ số không xác định. Không nhầm contribution margin với gross margin.|Margins measure the portion of revenue remaining after different expense layers. Gross margin=(revenue−COGS)/revenue; operating margin=operating profit/revenue; net margin=net income/revenue on consistent bases. Operating profit and EBIT may differ with nonoperating items. Zero revenue makes ratios undefined. Contribution margin differs from gross margin.",
+    "preview": "Các margin đo phần revenue còn lại sau các lớp chi phí khác nhau.|Margins measure the portion of revenue remaining after different expense layers.",
+    "example": "Revenue100, COGS60, opex20, interest5, tax3: margins40%,20%,12%.|Revenue100, COGS60, opex20, interest5, tax3: margins40%,20%,12%.",
+    "aliases": [
+      "gross profit margin",
+      "operating margin",
+      "net profit margin",
+      "net margin",
+      "biên lợi nhuận gộp",
+      "biên lợi nhuận hoạt động",
+      "biên lợi nhuận ròng"
+    ],
+    "related": [
+      "contribution-margin",
+      "revenue-expense",
+      "dupont-detail"
+    ],
+    "refs": [
+      [
+        "CFA Institute · Financial Analysis Techniques",
+        "https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/financial-analysis-techniques"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "quantitative",
+    "lesson": "tvm",
+    "id": "annuity-perpetuity",
+    "title": "Annuity vs perpetuity · Niên kim và dòng tiền vĩnh viễn|Annuity vs perpetuity",
+    "text": "Annuity là dòng tiền định kỳ hữu hạn; perpetuity là dòng tiền vô hạn theo giả định mô hình. Ordinary annuity PV=C[1−(1+r)^−n]/r khi r khác 0; annuity due nhân (1+r). r=0 thì PV=nC. Level perpetuity PV=C/r với r>0; growing perpetuity C1/(r−g) khi r>g. Đồng bộ kỳ hạn và thời điểm payment.|An annuity has regular finite payments; a perpetuity has infinite payments under model assumptions. Ordinary annuity PV=C[1−(1+r)^−n]/r for nonzero r; annuity due multiplies by (1+r). At r=0, PV=nC. Level perpetuity PV=C/r for r>0; growing perpetuity C1/(r−g) for r>g. Match periods and payment timing.",
+    "preview": "Annuity là dòng tiền định kỳ hữu hạn; perpetuity là dòng tiền vô hạn theo giả định mô hình.|An annuity has regular finite payments; a perpetuity has infinite payments under model assumptions.",
+    "example": "C10 cuối năm, n2, r10%: PV17.36; perpetuity C10, r10%: PV100.|C10 at year-end, n2, r10%: PV17.36; perpetuity C10, r10%: PV100.",
+    "aliases": [
+      "annuity",
+      "annuities",
+      "perpetuity",
+      "perpetuities",
+      "niên kim",
+      "dòng tiền vĩnh viễn"
+    ],
+    "related": [
+      "present-future-value",
+      "discount-rate",
+      "terminal-value"
+    ],
+    "refs": [
+      [
+        "CFA Institute · Curriculum",
+        "https://www.cfainstitute.org/programs/cfa-program/curriculum"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "quantitative",
+    "lesson": "probability",
+    "id": "covariance-correlation",
+    "title": "Covariance vs correlation · Hiệp phương sai và tương quan|Covariance vs correlation",
+    "text": "Covariance đo joint variation quanh mean; correlation chuẩn hóa covariance bằng tích hai SD. ρ=Cov(X,Y)/(σXσY), chỉ xác định nếu hai SD dương; nằm từ −1 đến +1. Zero correlation không đồng nghĩa independence nói chung; correlation không chứng minh causality. Portfolio variance dùng 2w1w2Cov12.|Covariance measures joint variation around means; correlation scales covariance by the product of SDs. ρ=Cov(X,Y)/(σXσY), defined only for positive SDs, ranges from −1 to +1. Zero correlation does not generally imply independence; correlation does not prove causation. Portfolio variance includes 2w1w2Cov12.",
+    "preview": "Covariance đo joint variation quanh mean; correlation chuẩn hóa covariance bằng tích hai SD.|Covariance measures joint variation around means; correlation scales covariance by the product of SDs.",
+    "example": "SD10% và20%, corr0.5: covariance0.01. Weight50/50: variance0.0175, SD13.23%.|SD10% and20%, corr0.5: covariance0.01. Equal weights: variance0.0175, SD13.23%.",
+    "aliases": [
+      "covariance",
+      "correlation",
+      "hiệp phương sai",
+      "tương quan"
+    ],
+    "related": [
+      "position-risk",
+      "variance-std",
+      "diversification"
+    ],
+    "refs": [
+      [
+        "CFA Institute · Statistical Measures of Asset Returns",
+        "https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/statistical-measures-of-asset-returns"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "quantitative",
+    "lesson": "sampling",
+    "id": "confidence-interval-detail",
+    "title": "Confidence interval · Khoảng tin cậy|Confidence interval",
+    "text": "Khoảng tin cậy là thủ tục ước lượng khoảng cho parameter với coverage xác định dưới giả định. Với mean IID normal, σ chưa biết: x̄ ± t(1−α/2,n−1)×s/√n. 95% confidence nghĩa khoảng tạo từ mẫu lặp lại bao phủ fixed parameter 95% theo mô hình, không phải xác suất posterior 95% cho parameter. CI khác prediction interval.|A confidence interval is a procedure for interval estimation with specified coverage under assumptions. For an IID normal mean with unknown σ: x̄ ± t(1−α/2,n−1)×s/√n. A 95% confidence procedure covers the fixed parameter in 95% of repetitions under assumptions, not a 95% posterior probability. CI differs from prediction intervals.",
+    "preview": "Khoảng tin cậy là thủ tục ước lượng khoảng cho parameter với coverage xác định dưới giả định.|A confidence interval is a procedure for interval estimation with specified coverage under assumptions.",
+    "example": "Mean8%, SE2 điểm %, critical value2: CI4% đến12%.|Mean8%, SE2 percentage points, critical value2: CI4% to12%.",
+    "aliases": [
+      "confidence interval",
+      "confidence intervals",
+      "khoảng tin cậy"
+    ],
+    "related": [
+      "sampling-distribution",
+      "type-errors",
+      "p-value-detail"
+    ],
+    "refs": [
+      [
+        "CFA Institute · Hypothesis Testing",
+        "https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/hypothesis-testing"
+      ],
+      [
+        "CFA Institute · Estimation and Inference",
+        "https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/estimation-and-inference"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "quantitative",
+    "lesson": "regression",
+    "id": "regression-fit",
+    "title": "Regression coefficient & R-squared · Hệ số hồi quy và R bình phương|Regression coefficient & R-squared",
+    "text": "Regression coefficient đo quan hệ có điều kiện trong mô hình; R² đo tỷ lệ variation được giải thích trong mẫu với intercept. Slope là thay đổi predicted Y khi X tăng một đơn vị, giữ regressors khác. R²=1−SSE/SST theo ordinary OLS with intercept; thêm regressors không giảm R² trong cùng sample, nhưng adjusted R² có thể giảm. Không suy ra causality, forecast accuracy hoặc valid inference chỉ từ R².|A regression coefficient measures conditional association in a model; R² measures in-sample explained variation with an intercept. A slope is predicted Y change per unit X holding other regressors fixed. R²=1−SSE/SST in ordinary OLS with intercept; added regressors cannot lower R² on the same sample, but adjusted R² may fall. R² alone does not establish causality, forecast accuracy or valid inference.",
+    "preview": "Regression coefficient đo quan hệ có điều kiện trong mô hình; R² đo tỷ lệ variation được giải thích trong mẫu với intercept.|A regression coefficient measures conditional association in a model; R² measures in-sample explained variation with an intercept.",
+    "example": "Y=2+0.5X: X tăng2 thì predicted Y tăng1. SSE20, SST100: R²0.8.|Y=2+0.5X: a two-unit X increase predicts one-unit Y rise. SSE20, SST100: R²0.8.",
+    "aliases": [
+      "regression coefficient",
+      "regression coefficients",
+      "R²",
+      "R-squared",
+      "coefficient of determination",
+      "hệ số hồi quy"
+    ],
+    "related": [
+      "regression-diagnostics",
+      "p-value-detail",
+      "model-validation"
+    ],
+    "refs": [
+      [
+        "CFA Institute · Hypothesis Testing",
+        "https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/hypothesis-testing"
+      ],
+      [
+        "CFA Institute · Estimation and Inference",
+        "https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/estimation-and-inference"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "corporate-finance",
+    "lesson": "wacc",
+    "id": "wacc-detail",
+    "title": "Weighted average cost of capital (WACC) · Chi phí vốn bình quân|Weighted average cost of capital (WACC)",
+    "text": "WACC là weighted required returns của các nguồn tài trợ vốn, thường dùng target market-value weights. WACC=we re+wd rd(1−T)+wp rp nếu tax shield phù hợp và preferred có mặt. Dùng marginal costs, không mặc định coupon lịch sử. Discount FCFF dự án cùng risk/currency; leverage thay đổi lớn có thể cần APV. Không giảm debt hai lần khi tính equity value.|WACC is weighted required returns on financing sources, normally using target market-value weights. WACC=we re+wd rd(1−T)+wp rp where usable tax shield and preferred financing apply. Use marginal costs, not historical coupon by default. Discount FCFF for comparable project risk/currency; large leverage changes may require APV. Do not double subtract debt in equity value.",
+    "preview": "WACC là weighted required returns của các nguồn tài trợ vốn, thường dùng target market-value weights.|WACC is weighted required returns on financing sources, normally using target market-value weights.",
+    "example": "Equity60% cost10%, debt40% cost5%, T25%: WACC7.5%.|Equity60% cost10%, debt40% cost5%, T25%: WACC7.5%.",
+    "aliases": [
+      "WACC",
+      "weighted average cost of capital",
+      "chi phí vốn bình quân"
+    ],
+    "related": [
+      "project-hurdle",
+      "capital-structure",
+      "apv"
+    ],
+    "refs": [
+      [
+        "CFA Institute · Curriculum",
+        "https://www.cfainstitute.org/programs/cfa-program/curriculum"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "equity",
+    "lesson": "forecast-roic",
+    "id": "roic-nopat",
+    "title": "ROIC & NOPAT · Tỷ suất sinh lời vốn đầu tư và lợi nhuận hoạt động sau thuế|ROIC & NOPAT",
+    "text": "ROIC đo lợi nhuận hoạt động sau thuế trên vốn đầu tư vận hành. NOPAT đơn giản=EBIT×(1−T), điều chỉnh nonoperating và taxes nhất quán. Invested capital dùng operating assets less noninterest operating liabilities hoặc financing bridge nhất quán; dùng average/beginning balance phù hợp. Economic profit≈(ROIC−WACC)×capital; ROIC lịch sử không phải incremental ROIC.|ROIC measures after-tax operating profit relative to invested operating capital. Simplified NOPAT=EBIT×(1−T), adjusting nonoperating items and taxes consistently. Invested capital uses operating assets less noninterest operating liabilities or consistent financing bridge; select appropriate average/beginning balance. Economic profit≈(ROIC−WACC)×capital; historical ROIC differs from incremental ROIC.",
+    "preview": "ROIC đo lợi nhuận hoạt động sau thuế trên vốn đầu tư vận hành.|ROIC measures after-tax operating profit relative to invested operating capital.",
+    "example": "EBIT100, T25%, invested capital500: NOPAT75, ROIC15%. WACC8%: economic profit35.|EBIT100, T25%, invested capital500: NOPAT75, ROIC15%. WACC8%: economic profit35.",
+    "aliases": [
+      "ROIC",
+      "NOPAT",
+      "return on invested capital",
+      "net operating profit after tax",
+      "tỷ suất sinh lời vốn đầu tư"
+    ],
+    "related": [
+      "incremental-roic",
+      "wacc-detail",
+      "competitive-advantage-period"
+    ],
+    "refs": [
+      [
+        "CFA Institute · Curriculum",
+        "https://www.cfainstitute.org/programs/cfa-program/curriculum"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "fixed-income",
+    "lesson": "duration-convexity",
+    "id": "convexity-detail",
+    "title": "Bond convexity · Độ lồi trái phiếu|Bond convexity",
+    "text": "Convexity đo curvature quan hệ giá trái phiếu và yield, bổ sung xấp xỉ duration bậc một. ΔP/P≈−DmodΔy+0.5C(Δy)^2 cho quy ước derivatives phù hợp. D và C cần cùng yield convention; plain option-free bonds thường convexity dương, callable có thể âm. Không xử lý curve twists chỉ bằng một yield shift.|Convexity measures curvature of the bond price–yield relation, supplementing first-order duration. ΔP/P≈−DmodΔy+0.5C(Δy)^2 using consistent derivative conventions. Match duration and convexity yield bases; plain option-free bonds generally have positive convexity, callable bonds can have negative convexity. A single yield shift does not capture curve twists.",
+    "preview": "Convexity đo curvature quan hệ giá trái phiếu và yield, bổ sung xấp xỉ duration bậc một.|Convexity measures curvature of the bond price–yield relation, supplementing first-order duration.",
+    "example": "Dmod5, C30, Δy+1%: −5%+0.15%=−4.85%.|Dmod5, C30, Δy+1%: −5%+0.15%=−4.85%.",
+    "aliases": [
+      "convexity",
+      "bond convexity",
+      "độ lồi"
+    ],
+    "related": [
+      "macaulay-duration",
+      "key-rate-duration",
+      "immunization"
+    ],
+    "refs": [
+      [
+        "CFA Institute · Curriculum",
+        "https://www.cfainstitute.org/programs/cfa-program/curriculum"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "corporate-law",
+    "lesson": "distress-priority",
+    "id": "insolvency-detail",
+    "title": "Illiquidity vs insolvency · Thiếu thanh khoản và mất khả năng thanh toán|Illiquidity vs insolvency",
+    "text": "Illiquidity là thiếu cash đúng hạn; insolvency là tình trạng theo tiêu chí trả nợ hoặc bảng cân đối của luật áp dụng. Positive equity không bảo đảm trả nợ; negative book equity không tự xác định thủ tục bankruptcy. Forecast cash và maturity, collateral, financing access và legal tests. Bankruptcy là thủ tục pháp lý khác financial distress.|Illiquidity is lack of timely cash; insolvency is a condition under applicable cash-flow or balance-sheet legal tests. Positive equity does not ensure payment; negative book equity alone does not establish bankruptcy proceedings. Forecast cash, maturities, collateral, funding and legal tests. Bankruptcy is a legal proceeding distinct from financial distress.",
+    "preview": "Illiquidity là thiếu cash đúng hạn; insolvency là tình trạng theo tiêu chí trả nợ hoặc bảng cân đối của luật áp dụng.|Illiquidity is lack of timely cash; insolvency is a condition under applicable cash-flow or balance-sheet legal tests.",
+    "example": "Assets100, debt60, cash2, nợ đến hạn20: cash gap18 nếu không nguồn khác dù book equity40.|Assets100, debt60, cash2, obligations due20: funding gap18 absent other sources despite book equity40.",
+    "aliases": [
+      "illiquidity",
+      "insolvency",
+      "insolvent",
+      "bankruptcy",
+      "thiếu thanh khoản",
+      "mất khả năng thanh toán",
+      "phá sản"
+    ],
+    "related": [
+      "going-concern",
+      "capital-stack",
+      "liquidity-waterfall"
     ],
     "refs": [
       [
