@@ -2220,5 +2220,468 @@
   }
 ]];
   eth1.refs=[...new Set([...(eth1.refs||[]),...["eth2027","ethCode","ethDecision","ethPCP","ethRules","ethDRC","ethPCS","ethIA","ethIB","ethIC","ethID","ethIE"]])];
+  // Batch 7 — original teaching examples and practice for Standards II and III.
+  Object.assign(sources,{
+  "ethIIA": [
+    "CFA Institute · Standard II-A",
+    "https://www.cfainstitute.org/standards/professionals/code-ethics-standards/standards-of-practice-ii-a"
+  ],
+  "ethIIB": [
+    "CFA Institute · Standard II-B",
+    "https://www.cfainstitute.org/standards/professionals/code-ethics-standards/standards-of-practice-ii-b"
+  ],
+  "ethIIIA": [
+    "CFA Institute · Standard III-A",
+    "https://www.cfainstitute.org/standards/professionals/code-ethics-standards/standards-of-practice-iii-a"
+  ],
+  "ethIIIB": [
+    "CFA Institute · Standard III-B",
+    "https://www.cfainstitute.org/standards/professionals/code-ethics-standards/standards-of-practice-iii-b"
+  ],
+  "ethIIIC": [
+    "CFA Institute · Standard III-C",
+    "https://www.cfainstitute.org/standards/professionals/code-ethics-standards/standards-of-practice-iii-c"
+  ],
+  "ethIIID": [
+    "CFA Institute · Standard III-D",
+    "https://www.cfainstitute.org/standards/professionals/code-ethics-standards/standards-of-practice-iii-d"
+  ],
+  "ethIIIE": [
+    "CFA Institute · Standard III-E",
+    "https://www.cfainstitute.org/standards/professionals/code-ethics-standards/standards-of-practice-iii-e"
+  ]
+});
+  const eth2Sections={
+  "mnpi": [
+    {
+      "title": "4.1 II(A) — Materiality và nguồn thông tin|4.1 II(A) — Materiality and information sources",
+      "text": "Đánh giá đồng thời độ quan trọng và khả năng tiếp cận của thị trường. Materiality phụ thuộc tác động lên quyết định hợp lý, độ tin cậy nguồn, mức bất ngờ và bối cảnh. Một thông tin tưởng nhỏ có thể trọng yếu với doanh nghiệp phụ thuộc một khách hàng. Ví dụ giả định: công ty A có 70% doanh thu từ hợp đồng duy nhất; nguồn được ủy quyền xác nhận riêng hợp đồng bị chấm dứt. Không giao dịch hoặc khuyến khích người khác giao dịch dựa trên thông tin đó. Việc không sở hữu cổ phiếu, chỉ tư vấn người khác, hay không thu lợi không loại bỏ nghĩa vụ. Không có ngưỡng % chung; phân biệt nhận thông tin ngoài ý muốn với sử dụng nó. Ghi thời điểm, nguồn, người nhận và báo compliance khi chưa chắc.|Assess both significance and market accessibility. Materiality depends on decision relevance, source reliability, surprise and context. A seemingly small fact may matter for a concentrated business. Original case: company A earns 70% of revenue from one contract; an authorized source privately confirms termination. Do not trade or encourage others to trade on that information. Lack of holdings, merely advising others or earning no profit does not remove the duty. There is no universal percentage threshold. Distinguish accidental receipt from use. Record timing, source and recipients and consult compliance when uncertain."
+    },
+    {
+      "title": "4.2 Selective disclosure và công bố rộng rãi|4.2 Selective disclosure and broad dissemination",
+      "text": "Một webinar chỉ mời analyst không tự biến earnings guidance trọng yếu thành public. Đánh giá kênh công bố, phạm vi tiếp cận và thời gian thị trường có cơ hội tiếp nhận; không có quy tắc chờ 24 giờ chung. Nếu issuer công bố chính thức rộng rãi, tin đã được thị trường tiếp cận hợp lý thì có thể đánh giá lại hạn chế. Closed chat, private group, leaked screenshot và tin đồn không tự chứng minh public status. Nếu được phép, khuyến khích issuer công bố thông tin qua kênh phù hợp; không tự ý tiết lộ MNPI cho công chúng. Thiết kế restricted list, access permissions, log công bố và clearance do compliance quyết định. Không tự giải khóa mã chỉ vì thấy giá đã biến động.|An invitation-only analyst webinar does not make material guidance public. Evaluate dissemination channel, access and whether the market has had reasonable opportunity to receive it; there is no universal 24-hour waiting rule. After broad official dissemination and reasonable access, restrictions can be reassessed. Closed chats, leaked screenshots and rumors do not establish public status. Where appropriate, encourage issuer dissemination rather than publishing MNPI yourself. Use restricted lists, access permissions, disclosure logs and compliance clearance. Price movement alone is not grounds to lift restrictions."
+    },
+    {
+      "title": "4.3 Mosaic theory, due diligence và information barriers|4.3 Mosaic theory, due diligence and information barriers",
+      "text": "Một kết luận quan trọng được tự suy ra từ dữ liệu public và từng dữ kiện nonmaterial nonpublic có thể sử dụng. Ví dụ kết hợp giá bán công khai, báo cáo ngành và quan sát nhỏ không trọng yếu để ước margin; lưu evidence, assumptions và timestamps. Nếu nhận trực tiếp forecast trọng yếu bí mật, không biến thành mosaic bằng cách thêm nguồn public. Trong due diligence được ủy quyền cho tín dụng, M&A hoặc rating, có thể dùng thông tin theo đúng mục đích và thỏa thuận; không dùng để giao dịch cá nhân hoặc tư vấn trái phạm vi. Information barrier tách nhóm nhận dữ liệu khỏi nhóm giao dịch; wall crossing cần quy trình, access theo vai trò, giới hạn truyền dữ liệu. Expert networks và alternative data cần hỏi quyền cung cấp, nguồn và giới hạn bảo mật; dừng phỏng vấn khi phát hiện MNPI. Không mặc định trả phí expert làm thông tin hợp pháp.|A material conclusion independently inferred from public and individually nonmaterial private facts may be used. Example: estimate margins using public prices, industry reports and minor nonmaterial observations; preserve evidence, assumptions and timestamps. Direct receipt of confidential material forecasts cannot be cleansed by adding public inputs. Authorized lending, M&A or rating due diligence can use information for its agreed purpose, not personal trading or unrelated advice. Information barriers separate recipients from trading teams; wall crossing requires controlled role access and communication. For expert networks and alternative data, examine authorization, provenance and confidentiality; stop interviews if MNPI emerges. Paying an expert does not establish legality."
+    },
+    {
+      "title": "4.4 II(B) — Market manipulation và ý định|4.4 II(B) — Market manipulation and intent",
+      "text": "Thao túng thông tin là phát tán thông tin sai để gây hiểu lầm về giá trị hoặc nhu cầu thị trường. Pump-and-dump là tên một dạng gian lận quảng bá sai rồi bán hưởng lợi. Thao túng giao dịch tạo tín hiệu cung cầu, giá hoặc khối lượng giả; wash trading, spoofing và marking the close là các thuật ngữ nhận diện nguy cơ, không phải hướng dẫn thực hiện. Ví dụ: một người công bố thông báo hợp đồng giả nhằm thúc đẩy người đọc mua cổ phiếu mình nắm. Đây là dấu hiệu II(B) và có thể I(C). Ngược lại, analyst đưa forecast lạc quan có evidence và assumptions rõ, hoặc quỹ bán để đáp ứng redemption làm giá giảm, không tự động thao túng. Xem ý định gây hiểu lầm, căn cứ kinh tế, hồ sơ và chính sách; biến động giá tự nó không chứng minh vi phạm.|Information manipulation uses false communications to mislead about value or market demand. Pump-and-dump names a fraudulent promotional scheme. Transaction manipulation creates deceptive signals of supply, demand, price or volume; wash trading, spoofing and marking the close are risk-recognition terms, not execution instructions. Original case: a holder publishes a fabricated contract announcement to induce purchases. This raises II(B) and potentially I(C). Conversely, an optimistic evidence-based forecast with transparent assumptions or a fund sale to meet redemptions that depresses prices is not automatically manipulation. Examine deceptive intent, economic rationale, records and policy; price changes alone prove nothing."
+    },
+    {
+      "title": "4.5 Giám sát thuật toán, concentration và market impact|4.5 Algorithm oversight, concentration and market impact",
+      "text": "Market impact là ảnh hưởng giá của giao dịch thật, không đồng nghĩa manipulation. Một hệ thống khuyến nghị có thể vô tình tập trung nhiều khách vào mã thanh khoản thấp. Giảm rủi ro bằng capacity assessment, kiểm tra thanh khoản, concentration theo issuer/sector, suitability từng khách, independent review, escalation và audit log. Không ép luân phiên mã chỉ để phân bổ đều nếu mã thay thế không phù hợp hoặc thiếu reasonable basis. Ví dụ giả định: 60 khách cùng phù hợp quỹ A, nhưng tổng nhu cầu vượt capacity nội bộ: kiểm tra giới hạn, giải thích và tìm lựa chọn phù hợp thực sự hoặc trì hoãn theo policy công bằng. Không dùng order surveillance như bằng chứng duy nhất để kết tội; alerts cần người review. Phân biệt concentration risk, fair allocation, conflict of interest và hành vi cố ý đánh lừa thị trường.|Market impact is a price effect of genuine trading, not automatically manipulation. A recommendation system may unintentionally concentrate clients in an illiquid instrument. Use capacity assessment, liquidity and issuer/sector concentration review, individual suitability, independent oversight, escalation and audit logs. Do not rotate into unsuitable or unsupported alternatives merely to equalize recommendations. Original example: 60 clients are suitable for fund A but total demand exceeds internal capacity; check limits, explain constraints and seek genuinely suitable alternatives or defer under fair policy. Surveillance alerts require review, not automatic findings. Distinguish concentration risk, fair allocation, conflicts and deliberate market deception."
+    }
+  ],
+  "client-duties": [
+    {
+      "title": "5.1 III(A) — Loyalty, prudence and care|5.1 III(A) — Loyalty, prudence and care",
+      "text": "Loyalty đặt lợi ích khách trước lợi ích bản thân và employer; prudence dùng phán đoán thận trọng theo hoàn cảnh; care thực hiện trách nhiệm với sự cẩn trọng thích hợp. Xác định ai là khách thật và người thụ hưởng: quản lý pension fund phải xem quyền lợi participants/beneficiaries chứ không chỉ người tuyển mình. Nếu chỉ làm execution, nghĩa vụ phù hợp với chức năng và thỏa thuận; CFA không tự tạo legal fiduciary status cho mọi role. Case: sponsor muốn dùng tài sản hưu trí hỗ trợ công ty mẹ dù risk/return không phù hợp, manager phải đánh giá độc lập theo mục tiêu quỹ. Thua lỗ không tự chứng minh thiếu prudence; xem quy trình ex ante, portfolio fit, fees, liquidity và alternatives. Không coi client instruction là phép miễn mọi nghĩa vụ.|Loyalty puts client interests above personal and employer interests; prudence uses considered judgment under circumstances; care demands appropriate diligence in carrying out duties. Identify the actual client and beneficiaries: a pension manager considers participants rather than merely the hiring sponsor. Execution-only responsibilities reflect function and agreement; CFA does not automatically impose legal fiduciary status on every role. Original case: a sponsor wants retirement assets used to support its parent despite unsuitable risk/return; the manager evaluates independently against fund objectives. Loss alone does not establish imprudence; examine ex-ante process, portfolio fit, costs, liquidity and alternatives. Client instructions do not waive all duties."
+    },
+    {
+      "title": "5.2 Best execution, soft dollars và directed brokerage|5.2 Best execution, soft dollars and directed brokerage",
+      "text": "Best execution hướng tới giá trị thực hiện tốt cho khách trong ràng buộc, không chỉ commission thấp nhất: xét spread, liquidity, execution quality, timing, settlement và tổng chi phí. Soft dollars sử dụng commission của khách để mua research/dịch vụ; phải có lợi ích tương ứng cho khách, chi phí hợp lý, tuân luật và công bố phù hợp. Ví dụ broker A phí 80, broker B phí 100, B cung cấp research hữu ích cho tài khoản và execution tương đương; không tự kết luận B sai, phải đánh giá giá trị và chi phí. Nếu phần phí tăng trả tiền thuê văn phòng cá nhân manager thì không phù hợp. Directed brokerage do khách yêu cầu khác việc manager tự chuyển lệnh để lấy referral; xác nhận lợi ích người thụ hưởng, giải thích trade-off execution và ghi chỉ dẫn. Không dùng tài sản khách để mua lợi ích riêng.|Best execution seeks valuable execution for the client within constraints, not just lowest commission: consider spreads, liquidity, execution quality, timing, settlement and total costs. Soft dollars use client commissions for research/services; benefits to clients must justify reasonable costs under law and appropriate disclosure. Example: broker A charges80, B charges100 with useful account research and equivalent execution; B is not automatically wrong, but value and cost need review. Extra fees paying a manager's private office costs are inappropriate. Client-directed brokerage differs from a manager diverting orders for referrals; confirm beneficiary benefit, explain execution tradeoffs and document instructions. Client assets are not personal benefits."
+    },
+    {
+      "title": "5.3 Custody, proxy voting và trách nhiệm người thụ hưởng|5.3 Custody, proxy voting and beneficiary responsibilities",
+      "text": "Custody là giữ hoặc kiểm soát tài sản khách. Tách tài sản khách khỏi firm và cá nhân; đối chiếu holdings/cash, ghi giao dịch, báo nơi lưu giữ và biến động tài sản. Guidance khuyến nghị statement chi tiết ít nhất hàng quý khi có control, không thay thế yêu cầu pháp luật chặt hơn. Proxy voting là quyền biểu quyết gắn với tài sản khách; đánh giá vấn đề có ảnh hưởng kinh tế, tránh bỏ phiếu theo lợi ích banking/employer. Có thể cân nhắc chi phí so lợi ích khi không bỏ phiếu mọi proxy, công bố policy. Case: biểu quyết sáp nhập chỉ để bảo vệ hợp đồng tư vấn firm là conflict. Sử dụng independent voting review và lưu lý do.|Custody is holding or controlling client assets. Segregate assets from firm and personal holdings; reconcile securities/cash, document transactions and communicate location and movements. Guidance recommends detailed at-least-quarterly statements when controlling assets, without overriding stricter law. Proxy voting is an economic right attached to client holdings; consider material issues rather than banking/employer interests. Cost-benefit analysis may justify not voting every proxy; disclose policy. Original case: vote on a merger solely to protect the firm's advisory contract, creating a conflict. Use independent voting review and documented rationale."
+    },
+    {
+      "title": "5.4 III(B) — Fair dealing trong nghiên cứu và dịch vụ|5.4 III(B) — Fair dealing in research and services",
+      "text": "Fair không đồng nghĩa identical: có thể có tier dịch vụ công bố trước, nhưng không dùng tier để cho khách ưu tiên hưởng material recommendation trước khách phù hợp khác. Phân phối research bằng quy trình cho khách phù hợp cơ hội tiếp cận công bằng; không bắt buộc từng người đọc cùng giây. Thay đổi khuyến nghị phải được truyền đến khách bị ảnh hưởng, đặc biệt người từng nhận khuyến nghị cũ; nếu họ đặt lệnh dựa trên thông tin cũ, thông báo thay đổi trước thực hiện khi phù hợp. Case: manager báo Buy riêng cho khách trả phí cao để họ mua trước, rồi mới gửi nhóm còn lại. Fair dealing không được chữa bằng disclosure hay consent cho policy rõ ràng bất công. Premium service có thể bao gồm thêm cuộc gặp hoặc báo cáo riêng sau khi thông tin đã được phân phối công bằng.|Fair does not mean identical: disclosed service tiers may differ, but cannot give favored clients an unfair first opportunity on material recommendations. Distribute research through processes offering suitable recipients fair access; simultaneous reading by everyone is impossible. Communicate recommendation changes to affected clients, especially prior recipients; where appropriate inform a client trading on stale advice before execution. Original case: a manager privately sends Buy to high-fee clients so they can buy before others. Disclosure or consent does not cure manifestly unfair allocation. Premium services may include additional meetings or tailored detail after fair dissemination."
+    },
+    {
+      "title": "5.5 Trade allocation: oversubscription và partial fills|5.5 Trade allocation: oversubscription and partial fills",
+      "text": "Thiết lập allocation trước khi biết giá thực hiện: xác định accounts phù hợp, requested quantities, mandate limits, round lots, quy tắc xử lý phần dư, ghi exception. Ví dụ IPO 600 shares, ba account phù hợp yêu cầu 500,300,200 (tổng1.000). Pro rata theo nhu cầu đã xác định: 300,180,120 nếu cho phép lô10; tổng600. Nếu lô100 bắt buộc, quy tắc round-lot và tie-break công bằng đã định trước; không tự ý ưu tiên khách sau khi thấy lời. Account cá nhân của manager và gia đình không được lấy allocation khi thiếu cho khách; family account được quản lý và đối xử như client thực sự không nên tự động loại chỉ vì quan hệ gia đình. Với block order partial fills, dùng chính sách nhất quán và average execution price phù hợp, không cherry-pick trade tốt cho account ưu ái. Không chia đều số shares nếu demand hoặc suitability khác.|Set allocation before execution outcomes are known: identify suitable accounts, requested quantities, mandate limits, round lots, residual rules and documented exceptions. Example: IPO600 shares, eligible requests500,300,200 (total1000). Pro rata gives300,180,120 if lot10 is permitted; total600. For mandatory lots of100, use a predetermined equitable round-lot and tie-break policy, not post-profit favoritism. Personal/immediate-family allocations should give way to clients in shortages; family accounts treated like genuine firm clients should not automatically be excluded because of the relationship. For partial block fills, apply consistent policy and appropriate average execution price rather than cherry-picking profitable trades. Equal share counts need not be fair when demand or suitability differs."
+    },
+    {
+      "title": "5.6 III(C) — Suitability, IPS và rủi ro toàn danh mục|5.6 III(C) — Suitability, IPS and portfolio risk",
+      "text": "Trong advisory relationship, thu thập mục tiêu lợi suất/rủi ro, financial circumstances và kinh nghiệm trước khuyến nghị; cập nhật khi hoàn cảnh đổi và định kỳ phù hợp. Investment Policy Statement (IPS) ghi objectives, liquidity, cash flows, horizon, taxes, legal constraints, unique preferences, investable assets và liabilities. Risk tolerance bao gồm willingness và ability; xem cả hai. Case: client có 200.000, cần 50.000 trong 6 tháng; trước tiên bảo vệ nhu cầu gần hạn, phần còn lại xét mục tiêu dài hạn. Một tài sản riêng lẻ volatility cao vẫn có thể phù hợp ở tỷ trọng nhỏ trong portfolio đa dạng; không chỉ xem risk từng mã. Đánh giá correlation, downside, concentration, leverage, liquidity và net costs. Dùng thông tin khách cung cấp thực sự, ghi giới hạn nếu thiếu và không tự giả định tài sản ngoài phạm vi. Written IPS là phương pháp khuyến nghị thực hiện nghĩa vụ, không thay thế judgment.|In an advisory relationship, establish return/risk goals, financial circumstances and experience before recommendations; update when circumstances change and at appropriate intervals. An IPS records objectives, liquidity, cash flows, horizon, tax, legal constraints, unique preferences, investable assets and liabilities. Risk tolerance involves willingness and ability; examine both. Original case: client has200,000 and needs50,000 in six months; protect near-term needs first, then assess long-term assets. A volatile standalone asset may be suitable at a small weight within a diversified portfolio. Consider correlation, downside, concentration, leverage, liquidity and net costs. Use information actually supplied, document limitations and avoid inventing outside assets. A written IPS is a recommended implementation practice, not a replacement for judgment."
+    },
+    {
+      "title": "5.7 Unsolicited trades và pooled fund mandates|5.7 Unsolicited trades and pooled fund mandates",
+      "text": "Khách yêu cầu trade trái IPS: không thực hiện ngay; giải thích mismatch và tác động, yêu cầu xác nhận rằng đã hiểu và hành động trái advice. Nếu ảnh hưởng trọng yếu, xem lại IPS để phản ánh mục tiêu/rủi ro thực; không sửa IPS hình thức để hợp thức hóa một trade. Nếu khách vẫn nhất quyết mà không sửa mandate, đánh giá có thể tiếp tục advisory relationship hay cần giới hạn/chấm dứt theo hợp đồng và luật. Execution-only khác advisory, vẫn có duties khác. Manager của pooled fund theo mandate phải tuân mục tiêu và ràng buộc fund; không tự có trách nhiệm xác định suitability cho mọi người mua fund nếu không có advisory relationship. Adviser giới thiệu fund cho khách mới là người đánh giá phù hợp với khách. Ví dụ quỹ large-cap dividend không tự chuyển phần lớn sang speculative small caps dù kỳ vọng return cao.|For client-initiated trades inconsistent with the IPS, pause; explain mismatch and impact, and obtain acknowledgment that the request is against advice. If materially affecting the portfolio, revisit the IPS to reflect genuine goals and risk, not merely to legitimize a trade. If a client insists while rejecting a mandate change, reassess continuation or limitation of the advisory relationship under contract and law. Execution-only differs from advice but other duties remain. A pooled-fund manager follows fund objectives and constraints; without an advisory relationship, the manager does not assess suitability for every purchaser. The recommending adviser assesses the client's fit. A large-cap dividend fund cannot shift predominantly into speculative small caps simply for higher expected returns."
+    },
+    {
+      "title": "5.8 III(D) — Performance presentation và selection bias|5.8 III(D) — Performance presentation and selection bias",
+      "text": "Khi giao tiếp performance, nỗ lực hợp lý bảo đảm công bằng, chính xác và đầy đủ. Nêu period, currency, calculation basis, fees, benchmark và giả định trọng yếu; phân biệt realized, hypothetical, backtested và model returns. Ví dụ hai portfolio cùng vốn đầu kỳ100, không external flows: A kết thúc120, B80. Chỉ công bố A20% như thành tích của cả strategy là misleading; aggregate return=(120+80)/200−1=0%. Không gọi phép tính này là GIPS composite đầy đủ: composite cần quy tắc inclusion và weighting phù hợp, xử lý flows và historical portfolios. Cherry-picking, survivorship bias, benchmark mismatch và annualization sai có thể làm kết quả đẹp giả tạo. Gross10% và phí2% vốn cuối trước phí cho net7,8%; nêu fee basis. Giữ supporting records, cung cấp chi tiết khi được yêu cầu, sửa lỗi. GIPS là bộ chuẩn riêng về presentation, không tự động bắt buộc mọi firm theo III(D); không claim compliance nếu chưa đáp ứng.|When communicating performance, make reasonable efforts toward fair, accurate and complete presentation. State period, currency, calculation basis, fees, benchmark and material assumptions; distinguish realized, hypothetical, backtested and model returns. Example: two portfolios start100 each with no flows, A ends120, B80. Advertising A's20% as the strategy result misleads; aggregate return=(120+80)/200−1=0%. This is not a complete GIPS composite calculation: composites require proper inclusion and weighting, treatment of flows and historical portfolios. Cherry-picking, survivorship, benchmark mismatch and wrong annualization can distort results. Gross10% and fee2% of pre-fee ending value yield net7.8%; state fee basis. Keep support, provide detail when requested and correct errors. GIPS is a separate presentation framework, not automatically required of all firms by III(D); do not claim compliance without meeting requirements."
+    },
+    {
+      "title": "5.9 III(E) — Confidentiality, ngoại lệ và dữ liệu số|5.9 III(E) — Confidentiality, exceptions and digital data",
+      "text": "Bảo mật áp dụng cho thông tin nhận được trong quan hệ chuyên môn với khách hiện tại, cũ và tiềm năng. Các ngoại lệ gồm thông tin về hoạt động bất hợp pháp của khách, luật yêu cầu công bố, hoặc khách cho phép. Luật áp dụng vẫn chi phối: nếu luật cấm tiết lộ ngay cả khi nghi illegal activity, tuân luật và hỏi counsel; không công bố công khai theo ý mình. Khi được yêu cầu hỗ trợ CFA Professional Conduct investigation, hợp tác theo quy định và giới hạn luật. Case: former client có kế hoạch chuyển tài sản, không được tiết lộ cho bạn bè để bán dịch vụ. Consent phải đúng scope; dùng need-to-know, encryption, access logs, kiểm tra người nhận, redaction và approved tools; không đưa dữ liệu định danh vào AI công cộng không được phép. Với vulnerable investor, cân nhắc trusted contact được khách chỉ định trước, không tự gọi bất kỳ người thân nào. Nếu gửi nhầm file, dừng lan truyền, báo compliance, xử lý theo luật và policy, ghi incident.|Confidentiality covers information from professional relationships with current, former and prospective clients. Exceptions concern client illegal activity, legally required disclosure or client authorization. Applicable law still governs: if it prohibits disclosure even for suspected illegal activity, comply and consult counsel rather than publish independently. Cooperate with CFA Professional Conduct investigations subject to governing law. Original case: do not share a former client's transfer plans with friends for sales leads. Consent is scoped; use need-to-know access, encryption, logs, recipient checks, redaction and approved tools. Do not upload identifiable data to unauthorized public AI. For vulnerable investors, consider a previously authorized trusted contact rather than any relative. If a file is misdirected, contain, notify compliance, follow law/policy and log the incident."
+    },
+    {
+      "title": "5.10 Case tích hợp — Nền tảng khuyến nghị và phân bổ|5.10 Integrated case — Recommendation and allocation platform",
+      "text": "Giả định platform có khách A cần tiền sau 6 tháng, B đầu tư 10 năm, C có mandate không mua cổ phiếu. Hệ thống nhận private earnings forecast trọng yếu từ issuer và đề xuất mua cho B; sales muốn gửi trước khách phí cao; marketing chỉ chọn portfolio B có lãi; nhân viên muốn đưa hồ sơ A lên AI không được phép. Phân tích từng hành vi: II(A) dừng recommendation dựa trên MNPI; III(C) suitability/mandate loại A hoặc C nếu sản phẩm không phù hợp; III(B) phân phối research và allocation công bằng; III(D) presentation đầy đủ; III(E) bảo mật; III(A) đặt lợi ích khách trước fee. Nếu thông tin đã công khai hợp lệ và B phù hợp, recommendation có thể được xem lại với reasonable basis. Không tự động chuyển sang mã thứ hai nếu không có căn cứ. Workflow kiểm soát: data provenance→MNPI gate→suitability→capacity/constraints→fair distribution→execution review→performance/reporting→audit. Mỗi gate có quyền dừng, không chỉ cảnh báo để đạt doanh thu.|Suppose a platform serves A needing cash in six months, B investing for ten years and C with a no-equity mandate. It receives a material private earnings forecast and recommends a purchase to B; sales seeks early access for high-fee clients; marketing selects only profitable B; an employee wants to upload A's records to unauthorized AI. Analyze separately: II(A) stop MNPI-based recommendations; III(C) exclude A or C when unsuitable or prohibited; III(B) distribute research and allocations fairly; III(D) present complete performance; III(E) protect confidentiality; III(A) prioritize client interests over fees. Once properly public and B is suitable, reconsider with adequate research. Do not switch to a second ticker without a basis. Controls: provenance→MNPI gate→suitability→capacity/constraints→fair distribution→execution review→reporting→audit. Each gate can stop action, not merely warn while revenue takes precedence."
+    }
+  ]
+},eth2Practice={
+  "mnpi": [
+    {
+      "id": "q2027-eth2-01",
+      "standard": "II(A)",
+      "question": "CFO xác nhận riêng hợp đồng chiếm70% doanh thu bị hủy, chưa công bố. Analyst nên làm gì?|CFO privately confirms cancellation of a contract representing70% of revenue. Not public. Appropriate action?",
+      "options": [
+        "Bán nhỏ trước|Sell a small amount",
+        "Dừng giao dịch/khuyến nghị và báo compliance|Stop trading/recommendation and consult compliance",
+        "Báo bạn bè mua put|Tell friends to buy puts"
+      ],
+      "correct": 1,
+      "explanation": "Quy mô giao dịch không loại nghĩa vụ.|Trade size does not remove the duty."
+    },
+    {
+      "id": "q2027-eth2-02",
+      "standard": "II(A)",
+      "question": "Webinar chỉ mời 20 analyst công bố forecast trọng yếu. Tin đã public chưa?|Invitation-only webinar for20 analysts reveals material forecasts. Is it public?",
+      "options": [
+        "Chưa, cần phổ biến rộng|Not yet; broad availability needed",
+        "Có vì nhiều người nghe|Yes, multiple listeners",
+        "Có nếu ghi âm|Yes if recorded"
+      ],
+      "correct": 0,
+      "explanation": "Selective disclosure khác public.|Selective disclosure differs from public."
+    },
+    {
+      "id": "q2027-eth2-03",
+      "standard": "II(A)",
+      "question": "Analyst suy luận từ giá công khai và dữ kiện riêng không trọng yếu, có log. Phương pháp?|Analyst infers conclusion from public prices and nonmaterial private facts, documented. Method?",
+      "options": [
+        "Insider trading necessarily",
+        "Market manipulation necessarily",
+        "Mosaic theory"
+      ],
+      "correct": 2,
+      "explanation": "Mosaic cho phép tự suy luận từ nguồn phù hợp.|Mosaic permits inference from permissible inputs."
+    },
+    {
+      "id": "q2027-eth2-04",
+      "standard": "II(A)",
+      "question": "Team M&A nhận MNPI hợp lệ theo NDA. Dùng để định giá deal trong phạm vi được phép?|M&A team receives MNPI legitimately under NDA. May it use it for authorized deal valuation?",
+      "options": [
+        "Có, đúng mục đích thỏa thuận|Yes, within agreed purpose",
+        "Không, mọi use đều cấm|No, all use banned",
+        "Có và được giao dịch cá nhân|Yes, including personal trades"
+      ],
+      "correct": 0,
+      "explanation": "Due diligence được phép không mở quyền giao dịch ngoài phạm vi.|Authorized diligence does not permit outside trading."
+    },
+    {
+      "id": "q2027-eth2-05",
+      "standard": "II(A)",
+      "question": "Thấy giá tăng sau tin đồn bí mật. Có thể bỏ restricted list ngay?|Price rises after a confidential rumor. Remove restrictions immediately?",
+      "options": [
+        "Có nếu giá tăng5%|Yes if price rises5%",
+        "Có sau đúng1 giờ|Yes after exactly1 hour",
+        "Không, kiểm public dissemination và clearance|No; verify dissemination and clearance"
+      ],
+      "correct": 2,
+      "explanation": "Giá không chứng minh tin đã public.|Price does not establish public status."
+    },
+    {
+      "id": "q2027-eth2-06",
+      "standard": "II(B)",
+      "question": "Manager công bố hợp đồng giả để kích thích mua mã đang nắm. Standard trực tiếp?|Manager publishes a fictitious contract to induce purchases of a holding. Direct standard?",
+      "options": [
+        "III(C) only",
+        "II(B)",
+        "VII(B)"
+      ],
+      "correct": 1,
+      "explanation": "Thông tin sai nhằm đánh lừa thị trường.|False information intended to mislead the market."
+    },
+    {
+      "id": "q2027-eth2-07",
+      "standard": "II(B)",
+      "question": "Quỹ bán tài sản đáp ứng redemption, giá giảm. Có tự động là manipulation?|Fund sells to meet redemptions; price falls. Automatically manipulation?",
+      "options": [
+        "Có vì giá giảm|Yes because price falls",
+        "Có nếu quỹ lớn|Yes if fund is large",
+        "Không, xem ý định và mục đích hợp lệ|No; examine intent and legitimate purpose"
+      ],
+      "correct": 2,
+      "explanation": "Market impact không tự đồng nghĩa manipulation.|Market impact does not itself establish manipulation."
+    },
+    {
+      "id": "q2027-eth2-08",
+      "standard": "II(B)",
+      "question": "Hệ thống phát alert giao dịch bất thường. Bước phù hợp?|Surveillance flags unusual trading. Appropriate response?",
+      "options": [
+        "Tự động kết tội|Automatically declare guilt",
+        "Review bằng chứng, rationale, escalation|Review evidence, rationale and escalate",
+        "Bỏ qua vì algorithm|Ignore because algorithm"
+      ],
+      "correct": 1,
+      "explanation": "Alert là chỉ dấu cần review.|Alerts are indicators requiring review."
+    },
+    {
+      "id": "q2027-eth2-09",
+      "standard": "II(B)",
+      "question": "Nhiều khách cùng phù hợp mã thanh khoản thấp. Cách xử lý?|Many clients are suitable for an illiquid security. Appropriate control?",
+      "options": [
+        "Đánh giá capacity và suitability, dùng policy công bằng|Assess capacity and suitability under fair policy",
+        "Luân phiên mã không cần research|Rotate without research",
+        "Bỏ giới hạn để tăng phí|Ignore limits to increase fees"
+      ],
+      "correct": 0,
+      "explanation": "Không hy sinh suitability để giảm concentration.|Do not sacrifice suitability to reduce concentration."
+    }
+  ],
+  "client-duties": [
+    {
+      "id": "q2027-eth2-10",
+      "standard": "III(A)",
+      "question": "Pension sponsor muốn manager chọn tài sản lợi cho sponsor nhưng hại beneficiaries. Ưu tiên ai?|Pension sponsor wants an investment benefiting sponsor but harming beneficiaries. Priority?",
+      "options": [
+        "Sponsor always",
+        "Participants/beneficiaries",
+        "Manager's bonus"
+      ],
+      "correct": 1,
+      "explanation": "Xác định actual client và beneficiary.|Identify the actual client and beneficiaries."
+    },
+    {
+      "id": "q2027-eth2-11",
+      "standard": "III(A)",
+      "question": "Broker phí cao hơn nhưng execution tốt hơn, lợi ích khách vượt chi phí. Điều đúng?|Higher commission broker provides better execution and client benefit exceeding costs. Correct?",
+      "options": [
+        "Luôn vi phạm vì phí cao|Always violates due to fee",
+        "Luôn chọn nếu quen biết|Always choose if a friend",
+        "Có thể phù hợp sau đánh giá|May be appropriate after review"
+      ],
+      "correct": 2,
+      "explanation": "Best execution xét tổng giá trị.|Best execution considers overall value."
+    },
+    {
+      "id": "q2027-eth2-12",
+      "standard": "III(A)",
+      "question": "Dùng commission khách trả vacation riêng. Hành vi?|Use client commissions to pay personal vacation. Conduct?",
+      "options": [
+        "Vi phạm loyalty|Violates loyalty",
+        "Phù hợp nếu disclosure|Permitted if disclosed",
+        "Phù hợp nếu lợi suất cao|Permitted if returns high"
+      ],
+      "correct": 0,
+      "explanation": "Chi phí cá nhân không phục vụ khách.|Personal expense does not benefit clients."
+    },
+    {
+      "id": "q2027-eth2-13",
+      "standard": "III(A)",
+      "question": "Khách chỉ định broker cụ thể. Manager nên?|Client directs a specific broker. Manager should?",
+      "options": [
+        "Bỏ mọi nghĩa vụ|Ignore all duties",
+        "Tự chuyển cả khách khác sang broker|Move all other clients too",
+        "Giải thích execution trade-off, ghi chỉ dẫn và lợi ích|Explain execution tradeoff and document instruction/benefit"
+      ],
+      "correct": 2,
+      "explanation": "Directed brokerage không là giấy phép cho mọi tài khoản.|Directed brokerage does not authorize every account."
+    },
+    {
+      "id": "q2027-eth2-14",
+      "standard": "III(A)",
+      "question": "Proxy vote có chi phí lớn hơn lợi ích khách. Điều nào đúng?|Proxy voting cost exceeds client benefit. Correct?",
+      "options": [
+        "Có thể không vote nếu đánh giá hợp lý và theo policy|May abstain after reasoned assessment under policy",
+        "Luôn vote mọi proxy|Always vote every proxy",
+        "Vote theo lợi ích firm|Vote for firm interest"
+      ],
+      "correct": 0,
+      "explanation": "Đánh giá economic value cho khách.|Assess economic value to clients."
+    },
+    {
+      "id": "q2027-eth2-15",
+      "standard": "III(B)",
+      "question": "Research thay đổi Sell, khách VIP được báo trước để bán. Kết luận?|Research changes to Sell; VIPs told first to sell. Conclusion?",
+      "options": [
+        "Được nếu trả phí cao|Permitted with high fees",
+        "Vi phạm fair dealing|Violates fair dealing",
+        "Được nếu công bố tier|Permitted if tier disclosed"
+      ],
+      "correct": 1,
+      "explanation": "Tier không cho phép ưu tiên bất công.|Tiers do not permit unfair priority."
+    },
+    {
+      "id": "q2027-eth2-16",
+      "standard": "III(B)",
+      "question": "Premium tier thêm meeting sau khi research phát công bằng. Hành vi?|Premium tier adds meetings after fair research dissemination. Conduct?",
+      "options": [
+        "Có thể phù hợp|May be appropriate",
+        "Luôn vi phạm|Always violates",
+        "Phải cho VIP nhận trước|Must send to VIP first"
+      ],
+      "correct": 0,
+      "explanation": "Fair không đồng nghĩa dịch vụ giống nhau.|Fair does not mean identical services."
+    },
+    {
+      "id": "q2027-eth2-17",
+      "standard": "III(B)",
+      "question": "IPO600 shares; requests500,300,200; pro rata, lô10. Allocation?|IPO600 shares; requests500,300,200; pro rata, lot10. Allocation?",
+      "options": [
+        "200, 200, 200",
+        "300, 180, 120",
+        "500, 100, 0"
+      ],
+      "correct": 1,
+      "explanation": "600/1000=0,6; nhân từng request.|600/1000=0.6; multiply each request."
+    },
+    {
+      "id": "q2027-eth2-18",
+      "standard": "III(B)",
+      "question": "Family account được quản lý như client bình thường. Có tự động loại khỏi IPO thiếu cung?|Family account managed like ordinary firm clients. Automatically exclude from oversubscribed IPO?",
+      "options": [
+        "Có, mọi family account đều loại|Yes, all family accounts excluded",
+        "Luôn ưu tiên|Always prioritize",
+        "Không, đối xử theo policy như client thật|No; apply client policy fairly"
+      ],
+      "correct": 2,
+      "explanation": "Phân biệt personal allocation và genuine client account.|Distinguish personal allocation from genuine client account."
+    },
+    {
+      "id": "q2027-eth2-19",
+      "standard": "III(B)",
+      "question": "Sau khi block order khớp, manager chọn giá tốt cho account ưu ái. Hành vi?|After block fill, manager assigns best prices to favored account. Conduct?",
+      "options": [
+        "Phù hợp nếu account lớn|Permitted for large account",
+        "Cherry-picking, vi phạm fair dealing|Cherry-picking, violates fair dealing",
+        "Phù hợp nếu cuối kỳ|Permitted at period end"
+      ],
+      "correct": 1,
+      "explanation": "Allocation không được chọn sau khi biết kết quả để thiên vị.|Do not allocate after outcomes to favor accounts."
+    },
+    {
+      "id": "q2027-eth2-20",
+      "standard": "III(C)",
+      "question": "Khách chịu rủi ro cao nhưng cần học phí 6 tháng. Chọn gì?|Client willing to take high risk but needs tuition in six months. Appropriate?",
+      "options": [
+        "Đầu tư toàn bộ vào quỹ khóa3 năm|Invest all in three-year lockup",
+        "Chỉ xét willingness|Consider willingness only",
+        "Bảo vệ nghĩa vụ ngắn hạn, đánh giá phần còn lại|Protect near-term obligation; assess remaining assets"
+      ],
+      "correct": 2,
+      "explanation": "Ability/liquidity cũng quan trọng.|Ability and liquidity matter."
+    },
+    {
+      "id": "q2027-eth2-21",
+      "standard": "III(C)",
+      "question": "Tài sản volatility cao có luôn unsuitable?|Is a high-volatility asset always unsuitable?",
+      "options": [
+        "Không, xem portfolio và mục tiêu|No; assess portfolio and goals",
+        "Có, mọi trường hợp|Yes, always",
+        "Không cần xét khách|No need for client assessment"
+      ],
+      "correct": 0,
+      "explanation": "Risk của tài sản riêng khác portfolio fit.|Standalone risk differs from portfolio fit."
+    },
+    {
+      "id": "q2027-eth2-22",
+      "standard": "III(C)",
+      "question": "Khách yêu cầu giao dịch trái IPS, ảnh hưởng trọng yếu. Hành động đầu?|Client requests a materially unsuitable trade outside IPS. First action?",
+      "options": [
+        "Thực hiện ngay|Execute immediately",
+        "Sửa IPS chỉ để hợp thức hóa|Alter IPS merely to legitimize it",
+        "Dừng, giải thích mismatch và xem lại IPS phù hợp|Pause, explain mismatch and appropriately revisit IPS"
+      ],
+      "correct": 2,
+      "explanation": "Unsolicited không miễn suitability.|Unsolicited requests do not waive suitability."
+    },
+    {
+      "id": "q2027-eth2-23",
+      "standard": "III(C)",
+      "question": "Manager quỹ large-cap dividend không tư vấn người mua riêng. Trách nhiệm chính?|Large-cap dividend fund manager has no advisory relationship with purchasers. Main duty?",
+      "options": [
+        "Đầu tư theo mandate quỹ|Invest according to fund mandate",
+        "Đánh giá mọi người mua fund riêng|Assess every purchaser individually",
+        "Tự đổi mandate khi có cơ hội|Change mandate freely"
+      ],
+      "correct": 0,
+      "explanation": "Adviser cá nhân chịu suitability của khách tư vấn.|Individual adviser assesses advisory-client suitability."
+    },
+    {
+      "id": "q2027-eth2-24",
+      "standard": "III(C)",
+      "question": "Khách mất việc, IPS cũ không còn phù hợp. Nên?|Client loses job and old IPS no longer fits. What should adviser do?",
+      "options": [
+        "Đợi kỳ review bất kể thay đổi|Wait for scheduled review regardless",
+        "Cập nhật circumstances và objectives|Update circumstances and objectives",
+        "Tăng rủi ro để bù lương|Raise risk to replace salary"
+      ],
+      "correct": 1,
+      "explanation": "Material life change cần review.|Material life changes warrant review."
+    },
+    {
+      "id": "q2027-eth2-25",
+      "standard": "III(D)",
+      "question": "Hai account vốn100 mỗi bên, cuối120 và80, không flows. Aggregate return?|Two accounts start100 each, end120 and80, no flows. Aggregate return?",
+      "options": [
+        "0%",
+        "20%",
+        "−20%"
+      ],
+      "correct": 0,
+      "explanation": "200/200−1=0%; không chọn account thắng.|200/200−1=0%; do not select only winner."
+    },
+    {
+      "id": "q2027-eth2-26",
+      "standard": "III(D)",
+      "question": "Backtest được mô tả như realized performance. Hành động sửa?|Backtest described as realized performance. Corrective action?",
+      "options": [
+        "Chỉ đổi font|Change font only",
+        "Xóa period thua lỗ|Remove losing periods",
+        "Ghi rõ hypothetical và assumptions, sửa report|Label hypothetical and assumptions; correct report"
+      ],
+      "correct": 2,
+      "explanation": "Phân biệt loại performance.|Distinguish performance types."
+    },
+    {
+      "id": "q2027-eth2-27",
+      "standard": "III(D)",
+      "question": "III(D) có bắt buộc mọi firm claim GIPS compliance không?|Does III(D) require every firm to claim GIPS compliance?",
+      "options": [
+        "Có, mọi firm|Yes, all firms",
+        "Không, GIPS là bộ chuẩn riêng|No; GIPS is a separate framework",
+        "Có nếu quỹ có lãi|Yes if profitable"
+      ],
+      "correct": 1,
+      "explanation": "III(D) yêu cầu presentation phù hợp, không tự áp GIPS claim.|III(D) governs presentation, not automatic GIPS claims."
+    },
+    {
+      "id": "q2027-eth2-28",
+      "standard": "III(E)",
+      "question": "Former client đã rời firm. Có được chia sẻ hồ sơ cho sales bên ngoài?|Former client left the firm. May records be shared with external sales?",
+      "options": [
+        "Có vì không còn khách|Yes, no longer client",
+        "Có nếu không thu phí|Yes if no fee",
+        "Không nếu không có ngoại lệ hợp lệ|No, absent a valid exception"
+      ],
+      "correct": 2,
+      "explanation": "Nghĩa vụ bảo mật tiếp tục.|Confidentiality continues."
+    },
+    {
+      "id": "q2027-eth2-29",
+      "standard": "III(E)",
+      "question": "Nghi client illegal activity nhưng luật cấm disclosure. Hành động?|Suspect client illegal activity but law prohibits disclosure. Action?",
+      "options": [
+        "Đăng hồ sơ công khai|Publish records",
+        "Tuân luật, hỏi counsel/compliance|Follow law and consult counsel/compliance",
+        "Gửi cho bạn bè|Send to friends"
+      ],
+      "correct": 1,
+      "explanation": "Ngoại lệ CFA không lấn luật áp dụng.|CFA exceptions do not override governing law."
+    },
+    {
+      "id": "q2027-eth2-30",
+      "standard": "III(E)",
+      "question": "Adviser muốn dùng public AI không được phép để phân tích hồ sơ định danh. Hành động?|Adviser wants unauthorized public AI to analyze identifiable client records. Action?",
+      "options": [
+        "Không upload; dùng approved workflow và quyền phù hợp|Do not upload; use approved authorized workflow",
+        "Upload vì tiện|Upload for convenience",
+        "Upload nếu model miễn phí|Upload if model free"
+      ],
+      "correct": 0,
+      "explanation": "Confidentiality cần kiểm soát công cụ và quyền.|Confidentiality requires tool and access controls."
+    }
+  ]
+};
+  for(const u of Object.keys(eth2Sections)){const c=chapters.ethics[u];c.sections.push(...eth2Sections[u]);c.practice=[...(c.practice||[]),...eth2Practice[u]];c.refs=[...new Set([...(c.refs||[]),'eth2027',...["ethIIA","ethIIB","ethIIIA","ethIIIB","ethIIIC","ethIIID","ethIIIE"].filter(k=>u==='mnpi'?/^ethII[AB]$/.test(k):/^ethIII[ABCDE]$/.test(k))])];}
   window.CFA_TEXTBOOK={chapters,sources,formulas,formatEquation};
 })();

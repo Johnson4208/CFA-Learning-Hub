@@ -7688,5 +7688,652 @@ window.CFA_CONCEPT_DEPTH=[
       ]
     ],
     "crossLink": true
+  },
+  {
+    "course": "ethics",
+    "lesson": "mnpi",
+    "id": "ethics-materiality",
+    "title": "Materiality · Tính trọng yếu|Materiality",
+    "preview": "Thông tin đáng kể đối với quyết định đầu tư hợp lý.|Information significant to a reasonable investment decision.",
+    "text": "Thông tin đáng kể đối với quyết định đầu tư hợp lý. Xét bối cảnh, độ tin cậy, quy mô tương đối; không ngưỡng % chung.|Information significant to a reasonable investment decision. Consider context, reliability and relative size; no universal percentage threshold.",
+    "example": "Hủy hợp đồng chiếm70% doanh thu có thể trọng yếu.|Cancellation of70% revenue contract may be material.",
+    "aliases": [
+      "materiality",
+      "material information"
+    ],
+    "related": [
+      "mnpi-detail",
+      "mosaic-theory"
+    ],
+    "refs": [
+      [
+        "CFA Institute · Standard II-A",
+        "https://www.cfainstitute.org/standards/professionals/code-ethics-standards/standards-of-practice-ii-a"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "ethics",
+    "lesson": "mnpi",
+    "id": "ethics-selective-disclosure",
+    "title": "Selective disclosure · Công bố chọn lọc|Selective disclosure",
+    "preview": "Thông tin cung cấp cho nhóm giới hạn chưa chắc public.|Information given to a limited group need not be public.",
+    "text": "Thông tin cung cấp cho nhóm giới hạn chưa chắc public. Xét general accessibility và cơ hội tiếp nhận; giá biến động không chứng minh công bố.|Information given to a limited group need not be public. Assess general access and opportunity to receive; price moves do not establish dissemination.",
+    "example": "Private analyst webinar chưa công khai.|Private analyst webinar is not broad disclosure.",
+    "aliases": [
+      "selective disclosure",
+      "invitation-only"
+    ],
+    "related": [
+      "public-dissemination",
+      "mnpi-detail"
+    ],
+    "refs": [
+      [
+        "CFA Institute · Standard II-A",
+        "https://www.cfainstitute.org/standards/professionals/code-ethics-standards/standards-of-practice-ii-a"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "ethics",
+    "lesson": "mnpi",
+    "id": "ethics-wall-crossing",
+    "title": "Wall crossing · Tiếp nhận thông tin qua rào chắn|Wall crossing",
+    "preview": "Quy trình tiếp nhận confidential information có kiểm soát.|Controlled receipt of confidential information.",
+    "text": "Quy trình tiếp nhận confidential information có kiểm soát. Giới hạn mục đích, access và trading; clearance qua compliance.|Controlled receipt of confidential information. Restrict purpose, access and trading; compliance clearance.",
+    "example": "M&A team nhận forecast để định giá deal, không dùng giao dịch.|M&A team receives forecasts for deal valuation, not trading.",
+    "aliases": [
+      "wall crossing",
+      "Wall crossing"
+    ],
+    "related": [
+      "ethics-firewall",
+      "mnpi-detail"
+    ],
+    "refs": [
+      [
+        "CFA Institute · Standard II-A",
+        "https://www.cfainstitute.org/standards/professionals/code-ethics-standards/standards-of-practice-ii-a"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "ethics",
+    "lesson": "mnpi",
+    "id": "ethics-expert-network",
+    "title": "Expert networks · Mạng lưới chuyên gia|Expert networks",
+    "preview": "Nguồn kiến thức ngành có thể hỗ trợ research nhưng có giới hạn.|Industry expertise can support research subject to boundaries.",
+    "text": "Nguồn kiến thức ngành có thể hỗ trợ research nhưng có giới hạn. Kiểm quyền cung cấp, confidentiality và MNPI; dừng khi vượt phạm vi.|Industry expertise can support research subject to boundaries. Check authorization, confidentiality and MNPI; stop when boundaries are crossed.",
+    "example": "Phỏng vấn chuyên gia về trend công khai, không xin forecast bí mật.|Interview experts about public trends, not confidential forecasts.",
+    "aliases": [
+      "expert networks",
+      "expert network"
+    ],
+    "related": [
+      "mosaic-theory",
+      "mnpi-detail"
+    ],
+    "refs": [
+      [
+        "CFA Institute · Standard II-A",
+        "https://www.cfainstitute.org/standards/professionals/code-ethics-standards/standards-of-practice-ii-a"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "ethics",
+    "lesson": "mnpi",
+    "id": "ethics-market-manipulation",
+    "title": "Market manipulation · Thao túng thị trường|Market manipulation",
+    "preview": "Tạo tín hiệu sai để đánh lừa thị trường về giá/volume.|Creating deceptive market signals about price or volume.",
+    "text": "Tạo tín hiệu sai để đánh lừa thị trường về giá/volume. Phân biệt information-based và transaction-based; intent và facts quan trọng, market impact thật không tự vi phạm.|Creating deceptive market signals about price or volume. Distinguish information- and transaction-based forms; intent and facts matter, genuine impact alone is not a violation.",
+    "example": "Bịa hợp đồng để kích thích mua là dấu hiệu vi phạm.|Fabricating a contract to induce purchases raises a violation.",
+    "aliases": [
+      "market manipulation",
+      "manipulation"
+    ],
+    "related": [
+      "ethics-misrepresentation",
+      "ethics-market-impact"
+    ],
+    "refs": [
+      [
+        "CFA Institute · Standard II-B",
+        "https://www.cfainstitute.org/standards/professionals/code-ethics-standards/standards-of-practice-ii-b"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "ethics",
+    "lesson": "mnpi",
+    "id": "ethics-information-manipulation",
+    "title": "Information-based manipulation · Thao túng qua thông tin|Information-based manipulation",
+    "preview": "Thông tin sai được dùng nhằm đánh lừa người tham gia thị trường.|False communications intended to mislead market participants.",
+    "text": "Thông tin sai được dùng nhằm đánh lừa người tham gia thị trường. Phân biệt forecast có evidence với quảng bá gian dối; kiểm nguồn và assumptions.|False communications intended to mislead market participants. Distinguish evidence-based forecasts from fraudulent promotion; verify sources and assumptions.",
+    "example": "Thông báo doanh thu giả là red flag.|A fabricated revenue announcement is a red flag.",
+    "aliases": [
+      "information manipulation",
+      "information-based manipulation",
+      "Pump-and-dump"
+    ],
+    "related": [
+      "ethics-market-manipulation",
+      "ethics-misrepresentation"
+    ],
+    "refs": [
+      [
+        "CFA Institute · Standard II-B",
+        "https://www.cfainstitute.org/standards/professionals/code-ethics-standards/standards-of-practice-ii-b"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "ethics",
+    "lesson": "mnpi",
+    "id": "ethics-transaction-manipulation",
+    "title": "Transaction-based manipulation · Thao túng qua giao dịch|Transaction-based manipulation",
+    "preview": "Giao dịch hoặc lệnh tạo tín hiệu cung cầu giả.|Trades or orders creating deceptive supply-demand signals.",
+    "text": "Giao dịch hoặc lệnh tạo tín hiệu cung cầu giả. Wash trading liên quan giao dịch không đổi beneficial ownership; spoofing là lệnh đánh lừa; marking the close là tác động sai lệch giá đóng cửa. Alerts cần điều tra, không kết luận chỉ từ hình thức.|Trades or orders creating deceptive supply-demand signals. Wash trading involves no genuine ownership change; spoofing involves deceptive orders; marking the close distorts closing prices. Alerts require investigation, not conclusions by appearance.",
+    "example": "Khối lượng bất thường cần review rationale.|Unusual volume warrants rationale review.",
+    "aliases": [
+      "transaction manipulation",
+      "transaction-based manipulation",
+      "wash trading",
+      "spoofing",
+      "marking the close"
+    ],
+    "related": [
+      "ethics-market-manipulation",
+      "ethics-market-impact"
+    ],
+    "refs": [
+      [
+        "CFA Institute · Standard II-B",
+        "https://www.cfainstitute.org/standards/professionals/code-ethics-standards/standards-of-practice-ii-b"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "ethics",
+    "lesson": "mnpi",
+    "id": "ethics-market-impact",
+    "title": "Market impact · Tác động giá của giao dịch|Market impact",
+    "preview": "Giao dịch thật có thể làm giá thay đổi vì thanh khoản.|Genuine trading may move prices due to liquidity.",
+    "text": "Giao dịch thật có thể làm giá thay đổi vì thanh khoản. Không tự là manipulation; xét mục đích, liquidity và hành vi. Capacity limits và review giảm rủi ro.|Genuine trading may move prices due to liquidity. Not inherently manipulation; examine purpose, liquidity and conduct. Capacity limits and oversight reduce risk.",
+    "example": "Bán để trả redemption có thể làm giá giảm.|Redemption-driven selling may lower prices.",
+    "aliases": [
+      "market impact"
+    ],
+    "related": [
+      "ethics-market-manipulation",
+      "ethics-capacity"
+    ],
+    "refs": [
+      [
+        "CFA Institute · Standard II-B",
+        "https://www.cfainstitute.org/standards/professionals/code-ethics-standards/standards-of-practice-ii-b"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "ethics",
+    "lesson": "mnpi",
+    "id": "ethics-capacity",
+    "title": "Strategy capacity and concentration · Sức chứa chiến lược và tập trung|Strategy capacity and concentration",
+    "preview": "Capacity là khả năng triển khai strategy mà không làm giảm quá mức chất lượng thực hiện.|Capacity is strategy deployability without undue execution degradation.",
+    "text": "Capacity là khả năng triển khai strategy mà không làm giảm quá mức chất lượng thực hiện. Xét liquidity, size, aggregate exposure và suitability. Không ép thay thế mã không phù hợp.|Capacity is strategy deployability without undue execution degradation. Consider liquidity, size, aggregate exposure and suitability. Do not force unsuitable substitutions.",
+    "example": "Nhu cầu vượt capacity: review và phân bổ theo policy.|Demand exceeds capacity: review and allocate under policy.",
+    "aliases": [
+      "capacity assessment",
+      "concentration risk",
+      "capacity"
+    ],
+    "related": [
+      "ethics-market-impact",
+      "fair-dealing"
+    ],
+    "refs": [
+      [
+        "CFA Institute · Standard II-B",
+        "https://www.cfainstitute.org/standards/professionals/code-ethics-standards/standards-of-practice-ii-b"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "ethics",
+    "lesson": "client-duties",
+    "id": "ethics-loyalty-prudence",
+    "title": "Loyalty, prudence and care · Trung thành, thận trọng và cẩn trọng|Loyalty, prudence and care",
+    "preview": "Ưu tiên khách và thực hiện nhiệm vụ cẩn trọng phù hợp vai trò.|Prioritize clients and perform duties carefully in context.",
+    "text": "Ưu tiên khách và thực hiện nhiệm vụ cẩn trọng phù hợp vai trò. Xem beneficiary, mục tiêu, risk, fees và process trước quyết định. Không bảo đảm lợi nhuận.|Prioritize clients and perform duties carefully in context. Consider beneficiaries, objectives, risk, fees and ex-ante process. No guarantee of profits.",
+    "example": "Không dùng pension assets để phục vụ sponsor.|Do not use pension assets to serve sponsor.",
+    "aliases": [
+      "loyalty",
+      "prudence",
+      "care"
+    ],
+    "related": [
+      "ethics-beneficiary",
+      "ethics-best-execution"
+    ],
+    "refs": [
+      [
+        "CFA Institute · Standard III-A",
+        "https://www.cfainstitute.org/standards/professionals/code-ethics-standards/standards-of-practice-iii-a"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "ethics",
+    "lesson": "client-duties",
+    "id": "ethics-beneficiary",
+    "title": "Beneficiary and fiduciary duty · Người thụ hưởng và nghĩa vụ tín thác|Beneficiary and fiduciary duty",
+    "preview": "Beneficiary là người hưởng lợi từ tài sản được quản lý.|A beneficiary receives benefits from managed assets.",
+    "text": "Beneficiary là người hưởng lợi từ tài sản được quản lý. Legal fiduciary duties tùy luật/role; III(A) đặt chuẩn hành vi tối thiểu, không tự biến mọi role thành fiduciary pháp lý.|A beneficiary receives benefits from managed assets. Legal fiduciary duties depend on law/role; III(A) sets minimum conduct, not universal legal fiduciary status.",
+    "example": "Pension participants khác employer sponsor.|Pension participants differ from employer sponsor.",
+    "aliases": [
+      "beneficiaries",
+      "beneficiary",
+      "fiduciary"
+    ],
+    "related": [
+      "ethics-loyalty-prudence",
+      "ethics-applicable-law"
+    ],
+    "refs": [
+      [
+        "CFA Institute · Standard III-A",
+        "https://www.cfainstitute.org/standards/professionals/code-ethics-standards/standards-of-practice-iii-a"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "ethics",
+    "lesson": "client-duties",
+    "id": "ethics-best-execution",
+    "title": "Best execution · Thực hiện giao dịch tối ưu|Best execution",
+    "preview": "Tối ưu giá trị thực hiện cho khách trong ràng buộc.|Seek execution value for clients within constraints.",
+    "text": "Tối ưu giá trị thực hiện cho khách trong ràng buộc. Xét spread, commission, liquidity, settlement và execution quality; không chỉ giá thấp nhất.|Seek execution value for clients within constraints. Consider spreads, commission, liquidity, settlement and quality; not cheapest price alone.",
+    "example": "Broker đắt hơn có thể phù hợp nếu lợi ích tương xứng.|A costlier broker may be suitable with commensurate benefit.",
+    "aliases": [
+      "best execution",
+      "execution quality"
+    ],
+    "related": [
+      "ethics-soft-dollars",
+      "ethics-directed-brokerage"
+    ],
+    "refs": [
+      [
+        "CFA Institute · Standard III-A",
+        "https://www.cfainstitute.org/standards/professionals/code-ethics-standards/standards-of-practice-iii-a"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "ethics",
+    "lesson": "client-duties",
+    "id": "ethics-soft-dollars",
+    "title": "Soft dollars / soft commissions · Chi phí nghiên cứu từ hoa hồng giao dịch|Soft dollars / soft commissions",
+    "preview": "Dùng commission khách để mua research/dịch vụ có lợi cho khách.|Use client commissions for research/services benefiting clients.",
+    "text": "Dùng commission khách để mua research/dịch vụ có lợi cho khách. Chi phí phải hợp lý so lợi ích, tuân luật và disclose phù hợp. Không tài trợ chi phí cá nhân.|Use client commissions for research/services benefiting clients. Costs must be justified by benefits, lawful and appropriately disclosed. No personal expenses.",
+    "example": "Research hữu ích khác vacation riêng.|Useful research differs from personal vacation.",
+    "aliases": [
+      "soft dollars",
+      "soft commissions"
+    ],
+    "related": [
+      "ethics-best-execution",
+      "ethics-loyalty-prudence"
+    ],
+    "refs": [
+      [
+        "CFA Institute · Standard III-A",
+        "https://www.cfainstitute.org/standards/professionals/code-ethics-standards/standards-of-practice-iii-a"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "ethics",
+    "lesson": "client-duties",
+    "id": "ethics-directed-brokerage",
+    "title": "Directed brokerage · Chỉ định công ty môi giới|Directed brokerage",
+    "preview": "Khách chỉ định broker sử dụng cho tài khoản.|Client directs brokerage for the account.",
+    "text": "Khách chỉ định broker sử dụng cho tài khoản. Ghi chỉ dẫn, xem lợi ích beneficiary và giải thích hạn chế execution. Không áp chỉ dẫn cho khách khác.|Client directs brokerage for the account. Document instruction, consider beneficiary benefit and explain execution limits. Do not apply it to others.",
+    "example": "Client A chọn broker X không có nghĩa client B phải dùng X.|A choosing broker X does not bind B.",
+    "aliases": [
+      "directed brokerage",
+      "client-directed brokerage"
+    ],
+    "related": [
+      "ethics-best-execution",
+      "ethics-soft-dollars"
+    ],
+    "refs": [
+      [
+        "CFA Institute · Standard III-A",
+        "https://www.cfainstitute.org/standards/professionals/code-ethics-standards/standards-of-practice-iii-a"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "ethics",
+    "lesson": "client-duties",
+    "id": "ethics-custody",
+    "title": "Custody and asset segregation · Lưu ký và tách biệt tài sản|Custody and asset segregation",
+    "preview": "Giữ/kiểm soát tài sản khách đòi hỏi bảo vệ và tách biệt.|Holding/controlling assets requires protection and segregation.",
+    "text": "Giữ/kiểm soát tài sản khách đòi hỏi bảo vệ và tách biệt. Reconcile, giữ records, báo nơi lưu giữ và biến động; guidance khuyến nghị statements ít nhất quarterly khi control.|Holding/controlling assets requires protection and segregation. Reconcile, keep records, report location and movements; guidance recommends at least quarterly statements with control.",
+    "example": "Không trộn tài khoản cá nhân với tiền khách.|Never commingle personal and client assets.",
+    "aliases": [
+      "custody",
+      "segregate assets",
+      "asset segregation"
+    ],
+    "related": [
+      "ethics-loyalty-prudence",
+      "research-records"
+    ],
+    "refs": [
+      [
+        "CFA Institute · Standard III-A",
+        "https://www.cfainstitute.org/standards/professionals/code-ethics-standards/standards-of-practice-iii-a"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "ethics",
+    "lesson": "client-duties",
+    "id": "ethics-proxy-voting",
+    "title": "Proxy voting · Biểu quyết ủy quyền|Proxy voting",
+    "preview": "Quyền biểu quyết gắn với lợi ích kinh tế khách.|Voting rights linked to client economic interests.",
+    "text": "Quyền biểu quyết gắn với lợi ích kinh tế khách. Xem vấn đề governance và cost-benefit; disclose policy, không bỏ phiếu chỉ vì lợi ích employer.|Voting rights linked to client economic interests. Assess governance and cost-benefit; disclose policy, not employer favoritism.",
+    "example": "Đánh giá merger theo lợi ích pension fund.|Assess a merger for pension beneficiaries.",
+    "aliases": [
+      "proxy voting",
+      "proxy vote",
+      "voting proxies"
+    ],
+    "related": [
+      "ethics-beneficiary",
+      "ethics-loyalty-prudence"
+    ],
+    "refs": [
+      [
+        "CFA Institute · Standard III-A",
+        "https://www.cfainstitute.org/standards/professionals/code-ethics-standards/standards-of-practice-iii-a"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "ethics",
+    "lesson": "client-duties",
+    "id": "ethics-service-tiers",
+    "title": "Fair service tiers · Phân tầng dịch vụ công bằng|Fair service tiers",
+    "preview": "Dịch vụ khác mức có thể phù hợp nếu không gây bất công.|Different service levels can be acceptable without unfair treatment.",
+    "text": "Dịch vụ khác mức có thể phù hợp nếu không gây bất công. Disclosure không chữa early access bất công; thêm meeting sau fair dissemination có thể được.|Different service levels can be acceptable without unfair treatment. Disclosure does not cure unfair early access; extra meetings after fair dissemination may be acceptable.",
+    "example": "VIP không được mua trước dựa vào Buy mới.|VIPs should not buy first on a new Buy.",
+    "aliases": [
+      "service tiers",
+      "premium service"
+    ],
+    "related": [
+      "fair-dealing",
+      "ethics-allocation"
+    ],
+    "refs": [
+      [
+        "CFA Institute · Standard III-B",
+        "https://www.cfainstitute.org/standards/professionals/code-ethics-standards/standards-of-practice-iii-b"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "ethics",
+    "lesson": "client-duties",
+    "id": "ethics-allocation",
+    "title": "Pro rata and trade allocation · Phân bổ giao dịch theo tỷ lệ|Pro rata and trade allocation",
+    "preview": "Phân bổ phù hợp nhu cầu, mandate và policy công bằng đã định trước.|Allocate by suitable demand, mandate and predetermined fair policy.",
+    "text": "Phân bổ phù hợp nhu cầu, mandate và policy công bằng đã định trước. Xét round lots, partial fills và phần dư; không chọn account sau biết kết quả. Family genuine client account không tự bị loại.|Allocate by suitable demand, mandate and predetermined fair policy. Consider lots, fills and residuals; no post-outcome favoritism. Genuine family client accounts need not be excluded.",
+    "example": "600 shares cho requests500/300/200:300/180/120.|600 shares for requests500/300/200:300/180/120.",
+    "aliases": [
+      "trade allocation",
+      "pro rata",
+      "Pro rata",
+      "allocation policy",
+      "partial fills",
+      "oversubscription"
+    ],
+    "related": [
+      "fair-dealing",
+      "trade-priority"
+    ],
+    "refs": [
+      [
+        "CFA Institute · Standard III-B",
+        "https://www.cfainstitute.org/standards/professionals/code-ethics-standards/standards-of-practice-iii-b"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "ethics",
+    "lesson": "client-duties",
+    "id": "ethics-suitability",
+    "title": "Suitability · Tính phù hợp đầu tư|Suitability",
+    "preview": "Đầu tư phải phù hợp mục tiêu và hoàn cảnh trong advisory relationship.|Investment must fit objectives and circumstances in advisory relationships.",
+    "text": "Đầu tư phải phù hợp mục tiêu và hoàn cảnh trong advisory relationship. Đánh giá risk, liquidity, horizon, costs và portfolio, cập nhật profile. Fund manager tuân mandate; adviser xét purchaser fit.|Investment must fit objectives and circumstances in advisory relationships. Assess risk, liquidity, horizon, costs and portfolio; update profile. Fund manager follows mandate; adviser assesses purchaser fit.",
+    "example": "Tiền học phí gần hạn không dùng cho lockup3 năm.|Near-term tuition cannot fund a three-year lockup.",
+    "aliases": [
+      "suitability",
+      "Suitability"
+    ],
+    "related": [
+      "ips-constraints",
+      "ethics-risk-capacity",
+      "ethics-fund-mandate"
+    ],
+    "refs": [
+      [
+        "CFA Institute · Standard III-C",
+        "https://www.cfainstitute.org/standards/professionals/code-ethics-standards/standards-of-practice-iii-c"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "ethics",
+    "lesson": "client-duties",
+    "id": "ethics-risk-capacity",
+    "title": "Risk capacity vs willingness · Khả năng và mong muốn chịu rủi ro|Risk capacity vs willingness",
+    "preview": "Ability là khả năng tài chính gánh lỗ; willingness là thái độ.|Ability is financial capacity for loss; willingness is attitude.",
+    "text": "Ability là khả năng tài chính gánh lỗ; willingness là thái độ. Xem cả hai, liabilities, liquidity và horizon. Không lấy willingness cao để bỏ qua constraints.|Ability is financial capacity for loss; willingness is attitude. Consider both, liabilities, liquidity and horizon. High willingness does not cancel constraints.",
+    "example": "Khách thích risk nhưng cần tiền6 tháng: bảo vệ nhu cầu đó.|Risk-seeking client needs cash in six months: protect that need.",
+    "aliases": [
+      "risk tolerance",
+      "risk capacity",
+      "willingness",
+      "ability"
+    ],
+    "related": [
+      "ethics-suitability",
+      "ips-constraints"
+    ],
+    "refs": [
+      [
+        "CFA Institute · Standard III-C",
+        "https://www.cfainstitute.org/standards/professionals/code-ethics-standards/standards-of-practice-iii-c"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "ethics",
+    "lesson": "client-duties",
+    "id": "ethics-unsolicited",
+    "title": "Unsolicited trade request · Giao dịch do khách chủ động yêu cầu|Unsolicited trade request",
+    "preview": "Khách yêu cầu trade ngoài advice/IPS.|Client initiates a trade outside advice/IPS.",
+    "text": "Khách yêu cầu trade ngoài advice/IPS. Dừng, giải thích, lấy acknowledgment; nếu material xem lại IPS thật sự và khả năng duy trì quan hệ. Không sửa IPS hình thức.|Client initiates a trade outside advice/IPS. Pause, explain, obtain acknowledgment; if material revisit genuine IPS and advisory relationship. No cosmetic IPS edits.",
+    "example": "Khách yêu cầu dùng tiền dự phòng mua illiquid note.|Client asks to invest emergency cash in illiquid note.",
+    "aliases": [
+      "unsolicited trade",
+      "Unsolicited trades",
+      "unsolicited request"
+    ],
+    "related": [
+      "ethics-suitability",
+      "ips-constraints"
+    ],
+    "refs": [
+      [
+        "CFA Institute · Standard III-C",
+        "https://www.cfainstitute.org/standards/professionals/code-ethics-standards/standards-of-practice-iii-c"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "ethics",
+    "lesson": "client-duties",
+    "id": "ethics-fund-mandate",
+    "title": "Pooled fund mandate · Ủy nhiệm đầu tư quỹ|Pooled fund mandate",
+    "preview": "Quỹ đầu tư theo mục tiêu và ràng buộc đã công bố.|Fund invests within stated objectives and restrictions.",
+    "text": "Quỹ đầu tư theo mục tiêu và ràng buộc đã công bố. Manager không tự tư vấn suitability cho mọi purchaser. Adviser giới thiệu quỹ phải xét khách. Không drift ngoài mandate vì return hấp dẫn.|Fund invests within stated objectives and restrictions. Manager does not advise every purchaser on suitability. Recommending adviser assesses fit. Attractive returns do not justify mandate drift.",
+    "example": "Large-cap dividend fund không tự chuyển sang speculative small caps.|Large-cap dividend fund cannot freely shift to speculative small caps.",
+    "aliases": [
+      "pooled fund",
+      "pooled-fund",
+      "fund mandate",
+      "mandate"
+    ],
+    "related": [
+      "ethics-suitability",
+      "ips-constraints"
+    ],
+    "refs": [
+      [
+        "CFA Institute · Standard III-C",
+        "https://www.cfainstitute.org/standards/professionals/code-ethics-standards/standards-of-practice-iii-c"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "ethics",
+    "lesson": "client-duties",
+    "id": "ethics-performance-presentation",
+    "title": "Performance presentation · Trình bày hiệu suất|Performance presentation",
+    "preview": "Giao tiếp hiệu suất cần công bằng, chính xác và đầy đủ.|Performance communication should be fair, accurate and complete.",
+    "text": "Giao tiếp hiệu suất cần công bằng, chính xác và đầy đủ. Nêu basis, period, fees, benchmark, limitations; distinguish actual/hypothetical. GIPS riêng, không claim tùy ý.|Performance communication should be fair, accurate and complete. State basis, period, fees, benchmark, limitations; distinguish actual/hypothetical. GIPS is separate; no casual claims.",
+    "example": "Hai account +20%/−20% cùng vốn: aggregate0%, không chỉ nêu +20%.|Equal initial assets +20%/−20%: aggregate0%, not just +20%.",
+    "aliases": [
+      "performance presentation",
+      "Performance presentation",
+      "hypothetical returns"
+    ],
+    "related": [
+      "composite-gips",
+      "ethics-misrepresentation"
+    ],
+    "refs": [
+      [
+        "CFA Institute · Standard III-D",
+        "https://www.cfainstitute.org/standards/professionals/code-ethics-standards/standards-of-practice-iii-d"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "ethics",
+    "lesson": "client-duties",
+    "id": "ethics-cherry-picking",
+    "title": "Cherry-picking and selection bias · Chọn lọc kết quả có lợi|Cherry-picking and selection bias",
+    "preview": "Chọn báo cáo/trade thuận lợi và bỏ phần bất lợi.|Select favorable results or trades and omit unfavorable ones.",
+    "text": "Chọn báo cáo/trade thuận lợi và bỏ phần bất lợi. Performance selection làm sai impression; post-execution allocation thiên vị vi phạm fair dealing. Dùng inclusion rules và log trước.|Select favorable results or trades and omit unfavorable ones. Performance selection misleads; post-execution favoritism breaches fair dealing. Use predetermined inclusion rules and logs.",
+    "example": "Chỉ chọn account thắng để quảng cáo strategy.|Advertise only winning account as strategy result.",
+    "aliases": [
+      "cherry-picking",
+      "Cherry-picking",
+      "survivorship bias",
+      "selection bias"
+    ],
+    "related": [
+      "ethics-performance-presentation",
+      "ethics-allocation"
+    ],
+    "refs": [
+      [
+        "CFA Institute · Standard III-D",
+        "https://www.cfainstitute.org/standards/professionals/code-ethics-standards/standards-of-practice-iii-d"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "ethics",
+    "lesson": "client-duties",
+    "id": "ethics-confidentiality",
+    "title": "Client confidentiality · Bảo mật thông tin khách hàng|Client confidentiality",
+    "preview": "Bảo mật khách hiện tại, cũ và tiềm năng.|Protect current, former and prospective client information.",
+    "text": "Bảo mật khách hiện tại, cũ và tiềm năng. Ngoại lệ: illegal activity, law requires, client permits; vẫn tuân luật. Scope consent, approved tools và access control.|Protect current, former and prospective client information. Exceptions: illegal activity, legal requirement, client permission; governing law still applies. Scope consent, approved tools and access control.",
+    "example": "Không gửi hồ sơ former client cho sales trái phép.|Do not send former client records to unauthorized sales.",
+    "aliases": [
+      "confidentiality",
+      "Confidentiality",
+      "need-to-know"
+    ],
+    "related": [
+      "ethics-applicable-law",
+      "ethics-trusted-contact"
+    ],
+    "refs": [
+      [
+        "CFA Institute · Standard III-E",
+        "https://www.cfainstitute.org/standards/professionals/code-ethics-standards/standards-of-practice-iii-e"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "ethics",
+    "lesson": "client-duties",
+    "id": "ethics-trusted-contact",
+    "title": "Trusted contact and vulnerable investors · Người liên hệ đáng tin và nhà đầu tư dễ tổn thương|Trusted contact and vulnerable investors",
+    "preview": "Người được khách cho phép liên hệ khi có lo ngại phù hợp.|A contact authorized by a client for relevant concerns.",
+    "text": "Người được khách cho phép liên hệ khi có lo ngại phù hợp. Xác định scope trước; không tự trao quyền giao dịch hoặc disclose cho mọi thân nhân. Theo luật và policy.|A contact authorized by a client for relevant concerns. Set scope in advance; no automatic trading authority or disclosure to all relatives. Follow law and policy.",
+    "example": "Liên hệ người đã được chỉ định khi nghi exploitation theo phạm vi cho phép.|Contact authorized person about suspected exploitation within scope.",
+    "aliases": [
+      "trusted contact",
+      "vulnerable investor",
+      "vulnerable investors"
+    ],
+    "related": [
+      "ethics-confidentiality",
+      "ethics-loyalty-prudence"
+    ],
+    "refs": [
+      [
+        "CFA Institute · Standard III-E",
+        "https://www.cfainstitute.org/standards/professionals/code-ethics-standards/standards-of-practice-iii-e"
+      ]
+    ],
+    "crossLink": true
   }
 ];

@@ -43,3 +43,6 @@ Each subsequent batch: map exact outcomes privately against official outline; wr
 
 ## Batch 6 — Ethics foundations and Standard I
 - Original bilingual teaching: 13 sections, 20 new concept entries, 30 scenario and knowledge questions. Public 2027 outline and Handbook v12 guidance linked; mandatory duties distinguished from recommended procedures. Existing lessons preserved. Two internal ethics groups developed; not independently verified. Code overview maps all seven Standards; detailed II–VII and GIPS remain. Next: Standard II and III, including 2027 suitability errata.
+
+## Batch 7 — Ethics Standards II and III
+- 15 bilingual sections, 26 concept entries, 30 original questions; seven subsections developed, with allocation, portfolio suitability, confidentiality, research and market integrity examples. Official Handbook guidance links. Six arithmetic checks and all 80 lesson mappings in both languages passed in isolated evaluation. No independent validation or full browser/Node suite. Next: IV and V, then VI/VII and GIPS.

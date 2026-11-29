@@ -94,16 +94,16 @@ window.CFA_CURRICULUM_AUDIT={
         {
           "key": "ethics-std-ii",
           "title": "Standard II: Integrity of Capital Markets|Standard II: Integrity of Capital Markets",
-          "status": "partial",
+          "status": "developed",
           "unit": "mnpi",
-          "next": "Thêm thao túng thị trường và kiểm soát thông tin.|Expand manipulation and information controls."
+          "next": "Đợt 7: các tiểu chuẩn, tình huống, kiểm soát và câu hỏi song ngữ; chờ kiểm định độc lập.|Batch 7: subsections, cases, controls and bilingual questions; independent review pending."
         },
         {
           "key": "ethics-std-iii",
           "title": "Standard III: Duties to Clients|Standard III: Duties to Clients",
-          "status": "partial",
+          "status": "developed",
           "unit": "client-duties",
-          "next": "Bổ sung performance presentation, confidentiality và case tích hợp.|Add presentation, confidentiality and integrated cases."
+          "next": "Đợt 7: các tiểu chuẩn, tình huống, kiểm soát và câu hỏi song ngữ; chờ kiểm định độc lập.|Batch 7: subsections, cases, controls and bilingual questions; independent review pending."
         },
         {
           "key": "ethics-std-iv",
@@ -543,5 +543,5 @@ window.CFA_CURRICULUM_AUDIT={
     "psm": "https://www.cfainstitute.org/programs/cfa-program/candidate-resources/practical-skills-modules",
     "errata": "https://www.cfainstitute.org/programs/candidate-resources/submit-errata"
   },
-  "stage": "batch-6"
+  "stage": "batch-7"
 };
