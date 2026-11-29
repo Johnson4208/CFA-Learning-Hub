@@ -854,5 +854,424 @@
   sources.quant2027=['CFA Institute · 2027 Level I topic outline','https://www.cfainstitute.org/sites/default/files/2027levelitopicoutline_online.pdf'];
   sources.quantRates=['CFA Institute · Rates and Returns (2026 reference)','https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/rates-and-returns'];
   sources.quantTVM=['CFA Institute · Time Value of Money (2026 reference)','https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/time-value-money'];
+  // Batch 3: original Level I statistical methods.
+  const statsSections={
+  "probability": [
+    {
+      "title": "5.1 Xu hướng trung tâm và vị trí|5.1 Central tendency and location",
+      "text": "Sắp xếp lợi suất −10%,0%,5%,10%,20%: arithmetic mean=5%, median=5%, range=30 điểm %. Mode là giá trị xuất hiện nhiều nhất; có thể nhiều mode. Median ít nhạy outlier. Percentile theo quy ước nội suy L=(n+1)p với p dạng thập phân: Q1 tại 1,5 =−5%, Q3 tại 4,5=15%, IQR=20 điểm %. Chỉ nội suy giữa các vị trí hợp lệ; nhiều quy ước khác nhau cho mẫu nhỏ, đọc yêu cầu đề. Quartiles chia bốn, quintiles chia năm, deciles chia mười. Trimmed mean bỏ quan sát hai đuôi; winsorized mean thay chúng bằng ngưỡng. Cả hai giảm ảnh hưởng outlier nhưng có thể che giấu crash risk.|Order returns −10%,0%,5%,10%,20%: arithmetic mean5%, median5%, range30 percentage points. Mode is the most frequent observation; multiple modes are possible. Median is less sensitive to extremes. For illustrative percentile convention L=(n+1)p with decimal p, Q1 at1.5 is−5%, Q3 at4.5 is15%, IQR20 pp. Interpolate only between valid ranks; small-sample conventions differ. Quartiles divide into four, quintiles five, deciles ten. Trimmed means discard tail observations; winsorized means replace them with cutoffs. Both reduce outlier influence but may hide crash risk."
+    },
+    {
+      "title": "5.2 Dispersion và downside risk|5.2 Dispersion and downside risk",
+      "text": "Cùng chuỗi, deviations quanh mean5% là −15,−5,0,5,15 điểm %. Mean absolute deviation=8 điểm %, sum squared deviations=500 điểm % bình phương. Population variance=100, SD10 điểm %; sample variance=125, SD11,1803 điểm %. Bessel correction n−1 bù một bậc tự do do ước lượng mean; sample SD không tự unbiased. Target semi-deviation với B=5% dùng min(R−B,0): nếu chia n−1, sqrt(250/4)=7,9057 điểm %, nếu chia n thì 7,0711; ghi rõ convention. Không lấy SD riêng nhóm dưới target. CV=s/mean=2,2361, chỉ so meaningful khi mean dương và không gần zero. Risk annualization bằng căn thời gian cần assumptions về dependence.|For the same series, deviations from mean5% are −15,−5,0,5,15 pp. Mean absolute deviation8 pp, sum of squares500 squared pp. Population variance100, SD10 pp; sample variance125, SD11.1803 pp. Bessel correction n−1 accounts for a degree of freedom lost estimating the mean; sample SD need not be unbiased. Target semi-deviation at B=5% uses min(R−B,0): divide by n−1 for sqrt(250/4)=7.9057 pp, or n for7.0711; state convention. Do not calculate SD of only below-target observations. CV=s/mean=2.2361 is meaningful for positive means not near zero. Square-root annualization requires appropriate dependence assumptions."
+    },
+    {
+      "title": "5.3 Skewness và kurtosis|5.3 Skewness and kurtosis",
+      "text": "Moment trung tâm bậc k là E[(X−μ)^k]. Skewness=E[(X−μ)^3]/σ³; kurtosis=E[(X−μ)^4]/σ⁴ nếu moments hữu hạn và σ>0. Skew âm thường đuôi trái dài, dương đuôi phải; thứ tự mean/median/mode chỉ là heuristic. Normal skew0, raw kurtosis3, excess0. Leptokurtic excess dương, platykurtic âm, mesokurtic0. Kurtosis nhạy extreme observations, không trực tiếp cho tail probability tại một ngưỡng. Ví dụ P(−3)=P(3)=0,05, P(0)=0,9: mean0, variance0,9, skew0, raw kurtosis10, excess7. Sample estimators có corrections khác nhau. Strategy thu phí đều nhưng hiếm lỗ lớn có thể skew âm dù mean dương.|The kth central moment is E[(X−μ)^k]. Skewness=E[(X−μ)^3]/σ³; kurtosis=E[(X−μ)^4]/σ⁴ when moments are finite and σ>0. Negative skew often has a long left tail; positive a long right tail; mean/median/mode ordering is a heuristic. Normal skew0, raw kurtosis3, excess0. Leptokurtic excess positive, platykurtic negative, mesokurtic zero. Kurtosis is sensitive to extremes, not a direct tail probability at a threshold. P(−3)=P(3)=0.05, P(0)=0.9: mean0, variance0.9, skew0, raw kurtosis10, excess7. Sample estimators use different corrections. A strategy collecting small premiums with rare large losses may have negative skew despite a positive mean."
+    },
+    {
+      "title": "5.4 Covariance và correlation|5.4 Covariance and correlation",
+      "text": "A=(0,10,20)%, B=(20,10,0)% cùng ngày. Mean đều10%; sample covariance=[(−10)(10)+0+(10)(−10)]/2=−100 điểm % bình phương, SD mỗi bên10 điểm %, correlation=−1. Correlation=Cov/(σAσB), không đơn vị, nằm [−1,1] nếu SD dương. Covariance đổi theo đơn vị; zero correlation không hàm ý independence (X đối xứng, Y=X²). Independence với moments hữu hạn hàm ý covariance0. Không đồng nhất association và causation; kiểm tra outliers, regime shifts, currency, timing và nonlinearity. Constant series làm correlation undefined.|Matched dates A=(0,10,20)%, B=(20,10,0)%. Means10%; sample covariance=[(−10)(10)+0+(10)(−10)]/2=−100 squared pp, each SD10 pp, correlation−1. Correlation=Cov/(σAσB), dimensionless and in [−1,1] for positive SDs. Covariance changes with units; zero correlation does not imply independence (symmetric X and Y=X²). Independence with finite moments implies zero covariance. Association is not causation; check outliers, regimes, currency, timing and nonlinearity. Constant series make correlation undefined."
+    },
+    {
+      "title": "6.1 Xác suất và phân phối đồng thời|6.1 Probability and joint distributions",
+      "text": "P(A∪B)=P(A)+P(B)−P(A∩B); conditional probability=P(A∩B)/P(B) nếu P(B)>0. Mutually exclusive events có xác suất dương không independent. PMF gán mass rời rạc; PDF là mật độ liên tục, probability là diện tích; CDF=P(X≤x). Joint distribution gán xác suất cho nhiều biến; marginal cộng qua biến khác. Joint up/good0,4, up/bad0,1, down/good0,2, down/bad0,3: P(up)=0,5, P(good)=0,6, P(up given good)=2/3. Không independent vì 0,4≠0,5×0,6. Đảm bảo xác suất không âm, tổng outcome loại trừ đầy đủ=1.|P(A∪B)=P(A)+P(B)−P(A∩B); conditional probability=P(A∩B)/P(B) for P(B)>0. Mutually exclusive positive-probability events are not independent. PMF gives discrete mass; PDF gives continuous density, probability is area; CDF=P(X≤x). Joint distributions assign probabilities to multiple variables; marginalize over the other variable. Joint up/good0.4, up/bad0.1, down/good0.2, down/bad0.3: P(up)=0.5, P(good)=0.6, P(up given good)=2/3. Not independent because0.4 differs from0.5×0.6. Nonnegative exhaustive disjoint outcome probabilities sum to1."
+    },
+    {
+      "title": "6.2 Moments không điều kiện|6.2 Unconditional moments",
+      "text": "60% growth (A10%,B20%),40% recession (A−5%,B−10%). E(A)=4%, E(B)=8%; E(A²)=0,007, variance A=0,007−0,04²=0,0054, SD≈7,35%. E(AB)=0,014, covariance=0,014−0,04×0,08=0,0108; B=2A nên correlation1. E(aX+b)=aE(X)+b, Var(aX+b)=a²Var(X), Cov(aX,bY)=abCov(X,Y). Kỳ vọng cộng không cần independence; variance tổng cần covariance. Đây là distribution với p weights, không chia n−1 như sample. Xác suất và returns giả định có model risk.|Growth60% (A10%,B20%), recession40% (A−5%,B−10%). E(A)=4%, E(B)=8%; E(A²)=0.007, variance A=0.007−0.04²=0.0054, SD≈7.35%. E(AB)=0.014, covariance=0.014−0.04×0.08=0.0108; B=2A gives correlation1. E(aX+b)=aE(X)+b, Var(aX+b)=a²Var(X), Cov(aX,bY)=abCov(X,Y). Expectation adds without independence; variance of a sum needs covariance. Probability weights are not the sample n−1 denominator. Assumed probabilities and returns carry model risk."
+    },
+    {
+      "title": "6.3 Các phân phối tài chính|6.3 Financial probability distributions",
+      "text": "Bernoulli (0/1): mean p, variance p(1−p). Binomial n trials độc lập cùng p: mean np, variance np(1−p), mass C(n,k)p^k(1−p)^(n−k). 3 defaults độc lập p10%: P(ít nhất1)=1−0,9³=27,1%, independence có thể sai trong recession. Uniform liên tục [a,b]: mean(a+b)/2, variance(b−a)²/12. Normal N(μ,σ²), z=(x−μ)/σ, khoảng ±1,2,3 SD chứa khoảng68,27%,95,45%,99,73%; normal simple returns có thể dưới −100%. Nếu ln(S)~N(m,v), lognormal price dương, mean exp(m+v/2), median exp(m), variance=(exp(v)−1)exp(2m+v). Student t đuôi dày, mean0 nếu df>1, variance df/(df−2) nếu df>2. Chi-square df k: mean k, variance2k. F(d1,d2) là tỷ số independent chi-square đã chia df; mean d2/(d2−2) nếu d2>2, variance hữu hạn nếu d2>4. Poisson đếm với rate λ cố định và independent increments: mean=variance=λ. Chọn phân phối theo support, moments, tails và dependence.|Bernoulli (0/1): mean p, variance p(1−p). Binomial n independent equal-p trials: mean np, variance np(1−p), mass C(n,k)p^k(1−p)^(n−k). Three independent defaults p10%: P(at least one)=1−0.9³=27.1%; independence can fail in recessions. Continuous uniform [a,b]: mean(a+b)/2, variance(b−a)²/12. Normal N(μ,σ²), z=(x−μ)/σ; within ±1,2,3 SD lie about68.27%,95.45%,99.73%; normal simple returns can fall below−100%. If ln(S)~N(m,v), lognormal price is positive, mean exp(m+v/2), median exp(m), variance=(exp(v)−1)exp(2m+v). Student t has heavier tails, mean0 for df>1, variance df/(df−2) for df>2. Chi-square df k: mean k, variance2k. F(d1,d2) ratios independent df-scaled chi-squares, mean d2/(d2−2) if d2>2, finite variance if d2>4. Poisson counts with constant rate λ and independent increments have mean=variance=λ. Choose distributions by support, moments, tails and dependence."
+    },
+    {
+      "title": "6.4 Conditional moments và luật tổng rủi ro|6.4 Conditional moments and total risk",
+      "text": "P(G)=0,6, P(R)=0,4. Trong G, outcome đồng xác suất (A,B)=(10%,20%) hoặc (20%,10%); trong R, (−10%,−20%) hoặc (0%,0%). E(A given G)=15%, E(B given G)=15%, Var(A given G)=0,0025, Cov(A,B given G)=−0,0025. Trong R means −5%,−10%, Var(A)=0,0025, Cov=0,005. E(A)=7%, E(B)=5%. Law of total variance: Var(A)=E[Var(A given regime)]+Var(E[A given regime])=0,0025+0,0096=0,0121, SD11%. Law of total covariance: Cov=E[conditional covariance]+Cov(conditional means)=0,0005+0,012=0,0125. Risk trong trạng thái thấp không bảo đảm risk tổng thấp; correlation/covariance có thể đổi dấu. Chuẩn hóa probability trong mỗi nhánh.|P(G)=0.6, P(R)=0.4. Within G equally likely (A,B)=(10%,20%) or (20%,10%); within R (−10%,−20%) or (0%,0%). E(A given G)=15%, E(B given G)=15%, Var(A given G)=0.0025, Cov(A,B given G)=−0.0025. In R means−5%,−10%, Var(A)=0.0025, Cov=0.005. E(A)=7%, E(B)=5%. Total variance=expected conditional variance+variance of conditional means=0.0025+0.0096=0.0121, SD11%. Total covariance=expected conditional covariance+covariance of conditional means=0.0005+0.012=0.0125. Low within-regime risk need not imply low total risk; covariance can change sign. Normalize within-branch probabilities."
+    },
+    {
+      "title": "6.5 Bayesian updating|6.5 Bayesian updating",
+      "text": "Prior default5%; signal xấu nếu default80%, nếu không10%. Joint default/signal0,04; nondefault/signal0,095; evidence0,135. Posterior default=0,04/0,135≈29,63%, không phải80%. Không signal: posterior=0,05×0,2/(0,05×0,2+0,95×0,9)≈1,156%. Nếu recovery40%, expected loss fraction trước signal3%, sau signal17,78%. Không đồng nhất với accounting ECL chiết khấu. Cập nhật posterior thành prior khi có evidence mới; nếu signals dependent, likelihood phải condition trên evidence cũ để tránh double-counting. Kiểm tra false positives, calibration và model uncertainty.|Prior default5%; bad signal conditional on default80%, otherwise10%. Joint default/signal0.04; nondefault/signal0.095; evidence0.135. Posterior default=0.04/0.135≈29.63%, not80%. No signal: posterior=0.05×0.2/(0.05×0.2+0.95×0.9)≈1.156%. With recovery40%, expected loss fraction rises from3% to17.78%. Not discounted accounting ECL. Use posterior as prior for new evidence; dependent signals require conditioning likelihood on previous evidence to avoid double-counting. Check false positives, calibration and model uncertainty."
+    }
+  ],
+  "sampling": [
+    {
+      "title": "7.1 Chọn mẫu và estimator|7.1 Sampling and estimators",
+      "text": "Population là tập mục tiêu, sampling frame là danh sách truy cập, sample là quan sát. Parameter μ khác statistic x̄; estimator là quy tắc, estimate là giá trị. Simple random sampling cho mỗi mẫu cỡ n cơ hội bằng nhau; stratified lấy trong mỗi stratum; cluster chọn một số nhóm rồi khảo sát toàn bộ hoặc một phần; systematic chọn mỗi k sau random start, dễ sai nếu dữ liệu có periodicity. Convenience/judgment không bảo đảm xác suất chọn biết được. Selection, nonresponse, survivorship, look-ahead bias làm suy luận sai. Unbiased estimator có E(estimator)=parameter; consistency hội tụ xác suất, efficiency so variance giữa estimator phù hợp. Mẫu lớn không chữa bias; cluster/serial dependence làm effective n thấp.|Population is the target set, sampling frame the accessible list, sample the observations. Parameter μ differs from statistic x̄; estimator is a rule, estimate its realized value. Simple random sampling gives equal chance to every size-n sample; stratification samples each stratum; cluster sampling selects groups then surveys all or some members; systematic uses every kth unit after a random start, vulnerable to periodicity. Convenience/judgment lack guaranteed known inclusion probabilities. Selection, nonresponse, survivorship and look-ahead bias distort inference. Unbiased means expected estimator equals parameter; consistency is convergence in probability; efficiency compares estimator variances. Large samples do not cure bias; clustering/serial dependence can reduce effective n."
+    },
+    {
+      "title": "7.2 CLT và khoảng tin cậy|7.2 CLT and confidence intervals",
+      "text": "CLT: với IID finite variance, standardized sample mean tiến về normal khi n tăng; không biến raw data thành normal, không bảo đảm n=30 đủ mọi heavy tails. SE(mean)=σ/√n, ước s/√n. Với IID normal, σ biết dùng z; chưa biết dùng t df=n−1. Mẫu lớn t≈z; dependence cần SE thích hợp (cluster/HAC). n25, mean8%, s10%, SE2 điểm %, t*2,064: CI95%=3,872% đến12,128%. 95% là coverage của phương pháp, không là posterior probability cho μ cố định. Tăng confidence làm CI rộng hơn; tăng n25→100 làm SE giảm nửa nếu s không đổi. Prediction interval cho observation mới rộng hơn CI mean. SRS không hoàn lại từ population hữu hạn cần finite-population correction khi sampling fraction lớn.|CLT: for IID finite-variance data, standardized sample mean approaches normality as n grows; raw data do not become normal and n=30 is not universally enough. SE(mean)=σ/√n, estimated by s/√n. For IID normal data use z with known σ, t with unknown σ and df=n−1. Large-sample t approaches z; dependence needs suitable SE such as cluster/HAC. n25, mean8%, s10%, SE2 pp, t*2.064: 95% CI3.872% to12.128%. 95% is repeated-procedure coverage, not posterior probability for fixed μ. Higher confidence widens CI; increasing n25 to100 halves SE holding s fixed. Prediction intervals for new observations are wider than mean CI. Finite-population correction matters with substantial sampling fractions without replacement."
+    },
+    {
+      "title": "7.3 Kiểm định và sai lầm|7.3 Hypothesis testing and errors",
+      "text": "Đặt H0/H1, tail, alpha trước dữ liệu; kiểm assumptions, tính statistic/p-value, so critical region, diễn giải economic significance. H0 μ=0, H1 μ≠0, n25, mean4%, s10%: t=4/(10/5)=2, df24, critical ±2,064 tại5%, fail reject; p≈5,69%. H1 μ>0 định trước thì critical1,711, reject5%; không đổi tail sau kết quả. Type I reject true H0, alpha; Type II fail reject false H0, beta tại alternative cụ thể; power=1−beta. Với n cố định giảm alpha thường giảm power; n, effect size, variance tác động. 20 tests độc lập true null, alpha5%: P(ít nhất1 false positive)=1−0,95^20≈64,15%; Bonferroni alpha/m kiểm soát familywise error. Significant không chứng minh skill hoặc profit sau phí.|Prespecify H0/H1, tails and alpha; check assumptions, calculate statistic/p-value, compare critical region and assess economic significance. H0 μ=0, H1 μ≠0, n25, mean4%, s10%: t=4/(10/5)=2, df24, critical±2.064 at5%, fail to reject; p≈5.69%. Prespecified H1 μ>0 has critical1.711, reject5%; do not switch tails post hoc. Type I rejects true H0, alpha; Type II fails to reject false H0, beta at a specific alternative; power=1−beta. With fixed n, lower alpha generally reduces power; n, effect size and variance matter. For20 independent true nulls at5%, P(at least one false positive)=1−0.95^20≈64.15%; Bonferroni alpha/m controls familywise error. Significance does not establish skill or after-cost profit."
+    },
+    {
+      "title": "7.4 Kiểm định tham số|7.4 Parametric tests",
+      "text": "One-sample t kiểm mean với σ chưa biết, z với σ biết và mean normal/xấp xỉ thích hợp. Welch t cho hai mẫu independent: (x̄1−x̄2−δ0)/√(s1²/n1+s2²/n2), df Welch–Satterthwaite; pooled t dùng pooled variance và df n1+n2−2 nếu equal variances. Paired t dùng differences từng cặp: n16, mean difference1%, SD2%, t2, df15, critical hai phía2,131 nên fail reject5%. Chi-square variance test cho normal population: χ²=(n−1)s²/σ₀², df n−1. F-test independent normal variances F=s1²/s2², df n1−1,n2−1, nhạy nonnormality. Pearson zero correlation test t=r√((n−2)/(1−r²)), df n−2, IID bivariate normal hoặc điều kiện regression phù hợp. r0,5,n18: t2,309, critical2,120, reject hai phía5%. Không suy ra causality.|One-sample t tests mean with unknown σ; z uses known σ and normal or suitable approximate mean distribution. Welch independent-sample t=(x̄1−x̄2−δ0)/√(s1²/n1+s2²/n2), Welch–Satterthwaite df; pooled t uses pooled variance and df n1+n2−2 if equal variances. Paired t uses differences: n16, mean difference1%, SD2%, t2, df15, two-sided critical2.131, fail to reject5%. Normal-population variance test χ²=(n−1)s²/σ₀², df n−1. Independent normal variance F-test F=s1²/s2², df n1−1,n2−1, sensitive to nonnormality. Pearson zero correlation test t=r√((n−2)/(1−r²)), df n−2, IID bivariate normal or suitable regression conditions. r0.5,n18: t2.309, critical2.120, reject two-sided5%. No causal inference."
+    },
+    {
+      "title": "7.5 Kiểm định phi tham số|7.5 Nonparametric and independence tests",
+      "text": "Nonparametric không assumption-free. Sign test bỏ zero differences, dùng Binomial(n,0,5) dưới median difference0 và continuous independent differences. 9/10 dương: p hai phía=2×(10+1)/1024≈0,02148. Wilcoxon signed-rank dùng ranks độ lớn differences, symmetry cho location; Mann–Whitney rank-sum so independent distributions, không mặc nhiên kiểm median khi shapes khác. Spearman là Pearson của ranks, không ties rho=1−6Σd²/[n(n²−1)], ties dùng midranks; n5, Σd²4: rho0,8; cần exact/permutation hoặc approximation để test. Chi-square independence: E=rowTotal×colTotal/N, χ²=Σ(O−E)²/E, df=(r−1)(c−1). [[30,10],[10,30]], mỗi E20: χ²20 df1, reject5% critical3,841. Cần independent observations và adequate expected counts; sparse cells dùng exact test khi thích hợp. Phi tham số hữu ích ordinal/non-normal, có thể kém power khi parametric assumptions đúng.|Nonparametric is not assumption-free. Sign test drops zero differences and uses Binomial(n,0.5) under zero median and continuous independent differences. 9/10 positive: two-sided p=2×(10+1)/1024≈0.02148. Wilcoxon signed-rank uses absolute-difference ranks, symmetry for location; Mann–Whitney rank-sum compares independent distributions, not automatically medians with differing shapes. Spearman is Pearson of ranks; without ties rho=1−6Σd²/[n(n²−1)], with ties use midranks; n5, Σd²4: rho0.8; significance needs exact/permutation or suitable approximation. Chi-square independence E=rowTotal×colTotal/N, χ²=Σ(O−E)²/E, df=(r−1)(c−1). [[30,10],[10,30]], each E20: χ²20 df1, reject5% critical3.841. Requires independent observations and adequate expected counts; sparse cells may need exact tests. Rank methods suit ordinal/nonnormal data and may lose power when parametric assumptions hold."
+    }
+  ]
+};
+  const statsPractice={
+  "probability": [
+    {
+      "id": "q2027-stat-1",
+      "question": "Median của −8,0,4,6,30%?|Median of −8,0,4,6,30%?",
+      "options": [
+        "6%",
+        "4%",
+        "6.4%"
+      ],
+      "correct": 1,
+      "explanation": "Quan sát giữa 4%.|Middle observation4%."
+    },
+    {
+      "id": "q2027-stat-2",
+      "question": "IQR của −10,0,5,10,20% theo L=(n+1)p?|IQR of −10,0,5,10,20% using L=(n+1)p?",
+      "options": [
+        "15 pp",
+        "30 pp",
+        "20 pp"
+      ],
+      "correct": 2,
+      "explanation": "Q3−Q1=15−(−5)=20.|Q3−Q1=15−(−5)=20."
+    },
+    {
+      "id": "q2027-stat-3",
+      "question": "Sample variance của 0,10,20% dạng decimal?|Sample variance of 0,10,20% in decimals?",
+      "options": [
+        "0.01",
+        "0.006667",
+        "0.1"
+      ],
+      "correct": 0,
+      "explanation": "0,02/(3−1)=0,01.|0.02/(3−1)=0.01."
+    },
+    {
+      "id": "q2027-stat-4",
+      "question": "Downside deviation target5%, −10,0,5,10,20%, chia n−1?|Downside deviation target5%, −10,0,5,10,20%, denominator n−1?",
+      "options": [
+        "7.07%",
+        "11.18%",
+        "7.91%"
+      ],
+      "correct": 2,
+      "explanation": "√(250/4)≈7,91 điểm %.|√(250/4)≈7.91 pp."
+    },
+    {
+      "id": "q2027-stat-5",
+      "question": "Mean5%, SD10%, CV?|Mean5%, SD10%, CV?",
+      "options": [
+        "0.5",
+        "2",
+        "5"
+      ],
+      "correct": 1,
+      "explanation": "10/5=2.|10/5=2."
+    },
+    {
+      "id": "q2027-stat-6",
+      "question": "Excess kurtosis normal?|Normal excess kurtosis?",
+      "options": [
+        "0",
+        "3",
+        "1"
+      ],
+      "correct": 0,
+      "explanation": "Raw3 trừ3.|Raw3 minus3."
+    },
+    {
+      "id": "q2027-stat-7",
+      "question": "A=(0,10,20)%, B=(20,10,0)%, correlation?|A=(0,10,20)%, B=(20,10,0)%, correlation?",
+      "options": [
+        "0",
+        "1",
+        "−1"
+      ],
+      "correct": 2,
+      "explanation": "Quan hệ tuyến tính âm hoàn hảo.|Perfect negative linear relation."
+    },
+    {
+      "id": "q2027-stat-8",
+      "question": "P(A∩B)=0,12, P(B)=0,3. P(A given B)?|P(A∩B)=0.12, P(B)=0.3. P(A given B)?",
+      "options": [
+        "0.4",
+        "0.036",
+        "0.12"
+      ],
+      "correct": 0,
+      "explanation": "Chia joint cho evidence.|Divide joint by evidence."
+    },
+    {
+      "id": "q2027-stat-9",
+      "question": "60% A10%,40% A−5%. Expected return?|60% A10%,40% A−5%. Expected return?",
+      "options": [
+        "2.5%",
+        "6%",
+        "4%"
+      ],
+      "correct": 2,
+      "explanation": "0,6×10−0,4×5=4%.|0.6×10−0.4×5=4%."
+    },
+    {
+      "id": "q2027-stat-10",
+      "question": "Cùng dữ liệu, variance dạng decimal?|Same data, variance in decimals?",
+      "options": [
+        "0.007",
+        "0.0054",
+        "0.054"
+      ],
+      "correct": 1,
+      "explanation": "0,007−0,04²=0,0054.|0.007−0.04²=0.0054."
+    },
+    {
+      "id": "q2027-stat-11",
+      "question": "B=2A, Var(A)=0,0054. Cov?|B=2A, Var(A)=0.0054. Cov?",
+      "options": [
+        "0.0108",
+        "0.0216",
+        "0.0054"
+      ],
+      "correct": 0,
+      "explanation": "Cov(A,2A)=2Var(A).|Cov(A,2A)=2Var(A)."
+    },
+    {
+      "id": "q2027-stat-12",
+      "question": "3 defaults độc lập p10%. P(ít nhất1)?|3 independent defaults p10%. P(at least one)?",
+      "options": [
+        "30%",
+        "0.1%",
+        "27.1%"
+      ],
+      "correct": 2,
+      "explanation": "1−0,9³.|1−0.9³."
+    },
+    {
+      "id": "q2027-stat-13",
+      "question": "Uniform liên tục [2,8], variance?|Continuous uniform [2,8], variance?",
+      "options": [
+        "5",
+        "3",
+        "6"
+      ],
+      "correct": 1,
+      "explanation": "(8−2)²/12=3.|(8−2)²/12=3."
+    },
+    {
+      "id": "q2027-stat-14",
+      "question": "Normal mean5%, SD10%, x25%. z?|Normal mean5%, SD10%, x25%. z?",
+      "options": [
+        "2",
+        "2.5",
+        "−2"
+      ],
+      "correct": 0,
+      "explanation": "(25−5)/10=2.|(25−5)/10=2."
+    },
+    {
+      "id": "q2027-stat-15",
+      "question": "ln(price)~N(4,0,04). Mean price?|ln(price)~N(4,0.04). Mean price?",
+      "options": [
+        "exp(4)",
+        "exp(4.04)",
+        "exp(4.02)"
+      ],
+      "correct": 2,
+      "explanation": "Mean=exp(m+v/2).|Mean=exp(m+v/2)."
+    },
+    {
+      "id": "q2027-stat-16",
+      "question": "Expected conditional variance0,0025, variance conditional means0,0096. Total?|Expected conditional variance0.0025, variance conditional means0.0096. Total?",
+      "options": [
+        "0.0071",
+        "0.0121",
+        "0.0025"
+      ],
+      "correct": 1,
+      "explanation": "Cộng within và between.|Add within and between."
+    },
+    {
+      "id": "q2027-stat-17",
+      "question": "Expected conditional covariance0,0005, covariance conditional means0,012. Total?|Expected conditional covariance0.0005, covariance conditional means0.012. Total?",
+      "options": [
+        "0.0125",
+        "0.0115",
+        "0.0005"
+      ],
+      "correct": 0,
+      "explanation": "Cộng hai thành phần.|Add the two terms."
+    },
+    {
+      "id": "q2027-stat-18",
+      "question": "Prior5%, likelihood80% default,10% nondefault. Posterior?|Prior5%, likelihood80% default,10% nondefault. Posterior?",
+      "options": [
+        "80%",
+        "40%",
+        "29.63%"
+      ],
+      "correct": 2,
+      "explanation": "0,04/0,135≈29,63%.|0.04/0.135≈29.63%."
+    }
+  ],
+  "sampling": [
+    {
+      "id": "q2027-stat-19",
+      "question": "Lấy ngẫu nhiên cổ phiếu trong mỗi ngành theo tỷ trọng ngành?|Randomly sample stocks within each sector proportionally?",
+      "options": [
+        "Cluster",
+        "Stratified",
+        "Convenience"
+      ],
+      "correct": 1,
+      "explanation": "Stratified lấy trong mỗi stratum.|Stratified samples every stratum."
+    },
+    {
+      "id": "q2027-stat-20",
+      "question": "n100, SD20%, SE?|n100, SD20%, SE?",
+      "options": [
+        "2%",
+        "20%",
+        "0.2%"
+      ],
+      "correct": 0,
+      "explanation": "20/√100=2%.|20/√100=2%."
+    },
+    {
+      "id": "q2027-stat-21",
+      "question": "Mean8%, SE2 pp, t*2,064. Lower CI?|Mean8%, SE2 pp, t*2.064. Lower CI?",
+      "options": [
+        "4%",
+        "5.936%",
+        "3.872%"
+      ],
+      "correct": 2,
+      "explanation": "8−2,064×2.|8−2.064×2."
+    },
+    {
+      "id": "q2027-stat-22",
+      "question": "n25, mean4%, s10%, H0 mean0. t?|n25, mean4%, s10%, H0 mean0. t?",
+      "options": [
+        "0.4",
+        "2",
+        "10"
+      ],
+      "correct": 1,
+      "explanation": "4/(10/5)=2.|4/(10/5)=2."
+    },
+    {
+      "id": "q2027-stat-23",
+      "question": "t2, critical hai phía ±2,064. Quyết định?|t2, two-sided critical ±2.064. Decision?",
+      "options": [
+        "Không bác bỏ H0|Fail to reject H0",
+        "Bác bỏ H0|Reject H0",
+        "Chứng minh H0|Prove H0"
+      ],
+      "correct": 0,
+      "explanation": "Chưa vào vùng bác bỏ.|Outside rejection region."
+    },
+    {
+      "id": "q2027-stat-24",
+      "question": "Beta0,2. Power?|Beta0.2. Power?",
+      "options": [
+        "20%",
+        "100%",
+        "80%"
+      ],
+      "correct": 2,
+      "explanation": "1−beta=80%.|1−beta=80%."
+    },
+    {
+      "id": "q2027-stat-25",
+      "question": "20 independent true nulls, alpha5%. Ít nhất1 false positive?|20 independent true nulls, alpha5%. At least one false positive?",
+      "options": [
+        "5%",
+        "64.15%",
+        "100%"
+      ],
+      "correct": 1,
+      "explanation": "1−0,95^20.|1−0.95^20."
+    },
+    {
+      "id": "q2027-stat-26",
+      "question": "Hai quỹ cùng ngày, kiểm mean differences?|Two funds same dates, test mean differences?",
+      "options": [
+        "Paired t",
+        "Independent F",
+        "Variance test"
+      ],
+      "correct": 0,
+      "explanation": "Dùng paired differences, kiểm dependence.|Use paired differences and check dependence."
+    },
+    {
+      "id": "q2027-stat-27",
+      "question": "Normal sample n11,s²4,H0 variance2. χ²?|Normal sample n11,s²4,H0 variance2. χ²?",
+      "options": [
+        "2",
+        "22",
+        "20"
+      ],
+      "correct": 2,
+      "explanation": "10×4/2=20.|10×4/2=20."
+    },
+    {
+      "id": "q2027-stat-28",
+      "question": "r0,5,n18. Pearson zero correlation t?|r0.5,n18. Pearson zero correlation t?",
+      "options": [
+        "2",
+        "2.309",
+        "1.155"
+      ],
+      "correct": 1,
+      "explanation": "0,5√(16/0,75).|0.5√(16/0.75)."
+    },
+    {
+      "id": "q2027-stat-29",
+      "question": "Sign test 9/10 positive, H0 p0,5. p hai phía?|Sign test 9/10 positive, H0 p0.5. Two-sided p?",
+      "options": [
+        "0.02148",
+        "0.01074",
+        "0.1"
+      ],
+      "correct": 0,
+      "explanation": "2×11/1024.|2×11/1024."
+    },
+    {
+      "id": "q2027-stat-30",
+      "question": "Spearman không ties n5, Σd²4. Rho?|Spearman no ties n5, Σd²4. Rho?",
+      "options": [
+        "0.2",
+        "0.6",
+        "0.8"
+      ],
+      "correct": 2,
+      "explanation": "1−24/(5×24).|1−24/(5×24)."
+    },
+    {
+      "id": "q2027-stat-31",
+      "question": "Contingency [[30,10],[10,30]], E20 mỗi cell. χ²?|Contingency [[30,10],[10,30]], E20 each cell. χ²?",
+      "options": [
+        "10",
+        "20",
+        "40"
+      ],
+      "correct": 1,
+      "explanation": "4×100/20=20.|4×100/20=20."
+    }
+  ]
+};
+  for(const u of ['probability','sampling']){
+    chapters.quantitative[u].sections.push(...statsSections[u]);
+    chapters.quantitative[u].practice=[...(chapters.quantitative[u].practice||[]),...statsPractice[u]];
+    chapters.quantitative[u].refs=['quant2027','quantStats','quantInference','quantTesting','quantIndependence'];
+  }
+  sources.quantStats=['CFA Institute · Statistical Measures (2026 reference)','https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/statistical-measures-of-asset-returns'];
+  sources.quantInference=['CFA Institute · Estimation and Inference (2026 reference)','https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/estimation-and-inference'];
+  sources.quantTesting=['CFA Institute · Hypothesis Testing (2026 reference)','https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/hypothesis-testing'];
+  sources.quantIndependence=['CFA Institute · Tests of Independence (2026 reference)','https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/parametric-and-non-parametric-tests-of-independence'];
   window.CFA_TEXTBOOK={chapters,sources,formulas,formatEquation};
 })();

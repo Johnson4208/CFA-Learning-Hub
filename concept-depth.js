@@ -5656,5 +5656,729 @@ window.CFA_CONCEPT_DEPTH=[
       ]
     ],
     "crossLink": true
+  },
+  {
+    "lesson": "probability",
+    "course": "quantitative",
+    "id": "quantile",
+    "title": "Quantile and percentile · Phân vị|Quantile and percentile",
+    "preview": "Phân vị xác định vị trí trong dữ liệu sắp xếp.|Quantiles locate values in ordered data.",
+    "text": "Phân vị xác định vị trí trong dữ liệu sắp xếp. L=(n+1)p là một convention; nội suy giữa vị trí hợp lệ, không áp dụng mù quáng ở hai đầu. Median là percentile50.|Quantiles locate values in ordered data. L=(n+1)p is one convention; interpolate between valid ranks, not blindly at endpoints. Median is the 50th percentile.",
+    "example": "−10,0,5,10,20: Q1−5, Q3 15.|−10,0,5,10,20: Q1−5, Q3 15.",
+    "aliases": [
+      "quantile",
+      "quantiles",
+      "percentile",
+      "quartile",
+      "quintile",
+      "decile",
+      "phân vị"
+    ],
+    "related": [
+      "interquartile-range",
+      "variance-std"
+    ],
+    "refs": [
+      [
+        "CFA Institute · 2027 Level I outline",
+        "https://www.cfainstitute.org/sites/default/files/2027levelitopicoutline_online.pdf"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "lesson": "probability",
+    "course": "quantitative",
+    "id": "median-mode",
+    "title": "Median and mode · Trung vị và yếu vị|Median and mode",
+    "preview": "Median là vị trí giữa, mode là giá trị phổ biến nhất.|Median is the middle location, mode the most frequent value.",
+    "text": "Median là vị trí giữa, mode là giá trị phổ biến nhất. n chẵn lấy trung bình hai giá trị giữa; mode có thể nhiều. Median ít nhạy outlier nhưng bỏ thông tin độ lớn.|Median is the middle location, mode the most frequent value. For even n average the middle two; modes may be multiple. Median is robust but discards magnitude information.",
+    "example": "1,2,2,100: median2, mode2, mean26,25.|1,2,2,100: median2, mode2, mean26.25.",
+    "aliases": [
+      "median",
+      "mode",
+      "trung vị",
+      "yếu vị"
+    ],
+    "related": [
+      "quantile",
+      "robust-mean"
+    ],
+    "refs": [
+      [
+        "CFA Institute · 2027 Level I outline",
+        "https://www.cfainstitute.org/sites/default/files/2027levelitopicoutline_online.pdf"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "lesson": "probability",
+    "course": "quantitative",
+    "id": "interquartile-range",
+    "title": "Interquartile range (IQR) · Khoảng tứ phân vị|Interquartile range (IQR)",
+    "preview": "IQR=Q3−Q1 đo độ rộng nửa giữa dữ liệu.|IQR=Q3−Q1 measures middle-half spread.",
+    "text": "IQR=Q3−Q1 đo độ rộng nửa giữa dữ liệu. Không trực tiếp đo tail losses; 1,5×IQR chỉ là cờ outlier, không phải lý do tự động xóa.|IQR=Q3−Q1 measures middle-half spread. Not a direct tail-loss measure; 1.5×IQR is an outlier flag, not automatic deletion.",
+    "example": "Q1−5%, Q3 15%: IQR20 pp.|Q1−5%, Q3 15%: IQR20 pp.",
+    "aliases": [
+      "interquartile range",
+      "IQR",
+      "khoảng tứ phân vị"
+    ],
+    "related": [
+      "quantile",
+      "variance-std"
+    ],
+    "refs": [
+      [
+        "CFA Institute · 2027 Level I outline",
+        "https://www.cfainstitute.org/sites/default/files/2027levelitopicoutline_online.pdf"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "lesson": "probability",
+    "course": "quantitative",
+    "id": "robust-mean",
+    "title": "Trimmed and winsorized mean · Trung bình cắt và chặn đuôi|Trimmed and winsorized mean",
+    "preview": "Trimmed bỏ tails; winsorized thay tails bằng cutoffs.|Trimmed removes tails; winsorized replaces tails with cutoffs.",
+    "text": "Trimmed bỏ tails; winsorized thay tails bằng cutoffs. Định trước tỷ lệ và convention; có thể che crash risk nên so với raw mean và tail metrics.|Trimmed removes tails; winsorized replaces tails with cutoffs. Prespecify proportions and conventions; compare with raw mean and tail metrics to avoid hiding crash risk.",
+    "example": "1,2,3,4,100: bỏ mỗi đuôi một điểm hoặc chặn ở2 và4 đều cho mean3.|1,2,3,4,100: trim one at each end or cap at2 and4 gives mean3.",
+    "aliases": [
+      "trimmed mean",
+      "winsorized mean"
+    ],
+    "related": [
+      "median-mode",
+      "quantile"
+    ],
+    "refs": [
+      [
+        "CFA Institute · 2027 Level I outline",
+        "https://www.cfainstitute.org/sites/default/files/2027levelitopicoutline_online.pdf"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "lesson": "probability",
+    "course": "quantitative",
+    "id": "mean-absolute-deviation",
+    "title": "Mean absolute deviation · Độ lệch tuyệt đối bình quân|Mean absolute deviation",
+    "preview": "Trung bình độ lớn khoảng cách từ mean.|Average absolute distance from the mean.",
+    "text": "Trung bình độ lớn khoảng cách từ mean. Đơn vị giống dữ liệu, không bình phương; khác median absolute deviation cũng viết MAD.|Average absolute distance from the mean. Same units as data, no squaring; distinct from median absolute deviation, also MAD.",
+    "example": "−10,0,5,10,20%: MAD8 pp.|−10,0,5,10,20%: MAD8 pp.",
+    "aliases": [
+      "mean absolute deviation",
+      "độ lệch tuyệt đối bình quân"
+    ],
+    "related": [
+      "variance-std",
+      "median-mode"
+    ],
+    "refs": [
+      [
+        "CFA Institute · 2027 Level I outline",
+        "https://www.cfainstitute.org/sites/default/files/2027levelitopicoutline_online.pdf"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "lesson": "probability",
+    "course": "quantitative",
+    "id": "bessel-correction",
+    "title": "Bessel correction · Hiệu chỉnh Bessel|Bessel correction",
+    "preview": "Sample variance chia n−1 khi mean ước lượng từ mẫu IID.|Sample variance divides by n−1 when mean is estimated from IID observations.",
+    "text": "Sample variance chia n−1 khi mean ước lượng từ mẫu IID. Mất một df vì deviations sum0; variance unbiased dưới assumptions nhưng SD không tự unbiased. Toàn population dùng n.|Sample variance divides by n−1 when mean is estimated from IID observations. One degree of freedom lost because deviations sum to zero; variance unbiased under assumptions, SD need not be. Full population uses n.",
+    "example": "0,10,20%: sample variance0,01, population0,006667.|0,10,20%: sample variance0.01, population0.006667.",
+    "aliases": [
+      "Bessel correction",
+      "sample variance",
+      "phương sai mẫu"
+    ],
+    "related": [
+      "variance-std",
+      "sampling-distribution"
+    ],
+    "refs": [
+      [
+        "CFA Institute · 2027 Level I outline",
+        "https://www.cfainstitute.org/sites/default/files/2027levelitopicoutline_online.pdf"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "lesson": "probability",
+    "course": "quantitative",
+    "id": "coefficient-variation",
+    "title": "Coefficient of variation (CV) · Hệ số biến thiên|Coefficient of variation (CV)",
+    "preview": "CV=SD/mean khi mean dương.|CV=SD/mean for positive means.",
+    "text": "CV=SD/mean khi mean dương. Mean gần0 làm ratio bất ổn; mean âm không phù hợp xếp hạng risk per return. Không trừ risk-free như Sharpe.|CV=SD/mean for positive means. Near-zero means destabilize the ratio; negative means undermine ranking. Unlike Sharpe, no risk-free deduction.",
+    "example": "Mean5%, SD10%: CV2.|Mean5%, SD10%: CV2.",
+    "aliases": [
+      "coefficient of variation",
+      "CV",
+      "hệ số biến thiên"
+    ],
+    "related": [
+      "variance-std",
+      "sharpe-ratio"
+    ],
+    "refs": [
+      [
+        "CFA Institute · 2027 Level I outline",
+        "https://www.cfainstitute.org/sites/default/files/2027levelitopicoutline_online.pdf"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "lesson": "probability",
+    "course": "quantitative",
+    "id": "skewness",
+    "title": "Skewness · Độ lệch phân phối|Skewness",
+    "preview": "Moment trung tâm bậc ba chuẩn hóa đo bất đối xứng.|Standardized third central moment measures asymmetry.",
+    "text": "Moment trung tâm bậc ba chuẩn hóa đo bất đối xứng. Skew âm thường đuôi trái dài; mean/median ordering không bắt buộc. Cần SD dương và moment hữu hạn.|Standardized third central moment measures asymmetry. Negative skew often has a long left tail; mean/median ordering is not guaranteed. Requires positive SD and finite moment.",
+    "example": "Thu phí đều, hiếm lỗ lớn có thể skew âm.|Frequent premiums with rare large losses can create negative skew.",
+    "aliases": [
+      "skewness",
+      "negative skew",
+      "positive skew"
+    ],
+    "related": [
+      "kurtosis",
+      "tail-risk"
+    ],
+    "refs": [
+      [
+        "CFA Institute · 2027 Level I outline",
+        "https://www.cfainstitute.org/sites/default/files/2027levelitopicoutline_online.pdf"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "lesson": "probability",
+    "course": "quantitative",
+    "id": "kurtosis",
+    "title": "Kurtosis and excess kurtosis · Kurtosis và độ dư|Kurtosis and excess kurtosis",
+    "preview": "Moment trung tâm bậc bốn chuẩn hóa; excess trừ3.|Standardized fourth central moment; excess subtracts3.",
+    "text": "Moment trung tâm bậc bốn chuẩn hóa; excess trừ3. Normal raw3, excess0. Nhạy extreme values nhưng không trực tiếp cho tail probability ở từng ngưỡng.|Standardized fourth central moment; excess subtracts3. Normal raw3, excess0. Sensitive to extremes but not a direct tail probability at a threshold.",
+    "example": "P(±3)=0,05 mỗi bên, P(0)=0,9: raw10, excess7.|P(±3)=0.05 each, P(0)=0.9: raw10, excess7.",
+    "aliases": [
+      "kurtosis",
+      "excess kurtosis",
+      "leptokurtic",
+      "platykurtic",
+      "mesokurtic"
+    ],
+    "related": [
+      "skewness",
+      "tail-risk"
+    ],
+    "refs": [
+      [
+        "CFA Institute · 2027 Level I outline",
+        "https://www.cfainstitute.org/sites/default/files/2027levelitopicoutline_online.pdf"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "lesson": "probability",
+    "course": "quantitative",
+    "id": "probability-functions",
+    "title": "PMF, PDF and CDF · Hàm khối, mật độ và tích lũy|PMF, PDF and CDF",
+    "preview": "PMF cho mass, PDF cho density, CDF cho cumulative probability.|PMF gives mass, PDF density, CDF cumulative probability.",
+    "text": "PMF cho mass, PDF cho density, CDF cho cumulative probability. PDF height không là probability và có thể lớn hơn1; integral toàn support=1. CDF không giảm.|PMF gives mass, PDF density, CDF cumulative probability. PDF height is not probability and can exceed1; integral over support=1. CDF is nondecreasing.",
+    "example": "Uniform [0,0.5] density2, P(0 đến0,1)=0,2.|Uniform [0,0.5] density2, P(0 to0.1)=0.2.",
+    "aliases": [
+      "PMF",
+      "PDF",
+      "CDF",
+      "probability density function",
+      "probability mass function",
+      "cumulative distribution function"
+    ],
+    "related": [
+      "uniform-distribution",
+      "normal-distribution"
+    ],
+    "refs": [
+      [
+        "CFA Institute · 2027 Level I outline",
+        "https://www.cfainstitute.org/sites/default/files/2027levelitopicoutline_online.pdf"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "lesson": "probability",
+    "course": "quantitative",
+    "id": "joint-marginal",
+    "title": "Joint and marginal probability · Xác suất đồng thời và biên|Joint and marginal probability",
+    "preview": "Joint mô tả nhiều biến; marginal cộng/tích phân qua biến khác.|Joint describes multiple variables; marginal sums/integrates out others.",
+    "text": "Joint mô tả nhiều biến; marginal cộng/tích phân qua biến khác. Conditional chia joint cho positive evidence marginal. Independence cần factorization, không chỉ covariance0.|Joint describes multiple variables; marginal sums/integrates out others. Conditional divides joint by positive evidence marginal. Independence requires factorization, not zero covariance alone.",
+    "example": "Joint0,4, evidence0,6: conditional2/3.|Joint0.4, evidence0.6: conditional2/3.",
+    "aliases": [
+      "joint distribution",
+      "joint probability",
+      "marginal probability",
+      "marginal distribution"
+    ],
+    "related": [
+      "conditional-probability",
+      "conditional-moments"
+    ],
+    "refs": [
+      [
+        "CFA Institute · 2027 Level I outline",
+        "https://www.cfainstitute.org/sites/default/files/2027levelitopicoutline_online.pdf"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "lesson": "probability",
+    "course": "quantitative",
+    "id": "bernoulli-binomial",
+    "title": "Bernoulli and binomial distributions · Phân phối Bernoulli và nhị thức|Bernoulli and binomial distributions",
+    "preview": "Bernoulli một trial 0/1; binomial đếm n trials independent cùng p.|Bernoulli is one 0/1 trial; binomial counts n independent equal-p trials.",
+    "text": "Bernoulli một trial 0/1; binomial đếm n trials independent cùng p. Mean p, variance p(1−p), binomial nhân n. Correlated defaults vi phạm assumptions.|Bernoulli is one 0/1 trial; binomial counts n independent equal-p trials. Mean p, variance p(1−p), multiply by n for binomial. Correlated defaults violate assumptions.",
+    "example": "n3,p0,1: P ít nhất1=0,271.|n3,p0.1: P at least one=0.271.",
+    "aliases": [
+      "Bernoulli",
+      "binomial distribution"
+    ],
+    "related": [
+      "probability-functions",
+      "joint-marginal"
+    ],
+    "refs": [
+      [
+        "CFA Institute · 2027 Level I outline",
+        "https://www.cfainstitute.org/sites/default/files/2027levelitopicoutline_online.pdf"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "lesson": "probability",
+    "course": "quantitative",
+    "id": "uniform-distribution",
+    "title": "Uniform distribution · Phân phối đều|Uniform distribution",
+    "preview": "Continuous uniform density cố định trên [a,b].|Continuous uniform has constant density on [a,b].",
+    "text": "Continuous uniform density cố định trên [a,b]. Mean(a+b)/2, variance(b−a)²/12; discrete uniform có moments khác. Uncertainty không mặc định uniform.|Continuous uniform has constant density on [a,b]. Mean(a+b)/2, variance(b−a)²/12; discrete uniform has different moments. Uncertainty is not automatically uniform.",
+    "example": "[2,8]: mean5 variance3.|[2,8]: mean5 variance3.",
+    "aliases": [
+      "uniform distribution",
+      "uniform continuous",
+      "phân phối đều"
+    ],
+    "related": [
+      "probability-functions",
+      "expected-value"
+    ],
+    "refs": [
+      [
+        "CFA Institute · 2027 Level I outline",
+        "https://www.cfainstitute.org/sites/default/files/2027levelitopicoutline_online.pdf"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "lesson": "probability",
+    "course": "quantitative",
+    "id": "normal-distribution",
+    "title": "Normal distribution and z-score · Phân phối chuẩn|Normal distribution and z-score",
+    "preview": "Normal đối xứng với μ,σ²; z=(x−μ)/σ.|Normal is symmetric with μ,σ²; z=(x−μ)/σ.",
+    "text": "Normal đối xứng với μ,σ²; z=(x−μ)/σ. Support toàn trục; skew0, raw kurtosis3. Chuẩn hóa không biến arbitrary data thành normal.|Normal is symmetric with μ,σ²; z=(x−μ)/σ. Unbounded support, skew0, raw kurtosis3. Standardizing arbitrary data does not make them normal.",
+    "example": "Mean5%, SD10%, x25%: z2.|Mean5%, SD10%, x25%: z2.",
+    "aliases": [
+      "normal distribution",
+      "z-score",
+      "standard normal",
+      "phân phối chuẩn"
+    ],
+    "related": [
+      "skewness",
+      "kurtosis",
+      "lognormal-distribution"
+    ],
+    "refs": [
+      [
+        "CFA Institute · 2027 Level I outline",
+        "https://www.cfainstitute.org/sites/default/files/2027levelitopicoutline_online.pdf"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "lesson": "probability",
+    "course": "quantitative",
+    "id": "lognormal-distribution",
+    "title": "Lognormal distribution · Phân phối lognormal|Lognormal distribution",
+    "preview": "ln(X) normal thì X lognormal dương.|If ln(X) is normal, X is positive lognormal.",
+    "text": "ln(X) normal thì X lognormal dương. ln(X) có normal(m,v) thì mean exp(m+v/2), median exp(m), variance=(exp(v)−1)exp(2m+v). Không nhầm expected log và expected price.|If ln(X) is normal, X is positive lognormal. For normal log with mean m and variance v, mean exp(m+v/2), median exp(m), variance=(exp(v)−1)exp(2m+v). Expected log differs from expected price.",
+    "example": "m4,v0,04: mean exp(4,02).|m4,v0.04: mean exp(4.02).",
+    "aliases": [
+      "lognormal",
+      "lognormal distribution"
+    ],
+    "related": [
+      "normal-distribution",
+      "log-return"
+    ],
+    "refs": [
+      [
+        "CFA Institute · 2027 Level I outline",
+        "https://www.cfainstitute.org/sites/default/files/2027levelitopicoutline_online.pdf"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "lesson": "probability",
+    "course": "quantitative",
+    "id": "conditional-moments",
+    "title": "Conditional expectation, variance and covariance · Moments có điều kiện|Conditional expectation, variance and covariance",
+    "preview": "Mean và risk sau khi biết event.|Mean and risk given an event.",
+    "text": "Mean và risk sau khi biết event. Normalize probabilities trong nhánh. Conditional variance=conditional second moment trừ mean²; covariance dùng product moment và hai means cùng điều kiện.|Mean and risk given an event. Normalize within-branch probabilities. Conditional variance is second moment minus mean squared; covariance uses the product moment and two means under the same condition.",
+    "example": "A10%/20% đồng xác suất: mean15%, variance0,0025.|A10%/20% equally likely: mean15%, variance0.0025.",
+    "aliases": [
+      "conditional expectation",
+      "conditional variance",
+      "conditional covariance",
+      "conditional moments"
+    ],
+    "related": [
+      "joint-marginal",
+      "total-moments"
+    ],
+    "refs": [
+      [
+        "CFA Institute · 2027 Level I outline",
+        "https://www.cfainstitute.org/sites/default/files/2027levelitopicoutline_online.pdf"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "lesson": "probability",
+    "course": "quantitative",
+    "id": "total-moments",
+    "title": "Law of total variance and covariance · Luật tổng rủi ro|Law of total variance and covariance",
+    "preview": "Tổng risk gồm trong và giữa trạng thái.|Total risk includes within- and between-state effects.",
+    "text": "Tổng risk gồm trong và giữa trạng thái. Var(X)=E[Var(X given G)]+Var(E[X given G]); covariance tương tự. Không lấy bình quân SD có điều kiện.|Total risk includes within- and between-state effects. Total variance adds expected conditional variance and variance of conditional means; covariance analogously. Do not average conditional SDs.",
+    "example": "0,0025+0,0096=0,0121, SD11%.|0.0025+0.0096=0.0121, SD11%.",
+    "aliases": [
+      "law of total variance",
+      "law of total covariance",
+      "law of total expectation",
+      "total variance",
+      "total covariance"
+    ],
+    "related": [
+      "conditional-moments",
+      "covariance-correlation"
+    ],
+    "refs": [
+      [
+        "CFA Institute · 2027 Level I outline",
+        "https://www.cfainstitute.org/sites/default/files/2027levelitopicoutline_online.pdf"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "lesson": "sampling",
+    "course": "quantitative",
+    "id": "sampling-design",
+    "title": "Probability sampling methods · Lấy mẫu xác suất|Probability sampling methods",
+    "preview": "Chọn ngẫu nhiên với inclusion probabilities xác định được.|Random selection with knowable inclusion probabilities.",
+    "text": "Chọn ngẫu nhiên với inclusion probabilities xác định được. Stratified lấy mỗi nhóm; cluster chọn nhóm; systematic mỗi k sau random start. Dùng SE và weights theo design.|Random selection with knowable inclusion probabilities. Stratification samples each group; clustering selects groups; systematic uses every kth unit after random start. Use design-appropriate SE and weights.",
+    "example": "Lấy 5% stocks mỗi ngành: stratified.|Sample5% of stocks in every sector: stratified.",
+    "aliases": [
+      "simple random sampling",
+      "stratified sampling",
+      "cluster sampling",
+      "systematic sampling"
+    ],
+    "related": [
+      "sampling-distribution",
+      "estimator-properties"
+    ],
+    "refs": [
+      [
+        "CFA Institute · 2027 Level I outline",
+        "https://www.cfainstitute.org/sites/default/files/2027levelitopicoutline_online.pdf"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "lesson": "sampling",
+    "course": "quantitative",
+    "id": "estimator-properties",
+    "title": "Estimator properties · Tính chất ước lượng|Estimator properties",
+    "preview": "Estimator là quy tắc từ sample đến parameter.|An estimator is a sample-to-parameter rule.",
+    "text": "Estimator là quy tắc từ sample đến parameter. Unbiased: expectation bằng parameter; consistency hội tụ xác suất; efficiency so variance trong lớp phù hợp.|An estimator is a sample-to-parameter rule. Unbiased means expected value equals parameter; consistency means convergence in probability; efficiency compares variance within a suitable class.",
+    "example": "IID sample mean có expectation μ; SE giảm theo √n.|IID sample mean expects μ; SE falls with √n.",
+    "aliases": [
+      "estimator",
+      "unbiased estimator",
+      "consistency",
+      "efficiency"
+    ],
+    "related": [
+      "sampling-design",
+      "central-limit-theorem"
+    ],
+    "refs": [
+      [
+        "CFA Institute · 2027 Level I outline",
+        "https://www.cfainstitute.org/sites/default/files/2027levelitopicoutline_online.pdf"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "lesson": "sampling",
+    "course": "quantitative",
+    "id": "central-limit-theorem",
+    "title": "Central limit theorem (CLT) · Định lý giới hạn trung tâm|Central limit theorem (CLT)",
+    "preview": "Standardized sample mean tiến về normal theo điều kiện CLT.|Standardized sample mean approaches normality under CLT conditions.",
+    "text": "Standardized sample mean tiến về normal theo điều kiện CLT. IID finite variance đủ cho CLT chuẩn. Raw data không thành normal; không có n chung đủ cho mọi distributions.|Standardized sample mean approaches normality under CLT conditions. IID finite variance suffices for standard CLT. Raw data do not become normal; no universal adequate n.",
+    "example": "σ20%, n100: SE2%.|σ20%, n100: SE2%.",
+    "aliases": [
+      "central limit theorem",
+      "CLT",
+      "định lý giới hạn trung tâm"
+    ],
+    "related": [
+      "normal-distribution",
+      "sampling-distribution",
+      "confidence-interval-detail"
+    ],
+    "refs": [
+      [
+        "CFA Institute · 2027 Level I outline",
+        "https://www.cfainstitute.org/sites/default/files/2027levelitopicoutline_online.pdf"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "lesson": "sampling",
+    "course": "quantitative",
+    "id": "student-t",
+    "title": "Student t distribution · Phân phối Student t|Student t distribution",
+    "preview": "Dùng mean inference với unknown σ dưới IID normal.|Used for mean inference with unknown σ under IID normality.",
+    "text": "Dùng mean inference với unknown σ dưới IID normal. Đuôi dày, df=n−1 trong one-sample; mean0 nếu df>1, variance df/(df−2) nếu df>2; tiến về normal.|Used for mean inference with unknown σ under IID normality. Heavy tails, df=n−1 for one-sample; mean0 if df>1, variance df/(df−2) if df>2; approaches normal.",
+    "example": "df24 critical95% hai phía2,064.|df24 two-sided95% critical2.064.",
+    "aliases": [
+      "Student t",
+      "t distribution"
+    ],
+    "related": [
+      "normal-distribution",
+      "confidence-interval-detail"
+    ],
+    "refs": [
+      [
+        "CFA Institute · 2027 Level I outline",
+        "https://www.cfainstitute.org/sites/default/files/2027levelitopicoutline_online.pdf"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "lesson": "sampling",
+    "course": "quantitative",
+    "id": "hypothesis-test",
+    "title": "Hypothesis testing · Kiểm định giả thuyết|Hypothesis testing",
+    "preview": "Dùng evidence để quyết định reject hay fail reject H0.|Use evidence to decide reject or fail to reject H0.",
+    "text": "Dùng evidence để quyết định reject hay fail reject H0. Định trước alpha, H1, tails; không chứng minh H0 khi fail reject. Xem economic significance và multiplicity.|Use evidence to decide reject or fail to reject H0. Prespecify alpha, H1 and tails; failure to reject is not proof. Check economic significance and multiplicity.",
+    "example": "t2, critical±2,064: fail reject.|t2, critical±2.064: fail to reject.",
+    "aliases": [
+      "hypothesis testing",
+      "hypothesis test",
+      "null hypothesis",
+      "alternative hypothesis",
+      "critical region",
+      "rejection region"
+    ],
+    "related": [
+      "p-value-detail",
+      "type-errors",
+      "student-t"
+    ],
+    "refs": [
+      [
+        "CFA Institute · 2027 Level I outline",
+        "https://www.cfainstitute.org/sites/default/files/2027levelitopicoutline_online.pdf"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "lesson": "sampling",
+    "course": "quantitative",
+    "id": "paired-welch-test",
+    "title": "Paired and independent mean tests · Kiểm định trung bình cặp và độc lập|Paired and independent mean tests",
+    "preview": "Paired dùng differences; Welch dùng independent samples unequal variances.|Paired uses differences; Welch uses independent samples without equal-variance assumption.",
+    "text": "Paired dùng differences; Welch dùng independent samples unequal variances. Paired df=n−1; Welch df xấp xỉ; pooled giả định equal variances. Kiểm independence và normality hoặc approximation.|Paired uses differences; Welch uses independent samples without equal-variance assumption. Paired df=n−1; Welch df approximate; pooled assumes equal variances. Check independence and normality or approximation.",
+    "example": "16 differences mean1%, SD2%: t2.|16 differences mean1%, SD2%: t2.",
+    "aliases": [
+      "paired t",
+      "paired t-test",
+      "Welch t",
+      "Welch test",
+      "pooled t"
+    ],
+    "related": [
+      "student-t",
+      "hypothesis-test"
+    ],
+    "refs": [
+      [
+        "CFA Institute · 2027 Level I outline",
+        "https://www.cfainstitute.org/sites/default/files/2027levelitopicoutline_online.pdf"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "lesson": "sampling",
+    "course": "quantitative",
+    "id": "chi-square-f",
+    "title": "Chi-square and F distributions · Phân phối chi-square và F|Chi-square and F distributions",
+    "preview": "Chi-square tổng squares independent standard normals; F là tỷ số df-scaled chi-squares.|Chi-square sums squares of independent standard normals; F ratios df-scaled independent chi-squares.",
+    "text": "Chi-square tổng squares independent standard normals; F là tỷ số df-scaled chi-squares. Variance tests cần normal population; F nhạy nonnormality. Chi-square independence cần expected counts đủ và independent observations.|Chi-square sums squares of independent standard normals; F ratios df-scaled independent chi-squares. Variance tests need normal populations; F is sensitive to nonnormality. Independence tests need adequate expected counts and independent observations.",
+    "example": "n11,s²4,null2: χ²20 df10.|n11,s²4,null2: χ²20 df10.",
+    "aliases": [
+      "chi-square",
+      "F-test",
+      "F distribution"
+    ],
+    "related": [
+      "hypothesis-test",
+      "contingency-test"
+    ],
+    "refs": [
+      [
+        "CFA Institute · 2027 Level I outline",
+        "https://www.cfainstitute.org/sites/default/files/2027levelitopicoutline_online.pdf"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "lesson": "sampling",
+    "course": "quantitative",
+    "id": "nonparametric-test",
+    "title": "Nonparametric tests · Kiểm định phi tham số|Nonparametric tests",
+    "preview": "Giảm assumptions về dạng distribution, dùng dấu hoặc ranks.|Relax distributional form assumptions, often use signs or ranks.",
+    "text": "Giảm assumptions về dạng distribution, dùng dấu hoặc ranks. Không assumption-free; Wilcoxon signed-rank cần symmetry cho location; Mann–Whitney không mặc nhiên kiểm median.|Relax distributional form assumptions, often use signs or ranks. Not assumption-free; Wilcoxon signed-rank needs symmetry for location; Mann–Whitney does not automatically test medians.",
+    "example": "9 positive/10: exact two-sided p0,02148.|9 positive/10: exact two-sided p0.02148.",
+    "aliases": [
+      "nonparametric",
+      "non-parametric",
+      "sign test",
+      "Wilcoxon",
+      "Mann–Whitney",
+      "rank-sum"
+    ],
+    "related": [
+      "hypothesis-test",
+      "spearman-rank"
+    ],
+    "refs": [
+      [
+        "CFA Institute · 2027 Level I outline",
+        "https://www.cfainstitute.org/sites/default/files/2027levelitopicoutline_online.pdf"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "lesson": "sampling",
+    "course": "quantitative",
+    "id": "spearman-rank",
+    "title": "Spearman rank correlation · Tương quan hạng|Spearman rank correlation",
+    "preview": "Pearson của ranks đo monotonic association.|Pearson of ranks measures monotonic association.",
+    "text": "Pearson của ranks đo monotonic association. Không ties dùng 1−6Σd²/[n(n²−1)]; ties dùng midranks. Test significance cần reference phù hợp.|Pearson of ranks measures monotonic association. Without ties use 1−6Σd²/[n(n²−1)]; with ties use midranks. Significance needs an appropriate reference.",
+    "example": "n5, Σd²4: rho0,8.|n5, Σd²4: rho0.8.",
+    "aliases": [
+      "Spearman",
+      "Spearman rho",
+      "rank correlation"
+    ],
+    "related": [
+      "covariance-correlation",
+      "nonparametric-test"
+    ],
+    "refs": [
+      [
+        "CFA Institute · 2027 Level I outline",
+        "https://www.cfainstitute.org/sites/default/files/2027levelitopicoutline_online.pdf"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "lesson": "sampling",
+    "course": "quantitative",
+    "id": "contingency-test",
+    "title": "Chi-square independence test · Kiểm định độc lập chi-square|Chi-square independence test",
+    "preview": "So observed categorical counts với expected dưới independence.|Compare observed categorical counts to expected counts under independence.",
+    "text": "So observed categorical counts với expected dưới independence. E=rowTotal×colTotal/N, χ²=Σ(O−E)²/E, df=(r−1)(c−1). Sparse counts có thể cần exact test.|Compare observed categorical counts to expected counts under independence. E=rowTotal×colTotal/N, χ²=Σ(O−E)²/E, df=(r−1)(c−1). Sparse counts may require exact tests.",
+    "example": "[[30,10],[10,30]], E20: χ²20.|[[30,10],[10,30]], E20: χ²20.",
+    "aliases": [
+      "chi-square independence",
+      "contingency table",
+      "contingency counts"
+    ],
+    "related": [
+      "chi-square-f",
+      "joint-marginal"
+    ],
+    "refs": [
+      [
+        "CFA Institute · 2027 Level I outline",
+        "https://www.cfainstitute.org/sites/default/files/2027levelitopicoutline_online.pdf"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "lesson": "sampling",
+    "course": "quantitative",
+    "id": "multiple-testing",
+    "title": "Multiple testing · Kiểm định nhiều giả thuyết|Multiple testing",
+    "preview": "Nhiều tests tăng nguy cơ false positive.|Multiple tests increase false-positive opportunities.",
+    "text": "Nhiều tests tăng nguy cơ false positive. Independent true nulls FWER=1−(1−alpha)^m; Bonferroni alpha/m kiểm soát FWER kể cả dependence, có thể bảo thủ.|Multiple tests increase false-positive opportunities. Independent true nulls FWER=1−(1−alpha)^m; Bonferroni alpha/m controls FWER even with dependence, can be conservative.",
+    "example": "20 tests alpha5%: FWER64,15%.|20 tests alpha5%: FWER64.15%.",
+    "aliases": [
+      "multiple testing",
+      "Bonferroni",
+      "familywise error"
+    ],
+    "related": [
+      "type-errors",
+      "hypothesis-test",
+      "model-validation"
+    ],
+    "refs": [
+      [
+        "CFA Institute · 2027 Level I outline",
+        "https://www.cfainstitute.org/sites/default/files/2027levelitopicoutline_online.pdf"
+      ]
+    ],
+    "crossLink": true
   }
 ];

@@ -770,6 +770,286 @@ window.CFA_FORMULA_DATA={
       "vars": "S đơn vị domestic trên một foreign; cùng kỳ và rate convention.|S domestic per foreign; matched periods and rate conventions.",
       "example": "USD/EUR1,20, USD5%, EUR2%: 1,235294.|USD/EUR1.20, USD5%, EUR2%: 1.235294.",
       "trap": "Đảo quote phải đảo công thức; không dự báo spot.|Invert formula for inverse quote; not spot forecast."
+    },
+    {
+      "u": "probability",
+      "c": "quantitative",
+      "id": "q-iqr",
+      "name": "Khoảng tứ phân vị|Interquartile range",
+      "eq": "IQR=Q₃−Q₁",
+      "vars": "Q1,Q3 theo cùng convention.|Q1,Q3 under same convention.",
+      "example": "−5%,15%: 20 pp.|−5%,15%:20 pp.",
+      "trap": "Không trộn phương pháp percentile.|Do not mix percentile conventions."
+    },
+    {
+      "u": "probability",
+      "c": "quantitative",
+      "id": "q-mad",
+      "name": "Độ lệch tuyệt đối bình quân|Mean absolute deviation",
+      "eq": "MAD=frac(Σabs(Xᵢ−x̄);n)",
+      "vars": "n>0, x̄ mean mẫu.|n>0, x̄ sample mean.",
+      "example": "−10,0,5,10,20%:8 pp.|−10,0,5,10,20%:8 pp.",
+      "trap": "Khác median MAD.|Not median MAD."
+    },
+    {
+      "u": "probability",
+      "c": "quantitative",
+      "id": "q-sample-var",
+      "name": "Phương sai mẫu|Sample variance",
+      "eq": "s²=frac(Σ(Xᵢ−x̄)²;n−1)",
+      "vars": "n>1, IID để unbiased population variance.|n>1, IID for unbiased population variance.",
+      "example": "0,10,20%:0,01 decimal².|0,10,20%:0.01 decimal².",
+      "trap": "Population dùng n nếu toàn bộ population.|Full population uses n."
+    },
+    {
+      "u": "probability",
+      "c": "quantitative",
+      "id": "q-semidev",
+      "name": "Độ lệch dưới mục tiêu|Target semi-deviation",
+      "eq": "SD_B=√(frac(Σmin(Rᵢ−B,0)²;n−1))",
+      "vars": "B target, sample convention n−1; n convention cũng có.|B target, n−1 sample convention; n also used.",
+      "example": "Target5%, −10,0,5,10,20%:7,91%.|Target5%, −10,0,5,10,20%:7.91%.",
+      "trap": "Không chia số quan sát dưới B.|Do not divide by below-target count."
+    },
+    {
+      "u": "probability",
+      "c": "quantitative",
+      "id": "q-cv",
+      "name": "Hệ số biến thiên|Coefficient of variation",
+      "eq": "CV=frac(s;x̄)",
+      "vars": "Mean dương và đủ xa0.|Positive mean sufficiently far from zero.",
+      "example": "SD10%,mean5%:2.|SD10%,mean5%:2.",
+      "trap": "Mean âm không hữu ích.|Negative mean misleading."
+    },
+    {
+      "u": "probability",
+      "c": "quantitative",
+      "id": "q-skew",
+      "name": "Độ lệch tổng thể|Population skewness",
+      "eq": "Skew=frac(E((X−μ)³);σ³)",
+      "vars": "σ>0, moment hữu hạn.|σ>0, finite moment.",
+      "example": "Đối xứng có finite third moment:0.|Symmetric finite third moment:0.",
+      "trap": "Sample correction khác.|Sample corrections differ."
+    },
+    {
+      "u": "probability",
+      "c": "quantitative",
+      "id": "q-kurt",
+      "name": "Kurtosis dư|Population excess kurtosis",
+      "eq": "Excess=frac(E((X−μ)^4);σ^4)−3",
+      "vars": "σ>0, finite fourth moment.|σ>0, finite fourth moment.",
+      "example": "Normal:0.|Normal:0.",
+      "trap": "Raw normal kurtosis3.|Raw normal kurtosis3."
+    },
+    {
+      "u": "probability",
+      "c": "quantitative",
+      "id": "q-sample-cov",
+      "name": "Hiệp phương sai mẫu|Sample covariance",
+      "eq": "s_XY=frac(Σ(Xᵢ−x̄)(Yᵢ−ȳ);n−1)",
+      "vars": "Matched pairs, n>1.|Matched pairs, n>1.",
+      "example": "0,10,20 và20,10,0%:−100 pp².|0,10,20 and20,10,0%:−100 pp².",
+      "trap": "Cùng ngày và units.|Match dates and units."
+    },
+    {
+      "u": "probability",
+      "c": "quantitative",
+      "id": "q-corr",
+      "name": "Tương quan|Correlation",
+      "eq": "ρ=frac(Cov(X,Y);σ_X×σ_Y)",
+      "vars": "SD dương, cùng basis.|Positive SDs, same basis.",
+      "example": "Cov−100, SD10 mỗi bên:−1.|Cov−100, SD10 each:−1.",
+      "trap": "Zero không hàm ý independence.|Zero need not imply independence."
+    },
+    {
+      "u": "probability",
+      "c": "quantitative",
+      "id": "q-exp",
+      "name": "Kỳ vọng|Expected value",
+      "eq": "E(X)=ΣpᵢXᵢ",
+      "vars": "p không âm, tổng1.|Nonnegative p sum to1.",
+      "example": "60%×10%+40%×(−5%)=4%.|60%×10%+40%×(−5%)=4%.",
+      "trap": "Không đảm bảo outcome.|Not guaranteed."
+    },
+    {
+      "u": "probability",
+      "c": "quantitative",
+      "id": "q-pop-cov",
+      "name": "Hiệp phương sai theo xác suất|Probability covariance",
+      "eq": "Cov(X,Y)=E(XY)−E(X)E(Y)",
+      "vars": "Joint probabilities nhất quán.|Consistent joint probabilities.",
+      "example": "0,014−0,04×0,08=0,0108.|0.014−0.04×0.08=0.0108.",
+      "trap": "Không dùng sample denominator.|No sample denominator."
+    },
+    {
+      "u": "probability",
+      "c": "quantitative",
+      "id": "q-bin-var",
+      "name": "Phương sai nhị thức|Binomial variance",
+      "eq": "Var(X)=np(1−p)",
+      "vars": "Independent equal-p trials.|Independent equal-p trials.",
+      "example": "n10,p0,2:1,6.|n10,p0.2:1.6.",
+      "trap": "Correlated defaults vi phạm.|Correlated defaults violate assumptions."
+    },
+    {
+      "u": "probability",
+      "c": "quantitative",
+      "id": "q-uniform-var",
+      "name": "Phương sai đều liên tục|Continuous uniform variance",
+      "eq": "Var(X)=frac((b−a)²;12)",
+      "vars": "a<b, continuous uniform.|a<b, continuous uniform.",
+      "example": "[2,8]:3.|[2,8]:3.",
+      "trap": "Discrete uniform khác.|Discrete uniform differs."
+    },
+    {
+      "u": "probability",
+      "c": "quantitative",
+      "id": "q-zscore",
+      "name": "Chuẩn hóa|Standardization",
+      "eq": "z=frac(x−μ;σ)",
+      "vars": "σ>0.|σ>0.",
+      "example": "25%,mean5%,SD10%:2.|25%,mean5%,SD10%:2.",
+      "trap": "Không tạo normality.|Does not create normality."
+    },
+    {
+      "u": "probability",
+      "c": "quantitative",
+      "id": "q-lognormal-mean",
+      "name": "Kỳ vọng lognormal|Lognormal mean",
+      "eq": "E(X)=exp(m+v/2)",
+      "vars": "ln(X) normal mean m variance v.|ln(X) normal mean m variance v.",
+      "example": "m4,v0,04:exp(4,02).|m4,v0.04:exp(4.02).",
+      "trap": "Median exp(m).|Median exp(m)."
+    },
+    {
+      "u": "probability",
+      "c": "quantitative",
+      "id": "q-cond-prob",
+      "name": "Xác suất có điều kiện|Conditional probability",
+      "eq": "P(A given B)=frac(P(A∩B);P(B))",
+      "vars": "P(B)>0.|P(B)>0.",
+      "example": "0,12/0,3=0,4.|0.12/0.3=0.4.",
+      "trap": "Không đảo conditioning.|Do not reverse conditioning."
+    },
+    {
+      "u": "probability",
+      "c": "quantitative",
+      "id": "q-total-var",
+      "name": "Luật tổng phương sai|Total variance",
+      "eq": "Var(X)=E(Var(X given G))+Var(E(X given G))",
+      "vars": "G partition đầy đủ.|G exhaustive partition.",
+      "example": "0,0025+0,0096=0,0121.|0.0025+0.0096=0.0121.",
+      "trap": "Không average SD.|Do not average SD."
+    },
+    {
+      "u": "probability",
+      "c": "quantitative",
+      "id": "q-total-cov",
+      "name": "Luật tổng hiệp phương sai|Total covariance",
+      "eq": "Cov(X,Y)=E(Cov(X,Y given G))+Cov(E(X given G),E(Y given G))",
+      "vars": "Cùng regime G.|Same regime G.",
+      "example": "0,0005+0,012=0,0125.|0.0005+0.012=0.0125.",
+      "trap": "Không bỏ between-state.|Do not omit between-state."
+    },
+    {
+      "u": "sampling",
+      "c": "quantitative",
+      "id": "q-se",
+      "name": "Sai số chuẩn trung bình|Standard error of mean",
+      "eq": "SE=frac(s;√n)",
+      "vars": "IID, sample SD s.|IID, sample SD s.",
+      "example": "s20%,n100:2%.|s20%,n100:2%.",
+      "trap": "Dependence cần SE khác.|Dependence needs appropriate SE."
+    },
+    {
+      "u": "sampling",
+      "c": "quantitative",
+      "id": "q-ztest",
+      "name": "Kiểm định z|Known-variance mean test",
+      "eq": "z=frac(x̄−μ₀;frac(σ;√n))",
+      "vars": "Known σ, normal/appropriate approximation.|Known σ, normal/appropriate approximation.",
+      "example": "x̄4%,μ₀0,σ10%,n25:z2.|x̄4%,μ₀0,σ10%,n25:z2.",
+      "trap": "Unknown σ dùng t khi phù hợp.|Unknown σ use t when appropriate."
+    },
+    {
+      "u": "sampling",
+      "c": "quantitative",
+      "id": "q-paired",
+      "name": "Kiểm định t cặp|Paired t statistic",
+      "eq": "t=frac(d̄−δ₀;frac(s_d;√n))",
+      "vars": "n independent paired differences, df n−1.|n independent paired differences, df n−1.",
+      "example": "1%,2%,n16:2.|1%,2%,n16:2.",
+      "trap": "Không xem hai mẫu độc lập.|Do not treat paired samples as independent."
+    },
+    {
+      "u": "sampling",
+      "c": "quantitative",
+      "id": "q-welch",
+      "name": "Kiểm định Welch|Welch t statistic",
+      "eq": "t=frac(x̄₁−x̄₂−δ₀;√(frac(s₁²;n₁)+frac(s₂²;n₂)))",
+      "vars": "Independent samples, approximate df.|Independent samples, approximate df.",
+      "example": "Means4 và2, s1=s2=2,n1=n2=8: t2.|Means4 and2,s1=s2=2,n1=n2=8:t2.",
+      "trap": "Không dùng pooled df tùy ý.|Do not use pooled df arbitrarily."
+    },
+    {
+      "u": "sampling",
+      "c": "quantitative",
+      "id": "q-chi-var",
+      "name": "Kiểm định phương sai chi-square|Chi-square variance statistic",
+      "eq": "χ²=frac((n−1)s²;σ₀²)",
+      "vars": "IID normal, df n−1.|IID normal, df n−1.",
+      "example": "n11,s²4,null2:20.|n11,s²4,null2:20.",
+      "trap": "Tail theo H1.|Tail follows H1."
+    },
+    {
+      "u": "sampling",
+      "c": "quantitative",
+      "id": "q-fvar",
+      "name": "Tỷ số phương sai F|F variance ratio",
+      "eq": "F=frac(s₁²;s₂²)",
+      "vars": "Independent normal samples, df n1−1,n2−1.|Independent normal samples, df n1−1,n2−1.",
+      "example": "s1²9,s2²4:F2,25.|s1²9,s2²4:F2.25.",
+      "trap": "Nhạy nonnormality.|Sensitive to nonnormality."
+    },
+    {
+      "u": "sampling",
+      "c": "quantitative",
+      "id": "q-pearson-test",
+      "name": "Kiểm định tương quan Pearson|Pearson correlation test",
+      "eq": "t=r×√(frac(n−2;1−r²))",
+      "vars": "H0 ρ=0, IID bivariate normal, abs(r)<1.|H0 ρ=0, IID bivariate normal, abs(r)<1.",
+      "example": "r0,5,n18:2,309.|r0.5,n18:2.309.",
+      "trap": "Không suy nhân quả.|Not causality."
+    },
+    {
+      "u": "sampling",
+      "c": "quantitative",
+      "id": "q-spearman",
+      "name": "Tương quan hạng Spearman|Spearman rank correlation",
+      "eq": "ρ_s=1−frac(6Σdᵢ²;n(n²−1))",
+      "vars": "Không ties, n>1.|No ties, n>1.",
+      "example": "n5,Σd²4:0,8.|n5,Σd²4:0.8.",
+      "trap": "Ties dùng Pearson ranks.|With ties use Pearson ranks."
+    },
+    {
+      "u": "sampling",
+      "c": "quantitative",
+      "id": "q-chi-ind",
+      "name": "Kiểm định độc lập|Chi-square independence",
+      "eq": "χ²=Σfrac((O−E)²;E)",
+      "vars": "E=rowTotal×colTotal/N, adequate counts.|E=rowTotal×colTotal/N, adequate counts.",
+      "example": "[[30,10],[10,30]], E20:20.|[[30,10],[10,30]], E20:20.",
+      "trap": "df=(r−1)(c−1).|df=(r−1)(c−1)."
+    },
+    {
+      "u": "sampling",
+      "c": "quantitative",
+      "id": "q-power",
+      "name": "Lực kiểm định|Test power",
+      "eq": "Power=1−β",
+      "vars": "β tại alternative cụ thể.|β at a specific alternative.",
+      "example": "β0,2:80%.|β0.2:80%.",
+      "trap": "Không là 1−alpha.|Not 1−alpha."
     }
   ],
   "meta": {

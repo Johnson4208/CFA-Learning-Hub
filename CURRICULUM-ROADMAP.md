@@ -28,3 +28,7 @@ Each subsequent batch: map exact outcomes privately against official outline; wr
 - Original bilingual content appended to quantitative/tvm, covering the first four 2027 modules and eight outcome statements in paraphrased form.
 - 8 sections, 13 concept entries, 15 formula entries, 16 original standalone questions.
 - Three internal audit groups marked developed, NOT independently verified. Next: statistical characteristics, distributions, conditional expectations, Bayes, estimation and tests.
+
+## Batch 3 — Level I statistics, distributions, inference
+- 14 bilingual sections covering the 11 outcome areas in modules 5–7 of the 2027 outline, 28 new linked concepts, 28 formulas and 31 original questions. Existing 80 lessons retained.
+- Two audit groups developed, not independently verified. Next: portfolio optimization, simulation, regression and financial data science.

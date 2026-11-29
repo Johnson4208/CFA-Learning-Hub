@@ -31,16 +31,16 @@ window.CFA_CURRICULUM_AUDIT={
         {
           "key": "quantitative-stats",
           "title": "Thống kê mô tả và phân phối|Descriptive statistics and distributions",
-          "status": "partial",
+          "status": "developed",
           "unit": "probability",
-          "next": "Bổ sung quantiles, skewness, kurtosis, semi-deviation, CV và moments có điều kiện.|Expand quantiles, higher moments, downside measures and conditional moments."
+          "next": "Đợt 3: thêm thống kê, distributions, conditional moments và kiểm định có bài tập; còn kiểm định độc lập.|Batch 3: statistics, distributions, conditional moments and inference with practice added; independent review pending."
         },
         {
           "key": "quantitative-inference",
           "title": "Ước lượng và kiểm định|Inference and testing",
-          "status": "partial",
+          "status": "developed",
           "unit": "sampling",
-          "next": "Thêm lựa chọn kiểm định, giả định, test statistic và bài tính.|Add test selection, assumptions, statistics and calculation practice."
+          "next": "Đợt 3: thêm thống kê, distributions, conditional moments và kiểm định có bài tập; còn kiểm định độc lập.|Batch 3: statistics, distributions, conditional moments and inference with practice added; independent review pending."
         },
         {
           "key": "quantitative-optimization",
@@ -543,5 +543,5 @@ window.CFA_CURRICULUM_AUDIT={
     "psm": "https://www.cfainstitute.org/programs/cfa-program/candidate-resources/practical-skills-modules",
     "errata": "https://www.cfainstitute.org/programs/candidate-resources/submit-errata"
   },
-  "stage": "batch-2"
+  "stage": "batch-3"
 };
