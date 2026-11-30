@@ -10710,5 +10710,707 @@ window.CFA_CONCEPT_DEPTH=[
       ]
     ],
     "crossLink": true
+  },
+  {
+    "course": "fsa",
+    "lesson": "revenue-tax",
+    "id": "fsa-distinct-obligation",
+    "title": "Distinct performance obligation · Nghĩa vụ riêng|Distinct performance obligation",
+    "preview": "Promise separately beneficial và identifiable.|Separately beneficial and identifiable promise.",
+    "text": "Promise separately beneficial và identifiable.|Separately beneficial and identifiable promise.",
+    "example": "Máy và support.|Device and support.",
+    "aliases": [
+      "distinct performance obligations",
+      "distinct performance obligation"
+    ],
+    "related": [
+      "performance-obligations"
+    ],
+    "refs": [
+      [
+        "Primary guidance",
+        "https://www.ifrs.org/issued-standards/list-of-standards/ifrs-15-revenue-from-contracts-with-customers/"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "fsa",
+    "lesson": "revenue-tax",
+    "id": "fsa-standalone-price",
+    "title": "Standalone selling price · Giá bán riêng|Standalone selling price",
+    "preview": "Giá bán độc lập dùng relative allocation.|Independent price used for relative allocation.",
+    "text": "Giá bán độc lập dùng relative allocation.|Independent price used for relative allocation.",
+    "example": "900×800/1200=600.|900×800/1200=600.",
+    "aliases": [
+      "standalone selling prices",
+      "standalone selling price",
+      "SSP"
+    ],
+    "related": [
+      "performance-obligations"
+    ],
+    "refs": [
+      [
+        "Primary guidance",
+        "https://www.ifrs.org/issued-standards/list-of-standards/ifrs-15-revenue-from-contracts-with-customers/"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "fsa",
+    "lesson": "revenue-tax",
+    "id": "fsa-transaction-price",
+    "title": "Transaction price · Giá giao dịch|Transaction price",
+    "preview": "Consideration dự kiến hưởng, không gồm thu hộ.|Expected entitlement excluding collections for third parties.",
+    "text": "Consideration dự kiến hưởng, không gồm thu hộ.|Expected entitlement excluding collections for third parties.",
+    "example": "Bundle 900.|Bundle 900.",
+    "aliases": [
+      "transaction price"
+    ],
+    "related": [
+      "fsa-standalone-price"
+    ],
+    "refs": [
+      [
+        "Primary guidance",
+        "https://www.ifrs.org/issued-standards/list-of-standards/ifrs-15-revenue-from-contracts-with-customers/"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "fsa",
+    "lesson": "revenue-tax",
+    "id": "fsa-transfer-control",
+    "title": "Transfer of control · Chuyển kiểm soát|Transfer of control",
+    "preview": "Khách định hướng use và hưởng phần lớn benefits còn lại.|Customer directs use and obtains substantially remaining benefits.",
+    "text": "Khách định hướng use và hưởng phần lớn benefits còn lại.|Customer directs use and obtains substantially remaining benefits.",
+    "example": "Giao máy đúng điều kiện.|Deliver device under applicable conditions.",
+    "aliases": [
+      "transfer of control",
+      "control transfers"
+    ],
+    "related": [
+      "performance-obligations"
+    ],
+    "refs": [
+      [
+        "Primary guidance",
+        "https://www.ifrs.org/issued-standards/list-of-standards/ifrs-15-revenue-from-contracts-with-customers/"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "fsa",
+    "lesson": "revenue-tax",
+    "id": "fsa-over-time",
+    "title": "Over-time recognition · Ghi theo thời gian|Over-time recognition",
+    "preview": "Một trong các tiêu chí over time phải thỏa.|One of the over-time criteria must be met.",
+    "text": "Một trong các tiêu chí over time phải thỏa.|One of the over-time criteria must be met.",
+    "example": "Support mỗi tháng.|Monthly support.",
+    "aliases": [
+      "over time",
+      "over-time criteria"
+    ],
+    "related": [
+      "fsa-transfer-control"
+    ],
+    "refs": [
+      [
+        "Primary guidance",
+        "https://www.ifrs.org/issued-standards/list-of-standards/ifrs-15-revenue-from-contracts-with-customers/"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "fsa",
+    "lesson": "revenue-tax",
+    "id": "fsa-point-in-time",
+    "title": "Point-in-time recognition · Ghi tại thời điểm|Point-in-time recognition",
+    "preview": "Ghi khi control chuyển nếu không đủ over-time criteria.|Recognize on control transfer absent over-time criteria.",
+    "text": "Ghi khi control chuyển nếu không đủ over-time criteria.|Recognize on control transfer absent over-time criteria.",
+    "example": "Giao máy.|Device delivery.",
+    "aliases": [
+      "point in time",
+      "point-in-time"
+    ],
+    "related": [
+      "fsa-transfer-control"
+    ],
+    "refs": [
+      [
+        "Primary guidance",
+        "https://www.ifrs.org/issued-standards/list-of-standards/ifrs-15-revenue-from-contracts-with-customers/"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "fsa",
+    "lesson": "revenue-tax",
+    "id": "fsa-cost-to-cost",
+    "title": "Cost-to-cost method · Phương pháp chi phí tiến độ|Cost-to-cost method",
+    "preview": "Eligible incurred cost chia expected total eligible cost nếu phù hợp progress.|Eligible incurred cost divided by expected eligible cost when faithful to progress.",
+    "text": "Eligible incurred cost chia expected total eligible cost nếu phù hợp progress.|Eligible incurred cost divided by expected eligible cost when faithful to progress.",
+    "example": "200/800=25%.|200/800=25%.",
+    "aliases": [
+      "cost-to-cost"
+    ],
+    "related": [
+      "fsa-over-time"
+    ],
+    "refs": [
+      [
+        "Primary guidance",
+        "https://www.ifrs.org/issued-standards/list-of-standards/ifrs-15-revenue-from-contracts-with-customers/"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "fsa",
+    "lesson": "revenue-tax",
+    "id": "fsa-catch-up",
+    "title": "Cumulative catch-up · Điều chỉnh lũy kế|Cumulative catch-up",
+    "preview": "Cumulative revenue mới trừ đã ghi.|Revised cumulative revenue less previously recognized.",
+    "text": "Cumulative revenue mới trừ đã ghi.|Revised cumulative revenue less previously recognized.",
+    "example": "400−250=150.|400−250=150.",
+    "aliases": [
+      "cumulative catch-up"
+    ],
+    "related": [
+      "fsa-cost-to-cost"
+    ],
+    "refs": [
+      [
+        "Primary guidance",
+        "https://www.ifrs.org/issued-standards/list-of-standards/ifrs-15-revenue-from-contracts-with-customers/"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "fsa",
+    "lesson": "revenue-tax",
+    "id": "fsa-variable-constraint",
+    "title": "Variable consideration constraint · Giới hạn giá biến đổi|Variable consideration constraint",
+    "preview": "Giới hạn số ghi nhận để tránh significant reversal theo chuẩn.|Limit recognized amounts under significant-reversal requirements.",
+    "text": "Giới hạn số ghi nhận để tránh significant reversal theo chuẩn.|Limit recognized amounts under significant-reversal requirements.",
+    "example": "Không ghi bonus chưa đủ điều kiện.|Exclude insufficiently certain bonus.",
+    "aliases": [
+      "variable consideration constraint",
+      "significant reversal"
+    ],
+    "related": [
+      "performance-obligations"
+    ],
+    "refs": [
+      [
+        "Primary guidance",
+        "https://www.ifrs.org/issued-standards/list-of-standards/ifrs-15-revenue-from-contracts-with-customers/"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "fsa",
+    "lesson": "revenue-tax",
+    "id": "fsa-refund-liability",
+    "title": "Refund liability · Nợ hoàn tiền|Refund liability",
+    "preview": "Obligation hoàn consideration dự kiến.|Expected refund obligation.",
+    "text": "Obligation hoàn consideration dự kiến.|Expected refund obligation.",
+    "example": "5×10=50.|5×10=50.",
+    "aliases": [
+      "refund liability"
+    ],
+    "related": [
+      "fsa-variable-constraint"
+    ],
+    "refs": [
+      [
+        "Primary guidance",
+        "https://www.ifrs.org/issued-standards/list-of-standards/ifrs-15-revenue-from-contracts-with-customers/"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "fsa",
+    "lesson": "revenue-tax",
+    "id": "fsa-recovery-asset",
+    "title": "Return recovery asset · Tài sản thu hồi|Return recovery asset",
+    "preview": "Quyền thu lại sản phẩm, điều chỉnh recovery costs và impairment.|Right to recover products adjusted for costs and impairment.",
+    "text": "Quyền thu lại sản phẩm, điều chỉnh recovery costs và impairment.|Right to recover products adjusted for costs and impairment.",
+    "example": "5×6=30 nếu recover đủ.|5×6=30 at full recovery.",
+    "aliases": [
+      "recovery asset"
+    ],
+    "related": [
+      "fsa-refund-liability"
+    ],
+    "refs": [
+      [
+        "Primary guidance",
+        "https://www.ifrs.org/issued-standards/list-of-standards/ifrs-15-revenue-from-contracts-with-customers/"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "fsa",
+    "lesson": "revenue-tax",
+    "id": "fsa-warranty-types",
+    "title": "Assurance and service warranties · Bảo hành đảm bảo và dịch vụ|Assurance and service warranties",
+    "preview": "Assurance thường provision; service riêng là performance obligation.|Assurance generally involves provision; separate service is a performance obligation.",
+    "text": "Assurance thường provision; service riêng là performance obligation.|Assurance generally involves provision; separate service is a performance obligation.",
+    "example": "Extended service plan riêng.|Separate extended service plan.",
+    "aliases": [
+      "assurance-only warranty",
+      "service warranty",
+      "service warranties"
+    ],
+    "related": [
+      "fsa-distinct-obligation"
+    ],
+    "refs": [
+      [
+        "Primary guidance",
+        "https://www.ifrs.org/issued-standards/list-of-standards/ifrs-15-revenue-from-contracts-with-customers/"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "fsa",
+    "lesson": "revenue-tax",
+    "id": "fsa-consignment",
+    "title": "Consignment · Hàng ký gửi|Consignment",
+    "preview": "Giao intermediary nhưng control có thể vẫn ở seller.|Delivery to intermediary may leave control with seller.",
+    "text": "Giao intermediary nhưng control có thể vẫn ở seller.|Delivery to intermediary may leave control with seller.",
+    "example": "Distributor chưa bán.|Distributor has not sold.",
+    "aliases": [
+      "consignment"
+    ],
+    "related": [
+      "fsa-transfer-control"
+    ],
+    "refs": [
+      [
+        "Primary guidance",
+        "https://www.ifrs.org/issued-standards/list-of-standards/ifrs-15-revenue-from-contracts-with-customers/"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "fsa",
+    "lesson": "revenue-tax",
+    "id": "fsa-bill-hold",
+    "title": "Bill-and-hold · Xuất hóa đơn giữ hàng|Bill-and-hold",
+    "preview": "Recognition trước delivery chỉ khi đủ điều kiện đặc thù và transfer control.|Recognition before delivery only with control transfer and specific criteria.",
+    "text": "Recognition trước delivery chỉ khi đủ điều kiện đặc thù và transfer control.|Recognition before delivery only with control transfer and specific criteria.",
+    "example": "Hàng ready, không redirect.|Ready goods cannot be redirected.",
+    "aliases": [
+      "bill-and-hold"
+    ],
+    "related": [
+      "fsa-transfer-control"
+    ],
+    "refs": [
+      [
+        "Primary guidance",
+        "https://www.ifrs.org/issued-standards/list-of-standards/ifrs-15-revenue-from-contracts-with-customers/"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "fsa",
+    "lesson": "revenue-tax",
+    "id": "fsa-channel-stuffing",
+    "title": "Channel stuffing · Đẩy hàng vào kênh|Channel stuffing",
+    "preview": "Shipments vượt nhu cầu có thể làm méo recognition, không tự chứng minh fraud.|Shipments beyond demand may distort recognition, not automatic fraud.",
+    "text": "Shipments vượt nhu cầu có thể làm méo recognition, không tự chứng minh fraud.|Shipments beyond demand may distort recognition, not automatic fraud.",
+    "example": "Kiểm returns và inventory distributor.|Check returns and distributor inventory.",
+    "aliases": [
+      "channel stuffing"
+    ],
+    "related": [
+      "revenue-cutoff"
+    ],
+    "refs": [
+      [
+        "Primary guidance",
+        "https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/analyzing-income-statements"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "fsa",
+    "lesson": "revenue-tax",
+    "id": "fsa-prepaid-expense",
+    "title": "Prepaid expense · Chi phí trả trước|Prepaid expense",
+    "preview": "Asset dịch vụ chưa dùng, expense khi sử dụng.|Asset for unconsumed services, expensed as consumed.",
+    "text": "Asset dịch vụ chưa dùng, expense khi sử dụng.|Asset for unconsumed services, expensed as consumed.",
+    "example": "120/12=10 mỗi tháng.|120/12=10 monthly.",
+    "aliases": [
+      "prepaid insurance",
+      "prepaid expense"
+    ],
+    "related": [
+      "accrual-accounting"
+    ],
+    "refs": [
+      [
+        "Primary guidance",
+        "https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/analyzing-income-statements"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "fsa",
+    "lesson": "revenue-tax",
+    "id": "fsa-accrued-liability",
+    "title": "Accrued liability · Nợ dồn tích|Accrued liability",
+    "preview": "Obligation phát sinh expense chưa trả.|Obligation for incurred unpaid expense.",
+    "text": "Obligation phát sinh expense chưa trả.|Obligation for incurred unpaid expense.",
+    "example": "Lương chưa trả 30.|Unpaid wages 30.",
+    "aliases": [
+      "accrued liability",
+      "accrued liabilities"
+    ],
+    "related": [
+      "accrual-accounting"
+    ],
+    "refs": [
+      [
+        "Primary guidance",
+        "https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/analyzing-income-statements"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "fsa",
+    "lesson": "revenue-tax",
+    "id": "fsa-qualifying-asset",
+    "title": "Qualifying asset · Tài sản đủ điều kiện|Qualifying asset",
+    "preview": "Asset cần thời gian đáng kể để sẵn sàng use/sale theo IAS 23.|Asset requiring substantial time to prepare for use/sale under IAS 23.",
+    "text": "Asset cần thời gian đáng kể để sẵn sàng use/sale theo IAS 23.|Asset requiring substantial time to prepare for use/sale under IAS 23.",
+    "example": "Nhà máy đang xây.|Factory under construction.",
+    "aliases": [
+      "qualifying asset",
+      "borrowing costs"
+    ],
+    "related": [
+      "capitalization"
+    ],
+    "refs": [
+      [
+        "Primary guidance",
+        "https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/analyzing-income-statements"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "fsa",
+    "lesson": "revenue-tax",
+    "id": "fsa-discontinued-operations",
+    "title": "Discontinued operations · Hoạt động ngừng kinh doanh|Discontinued operations",
+    "preview": "Component đáp ứng criteria, trình bày riêng after-tax.|Qualifying component separately reported after tax.",
+    "text": "Component đáp ứng criteria, trình bày riêng after-tax.|Qualifying component separately reported after tax.",
+    "example": "Bán major business line.|Sale of major business line.",
+    "aliases": [
+      "discontinued operations"
+    ],
+    "related": [
+      "earnings-normalization"
+    ],
+    "refs": [
+      [
+        "Primary guidance",
+        "https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/analyzing-income-statements"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "fsa",
+    "lesson": "revenue-tax",
+    "id": "fsa-retrospective",
+    "title": "Retrospective application · Áp dụng hồi tố|Retrospective application",
+    "preview": "Áp policy như đã dùng từ trước, subject to exceptions.|Apply policy as though always used, subject to exceptions.",
+    "text": "Áp policy như đã dùng từ trước, subject to exceptions.|Apply policy as though always used, subject to exceptions.",
+    "example": "Restate comparatives.|Restate comparatives.",
+    "aliases": [
+      "retrospective application",
+      "retrospective restatement"
+    ],
+    "related": [
+      "estimate-vs-error"
+    ],
+    "refs": [
+      [
+        "Primary guidance",
+        "https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/analyzing-income-statements"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "fsa",
+    "lesson": "revenue-tax",
+    "id": "fsa-prospective",
+    "title": "Prospective recognition · Ghi phi hồi tố|Prospective recognition",
+    "preview": "Estimate mới ảnh hưởng hiện tại/tương lai.|New estimate affects current/future periods.",
+    "text": "Estimate mới ảnh hưởng hiện tại/tương lai.|New estimate affects current/future periods.",
+    "example": "60/4=15.|60/4=15.",
+    "aliases": [
+      "prospectively",
+      "prospective"
+    ],
+    "related": [
+      "estimate-vs-error"
+    ],
+    "refs": [
+      [
+        "Primary guidance",
+        "https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/analyzing-income-statements"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "fsa",
+    "lesson": "revenue-tax",
+    "id": "fsa-basic-eps",
+    "title": "Basic EPS · EPS cơ bản|Basic EPS",
+    "preview": "Ordinary-holder earnings chia weighted shares.|Ordinary-holder earnings divided by weighted shares.",
+    "text": "Ordinary-holder earnings chia weighted shares.|Ordinary-holder earnings divided by weighted shares.",
+    "example": "110/125=.88.|110/125=.88.",
+    "aliases": [
+      "basic EPS"
+    ],
+    "related": [
+      "fsa-changes-equity"
+    ],
+    "refs": [
+      [
+        "Primary guidance",
+        "https://www.ifrs.org/issued-standards/list-of-standards/ias-33-earnings-per-share/"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "fsa",
+    "lesson": "revenue-tax",
+    "id": "fsa-weighted-shares",
+    "title": "Weighted-average shares outstanding · Cổ phần bình quân|Weighted-average shares outstanding",
+    "preview": "Time-weighted outstanding shares, split/bonus restated.|Time-weighted outstanding shares, adjusted for splits/bonuses.",
+    "text": "Time-weighted outstanding shares, split/bonus restated.|Time-weighted outstanding shares, adjusted for splits/bonuses.",
+    "example": "100+30−5=125.|100+30−5=125.",
+    "aliases": [
+      "weighted shares",
+      "weighted-average shares",
+      "weighted-average ordinary shares"
+    ],
+    "related": [
+      "fsa-basic-eps"
+    ],
+    "refs": [
+      [
+        "Primary guidance",
+        "https://www.ifrs.org/issued-standards/list-of-standards/ias-33-earnings-per-share/"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "fsa",
+    "lesson": "revenue-tax",
+    "id": "fsa-cumulative-preferred",
+    "title": "Cumulative preference dividend · Cổ tức ưu đãi tích lũy|Cumulative preference dividend",
+    "preview": "Trừ current-period equity preference dividend dù chưa declared.|Deduct current-period equity preference dividend even if undeclared.",
+    "text": "Trừ current-period equity preference dividend dù chưa declared.|Deduct current-period equity preference dividend even if undeclared.",
+    "example": "120−10=110.|120−10=110.",
+    "aliases": [
+      "cumulative preferred dividend",
+      "cumulative equity preference dividend"
+    ],
+    "related": [
+      "fsa-basic-eps"
+    ],
+    "refs": [
+      [
+        "Primary guidance",
+        "https://www.ifrs.org/issued-standards/list-of-standards/ias-33-earnings-per-share/"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "fsa",
+    "lesson": "revenue-tax",
+    "id": "fsa-potential-shares",
+    "title": "Potential ordinary shares · Cổ phần tiềm năng|Potential ordinary shares",
+    "preview": "Instrument có thể tạo ordinary shares, chỉ include nếu dilutive.|Instrument may create ordinary shares; include only if dilutive.",
+    "text": "Instrument có thể tạo ordinary shares, chỉ include nếu dilutive.|Instrument may create ordinary shares; include only if dilutive.",
+    "example": "Convertible debt và options.|Convertible debt and options.",
+    "aliases": [
+      "potential ordinary shares"
+    ],
+    "related": [
+      "fsa-basic-eps"
+    ],
+    "refs": [
+      [
+        "Primary guidance",
+        "https://www.ifrs.org/issued-standards/list-of-standards/ias-33-earnings-per-share/"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "fsa",
+    "lesson": "revenue-tax",
+    "id": "fsa-if-converted",
+    "title": "If-converted method · Giả định chuyển đổi|If-converted method",
+    "preview": "Adjust earnings và shares nếu conversion, test dilution.|Adjust earnings and shares assuming conversion, test dilution.",
+    "text": "Adjust earnings và shares nếu conversion, test dilution.|Adjust earnings and shares assuming conversion, test dilution.",
+    "example": "107.5/60=1.7917.|107.5/60=1.7917.",
+    "aliases": [
+      "if-converted"
+    ],
+    "related": [
+      "fsa-potential-shares"
+    ],
+    "refs": [
+      [
+        "Primary guidance",
+        "https://www.ifrs.org/issued-standards/list-of-standards/ias-33-earnings-per-share/"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "fsa",
+    "lesson": "revenue-tax",
+    "id": "fsa-treasury-stock-method",
+    "title": "Treasury stock method · Phương pháp cổ phiếu quỹ|Treasury stock method",
+    "preview": "Assume exercise và repurchase theo average price.|Assume exercise and repurchase at average price.",
+    "text": "Assume exercise và repurchase theo average price.|Assume exercise and repurchase at average price.",
+    "example": "10−60/10=4.|10−60/10=4.",
+    "aliases": [
+      "treasury stock method"
+    ],
+    "related": [
+      "fsa-potential-shares"
+    ],
+    "refs": [
+      [
+        "Primary guidance",
+        "https://www.ifrs.org/issued-standards/list-of-standards/ias-33-earnings-per-share/"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "fsa",
+    "lesson": "revenue-tax",
+    "id": "fsa-antidilutive",
+    "title": "Antidilutive securities · Chống pha loãng|Antidilutive securities",
+    "preview": "Tăng control EPS hoặc giảm độ lớn loss/share; loại.|Increase control EPS or reduce loss-per-share magnitude; exclude.",
+    "text": "Tăng control EPS hoặc giảm độ lớn loss/share; loại.|Increase control EPS or reduce loss-per-share magnitude; exclude.",
+    "example": "3.75 incremental so EPS 2.|3.75 incremental versus EPS 2.",
+    "aliases": [
+      "antidilutive"
+    ],
+    "related": [
+      "fsa-if-converted"
+    ],
+    "refs": [
+      [
+        "Primary guidance",
+        "https://www.ifrs.org/issued-standards/list-of-standards/ias-33-earnings-per-share/"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "fsa",
+    "lesson": "revenue-tax",
+    "id": "fsa-incremental-eps",
+    "title": "Incremental earnings per share · EPS tăng thêm|Incremental earnings per share",
+    "preview": "Numerator adjustment chia incremental shares để xếp dilution.|Numerator adjustment divided by incremental shares for sequencing.",
+    "text": "Numerator adjustment chia incremental shares để xếp dilution.|Numerator adjustment divided by incremental shares for sequencing.",
+    "example": "6/5=1.2.|6/5=1.2.",
+    "aliases": [
+      "incremental earnings per share",
+      "incremental EPS",
+      "incremental earnings/share"
+    ],
+    "related": [
+      "fsa-antidilutive"
+    ],
+    "refs": [
+      [
+        "Primary guidance",
+        "https://www.ifrs.org/issued-standards/list-of-standards/ias-33-earnings-per-share/"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "fsa",
+    "lesson": "revenue-tax",
+    "id": "fsa-diluted-eps",
+    "title": "Diluted EPS · EPS pha loãng|Diluted EPS",
+    "preview": "EPS sau adjustment cho dilutive instruments theo thứ tự.|EPS after adjustments for dilutive instruments in sequence.",
+    "text": "EPS sau adjustment cho dilutive instruments theo thứ tự.|EPS after adjustments for dilutive instruments in sequence.",
+    "example": "106/65≈1.6308.|106/65≈1.6308.",
+    "aliases": [
+      "diluted EPS"
+    ],
+    "related": [
+      "fsa-incremental-eps"
+    ],
+    "refs": [
+      [
+        "Primary guidance",
+        "https://www.ifrs.org/issued-standards/list-of-standards/ias-33-earnings-per-share/"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "fsa",
+    "lesson": "revenue-tax",
+    "id": "fsa-margin-bridge",
+    "title": "Margin bridge · Cầu nối biên lợi nhuận|Margin bridge",
+    "preview": "Tách biến động revenue/cost để giải thích earnings.|Decompose changes in revenue/cost to explain earnings.",
+    "text": "Tách biến động revenue/cost để giải thích earnings.|Decompose changes in revenue/cost to explain earnings.",
+    "example": "20−18−2=0.|20−18−2=0.",
+    "aliases": [
+      "margin bridge",
+      "EBIT bridge"
+    ],
+    "related": [
+      "profit-margins"
+    ],
+    "refs": [
+      [
+        "Primary guidance",
+        "https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/analyzing-income-statements"
+      ]
+    ],
+    "crossLink": true
   }
 ];

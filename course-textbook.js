@@ -4244,5 +4244,443 @@
   }
 ]];
   fsaIntro.refs=[...new Set([...(fsaIntro.refs||[]),...["fsa2027","fsaIntro","fsaSEC","fsaAudit","fsaClean","fsaIFRS18"]])];
+
+  // Batch 12: income statement analysis.
+  Object.assign(sources,{"fsaIncome":["CFA Institute · Income statements","https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/analyzing-income-statements"],"fsaIFRS15":["IFRS 15","https://www.ifrs.org/issued-standards/list-of-standards/ifrs-15-revenue-from-contracts-with-customers/"],"fsaIAS33":["IAS 33","https://www.ifrs.org/issued-standards/list-of-standards/ias-33-earnings-per-share/"],"fsaErrata27":["CFA Institute · 2027 errata","https://www.cfainstitute.org/sites/default/files/docs/programs/cfa-program/candidate-resources/2027-cfa-program-level-1-notice.pdf"]});
+  const income=chapters.fsa['revenue-tax'];income.sections.push(...[
+  {
+    "title": "2.1 — Cấu trúc báo cáo kết quả kinh doanh|2.1 — Income statement anatomy",
+    "text": "Revenue trừ COGS ra gross profit; trừ operating expenses và cộng/trừ các khoản thích hợp ra operating profit. Sau financing, tax và khoản khác theo framework ra net income. EBITDA không phải CFO, depreciation không phải cash outflow hiện tại nhưng capex cần tiền. Phân biệt parent income, NCI, ordinary-holder earnings. IFRS 18 có subtotals riêng, không đồng nhất mọi EBIT với operating profit.|Revenue less cost of sales gives gross profit; operating expenses and applicable items lead to operating profit. Financing, tax and other classified amounts lead to net income. EBITDA is not CFO: depreciation is noncash today but capex consumes cash. Distinguish parent income, NCI and ordinary-holder earnings. IFRS 18 subtotals differ from some historical EBIT definitions."
+  },
+  {
+    "title": "2.2 — Năm bước ghi nhận doanh thu|2.2 — IFRS 15 / ASC 606",
+    "text": "Trong scope: contract có quyền, payment terms, commercial substance, commitment và collectibility theo chuẩn; xác định distinct performance obligations; xác định transaction price gồm variable consideration có constraint; phân bổ relative standalone selling prices (trừ ngoại lệ); ghi nhận khi/as transfer of control. Invoice và cash receipt không tự xác định revenue. Threshold collectibility có khác biệt giữa IFRS và US GAAP; leases và instruments có chuẩn riêng.|Within scope: identify contracts with rights, payment terms, commercial substance, commitment and collectibility; identify distinct performance obligations; determine transaction price including constrained variable consideration; allocate relative standalone selling prices (subject to exceptions); recognize upon/as transfer of control. Invoice or cash timing does not establish revenue. Collectibility thresholds differ; leases and instruments have separate standards."
+  },
+  {
+    "title": "2.3 — Phân bổ gói dịch vụ|2.3 — Bundle allocation",
+    "text": "Distinct đòi khách hưởng lợi riêng hoặc cùng nguồn lực sẵn có và promise separately identifiable. Máy+support một năm giá 900, SSP 800 và 400: máy 600, support 300. Thu trước 900: cash và contract liability +900. Giao máy chuyển control: revenue 600, liability còn 300; support đều ghi 25/tháng. Không dồn toàn discount vào máy nếu không có căn cứ ngoại lệ.|Distinct means separately beneficial and separately identifiable in the contract. Device plus annual support costs 900; SSPs 800 and 400: allocate 600 and 300. Prepayment raises cash and contract liability by 900. Device control transfer recognizes 600, remaining liability 300; even support recognizes 25 monthly. Do not allocate all discount to one item without grounds for an exception."
+  },
+  {
+    "title": "2.4 — Ghi nhận tại thời điểm hoặc theo thời gian|2.4 — Point-in-time and over-time recognition",
+    "text": "Over time khi khách đồng thời nhận/tiêu thụ benefits, kiểm soát asset khi tạo ra, hoặc không alternative use và có enforceable right to payment cho performance đến nay. Nếu không, point in time khi control chuyển; xem possession, title, payment right, risks/rewards, acceptance. Receivable unconditional ngoài thời gian; contract asset còn conditional; contract liability là obligation giao hàng/dịch vụ khi consideration nhận hoặc đến hạn.|Over time when benefits are simultaneously consumed, the customer controls work in progress, or no alternative use and enforceable right to payment for work to date exist. Otherwise recognize at a point in time when control transfers; consider possession, title, payment right, risks/rewards and acceptance. Receivable is unconditional apart from time; contract asset remains conditional; contract liability is an obligation to transfer for consideration received or due."
+  },
+  {
+    "title": "2.5 — Tiến độ hợp đồng và điều chỉnh lũy kế|2.5 — Cost-to-cost and cumulative catch-up",
+    "text": "Contract 1.000, expected costs 800, incurred 200: nếu over time và cost-to-cost phản ánh progress thì progress 25%, revenue 250, gross profit 50. Bill 180 chưa thu: AR 180 và contract asset 70 nếu quyền còn conditional. Sau đó cost incurred lũy kế 400, total estimate 1.000: cumulative revenue 400; kỳ này revenue 150, cost 200, loss 50. Dùng cumulative catch-up; loại input không phản ánh progress theo chuẩn. Loss contracts có quy tắc riêng.|Contract 1,000, expected cost 800, incurred 200: if over-time criteria and cost-to-cost faithfully depict progress, progress 25%, revenue 250, gross profit 50. Billing 180 unpaid gives AR 180 and contract asset 70 if conditional. Revised cumulative cost 400 and total estimate 1,000 yield cumulative revenue 400; current revenue 150, cost 200, loss 50. Use cumulative catch-up; exclude inputs not depicting progress as required. Loss contracts have separate rules."
+  },
+  {
+    "title": "2.6 — Hoàn hàng, giá biến đổi và bảo hành|2.6 — Returns, variable consideration and warranties",
+    "text": "Expected value hoặc most likely amount tùy predictive method, constraint chống significant reversal. Bán 100 sản phẩm giá 10, cost 6, dự kiến 5 trả lại, recover đủ: revenue 950, refund liability 50, COGS 570, recovery asset 30, gross profit 380. Assurance-only warranty thường provision; separate service warranty là performance obligation. Cập nhật estimate, không nhầm refund với bad debt.|Use expected value or most likely amount as predictive and constrain significant reversals. Sell 100 units at 10, cost 6, expect five returned at full recovery: revenue 950, refund liability 50, COGS 570, recovery asset 30, gross profit 380. Assurance-only warranties generally require provisions; distinct service warranties are performance obligations. Update estimates; refunds differ from bad debts."
+  },
+  {
+    "title": "2.7 — Bên chính, đại lý và giao hàng đặc biệt|2.7 — Principal, agent, consignment and bill-and-hold",
+    "text": "Principal kiểm soát good/service trước transfer, agent thu xếp cung cấp. Khách trả 100, supplier nhận 80: principal revenue 100/COGS 80; agent revenue 20, không COGS 80. Cùng gross profit 20 nhưng margin 20% và 100%. Consignment chưa chắc chuyển control; bill-and-hold cần lý do thực chất, hàng identified/ready và không redirect được. Upfront fee không tự là distinct service.|Principal controls the specified good/service before transfer; agent arranges supply. Customer pays 100, supplier gets 80: principal revenue 100/COGS 80; agent revenue 20 without COGS 80. Same gross profit 20 but margins 20% and 100%. Consignment may retain control; bill-and-hold requires substantive reason, identified ready goods and no ability to redirect. Upfront fees are not automatically distinct services."
+  },
+  {
+    "title": "2.8 — Chất lượng doanh thu|2.8 — Revenue quality and channel stuffing",
+    "text": "Sales 100 lên 120, AR 20 lên 40: tăng 20% so với 100%; kiểm cutoff, aging, DSO, credit terms, returns, acquisitions. DSO=average AR/credit sales×days (total sales proxy nếu thiếu credit sales). Channel stuffing có thể đẩy doanh thu hiện tại; không kết luận fraud từ một ratio. Đối chiếu contract assets/liabilities, cash collection và volume/price.|Sales 100 to 120 and AR 20 to 40 grow 20% versus 100%; investigate cutoff, aging, DSO, credit terms, returns and acquisitions. DSO=average AR/credit sales×days (total sales proxy when credit sales unavailable). Channel stuffing can accelerate revenue; a single ratio does not prove fraud. Reconcile contract balances, collections, volume and price."
+  },
+  {
+    "title": "2.9 — Ghi nhận chi phí|2.9 — Expense recognition and accruals",
+    "text": "Expense giảm asset hoặc tăng liability làm equity giảm ngoài distributions. COGS khi inventory bán; depreciation phân bổ depreciable amount; rent khi sử dụng. Matching không cho tạo asset tùy ý. Prepaid insurance 120/12 tháng: cash −120, prepaid +120 rồi expense 10/tháng; lương earned 30 chưa trả: accrued liability +30 và expense +30, cash chưa đổi. Credit loss estimate 4 giảm net AR và profit không tự giảm cash ngay.|Expenses decrease assets or increase liabilities reducing equity apart from distributions. Recognize COGS upon sale, allocate depreciation, expense rent as consumed. Matching does not authorize arbitrary assets. Prepay insurance 120 for 12 months: cash −120, prepaid +120, then expense 10 monthly. Earned unpaid wages 30 increase accrued liability and expense without cash change. Credit-loss estimate 4 reduces net AR and profit without immediate cash change."
+  },
+  {
+    "title": "2.10 — Vốn hóa so với ghi chi phí ngay|2.10 — Capitalization versus expensing",
+    "text": "Chi 100 đầu năm, giả định đủ asset criteria, PPE life 5 năm, residual 0, straight-line, bỏ tax. Expense ngay: profit −100, asset 0, CFO −100. Capitalize PPE: profit −20, asset 80, CFI −100, CFO không chịu khoản này. So expense, năm 1 profit/equity/assets cao hơn 80, CFO cao hơn 100, CFI thấp hơn 100, total cash bằng nhau. Năm 2–5 mỗi năm depreciation 20 so với 0; cumulative expense 100 cả hai. ROA/ROE phụ thuộc cả tử/mẫu. Không được tùy chọn trái chuẩn.|Spend 100 at start, assumed eligible PPE, life five years, residual zero, straight-line, no tax. Expense: profit −100, asset zero, CFO −100. Capitalize: profit −20, asset 80, CFI −100, no CFO outflow for this purchase. Relative to expense year-one profit/equity/assets higher by 80, CFO higher by 100, CFI lower by 100, equal total cash. Years 2–5 depreciation 20 versus zero. Total expense 100 both. ROA/ROE depend on numerator and denominator. Recognition is not elective contrary to standards."
+  },
+  {
+    "title": "2.11 — Lãi vay vốn hóa và đính chính 2027|2.11 — Borrowing costs and 2027 errata",
+    "text": "IAS 23 vốn hóa borrowing costs trực tiếp attributable cho qualifying asset khi đủ điều kiện. Lãi cash 10, không depreciation kỳ này, bỏ tax: capitalizing tăng pretax profit/asset 10 so expense. Giả định capitalized interest CFI, expensed interest CFO: expensing làm CFI tăng 10 (ít âm), CFO giảm 10, CFF không đổi. CFA errata 04/08/2026 sửa hướng CFI ở ví dụ. Không áp chung US GAAP: interest paid thường CFO kể cả capitalized; IFRS cần xem chuẩn/version, IFRS 18 sửa IAS 7. IFRS expense research, capitalize qualifying development; US GAAP thường expense R&D trừ ngoại lệ như software.|IAS 23 capitalizes directly attributable borrowing costs of qualifying assets when criteria are met. Paid interest 10, no current depreciation or tax: capitalization raises pretax income/assets 10. Assume capitalized interest CFI and expensed interest CFO: expensing raises CFI 10 (less negative), lowers CFO 10, leaves CFF unchanged. CFA 4 Aug 2026 erratum corrects CFI direction in its example. Not universal US GAAP: interest paid generally CFO including capitalized interest; IFRS requires applicable version, including IFRS 18 amendments to IAS 7. IFRS expenses research and capitalizes qualifying development; US GAAP generally expenses R&D with exceptions such as software."
+  },
+  {
+    "title": "2.12 — Khoản bất thường và hoạt động ngừng|2.12 — Unusual items and discontinued operations",
+    "text": "IFRS 5 discontinued operations đòi disposed/held-for-sale component là major business/geography, coordinated plan tương ứng hoặc subsidiary mua để resale. Trình bày after-tax riêng. Continuing pretax 100 gồm asset gain 20, tax 25%, discontinued after-tax loss 10: NI 65, continuing 75, normalized continuing 60 nếu loại gain và thuế tương ứng. Không trừ loss hai lần. Repeated restructuring không tự nonrecurring; IFRS/US GAAP không dùng extraordinary items category hiện hành.|IFRS 5 discontinued operations require a disposed/held-for-sale component representing a major business/geography, corresponding coordinated disposal plan or subsidiary acquired for resale. Separate after-tax presentation. Continuing pretax 100 includes asset gain 20, tax 25%, discontinued after-tax loss 10: NI 65, continuing 75, normalized continuing 60 after removing gain and tax effect. Do not deduct discontinued loss twice. Repeated restructuring is not automatically nonrecurring; current IFRS/US GAAP do not use extraordinary-item classification."
+  },
+  {
+    "title": "2.13 — Chính sách, ước tính và sai sót|2.13 — Policy, estimate and error",
+    "text": "Policy change thường retrospective application trừ transition/impracticability. Estimate change từ thông tin mới prospective kỳ hiện tại/tương lai. Material prior error retrospective restatement trừ impracticability. PPE carrying 60 sau 2 năm, remaining life mới 4 năm, residual 0: depreciation 15/năm, không sửa 20/năm trước. Quên depreciation dù thông tin đã có là error.|Policy changes generally require retrospective application except transition/impracticability. Estimate changes from new information apply prospectively. Material prior-period errors require retrospective restatement unless impracticable. PPE carrying 60 after two years, new remaining life four years, residual zero: depreciation 15 yearly without revising prior 20. Omitted depreciation despite available information is an error."
+  },
+  {
+    "title": "2.14 — EPS cơ bản và cổ phần bình quân|2.14 — Basic EPS and weighted shares",
+    "text": "Basic EPS=(parent income−preferred dividend adjustments)/weighted-average ordinary shares. Parent income 120, cumulative equity preference dividend kỳ 10 dù chưa declared, opening shares 100, issue 40 ngày 1/4, buyback 20 ngày 1/10: weighted shares 125, EPS 110/125=0,88. Noncumulative trừ declared dividend kỳ; không trừ lại dividend đã là expense. Stock splits/bonus issues điều chỉnh share counts hồi tố; treasury shares không outstanding.|Basic EPS=(parent income−preferred dividend adjustments)/weighted-average ordinary shares. Parent income 120, cumulative equity preference dividend 10 even if undeclared, opening 100 shares, issue 40 April 1, repurchase 20 Oct 1: weighted 125, EPS 110/125=0.88. Noncumulative dividends deducted when declared for period; do not double-count expensed dividends. Splits/bonus issues retrospectively adjust share counts; treasury shares are not outstanding."
+  },
+  {
+    "title": "2.15 — EPS pha loãng: giả định chuyển đổi|2.15 — If-converted method",
+    "text": "Potential ordinary shares tạo complex structure. If-converted giả định conversion đầu kỳ hoặc issuance date muộn hơn. Convertible debt cộng after-tax interest và adjustment liên quan, tăng weighted shares; convertible preferred cộng dividend đã trừ. Earnings 100/shares 50=2; interest 10 tax 25% thêm 10 shares: 107,5/60=1,7917. Nếu chỉ thêm 2 shares incremental EPS 3,75, antidilutive. Dùng actual tax effect nếu khác statutory.|Potential ordinary shares create complex structures. If-converted assumes conversion at period start or later issue date. Debt adds after-tax interest and related adjustments and weighted conversion shares; preferred adds back deducted dividends. Earnings 100/shares 50=2; interest 10, tax 25%, 10 shares: 107.5/60=1.7917. Only two shares means incremental EPS 3.75, antidilutive. Use actual tax effects if different from statutory rate."
+  },
+  {
+    "title": "2.16 — Options và warrants|2.16 — Treasury stock method",
+    "text": "Giả định exercise, proceeds repurchase theo average market price. 10 options strike 6, average 10: proceeds 60, repurchase 6, incremental shares 4; EPS 100/54=1,8519. Strike 12 > average 10 thì loại. Không dùng closing price. Share-based payment có thể include giá trị future services trong proceeds; ví dụ đơn giản bỏ qua.|Assume exercise and repurchase at average market price. Ten options strike 6, average 10: proceeds 60, repurchase six, incremental shares four; EPS 100/54=1.8519. Strike 12 above average 10 is excluded. Do not use closing price. Share-based payments may include future-service value in assumed proceeds; simplified example ignores it."
+  },
+  {
+    "title": "2.17 — Thứ tự pha loãng và kỳ lỗ|2.17 — Sequential dilution and losses",
+    "text": "Xếp theo incremental earnings/share tăng dần; dùng continuing operations ordinary earnings làm control number theo IAS 33. Basic 100/50=2; options thêm 10 shares: 100/60=1,6667; A add 6 earnings và 5 shares: 106/65=1,6308. B add 9 và 5, incremental 1,8: loại vì cao hơn 1,6308 dù thấp hơn basic 2. Kỳ continuing loss, options thêm shares thường antidilutive vì giảm magnitude loss/share. Contingent shares có điều kiện riêng. Round cuối.|Rank by increasing incremental earnings/share; IAS 33 uses continuing-operations ordinary earnings as control number. Basic 100/50=2; options add 10 shares: 100/60=1.6667; A adds six earnings and five shares: 106/65=1.6308. B adds nine and five, incremental 1.8: exclude because above 1.6308 despite below basic 2. With continuing losses, ordinary options usually reduce loss-per-share magnitude and are antidilutive. Contingent shares have separate conditions. Round at end."
+  },
+  {
+    "title": "2.18 — Tỷ trọng báo cáo và cầu nối biên lợi nhuận|2.18 — Common-size income statement and margin bridge",
+    "text": "Năm 1 revenue 100, COGS 60, opex 25, interest 5, tax 2,5; NI 7,5. Năm 2 revenue 120, COGS 78, opex 27, interest 5, tax 2,5; NI 7,5. Gross margin 40%→35%, operating 15%→12,5%, net 7,5%→6,25%. Revenue +20%, NI flat. EBIT bridge +20−18−2=0. Coverage EBIT/interest=3 cả hai theo case. Common-size chia revenue; growth chia prior nếu meaningful, không chia 0. Margin giảm 5 percentage points không phải 5% relative. Điều chỉnh gross/net revenue và capitalization khi so peer.|Year one revenue 100, COGS 60, opex 25, interest 5, tax 2.5; NI 7.5. Year two revenue 120, COGS 78, opex 27, interest 5, tax 2.5; NI 7.5. Gross margin 40%→35%, operating 15%→12.5%, net 7.5%→6.25%. Revenue grows 20%, NI flat. EBIT bridge +20−18−2=0. Coverage EBIT/interest=3 both under case definition. Common-size divides by revenue; growth divides by meaningful prior base, never zero. Five percentage points differs from 5% relative. Adjust gross/net revenue and capitalization for comparisons."
+  }
+]);income.practice=[...(income.practice||[]),...[
+  {
+    "id": "q2027-fsa2-01",
+    "los": 1,
+    "question": "Bundle 900, SSP 800/400. Allocate máy?|Bundle 900, SSP 800/400. Device allocation?",
+    "options": [
+      "800",
+      "600",
+      "300"
+    ],
+    "correct": 1,
+    "explanation": "900×800/1200=600.|900×800/1200=600."
+  },
+  {
+    "id": "q2027-fsa2-02",
+    "los": 1,
+    "question": "Thu 900 trước performance. Entry?|Receive 900 before performance. Entry?",
+    "options": [
+      "Cash +900, contract liability +900",
+      "Revenue +900",
+      "AR +900"
+    ],
+    "correct": 0,
+    "explanation": "Chưa chuyển control.|No control transfer yet."
+  },
+  {
+    "id": "q2027-fsa2-03",
+    "los": 1,
+    "question": "Contract 1000, cost 200/800, over time. Revenue?|Contract 1000, cost 200/800, over time. Revenue?",
+    "options": [
+      "200",
+      "800",
+      "250"
+    ],
+    "correct": 2,
+    "explanation": "1000×200/800=250.|1000×200/800=250."
+  },
+  {
+    "id": "q2027-fsa2-04",
+    "los": 1,
+    "question": "Cumulative revenue 250→400. Period revenue?|Cumulative revenue 250→400. Period revenue?",
+    "options": [
+      "400",
+      "150",
+      "250"
+    ],
+    "correct": 1,
+    "explanation": "400−250=150.|400−250=150."
+  },
+  {
+    "id": "q2027-fsa2-05",
+    "los": 1,
+    "question": "100 units giá 10, expected returns 5. Revenue?|100 units price 10, expected returns 5. Revenue?",
+    "options": [
+      "950",
+      "1000",
+      "50"
+    ],
+    "correct": 0,
+    "explanation": "95×10=950.|95×10=950."
+  },
+  {
+    "id": "q2027-fsa2-06",
+    "los": 1,
+    "question": "Agent thu 100, remits 80. Revenue?|Agent collects 100, remits 80. Revenue?",
+    "options": [
+      "100",
+      "80",
+      "20"
+    ],
+    "correct": 2,
+    "explanation": "Agent ghi net fee.|Agent recognizes net fee."
+  },
+  {
+    "id": "q2027-fsa2-07",
+    "los": 2,
+    "question": "Prepay 120/12 tháng. Monthly expense?|Prepay 120 for 12 months. Monthly expense?",
+    "options": [
+      "120",
+      "10",
+      "0"
+    ],
+    "correct": 1,
+    "explanation": "120/12=10.|120/12=10."
+  },
+  {
+    "id": "q2027-fsa2-08",
+    "los": 2,
+    "question": "Wages 30 earned unpaid. Effects?|Wages 30 earned unpaid. Effects?",
+    "options": [
+      "Expense +30, liability +30, cash unchanged",
+      "Cash −30",
+      "Asset +30"
+    ],
+    "correct": 0,
+    "explanation": "Accrual ghi obligation trước cash.|Accrual recognizes obligation before cash."
+  },
+  {
+    "id": "q2027-fsa2-09",
+    "los": 2,
+    "question": "PPE 100, life 5, residual 0, full year. Closing asset?|PPE 100, life 5, residual 0, full year. Closing asset?",
+    "options": [
+      "100",
+      "20",
+      "80"
+    ],
+    "correct": 2,
+    "explanation": "100−20=80.|100−20=80."
+  },
+  {
+    "id": "q2027-fsa2-10",
+    "los": 2,
+    "question": "Cash capitalization vs expensing, bỏ tax. Total cash difference?|Cash capitalization vs expensing, no tax. Total cash difference?",
+    "options": [
+      "100",
+      "0",
+      "80"
+    ],
+    "correct": 1,
+    "explanation": "Classification khác, total giống.|Classification differs, total equal."
+  },
+  {
+    "id": "q2027-fsa2-11",
+    "los": 2,
+    "question": "Capitalized interest 10 CFI, expensed interest CFO theo giả định. Expensing đổi CFI?|Assume capitalized interest 10 CFI, expensed CFO. Expensing changes CFI?",
+    "options": [
+      "+10",
+      "−10",
+      "0"
+    ],
+    "correct": 0,
+    "explanation": "CFI ít âm hơn.|CFI less negative."
+  },
+  {
+    "id": "q2027-fsa2-12",
+    "los": 2,
+    "question": "IFRS research cost không thỏa development criteria. Treatment?|IFRS research costs not meeting development criteria. Treatment?",
+    "options": [
+      "Capitalize",
+      "Ignore",
+      "Expense"
+    ],
+    "correct": 2,
+    "explanation": "Research expense; development phải đủ criteria.|Research expensed; development must meet criteria."
+  },
+  {
+    "id": "q2027-fsa2-13",
+    "los": 3,
+    "question": "Continuing pretax 100, tax 25%, discontinued after-tax loss 10. NI?|Continuing pretax 100, tax 25%, discontinued after-tax loss 10. NI?",
+    "options": [
+      "75",
+      "65",
+      "85"
+    ],
+    "correct": 1,
+    "explanation": "75−10=65.|75−10=65."
+  },
+  {
+    "id": "q2027-fsa2-14",
+    "los": 3,
+    "question": "Continuing pretax 100 gồm gain 20, tax 25%. Normalized continuing NI?|Continuing pretax 100 includes gain 20, tax 25%. Normalized continuing NI?",
+    "options": [
+      "60",
+      "75",
+      "65"
+    ],
+    "correct": 0,
+    "explanation": "80×.75=60.|80×.75=60."
+  },
+  {
+    "id": "q2027-fsa2-15",
+    "los": 3,
+    "question": "Restructuring lặp 4 năm. Tự động one-off?|Restructuring repeats four years. Automatically one-off?",
+    "options": [
+      "Có|Yes",
+      "Chỉ nếu cash|Only if cash",
+      "Không|No"
+    ],
+    "correct": 2,
+    "explanation": "Kiểm recurrence.|Assess recurrence."
+  },
+  {
+    "id": "q2027-fsa2-16",
+    "los": 3,
+    "question": "Carrying 60, revised life 4, residual 0. Depreciation?|Carrying 60, revised life 4, residual 0. Depreciation?",
+    "options": [
+      "20",
+      "15",
+      "12"
+    ],
+    "correct": 1,
+    "explanation": "60/4=15.|60/4=15."
+  },
+  {
+    "id": "q2027-fsa2-17",
+    "los": 3,
+    "question": "Material error do quên depreciation. Treatment?|Material error from omitted depreciation. Treatment?",
+    "options": [
+      "Retrospective restatement (subject to exceptions)",
+      "Prospective estimate",
+      "Ignore"
+    ],
+    "correct": 0,
+    "explanation": "Error khác estimate.|Error differs from estimate."
+  },
+  {
+    "id": "q2027-fsa2-18",
+    "los": 3,
+    "question": "Bán một máy nhỏ không phải major line. Discontinued operation?|Sell small machine, not major line. Discontinued operation?",
+    "options": [
+      "Luôn|Always",
+      "Nếu có gain|If gain",
+      "Không tự động|Not automatically"
+    ],
+    "correct": 2,
+    "explanation": "Criteria riêng.|Specific criteria apply."
+  },
+  {
+    "id": "q2027-fsa2-19",
+    "los": 4,
+    "question": "Parent income 120, cumulative pref 10, weighted shares 125. Basic EPS?|Parent income 120, cumulative pref 10, weighted shares 125. Basic EPS?",
+    "options": [
+      "0.96",
+      "0.88",
+      "1.1"
+    ],
+    "correct": 1,
+    "explanation": "110/125=.88.|110/125=.88."
+  },
+  {
+    "id": "q2027-fsa2-20",
+    "los": 4,
+    "question": "100 opening shares, issue 40 Apr 1, buyback 20 Oct 1. Weighted shares?|100 opening shares, issue 40 Apr 1, buyback 20 Oct 1. Weighted shares?",
+    "options": [
+      "125",
+      "120",
+      "140"
+    ],
+    "correct": 0,
+    "explanation": "100+30−5=125.|100+30−5=125."
+  },
+  {
+    "id": "q2027-fsa2-21",
+    "los": 4,
+    "question": "Earnings 100, shares 50, interest 10, tax 25%, convert 10 shares. Diluted EPS?|Earnings 100, shares 50, interest 10, tax 25%, convert 10 shares. Diluted EPS?",
+    "options": [
+      "1.6667",
+      "1.8333",
+      "1.7917"
+    ],
+    "correct": 2,
+    "explanation": "107.5/60≈1.7917.|107.5/60≈1.7917."
+  },
+  {
+    "id": "q2027-fsa2-22",
+    "los": 4,
+    "question": "10 options strike 6, average price 10. Incremental shares?|10 options strike 6, average price 10. Incremental shares?",
+    "options": [
+      "10",
+      "4",
+      "6"
+    ],
+    "correct": 1,
+    "explanation": "10−60/10=4.|10−60/10=4."
+  },
+  {
+    "id": "q2027-fsa2-23",
+    "los": 4,
+    "question": "Basic EPS 2, incremental EPS 3.75. Include?|Basic EPS 2, incremental EPS 3.75. Include?",
+    "options": [
+      "Không|No",
+      "Có|Yes",
+      "Nếu có interest|If interest"
+    ],
+    "correct": 0,
+    "explanation": "Antidilutive.|Antidilutive."
+  },
+  {
+    "id": "q2027-fsa2-24",
+    "los": 4,
+    "question": "After earlier dilution 106/65, B adds earnings 9/shares 5. Include?|After earlier dilution 106/65, B adds earnings 9/shares 5. Include?",
+    "options": [
+      "Có vì dưới basic 2|Yes because below basic 2",
+      "Include all",
+      "Không|No"
+    ],
+    "correct": 2,
+    "explanation": "1.8 > 106/65.|1.8 > 106/65."
+  },
+  {
+    "id": "q2027-fsa2-25",
+    "los": 5,
+    "question": "Revenue 120, COGS 78. Gross margin?|Revenue 120, COGS 78. Gross margin?",
+    "options": [
+      "65%",
+      "35%",
+      "42%"
+    ],
+    "correct": 1,
+    "explanation": "42/120=.35.|42/120=.35."
+  },
+  {
+    "id": "q2027-fsa2-26",
+    "los": 5,
+    "question": "Revenue 120, COGS 78, opex 27. Operating margin?|Revenue 120, COGS 78, opex 27. Operating margin?",
+    "options": [
+      "12.5%",
+      "15%",
+      "22.5%"
+    ],
+    "correct": 0,
+    "explanation": "15/120=.125.|15/120=.125."
+  },
+  {
+    "id": "q2027-fsa2-27",
+    "los": 5,
+    "question": "NI 7.5, sales 120. Net margin?|NI 7.5, sales 120. Net margin?",
+    "options": [
+      "7.5%",
+      "12.5%",
+      "6.25%"
+    ],
+    "correct": 2,
+    "explanation": "7.5/120=.0625.|7.5/120=.0625."
+  },
+  {
+    "id": "q2027-fsa2-28",
+    "los": 5,
+    "question": "Gross margin 40%→35%. Percentage-point change?|Gross margin 40%→35%. Percentage-point change?",
+    "options": [
+      "−12.5 pp",
+      "−5 pp",
+      "+5 pp"
+    ],
+    "correct": 1,
+    "explanation": "35−40=−5.|35−40=−5."
+  },
+  {
+    "id": "q2027-fsa2-29",
+    "los": 5,
+    "question": "Revenue +20, COGS +18, opex +2. EBIT change?|Revenue +20, COGS +18, opex +2. EBIT change?",
+    "options": [
+      "0",
+      "20",
+      "−20"
+    ],
+    "correct": 0,
+    "explanation": "20−18−2=0.|20−18−2=0."
+  },
+  {
+    "id": "q2027-fsa2-30",
+    "los": 5,
+    "question": "Sales 100→120, AR 20→40. Kết luận?|Sales 100→120, AR 20→40. Conclusion?",
+    "options": [
+      "Chắc chắn fraud|Definitely fraud",
+      "Bỏ qua|Ignore",
+      "Kiểm collections/cutoff|Investigate collections/cutoff"
+    ],
+    "correct": 2,
+    "explanation": "Red flag không phải proof.|A red flag is not proof."
+  }
+]];income.refs=[...new Set([...(income.refs||[]),...["fsaIncome","fsaIFRS15","fsaIAS33","fsaErrata27"]])];
   window.CFA_TEXTBOOK={chapters,sources,formulas,formatEquation};
 })();

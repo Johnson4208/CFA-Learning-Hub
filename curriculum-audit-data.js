@@ -206,9 +206,9 @@ window.CFA_CURRICULUM_AUDIT={
         {
           "key": "fsa-income",
           "title": "Thu nhập, chi phí và EPS|Income, expenses and EPS",
-          "status": "partial",
+          "status": "developed",
           "unit": "revenue-tax",
-          "next": "Bổ sung basic/diluted EPS và chất lượng các khoản bất thường.|Expand basic/diluted EPS and nonrecurring items."
+          "next": "Đợt 12: 5 mục tiêu, revenue/expense, EPS, ratios, errata và 30 câu; còn kiểm định độc lập.|Batch 12: five outcomes, revenue/expense, EPS, ratios, errata and 30 questions; independent validation pending."
         },
         {
           "key": "fsa-balance",
@@ -557,5 +557,5 @@ window.CFA_CURRICULUM_AUDIT={
     "psm": "https://www.cfainstitute.org/programs/cfa-program/candidate-resources/practical-skills-modules",
     "errata": "https://www.cfainstitute.org/programs/candidate-resources/submit-errata"
   },
-  "stage": "batch-11"
+  "stage": "batch-12"
 };
