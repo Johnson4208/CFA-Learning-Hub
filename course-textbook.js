@@ -8404,5 +8404,589 @@
   }
 ]];
   reportingQuality.refs=[...new Set([...(reportingQuality.refs||[]),"fsaReportingQuality","fsaSECNonGAAP","fsaBeneish"])];
+  // Batch 21: financial analysis techniques.
+  sources.fsaAnalysisTechniques=["CFA Institute · Financial analysis techniques","https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/financial-analysis-techniques"];
+  const analysisTechniques=chapters.fsa['forecast'];
+  analysisTechniques.sections.push(...[
+  {
+    "title": "11.1 — Mục tiêu và quy trình|11.1 — Purpose and workflow",
+    "text": "Analyst đặt câu hỏi trước khi tính: equity investor quan tâm growth/ROE/FCF, creditor quan tâm liquidity/coverage/maturity. Chuẩn hóa đơn vị, thời kỳ, currency, consolidation và accounting choices; thu thập notes, segment, peer data; tính toán, giải thích driver, dự báo và kiểm lại. Ratio là dấu hiệu, không tự xác định nguyên nhân. So theo thời gian (time-series), peers cùng kỳ (cross-sectional) và benchmark mục tiêu; peer median không phải optimum.|Start with a question: equity investors focus on growth, ROE and FCF; creditors on liquidity, coverage and maturities. Align units, periods, currency, consolidation and accounting policies; collect notes, segment and peer data; calculate, explain, forecast and revisit. A ratio signals an outcome, not its cause. Compare time series, comparable peers and targets; peer median is not an optimum."
+  },
+  {
+    "title": "11.2 — Common-size, trend, regression|11.2 — Common-size, trends and regression",
+    "text": "Vertical common-size: income statement thường chia revenue, balance sheet chia total assets cùng kỳ. Horizontal index=X_t/X_base×100; nếu base dương, growth từ base=index−100%. Sales100→120→150 có index100,120,150 nhưng growth năm cuối25%. COGS60→78, gross margin40%→35% dù gross profit tăng40→42. Graph hỗ trợ nhận diện xu hướng; regression có thể ước tính cost relationship, nhưng correlation không chứng minh causality, structural break làm forecast kém. Base zero hoặc âm cần tránh diễn giải tỷ lệ thông thường.|Vertical common-size usually divides income statement items by sales and balance sheet items by same-period assets. Horizontal index=X_t/X_base×100; for a positive base, growth since base is index−100%. Sales100→120→150 gives indices100,120,150 but final-year growth25%. COGS60→78 changes gross margin40%→35% even as gross profit rises40→42. Graphs reveal trends; regression can estimate cost relationships but correlation is not causation and structural breaks impair forecasts. Zero or negative bases require caution."
+  },
+  {
+    "title": "11.3 — Quy ước mẫu số|11.3 — Denominator conventions",
+    "text": "Flow/stock ratios dùng average balance cùng kỳ, đơn giản (opening+closing)/2; nếu seasonality/acquisition lớn, dùng monthly weighted average nếu có. Stock/stock liquidity và debt ratios thường tại cùng ngày. Dùng DaysInPeriod 365 hoặc 366 hoặc số ngày kỳ thực tế; annualize flows chỉ khi nêu giả định. Net income và equity phải cùng claim; preferred và NCI cần xử lý tương ứng. Debt là interest-bearing debt theo định nghĩa, không phải toàn bộ liabilities; nêu lease treatment. Không chia0; negative equity/WC có thể khiến tỷ số không có ý nghĩa kinh tế thông thường.|For flow/stock ratios use matched-period average balances, simply (opening+closing)/2 or time-weighted monthly data for material seasonality/acquisitions. Stock/stock liquidity and debt ratios generally share a date. Use actual days in period; annualize only with explicit assumptions. Match net income and equity claims, including preferred and NCI. Define interest-bearing debt and lease treatment; debt is not all liabilities. Zero denominators are undefined; negative equity or WC can undermine ordinary interpretations."
+  },
+  {
+    "title": "11.4 — Activity: inventory, receivables, payables|11.4 — Inventory, receivables and payables",
+    "text": "Inventory turnover=COGS/average inventory; DIO=days/turnover. Receivables turnover=revenue/average trade AR (credit sales nếu biết và dùng nhất quán); DSO=days/turnover. Payables turnover=purchases/average trade AP; DPO=days/turnover. Merchandising purchases≈COGS+ending inventory−beginning inventory nếu không có write-down, FX, acquisition hoặc adjustment khác; COGS proxy khi thiếu purchases. Case365 ngày: revenue730, COGS365, purchases400, avg AR73, inv50, AP40 → DSO36.5, DIO50, DPO36.5; turnover10,7.3,10 tương ứng. Tăng DPO có thể do bargaining hoặc stress.|Inventory turnover=COGS/average inventory; DIO=days/turnover. Receivables turnover=revenue/average trade AR (credit sales if known and used consistently); DSO=days/turnover. Payables turnover=purchases/average trade AP; DPO=days/turnover. Merchandising purchases≈COGS+closing inventory−opening inventory absent write-downs, FX, acquisitions or other changes; disclose COGS proxy if purchases unavailable. With365 days, revenue730, COGS365, purchases400, avg AR73, inv50 and AP40: DSO36.5, DIO50, DPO36.5; turnover10,7.3,10 respectively. Rising DPO can reflect bargaining power or stress."
+  },
+  {
+    "title": "11.5 — Activity: vốn lưu động và tài sản|11.5 — Working capital and asset efficiency",
+    "text": "Working capital turnover=revenue/average accounting WC (CA−CL) theo convention bài này; operating WC khác và phải ghi rõ nếu dùng. Fixed asset turnover=revenue/average net fixed assets; total asset turnover=revenue/average total assets. Sales600, avg WC60, avg net fixed assets200, avg assets400 →10×,3×,1.5×. Negative WC của retailer có thể do bán tiền mặt và supplier credit; không gọi turnover âm là efficiency thấp một cách máy móc. Asset-light outsourcing hoặc PPE già làm turnover tăng không nhất thiết do năng suất tăng.|Working capital turnover=revenue/average accounting WC (CA−CL) here; explicitly label operating WC alternatives. Fixed asset turnover=revenue/average net fixed assets; total asset turnover=revenue/average assets. Sales600, avg WC60, net fixed assets200, assets400 give10×,3×,1.5×. Negative retailer WC may reflect cash sales and supplier credit; negative turnover does not mechanically imply inefficiency. Asset-light outsourcing or aged PPE can raise turnover without productivity gains."
+  },
+  {
+    "title": "11.6 — Liquidity ratios|11.6 — Short-term liquidity",
+    "text": "Current ratio=CA/CL; quick ratio=(cash+short-term marketable securities+trade receivables)/CL; cash ratio=(cash+short-term marketable securities)/CL; không tính restricted cash không sẵn dùng. Defensive interval ratio=quick assets/daily cash expenditures, daily=annual cash operating expenditures/days, loại noncash charges và ghi convention. CA180 gồm cash30, securities10, AR50, inv80, prepaid10; CL100; annual cash expenses365 → current1.8, quick0.9, cash0.4, defensive90 ngày. CA có thể cao do hàng tồn ứ đọng.|Current=CA/CL; quick=(cash+short-term marketable securities+trade receivables)/CL; cash=(cash+short-term marketable securities)/CL; exclude unavailable restricted cash. Defensive interval=quick assets/daily cash expenditures, daily=annual cash operating expenditures/days; exclude noncash charges and state convention. CA180 includes cash30, securities10, AR50, inventory80, prepaid10; CL100; annual cash expenses365 gives current1.8, quick0.9, cash0.4, defensive90 days. High CA may reflect obsolete inventory."
+  },
+  {
+    "title": "11.7 — Cash conversion cycle|11.7 — Cash conversion cycle",
+    "text": "CCC=DIO+DSO−DPO. Case11.4: 50+36.5−36.5=50 ngày. DSO giảm10 ngày với sales730/năm → receivable steady-state giảm khoảng20, cash release20 giả định sales đều, các yếu tố khác giữ nguyên. DIO giảm5 ngày tại COGS365 → inv giảm5; DPO tăng5 tại purchases400 → AP tăng khoảng5.48. Negative CCC không phải lỗi, có thể thu trước khi trả supplier; xem seasonality và overdue obligations. CCC là duration không phải amount.|CCC=DIO+DSO−DPO. Case11.4: 50+36.5−36.5=50 days. Cutting DSO by10 days on annual sales730 releases roughly20 of receivables at steady state, assuming uniform sales and all else equal. Cutting DIO5 at COGS365 releases5; increasing DPO5 at purchases400 increases AP by about5.48. Negative CCC can mean cash arrives before supplier payment; inspect seasonality and overdue obligations. CCC measures time, not cash amount."
+  },
+  {
+    "title": "11.8 — Solvency: leverage|11.8 — Debt structure",
+    "text": "Debt/assets=D/A; debt/capital=D/(D+E); debt/equity=D/E; financial leverage=average assets/average equity (khác D/E). Assets500, liabilities320 gồm debt200, equity180; debt/assets40%, debt/capital52.63%, D/E1.111×; liabilities/equity1.778× không phải D/E. Nếu average assets500 và equity180, leverage2.778×. Net debt thường gross debt trừ cash đủ điều kiện; không tự trừ restricted cash. Debt maturity, collateral, covenants và lease liabilities quan trọng hơn một snapshot.|Debt/assets=D/A; debt/capital=D/(D+E); debt/equity=D/E; financial leverage=average assets/average equity, not D/E. Assets500, liabilities320 including debt200, equity180 gives40%,52.63%,1.111×; liabilities/equity1.778× is different. Average assets500/equity180 gives leverage2.778×. Net debt commonly deducts eligible cash, not unavailable restricted cash. Maturity, collateral, covenants and lease liabilities matter beyond a snapshot."
+  },
+  {
+    "title": "11.9 — Solvency: coverage|11.9 — Interest and fixed-charge coverage",
+    "text": "Interest coverage=EBIT/interest expense theo accrual convention; EBIT60, interest12 →5×. EBITDA/interest là biến thể không trừ D&A; không chứng minh cash available. Fixed charge coverage truyền thống=(EBIT+lease payments already deducted in EBIT)/(interest expense+same lease payments); EBIT60, interest12, operating rent8 đã expense →68/20=3.4×. Với lease accounting hiện đại phải tránh double count depreciation, lease interest/principal và rent; dùng definition covenant. EBIT âm: coverage âm không có nghĩa có khả năng trả lãi âm; kiểm cash, maturity, refinancing. DSCR có nhiều định nghĩa, ghi debt service gồm gì.|Interest coverage=EBIT/interest expense under the accrual convention; EBIT60/interest12=5×. EBITDA/interest omits D&A and is not cash availability. Traditional fixed-charge coverage=(EBIT+lease payments already deducted in EBIT)/(interest expense+same lease payments); EBIT60, interest12, expensed rent8 gives68/20=3.4×. Under modern lease accounting avoid double counting depreciation, lease interest/principal and rent; use covenant definitions. Negative EBIT signals weakness rather than literal negative payment capacity; inspect cash and maturities. DSCR has multiple definitions; specify debt service."
+  },
+  {
+    "title": "11.10 — Profit margins|11.10 — Profit margins",
+    "text": "Gross margin=(sales−COGS)/sales; operating margin=operating income/sales; pretax margin=PBT/sales; net margin=NI/sales. Sales600, COGS360, operating expense150, interest20, tax14 → gross240 (40%), EBIT90 (15%), PBT70 (11.67%), NI56 (9.33%), effective tax20%. EBIT dùng operating income trong case không có nonoperating items; thực tế reconciliation có thể cần. Tách price/mix, unit cost, fixed costs, interest, tax; margin tăng do sale of asset không đồng nghĩa operating efficiency.|Gross margin=(sales−COGS)/sales; operating margin=operating income/sales; pretax=PBT/sales; net=NI/sales. Sales600, COGS360, operating costs150, interest20, tax14 gives gross240 (40%), EBIT90 (15%), PBT70 (11.67%), NI56 (9.33%), effective tax20%. EBIT equals operating income in this case with no nonoperating items; reconcile in practice. Separate price/mix, unit costs, fixed costs, interest and tax; a disposal gain is not operating efficiency."
+  },
+  {
+    "title": "11.11 — Returns on investment|11.11 — Returns on investment",
+    "text": "Operating ROA=operating income/average total assets; ROA=NI/average total assets; return on total capital=EBIT/average (interest-bearing debt+equity); ROE=NI/average total equity; return on common equity=(NI attributable to parent−preferred dividends)/average parent common equity. Case EBIT90 NI56, avg assets400, debt150, equity160, không NCI/preferred → operating ROA22.5%, ROA14%, return total capital90/310=29.03%, ROE35%. ROIC thường NOPAT/average invested capital (khác pre-tax return on total capital); reconcile excess cash và nonoperating items.|Operating ROA=operating income/average assets; ROA=NI/average assets; return on total capital=EBIT/average (interest-bearing debt+equity); ROE=NI/average total equity; return on common equity=(NI attributable to parent−preferred dividends)/average parent common equity. EBIT90, NI56, avg assets400, debt150, equity160, no NCI/preferred:22.5%,14%,29.03%,35%. ROIC often uses NOPAT/average invested capital, unlike pretax return on total capital; reconcile excess cash and nonoperating items."
+  },
+  {
+    "title": "11.12 — Ratio relationships|11.12 — Integrated ratio relationships",
+    "text": "ROA=net margin×asset turnover (matched definitions). 9.333%×1.5=14%. Retailer margin3% và turnover4 → ROA12%; luxury margin15% turnover0.8 →12%; khác business model. Company A ROE35% so B20% chưa nói A tốt hơn nếu leverage cao. Quick ratio yếu + DSO tăng + falling interest coverage là cluster cần kiểm. CFO/NI, cash ratio và maturity ladder bổ sung earnings ratios. Không xếp hạng chỉ bằng ROE hay current ratio.|ROA=net margin×asset turnover using matched definitions. 9.333%×1.5=14%. Retailer margin3% and turnover4 gives ROA12%; luxury margin15% and turnover0.8 also12% despite different models. A's35% ROE versus B's20% is inconclusive without leverage and risk. Weak quick ratio, rising DSO and falling coverage form a cluster to investigate. Cash conversion and maturity ladders complement earnings ratios. Do not rank firms by ROE or current ratio alone."
+  },
+  {
+    "title": "11.13 — DuPont 3 thành phần|11.13 — Three-factor DuPont",
+    "text": "ROE=(NI/revenue)×(revenue/avg assets)×(avg assets/avg equity). Case56/600×600/400×400/160=35%. Nếu margin giảm từ10% xuống8%, turnover1.5 không đổi, leverage tăng từ2 lên2.5 → ROE đều30%; risk profile thay đổi. Giữ cùng period/claim và dùng average balances. Negative equity hoặc near-zero làm ROE khó diễn giải.|ROE=(NI/revenue)×(revenue/avg assets)×(avg assets/avg equity). Case56/600×600/400×400/160=35%. Margin falls from10% to8%, turnover stays1.5 and leverage rises2→2.5: ROE remains30% despite different risk. Use consistent periods, claims and average balances. Negative or near-zero equity impairs interpretation."
+  },
+  {
+    "title": "11.14 — DuPont 5 thành phần|11.14 — Five-factor DuPont",
+    "text": "ROE=(NI/PBT)×(PBT/EBIT)×(EBIT/revenue)×(revenue/avg assets)×(avg assets/avg equity). Tax burden=56/70=0.8; interest burden=70/90≈0.7778; operating margin0.15; turnover1.5; leverage2.5 →35%. Tax burden không phải tax rate; interest burden có thể >1 khi nonoperating gains. EBIT hoặc PBT0 khiến decomposition không xác định dù ROE có thể xác định. One-at-a-time sensitivity: interest burden0.8→0.6, các yếu tố0.75,0.2,1.5,2 giữ nguyên → ROE36%→27%, giảm9 percentage points; không cộng các thay đổi riêng lẻ khi factors tương tác.|ROE=(NI/PBT)×(PBT/EBIT)×(EBIT/revenue)×(revenue/avg assets)×(avg assets/avg equity). Tax burden56/70=.8; interest burden70/90≈.7778; operating margin.15; turnover1.5; leverage2.5 yields35%. Tax burden is not the tax rate; interest burden can exceed1 with nonoperating gains. Zero EBIT or PBT breaks the decomposition even if ROE exists. One-factor sensitivity: interest burden.8→.6 holding .75 tax burden,.2 margin,1.5 turnover,2 leverage gives36%→27%, down9 percentage points; interactions complicate additive attribution."
+  },
+  {
+    "title": "11.15 — Industry metrics: financials|11.15 — Financial sector metrics",
+    "text": "Bank net interest margin=(interest income−interest expense)/average earning assets; NII30, avg earning assets600 →5%. NPL ratio=nonperforming loans/gross loans theo definitions regulator; NPL20/500=4%. CET1 ratio=CET1 capital/risk-weighted assets, 60/500=12%; không so regulatory thresholds giữa jurisdictions tùy tiện. Insurer loss ratio và expense ratio có denominator khác theo báo cáo; combined ratio=loss ratio+expense ratio theo consistent disclosed convention. 65%+30%=95% thường underwriting profit trước investment income; không đồng nghĩa total profitability.|Bank NIM=(interest income−interest expense)/average earning assets; NII30/600=5%. NPL ratio=nonperforming loans/gross loans under regulatory definitions;20/500=4%. CET1 ratio=CET1 capital/risk-weighted assets;60/500=12%; thresholds vary by jurisdiction. Insurer loss and expense ratios may use differing disclosed denominators; combined ratio sums them consistently. 65%+30%=95% generally indicates underwriting profit before investment income, not total profitability."
+  },
+  {
+    "title": "11.16 — Industry metrics: nonfinancials|11.16 — Nonfinancial sector metrics",
+    "text": "Retail same-store sales growth so cửa hàng đủ điều kiện cùng kỳ (120/100−1=20%); openings không cùng sample. Hotel occupancy=rooms sold/available room nights; ADR=room revenue/rooms sold; RevPAR=room revenue/available room nights=ADR×occupancy. 80 room nights sold/100 available, ADR125 → RevPAR100. Airline passenger load factor=RPK/ASK (revenue passenger kilometers/available seat kilometers), 800/1000=80%; không đo yield. Telecom ARPU=revenue/average users/period theo disclosed scope; SaaS NRR=(opening recurring revenue−churn−contraction+expansion)/opening recurring revenue, exclude new customers. Chọn metrics theo business model, không dùng universal targets.|Retail same-store growth compares eligible stores over matched periods (120/100−1=20%); new openings are excluded by definition. Hotel occupancy=rooms sold/available room nights; ADR=room revenue/rooms sold; RevPAR=room revenue/available nights=ADR×occupancy. 80 sold/100 available, ADR125 gives RevPAR100. Airline load factor=RPK/ASK (revenue passenger kilometers/available seat kilometers);800/1000=80%, not yield. Telecom ARPU=period revenue/average users for stated scope; SaaS NRR=(opening recurring revenue−churn−contraction+expansion)/opening recurring revenue, excluding new customers. Match metrics to the business."
+  },
+  {
+    "title": "11.17 — Forecast drivers|11.17 — Forecast drivers",
+    "text": "Sales600→660, gross margin40%, operating expense ratio25%, interest20, tax20% → gross264, operating expenses165, EBIT99, PBT79, NI63.2. Forecast DSO40, DIO50, DPO35 với 365 ngày và purchases≈COGS396 → target AR72.33, inventory54.25, AP37.97; operating NWC88.60. Đây là steady-state target balances từ days, không tự bằng closing balances nếu dùng average convention; nếu opening AR70 và target average72.33 thì closing≈74.66. Forecast balance sheet phải đóng, model debt/interest feedback, cash và CapEx.|Sales600→660, gross margin40%, operating expense ratio25%, interest20, tax20% gives gross264, expenses165, EBIT99, PBT79, NI63.2. DSO40, DIO50, DPO35 with365 days and purchases≈COGS396 implies target AR72.33, inventory54.25, AP37.97, operating NWC88.60. These are steady-state target balances, not automatically closing balances under an average convention; opening AR70 and target average72.33 implies closing≈74.66. Reconcile balance sheet, debt/interest feedback, cash and CapEx."
+  },
+  {
+    "title": "11.18 — Sensitivity, scenario, simulation|11.18 — Forecast uncertainty",
+    "text": "Sensitivity đổi một input giữ các input khác; sales660, EBIT margin15%, interest20, tax20% → NI63.2; margin giảm2 percentage points còn13% → EBIT85.8, NI52.64. Scenario thay nhiều drivers nhất quán: downside sales600, margin12%, interest25, tax20% → NI37.6. Monte Carlo lấy mẫu joint distributions, correlation và constraints, báo percentile/range chứ không xem xác suất model là thực tế chắc chắn. Regression cost=a+b×sales cần validation ngoài mẫu. Liên kết valuation với FCFF/FCFE và terminal reinvestment, không chỉ nhân P/E bất biến.|Sensitivity changes one input: sales660, EBIT margin15%, interest20, tax20% gives NI63.2; margin drops2 percentage points to13% gives EBIT85.8 and NI52.64. Scenarios change several coherent drivers: downside sales600, margin12%, interest25, tax20% gives NI37.6. Monte Carlo samples joint distributions, correlations and constraints; report percentiles and model uncertainty. Cost regression=a+b×sales needs out-of-sample validation. Connect valuation to FCFF/FCFE and terminal reinvestment, not just a constant P/E."
+  }
+]);
+  analysisTechniques.practice=[...(analysisTechniques.practice||[]),...[
+  {
+    "id": "q2027-fsa11-01",
+    "los": 1,
+    "question": "Sales100→120→150, năm cuối tăng?|Sales100→120→150, final-year growth?",
+    "options": [
+      "25%|25%",
+      "50%|50%",
+      "30%|30%"
+    ],
+    "correct": 0,
+    "explanation": "150/120−1=25%.|150/120−1=25%."
+  },
+  {
+    "id": "q2027-fsa11-02",
+    "los": 1,
+    "question": "COGS78, sales120. Gross margin?|COGS78, sales120. Gross margin?",
+    "options": [
+      "40%|40%",
+      "35%|35%",
+      "65%|65%"
+    ],
+    "correct": 1,
+    "explanation": "(120−78)/120=35%.|(120−78)/120=35%."
+  },
+  {
+    "id": "q2027-fsa11-03",
+    "los": 1,
+    "question": "Vertical common-size BS dùng?|Vertical common-size balance sheet base?",
+    "options": [
+      "Revenue|Revenue",
+      "Equity|Equity",
+      "Total assets|Total assets"
+    ],
+    "correct": 2,
+    "explanation": "Dùng total assets cùng kỳ.|Use same-period total assets."
+  },
+  {
+    "id": "q2027-fsa11-04",
+    "los": 1,
+    "question": "Base year=0. Horizontal index?|Base year=0. Horizontal index?",
+    "options": [
+      "Không xác định|Undefined",
+      "100|100",
+      "0|0"
+    ],
+    "correct": 0,
+    "explanation": "Không chia0.|Cannot divide by zero."
+  },
+  {
+    "id": "q2027-fsa11-05",
+    "los": 1,
+    "question": "So margin peers cùng kỳ là?|Compare peer margins in same period?",
+    "options": [
+      "Time series|Time series",
+      "Cross-sectional|Cross-sectional",
+      "Simulation|Simulation"
+    ],
+    "correct": 1,
+    "explanation": "So chéo doanh nghiệp.|Compare companies cross-sectionally."
+  },
+  {
+    "id": "q2027-fsa11-06",
+    "los": 1,
+    "question": "Regression correlation chứng minh causality?|Does regression correlation prove causation?",
+    "options": [
+      "Có|Yes",
+      "Nếu R² cao|If R² high",
+      "Không|No"
+    ],
+    "correct": 2,
+    "explanation": "Cần kiểm causal mechanism.|Need causal evidence."
+  },
+  {
+    "id": "q2027-fsa11-07",
+    "los": 2,
+    "question": "COGS365, avg inventory50. Turnover?|COGS365, avg inventory50. Turnover?",
+    "options": [
+      "7.3×|7.3×",
+      "5×|5×",
+      "10×|10×"
+    ],
+    "correct": 0,
+    "explanation": "365/50=7.3.|365/50=7.3."
+  },
+  {
+    "id": "q2027-fsa11-08",
+    "los": 2,
+    "question": "Revenue730, avg AR73, 365 days. DSO?|Revenue730, avg AR73, 365 days. DSO?",
+    "options": [
+      "73|73",
+      "36.5|36.5",
+      "50|50"
+    ],
+    "correct": 1,
+    "explanation": "365×73/730=36.5.|365×73/730=36.5."
+  },
+  {
+    "id": "q2027-fsa11-09",
+    "los": 2,
+    "question": "Purchases400, avg AP40,365 days. DPO?|Purchases400, avg AP40,365 days. DPO?",
+    "options": [
+      "40|40",
+      "50|50",
+      "36.5|36.5"
+    ],
+    "correct": 2,
+    "explanation": "365×40/400=36.5.|365×40/400=36.5."
+  },
+  {
+    "id": "q2027-fsa11-10",
+    "los": 2,
+    "question": "CA180, CL100. Current ratio?|CA180, CL100. Current ratio?",
+    "options": [
+      "1.8×|1.8×",
+      "0.9×|0.9×",
+      "0.4×|0.4×"
+    ],
+    "correct": 0,
+    "explanation": "180/100=1.8.|180/100=1.8."
+  },
+  {
+    "id": "q2027-fsa11-11",
+    "los": 2,
+    "question": "Cash30, securities10, AR50, CL100. Quick ratio?|Cash30, securities10, AR50, CL100. Quick ratio?",
+    "options": [
+      "1.8×|1.8×",
+      "0.9×|0.9×",
+      "0.4×|0.4×"
+    ],
+    "correct": 1,
+    "explanation": "(30+10+50)/100=.9.|(30+10+50)/100=.9."
+  },
+  {
+    "id": "q2027-fsa11-12",
+    "los": 2,
+    "question": "Cash30, securities10, CL100. Cash ratio?|Cash30, securities10, CL100. Cash ratio?",
+    "options": [
+      "1.8×|1.8×",
+      "0.9×|0.9×",
+      "0.4×|0.4×"
+    ],
+    "correct": 2,
+    "explanation": "40/100=.4.|40/100=.4."
+  },
+  {
+    "id": "q2027-fsa11-13",
+    "los": 2,
+    "question": "Quick assets90, daily cash expenses1. DIR?|Quick assets90, daily cash expenses1. DIR?",
+    "options": [
+      "90 ngày|90 days",
+      "1 ngày|1 day",
+      "0.9 ngày|0.9 days"
+    ],
+    "correct": 0,
+    "explanation": "90/1=90.|90/1=90."
+  },
+  {
+    "id": "q2027-fsa11-14",
+    "los": 2,
+    "question": "Debt200, assets500, equity180. Debt/capital?|Debt200, assets500, equity180. Debt/capital?",
+    "options": [
+      "40%|40%",
+      "52.63%|52.63%",
+      "111.11%|111.11%"
+    ],
+    "correct": 1,
+    "explanation": "200/(200+180)=52.63%.|200/(200+180)=52.63%."
+  },
+  {
+    "id": "q2027-fsa11-15",
+    "los": 2,
+    "question": "EBIT60, interest12, expensed rent8. Fixed charge coverage?|EBIT60, interest12, expensed rent8. Fixed charge coverage?",
+    "options": [
+      "5×|5×",
+      "3×|3×",
+      "3.4×|3.4×"
+    ],
+    "correct": 2,
+    "explanation": "(60+8)/(12+8)=3.4.|(60+8)/(12+8)=3.4."
+  },
+  {
+    "id": "q2027-fsa11-16",
+    "los": 2,
+    "question": "EBIT90, avg debt150 and avg equity160. Return total capital?|EBIT90, avg debt150 and avg equity160. Return total capital?",
+    "options": [
+      "29.03%|29.03%",
+      "35%|35%",
+      "22.5%|22.5%"
+    ],
+    "correct": 0,
+    "explanation": "90/310≈29.03%.|90/310≈29.03%."
+  },
+  {
+    "id": "q2027-fsa11-17",
+    "los": 2,
+    "question": "Parent NI56, preferred dividends6, avg common equity125. Return common equity?|Parent NI56, preferred dividends6, avg common equity125. Return common equity?",
+    "options": [
+      "44.8%|44.8%",
+      "40%|40%",
+      "35%|35%"
+    ],
+    "correct": 1,
+    "explanation": "(56−6)/125=.4.|(56−6)/125=.4."
+  },
+  {
+    "id": "q2027-fsa11-18",
+    "los": 2,
+    "question": "Sales600, average net fixed assets200. Fixed asset turnover?|Sales600, average net fixed assets200. Fixed asset turnover?",
+    "options": [
+      "1.5×|1.5×",
+      "10×|10×",
+      "3×|3×"
+    ],
+    "correct": 2,
+    "explanation": "600/200=3.|600/200=3."
+  },
+  {
+    "id": "q2027-fsa11-19",
+    "los": 3,
+    "question": "DIO50, DSO36.5, DPO36.5. CCC?|DIO50, DSO36.5, DPO36.5. CCC?",
+    "options": [
+      "50|50",
+      "123|123",
+      "0|0"
+    ],
+    "correct": 0,
+    "explanation": "50+36.5−36.5=50.|50+36.5−36.5=50."
+  },
+  {
+    "id": "q2027-fsa11-20",
+    "los": 3,
+    "question": "Sales730/năm, DSO giảm10 ngày. AR giảm xấp xỉ?|Sales730/year, DSO falls10 days. Approx AR reduction?",
+    "options": [
+      "10|10",
+      "20|20",
+      "73|73"
+    ],
+    "correct": 1,
+    "explanation": "730/365×10=20.|730/365×10=20."
+  },
+  {
+    "id": "q2027-fsa11-21",
+    "los": 3,
+    "question": "Margin3%, turnover4. ROA?|Margin3%, turnover4. ROA?",
+    "options": [
+      "3%|3%",
+      "4%|4%",
+      "12%|12%"
+    ],
+    "correct": 2,
+    "explanation": ".03×4=.12.|.03×4=.12."
+  },
+  {
+    "id": "q2027-fsa11-22",
+    "los": 3,
+    "question": "Current ratio cao do inventory lỗi thời có bảo đảm thanh khoản?|High current ratio from obsolete inventory assures liquidity?",
+    "options": [
+      "Không|No",
+      "Có|Yes",
+      "Nếu D/E thấp|If D/E low"
+    ],
+    "correct": 0,
+    "explanation": "Kiểm recoverability và cash.|Check recoverability and cash."
+  },
+  {
+    "id": "q2027-fsa11-23",
+    "los": 3,
+    "question": "DPO tăng luôn tốt?|Is rising DPO always good?",
+    "options": [
+      "Có|Yes",
+      "Không, có thể stress|No, may indicate stress",
+      "Chỉ nếu NI âm|Only if NI negative"
+    ],
+    "correct": 1,
+    "explanation": "Xem terms và overdue.|Review terms and overdue payments."
+  },
+  {
+    "id": "q2027-fsa11-24",
+    "los": 3,
+    "question": "Debt200, liabilities320, equity180. D/E theo debt chịu lãi?|Debt200, liabilities320, equity180. Interest-bearing D/E?",
+    "options": [
+      "1.778×|1.778×",
+      "0.4×|0.4×",
+      "1.111×|1.111×"
+    ],
+    "correct": 2,
+    "explanation": "200/180≈1.111.|200/180≈1.111."
+  },
+  {
+    "id": "q2027-fsa11-25",
+    "los": 4,
+    "question": "NI56, sales600, avg assets400, avg equity160. ROE?|NI56, sales600, avg assets400, avg equity160. ROE?",
+    "options": [
+      "35%|35%",
+      "14%|14%",
+      "9.33%|9.33%"
+    ],
+    "correct": 0,
+    "explanation": "56/160=.35.|56/160=.35."
+  },
+  {
+    "id": "q2027-fsa11-26",
+    "los": 4,
+    "question": "Cùng case. Asset turnover?|Same case. Asset turnover?",
+    "options": [
+      "2.5×|2.5×",
+      "1.5×|1.5×",
+      "0.667×|0.667×"
+    ],
+    "correct": 1,
+    "explanation": "600/400=1.5.|600/400=1.5."
+  },
+  {
+    "id": "q2027-fsa11-27",
+    "los": 4,
+    "question": "NI56, PBT70. Tax burden?|NI56, PBT70. Tax burden?",
+    "options": [
+      "20%|20%",
+      "70%|70%",
+      "80%|80%"
+    ],
+    "correct": 2,
+    "explanation": "56/70=.8.|56/70=.8."
+  },
+  {
+    "id": "q2027-fsa11-28",
+    "los": 4,
+    "question": "PBT70, EBIT90. Interest burden?|PBT70, EBIT90. Interest burden?",
+    "options": [
+      "0.7778|0.7778",
+      "0.2222|0.2222",
+      "1.2857|1.2857"
+    ],
+    "correct": 0,
+    "explanation": "70/90≈.7778.|70/90≈.7778."
+  },
+  {
+    "id": "q2027-fsa11-29",
+    "los": 4,
+    "question": "Tax burden.75, interest burden.8, margin.2, turnover1.5, leverage2. ROE?|Tax burden.75, interest burden.8, margin.2, turnover1.5, leverage2. ROE?",
+    "options": [
+      "27%|27%",
+      "36%|36%",
+      "45%|45%"
+    ],
+    "correct": 1,
+    "explanation": ".75×.8×.2×1.5×2=.36.|.75×.8×.2×1.5×2=.36."
+  },
+  {
+    "id": "q2027-fsa11-30",
+    "los": 4,
+    "question": "Margin10%→8%, turnover1.5, leverage2→2.5. ROE cuối?|Margin10%→8%, turnover1.5, leverage2→2.5. Ending ROE?",
+    "options": [
+      "24%|24%",
+      "37.5%|37.5%",
+      "30%|30%"
+    ],
+    "correct": 2,
+    "explanation": ".08×1.5×2.5=.30.|.08×1.5×2.5=.30."
+  },
+  {
+    "id": "q2027-fsa11-31",
+    "los": 5,
+    "question": "NII30, avg earning assets600. NIM?|NII30, avg earning assets600. NIM?",
+    "options": [
+      "5%|5%",
+      "20%|20%",
+      "2%|2%"
+    ],
+    "correct": 0,
+    "explanation": "30/600=.05.|30/600=.05."
+  },
+  {
+    "id": "q2027-fsa11-32",
+    "los": 5,
+    "question": "NPL20, gross loans500. NPL ratio?|NPL20, gross loans500. NPL ratio?",
+    "options": [
+      "20%|20%",
+      "4%|4%",
+      "2.5%|2.5%"
+    ],
+    "correct": 1,
+    "explanation": "20/500=.04.|20/500=.04."
+  },
+  {
+    "id": "q2027-fsa11-33",
+    "los": 5,
+    "question": "CET1 capital60, RWA500. CET1 ratio?|CET1 capital60, RWA500. CET1 ratio?",
+    "options": [
+      "8%|8%",
+      "60%|60%",
+      "12%|12%"
+    ],
+    "correct": 2,
+    "explanation": "60/500=.12.|60/500=.12."
+  },
+  {
+    "id": "q2027-fsa11-34",
+    "los": 5,
+    "question": "Loss ratio65%, expense ratio30%. Combined ratio?|Loss ratio65%, expense ratio30%. Combined ratio?",
+    "options": [
+      "95%|95%",
+      "35%|35%",
+      "195%|195%"
+    ],
+    "correct": 0,
+    "explanation": "65%+30%=95%.|65%+30%=95%."
+  },
+  {
+    "id": "q2027-fsa11-35",
+    "los": 5,
+    "question": "Hotel occupancy80%, ADR125. RevPAR?|Hotel occupancy80%, ADR125. RevPAR?",
+    "options": [
+      "125|125",
+      "100|100",
+      "156.25|156.25"
+    ],
+    "correct": 1,
+    "explanation": "125×.8=100.|125×.8=100."
+  },
+  {
+    "id": "q2027-fsa11-36",
+    "los": 5,
+    "question": "RPK800, ASK1000. Passenger load factor?|RPK800, ASK1000. Passenger load factor?",
+    "options": [
+      "125%|125%",
+      "20%|20%",
+      "80%|80%"
+    ],
+    "correct": 2,
+    "explanation": "800/1000=.8.|800/1000=.8."
+  },
+  {
+    "id": "q2027-fsa11-37",
+    "los": 6,
+    "question": "Sales660, GM40%, operating expense25% sales. EBIT?|Sales660, GM40%, operating expense25% sales. EBIT?",
+    "options": [
+      "99|99",
+      "264|264",
+      "165|165"
+    ],
+    "correct": 0,
+    "explanation": "660×(.40−.25)=99.|660×(.40−.25)=99."
+  },
+  {
+    "id": "q2027-fsa11-38",
+    "los": 6,
+    "question": "EBIT99, interest20, tax20%. NI?|EBIT99, interest20, tax20%. NI?",
+    "options": [
+      "79|79",
+      "63.2|63.2",
+      "72|72"
+    ],
+    "correct": 1,
+    "explanation": "(99−20)×.8=63.2.|(99−20)×.8=63.2."
+  },
+  {
+    "id": "q2027-fsa11-39",
+    "los": 6,
+    "question": "Sales660, DSO40,365 days. Steady-state AR?|Sales660, DSO40,365 days. Steady-state AR?",
+    "options": [
+      "40|40",
+      "66|66",
+      "72.33|72.33"
+    ],
+    "correct": 2,
+    "explanation": "660×40/365≈72.33.|660×40/365≈72.33."
+  },
+  {
+    "id": "q2027-fsa11-40",
+    "los": 6,
+    "question": "Sales660, EBIT margin13%, interest20, tax20%. NI?|Sales660, EBIT margin13%, interest20, tax20%. NI?",
+    "options": [
+      "52.64|52.64",
+      "63.2|63.2",
+      "85.8|85.8"
+    ],
+    "correct": 0,
+    "explanation": "(660×.13−20)×.8=52.64.|(660×.13−20)×.8=52.64."
+  },
+  {
+    "id": "q2027-fsa11-41",
+    "los": 6,
+    "question": "Sales600, margin12%, interest25, tax20%. NI?|Sales600, margin12%, interest25, tax20%. NI?",
+    "options": [
+      "47|47",
+      "37.6|37.6",
+      "57.6|57.6"
+    ],
+    "correct": 1,
+    "explanation": "(600×.12−25)×.8=37.6.|(600×.12−25)×.8=37.6."
+  },
+  {
+    "id": "q2027-fsa11-42",
+    "los": 6,
+    "question": "Đổi nhiều drivers nhất quán gọi là?|Changing several coherent drivers is?",
+    "options": [
+      "Single-input sensitivity|Single-input sensitivity",
+      "Common-size|Common-size",
+      "Scenario analysis|Scenario analysis"
+    ],
+    "correct": 2,
+    "explanation": "Scenario thay nhiều assumptions.|Scenario changes several assumptions."
+  }
+]];
+  analysisTechniques.refs=[...new Set([...(analysisTechniques.refs||[]),"fsaAnalysisTechniques"])];
   window.CFA_TEXTBOOK={chapters,sources,formulas,formatEquation};
 })();

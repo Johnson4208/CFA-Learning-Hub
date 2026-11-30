@@ -16744,5 +16744,643 @@ window.CFA_CONCEPT_DEPTH=[
       ]
     ],
     "crossLink": true
+  },
+  {
+    "course": "fsa",
+    "lesson": "forecast",
+    "id": "fsa-receivables-turnover",
+    "title": "Receivables turnover · Vòng quay phải thu|Receivables turnover",
+    "preview": "Revenue: doanh thu; AR bình quân: phải thu thương mại cùng kỳ.|Revenue and matched average trade receivables.",
+    "text": "RT=frac(Revenue;AverageTradeReceivables). Revenue: doanh thu; AR bình quân: phải thu thương mại cùng kỳ. Dùng credit sales nếu biết, ghi rõ convention.|RT=frac(Revenue;AverageTradeReceivables). Revenue and matched average trade receivables. Use credit sales if available; state convention.",
+    "example": "730/73=10×.|730/73=10×.",
+    "aliases": [
+      "Receivables turnover"
+    ],
+    "related": [
+      "ratio-denominator"
+    ],
+    "refs": [
+      [
+        "Study reference",
+        "https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/financial-analysis-techniques"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "fsa",
+    "lesson": "forecast",
+    "id": "fsa-payables-turnover",
+    "title": "Payables turnover · Vòng quay phải trả|Payables turnover",
+    "preview": "Purchases: mua hàng; AP bình quân: phải trả thương mại.|Purchases and average trade payables.",
+    "text": "PT=frac(Purchases;AverageTradePayables). Purchases: mua hàng; AP bình quân: phải trả thương mại. COGS chỉ là proxy nếu thiếu purchases.|PT=frac(Purchases;AverageTradePayables). Purchases and average trade payables. COGS is only a proxy if purchases unavailable.",
+    "example": "400/40=10×.|400/40=10×.",
+    "aliases": [
+      "Payables turnover"
+    ],
+    "related": [
+      "ratio-denominator"
+    ],
+    "refs": [
+      [
+        "Study reference",
+        "https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/financial-analysis-techniques"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "fsa",
+    "lesson": "forecast",
+    "id": "fsa-working-capital-turnover",
+    "title": "Working capital turnover · Vòng quay vốn lưu động|Working capital turnover",
+    "preview": "WC=CA−CL theo convention này.|WC=CA−CL under this convention.",
+    "text": "WCT=frac(Revenue;AverageWorkingCapital). WC=CA−CL theo convention này. WC âm hoặc gần0 làm tỷ số khó hiểu.|WCT=frac(Revenue;AverageWorkingCapital). WC=CA−CL under this convention. Negative or near-zero WC impairs interpretation.",
+    "example": "600/60=10×.|600/60=10×.",
+    "aliases": [
+      "Working capital turnover"
+    ],
+    "related": [
+      "ratio-denominator"
+    ],
+    "refs": [
+      [
+        "Study reference",
+        "https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/financial-analysis-techniques"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "fsa",
+    "lesson": "forecast",
+    "id": "fsa-fixed-asset-turnover",
+    "title": "Fixed asset turnover · Vòng quay tài sản cố định|Fixed asset turnover",
+    "preview": "Net fixed assets: tài sản cố định ròng bình quân.|Average net fixed assets.",
+    "text": "FAT=frac(Revenue;AverageNetFixedAssets). Net fixed assets: tài sản cố định ròng bình quân. Tài sản già có thể làm turnover tăng.|FAT=frac(Revenue;AverageNetFixedAssets). Average net fixed assets. Aged assets can raise turnover.",
+    "example": "600/200=3×.|600/200=3×.",
+    "aliases": [
+      "Fixed asset turnover"
+    ],
+    "related": [
+      "ratio-denominator"
+    ],
+    "refs": [
+      [
+        "Study reference",
+        "https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/financial-analysis-techniques"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "fsa",
+    "lesson": "forecast",
+    "id": "fsa-total-asset-turnover",
+    "title": "Total asset turnover · Vòng quay tổng tài sản|Total asset turnover",
+    "preview": "Revenue và tài sản bình quân cùng kỳ.|Revenue and matched average assets.",
+    "text": "TAT=frac(Revenue;AverageAssets). Revenue và tài sản bình quân cùng kỳ. So sánh business model.|TAT=frac(Revenue;AverageAssets). Revenue and matched average assets. Compare business models.",
+    "example": "600/400=1.5×.|600/400=1.5×.",
+    "aliases": [
+      "Total asset turnover"
+    ],
+    "related": [
+      "ratio-denominator"
+    ],
+    "refs": [
+      [
+        "Study reference",
+        "https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/financial-analysis-techniques"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "fsa",
+    "lesson": "forecast",
+    "id": "fsa-cash-ratio",
+    "title": "Cash ratio · Hệ số thanh toán tiền mặt|Cash ratio",
+    "preview": "Cash và securities ngắn hạn sẵn dùng; CL cùng ngày.|Available cash and short-term marketable securities; same-date CL.",
+    "text": "CashRatio=frac(Cash+ShortTermMarketableSecurities;CurrentLiabilities). Cash và securities ngắn hạn sẵn dùng; CL cùng ngày. Loại restricted cash không sẵn dùng.|CashRatio=frac(Cash+ShortTermMarketableSecurities;CurrentLiabilities). Available cash and short-term marketable securities; same-date CL. Exclude unavailable restricted cash.",
+    "example": "40/100=.4×.|40/100=.4×.",
+    "aliases": [
+      "Cash ratio"
+    ],
+    "related": [
+      "ratio-denominator"
+    ],
+    "refs": [
+      [
+        "Study reference",
+        "https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/financial-analysis-techniques"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "fsa",
+    "lesson": "forecast",
+    "id": "fsa-debt-assets",
+    "title": "Debt-to-assets · Nợ trên tài sản|Debt-to-assets",
+    "preview": "Debt chịu lãi; assets cùng ngày.|Interest-bearing debt and same-date assets.",
+    "text": "DA=frac(InterestBearingDebt;TotalAssets). Debt chịu lãi; assets cùng ngày. Không dùng total liabilities thay debt.|DA=frac(InterestBearingDebt;TotalAssets). Interest-bearing debt and same-date assets. Debt is not total liabilities.",
+    "example": "200/500=40%.|200/500=40%.",
+    "aliases": [
+      "Debt-to-assets"
+    ],
+    "related": [
+      "ratio-denominator"
+    ],
+    "refs": [
+      [
+        "Study reference",
+        "https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/financial-analysis-techniques"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "fsa",
+    "lesson": "forecast",
+    "id": "fsa-financial-leverage",
+    "title": "Financial leverage ratio · Hệ số đòn bẩy tài chính|Financial leverage ratio",
+    "preview": "Assets và equity bình quân trong DuPont.|Average assets and equity for DuPont.",
+    "text": "FL=frac(AverageAssets;AverageEquity). Assets và equity bình quân trong DuPont. Khác D/E.|FL=frac(AverageAssets;AverageEquity). Average assets and equity for DuPont. Distinct from D/E.",
+    "example": "400/160=2.5×.|400/160=2.5×.",
+    "aliases": [
+      "Financial leverage ratio"
+    ],
+    "related": [
+      "ratio-denominator"
+    ],
+    "refs": [
+      [
+        "Study reference",
+        "https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/financial-analysis-techniques"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "fsa",
+    "lesson": "forecast",
+    "id": "fsa-fixed-charge-coverage",
+    "title": "Fixed charge coverage · Khả năng trang trải chi phí cố định|Fixed charge coverage",
+    "preview": "Lease payments đã trừ trong EBIT; interest expense.|Lease payments already deducted in EBIT; interest expense.",
+    "text": "FCC=frac(EBIT+ExpensedLeasePayments;InterestExpense+ExpensedLeasePayments). Lease payments đã trừ trong EBIT; interest expense. Không double count lease hiện đại; covenant có thể khác.|FCC=frac(EBIT+ExpensedLeasePayments;InterestExpense+ExpensedLeasePayments). Lease payments already deducted in EBIT; interest expense. Avoid modern lease double-counting; covenant definitions vary.",
+    "example": "(60+8)/(12+8)=3.4×.|(60+8)/(12+8)=3.4×.",
+    "aliases": [
+      "Fixed charge coverage"
+    ],
+    "related": [
+      "ratio-denominator"
+    ],
+    "refs": [
+      [
+        "Study reference",
+        "https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/financial-analysis-techniques"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "fsa",
+    "lesson": "forecast",
+    "id": "fsa-operating-margin",
+    "title": "Operating profit margin · Biên lợi nhuận hoạt động|Operating profit margin",
+    "preview": "Operating income sau operating costs.|Operating income after operating costs.",
+    "text": "OM=frac(OperatingIncome;Revenue). Operating income sau operating costs. Reconcile EBIT nếu nonoperating items.|OM=frac(OperatingIncome;Revenue). Operating income after operating costs. Reconcile EBIT when nonoperating items exist.",
+    "example": "90/600=15%.|90/600=15%.",
+    "aliases": [
+      "Operating profit margin"
+    ],
+    "related": [
+      "ratio-denominator"
+    ],
+    "refs": [
+      [
+        "Study reference",
+        "https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/financial-analysis-techniques"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "fsa",
+    "lesson": "forecast",
+    "id": "fsa-pretax-margin",
+    "title": "Pretax profit margin · Biên lợi nhuận trước thuế|Pretax profit margin",
+    "preview": "PBT: lợi nhuận trước thuế.|PBT: pretax profit.",
+    "text": "PM=frac(PBT;Revenue). PBT: lợi nhuận trước thuế. Bao gồm financing/nonoperating effects.|PM=frac(PBT;Revenue). PBT: pretax profit. Includes financing/nonoperating effects.",
+    "example": "70/600=11.67%.|70/600=11.67%.",
+    "aliases": [
+      "Pretax profit margin"
+    ],
+    "related": [
+      "ratio-denominator"
+    ],
+    "refs": [
+      [
+        "Study reference",
+        "https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/financial-analysis-techniques"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "fsa",
+    "lesson": "forecast",
+    "id": "fsa-operating-roa",
+    "title": "Operating return on assets · Sinh lời hoạt động trên tài sản|Operating return on assets",
+    "preview": "Operating income và avg total assets.|Operating income and average total assets.",
+    "text": "OROA=frac(OperatingIncome;AverageAssets). Operating income và avg total assets. Khác ROA dùng NI.|OROA=frac(OperatingIncome;AverageAssets). Operating income and average total assets. Distinct from NI-based ROA.",
+    "example": "90/400=22.5%.|90/400=22.5%.",
+    "aliases": [
+      "Operating return on assets"
+    ],
+    "related": [
+      "ratio-denominator"
+    ],
+    "refs": [
+      [
+        "Study reference",
+        "https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/financial-analysis-techniques"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "fsa",
+    "lesson": "forecast",
+    "id": "fsa-return-total-capital",
+    "title": "Return on total capital · Sinh lời trên tổng vốn|Return on total capital",
+    "preview": "EBIT trước lãi và thuế; bình quân debt+equity.|EBIT and average interest-bearing debt plus equity.",
+    "text": "ROTC=frac(EBIT;AverageDebtPlusEquity). EBIT trước lãi và thuế; bình quân debt+equity. Khác NOPAT-based ROIC.|ROTC=frac(EBIT;AverageDebtPlusEquity). EBIT and average interest-bearing debt plus equity. Distinct from NOPAT-based ROIC.",
+    "example": "90/310=29.03%.|90/310=29.03%.",
+    "aliases": [
+      "Return on total capital"
+    ],
+    "related": [
+      "ratio-denominator"
+    ],
+    "refs": [
+      [
+        "Study reference",
+        "https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/financial-analysis-techniques"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "fsa",
+    "lesson": "forecast",
+    "id": "fsa-return-common-equity",
+    "title": "Return on common equity · Sinh lời vốn cổ đông thường|Return on common equity",
+    "preview": "NI thuộc parent, cổ tức ưu đãi nếu chưa trừ; common equity bình quân.|Parent NI less preferred dividends if not already deducted; average parent common equity.",
+    "text": "ROCE=frac(ParentNetIncome−PreferredDividends;AverageParentCommonEquity). NI thuộc parent, cổ tức ưu đãi nếu chưa trừ; common equity bình quân. ROCE acronym cũng có thể nghĩa return on capital employed.|ROCE=frac(ParentNetIncome−PreferredDividends;AverageParentCommonEquity). Parent NI less preferred dividends if not already deducted; average parent common equity. ROCE can also mean return on capital employed.",
+    "example": "(56−6)/125=40%.|(56−6)/125=40%.",
+    "aliases": [
+      "Return on common equity"
+    ],
+    "related": [
+      "ratio-denominator"
+    ],
+    "refs": [
+      [
+        "Study reference",
+        "https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/financial-analysis-techniques"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "fsa",
+    "lesson": "forecast",
+    "id": "fsa-tax-burden",
+    "title": "Tax burden · Hệ số giữ lại sau thuế|Tax burden",
+    "preview": "NI sau thuế và PBT cùng scope.|NI and PBT of same scope.",
+    "text": "TB=frac(NetIncome;PBT). NI sau thuế và PBT cùng scope. Không phải tax rate; PBT0 không xác định.|TB=frac(NetIncome;PBT). NI and PBT of same scope. Not tax rate; undefined at zero PBT.",
+    "example": "56/70=.8.|56/70=.8.",
+    "aliases": [
+      "Tax burden"
+    ],
+    "related": [
+      "ratio-denominator"
+    ],
+    "refs": [
+      [
+        "Study reference",
+        "https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/financial-analysis-techniques"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "fsa",
+    "lesson": "forecast",
+    "id": "fsa-interest-burden",
+    "title": "Interest burden · Hệ số giữ lại sau lãi|Interest burden",
+    "preview": "PBT và EBIT cùng kỳ.|Matched PBT and EBIT.",
+    "text": "IB=frac(PBT;EBIT). PBT và EBIT cùng kỳ. Nonoperating gain có thể làm >1.|IB=frac(PBT;EBIT). Matched PBT and EBIT. Nonoperating gains can make it exceed1.",
+    "example": "70/90=.7778.|70/90=.7778.",
+    "aliases": [
+      "Interest burden"
+    ],
+    "related": [
+      "ratio-denominator"
+    ],
+    "refs": [
+      [
+        "Study reference",
+        "https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/financial-analysis-techniques"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "fsa",
+    "lesson": "forecast",
+    "id": "fsa-net-interest-margin",
+    "title": "Net interest margin · Biên lãi ròng ngân hàng|Net interest margin",
+    "preview": "NII=interest income−interest expense; earning assets bình quân.|NII and average earning assets.",
+    "text": "NIM=frac(NetInterestIncome;AverageEarningAssets). NII=interest income−interest expense; earning assets bình quân. Khác net profit margin.|NIM=frac(NetInterestIncome;AverageEarningAssets). NII and average earning assets. Not net profit margin.",
+    "example": "30/600=5%.|30/600=5%.",
+    "aliases": [
+      "Net interest margin"
+    ],
+    "related": [
+      "ratio-denominator"
+    ],
+    "refs": [
+      [
+        "Study reference",
+        "https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/financial-analysis-techniques"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "fsa",
+    "lesson": "forecast",
+    "id": "fsa-npl-ratio",
+    "title": "Nonperforming loan ratio · Tỷ lệ nợ xấu|Nonperforming loan ratio",
+    "preview": "NPL theo regulator; gross loans.|NPL per regulator and gross loans.",
+    "text": "NPLRatio=frac(NonperformingLoans;GrossLoans). NPL theo regulator; gross loans. Definitions khác theo jurisdiction.|NPLRatio=frac(NonperformingLoans;GrossLoans). NPL per regulator and gross loans. Definitions vary by jurisdiction.",
+    "example": "20/500=4%.|20/500=4%.",
+    "aliases": [
+      "Nonperforming loan ratio"
+    ],
+    "related": [
+      "ratio-denominator"
+    ],
+    "refs": [
+      [
+        "Study reference",
+        "https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/financial-analysis-techniques"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "fsa",
+    "lesson": "forecast",
+    "id": "fsa-cet1-ratio",
+    "title": "CET1 ratio · Tỷ lệ vốn CET1|CET1 ratio",
+    "preview": "Vốn CET1 và tài sản có trọng số rủi ro.|CET1 capital and risk-weighted assets.",
+    "text": "CET1Ratio=frac(CET1Capital;RiskWeightedAssets). Vốn CET1 và tài sản có trọng số rủi ro. Không dùng total assets thay RWA.|CET1Ratio=frac(CET1Capital;RiskWeightedAssets). CET1 capital and risk-weighted assets. Do not replace RWA with total assets.",
+    "example": "60/500=12%.|60/500=12%.",
+    "aliases": [
+      "CET1 ratio"
+    ],
+    "related": [
+      "ratio-denominator"
+    ],
+    "refs": [
+      [
+        "Study reference",
+        "https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/financial-analysis-techniques"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "fsa",
+    "lesson": "forecast",
+    "id": "fsa-combined-ratio",
+    "title": "Combined ratio · Tỷ lệ kết hợp bảo hiểm|Combined ratio",
+    "preview": "Loss và expense ratios theo disclosed convention.|Loss and expense ratios under disclosed convention.",
+    "text": "Combined=LossRatio+ExpenseRatio. Loss và expense ratios theo disclosed convention. Không gồm investment return.|Combined=LossRatio+ExpenseRatio. Loss and expense ratios under disclosed convention. Excludes investment return.",
+    "example": "65%+30%=95%.|65%+30%=95%.",
+    "aliases": [
+      "Combined ratio"
+    ],
+    "related": [
+      "ratio-denominator"
+    ],
+    "refs": [
+      [
+        "Study reference",
+        "https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/financial-analysis-techniques"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "fsa",
+    "lesson": "forecast",
+    "id": "fsa-revpar",
+    "title": "RevPAR · Doanh thu phòng trên công suất|RevPAR",
+    "preview": "ADR: doanh thu phòng/phòng bán; occupancy: sold/available nights.|ADR and occupancy of available room nights.",
+    "text": "RevPAR=ADR×Occupancy. ADR: doanh thu phòng/phòng bán; occupancy: sold/available nights. Không phải total hotel revenue.|RevPAR=ADR×Occupancy. ADR and occupancy of available room nights. Not total hotel revenue.",
+    "example": "125×.8=100.|125×.8=100.",
+    "aliases": [
+      "RevPAR"
+    ],
+    "related": [
+      "ratio-denominator"
+    ],
+    "refs": [
+      [
+        "Study reference",
+        "https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/financial-analysis-techniques"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "fsa",
+    "lesson": "forecast",
+    "id": "fsa-passenger-load-factor",
+    "title": "Passenger load factor · Hệ số lấp đầy hàng không|Passenger load factor",
+    "preview": "RPK: revenue passenger km; ASK: available seat km.|Revenue passenger km and available seat km.",
+    "text": "PLF=frac(RPK;ASK). RPK: revenue passenger km; ASK: available seat km. Không đo fare/yield.|PLF=frac(RPK;ASK). Revenue passenger km and available seat km. Does not measure fare or yield.",
+    "example": "800/1000=80%.|800/1000=80%.",
+    "aliases": [
+      "Passenger load factor"
+    ],
+    "related": [
+      "ratio-denominator"
+    ],
+    "refs": [
+      [
+        "Study reference",
+        "https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/financial-analysis-techniques"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "fsa",
+    "lesson": "forecast",
+    "id": "fsa-same-store-growth",
+    "title": "Same-store sales growth · Tăng trưởng cửa hàng tương đương|Same-store sales growth",
+    "preview": "Cùng nhóm cửa hàng đủ tiêu chí.|Same eligible store cohort.",
+    "text": "SSSG=frac(CurrentComparableSales;PriorComparableSales)−1. Cùng nhóm cửa hàng đủ tiêu chí. Không so cửa hàng mới khác cohort.|SSSG=frac(CurrentComparableSales;PriorComparableSales)−1. Same eligible store cohort. Avoid mismatched cohorts.",
+    "example": "120/100−1=20%.|120/100−1=20%.",
+    "aliases": [
+      "Same-store sales growth"
+    ],
+    "related": [
+      "ratio-denominator"
+    ],
+    "refs": [
+      [
+        "Study reference",
+        "https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/financial-analysis-techniques"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "fsa",
+    "lesson": "forecast",
+    "id": "fsa-net-revenue-retention",
+    "title": "Net revenue retention · Giữ doanh thu thuần|Net revenue retention",
+    "preview": "Cohort khách hiện hữu; không gồm khách mới.|Existing customer cohort excluding new customers.",
+    "text": "NRR=frac(OpeningRecurringRevenue−Churn−Contraction+Expansion;OpeningRecurringRevenue). Cohort khách hiện hữu; không gồm khách mới. Không nhầm customer retention.|NRR=frac(OpeningRecurringRevenue−Churn−Contraction+Expansion;OpeningRecurringRevenue). Existing customer cohort excluding new customers. Not customer retention.",
+    "example": "(100−10−5+20)/100=105%.|(100−10−5+20)/100=105%.",
+    "aliases": [
+      "Net revenue retention"
+    ],
+    "related": [
+      "ratio-denominator"
+    ],
+    "refs": [
+      [
+        "Study reference",
+        "https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/financial-analysis-techniques"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "fsa",
+    "lesson": "forecast",
+    "id": "fsa-cross-sectional-analysis",
+    "title": "Cross-sectional analysis · So sánh chéo|Cross-sectional analysis",
+    "preview": "So peers cùng kỳ, chuẩn và business model.|Compare peers with matched periods, standards and business models.",
+    "text": "So peers cùng kỳ, chuẩn và business model.|Compare peers with matched periods, standards and business models.",
+    "example": "So margin peers cùng ngành.|Compare margins of industry peers.",
+    "aliases": [
+      "Cross-sectional analysis"
+    ],
+    "related": [
+      "ratio-denominator"
+    ],
+    "refs": [
+      [
+        "Study reference",
+        "https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/financial-analysis-techniques"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "fsa",
+    "lesson": "forecast",
+    "id": "fsa-horizontal-analysis",
+    "title": "Horizontal analysis · Phân tích ngang|Horizontal analysis",
+    "preview": "Chỉ số bằng giá trị kỳ này/giá trị kỳ gốc ×100; base zero hoặc âm cần cẩn trọng.|Current/base ×100; caution with zero or negative bases.",
+    "text": "Chỉ số bằng giá trị kỳ này/giá trị kỳ gốc ×100; base zero hoặc âm cần cẩn trọng.|Current/base ×100; caution with zero or negative bases.",
+    "example": "150/100×100=150.|150/100×100=150.",
+    "aliases": [
+      "Horizontal analysis"
+    ],
+    "related": [
+      "ratio-denominator"
+    ],
+    "refs": [
+      [
+        "Study reference",
+        "https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/financial-analysis-techniques"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "fsa",
+    "lesson": "forecast",
+    "id": "fsa-scenario-analysis",
+    "title": "Scenario analysis · Phân tích kịch bản|Scenario analysis",
+    "preview": "Đổi nhiều assumptions tương thích để phản ánh trạng thái kinh tế.|Change multiple coherent assumptions to model an economic state.",
+    "text": "Đổi nhiều assumptions tương thích để phản ánh trạng thái kinh tế.|Change multiple coherent assumptions to model an economic state.",
+    "example": "Sales và margin giảm trong downside.|Sales and margin fall in downside.",
+    "aliases": [
+      "Scenario analysis"
+    ],
+    "related": [
+      "ratio-denominator"
+    ],
+    "refs": [
+      [
+        "Study reference",
+        "https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/financial-analysis-techniques"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "fsa",
+    "lesson": "forecast",
+    "id": "fsa-sensitivity-analysis",
+    "title": "Sensitivity analysis · Phân tích độ nhạy|Sensitivity analysis",
+    "preview": "Đổi một input giữ các inputs khác cố định.|Change one input while holding others constant.",
+    "text": "Đổi một input giữ các inputs khác cố định.|Change one input while holding others constant.",
+    "example": "Margin15%→13%.|Margin15%→13%.",
+    "aliases": [
+      "Sensitivity analysis"
+    ],
+    "related": [
+      "ratio-denominator"
+    ],
+    "refs": [
+      [
+        "Study reference",
+        "https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/financial-analysis-techniques"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "fsa",
+    "lesson": "forecast",
+    "id": "fsa-purchases-proxy",
+    "title": "Purchases proxy · Ước tính mua hàng|Purchases proxy",
+    "preview": "Merchandising purchases=COGS+ending−opening inventory nếu không other adjustments.|Merchandising purchases=COGS+ending−opening inventory absent other changes.",
+    "text": "Merchandising purchases=COGS+ending−opening inventory nếu không other adjustments.|Merchandising purchases=COGS+ending−opening inventory absent other changes.",
+    "example": "365+35=400.|365+35=400.",
+    "aliases": [
+      "Purchases proxy"
+    ],
+    "related": [
+      "ratio-denominator"
+    ],
+    "refs": [
+      [
+        "Study reference",
+        "https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/financial-analysis-techniques"
+      ]
+    ],
+    "crossLink": true
   }
 ];

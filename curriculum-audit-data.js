@@ -269,9 +269,9 @@ window.CFA_CURRICULUM_AUDIT={
         {
           "key": "fsa-analysis-techniques",
           "title": "Kỹ thuật phân tích tài chính|Financial analysis techniques",
-          "status": "partial",
+          "status": "developed",
           "unit": "forecast",
-          "next": "Đợt 21: ratios, DuPont và forecast.|Batch 21: ratios, DuPont and forecasting."
+          "next": "Đợt 21: 6 LOS, 18 mục, 29 khái niệm, 32 công thức, 42 câu; kiểm định độc lập còn thiếu.|Batch 21: six outcomes, 18 sections, 29 concepts, 32 formulas, 42 questions; independent validation pending."
         },
         {
           "key": "fsa-forecast",
@@ -592,5 +592,5 @@ window.CFA_CURRICULUM_AUDIT={
     "psm": "https://www.cfainstitute.org/programs/cfa-program/candidate-resources/practical-skills-modules",
     "errata": "https://www.cfainstitute.org/programs/candidate-resources/submit-errata"
   },
-  "stage": "batch-20"
+  "stage": "batch-21"
 };

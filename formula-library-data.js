@@ -1340,6 +1340,326 @@ window.CFA_FORMULA_DATA={
       "vars": "p₁≤p≤p₂,p₂>p₁,cùng convention.|p₁≤p≤p₂,p₂>p₁,same convention.",
       "example": "p80%=1000,p100%=4000,p90%=2500.|p80%=1000,p100%=4000,p90%=2500.",
       "trap": "Không trộn rank conventions.|Do not mix rank conventions."
+    },
+    {
+      "id": "receivables-turnover",
+      "c": "fsa",
+      "u": "forecast",
+      "name": "Vòng quay phải thu|Receivables turnover",
+      "eq": "RT=frac(Revenue;AverageTradeReceivables)",
+      "vars": "Revenue: doanh thu; AR bình quân: phải thu thương mại cùng kỳ.|Revenue and matched average trade receivables.",
+      "example": "730/73=10×.|730/73=10×.",
+      "trap": "Dùng credit sales nếu biết, ghi rõ convention.|Use credit sales if available; state convention."
+    },
+    {
+      "id": "payables-turnover",
+      "c": "fsa",
+      "u": "forecast",
+      "name": "Vòng quay phải trả|Payables turnover",
+      "eq": "PT=frac(Purchases;AverageTradePayables)",
+      "vars": "Purchases: mua hàng; AP bình quân: phải trả thương mại.|Purchases and average trade payables.",
+      "example": "400/40=10×.|400/40=10×.",
+      "trap": "COGS chỉ là proxy nếu thiếu purchases.|COGS is only a proxy if purchases unavailable."
+    },
+    {
+      "id": "inventory-turnover",
+      "c": "fsa",
+      "u": "forecast",
+      "name": "Vòng quay tồn kho|Inventory turnover",
+      "eq": "IT=frac(COGS;AverageInventory)",
+      "vars": "COGS: giá vốn; tồn kho bình quân cùng kỳ.|COGS and matched average inventory.",
+      "example": "365/50=7.3×.|365/50=7.3×.",
+      "trap": "Không dùng sales thay COGS.|Do not replace COGS with sales."
+    },
+    {
+      "id": "working-capital-turnover",
+      "c": "fsa",
+      "u": "forecast",
+      "name": "Vòng quay vốn lưu động|Working capital turnover",
+      "eq": "WCT=frac(Revenue;AverageWorkingCapital)",
+      "vars": "WC=CA−CL theo convention này.|WC=CA−CL under this convention.",
+      "example": "600/60=10×.|600/60=10×.",
+      "trap": "WC âm hoặc gần0 làm tỷ số khó hiểu.|Negative or near-zero WC impairs interpretation."
+    },
+    {
+      "id": "fixed-asset-turnover",
+      "c": "fsa",
+      "u": "forecast",
+      "name": "Vòng quay tài sản cố định|Fixed asset turnover",
+      "eq": "FAT=frac(Revenue;AverageNetFixedAssets)",
+      "vars": "Net fixed assets: tài sản cố định ròng bình quân.|Average net fixed assets.",
+      "example": "600/200=3×.|600/200=3×.",
+      "trap": "Tài sản già có thể làm turnover tăng.|Aged assets can raise turnover."
+    },
+    {
+      "id": "total-asset-turnover",
+      "c": "fsa",
+      "u": "forecast",
+      "name": "Vòng quay tổng tài sản|Total asset turnover",
+      "eq": "TAT=frac(Revenue;AverageAssets)",
+      "vars": "Revenue và tài sản bình quân cùng kỳ.|Revenue and matched average assets.",
+      "example": "600/400=1.5×.|600/400=1.5×.",
+      "trap": "So sánh business model.|Compare business models."
+    },
+    {
+      "id": "cash-ratio",
+      "c": "fsa",
+      "u": "forecast",
+      "name": "Hệ số thanh toán tiền mặt|Cash ratio",
+      "eq": "CashRatio=frac(Cash+ShortTermMarketableSecurities;CurrentLiabilities)",
+      "vars": "Cash và securities ngắn hạn sẵn dùng; CL cùng ngày.|Available cash and short-term marketable securities; same-date CL.",
+      "example": "40/100=.4×.|40/100=.4×.",
+      "trap": "Loại restricted cash không sẵn dùng.|Exclude unavailable restricted cash."
+    },
+    {
+      "id": "defensive-interval",
+      "c": "fsa",
+      "u": "forecast",
+      "name": "Số ngày tự trang trải|Defensive interval ratio",
+      "eq": "DIR=frac(QuickAssets;DailyCashExpenditures)",
+      "vars": "Quick assets: cash, securities, AR; daily cash expenses loại noncash.|Quick assets and daily cash expenses excluding noncash.",
+      "example": "90/1=90 ngày.|90/1=90 days.",
+      "trap": "Ghi convention cash expenses.|State cash expense convention."
+    },
+    {
+      "id": "cash-conversion-cycle",
+      "c": "fsa",
+      "u": "forecast",
+      "name": "Chu kỳ chuyển đổi tiền|Cash conversion cycle",
+      "eq": "CCC=DIO+DSO−DPO",
+      "vars": "DIO, DSO, DPO: số ngày cùng kỳ.|DIO, DSO, DPO: matched period days.",
+      "example": "50+36.5−36.5=50 ngày.|50+36.5−36.5=50 days.",
+      "trap": "CCC âm có thể hợp lý.|Negative CCC may be valid."
+    },
+    {
+      "id": "debt-assets",
+      "c": "fsa",
+      "u": "forecast",
+      "name": "Nợ trên tài sản|Debt-to-assets",
+      "eq": "DA=frac(InterestBearingDebt;TotalAssets)",
+      "vars": "Debt chịu lãi; assets cùng ngày.|Interest-bearing debt and same-date assets.",
+      "example": "200/500=40%.|200/500=40%.",
+      "trap": "Không dùng total liabilities thay debt.|Debt is not total liabilities."
+    },
+    {
+      "id": "debt-capital",
+      "c": "fsa",
+      "u": "forecast",
+      "name": "Nợ trên tổng vốn|Debt-to-capital",
+      "eq": "DC=frac(InterestBearingDebt;InterestBearingDebt+Equity)",
+      "vars": "Debt và equity cùng ngày, định nghĩa nhất quán.|Same-date debt and equity with consistent definitions.",
+      "example": "200/380=52.63%.|200/380=52.63%.",
+      "trap": "Equity âm cần cẩn trọng.|Caution with negative equity."
+    },
+    {
+      "id": "financial-leverage",
+      "c": "fsa",
+      "u": "forecast",
+      "name": "Hệ số đòn bẩy tài chính|Financial leverage ratio",
+      "eq": "FL=frac(AverageAssets;AverageEquity)",
+      "vars": "Assets và equity bình quân trong DuPont.|Average assets and equity for DuPont.",
+      "example": "400/160=2.5×.|400/160=2.5×.",
+      "trap": "Khác D/E.|Distinct from D/E."
+    },
+    {
+      "id": "fixed-charge-coverage",
+      "c": "fsa",
+      "u": "forecast",
+      "name": "Khả năng trang trải chi phí cố định|Fixed charge coverage",
+      "eq": "FCC=frac(EBIT+ExpensedLeasePayments;InterestExpense+ExpensedLeasePayments)",
+      "vars": "Lease payments đã trừ trong EBIT; interest expense.|Lease payments already deducted in EBIT; interest expense.",
+      "example": "(60+8)/(12+8)=3.4×.|(60+8)/(12+8)=3.4×.",
+      "trap": "Không double count lease hiện đại; covenant có thể khác.|Avoid modern lease double-counting; covenant definitions vary."
+    },
+    {
+      "id": "gross-margin-fsa",
+      "c": "fsa",
+      "u": "forecast",
+      "name": "Biên lợi nhuận gộp|Gross profit margin",
+      "eq": "GM=frac(Revenue−COGS;Revenue)",
+      "vars": "Sales và COGS cùng kỳ.|Matched sales and COGS.",
+      "example": "240/600=40%.|240/600=40%.",
+      "trap": "Khác contribution margin.|Not contribution margin."
+    },
+    {
+      "id": "operating-margin",
+      "c": "fsa",
+      "u": "forecast",
+      "name": "Biên lợi nhuận hoạt động|Operating profit margin",
+      "eq": "OM=frac(OperatingIncome;Revenue)",
+      "vars": "Operating income sau operating costs.|Operating income after operating costs.",
+      "example": "90/600=15%.|90/600=15%.",
+      "trap": "Reconcile EBIT nếu nonoperating items.|Reconcile EBIT when nonoperating items exist."
+    },
+    {
+      "id": "pretax-margin",
+      "c": "fsa",
+      "u": "forecast",
+      "name": "Biên lợi nhuận trước thuế|Pretax profit margin",
+      "eq": "PM=frac(PBT;Revenue)",
+      "vars": "PBT: lợi nhuận trước thuế.|PBT: pretax profit.",
+      "example": "70/600=11.67%.|70/600=11.67%.",
+      "trap": "Bao gồm financing/nonoperating effects.|Includes financing/nonoperating effects."
+    },
+    {
+      "id": "net-margin",
+      "c": "fsa",
+      "u": "forecast",
+      "name": "Biên lợi nhuận ròng|Net profit margin",
+      "eq": "NM=frac(NetIncome;Revenue)",
+      "vars": "NI sau thuế, scope nhất quán.|After-tax NI, consistent scope.",
+      "example": "56/600=9.33%.|56/600=9.33%.",
+      "trap": "Kiểm one-off gains.|Review one-off gains."
+    },
+    {
+      "id": "operating-roa",
+      "c": "fsa",
+      "u": "forecast",
+      "name": "Sinh lời hoạt động trên tài sản|Operating return on assets",
+      "eq": "OROA=frac(OperatingIncome;AverageAssets)",
+      "vars": "Operating income và avg total assets.|Operating income and average total assets.",
+      "example": "90/400=22.5%.|90/400=22.5%.",
+      "trap": "Khác ROA dùng NI.|Distinct from NI-based ROA."
+    },
+    {
+      "id": "return-total-capital",
+      "c": "fsa",
+      "u": "forecast",
+      "name": "Sinh lời trên tổng vốn|Return on total capital",
+      "eq": "ROTC=frac(EBIT;AverageDebtPlusEquity)",
+      "vars": "EBIT trước lãi và thuế; bình quân debt+equity.|EBIT and average interest-bearing debt plus equity.",
+      "example": "90/310=29.03%.|90/310=29.03%.",
+      "trap": "Khác NOPAT-based ROIC.|Distinct from NOPAT-based ROIC."
+    },
+    {
+      "id": "return-common-equity",
+      "c": "fsa",
+      "u": "forecast",
+      "name": "Sinh lời vốn cổ đông thường|Return on common equity",
+      "eq": "ROCE=frac(ParentNetIncome−PreferredDividends;AverageParentCommonEquity)",
+      "vars": "NI thuộc parent, cổ tức ưu đãi nếu chưa trừ; common equity bình quân.|Parent NI less preferred dividends if not already deducted; average parent common equity.",
+      "example": "(56−6)/125=40%.|(56−6)/125=40%.",
+      "trap": "ROCE acronym cũng có thể nghĩa return on capital employed.|ROCE can also mean return on capital employed."
+    },
+    {
+      "id": "dupont-three",
+      "c": "fsa",
+      "u": "forecast",
+      "name": "DuPont ba thành phần|Three-factor DuPont",
+      "eq": "ROE=frac(NI;Revenue)×frac(Revenue;AverageAssets)×frac(AverageAssets;AverageEquity)",
+      "vars": "NI và equity cùng claim; revenue và assets cùng kỳ.|Matched NI/equity claims and revenue/assets periods.",
+      "example": "(56/600)×(600/400)×(400/160)=35%.|(56/600)×(600/400)×(400/160)=35%.",
+      "trap": "Near-zero denominator làm decomposition kém ý nghĩa.|Near-zero denominator undermines interpretation."
+    },
+    {
+      "id": "tax-burden",
+      "c": "fsa",
+      "u": "forecast",
+      "name": "Hệ số giữ lại sau thuế|Tax burden",
+      "eq": "TB=frac(NetIncome;PBT)",
+      "vars": "NI sau thuế và PBT cùng scope.|NI and PBT of same scope.",
+      "example": "56/70=.8.|56/70=.8.",
+      "trap": "Không phải tax rate; PBT0 không xác định.|Not tax rate; undefined at zero PBT."
+    },
+    {
+      "id": "interest-burden",
+      "c": "fsa",
+      "u": "forecast",
+      "name": "Hệ số giữ lại sau lãi|Interest burden",
+      "eq": "IB=frac(PBT;EBIT)",
+      "vars": "PBT và EBIT cùng kỳ.|Matched PBT and EBIT.",
+      "example": "70/90=.7778.|70/90=.7778.",
+      "trap": "Nonoperating gain có thể làm >1.|Nonoperating gains can make it exceed1."
+    },
+    {
+      "id": "dupont-five",
+      "c": "fsa",
+      "u": "forecast",
+      "name": "DuPont năm thành phần|Five-factor DuPont",
+      "eq": "ROE=frac(NI;PBT)×frac(PBT;EBIT)×frac(EBIT;Revenue)×frac(Revenue;AverageAssets)×frac(AverageAssets;AverageEquity)",
+      "vars": "Tax burden, interest burden, operating margin, turnover, leverage.|Tax burden, interest burden, operating margin, turnover, leverage.",
+      "example": ".8×(70/90)×.15×1.5×2.5=35%.|.8×(70/90)×.15×1.5×2.5=35%.",
+      "trap": "EBIT/PBT zero làm decomposition không xác định.|Zero EBIT/PBT makes decomposition undefined."
+    },
+    {
+      "id": "net-interest-margin",
+      "c": "fsa",
+      "u": "forecast",
+      "name": "Biên lãi ròng ngân hàng|Net interest margin",
+      "eq": "NIM=frac(NetInterestIncome;AverageEarningAssets)",
+      "vars": "NII=interest income−interest expense; earning assets bình quân.|NII and average earning assets.",
+      "example": "30/600=5%.|30/600=5%.",
+      "trap": "Khác net profit margin.|Not net profit margin."
+    },
+    {
+      "id": "npl-ratio",
+      "c": "fsa",
+      "u": "forecast",
+      "name": "Tỷ lệ nợ xấu|Nonperforming loan ratio",
+      "eq": "NPLRatio=frac(NonperformingLoans;GrossLoans)",
+      "vars": "NPL theo regulator; gross loans.|NPL per regulator and gross loans.",
+      "example": "20/500=4%.|20/500=4%.",
+      "trap": "Definitions khác theo jurisdiction.|Definitions vary by jurisdiction."
+    },
+    {
+      "id": "cet1-ratio",
+      "c": "fsa",
+      "u": "forecast",
+      "name": "Tỷ lệ vốn CET1|CET1 ratio",
+      "eq": "CET1Ratio=frac(CET1Capital;RiskWeightedAssets)",
+      "vars": "Vốn CET1 và tài sản có trọng số rủi ro.|CET1 capital and risk-weighted assets.",
+      "example": "60/500=12%.|60/500=12%.",
+      "trap": "Không dùng total assets thay RWA.|Do not replace RWA with total assets."
+    },
+    {
+      "id": "combined-ratio",
+      "c": "fsa",
+      "u": "forecast",
+      "name": "Tỷ lệ kết hợp bảo hiểm|Combined ratio",
+      "eq": "Combined=LossRatio+ExpenseRatio",
+      "vars": "Loss và expense ratios theo disclosed convention.|Loss and expense ratios under disclosed convention.",
+      "example": "65%+30%=95%.|65%+30%=95%.",
+      "trap": "Không gồm investment return.|Excludes investment return."
+    },
+    {
+      "id": "revpar",
+      "c": "fsa",
+      "u": "forecast",
+      "name": "Doanh thu phòng trên công suất|RevPAR",
+      "eq": "RevPAR=ADR×Occupancy",
+      "vars": "ADR: doanh thu phòng/phòng bán; occupancy: sold/available nights.|ADR and occupancy of available room nights.",
+      "example": "125×.8=100.|125×.8=100.",
+      "trap": "Không phải total hotel revenue.|Not total hotel revenue."
+    },
+    {
+      "id": "passenger-load-factor",
+      "c": "fsa",
+      "u": "forecast",
+      "name": "Hệ số lấp đầy hàng không|Passenger load factor",
+      "eq": "PLF=frac(RPK;ASK)",
+      "vars": "RPK: revenue passenger km; ASK: available seat km.|Revenue passenger km and available seat km.",
+      "example": "800/1000=80%.|800/1000=80%.",
+      "trap": "Không đo fare/yield.|Does not measure fare or yield."
+    },
+    {
+      "id": "same-store-growth",
+      "c": "fsa",
+      "u": "forecast",
+      "name": "Tăng trưởng cửa hàng tương đương|Same-store sales growth",
+      "eq": "SSSG=frac(CurrentComparableSales;PriorComparableSales)−1",
+      "vars": "Cùng nhóm cửa hàng đủ tiêu chí.|Same eligible store cohort.",
+      "example": "120/100−1=20%.|120/100−1=20%.",
+      "trap": "Không so cửa hàng mới khác cohort.|Avoid mismatched cohorts."
+    },
+    {
+      "id": "net-revenue-retention",
+      "c": "fsa",
+      "u": "forecast",
+      "name": "Giữ doanh thu thuần|Net revenue retention",
+      "eq": "NRR=frac(OpeningRecurringRevenue−Churn−Contraction+Expansion;OpeningRecurringRevenue)",
+      "vars": "Cohort khách hiện hữu; không gồm khách mới.|Existing customer cohort excluding new customers.",
+      "example": "(100−10−5+20)/100=105%.|(100−10−5+20)/100=105%.",
+      "trap": "Không nhầm customer retention.|Not customer retention."
     }
   ],
   "meta": {
