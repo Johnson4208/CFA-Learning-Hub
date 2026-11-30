@@ -5120,5 +5120,463 @@
     "explanation": "(100−30−20)/20=2.5.|(100−30−20)/20=2.5."
   }
 ]];bs.refs=[...new Set([...(bs.refs||[]),...["fsaBalance","fsaIAS38","fsaIFRS3","fsaIAS36","fsaIFRS9","fsaIFRS7","fsaIAS37","fsaCovenants","fsaIFRS16"]])];
+
+  // Batch 14: Cash flow preparation and conversion.
+  Object.assign(sources,{"fsaCashI":["CFA Institute · Cash flows I","https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/analyzing-statements-of-cash-flows-i"],"fsaIAS7":["IAS 7","https://www.ifrs.org/issued-standards/list-of-standards/ias-7-statement-of-cash-flows/"],"fsaCash18":["IFRS 18","https://www.ifrs.org/issued-standards/list-of-standards/ifrs-18-presentation-and-disclosure-in-financial-statements/"],"fsaCashTransition":["KPMG · IAS 7 transition","https://kpmg.com/us/en/articles/2026/ifrs-18-changes-statement-cash-flows.html"],"fsaCashOutline":["CFA Institute · 2027 outline","https://www.cfainstitute.org/sites/default/files/2027levelitopicoutline_online.pdf"]});
+  const cf1=chapters.fsa['cash-quality'];cf1.sections.push(...[
+  {
+    "title": "4.1 — Dòng tiền và liên kết báo cáo|4.1 — Cash flows and linked statements",
+    "text": "Cash flow statement giải thích thay đổi cash and cash equivalents (CCE) trong kỳ. Income statement đo accrual performance, balance sheet là stock tại ngày báo cáo. Cash cuối= cash đầu+CFO+CFI+CFF+FX effect (và reconciliation phù hợp phạm vi CCE). FX effect trên tiền ngoại tệ trình bày riêng, không phải một cash receipt/payment. Ví dụ mở đầu 30, CFO 42, CFI −25, CFF −7, FX +2 thì cuối 42. Profit dương không đảm bảo cash tăng; vay tạo cash nhưng không revenue. Phân biệt thay đổi carrying amount do cash, accrual, FX, fair value, consolidation hoặc noncash transaction.|The cash flow statement reconciles opening and closing cash and cash equivalents (CCE). Income measures accrual performance; the balance sheet is a stock at a date. Closing cash=opening cash+CFO+CFI+CFF+FX effect (with reconciliation to the applicable CCE scope). Currency translation of cash is separately shown, not a receipt/payment. Opening 30, CFO 42, CFI −25, CFF −7, FX +2 gives 42. Profit does not guarantee cash growth; borrowing generates cash but not revenue. Distinguish cash movements from accruals, FX, fair value, consolidation and noncash transactions."
+  },
+  {
+    "title": "4.2 — Tiền tương đương, tiền hạn chế và thấu chi|4.2 — Cash equivalents, restricted cash and overdrafts",
+    "text": "Cash equivalents là investment ngắn hạn, highly liquid, dễ chuyển thành known amount of cash, insignificant value risk; IAS 7 thường maturity tối đa khoảng 3 tháng từ acquisition, giữ để đáp ứng short-term cash commitments, không vì investment return. Chuyển cash sang CCE không tạo CFO/CFI/CFF. Bank overdraft theo IFRS chỉ có thể nằm trong CCE khi repayable on demand và integral to cash management; US GAAP thường financing liability. Restricted cash theo US GAAP nằm trong tổng reconciliation của statement theo ASC 230; IFRS xét liệu vẫn đáp ứng định nghĩa cash/CCE và disclosure. Không coi cash bị hạn chế là free liquidity; đọc reconciliation và nature of restrictions.|Cash equivalents are short-term highly liquid investments convertible to known cash amounts with insignificant value risk; IAS 7 normally uses maturity around three months or less from acquisition and a short-term cash commitment purpose. Transfers within CCE are not CFO/CFI/CFF. An IFRS overdraft can enter CCE only when repayable on demand and integral to cash management; US GAAP generally treats overdrafts as financing liabilities. US GAAP includes restricted cash in the ASC 230 cash statement reconciliation total; IFRS assesses whether the balance meets cash/CCE definitions and disclosure requirements. Restricted balances are not necessarily available liquidity."
+  },
+  {
+    "title": "4.3 — Phân loại ba nhóm dòng tiền|4.3 — Operating, investing and financing classification",
+    "text": "Operating activities là core revenue-producing activities và hoạt động không investing/financing; investing activities thường mua/bán long-term assets và non-CCE investments; financing activities làm đổi size/composition của contributed equity và borrowings. Thu khách, trả supplier, payroll thường CFO; mua PPE CFI; phát hành cổ phần/vay/trả gốc/repurchase CFF. Một giao dịch có thể tách phần theo nature: loan payment gồm interest và principal; classification interest phụ thuộc framework. Trading securities/dealing assets của financial institution có thể CFO. Không suy classification chỉ từ tên tài khoản hoặc category income statement.|Operating activities are principal revenue-producing and activities outside investing/financing; investing generally covers long-term assets and non-CCE investments; financing changes contributed equity and borrowings. Customer receipts, suppliers and payroll typically CFO; PPE purchases CFI; share issues, borrowing, principal repayments and repurchases CFF. A payment may split by nature: loan interest versus principal, with interest classification framework-dependent. Dealing assets may be operating for financial institutions. Do not infer classification solely from account names or income statement categories."
+  },
+  {
+    "title": "4.4 — Phương pháp trực tiếp và gián tiếp|4.4 — Direct versus indirect method",
+    "text": "Direct Method trình bày gross operating receipts/payments chính; Indirect Method reconcile profit measure với CFO qua noncash items, accrual timing và income/expense có cash thuộc CFI/CFF. Hai phương pháp chỉ khác trình bày CFO, cùng net CFO nếu scope/classification giống nhau; CFI/CFF không đổi. IAS 7 khuyến khích direct; US GAAP khuyến khích direct nhưng cần reconciliation NI→CFO khi dùng direct cho business entities. Sau IFRS 18, IAS 7 indirect bắt đầu operating profit or loss; không tự lấy net income rồi cộng toàn bộ interest. Case trước 2027/US GAAP dưới đây dùng NI và interest paid CFO.|The direct method presents major gross operating receipts and payments. The indirect method reconciles an earnings measure to CFO for noncash items, accrual timing and income/expenses with investing or financing cash effects. Only operating presentation differs; net CFO and investing/financing amounts agree with identical scope/classification. IAS 7 encourages direct; US GAAP encourages direct and requires the NI-to-CFO reconciliation for business entities using it. Once IFRS 18 applies, IAS 7 indirect presentation starts from operating profit or loss; do not mechanically add all interest to net income. The following pre-2027/US GAAP case uses NI and interest paid as CFO."
+  },
+  {
+    "title": "4.5 — Điều chỉnh vốn lưu động|4.5 — Working capital adjustments and sign logic",
+    "text": "Δ = closing−opening. Với operating balances thuần cash/accrual: tăng receivable/inventory/prepaid trừ CFO; giảm cộng; tăng payable/accrued expense/contract liability cộng; giảm trừ. Asset tăng vì ghi revenue chưa thu hoặc dùng cash mua tồn kho; liability tăng vì đã ghi expense chưa trả hoặc thu advance chưa ghi revenue. Không dùng toàn bộ current assets−current liabilities: loại cash, nonoperating investments, borrowings, dividend payable và các khoản nonoperating. Nếu AR gross tăng 10 và allowance tăng 3, net AR tăng 7: có thể dùng net ΔAR trong mô hình đơn giản hoặc gross ΔAR + noncash credit expense 3, không double count. Điều chỉnh acquisition, FX, write-offs và reclassification theo notes.|Define Δ=closing−opening. For operating balances reflecting only cash/accrual timing, subtract increases in receivables/inventory/prepayments and add decreases; add increases in payables/accruals/contract liabilities and subtract decreases. Asset increases can represent uncollected revenue or inventory cash use; liability increases can represent unpaid expenses or advances. Exclude cash, nonoperating investments, debt, dividend payables and other nonoperating balances from operating working capital. Gross AR rises 10 and allowance rises three: net AR rises seven; use net change in a simplified model or gross change plus noncash credit expense three, not both. Adjust acquisition, FX, write-offs and reclassification using disclosures."
+  },
+  {
+    "title": "4.6 — Phương pháp trực tiếp: thu khách|4.6 — Direct method: receipts from customers",
+    "text": "Trong case đơn giản không VAT, FX, bad-debt writeoffs, acquisition hay other changes: customer receipts = revenue−Δtrade receivables−Δcontract assets+Δcontract liabilities. Ví dụ revenue 200, AR 20→35, contract assets 5→8, contract liabilities 10→14: receipts=200−15−3+4=186. Thu trước làm liability tăng; revenue kỳ này không đồng nghĩa cash. Nếu có gross AR writeoff 4 và không other changes, revenue 200, opening AR 20, closing 35: collections=20+200−4−35=181, không 185. Lập T-account để phân biệt cash với noncash. Các khoản thu hộ bên thứ ba cần scope consistent.|In a simplified case without VAT, FX, write-offs, acquisitions or other movements: customer receipts=revenue−Δtrade receivables−Δcontract assets+Δcontract liabilities. Revenue 200, AR 20→35, contract assets 5→8, contract liabilities 10→14: receipts=186. Advances increase liabilities; revenue is not cash. If gross AR write-offs are four with no other changes, revenue 200, opening AR 20, closing 35: collections=20+200−4−35=181 rather than 185. Use T-accounts to distinguish cash and noncash. Align scope for amounts collected on behalf of third parties."
+  },
+  {
+    "title": "4.7 — Phương pháp trực tiếp: chi nhà cung cấp và nhân viên|4.7 — Direct method: suppliers, employees and taxes",
+    "text": "Mô hình trading firm đơn giản: purchases=COGS+Δinventory (không write-down/production noncash); cash paid suppliers=purchases−Δtrade AP. COGS 120, inventory 30→42, AP 25→32: purchases 132, paid 125. Cash paid employees=salary expense−Δsalary payable (không share-based compensation); salary 30, payable 4→6: paid 28. Cash paid other expense=expense+Δprepaid−Δaccrued liability, sau loại noncash. Cash tax paid=current tax expense−Δincome tax payable, điều chỉnh tax receivable/other changes; tổng tax expense có deferred portion không cash. Interest paid=interest expense−Δinterest payable sau điều chỉnh noncash amortization/capitalization và other changes. Không coi các công thức shortcut đúng khi accounts chứa nhiều nature khác nhau.|Simple merchandising case: purchases=COGS+Δinventory absent write-downs/noncash production; supplier payments=purchases−Δtrade AP. COGS 120, inventory 30→42, AP 25→32: purchases 132, paid 125. Employee payments=salary expense−Δsalary payable absent share-based compensation; salary 30, payable 4→6: paid 28. Other expense paid=expense+Δprepaid−Δaccrued liability after removing noncash. Cash taxes=current tax expense−Δtax payable adjusted for tax receivables/other changes; total tax expense may contain deferred amounts. Interest paid=interest expense−Δinterest payable after adjusting noncash amortization, capitalization and other movements. Shortcuts fail if accounts mix different transaction types."
+  },
+  {
+    "title": "4.8 — Phương pháp gián tiếp: khoản phi tiền và ngoài hoạt động|4.8 — Indirect method: noncash and nonoperating items",
+    "text": "Từ NI (US GAAP hoặc case pre-IFRS18 phù hợp), cộng depreciation/amortization, impairment và noncash expense nếu chưa phản ánh qua working-capital balances; trừ noncash gains. Lãi bán PPE 6 nằm NI nhưng sale proceeds 26 là CFI: trừ gain 6 khỏi CFO; loss thì cộng. Không cộng proceeds vào CFO. Với equity method earnings 8 không nhận cash, trừ earnings khỏi NI và xử lý dividend cash theo framework. Deferred tax expense 3 cộng lại nếu tax payable adjustment dùng current tax. Stock compensation expense cộng lại nếu không có cash settlement; dilution vẫn là economic cost. Reconcile từng adjustment với line item, tránh double count.|Starting at NI (US GAAP or appropriate pre-IFRS18 case), add depreciation/amortization, impairment and noncash expenses not already captured in working-capital movements; subtract noncash gains. PPE disposal gain six is in NI but proceeds 26 are CFI: remove gain six from CFO; add a loss. Do not include proceeds in CFO. Remove eight equity-method earnings without cash receipt and handle dividends under applicable classification. Add deferred tax expense three when tax-payable adjustments relate to current tax. Add noncash share compensation absent settlement cash; dilution remains an economic cost. Reconcile adjustments to source lines and avoid double counting."
+  },
+  {
+    "title": "4.9 — Dòng tiền đầu tư và bảng biến động PPE|4.9 — Investing cash flows and PPE roll-forward",
+    "text": "Net PPE close = open + cash capex + noncash additions + acquired PPE − carrying amount disposed − depreciation − impairment ± FX/revaluation/other. Giả định open 100, close 119, depreciation 12, carrying sold 20, noncash equipment lease addition 15, không other: cash capex=119−100+12+20−15=36. Sale gain 6: proceeds=20+6=26, assuming cash sale. CFI PPE=−36+26=−10. Không lấy ΔPPE làm capex; gross PPE/accumulated depreciation có thể cần roll-forward riêng. Acquiring control cash flows trình bày investing net of acquired cash; disposal similarly net of cash disposed. Acquisition-related cash costs follow applicable rules separately.|Net PPE close=open+cash capex+noncash additions+acquired PPE−carrying amount disposed−depreciation−impairment±FX/revaluation/other. Open 100, close 119, depreciation 12, disposal carrying 20, noncash equipment lease 15, no other: cash capex=36. Disposal gain six gives proceeds 26, assuming cash sale. PPE CFI=−36+26=−10. Do not equate PPE change to capex; gross PPE and accumulated depreciation may require separate roll-forwards. Cash flows obtaining control are investing net of acquired cash; disposal similarly nets disposed cash. Acquisition-related costs follow separate applicable rules."
+  },
+  {
+    "title": "4.10 — Dòng tiền tài trợ, cổ tức và nợ|4.10 — Financing cash flows, dividends and debt roll-forward",
+    "text": "Debt close=open+cash borrowing−principal repayment+noncash changes (FX, discount accretion, new lease, conversion, acquisition). Debt 60→74, cash proceeds 30, repayment 20, noncash accretion 4: net borrowing 10, không 14. Dividends declared=opening retained earnings+NI attributable to owners−closing retained earnings nếu không other RE movements. Cash dividends=declared+opening dividend payable−closing payable. RE 50→65, NI 25: declared 10; payable 2→4: cash paid 8. Share issues/repurchases dùng actual cash, không Δshare capital vì APIC, SBC, bonus issue và debt conversion. IAS 7 financing liabilities disclosure giúp reconcile cash/noncash changes.|Debt close=open+cash borrowing−principal repayment+noncash changes (FX, accretion, new leases, conversion, acquisition). Debt 60→74, proceeds 30, repayment 20, noncash accretion four: net borrowing 10, not 14. Declared dividends=opening retained earnings+owner-attributable NI−closing RE absent other movements. Cash dividends=declared+opening dividend payable−closing payable. RE 50→65, NI 25: declared 10; payable 2→4: cash paid eight. Share issues/repurchases use actual cash rather than share capital change because APIC, SBC, bonus issues and debt conversion matter. IAS 7 financing-liability disclosures reconcile cash and noncash changes."
+  },
+  {
+    "title": "4.11 — Case hoàn chỉnh: dữ liệu đầu vào|4.11 — Integrated case: opening and closing balances",
+    "text": "Đơn vị triệu, đầu→cuối: cash 30→38; AR 20→35; inventory 30→42; prepaid 5→7; net PPE 100→119; total assets 185→241. AP 25→32; wages payable 4→6; interest payable 2→3; income tax payable 3→5; dividend payable 2→4; borrowing 60→70; lease liability 0→15; share capital/APIC 39→51; retained earnings 50→55; total L+E 185→241. Income: revenue 200; COGS 120; wages 30; other operating expense 10; depreciation 12; disposal gain 6; interest expense 8; tax expense 11 (all current); NI 15. Cash issue shares 12, debt proceeds 30/repayment 20; PPE sale carrying 20 with gain 6; noncash lease 15. No other changes, all ordinary sales and purchases on credit for simplified derivations; interest and tax CFO, dividends CFF.|Millions, opening→closing: cash 30→38; AR 20→35; inventory 30→42; prepaid 5→7; net PPE 100→119; total assets 185→241. AP 25→32; wages payable 4→6; interest payable 2→3; tax payable 3→5; dividend payable 2→4; borrowing 60→70; lease liability 0→15; share capital/APIC 39→51; retained earnings 50→55; total L+E 185→241. Income: revenue 200, COGS 120, wages 30, other operating expense 10, depreciation 12, disposal gain 6, interest expense 8, tax expense 11 (all current), NI 15. Cash share issue 12, debt proceeds 30/repayment 20; PPE disposal carrying 20 with gain 6; noncash lease 15. No other changes; ordinary sales/purchases on credit for simplified derivations; interest/tax CFO, dividends CFF."
+  },
+  {
+    "title": "4.12 — Case hoàn chỉnh: CFO gián tiếp|4.12 — Integrated case: indirect CFO",
+    "text": "Từ NI 15: +depreciation 12, −disposal gain 6, −AR increase 15, −inventory increase 12, −prepaid increase 2, +AP increase 7, +wages payable increase 2, +interest payable increase 1, +tax payable increase 2. CFO=4. Dividend payable +2 không vào CFO vì dividend payment financing. Lease liability +15 không phải cash borrowing. Tính CFO trước, không dùng closing cash làm plug. Net income 15 nhưng CFO 4 vì working capital hấp thụ tiền.|From NI 15: add depreciation 12, subtract disposal gain six, subtract AR increase 15, inventory increase 12 and prepaid increase two; add AP increase seven, wage payable increase two, interest payable increase one and tax payable increase two. CFO=4. Dividend payable increase two is excluded from CFO because dividends are financing. Lease liability increase 15 is not a cash borrowing. Calculate CFO independently, not by plugging closing cash. Net income 15 versus CFO four reflects working-capital absorption."
+  },
+  {
+    "title": "4.13 — Case hoàn chỉnh: CFO trực tiếp và chuyển đổi|4.13 — Integrated case: direct CFO and conversion",
+    "text": "Customer receipts=200−15=185; supplier purchases=120+12=132, payments=132−7=125; wages paid=30−2=28; other operating payments=10+2=12; interest paid=8−1=7; tax paid=11−2=9. CFO=185−125−28−12−7−9=4. Conversion từ indirect: lấy reported revenue/expense lines, bỏ depreciation/disposal gain, phân bổ adjustments vào đúng receipts/payments. Nếu chỉ có NI và aggregate working capital adjustment, không đủ data để reconstruct gross receipts/payments chính xác; cần detailed income, balances/notes hoặc ledger. Hai CFO phải bằng nhau khi data đầy đủ.|Customer receipts=200−15=185; purchases=120+12=132, supplier payments=132−7=125; wages paid=30−2=28; other operating payments=10+2=12; interest paid=8−1=7; taxes paid=11−2=9. CFO=185−125−28−12−7−9=4. Convert from indirect by starting with revenue/expense lines, excluding depreciation and disposal gain, allocating adjustments to corresponding receipts/payments. NI and aggregate working-capital adjustment alone cannot reconstruct exact gross receipts/payments; detailed income/balance data or ledgers are needed. Both CFOs must agree with complete data."
+  },
+  {
+    "title": "4.14 — Case hoàn chỉnh: CFI, CFF và đối chiếu|4.14 — Integrated case: CFI, CFF and final reconciliation",
+    "text": "PPE capex 36, sale receipts 26: CFI −10. Dividends declared=50+15−55=10, cash dividends=10+2−4=8. CFF=share issue 12+borrowing 30−repayment 20−dividends 8=14. Δcash=4−10+14=8, closing=38. Noncash lease 15 disclose riêng, không CFI −15/CFF +15. Balance sheet close assets=38+35+42+7+119=241; L+E=32+6+3+5+4+70+15+51+55=241. CFI/CFF gross lines không net tùy ý; chỉ net khi standard permits. Đây là case pre-IFRS18 interest CFO convention, không rule cho mọi reporting period.|PPE cash capex 36 and sale receipts 26 give CFI −10. Dividends declared=50+15−55=10; cash dividends=10+2−4=8. CFF=shares 12+borrowing 30−repayment 20−dividends eight=14. Cash change=4−10+14=8, closing 38. Disclose noncash lease 15 separately rather than fictitious CFI −15/CFF +15. Closing assets=38+35+42+7+119=241; L+E=32+6+3+5+4+70+15+51+55=241. Gross investing/financing lines are not arbitrarily netted; netting only when permitted. This case assumes pre-IFRS18 interest classified as CFO, not a universal rule."
+  },
+  {
+    "title": "4.15 — So sánh chuẩn mực trước IFRS 18|4.15 — IFRS versus US GAAP before IFRS 18",
+    "text": "IAS 7 trước amendment: interest received và dividends received operating hoặc investing; interest paid và dividends paid operating hoặc financing (policy consistent; financial institutions thường interest received/paid và dividends received operating). US GAAP thông thường interest paid/received và dividends received CFO, dividends paid CFF; equity method distributions có guidance phân biệt return on/of investment. Income taxes thường CFO; IFRS có thể CFI/CFF khi specifically identifiable. US GAAP lease principal finance CFF, finance interest CFO, operating lease payments CFO; IFRS lessee principal CFF, interest theo IAS 7 applicable, exempt lease payments CFO. US GAAP capitalized interest paid thường CFO; IFRS kiểm version và treatment. Không coi net income và operating profit là interchangeable.|Before IFRS 18 amendments, IAS 7 allows interest/dividends received as operating or investing and interest/dividends paid as operating or financing, consistently; financial institutions typically use operating for interest and dividends received and interest paid. US GAAP generally puts interest paid/received and dividends received in CFO, dividends paid CFF; equity-method distributions distinguish returns on/of investment under specific guidance. Income taxes generally operating, IFRS allows specifically identifiable investing/financing tax flows. US GAAP finance lease principal CFF, finance interest CFO, operating lease payments CFO; IFRS principal CFF, interest under applicable IAS 7, exempt lease payments CFO. US GAAP capitalized interest generally CFO; IFRS check applicable version and treatment. NI and operating profit are not interchangeable."
+  },
+  {
+    "title": "4.16 — IFRS 18 và cầu nối phân loại|4.16 — IFRS 18 transition and classification bridge",
+    "text": "IFRS 18 effective annual periods beginning 1 Jan 2027, early adoption permitted. Amended IAS 7 indirect method starts operating profit or loss. Entities without specified main business activities: interest paid CFF, interest received CFI, dividends received CFI, dividends paid CFF. Entities investing in assets/providing financing as main business: interest paid/received và dividends received dựa trên related P/L category; nếu nhiều category, policy chọn một category cho toàn cash flow item theo requirement; dividends paid CFF. Case trên giả định non-financial entity, disposal gain trong operating profit: operating profit=200−120−30−10−12+6=34; CFO=34+12−6−15−12−2+7+2−9=11; interest paid 7 chuyển CFO→CFF, CFF=7, CFI −10, Δcash 8. Không đổi economics; kiểm comparative restatement và không đồng nhất P/L categories với cash activities.|IFRS 18 applies to annual periods starting 1 Jan 2027, early adoption permitted. Amended IAS 7 indirect presentation starts from operating profit or loss. Without specified main business activities: interest paid CFF, interest/dividends received CFI, dividends paid CFF. Entities investing in assets/providing financing as main business classify interest paid/received and dividends received using related P/L categories; where multiple categories apply, choose one category for the entire cash-flow item under the requirements; dividends paid CFF. In the case assume ordinary nonfinancial entity and disposal gain in operating profit: operating profit=34; CFO=34+12−6−15−12−2+7+2−9=11; interest paid seven moves to CFF, CFF=7, CFI −10, cash change eight. Economics unchanged; check restated comparatives and do not equate P/L categories with cash activities."
+  },
+  {
+    "title": "4.17 — Giao dịch phi tiền và kiểm tra sai lệch|4.17 — Noncash transactions and forensic checks",
+    "text": "Debt-to-equity conversion 20, PPE mua bằng shares, initial lease recognition, asset swap và stock dividend không tạo cash flows tại thời điểm giao dịch; disclose material investing/financing noncash activities theo framework. FX translation of cash trình bày riêng, không CFO. Cash flow checks: opening/closing CCE reconciliation; sum CFO/CFI/CFF/FX; direct=indirect; PPE/debt/RE roll-forwards; identify restricted cash, acquisition changes và noncash adjustments; check gross/net policy. CFO tăng nhờ supplier finance, factoring hoặc delayed payables cần xem nature và reversal; không kết luận fraud từ classification khác nhau. Cash flow II sẽ đi sâu FCFF, FCFE và cash-flow ratios.|Debt-to-equity conversion 20, shares issued for PPE, initial lease recognition, asset swaps and stock dividends create no cash flows at transaction time; disclose material noncash investing/financing activities under applicable rules. Cash FX translation is separately reconciled, not CFO. Checks: opening/closing CCE; sum CFO/CFI/CFF/FX; direct=indirect; PPE/debt/RE roll-forwards; restricted cash, acquisitions and noncash adjustments; gross/net policy. CFO gains from supplier finance, factoring or delayed payables require investigation of substance and reversal; classification differences alone do not establish fraud. Cash Flows II will develop FCFF, FCFE and cash-flow ratios."
+  }
+]);cf1.practice=[...(cf1.practice||[]),...[
+  {
+    "id": "q2027-fsa4-01",
+    "los": 1,
+    "question": "Cash đầu 30, CFO 42, CFI −25, CFF −7, FX +2. Cash cuối?|Opening cash 30, CFO 42, CFI −25, CFF −7, FX +2. Closing cash?",
+    "options": [
+      "40|40",
+      "44|44",
+      "42|42"
+    ],
+    "correct": 2,
+    "explanation": "30+42−25−7+2=42.|30+42−25−7+2=42."
+  },
+  {
+    "id": "q2027-fsa4-02",
+    "los": 1,
+    "question": "Vay 20 bằng tiền. Cash flow và revenue?|Borrow 20 in cash. Cash flow and revenue?",
+    "options": [
+      "CFF +20, revenue unchanged|CFF +20, revenue unchanged",
+      "CFO +20, revenue +20|CFO +20, revenue +20",
+      "CFI +20, revenue unchanged|CFI +20, revenue unchanged"
+    ],
+    "correct": 0,
+    "explanation": "Borrowing không tạo revenue.|Borrowing does not generate revenue."
+  },
+  {
+    "id": "q2027-fsa4-03",
+    "los": 1,
+    "question": "Mua PPE bằng cách phát hành cổ phiếu. Cash flow?|Acquire PPE by issuing shares. Cash flow?",
+    "options": [
+      "CFI −20 và CFF +20|CFI −20 and CFF +20",
+      "Không cash flow, disclose riêng|No cash flow, disclose separately",
+      "CFO −20|CFO −20"
+    ],
+    "correct": 1,
+    "explanation": "Noncash transaction.|Noncash transaction."
+  },
+  {
+    "id": "q2027-fsa4-04",
+    "los": 1,
+    "question": "FX translation +2 trên cash ngoại tệ, không thu/chi. Presentation?|FX translation +2 on foreign cash, no receipts/payments. Presentation?",
+    "options": [
+      "CFO +2|CFO +2",
+      "Reconcile FX riêng|Separate FX reconciliation",
+      "CFI +2|CFI +2"
+    ],
+    "correct": 1,
+    "explanation": "FX effect không cash flow.|FX effect is not a cash flow."
+  },
+  {
+    "id": "q2027-fsa4-05",
+    "los": 1,
+    "question": "Transfer cash vào investment đủ CCE. Cash flow?|Transfer cash to qualifying cash equivalent. Cash flow?",
+    "options": [
+      "CFI outflow|CFI outflow",
+      "CFF inflow|CFF inflow",
+      "Không|None"
+    ],
+    "correct": 2,
+    "explanation": "Transfers within CCE excluded.|Transfers within CCE excluded."
+  },
+  {
+    "id": "q2027-fsa4-06",
+    "los": 1,
+    "question": "Net income dương và cash giảm. Mâu thuẫn?|Positive net income and falling cash. Contradiction?",
+    "options": [
+      "Không; accrual, capex và financing có thể khác|No; accruals, capex and financing may differ",
+      "Luôn sai|Always wrong",
+      "Luôn fraud|Always fraud"
+    ],
+    "correct": 0,
+    "explanation": "Profit khác cash.|Profit differs from cash."
+  },
+  {
+    "id": "q2027-fsa4-07",
+    "los": 1,
+    "question": "PPE carrying tăng 19, có noncash lease. Có thể dùng 19 làm capex?|PPE carrying increases 19, with noncash lease. Use 19 as capex?",
+    "options": [
+      "Có luôn|Yes always",
+      "Không; cần roll-forward|No; need roll-forward",
+      "Chỉ nếu NI dương|Only if NI positive"
+    ],
+    "correct": 1,
+    "explanation": "Balance movement gồm noncash.|Balance movement includes noncash."
+  },
+  {
+    "id": "q2027-fsa4-08",
+    "los": 1,
+    "question": "Restricted cash có chắc dùng tự do trả nợ?|Is restricted cash necessarily available for debt service?",
+    "options": [
+      "Không, kiểm restriction|No, inspect restrictions",
+      "Có nếu báo cash|Yes if labeled cash",
+      "Có nếu audited|Yes if audited"
+    ],
+    "correct": 0,
+    "explanation": "Reporting classification khác liquidity.|Reporting classification differs from liquidity."
+  },
+  {
+    "id": "q2027-fsa4-09",
+    "los": 2,
+    "question": "Doanh thu 200, AR +15, contract asset +3, contract liability +4, không thay đổi khác. Tiền thu khách?|Revenue 200, AR +15, contract assets +3, contract liabilities +4, no other changes. Receipts?",
+    "options": [
+      "178|178",
+      "196|196",
+      "186|186"
+    ],
+    "correct": 2,
+    "explanation": "200−15−3+4=186.|200−15−3+4=186."
+  },
+  {
+    "id": "q2027-fsa4-10",
+    "los": 2,
+    "question": "COGS 120, tồn kho +12, AP +7, không thay đổi khác. Tiền trả supplier?|COGS 120, inventory +12, AP +7, no other changes. Supplier payments?",
+    "options": [
+      "139|139",
+      "113|113",
+      "125|125"
+    ],
+    "correct": 2,
+    "explanation": "120+12−7=125.|120+12−7=125."
+  },
+  {
+    "id": "q2027-fsa4-11",
+    "los": 2,
+    "question": "Chi phí lương 30, lương phải trả +2. Tiền trả lương?|Wage expense 30, wages payable +2. Cash paid?",
+    "options": [
+      "32|32",
+      "28|28",
+      "30|30"
+    ],
+    "correct": 1,
+    "explanation": "30−2=28.|30−2=28."
+  },
+  {
+    "id": "q2027-fsa4-12",
+    "los": 2,
+    "question": "Chi phí 10, trả trước +2, không accrual/noncash khác. Tiền trả?|Expense 10, prepaid +2, no other accrual/noncash. Payment?",
+    "options": [
+      "12|12",
+      "8|8",
+      "10|10"
+    ],
+    "correct": 0,
+    "explanation": "10+2=12.|10+2=12."
+  },
+  {
+    "id": "q2027-fsa4-13",
+    "los": 2,
+    "question": "PPE 100→119, khấu hao 12, giá trị sổ tài sản bán 20, tăng phi tiền mặt 15. Cash capex?|PPE 100→119, depreciation 12, disposal carrying 20, noncash addition 15. Cash capex?",
+    "options": [
+      "51|51",
+      "19|19",
+      "36|36"
+    ],
+    "correct": 2,
+    "explanation": "119−100+12+20−15=36.|119−100+12+20−15=36."
+  },
+  {
+    "id": "q2027-fsa4-14",
+    "los": 2,
+    "question": "Tài sản bán có carrying 20, gain 6. Tiền thu?|Disposal carrying 20, gain six, cash sale. Proceeds?",
+    "options": [
+      "26|26",
+      "14|14",
+      "6|6"
+    ],
+    "correct": 0,
+    "explanation": "20+6=26.|20+6=26."
+  },
+  {
+    "id": "q2027-fsa4-15",
+    "los": 2,
+    "question": "RE 50→55, NI 15, cổ tức phải trả 2→4. Cổ tức đã trả?|RE 50→55, NI 15, dividend payable 2→4, no other. Cash dividends?",
+    "options": [
+      "10|10",
+      "8|8",
+      "12|12"
+    ],
+    "correct": 1,
+    "explanation": "Declared 10; paid 10+2−4=8.|Declared 10; paid 10+2−4=8."
+  },
+  {
+    "id": "q2027-fsa4-16",
+    "los": 2,
+    "question": "NI 15, khấu hao 12, gain 6, điều chỉnh WC −15−12−2+7+2+1+2. CFO?|NI 15, depreciation 12, gain six, WC adjustments −15−12−2+7+2+1+2. CFO?",
+    "options": [
+      "10|10",
+      "16|16",
+      "4|4"
+    ],
+    "correct": 2,
+    "explanation": "15+12−6−15−12−2+7+2+1+2=4.|15+12−6−15−12−2+7+2+1+2=4."
+  },
+  {
+    "id": "q2027-fsa4-17",
+    "los": 3,
+    "question": "Thu khách 185; trả supplier 125, lương 28, khác 12, lãi 7, thuế 9. CFO?|Receipts 185; supplier 125, wages 28, other 12, interest seven, tax nine. CFO?",
+    "options": [
+      "4|4",
+      "11|11",
+      "−4|−4"
+    ],
+    "correct": 0,
+    "explanation": "185−125−28−12−7−9=4.|185−125−28−12−7−9=4."
+  },
+  {
+    "id": "q2027-fsa4-18",
+    "los": 3,
+    "question": "Indirect CFO includes gain on disposal 6 in NI. Adjustment?|NI includes disposal gain six. Indirect CFO adjustment?",
+    "options": [
+      "Cộng 6|Add six",
+      "Trừ 6|Subtract six",
+      "Cộng proceeds 26|Add proceeds 26"
+    ],
+    "correct": 1,
+    "explanation": "Sale cash belongs CFI.|Sale cash belongs CFI."
+  },
+  {
+    "id": "q2027-fsa4-19",
+    "los": 3,
+    "question": "AR gross đầu 20, sales 200, write-off 4, cuối 35. Thu khách?|Gross AR opening 20, sales 200, write-off four, closing 35. Collections?",
+    "options": [
+      "185|185",
+      "189|189",
+      "181|181"
+    ],
+    "correct": 2,
+    "explanation": "20+200−4−35=181.|20+200−4−35=181."
+  },
+  {
+    "id": "q2027-fsa4-20",
+    "los": 3,
+    "question": "NI và aggregate WC adjustment là đủ để biết gross customer receipts chính xác?|Are NI and aggregate WC adjustment enough for exact gross receipts?",
+    "options": [
+      "Có luôn|Always yes",
+      "Không; cần detailed lines/balances|No; detailed lines/balances required",
+      "Chỉ lấy NI|Just use NI"
+    ],
+    "correct": 1,
+    "explanation": "Gross lines cannot be uniquely reconstructed.|Gross lines cannot be uniquely reconstructed."
+  },
+  {
+    "id": "q2027-fsa4-21",
+    "los": 3,
+    "question": "Tax expense 14 gồm deferred 3, tax payable +2. Thuế đã trả?|Tax expense 14 includes deferred three; tax payable +2. Cash taxes?",
+    "options": [
+      "9|9",
+      "12|12",
+      "16|16"
+    ],
+    "correct": 0,
+    "explanation": "Current tax 11; cash 11−2=9.|Current tax 11; cash 11−2=9."
+  },
+  {
+    "id": "q2027-fsa4-22",
+    "los": 3,
+    "question": "Interest expense 8, interest payable +1, không thay đổi khác. Lãi đã trả?|Interest expense eight, interest payable +1, no other changes. Cash interest?",
+    "options": [
+      "7|7",
+      "9|9",
+      "8|8"
+    ],
+    "correct": 0,
+    "explanation": "8−1=7.|8−1=7."
+  },
+  {
+    "id": "q2027-fsa4-23",
+    "los": 3,
+    "question": "CFO direct khác indirect dù same scope. Nên?|Direct CFO differs from indirect with same scope. Action?",
+    "options": [
+      "Luôn chọn số cao|Always choose higher",
+      "Bỏ qua|Ignore",
+      "Rà missing/double-counted adjustments|Review missing/double-counted adjustments"
+    ],
+    "correct": 2,
+    "explanation": "Net CFO must reconcile.|Net CFO must reconcile."
+  },
+  {
+    "id": "q2027-fsa4-24",
+    "los": 3,
+    "question": "Contract liability +4 do thu trước, không thay đổi khác. Điều chỉnh thu khách?|Contract liability +4 from advances, no other changes. Receipt adjustment?",
+    "options": [
+      "−4|−4",
+      "+4|+4",
+      "0|0"
+    ],
+    "correct": 1,
+    "explanation": "Advance collection exceeds related revenue.|Advance collection exceeds related revenue."
+  },
+  {
+    "id": "q2027-fsa4-25",
+    "los": 4,
+    "question": "US GAAP thông thường dividends paid thuộc?|US GAAP generally classifies dividends paid as?",
+    "options": [
+      "CFF|CFF",
+      "CFO|CFO",
+      "CFI|CFI"
+    ],
+    "correct": 0,
+    "explanation": "Owner distribution financing.|Owner distribution financing."
+  },
+  {
+    "id": "q2027-fsa4-26",
+    "los": 4,
+    "question": "IAS 7 trước IFRS18, dividends received có thể thuộc?|Pre-IFRS18 IAS 7, dividends received may be?",
+    "options": [
+      "Chỉ CFF|CFF only",
+      "Không báo|Not reported",
+      "CFO hoặc CFI|CFO or CFI"
+    ],
+    "correct": 2,
+    "explanation": "Consistent policy applies.|Consistent policy applies."
+  },
+  {
+    "id": "q2027-fsa4-27",
+    "los": 4,
+    "question": "IFRS 18 áp dụng, indirect CFO bắt đầu từ?|After IFRS 18 applies, indirect CFO starts at?",
+    "options": [
+      "Net income bắt buộc|Mandatory net income",
+      "Operating profit or loss|Operating profit or loss",
+      "Revenue|Revenue"
+    ],
+    "correct": 1,
+    "explanation": "Amended IAS 7.|Amended IAS 7."
+  },
+  {
+    "id": "q2027-fsa4-28",
+    "los": 4,
+    "question": "IFRS18 nonfinancial entity không SMBA: interest paid?|IFRS18 entity without SMBA: interest paid?",
+    "options": [
+      "CFO|CFO",
+      "CFF|CFF",
+      "CFI|CFI"
+    ],
+    "correct": 1,
+    "explanation": "Financing under amended IAS 7.|Financing under amended IAS 7."
+  },
+  {
+    "id": "q2027-fsa4-29",
+    "los": 4,
+    "question": "IFRS18 entity không SMBA: dividends received?|IFRS18 entity without SMBA: dividends received?",
+    "options": [
+      "CFI|CFI",
+      "CFF|CFF",
+      "CFO|CFO"
+    ],
+    "correct": 0,
+    "explanation": "Investing under amended IAS 7.|Investing under amended IAS 7."
+  },
+  {
+    "id": "q2027-fsa4-30",
+    "los": 4,
+    "question": "CFO 4, CFF 14; lãi trả 7 chuyển từ CFO sang CFF. CFO/CFF mới?|CFO four, CFF 14; paid interest seven moves from CFO to CFF. New CFO/CFF?",
+    "options": [
+      "−3 / 21|−3 / 21",
+      "4 / 14|4 / 14",
+      "11 / 7|11 / 7"
+    ],
+    "correct": 2,
+    "explanation": "Remove seven outflow from CFO and include in CFF.|Remove seven outflow from CFO and include in CFF."
+  },
+  {
+    "id": "q2027-fsa4-31",
+    "los": 4,
+    "question": "IFRS overdraft repayable on demand và integral cash management. Có thể CCE?|IFRS overdraft repayable on demand and integral to cash management. Can be CCE?",
+    "options": [
+      "Có nếu đủ criteria|Yes if criteria met",
+      "Không bao giờ|Never",
+      "Mọi overdraft đều CCE|All overdrafts are CCE"
+    ],
+    "correct": 0,
+    "explanation": "Narrow IAS 7 exception.|Narrow IAS 7 exception."
+  },
+  {
+    "id": "q2027-fsa4-32",
+    "los": 4,
+    "question": "IFRS18 bank toàn bộ interest income classified operating P/L. Interest received cash classification?|IFRS18 bank with all interest income operating in P/L. Interest received cash classification?",
+    "options": [
+      "CFI luôn|Always CFI",
+      "CFO|CFO",
+      "CFF|CFF"
+    ],
+    "correct": 1,
+    "explanation": "SMBA-specific classification.|SMBA-specific classification."
+  }
+]];cf1.refs=[...new Set([...(cf1.refs||[]),...["fsaCashI","fsaIAS7","fsaCash18","fsaCashTransition","fsaCashOutline"]])];
   window.CFA_TEXTBOOK={chapters,sources,formulas,formatEquation};
 })();

@@ -12292,5 +12292,595 @@ window.CFA_CONCEPT_DEPTH=[
       ]
     ],
     "crossLink": true
+  },
+  {
+    "course": "fsa",
+    "lesson": "cash-quality",
+    "id": "fsa-cash-equivalents",
+    "title": "Cash and cash equivalents · Tiền và tương đương tiền|Cash and cash equivalents",
+    "preview": "Cash và khoản đầu tư ngắn hạn, thanh khoản cao, chuyển đổi thành số tiền xác định và rủi ro giá không đáng kể.|Cash and short-term highly liquid investments convertible to known cash with insignificant value risk.",
+    "text": "Cash và khoản đầu tư ngắn hạn, thanh khoản cao, chuyển đổi thành số tiền xác định và rủi ro giá không đáng kể.|Cash and short-term highly liquid investments convertible to known cash with insignificant value risk.",
+    "example": "T-bill đủ điều kiện, maturity ngắn từ acquisition.|Eligible short-maturity T-bill from acquisition.",
+    "aliases": [
+      "cash and cash equivalents",
+      "cash equivalents",
+      "CCE"
+    ],
+    "related": [
+      "three-statements"
+    ],
+    "refs": [
+      [
+        "Primary guidance",
+        "https://www.ifrs.org/issued-standards/list-of-standards/ias-7-statement-of-cash-flows/"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "fsa",
+    "lesson": "cash-quality",
+    "id": "fsa-fx-cash-effect",
+    "title": "Exchange-rate effect on cash · Ảnh hưởng tỷ giá lên tiền|Exchange-rate effect on cash",
+    "preview": "Translation effect trên cash ngoại tệ, reconcile riêng chứ không receipt/payment.|Translation effect on foreign-currency cash, separately reconciled rather than a receipt/payment.",
+    "text": "Translation effect trên cash ngoại tệ, reconcile riêng chứ không receipt/payment.|Translation effect on foreign-currency cash, separately reconciled rather than a receipt/payment.",
+    "example": "FX +2 dù không giao dịch.|FX +2 without transaction.",
+    "aliases": [
+      "FX effect",
+      "currency translation",
+      "FX translation"
+    ],
+    "related": [
+      "fsa-cash-equivalents"
+    ],
+    "refs": [
+      [
+        "Primary guidance",
+        "https://www.ifrs.org/issued-standards/list-of-standards/ias-7-statement-of-cash-flows/"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "fsa",
+    "lesson": "cash-quality",
+    "id": "fsa-restricted-cash",
+    "title": "Restricted cash · Tiền bị hạn chế|Restricted cash",
+    "preview": "Cash bị hạn chế sử dụng; accounting presentation và availability khác nhau.|Cash subject to use restrictions; reporting and availability differ.",
+    "text": "Cash bị hạn chế sử dụng; accounting presentation và availability khác nhau.|Cash subject to use restrictions; reporting and availability differ.",
+    "example": "Cash pledged cho khoản vay.|Cash pledged for borrowing.",
+    "aliases": [
+      "restricted cash",
+      "restricted balances"
+    ],
+    "related": [
+      "fsa-cash-equivalents"
+    ],
+    "refs": [
+      [
+        "Primary guidance",
+        "https://www.ifrs.org/issued-standards/list-of-standards/ias-7-statement-of-cash-flows/"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "fsa",
+    "lesson": "cash-quality",
+    "id": "fsa-overdraft",
+    "title": "Bank overdraft · Thấu chi ngân hàng|Bank overdraft",
+    "preview": "Khoản vay qua số dư âm; IFRS chỉ include CCE khi đáp ứng điều kiện hẹp.|Negative bank balance borrowing; IFRS includes in CCE only under narrow conditions.",
+    "text": "Khoản vay qua số dư âm; IFRS chỉ include CCE khi đáp ứng điều kiện hẹp.|Negative bank balance borrowing; IFRS includes in CCE only under narrow conditions.",
+    "example": "On demand và integral cash management.|On demand and integral cash management.",
+    "aliases": [
+      "bank overdraft",
+      "overdrafts",
+      "overdraft"
+    ],
+    "related": [
+      "fsa-cash-equivalents"
+    ],
+    "refs": [
+      [
+        "Primary guidance",
+        "https://www.ifrs.org/issued-standards/list-of-standards/ias-7-statement-of-cash-flows/"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "fsa",
+    "lesson": "cash-quality",
+    "id": "fsa-operating-cash-flow",
+    "title": "Operating cash flow · Dòng tiền hoạt động|Operating cash flow",
+    "preview": "Cash flows hoạt động tạo doanh thu chính và không thuộc đầu tư/tài trợ.|Cash flows from principal revenue activities and those outside investing/financing.",
+    "text": "Cash flows hoạt động tạo doanh thu chính và không thuộc đầu tư/tài trợ.|Cash flows from principal revenue activities and those outside investing/financing.",
+    "example": "Thu khách 185, trả chi phí 181 → CFO 4.|Receipts 185, payments 181 → CFO four.",
+    "aliases": [
+      "operating cash flow",
+      "operating activities",
+      "CFO"
+    ],
+    "related": [
+      "cash-conversion"
+    ],
+    "refs": [
+      [
+        "Primary guidance",
+        "https://www.ifrs.org/issued-standards/list-of-standards/ias-7-statement-of-cash-flows/"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "fsa",
+    "lesson": "cash-quality",
+    "id": "fsa-investing-cash-flow",
+    "title": "Investing cash flow · Dòng tiền đầu tư|Investing cash flow",
+    "preview": "Mua/bán long-term assets và investment không thuộc CCE theo chuẩn.|Acquisition/disposal of long-term assets and non-CCE investments under applicable standards.",
+    "text": "Mua/bán long-term assets và investment không thuộc CCE theo chuẩn.|Acquisition/disposal of long-term assets and non-CCE investments under applicable standards.",
+    "example": "Capex 36, proceeds 26 → CFI −10.|Capex 36, proceeds 26 → CFI −10.",
+    "aliases": [
+      "investing cash flow",
+      "investing activities",
+      "CFI"
+    ],
+    "related": [
+      "fsa-operating-cash-flow"
+    ],
+    "refs": [
+      [
+        "Primary guidance",
+        "https://www.ifrs.org/issued-standards/list-of-standards/ias-7-statement-of-cash-flows/"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "fsa",
+    "lesson": "cash-quality",
+    "id": "fsa-financing-cash-flow",
+    "title": "Financing cash flow · Dòng tiền tài trợ|Financing cash flow",
+    "preview": "Cash flows thay đổi contributed equity và borrowings.|Cash flows changing contributed equity and borrowings.",
+    "text": "Cash flows thay đổi contributed equity và borrowings.|Cash flows changing contributed equity and borrowings.",
+    "example": "Issue shares và trả gốc nợ.|Issue shares and repay debt principal.",
+    "aliases": [
+      "financing cash flow",
+      "financing activities",
+      "CFF"
+    ],
+    "related": [
+      "fsa-investing-cash-flow"
+    ],
+    "refs": [
+      [
+        "Primary guidance",
+        "https://www.ifrs.org/issued-standards/list-of-standards/ias-7-statement-of-cash-flows/"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "fsa",
+    "lesson": "cash-quality",
+    "id": "fsa-direct-method",
+    "title": "Direct method · Phương pháp trực tiếp|Direct method",
+    "preview": "Trình bày major gross operating receipts và payments.|Present major gross operating receipts and payments.",
+    "text": "Trình bày major gross operating receipts và payments.|Present major gross operating receipts and payments.",
+    "example": "185−125−28−12−7−9=4.|185−125−28−12−7−9=4.",
+    "aliases": [
+      "direct method"
+    ],
+    "related": [
+      "fsa-operating-cash-flow"
+    ],
+    "refs": [
+      [
+        "Primary guidance",
+        "https://www.ifrs.org/issued-standards/list-of-standards/ias-7-statement-of-cash-flows/"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "fsa",
+    "lesson": "cash-quality",
+    "id": "fsa-indirect-method",
+    "title": "Indirect method · Phương pháp gián tiếp|Indirect method",
+    "preview": "Reconcile earnings measure với CFO qua noncash, accrual và classification adjustments.|Reconcile earnings measure to CFO via noncash, accrual and classification adjustments.",
+    "text": "Reconcile earnings measure với CFO qua noncash, accrual và classification adjustments.|Reconcile earnings measure to CFO via noncash, accrual and classification adjustments.",
+    "example": "NI 15 điều chỉnh thành CFO 4.|NI 15 reconciled to CFO four.",
+    "aliases": [
+      "indirect method"
+    ],
+    "related": [
+      "fsa-direct-method"
+    ],
+    "refs": [
+      [
+        "Primary guidance",
+        "https://www.ifrs.org/issued-standards/list-of-standards/ias-7-statement-of-cash-flows/"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "fsa",
+    "lesson": "cash-quality",
+    "id": "fsa-operating-working-capital",
+    "title": "Operating working capital · Vốn lưu động hoạt động|Operating working capital",
+    "preview": "Operating current assets/liabilities, loại cash và financing balances theo mục tiêu.|Operating current assets/liabilities, excluding cash and financing balances as relevant.",
+    "text": "Operating current assets/liabilities, loại cash và financing balances theo mục tiêu.|Operating current assets/liabilities, excluding cash and financing balances as relevant.",
+    "example": "AR tăng 15 giảm CFO 15 nếu không noncash.|AR tăng 15 giảm CFO 15 nếu không noncash.",
+    "aliases": [
+      "operating working capital",
+      "working capital adjustments"
+    ],
+    "related": [
+      "accrual-accounting"
+    ],
+    "refs": [
+      [
+        "Primary guidance",
+        "https://www.ifrs.org/issued-standards/list-of-standards/ias-7-statement-of-cash-flows/"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "fsa",
+    "lesson": "cash-quality",
+    "id": "fsa-customer-receipts",
+    "title": "Cash receipts from customers · Tiền thu từ khách|Cash receipts from customers",
+    "preview": "Revenue điều chỉnh receivables, contract assets/liabilities và noncash movements.|Revenue adjusted for receivables, contract balances and noncash movements.",
+    "text": "Revenue điều chỉnh receivables, contract assets/liabilities và noncash movements.|Revenue adjusted for receivables, contract balances and noncash movements.",
+    "example": "200−15=185.|200−15=185.",
+    "aliases": [
+      "customer receipts",
+      "collections"
+    ],
+    "related": [
+      "fsa-direct-method"
+    ],
+    "refs": [
+      [
+        "Primary guidance",
+        "https://www.ifrs.org/issued-standards/list-of-standards/ias-7-statement-of-cash-flows/"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "fsa",
+    "lesson": "cash-quality",
+    "id": "fsa-cash-supplier-payments",
+    "title": "Cash paid to suppliers · Tiền trả nhà cung cấp|Cash paid to suppliers",
+    "preview": "Purchases điều chỉnh trade payables và noncash changes.|Purchases adjusted for trade payables and noncash changes.",
+    "text": "Purchases điều chỉnh trade payables và noncash changes.|Purchases adjusted for trade payables and noncash changes.",
+    "example": "120+12−7=125.|120+12−7=125.",
+    "aliases": [
+      "supplier payments",
+      "cash paid suppliers",
+      "cash paid to suppliers"
+    ],
+    "related": [
+      "fsa-direct-method"
+    ],
+    "refs": [
+      [
+        "Primary guidance",
+        "https://www.ifrs.org/issued-standards/list-of-standards/ias-7-statement-of-cash-flows/"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "fsa",
+    "lesson": "cash-quality",
+    "id": "fsa-cash-tax-paid",
+    "title": "Cash taxes paid · Thuế thu nhập đã trả|Cash taxes paid",
+    "preview": "Current tax expense điều chỉnh tax payable/receivable và other changes.|Current tax expense adjusted for tax payables/receivables and other movements.",
+    "text": "Current tax expense điều chỉnh tax payable/receivable và other changes.|Current tax expense adjusted for tax payables/receivables and other movements.",
+    "example": "11−2=9.|11−2=9.",
+    "aliases": [
+      "cash tax paid",
+      "cash taxes",
+      "taxes paid"
+    ],
+    "related": [
+      "deferred-tax"
+    ],
+    "refs": [
+      [
+        "Primary guidance",
+        "https://www.ifrs.org/issued-standards/list-of-standards/ias-7-statement-of-cash-flows/"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "fsa",
+    "lesson": "cash-quality",
+    "id": "fsa-interest-paid",
+    "title": "Cash interest paid · Lãi vay trả bằng tiền|Cash interest paid",
+    "preview": "Interest expense điều chỉnh accrual và noncash interest, cộng cash capitalized interest phù hợp.|Interest expense adjusted for accruals/noncash interest and applicable paid capitalized interest.",
+    "text": "Interest expense điều chỉnh accrual và noncash interest, cộng cash capitalized interest phù hợp.|Interest expense adjusted for accruals/noncash interest and applicable paid capitalized interest.",
+    "example": "8−1=7.|8−1=7.",
+    "aliases": [
+      "interest paid",
+      "cash interest paid"
+    ],
+    "related": [
+      "fsa-eir"
+    ],
+    "refs": [
+      [
+        "Primary guidance",
+        "https://www.ifrs.org/issued-standards/list-of-standards/ias-7-statement-of-cash-flows/"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "fsa",
+    "lesson": "cash-quality",
+    "id": "fsa-disposal-proceeds",
+    "title": "Disposal proceeds · Tiền thu bán tài sản|Disposal proceeds",
+    "preview": "Cash receipts từ disposal; gain/loss khác tổng proceeds.|Cash receipts from disposal; gain/loss differs from proceeds.",
+    "text": "Cash receipts từ disposal; gain/loss khác tổng proceeds.|Cash receipts from disposal; gain/loss differs from proceeds.",
+    "example": "Carrying 20, gain 6, proceeds 26.|Carrying 20, gain 6, proceeds 26.",
+    "aliases": [
+      "disposal proceeds",
+      "sale proceeds",
+      "PPE sale"
+    ],
+    "related": [
+      "ppe-rollforward"
+    ],
+    "refs": [
+      [
+        "Primary guidance",
+        "https://www.ifrs.org/issued-standards/list-of-standards/ias-7-statement-of-cash-flows/"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "fsa",
+    "lesson": "cash-quality",
+    "id": "fsa-cash-capex",
+    "title": "Cash capital expenditure · Chi đầu tư bằng tiền|Cash capital expenditure",
+    "preview": "Cash mua/tạo long-term assets; loại noncash additions khi derive từ balance sheet.|Cash spent acquiring/creating long-term assets; exclude noncash additions when deriving from balances.",
+    "text": "Cash mua/tạo long-term assets; loại noncash additions khi derive từ balance sheet.|Cash spent acquiring/creating long-term assets; exclude noncash additions when deriving from balances.",
+    "example": "119−100+12+20−15=36.|119−100+12+20−15=36.",
+    "aliases": [
+      "cash capex",
+      "capital expenditure",
+      "capex"
+    ],
+    "related": [
+      "ppe-rollforward"
+    ],
+    "refs": [
+      [
+        "Primary guidance",
+        "https://www.ifrs.org/issued-standards/list-of-standards/ias-7-statement-of-cash-flows/"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "fsa",
+    "lesson": "cash-quality",
+    "id": "fsa-debt-rollforward",
+    "title": "Debt roll-forward · Bảng biến động nợ|Debt roll-forward",
+    "preview": "Opening-to-closing reconciliation tách borrowing, repayment và noncash changes.|Opening-to-closing reconciliation separating borrowing, repayment and noncash changes.",
+    "text": "Opening-to-closing reconciliation tách borrowing, repayment và noncash changes.|Opening-to-closing reconciliation separating borrowing, repayment and noncash changes.",
+    "example": "60+30−20+4=74.|60+30−20+4=74.",
+    "aliases": [
+      "debt roll-forward",
+      "debt close",
+      "financing-liability disclosures"
+    ],
+    "related": [
+      "fsa-amortized-cost"
+    ],
+    "refs": [
+      [
+        "Primary guidance",
+        "https://www.ifrs.org/issued-standards/list-of-standards/ias-7-statement-of-cash-flows/"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "fsa",
+    "lesson": "cash-quality",
+    "id": "fsa-dividend-payable",
+    "title": "Dividend payable · Cổ tức phải trả|Dividend payable",
+    "preview": "Liability từ dividend đã được ghi nhận nhưng chưa thanh toán.|Liability for recognized but unpaid dividends.",
+    "text": "Liability từ dividend đã được ghi nhận nhưng chưa thanh toán.|Liability for recognized but unpaid dividends.",
+    "example": "Declared 10, payable tăng 2, cash paid 8.|Declared 10, payable up two, paid eight.",
+    "aliases": [
+      "dividend payable",
+      "dividends declared",
+      "cash dividends"
+    ],
+    "related": [
+      "fsa-changes-equity"
+    ],
+    "refs": [
+      [
+        "Primary guidance",
+        "https://www.ifrs.org/issued-standards/list-of-standards/ias-7-statement-of-cash-flows/"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "fsa",
+    "lesson": "cash-quality",
+    "id": "fsa-noncash-additions",
+    "title": "Noncash additions · Tăng tài sản phi tiền mặt|Noncash additions",
+    "preview": "Additions không có cash payment tại recognition, exclude khỏi cash capex.|Additions without cash payment at recognition, excluded from cash capex.",
+    "text": "Additions không có cash payment tại recognition, exclude khỏi cash capex.|Additions without cash payment at recognition, excluded from cash capex.",
+    "example": "Initial lease 15.|Initial lease 15.",
+    "aliases": [
+      "noncash additions",
+      "noncash lease",
+      "initial lease recognition"
+    ],
+    "related": [
+      "noncash-financing"
+    ],
+    "refs": [
+      [
+        "Primary guidance",
+        "https://www.ifrs.org/issued-standards/list-of-standards/ias-7-statement-of-cash-flows/"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "fsa",
+    "lesson": "cash-quality",
+    "id": "fsa-cash-conversion-method",
+    "title": "Indirect-to-direct conversion · Chuyển gián tiếp sang trực tiếp|Indirect-to-direct conversion",
+    "preview": "Reconstruct gross operating cash lines từ accrual lines và specific balance changes.|Reconstruct gross operating cash lines from accrual lines and specific balance changes.",
+    "text": "Reconstruct gross operating cash lines từ accrual lines và specific balance changes.|Reconstruct gross operating cash lines from accrual lines and specific balance changes.",
+    "example": "Revenue 200 minus AR increase 15.|Revenue 200 minus AR increase 15.",
+    "aliases": [
+      "indirect-to-direct",
+      "conversion từ indirect",
+      "convert from indirect"
+    ],
+    "related": [
+      "fsa-direct-method"
+    ],
+    "refs": [
+      [
+        "Primary guidance",
+        "https://www.ifrs.org/issued-standards/list-of-standards/ias-7-statement-of-cash-flows/"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "fsa",
+    "lesson": "cash-quality",
+    "id": "fsa-specified-main-business",
+    "title": "Specified main business activities · Hoạt động kinh doanh chính đặc thù|Specified main business activities",
+    "preview": "IFRS 18 assessment đầu tư tài sản hoặc cung cấp financing cho khách là main activity, ảnh hưởng classification.|IFRS 18 assessment of investing in assets or financing customers as main activities, affecting classification.",
+    "text": "IFRS 18 assessment đầu tư tài sản hoặc cung cấp financing cho khách là main activity, ảnh hưởng classification.|IFRS 18 assessment of investing in assets or financing customers as main activities, affecting classification.",
+    "example": "Bank financing customers.|Bank financing customers.",
+    "aliases": [
+      "specified main business activities"
+    ],
+    "related": [
+      "fsa-ifrs18"
+    ],
+    "refs": [
+      [
+        "Primary guidance",
+        "https://www.ifrs.org/issued-standards/list-of-standards/ifrs-18-presentation-and-disclosure-in-financial-statements/"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "fsa",
+    "lesson": "cash-quality",
+    "id": "fsa-cash-flow-reclassification",
+    "title": "Cash flow reclassification · Tái phân loại dòng tiền|Cash flow reclassification",
+    "preview": "Chuyển category theo applicable policy/standards, không tự đổi total cash.|Move between categories under applicable standards/policy without changing total cash.",
+    "text": "Chuyển category theo applicable policy/standards, không tự đổi total cash.|Move between categories under applicable standards/policy without changing total cash.",
+    "example": "Interest paid 7 chuyển CFO→CFF.|Interest paid seven moves CFO→CFF.",
+    "aliases": [
+      "classification bridge",
+      "reclassification",
+      "comparative restatement"
+    ],
+    "related": [
+      "fsa-ifrs18"
+    ],
+    "refs": [
+      [
+        "Primary guidance",
+        "https://www.ifrs.org/issued-standards/list-of-standards/ifrs-18-presentation-and-disclosure-in-financial-statements/"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "fsa",
+    "lesson": "cash-quality",
+    "id": "fsa-cash-flow-reconciliation",
+    "title": "Cash flow reconciliation · Đối chiếu dòng tiền|Cash flow reconciliation",
+    "preview": "Check opening cash cộng categories và FX bằng closing cash, reconcile scope.|Check opening cash plus categories and FX equals closing cash, reconciling scope.",
+    "text": "Check opening cash cộng categories và FX bằng closing cash, reconcile scope.|Check opening cash plus categories and FX equals closing cash, reconciling scope.",
+    "example": "30+4−10+14=38.|30+4−10+14=38.",
+    "aliases": [
+      "cash reconciliation",
+      "cash flow reconciliation",
+      "closing cash"
+    ],
+    "related": [
+      "fsa-cash-equivalents"
+    ],
+    "refs": [
+      [
+        "Primary guidance",
+        "https://www.ifrs.org/issued-standards/list-of-standards/ias-7-statement-of-cash-flows/"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "fsa",
+    "lesson": "cash-quality",
+    "id": "fsa-gross-net-cash",
+    "title": "Gross versus net cash presentation · Trình bày dòng tiền gộp và thuần|Gross versus net cash presentation",
+    "preview": "Major gross cash flows trình bày riêng trừ specific exceptions cho netting.|Major gross cash flows presented separately except specific netting exceptions.",
+    "text": "Major gross cash flows trình bày riêng trừ specific exceptions cho netting.|Major gross cash flows presented separately except specific netting exceptions.",
+    "example": "Borrow 30 và repay 20, không tùy ý chỉ ghi net 10.|Borrow 30 and repay 20, not arbitrary net ten.",
+    "aliases": [
+      "gross operating receipts",
+      "gross lines",
+      "netting"
+    ],
+    "related": [
+      "fsa-financing-cash-flow"
+    ],
+    "refs": [
+      [
+        "Primary guidance",
+        "https://www.ifrs.org/issued-standards/list-of-standards/ias-7-statement-of-cash-flows/"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "fsa",
+    "lesson": "cash-quality",
+    "id": "fsa-cash-flow-scope",
+    "title": "Cash flows on obtaining control · Dòng tiền mua quyền kiểm soát|Cash flows on obtaining control",
+    "preview": "Cash paid to obtain control trình bày CFI net of acquired cash theo IAS 7.|Cash paid to obtain control presented as investing net of acquired cash under IAS 7.",
+    "text": "Cash paid to obtain control trình bày CFI net of acquired cash theo IAS 7.|Cash paid to obtain control presented as investing net of acquired cash under IAS 7.",
+    "example": "Pay 80, acquire cash 10 → net outflow 70.|Pay 80, acquire cash 10 → net outflow 70.",
+    "aliases": [
+      "acquired cash",
+      "cash disposed",
+      "obtaining control"
+    ],
+    "related": [
+      "fsa-investing-cash-flow"
+    ],
+    "refs": [
+      [
+        "Primary guidance",
+        "https://www.ifrs.org/issued-standards/list-of-standards/ias-7-statement-of-cash-flows/"
+      ]
+    ],
+    "crossLink": true
   }
 ];

@@ -219,10 +219,17 @@ window.CFA_CURRICULUM_AUDIT={
         },
         {
           "key": "fsa-cash",
-          "title": "Phân tích dòng tiền|Cash flow analysis",
+          "title": "Lập báo cáo dòng tiền (I)|Cash flow preparation (I)",
+          "status": "developed",
+          "unit": "cash-quality",
+          "next": "Đợt 14: 4 mục tiêu, direct/indirect, conversion, IFRS 18 và 32 câu; còn kiểm định độc lập.|Batch 14: four outcomes, direct/indirect, conversion, IFRS 18 and 32 questions; independent validation pending."
+        },
+        {
+          "key": "fsa-cash-ii",
+          "title": "Phân tích dòng tiền (II)|Cash flow analysis (II)",
           "status": "partial",
           "unit": "cash-quality",
-          "next": "Luyện phương pháp trực tiếp, gián tiếp, phân loại và FCFF/FCFE.|Practice direct/indirect methods, classification and free cash flows."
+          "next": "Lượt 15: common-size cash flow, FCFF/FCFE, performance và coverage ratios.|Batch 15: common-size cash flow, FCFF/FCFE, performance and coverage ratios."
         },
         {
           "key": "fsa-inventory",
@@ -557,5 +564,5 @@ window.CFA_CURRICULUM_AUDIT={
     "psm": "https://www.cfainstitute.org/programs/cfa-program/candidate-resources/practical-skills-modules",
     "errata": "https://www.cfainstitute.org/programs/candidate-resources/submit-errata"
   },
-  "stage": "batch-13"
+  "stage": "batch-14"
 };
