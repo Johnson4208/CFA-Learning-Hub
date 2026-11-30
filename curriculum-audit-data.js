@@ -247,10 +247,17 @@ window.CFA_CURRICULUM_AUDIT={
         },
         {
           "key": "fsa-debt-tax",
-          "title": "Nợ dài hạn, thuê và thuế|Long-term debt, leases and tax",
+          "title": "Nợ dài hạn và vốn chủ sở hữu|Long-term liabilities and equity",
+          "status": "developed",
+          "unit": "assets-debt",
+          "next": "Đợt 18: 3 LOS, leases, pensions, SBC và 30 câu; kiểm định độc lập còn thiếu.|Batch 18: three outcomes, leases, pensions, SBC and 30 questions; independent validation pending."
+        },
+        {
+          "key": "fsa-income-tax",
+          "title": "Phân tích thuế thu nhập|Analysis of income taxes",
           "status": "partial",
           "unit": "revenue-tax",
-          "next": "Thêm deferred tax valuation, lease schedules và disclosure.|Add deferred-tax analysis, lease schedules and disclosures."
+          "next": "Đợt 19: tax basis, DTA/DTL, effective/cash tax rate, thuyết minh.|Batch 19: tax basis, DTA/DTL, effective/cash tax rates and disclosures."
         },
         {
           "key": "fsa-forecast",
@@ -571,5 +578,5 @@ window.CFA_CURRICULUM_AUDIT={
     "psm": "https://www.cfainstitute.org/programs/cfa-program/candidate-resources/practical-skills-modules",
     "errata": "https://www.cfainstitute.org/programs/candidate-resources/submit-errata"
   },
-  "stage": "batch-17"
+  "stage": "batch-18"
 };

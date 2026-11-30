@@ -7072,5 +7072,435 @@
     "explanation": "60+20−45−5=30.|60+20−45−5=30."
   }
 ]];longAssets.refs=[...new Set([...(longAssets.refs||[]),...["fsaLongAssets","fsaIAS16","fsaIAS36","fsaIAS38","fsaIFRS5","fsaIFRS3","fsaLongGAAP"]])];
+
+  // Batch 18: leases, pensions and equity compensation.
+  Object.assign(sources,{"fsaLongLiabilities":["CFA Institute · Long-term liabilities and equity","https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/topics-in-long-term-liabilities-and-equity"],"fsaIFRS16":["IFRS 16","https://www.ifrs.org/issued-standards/list-of-standards/ifrs-16-leases/"],"fsaIAS19":["IAS 19","https://www.ifrs.org/issued-standards/list-of-standards/ias-19-employee-benefits/"],"fsaIFRS2":["IFRS 2","https://www.ifrs.org/issued-standards/list-of-standards/ifrs-2-share-based-payment/"],"fsaLeaseComparison":["KPMG · Lease comparison","https://kpmg.com/us/en/articles/2025/lease-accounting-ifrs-standards-us-gaap.html"],"fsaPensionComparison":["KPMG · Pension comparison","https://kpmg.com/us/en/articles/2023/defined-benefit-plans.html"],"fsaSBCGuide":["Grant Thornton · IFRS 2 application","https://gtil01mstr2l7s7sprod.dxcloud.episerver.net/en/insights/articles/ifrs-2-insights/equity-settled-share-based-payment-arrangements-with-employees/"]});
+  const longLiabilities=chapters.fsa['assets-debt'];longLiabilities.sections.push(...[
+  {
+    "title": "8.1 — Bản chất hợp đồng thuê|8.1 — Lease identification and economic substance",
+    "text": "Lease trao quyền kiểm soát việc sử dụng identified asset trong một thời kỳ để đổi consideration. Khách phải hưởng substantially all economic benefits và có right to direct use. Supplier có substantive substitution right thì asset có thể không identified. Ví dụ thuê riêng một máy có serial number và quyết định cách dùng khác hợp đồng thuê dịch vụ vận chuyển mà supplier tự chọn xe. Commencement date là lúc lessor làm asset available for use; khác signing date. Lease term gồm non-cancellable period và option extension reasonably certain exercise, hoặc termination option reasonably certain không exercise. IFRS16 có exemptions short-term (không purchase option, tối đa 12 tháng lúc commencement) và low-value assets theo điều kiện; US GAAP có short-term election nhưng không có exemption low-value tương đương. Tách lease/nonlease components hoặc dùng practical expedient đủ điều kiện.|A lease conveys control over use of an identified asset for a period in exchange for consideration. The customer obtains substantially all economic benefits and directs use. A substantive supplier substitution right can prevent identification. A specified machine under customer direction differs from a transport service where the supplier chooses vehicles. Commencement is when the lessor makes the asset available, not signing. Lease term includes the noncancellable period and reasonably certain extension or nontermination options. IFRS16 has qualifying short-term (no purchase option and at most 12 months at commencement) and low-value exemptions; US GAAP has a short-term election but no equivalent low-value exemption. Separate lease/nonlease components unless an applicable practical expedient is elected."
+  },
+  {
+    "title": "8.2 — Đo lease liability và ROU asset|8.2 — Initial measurement of lease liability and ROU asset",
+    "text": "Lease liability là PV unpaid lease payments tại commencement. Rate implicit in lease nếu readily determinable, nếu không dùng lessee incremental borrowing rate (IBR) theo IFRS16; IBR phản ánh term, security, amount, economic environment tương tự. Payments gồm fixed/in-substance fixed net incentives, index/rate-linked theo index/rate ban đầu, expected payments under residual guarantees theo IFRS, purchase option reasonably certain và termination penalties nếu lease term phản ánh termination. Pure usage/sales variable payments thường expense khi trigger. Ví dụ PV unpaid payments100, prepaid5, initial direct costs2, restoration provision3, incentives received1 (không included trong PV): ROU=100+5+2+3−1=109. Initial direct costs là incremental costs không phát sinh nếu không obtain lease; không capitalize mọi chi phí negotiation. Initial noncash recognition không phải cash borrowing/capex.|Lease liability is the PV of unpaid lease payments at commencement. Use the implicit rate if readily determinable, otherwise the lessee's incremental borrowing rate reflecting comparable term, security, amount and environment under IFRS16. Payments include fixed/in-substance fixed net incentives, index/rate-linked payments at initial index/rate, expected residual-guarantee payments under IFRS, reasonably certain purchase options and termination penalties reflected in the lease term. Pure usage/sales variable payments generally expense when triggered. PV100, prepayment5, initial direct costs2, restoration provision3, incentives received1 not in PV gives ROU109. Initial direct costs are incremental costs avoided without obtaining the lease, not all negotiation costs. Initial noncash recognition is not cash borrowing or capex."
+  },
+  {
+    "title": "8.3 — Lease amortization schedule: case ba năm|8.3 — Three-year lease amortization schedule",
+    "text": "Giả định lessee trả 40 cuối mỗi năm trong 3 năm, rate10%, không initial adjustments, no ownership transfer/purchase option, asset available đầu năm, straight-line ROU. PV=40/1.1+40/1.1²+40/1.1³=99,4741. Năm1 interest9,9474, principal30,0526, closing liability69,4215. Năm2 interest6,9421, principal33,0579, closing36,3636. Năm3 interest3,6364, principal36,3636, closing0. Depreciation=99,4741/3=33,1580/năm; year1 total expense43,1054, year2 40,1002, year3 36,7944. Tổng interest20,5259, total expense120. Round cuối. Nếu payments đầu kỳ, annuity due PV khác; prepaid payment không nằm unpaid liability. Nếu transfer ownership hoặc reasonably certain purchase, ROU depreciate theo useful life; nếu không shorter of useful life and lease term.|Assume 40 paid at each year-end for three years, 10% rate, no initial adjustments, no ownership transfer or purchase option, available at year-start, straight-line ROU. PV=99.4741. Year1 interest9.9474, principal30.0526, closing liability69.4215. Year2 interest6.9421, principal33.0579, closing36.3636. Year3 interest3.6364, principal36.3636, closing zero. Annual depreciation33.1580; total expense43.1054,40.1002,36.7944. Total interest20.5259 and expense120. Round at end. Beginning-period payments use annuity-due timing; prepayment is not in unpaid liability. With ownership transfer or reasonably certain purchase, depreciate over useful life; otherwise shorter of useful life and lease term."
+  },
+  {
+    "title": "8.4 — IFRS 16 và ASC 842: so sánh lessee|8.4 — IFRS 16 versus ASC 842 lessee comparison",
+    "text": "IFRS16 lessee thông thường một on-balance-sheet model: ROU depreciation + interest. ASC842 lessee finance lease cũng pattern này; operating lease vẫn recognize ROU/liability, nhưng single lease cost thường straight-line. Finance classification xét transfer ownership, reasonably certain purchase, major part economic life, PV substantially all fair value, specialized asset no alternative use; không coi 75%/90% là mandatory bright lines. Case ba năm trên nếu US operating lease: lease cost40/năm; year1 interest accretion9,9474 nhưng ROU reduction=40−9,9474=30,0526, closing ROU69,4215, bằng liability trong simple case. IFRS closing ROU66,3161; P/L expense năm đầu cao hơn3,1054. Cumulative cost120 cả hai. EBITDA thông thường IFRS/finance cao hơn operating do depreciation/interest nằm ngoài EBITDA, nhưng EBITDA không có định nghĩa GAAP chung. Cash paid40 không đổi.|IFRS16 generally has one lessee on-balance-sheet model with depreciation and interest. ASC842 finance leases use a similar pattern; operating leases also recognize ROU/liability but usually a single straight-line lease cost. Finance criteria include ownership transfer, reasonably certain purchase, major part of economic life, PV substantially all fair value, or specialized asset without alternative use; 75%/90% are not mandatory bright lines. For the three-year US operating case, annual cost40; year1 accretion9.9474 and ROU reduction30.0526, closing ROU69.4215 equals liability in this simple case. IFRS closing ROU66.3161 and year1 expense higher by3.1054. Cumulative cost120 both. Conventional EBITDA is higher under depreciation/interest presentation, but EBITDA is not a uniform GAAP measure. Cash payment40 is unchanged."
+  },
+  {
+    "title": "8.5 — Phân loại cash flow và lease remeasurement|8.5 — Cash flow classification and remeasurement",
+    "text": "US GAAP finance lease principal CFF, interest CFO; operating lease cash payments CFO. IFRS principal CFF, interest theo IAS7 version: trước IFRS18 policy CFO/CFF nhất quán; khi IFRS18 áp dụng, ordinary entity không specified main business activities interest paid CFF. Case year1 paid40: US operating CFO−40, finance CFO−9,9474/CFF−30,0526; IFRS18 ordinary entity CFO0/CFF−40 cho payment này. Exempt short-term/low-value và variable payment không included liability thường CFO. Remeasurement khi lease term/option assessment đổi hoặc index/rate-linked cash flows đổi theo rules; thay liability thường adjust ROU, không tự cash; rate update phụ thuộc trigger. Lease modification adding right at commensurate standalone price có thể separate lease. Khi DCF coi leases debt-like, exclude financing principal/interest khỏi operating FCF theo convention và subtract lease debt ở EV bridge; nếu rental operating model thì không double count liability.|US finance principal is CFF and interest CFO; operating lease payments CFO. IFRS principal CFF, interest follows applicable IAS7: pre-IFRS18 consistent CFO/CFF policy; upon IFRS18 application ordinary entities without specified main business activities use CFF. Year1 payment40: US operating CFO−40; finance CFO−9.9474/CFF−30.0526; ordinary IFRS18 entity CFO zero/CFF−40 for this payment. Exempt short-term/low-value and variable payments excluded from liability generally CFO. Remeasure on qualifying term/option or index/rate changes; adjust ROU generally, not cash; discount-rate updates depend on trigger. Adding rights at commensurate standalone price may be a separate lease. Debt-like DCF excludes financing principal/interest from operating FCF consistently and subtracts lease debt in the EV bridge; avoid double counting with rental-based models."
+  },
+  {
+    "title": "8.6 — Lessor accounting: finance và operating|8.6 — Lessor finance and operating accounting",
+    "text": "IFRS16 lessor finance lease nếu chuyển substantially all risks/rewards incidental to ownership; operating nếu không. Finance: derecognize underlying asset (subject to applicable specific treatment), recognize net investment in lease gồm discounted lease receivables và unguaranteed residual value; finance income theo constant periodic rate. Case nonmanufacturer carrying/FV99,4741, payments40×3, no residual/direct costs: initial net investment99,4741; year1 finance income9,9474, collection40, closing69,4215. Operating: keep underlying asset, depreciate, recognize rental income straight-line hoặc systematic basis phù hợp; nếu cost99,4741, life3, residual0, annual depreciation33,1580 và rent40 → operating profit6,8420 before other expenses. US GAAP lessor phân sales-type, direct financing, operating; selling profit timing và collectibility criteria khác. Không tự ghi mọi lease income là interest.|IFRS16 lessor finance classification transfers substantially all ownership risks/rewards; otherwise operating. Finance lessor derecognizes underlying asset subject to applicable treatment and recognizes net investment including discounted lease receivables and unguaranteed residual, earning a constant periodic return. Nonmanufacturer case carrying/FV99.4741, payments40×3, no residual/direct costs: initial investment99.4741, year1 income9.9474, collection40, closing69.4215. Operating lessor retains/depreciates the asset and recognizes rental income on straight-line or appropriate systematic basis; cost99.4741, life3, no residual gives annual depreciation33.1580 and rent40, profit6.8420 before other expenses. US lessors distinguish sales-type, direct financing and operating leases with differing selling-profit timing and collectibility criteria."
+  },
+  {
+    "title": "8.7 — Defined contribution và defined benefit|8.7 — Defined contribution versus defined benefit",
+    "text": "Defined contribution (DC): employer cam kết fixed contributions vào separate fund, không có further legal/constructive obligation nếu fund thiếu; investment/actuarial risk thường employee. Payroll qualifying100, contribution rate8% → expense8, paid6 → payable2, không ghi pension liability cho future promised benefit ngoài nghĩa vụ unpaid. Defined benefit (DB): employer cam kết benefit formula, risk thường employer; projected unit credit method theo IAS19 ước future benefit earned by service và discount về present. Pension expense khác cash contributions; plan assets dedicated to benefits không phải corporate free cash. Unfunded plan vẫn có obligation dù no plan assets. Hybrid arrangements phân loại theo economic obligation, không chỉ tên plan.|DC plans commit fixed contributions to a separate fund without further legal/constructive obligations if the fund is insufficient; investment/actuarial risk generally rests with employees. Eligible payroll100 at8% gives expense8, paid6 and payable2, not a liability for future benefits beyond the unpaid obligation. DB promises a benefit formula, generally leaving risk with employer. IAS19 projected unit credit estimates benefits earned through service and discounts them. Pension expense differs from contributions; dedicated plan assets are not corporate free cash. Unfunded plans still have obligations. Hybrid classification depends on substantive obligations, not plan names."
+  },
+  {
+    "title": "8.8 — DBO, plan assets và funded status|8.8 — Defined benefit obligation and funded status",
+    "text": "DBO là PV benefit obligation attributable to service to date; US GAAP PBO thường includes projected future salary where relevant, ABO excludes future salary growth. IFRS net liability=DBO−fair value plan assets; funded status theo convention assets−obligation (âm là deficit). DBO200, plan assets170 → deficit30, net liability30. Nếu assets230, surplus30 nhưng IFRS recognized net asset bị asset ceiling giới hạn PV economic benefits available as refunds/reduced future contributions; ceiling18 → asset18 (giả định no additional minimum funding effects). US GAAP recognize funded status theo ASC715, asset ceiling IFRS không map trực tiếp. Discount rate giảm thường làm DBO tăng; salary growth, longevity và inflation có thể tăng obligation tùy plan. Không coi toàn DBO là immediately payable.|DBO is the PV of benefits attributed to service to date; US PBO generally includes relevant projected salaries, ABO excludes future salary growth. IFRS net liability=DBO−fair-value plan assets; funded status here=assets−obligation, negative for deficit. DBO200, assets170 → deficit/net liability30. Assets230 gives surplus30, but IFRS net asset is limited to PV available refunds/reduced contributions; ceiling18 gives asset18 absent minimum funding effects. US ASC715 recognizes funded status, not an identical IFRS ceiling. Lower discount rates generally increase DBO; wages, longevity and inflation may increase it depending on terms. DBO is not entirely due immediately."
+  },
+  {
+    "title": "8.9 — IAS 19: bảng biến động đầy đủ|8.9 — IAS 19 integrated pension roll-forward",
+    "text": "Case opening DBO200, assets170, discount5%, current service cost12, past service cost4 (amendment giả định cuối kỳ, no interest on it), benefits paid10 from fund at year-end, employer contributions15 at year-end, actuarial loss on obligation8, actual plan return6. Closing DBO=200+12+4+10+8−10=224. Closing assets=170+6+15−10=181. Net liability43. P/L service16 + net interest(200−170)×5%=1,5 → expense17,5. OCI remeasurement loss8+(8,5−6)=10,5 (interest income on assets8,5; actual6). Net liability bridge30+17,5+10,5−15=43. Benefits paid giảm cả DBO và assets, không employer cash mới. No tax/ceiling/settlement; actual return timing simplified. IFRS remeasurement OCI không recycle sang P/L; contributions employer thường CFO, không phải pension expense.|Opening DBO200, assets170, discount5%, current service12, past service4 from assumed year-end amendment, fund benefits10 at year-end, employer contributions15 at year-end, actuarial obligation loss8, actual asset return6. Closing DBO224 and assets181 give net liability43. P/L service16 plus net interest1.5 gives expense17.5. OCI loss8+(8.5−6)=10.5, with asset interest8.5 and actual return6. Bridge30+17.5+10.5−15=43. Benefits from fund reduce both obligation and assets, not new employer cash. No tax/ceiling/settlement; timing simplified. IFRS remeasurement OCI is not recycled into P/L; employer contributions are generally operating cash, not pension expense."
+  },
+  {
+    "title": "8.10 — US GAAP pension reporting và phân tích|8.10 — US pension reporting and analytical adjustments",
+    "text": "ASC715 net periodic benefit cost thường service cost + interest cost − expected return on assets + amortization of applicable prior service cost/actuarial items và settlement/curtailment adjustments nếu có. IFRS dùng net interest theo discount rate, past service cost ghi P/L ngay, remeasurements OCI không recycle. US prior service cost thường initial OCI rồi amortize; actuarial gains/losses có policy recognition/amortization rules (corridor method là một approach, không universal). Minh họa riêng opening PBO200, assets170, service12, interest10, expected return rate7% →11,9, giả định no amortization/other: US expense10,1; IFRS service12+net interest1,5=13,5; actual return6 không thay expected return expense ngay trong simple US example. Khi normalize EBITDA, service cost operating, nonservice components xem presentation; không cộng toàn pension expense như debt interest. Adjust enterprise value for net pension deficit nếu model cash flows exclude deficit funding; không subtract đồng thời full DBO và net deficit.|ASC715 periodic cost generally includes service, interest, minus expected asset return, applicable amortization of prior service and actuarial amounts, and settlement/curtailment effects. IFRS uses net interest at discount rate, immediate past service cost and nonrecycled OCI remeasurements. US prior service cost generally enters OCI then amortizes; actuarial recognition policies vary, with corridor amortization one approach. Separate illustration: opening PBO200/assets170, service12, interest10, expected return7%=11.9, no other/amortization → US expense10.1; IFRS service12+net interest1.5=13.5. Actual return6 does not replace expected return immediately in this simple US example. Normalize operating service cost versus nonservice components; do not treat entire pension expense as debt interest. Adjust EV for net deficit only consistently with forecast funding; do not subtract both gross DBO and deficit."
+  },
+  {
+    "title": "8.11 — Stock options, restricted stock và RSUs|8.11 — Equity compensation instruments",
+    "text": "Stock option cho quyền mua share tại exercise price trong term; không nghĩa vụ mua. Intrinsic value=max(share price−strike,0), fair value còn time value, volatility, dividend, rate và expected term. Restricted stock là shares issued subject to restrictions/forfeiture; Restricted Stock Unit (RSU) thường promise deliver shares hoặc cash sau vesting, chưa nhất thiết share outstanding/voting rights lúc grant. Performance share/unit gắn vesting với target. Equity-settled theo IFRS2 employee services generally grant-date fair value, recognize over service vesting period, credit equity; cash-settled recognize liability remeasured to fair value each reporting date and settlement. Tax effects riêng IAS12/ASC718. Employee stock purchase plans có rules riêng; không mặc định mọi award có zero expense.|Options give a right, not obligation, to buy shares at a strike over a term. Intrinsic value=max(price−strike,0); fair value also reflects time, volatility, dividends, rates and expected term. Restricted stock is issued shares subject to restrictions/forfeiture; an RSU usually promises later shares or cash, not necessarily outstanding shares/votes at grant. Performance awards depend on targets. IFRS2 employee equity-settled services generally use grant-date fair value over vesting with equity credit; cash-settled awards use a liability remeasured each reporting date and settlement. Tax effects follow separate rules. Employee purchase plans have specific requirements; awards are not inherently expense-free."
+  },
+  {
+    "title": "8.12 — Vesting, forfeiture và expense catch-up|8.12 — Vesting conditions and expense catch-up",
+    "text": "IFRS2 equity-settled example 1000 options grant-date FV6, cliff vest3 years service, expected vest year1 900, year2 840, actual year3 810. Cumulative expense year1=900×6/3=1800; year2=840×6×2/3=3360 → period1560; year3=810×6=4860 → period1500. Service/nonmarket performance vesting conditions adjust number expected/actual vested; market condition reflected grant FV, không reverse chỉ vì market target fail nếu other vesting conditions met. Cash-settled simple 100 units vest2 years, FV year1 8, year2 12, all expected vest: liability400 rồi1200, expense400 và800; settlement1200 reduces cash/liability. US GAAP forfeiture policy election for service conditions, graded vesting differences; không dùng blanket IFRS catch-up cho mọi award. Modification/cancellation may create incremental expense or acceleration under rules.|IFRS2 equity-settled example: 1,000 options grant FV6, three-year cliff service vesting, expected vest900 at year1,840 at year2, actual810 at year3. Cumulative expense1,800,3,360,4,860; annual1,800,1,560,1,500. Service/nonmarket performance conditions adjust expected/actual vested quantities; market conditions are reflected in grant fair value, with no reversal solely for market failure if other vesting conditions met. Cash-settled simple 100 units vest two years, FV8 then12, all vest: liabilities400 then1,200, expenses400 and800; settlement reduces cash/liability1,200. US GAAP allows a service-condition forfeiture policy election and differs for graded vesting. Modifications/cancellations can create incremental expense or acceleration."
+  },
+  {
+    "title": "8.13 — Dilution, EPS và economic cost|8.13 — Dilution, EPS and economic cost",
+    "text": "Equity-settled compensation expense giảm NI và retained earnings, credit equity (APIC/reserve), total equity net không đổi trong simplified no-tax expense recognition, không cash lúc recognition. Indirect CFO add back noncash expense, nhưng shareholders chịu economic cost dilution. Example NI after SBC100, common shares50, options10 strike6, avg market10, fully vested and no unrecognized compensation: incremental shares4, basic EPS2, diluted100/54=1,8519 nếu dilutive. Unvested awards có assumed proceeds/contingency rules theo IAS33/ASC260; không mặc định full units. Exercise cash60 CFF, shares issued10; treasury method hypothetical repurchase6 không phải actual buyback. FCFF addback SBC cần offset economic cost bằng forecast cash-equivalent compensation hoặc consistent dilution/claim model, tránh double count hoặc ignore ongoing awards. Repurchases để offset SBC dùng cash, không phải free dilution cure.|Equity-settled expense reduces NI/retained earnings and credits equity reserve; total equity is unchanged in simplified no-tax expense recognition, no immediate cash. Indirect CFO adds back noncash expense, but dilution has economic cost. NI100 after SBC, shares50, ten fully vested options strike6, average price10, no unrecognized cost: incremental shares4, basic EPS2, diluted100/54=1.8519 if dilutive. Unvested awards have assumed-proceeds/contingency rules under IAS33/ASC260. Exercise proceeds60 CFF, ten actual shares issued; hypothetical repurchase six is not an actual buyback. Adding back SBC in FCFF requires consistent economic-cost or dilution/claim treatment, without double count or ignoring future awards. Repurchases consume cash."
+  },
+  {
+    "title": "8.14 — Thuyết minh leases và debt|8.14 — Lease and debt disclosures",
+    "text": "Xem carrying ROU by class, depreciation, interest, short-term/low-value/variable expense, total cash outflow, additions, maturity analysis lease liabilities và options/risk exposure. US GAAP operating/finance splits, weighted-average remaining term/rate và maturity reconciliation hữu ích. Debt notes: coupon vs effective rate, maturity ladder, security, covenants, current portion, restrictions. Case payments40×3 gross120, PV99,4741; undiscounted less PV=20,5259 finance component, không phải debt ghi nhận thêm. Khi so debt/equity, nếu debt80 equity100 và new lease99,4741, debt/equity từ.8 lên1,7947 under debt-including-lease convention, assets tăng cùng initial ROU; no initial NI impact simple case. Current portion là principal due in next year30,0526 nếu current criteria met, không cả payment40. Không cộng liabilities đã included twice.|Inspect ROU by class, depreciation, interest, exempt/variable expense, total cash outflow, additions, maturity analysis and option/risk exposures. US disclosures split operating/finance and include weighted-average remaining term/rate and maturity reconciliation. Debt notes cover coupon/effective rate, maturities, security, covenants and restrictions. Gross payments120 less PV99.4741 equals financing component20.5259, not additional recognized debt. Debt80 and equity100 with new lease99.4741: D/E increases .8 to1.7947 when leases count as debt, assets rise by initial ROU, no immediate NI effect in simple case. Next-year current principal30.0526 if current criteria met, not full payment40. Avoid double-counting liabilities."
+  },
+  {
+    "title": "8.15 — Thuyết minh pensions và stock compensation|8.15 — Pension and share-compensation disclosures",
+    "text": "Pension notes: DBO/assets/net funded reconciliation, contributions, benefit payments, discount/salary/longevity assumptions, asset allocation, maturity/duration, sensitivity và expected contributions. Ví dụ DBO200→210 vì lower rate, assets170 unchanged: deficit30→40, không cash contribution10 ngay; stress plan funding riêng. SBC notes: award types, grant FV and valuation inputs, outstanding/exercisable counts, weighted exercise price, unrecognized compensation cost/remaining period, actual cash settlement and dilution. Case outstanding options open100, granted30, exercised20, forfeited5, expired5 → closing100; exercisable subset không đồng nghĩa all outstanding. Compare SBC/revenue=8/200=4% và SBC/CFO=8/40=20%, not definitive quality threshold. Inspect adjusted earnings excluding recurring SBC and buybacks; check whether per-share growth keeps pace with total profit.|Pension notes include DBO/assets/funded reconciliation, contributions, payments, discount/salary/longevity assumptions, allocation, maturity/duration, sensitivities and expected contributions. DBO200→210 on lower discount rate with assets170 raises deficit30→40, not immediate cash10; stress funding separately. SBC notes cover award types, fair-value inputs, outstanding/exercisable counts, exercise price, unrecognized expense/remaining period, cash settlements and dilution. Opening options100+grants30−exercise20−forfeiture5−expiry5=100 closing; exercisable is a subset. SBC/revenue8/200=4% and SBC/CFO8/40=20% are not universal quality thresholds. Assess adjusted earnings excluding recurring SBC, buybacks and per-share versus total-profit growth."
+  },
+  {
+    "title": "8.16 — Case tổng hợp: nghĩa vụ và giá trị cổ đông|8.16 — Integrated analytical case",
+    "text": "Giả định operating asset value500 từ FCF đã xử lý leases debt-like và recurring SBC như economic expense, forecast excludes deficit funding, excess cash20, conventional market debt100, lease debt50 (valuation proxy giả định market equivalent), net pension deficit30, no other claims, existing ordinary shares20, no separately outstanding dilutive award claims. Common equity=500+20−100−50−30=340, value/share17. Nếu analyst bỏ lease/pension thì equity420, share21, overstatement4. Không dùng gross DBO nếu plan assets offset; nếu FCF đã include future deficit contributions, điều chỉnh EV bridge để tránh double count. Phân biệt lease/stock compensation noncash recognition với actual future payments/settlements; kiểm assumptions về market value debt, tax, preferred/NCI. Đây là minh họa cơ chế, không valuation recommendation.|Assume operating value500 from FCF treating leases as debt-like and recurring SBC as economic expense, excluding deficit funding; excess cash20, conventional market debt100, lease debt50 (assumed market-equivalent proxy), pension deficit30, no other claims, ordinary shares20, no separate outstanding dilutive claims. Common equity340, value/share17. Ignoring lease/pension gives420 and21 per share, overstatement4. Do not use gross DBO when assets offset it; if FCF already includes future deficit funding, adjust the EV bridge to avoid double count. Separate initial noncash recognition from future payments/settlements; verify debt value, taxes, preference/NCI. Illustrative mechanics, not a valuation recommendation."
+  }
+]);longLiabilities.practice=[...(longLiabilities.practice||[]),...[
+  {
+    "id": "q2027-fsa8-01",
+    "los": 1,
+    "question": "Hợp đồng chỉ dịch vụ, supplier tự chọn và có quyền thay xe thực chất. Tự là lease?|Service contract with substantive supplier substitution. Automatically a lease?",
+    "options": [
+      "Có luôn|Always",
+      "Không|No",
+      "Chỉ nếu 3 năm|Only if three years"
+    ],
+    "correct": 1,
+    "explanation": "Cần identified asset và control.|Identified asset and control required."
+  },
+  {
+    "id": "q2027-fsa8-02",
+    "los": 1,
+    "question": "PV tiền thuê chưa trả100, trả trước5, direct cost2, nghĩa vụ phục hồi3, ưu đãi nhận1. ROU?|PV unpaid payments100, prepaid5, direct cost2, restoration3, incentives received1. ROU?",
+    "options": [
+      "100|100",
+      "111|111",
+      "109|109"
+    ],
+    "correct": 2,
+    "explanation": "100+5+2+3−1=109.|100+5+2+3−1=109."
+  },
+  {
+    "id": "q2027-fsa8-03",
+    "los": 1,
+    "question": "Ba khoản 40 cuối năm, rate10%. Initial liability?|Three year-end payments40, rate10%. Initial liability?",
+    "options": [
+      "99.4741|99.4741",
+      "120|120",
+      "109.4215|109.4215"
+    ],
+    "correct": 0,
+    "explanation": "40/1.1+40/1.1²+40/1.1³≈99.4741.|40/1.1+40/1.1²+40/1.1³≈99.4741."
+  },
+  {
+    "id": "q2027-fsa8-04",
+    "los": 1,
+    "question": "Opening liability99.4741, rate10%, payment40. Principal kỳ 1?|Opening liability99.4741, rate10%, payment40. Year1 principal?",
+    "options": [
+      "40|40",
+      "9.9474|9.9474",
+      "30.0526|30.0526"
+    ],
+    "correct": 2,
+    "explanation": "40−9.9474≈30.0526.|40−9.9474≈30.0526."
+  },
+  {
+    "id": "q2027-fsa8-05",
+    "los": 1,
+    "question": "ROU99.4741, life3, residual0, khấu hao đường thẳng. Chi phí năm?|Case ROU99.4741, life3, residual0, SL. Annual depreciation?",
+    "options": [
+      "33.1580|33.1580",
+      "40|40",
+      "9.9474|9.9474"
+    ],
+    "correct": 0,
+    "explanation": "99.4741/3≈33.1580.|99.4741/3≈33.1580."
+  },
+  {
+    "id": "q2027-fsa8-06",
+    "los": 1,
+    "question": "ASC842 operating lease thông thường có ghi balance sheet?|ASC842 operating lease generally on balance sheet?",
+    "options": [
+      "Không ghi gì|Neither",
+      "Có ROU và liability|Yes ROU and liability",
+      "Chỉ expense trước commencement|Expense only before commencement"
+    ],
+    "correct": 1,
+    "explanation": "Operating lease on balance sheet.|Operating lease on balance sheet."
+  },
+  {
+    "id": "q2027-fsa8-07",
+    "los": 1,
+    "question": "Case năm1 US operating lease, trả40, single expense40. CFO?|Case year1 US operating lease, payment40, single expense40. CFO?",
+    "options": [
+      "−40|−40",
+      "−9.9474|−9.9474",
+      "0|0"
+    ],
+    "correct": 0,
+    "explanation": "Operating lease payment CFO.|Operating lease payment CFO."
+  },
+  {
+    "id": "q2027-fsa8-08",
+    "los": 1,
+    "question": "Case năm1 IFRS18 bên thuê thông thường, trả cả gốc/lãi. CFF?|Case year1 IFRS18 ordinary lessee, principal và interest paid. CFF?",
+    "options": [
+      "−30.0526|−30.0526",
+      "0|0",
+      "−40|−40"
+    ],
+    "correct": 2,
+    "explanation": "Principal + interest financing for stated entity.|Principal + interest financing for stated entity."
+  },
+  {
+    "id": "q2027-fsa8-09",
+    "los": 1,
+    "question": "IFRS lessor finance lease, investment đầu99.4741, rate10%, thu40. Cuối kỳ?|IFRS lessor finance lease, net investment opening99.4741, rate10%, receipt40. Closing?",
+    "options": [
+      "59.4741|59.4741",
+      "69.4215|69.4215",
+      "109.4215|109.4215"
+    ],
+    "correct": 1,
+    "explanation": "99.4741×1.1−40≈69.4215.|99.4741×1.1−40≈69.4215."
+  },
+  {
+    "id": "q2027-fsa8-10",
+    "los": 1,
+    "question": "IFRS operating lessor. Underlying asset?|IFRS operating lessor. Underlying asset?",
+    "options": [
+      "Luôn xóa|Always derecognize",
+      "Giữ và khấu hao|Retain and depreciate",
+      "Chuyển sang equity|Transfer to equity"
+    ],
+    "correct": 1,
+    "explanation": "Operating lessor retains asset.|Operating lessor retains asset."
+  },
+  {
+    "id": "q2027-fsa8-11",
+    "los": 2,
+    "question": "DC payroll100, rate8%, trả6. Expense/payable?|DC payroll100, rate8%, paid6. Expense/payable?",
+    "options": [
+      "8 / 2|8 / 2",
+      "6 / 8|6 / 8",
+      "2 / 6|2 / 6"
+    ],
+    "correct": 0,
+    "explanation": "8 expense, 2 unpaid.|8 expense, 2 unpaid."
+  },
+  {
+    "id": "q2027-fsa8-12",
+    "los": 2,
+    "question": "DBO200, tài sản quỹ170. Funded status assets−DBO?|DBO200, plan assets170. Funded status assets−DBO?",
+    "options": [
+      "30|30",
+      "370|370",
+      "−30|−30"
+    ],
+    "correct": 2,
+    "explanation": "170−200=−30.|170−200=−30."
+  },
+  {
+    "id": "q2027-fsa8-13",
+    "los": 2,
+    "question": "IFRS surplus30, asset ceiling18, không yếu tố khác. Tài sản thuần?|IFRS surplus30, available benefits ceiling18, no other effects. Net asset?",
+    "options": [
+      "30|30",
+      "0|0",
+      "18|18"
+    ],
+    "correct": 2,
+    "explanation": "min(30,18)=18.|min(30,18)=18."
+  },
+  {
+    "id": "q2027-fsa8-14",
+    "los": 2,
+    "question": "DBO đầu200, service12, past4, lãi10, actuarial loss8, benefit10. Cuối kỳ?|Opening DBO200, service12, past4, interest10, actuarial loss8, benefits10. Closing DBO?",
+    "options": [
+      "214|214",
+      "224|224",
+      "234|234"
+    ],
+    "correct": 1,
+    "explanation": "200+12+4+10+8−10=224.|200+12+4+10+8−10=224."
+  },
+  {
+    "id": "q2027-fsa8-15",
+    "los": 2,
+    "question": "Tài sản quỹ đầu170, lợi suất thực6, đóng15, chi quyền lợi10. Cuối kỳ?|Opening assets170, actual return6, contribution15, benefits10. Closing assets?",
+    "options": [
+      "181|181",
+      "191|191",
+      "176|176"
+    ],
+    "correct": 0,
+    "explanation": "170+6+15−10=181.|170+6+15−10=181."
+  },
+  {
+    "id": "q2027-fsa8-16",
+    "los": 2,
+    "question": "DBO224, tài sản181. Nợ thuần?|DBO224, assets181. Net liability?",
+    "options": [
+      "−43|−43",
+      "43|43",
+      "405|405"
+    ],
+    "correct": 1,
+    "explanation": "224−181=43.|224−181=43."
+  },
+  {
+    "id": "q2027-fsa8-17",
+    "los": 2,
+    "question": "Nợ hưu trí thuần đầu30, rate5%, service16. Chi phí P/L IAS19?|Opening net pension liability30, rate5%, service16. IAS19 P/L expense?",
+    "options": [
+      "16|16",
+      "26|26",
+      "17.5|17.5"
+    ],
+    "correct": 2,
+    "explanation": "16+30×.05=17.5.|16+30×.05=17.5."
+  },
+  {
+    "id": "q2027-fsa8-18",
+    "los": 2,
+    "question": "Actuarial loss8, phần lãi IAS19 tài sản8.5, lợi suất thực6. Lỗ OCI?|Obligation actuarial loss8, expected IAS19 interest on assets8.5, actual return6. OCI loss?",
+    "options": [
+      "10.5|10.5",
+      "8|8",
+      "5.5|5.5"
+    ],
+    "correct": 0,
+    "explanation": "8+8.5−6=10.5.|8+8.5−6=10.5."
+  },
+  {
+    "id": "q2027-fsa8-19",
+    "los": 2,
+    "question": "1000 options vốn FV6, dự kiến vest900, phục vụ3 năm. Chi phí năm1?|1000 equity options FV6, 900 expected vest, service3 years, year1. Expense?",
+    "options": [
+      "1800|1800",
+      "2000|2000",
+      "5400|5400"
+    ],
+    "correct": 0,
+    "explanation": "900×6/3=1800.|900×6/3=1800."
+  },
+  {
+    "id": "q2027-fsa8-20",
+    "los": 2,
+    "question": "Năm2 dự kiến vest840, chi phí trước1800. Chi phí năm2?|Year2 expected vest840 of same grant; prior expense1800. Year2 expense?",
+    "options": [
+      "3360|3360",
+      "1680|1680",
+      "1560|1560"
+    ],
+    "correct": 2,
+    "explanation": "840×6×2/3−1800=1560.|840×6×2/3−1800=1560."
+  },
+  {
+    "id": "q2027-fsa8-21",
+    "los": 2,
+    "question": "100 units trả tiền vest2 năm, FV8 năm1 và12 năm2, tất cả vest. Expense năm2?|100 cash-settled units vest2 years, all vest, FV8 at year1 and12 at year2. Year2 expense?",
+    "options": [
+      "1200|1200",
+      "800|800",
+      "400|400"
+    ],
+    "correct": 1,
+    "explanation": "1200−400=800.|1200−400=800."
+  },
+  {
+    "id": "q2027-fsa8-22",
+    "los": 2,
+    "question": "IFRS equity award market target fails, all other vesting conditions met. Reverse solely for market failure?|IFRS equity award misses market target, other conditions met. Reverse solely for failure?",
+    "options": [
+      "Có|Yes",
+      "Luôn reverse 50%|Always reverse 50%",
+      "Không|No"
+    ],
+    "correct": 2,
+    "explanation": "Market condition included in grant FV.|Market condition included in grant FV."
+  },
+  {
+    "id": "q2027-fsa8-23",
+    "los": 3,
+    "question": "Options đầu100, cấp30, exercise20, forfeiture5, hết hạn5. Cuối kỳ?|Opening option count100 + grants30 − exercise20 − forfeiture5 − expiry5. Closing?",
+    "options": [
+      "100|100",
+      "110|110",
+      "130|130"
+    ],
+    "correct": 0,
+    "explanation": "100+30−20−5−5=100.|100+30−20−5−5=100."
+  },
+  {
+    "id": "q2027-fsa8-24",
+    "los": 3,
+    "question": "10 options đã vest, strike6, giá bình quân10, không chi phí chưa ghi. Incremental shares?|Ten vested options strike6, avg price10, no unrecognized compensation. Incremental shares?",
+    "options": [
+      "10|10",
+      "4|4",
+      "6|6"
+    ],
+    "correct": 1,
+    "explanation": "10−60/10=4.|10−60/10=4."
+  },
+  {
+    "id": "q2027-fsa8-25",
+    "los": 3,
+    "question": "NI100, shares50, incremental4 pha loãng. Diluted EPS?|NI100, shares50, incremental shares4 dilutive. Diluted EPS?",
+    "options": [
+      "2|2",
+      "2.16|2.16",
+      "1.8519|1.8519"
+    ],
+    "correct": 2,
+    "explanation": "100/54≈1.8519.|100/54≈1.8519."
+  },
+  {
+    "id": "q2027-fsa8-26",
+    "los": 3,
+    "question": "Debt80, equity100, thêm nợ thuê99.4741. D/E gồm lease?|Debt80, equity100, lease liability99.4741 added, include lease debt. D/E?",
+    "options": [
+      "0.8|0.8",
+      "1.7947|1.7947",
+      "0.9947|0.9947"
+    ],
+    "correct": 1,
+    "explanation": "(80+99.4741)/100≈1.7947.|(80+99.4741)/100≈1.7947."
+  },
+  {
+    "id": "q2027-fsa8-27",
+    "los": 3,
+    "question": "Tổng tiền thuê120, PV99.4741. Chênh lệch?|Lease gross payments120, PV99.4741. Difference?",
+    "options": [
+      "20.5259|20.5259",
+      "99.4741|99.4741",
+      "120|120"
+    ],
+    "correct": 0,
+    "explanation": "120−99.4741≈20.5259.|120−99.4741≈20.5259."
+  },
+  {
+    "id": "q2027-fsa8-28",
+    "los": 3,
+    "question": "DBO200→210, tài sản170. Thiếu hụt tăng bao nhiêu?|DBO rises200→210, assets170. Deficit increase?",
+    "options": [
+      "10|10",
+      "40|40",
+      "0|0"
+    ],
+    "correct": 0,
+    "explanation": "Deficit 30→40, no immediate cash implied.|Deficit 30→40, no immediate cash implied."
+  },
+  {
+    "id": "q2027-fsa8-29",
+    "los": 3,
+    "question": "SBC8, doanh thu200. SBC/revenue?|SBC8, revenue200. SBC/revenue?",
+    "options": [
+      "20%|20%",
+      "4%|4%",
+      "25%|25%"
+    ],
+    "correct": 1,
+    "explanation": "8/200=.04.|8/200=.04."
+  },
+  {
+    "id": "q2027-fsa8-30",
+    "los": 3,
+    "question": "Operating value500, excess cash20, debt100, lease50, pension deficit30, 20 shares, không claims khác. Giá trị/cổ phần?|Operating value500, excess cash20, debt100, lease50, pension deficit30, no other claims, 20 shares. Value/share?",
+    "options": [
+      "21|21",
+      "25|25",
+      "17|17"
+    ],
+    "correct": 2,
+    "explanation": "(500+20−100−50−30)/20=17.|(500+20−100−50−30)/20=17."
+  }
+]];longLiabilities.refs=[...new Set([...(longLiabilities.refs||[]),...["fsaLongLiabilities","fsaIFRS16","fsaIAS19","fsaIFRS2","fsaLeaseComparison","fsaPensionComparison","fsaSBCGuide"]])];
   window.CFA_TEXTBOOK={chapters,sources,formulas,formatEquation};
 })();

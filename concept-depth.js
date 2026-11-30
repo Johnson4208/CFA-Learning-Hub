@@ -14903,5 +14903,844 @@ window.CFA_CONCEPT_DEPTH=[
       ]
     ],
     "crossLink": true
+  },
+  {
+    "course": "fsa",
+    "lesson": "assets-debt",
+    "id": "fsa-identified-asset",
+    "title": "Identified asset · Tài sản xác định|Identified asset",
+    "preview": "Tài sản được chỉ định rõ hoặc ngầm định; quyền thay thế thực chất của nhà cung cấp có thể làm mất tiêu chí này.|Asset specified explicitly or implicitly, subject to substantive substitution rights.",
+    "text": "Tài sản được chỉ định rõ hoặc ngầm định; quyền thay thế thực chất của nhà cung cấp có thể làm mất tiêu chí này.|Asset specified explicitly or implicitly, subject to substantive substitution rights.",
+    "example": "Máy xác định theo serial number.|Machine identified by serial number.",
+    "aliases": [
+      "identified asset",
+      "substitution right"
+    ],
+    "related": [
+      "rou-lease"
+    ],
+    "refs": [
+      [
+        "Study reference",
+        "https://www.ifrs.org/issued-standards/list-of-standards/ifrs-16-leases/"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "fsa",
+    "lesson": "assets-debt",
+    "id": "fsa-lease-commencement",
+    "title": "Lease commencement date · Ngày bắt đầu thuê|Lease commencement date",
+    "preview": "Ngày tài sản được bàn giao ở trạng thái sẵn sàng dùng, khác ngày ký.|Date lessor makes asset available for use, not necessarily signing.",
+    "text": "Ngày tài sản được bàn giao ở trạng thái sẵn sàng dùng, khác ngày ký.|Date lessor makes asset available for use, not necessarily signing.",
+    "example": "Ký tháng 1, nhận máy tháng 3.|Sign January, available March.",
+    "aliases": [
+      "commencement date",
+      "commencement"
+    ],
+    "related": [
+      "fsa-identified-asset"
+    ],
+    "refs": [
+      [
+        "Study reference",
+        "https://www.ifrs.org/issued-standards/list-of-standards/ifrs-16-leases/"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "fsa",
+    "lesson": "assets-debt",
+    "id": "fsa-lease-term",
+    "title": "Lease term · Thời hạn thuê|Lease term",
+    "preview": "Kỳ không thể hủy cộng các kỳ gia hạn hoặc không chấm dứt đủ chắc chắn.|Noncancellable period adjusted for reasonably certain extension/nontermination options.",
+    "text": "Kỳ không thể hủy cộng các kỳ gia hạn hoặc không chấm dứt đủ chắc chắn.|Noncancellable period adjusted for reasonably certain extension/nontermination options.",
+    "example": "3 năm + extension2 nếu reasonably certain.|Three years plus two if reasonably certain.",
+    "aliases": [
+      "lease term",
+      "extension option"
+    ],
+    "related": [
+      "fsa-lease-commencement"
+    ],
+    "refs": [
+      [
+        "Study reference",
+        "https://www.ifrs.org/issued-standards/list-of-standards/ifrs-16-leases/"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "fsa",
+    "lesson": "assets-debt",
+    "id": "fsa-lease-liability",
+    "title": "Lease liability · Nợ thuê tài sản|Lease liability",
+    "preview": "Hiện giá các khoản thuê chưa trả thuộc phạm vi đo lường; sau đó cộng lãi và trừ tiền trả.|PV unpaid included lease payments; subsequent interest accretion and payments.",
+    "text": "Hiện giá các khoản thuê chưa trả thuộc phạm vi đo lường; sau đó cộng lãi và trừ tiền trả.|PV unpaid included lease payments; subsequent interest accretion and payments.",
+    "example": "40×3 at 10% → 99.4741.|40×3 at 10% → 99.4741.",
+    "aliases": [
+      "lease liability",
+      "lease liabilities"
+    ],
+    "related": [
+      "rou-lease"
+    ],
+    "refs": [
+      [
+        "Study reference",
+        "https://www.ifrs.org/issued-standards/list-of-standards/ifrs-16-leases/"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "fsa",
+    "lesson": "assets-debt",
+    "id": "fsa-lease-ibr",
+    "title": "Incremental borrowing rate (IBR) · Lãi suất vay tăng thêm|Incremental borrowing rate (IBR)",
+    "preview": "Lãi suất vay tương đương về kỳ hạn, tài sản bảo đảm, số tiền và môi trường kinh tế.|Rate for comparable term, security, amount and environment.",
+    "text": "Lãi suất vay tương đương về kỳ hạn, tài sản bảo đảm, số tiền và môi trường kinh tế.|Rate for comparable term, security, amount and environment.",
+    "example": "10% illustrative lease rate.|10% illustrative lease rate.",
+    "aliases": [
+      "incremental borrowing rate",
+      "IBR"
+    ],
+    "related": [
+      "fsa-lease-liability"
+    ],
+    "refs": [
+      [
+        "Study reference",
+        "https://www.ifrs.org/issued-standards/list-of-standards/ifrs-16-leases/"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "fsa",
+    "lesson": "assets-debt",
+    "id": "fsa-lease-implicit-rate",
+    "title": "Interest rate implicit in the lease · Lãi suất ngầm định hợp đồng thuê|Interest rate implicit in the lease",
+    "preview": "Lãi suất làm hiện giá tiền thuê và phần giá trị còn lại không bảo đảm bằng giá trị tài sản cộng chi phí trực tiếp phù hợp của bên cho thuê.|Rate equating PV lease payments and unguaranteed residual to underlying fair value plus lessor initial direct costs.",
+    "text": "Lãi suất làm hiện giá tiền thuê và phần giá trị còn lại không bảo đảm bằng giá trị tài sản cộng chi phí trực tiếp phù hợp của bên cho thuê.|Rate equating PV lease payments and unguaranteed residual to underlying fair value plus lessor initial direct costs.",
+    "example": "Use if readily determinable for lessee.|Use if readily determinable for lessee.",
+    "aliases": [
+      "implicit rate",
+      "rate implicit in lease"
+    ],
+    "related": [
+      "fsa-lease-ibr"
+    ],
+    "refs": [
+      [
+        "Study reference",
+        "https://www.ifrs.org/issued-standards/list-of-standards/ifrs-16-leases/"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "fsa",
+    "lesson": "assets-debt",
+    "id": "fsa-lease-incentive",
+    "title": "Lease incentive · Ưu đãi thuê|Lease incentive",
+    "preview": "Khoản hỗ trợ của bên cho thuê làm giảm giá thuê hoặc ROU tùy trường hợp.|Lessor payment/reimbursement reducing lessee consideration or ROU as applicable.",
+    "text": "Khoản hỗ trợ của bên cho thuê làm giảm giá thuê hoặc ROU tùy trường hợp.|Lessor payment/reimbursement reducing lessee consideration or ROU as applicable.",
+    "example": "Incentive received1 reduces ROU by1.|Incentive received1 reduces ROU by1.",
+    "aliases": [
+      "lease incentive",
+      "incentives"
+    ],
+    "related": [
+      "fsa-lease-liability"
+    ],
+    "refs": [
+      [
+        "Study reference",
+        "https://www.ifrs.org/issued-standards/list-of-standards/ifrs-16-leases/"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "fsa",
+    "lesson": "assets-debt",
+    "id": "fsa-lease-direct-cost",
+    "title": "Initial direct costs · Chi phí trực tiếp ban đầu|Initial direct costs",
+    "preview": "Chi phí tăng thêm chỉ phát sinh khi thành công có hợp đồng thuê.|Incremental costs of obtaining lease that would not otherwise occur, subject to rules.",
+    "text": "Chi phí tăng thêm chỉ phát sinh khi thành công có hợp đồng thuê.|Incremental costs of obtaining lease that would not otherwise occur, subject to rules.",
+    "example": "Commission payable only upon successful signing.|Commission payable only upon successful signing.",
+    "aliases": [
+      "initial direct costs"
+    ],
+    "related": [
+      "fsa-lease-incentive"
+    ],
+    "refs": [
+      [
+        "Study reference",
+        "https://www.ifrs.org/issued-standards/list-of-standards/ifrs-16-leases/"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "fsa",
+    "lesson": "assets-debt",
+    "id": "fsa-lease-principal",
+    "title": "Lease principal repayment · Trả gốc nợ thuê|Lease principal repayment",
+    "preview": "Phần thanh toán làm giảm dư nợ sau khi loại lãi phát sinh trong lịch đơn giản.|Payment less accrued interest in simple schedule; reduces liability.",
+    "text": "Phần thanh toán làm giảm dư nợ sau khi loại lãi phát sinh trong lịch đơn giản.|Payment less accrued interest in simple schedule; reduces liability.",
+    "example": "40−9.9474=30.0526.|40−9.9474=30.0526.",
+    "aliases": [
+      "lease principal",
+      "principal repayment"
+    ],
+    "related": [
+      "fsa-lease-liability"
+    ],
+    "refs": [
+      [
+        "Study reference",
+        "https://www.ifrs.org/issued-standards/list-of-standards/ifrs-16-leases/"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "fsa",
+    "lesson": "assets-debt",
+    "id": "fsa-lease-finance",
+    "title": "Finance lease · Thuê tài chính|Finance lease",
+    "preview": "Phân loại theo chuyển giao rủi ro/lợi ích cho bên cho thuê; bên thuê US GAAP có tiêu chí riêng và tách khấu hao, lãi.|Lessor risk/reward transfer model; US lessee applies specific finance criteria and separate interest/amortization.",
+    "text": "Phân loại theo chuyển giao rủi ro/lợi ích cho bên cho thuê; bên thuê US GAAP có tiêu chí riêng và tách khấu hao, lãi.|Lessor risk/reward transfer model; US lessee applies specific finance criteria and separate interest/amortization.",
+    "example": "US finance expense depreciation plus interest.|US finance expense depreciation plus interest.",
+    "aliases": [
+      "finance lease",
+      "finance leases"
+    ],
+    "related": [
+      "fsa-lease-liability"
+    ],
+    "refs": [
+      [
+        "Study reference",
+        "https://kpmg.com/us/en/articles/2025/lease-accounting-ifrs-standards-us-gaap.html"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "fsa",
+    "lesson": "assets-debt",
+    "id": "fsa-lease-operating",
+    "title": "Operating lease · Thuê hoạt động|Operating lease",
+    "preview": "Bên thuê US GAAP vẫn ghi ROU và nợ nhưng thường ghi một chi phí thuê đều; bên cho thuê giữ tài sản.|US lessee still recognizes ROU/liability, usually single lease cost; lessor retains asset.",
+    "text": "Bên thuê US GAAP vẫn ghi ROU và nợ nhưng thường ghi một chi phí thuê đều; bên cho thuê giữ tài sản.|US lessee still recognizes ROU/liability, usually single lease cost; lessor retains asset.",
+    "example": "Annual operating lease cost40.|Annual operating lease cost40.",
+    "aliases": [
+      "operating lease",
+      "operating leases"
+    ],
+    "related": [
+      "fsa-lease-finance"
+    ],
+    "refs": [
+      [
+        "Study reference",
+        "https://kpmg.com/us/en/articles/2025/lease-accounting-ifrs-standards-us-gaap.html"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "fsa",
+    "lesson": "assets-debt",
+    "id": "fsa-lease-remeasurement",
+    "title": "Lease remeasurement · Đo lại nợ thuê|Lease remeasurement",
+    "preview": "Tính lại nợ thuê khi đủ điều kiện, thường điều chỉnh ROU; không tự tạo dòng tiền.|Recalculate liability after qualifying changes, usually adjust ROU; not itself cash.",
+    "text": "Tính lại nợ thuê khi đủ điều kiện, thường điều chỉnh ROU; không tự tạo dòng tiền.|Recalculate liability after qualifying changes, usually adjust ROU; not itself cash.",
+    "example": "Lease term changes on reassessment.|Lease term changes on reassessment.",
+    "aliases": [
+      "remeasurement",
+      "lease modification"
+    ],
+    "related": [
+      "fsa-lease-liability"
+    ],
+    "refs": [
+      [
+        "Study reference",
+        "https://www.ifrs.org/issued-standards/list-of-standards/ifrs-16-leases/"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "fsa",
+    "lesson": "assets-debt",
+    "id": "fsa-lease-net-investment",
+    "title": "Net investment in lease · Đầu tư thuần vào hợp đồng thuê|Net investment in lease",
+    "preview": "Hiện giá tiền thuê và giá trị còn lại không được bảo đảm của bên cho thuê tài chính.|Finance lessor discounted lease payments and unguaranteed residual.",
+    "text": "Hiện giá tiền thuê và giá trị còn lại không được bảo đảm của bên cho thuê tài chính.|Finance lessor discounted lease payments and unguaranteed residual.",
+    "example": "PV99.4741; year1 close69.4215.|PV99.4741; year1 close69.4215.",
+    "aliases": [
+      "net investment in lease",
+      "net investment in the lease"
+    ],
+    "related": [
+      "fsa-lease-finance"
+    ],
+    "refs": [
+      [
+        "Study reference",
+        "https://www.ifrs.org/issued-standards/list-of-standards/ifrs-16-leases/"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "fsa",
+    "lesson": "assets-debt",
+    "id": "fsa-lease-residual-guarantee",
+    "title": "Residual value guarantee · Bảo đảm giá trị còn lại|Residual value guarantee",
+    "preview": "Cam kết bù thiếu giá trị còn lại theo điều khoản; đo lường khác nhau theo chuẩn.|Promise covering residual value under agreed conditions; measurement differs by framework.",
+    "text": "Cam kết bù thiếu giá trị còn lại theo điều khoản; đo lường khác nhau theo chuẩn.|Promise covering residual value under agreed conditions; measurement differs by framework.",
+    "example": "Guarantee shortfall payable under contract.|Guarantee shortfall payable under contract.",
+    "aliases": [
+      "residual value guarantee",
+      "residual guarantees"
+    ],
+    "related": [
+      "fsa-lease-net-investment"
+    ],
+    "refs": [
+      [
+        "Study reference",
+        "https://www.ifrs.org/issued-standards/list-of-standards/ifrs-16-leases/"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "fsa",
+    "lesson": "assets-debt",
+    "id": "fsa-defined-contribution",
+    "title": "Defined contribution plan · Hưu trí đóng góp xác định|Defined contribution plan",
+    "preview": "Doanh nghiệp đóng khoản xác định, không có nghĩa vụ bổ sung khi quỹ thiếu theo điều kiện phân loại.|Employer fixed contributions without further obligation if fund insufficient.",
+    "text": "Doanh nghiệp đóng khoản xác định, không có nghĩa vụ bổ sung khi quỹ thiếu theo điều kiện phân loại.|Employer fixed contributions without further obligation if fund insufficient.",
+    "example": "Payroll100×8%=8 expense.|Payroll100×8%=8 expense.",
+    "aliases": [
+      "defined contribution",
+      "DC plan"
+    ],
+    "related": [
+      "fsa-accrued-liability"
+    ],
+    "refs": [
+      [
+        "Study reference",
+        "https://www.ifrs.org/issued-standards/list-of-standards/ias-19-employee-benefits/"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "fsa",
+    "lesson": "assets-debt",
+    "id": "fsa-defined-benefit",
+    "title": "Defined benefit plan · Hưu trí quyền lợi xác định|Defined benefit plan",
+    "preview": "Doanh nghiệp cam kết công thức quyền lợi; thường chịu rủi ro đầu tư và tính toán bảo hiểm.|Promised benefit formula generally leaves actuarial/investment risk with employer.",
+    "text": "Doanh nghiệp cam kết công thức quyền lợi; thường chịu rủi ro đầu tư và tính toán bảo hiểm.|Promised benefit formula generally leaves actuarial/investment risk with employer.",
+    "example": "Benefit based on salary and service.|Benefit based on salary and service.",
+    "aliases": [
+      "defined benefit",
+      "DB plan"
+    ],
+    "related": [
+      "fsa-defined-contribution"
+    ],
+    "refs": [
+      [
+        "Study reference",
+        "https://www.ifrs.org/issued-standards/list-of-standards/ias-19-employee-benefits/"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "fsa",
+    "lesson": "assets-debt",
+    "id": "fsa-pension-dbo",
+    "title": "Defined benefit obligation (DBO) · Nghĩa vụ hưu trí xác định|Defined benefit obligation (DBO)",
+    "preview": "Hiện giá quyền lợi tích lũy từ thời gian phục vụ tới ngày báo cáo; PBO US GAAP có quy tắc riêng.|PV benefits attributed to service to date; assumptions determine measurement.",
+    "text": "Hiện giá quyền lợi tích lũy từ thời gian phục vụ tới ngày báo cáo; PBO US GAAP có quy tắc riêng.|PV benefits attributed to service to date; assumptions determine measurement.",
+    "example": "DBO200.|DBO200.",
+    "aliases": [
+      "DBO",
+      "defined benefit obligation",
+      "PBO",
+      "projected benefit obligation"
+    ],
+    "related": [
+      "fsa-defined-benefit"
+    ],
+    "refs": [
+      [
+        "Study reference",
+        "https://www.ifrs.org/issued-standards/list-of-standards/ias-19-employee-benefits/"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "fsa",
+    "lesson": "assets-debt",
+    "id": "fsa-pension-plan-assets",
+    "title": "Plan assets · Tài sản quỹ hưu trí|Plan assets",
+    "preview": "Tài sản đủ điều kiện dành riêng cho thanh toán quyền lợi, đo giá trị hợp lý.|Dedicated qualifying assets measured at fair value, offset obligation under rules.",
+    "text": "Tài sản đủ điều kiện dành riêng cho thanh toán quyền lợi, đo giá trị hợp lý.|Dedicated qualifying assets measured at fair value, offset obligation under rules.",
+    "example": "Assets170 against DBO200.|Assets170 against DBO200.",
+    "aliases": [
+      "plan assets",
+      "fund assets"
+    ],
+    "related": [
+      "fsa-pension-dbo"
+    ],
+    "refs": [
+      [
+        "Study reference",
+        "https://www.ifrs.org/issued-standards/list-of-standards/ias-19-employee-benefits/"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "fsa",
+    "lesson": "assets-debt",
+    "id": "fsa-pension-funded-status",
+    "title": "Funded status · Tình trạng tài trợ hưu trí|Funded status",
+    "preview": "Tài sản quỹ trừ nghĩa vụ theo quy ước; âm là thiếu hụt.|Plan assets minus benefit obligation in stated convention; negative is deficit.",
+    "text": "Tài sản quỹ trừ nghĩa vụ theo quy ước; âm là thiếu hụt.|Plan assets minus benefit obligation in stated convention; negative is deficit.",
+    "example": "170−200=−30.|170−200=−30.",
+    "aliases": [
+      "funded status",
+      "pension deficit",
+      "net pension liability"
+    ],
+    "related": [
+      "fsa-pension-plan-assets"
+    ],
+    "refs": [
+      [
+        "Study reference",
+        "https://www.ifrs.org/issued-standards/list-of-standards/ias-19-employee-benefits/"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "fsa",
+    "lesson": "assets-debt",
+    "id": "fsa-pension-asset-ceiling",
+    "title": "Asset ceiling · Giới hạn tài sản hưu trí|Asset ceiling",
+    "preview": "Giới hạn ghi nhận tài sản thuần hưu trí theo lợi ích kinh tế có thể thu hồi.|IFRS surplus asset limited by available economic benefits under applicable rules.",
+    "text": "Giới hạn ghi nhận tài sản thuần hưu trí theo lợi ích kinh tế có thể thu hồi.|IFRS surplus asset limited by available economic benefits under applicable rules.",
+    "example": "Surplus30 ceiling18 → asset18.|Surplus30 ceiling18 → asset18.",
+    "aliases": [
+      "asset ceiling"
+    ],
+    "related": [
+      "fsa-pension-funded-status"
+    ],
+    "refs": [
+      [
+        "Study reference",
+        "https://www.ifrs.org/issued-standards/list-of-standards/ias-19-employee-benefits/"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "fsa",
+    "lesson": "assets-debt",
+    "id": "fsa-pension-service-cost",
+    "title": "Service cost · Chi phí phục vụ hưu trí|Service cost",
+    "preview": "Chi phí quyền lợi phát sinh từ phục vụ hiện tại hoặc quá khứ.|Increase in obligation related to current or past service under relevant standard.",
+    "text": "Chi phí quyền lợi phát sinh từ phục vụ hiện tại hoặc quá khứ.|Increase in obligation related to current or past service under relevant standard.",
+    "example": "Current12 + past4 =16.|Current12 + past4 =16.",
+    "aliases": [
+      "service cost",
+      "past service cost",
+      "current service cost"
+    ],
+    "related": [
+      "fsa-pension-dbo"
+    ],
+    "refs": [
+      [
+        "Study reference",
+        "https://www.ifrs.org/issued-standards/list-of-standards/ias-19-employee-benefits/"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "fsa",
+    "lesson": "assets-debt",
+    "id": "fsa-pension-net-interest",
+    "title": "Net interest on defined benefit liability · Lãi thuần nghĩa vụ hưu trí|Net interest on defined benefit liability",
+    "preview": "Lãi suất chiết khấu áp lên vị thế thuần IAS19, điều chỉnh thời điểm dòng tiền thích hợp.|IAS19 discount rate applied to net position, adjusted for timing of relevant flows.",
+    "text": "Lãi suất chiết khấu áp lên vị thế thuần IAS19, điều chỉnh thời điểm dòng tiền thích hợp.|IAS19 discount rate applied to net position, adjusted for timing of relevant flows.",
+    "example": "(200−170)×5%=1.5.|(200−170)×5%=1.5.",
+    "aliases": [
+      "net interest",
+      "net interest on defined benefit liability"
+    ],
+    "related": [
+      "fsa-pension-funded-status"
+    ],
+    "refs": [
+      [
+        "Study reference",
+        "https://www.ifrs.org/issued-standards/list-of-standards/ias-19-employee-benefits/"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "fsa",
+    "lesson": "assets-debt",
+    "id": "fsa-pension-actuarial",
+    "title": "Actuarial gains and losses · Lãi lỗ tính toán bảo hiểm|Actuarial gains and losses",
+    "preview": "Biến động nghĩa vụ do kinh nghiệm thực tế và thay đổi giả định.|Obligation changes due to assumption changes and experience, included in IFRS remeasurement OCI.",
+    "text": "Biến động nghĩa vụ do kinh nghiệm thực tế và thay đổi giả định.|Obligation changes due to assumption changes and experience, included in IFRS remeasurement OCI.",
+    "example": "Actuarial loss8 increases DBO.|Actuarial loss8 increases DBO.",
+    "aliases": [
+      "actuarial loss",
+      "actuarial gains and losses",
+      "actuarial risk"
+    ],
+    "related": [
+      "fsa-pension-dbo"
+    ],
+    "refs": [
+      [
+        "Study reference",
+        "https://www.ifrs.org/issued-standards/list-of-standards/ias-19-employee-benefits/"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "fsa",
+    "lesson": "assets-debt",
+    "id": "fsa-pension-remeasurement",
+    "title": "Pension remeasurements · Đo lại hưu trí|Pension remeasurements",
+    "preview": "Khoản đo lại IAS19 gồm lãi lỗ actuarial, lợi suất ngoài phần lãi và thay đổi trần tài sản ngoài lãi; OCI không tái phân loại.|IAS19 actuarial effects, return excluding net interest and ceiling changes excluding interest; OCI nonrecycled.",
+    "text": "Khoản đo lại IAS19 gồm lãi lỗ actuarial, lợi suất ngoài phần lãi và thay đổi trần tài sản ngoài lãi; OCI không tái phân loại.|IAS19 actuarial effects, return excluding net interest and ceiling changes excluding interest; OCI nonrecycled.",
+    "example": "8+8.5−6=10.5 loss.|8+8.5−6=10.5 loss.",
+    "aliases": [
+      "pension remeasurement",
+      "OCI remeasurement",
+      "remeasurements"
+    ],
+    "related": [
+      "fsa-pension-actuarial"
+    ],
+    "refs": [
+      [
+        "Study reference",
+        "https://www.ifrs.org/issued-standards/list-of-standards/ias-19-employee-benefits/"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "fsa",
+    "lesson": "assets-debt",
+    "id": "fsa-pension-expected-return",
+    "title": "Expected return on plan assets · Lợi suất kỳ vọng quỹ|Expected return on plan assets",
+    "preview": "Thành phần lợi suất kỳ vọng trong chi phí hưu trí US GAAP, khác lợi suất thực tế.|US ASC715 expected asset return component of periodic cost, distinct from actual return and IFRS net interest.",
+    "text": "Thành phần lợi suất kỳ vọng trong chi phí hưu trí US GAAP, khác lợi suất thực tế.|US ASC715 expected asset return component of periodic cost, distinct from actual return and IFRS net interest.",
+    "example": "170×7%=11.9.|170×7%=11.9.",
+    "aliases": [
+      "expected return on assets",
+      "expected return on plan assets"
+    ],
+    "related": [
+      "fsa-pension-net-interest"
+    ],
+    "refs": [
+      [
+        "Study reference",
+        "https://kpmg.com/us/en/articles/2023/defined-benefit-plans.html"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "fsa",
+    "lesson": "assets-debt",
+    "id": "fsa-stock-compensation",
+    "title": "Stock-based compensation · Thù lao dựa trên cổ phiếu|Stock-based compensation",
+    "preview": "Thù lao gắn với công cụ vốn; cần phân biệt thanh toán vốn hay nợ.|Payment for goods/services linked to equity instruments; equity or liability classification matters.",
+    "text": "Thù lao gắn với công cụ vốn; cần phân biệt thanh toán vốn hay nợ.|Payment for goods/services linked to equity instruments; equity or liability classification matters.",
+    "example": "Employee option award.|Employee option award.",
+    "aliases": [
+      "stock-based compensation",
+      "share-based compensation",
+      "SBC"
+    ],
+    "related": [
+      "fsa-diluted-eps"
+    ],
+    "refs": [
+      [
+        "Study reference",
+        "https://www.ifrs.org/issued-standards/list-of-standards/ifrs-2-share-based-payment/"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "fsa",
+    "lesson": "assets-debt",
+    "id": "fsa-equity-settled",
+    "title": "Equity-settled award · Thưởng thanh toán bằng vốn|Equity-settled award",
+    "preview": "Thưởng vốn cho nhân viên thường đo tại ngày cấp và ghi chi phí trong kỳ phục vụ, đối ứng vốn.|Employee services generally measured at grant FV and credit equity over service period under IFRS2.",
+    "text": "Thưởng vốn cho nhân viên thường đo tại ngày cấp và ghi chi phí trong kỳ phục vụ, đối ứng vốn.|Employee services generally measured at grant FV and credit equity over service period under IFRS2.",
+    "example": "Grant-date option FV6.|Grant-date option FV6.",
+    "aliases": [
+      "equity-settled",
+      "equity-settled compensation"
+    ],
+    "related": [
+      "fsa-stock-compensation"
+    ],
+    "refs": [
+      [
+        "Study reference",
+        "https://www.ifrs.org/issued-standards/list-of-standards/ifrs-2-share-based-payment/"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "fsa",
+    "lesson": "assets-debt",
+    "id": "fsa-cash-settled",
+    "title": "Cash-settled award · Thưởng thanh toán bằng tiền|Cash-settled award",
+    "preview": "Thưởng bằng tiền gắn giá cổ phiếu; ghi nợ và đo lại định kỳ.|Liability remeasured at each reporting and settlement date under IFRS2.",
+    "text": "Thưởng bằng tiền gắn giá cổ phiếu; ghi nợ và đo lại định kỳ.|Liability remeasured at each reporting and settlement date under IFRS2.",
+    "example": "100 units FV12 at vesting →1200 liability.|100 units FV12 at vesting →1200 liability.",
+    "aliases": [
+      "cash-settled",
+      "cash-settled award"
+    ],
+    "related": [
+      "fsa-equity-settled"
+    ],
+    "refs": [
+      [
+        "Study reference",
+        "https://www.ifrs.org/issued-standards/list-of-standards/ifrs-2-share-based-payment/"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "fsa",
+    "lesson": "assets-debt",
+    "id": "fsa-stock-option",
+    "title": "Employee stock option · Quyền chọn cổ phiếu nhân viên|Employee stock option",
+    "preview": "Quyền mua cổ phiếu ở giá thực hiện; giá trị hợp lý còn bao gồm giá trị thời gian.|Right to buy shares at strike; intrinsic and fair value differ.",
+    "text": "Quyền mua cổ phiếu ở giá thực hiện; giá trị hợp lý còn bao gồm giá trị thời gian.|Right to buy shares at strike; intrinsic and fair value differ.",
+    "example": "Strike6, market10 → intrinsic4.|Strike6, market10 → intrinsic4.",
+    "aliases": [
+      "stock option",
+      "stock options",
+      "employee option"
+    ],
+    "related": [
+      "option-moneyness"
+    ],
+    "refs": [
+      [
+        "Study reference",
+        "https://www.ifrs.org/issued-standards/list-of-standards/ifrs-2-share-based-payment/"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "fsa",
+    "lesson": "assets-debt",
+    "id": "fsa-restricted-stock",
+    "title": "Restricted stock · Cổ phiếu hạn chế|Restricted stock",
+    "preview": "Cổ phiếu phát hành nhưng bị hạn chế hoặc mất quyền theo điều khoản.|Issued shares subject to vesting/transfer or forfeiture restrictions, depending on terms.",
+    "text": "Cổ phiếu phát hành nhưng bị hạn chế hoặc mất quyền theo điều khoản.|Issued shares subject to vesting/transfer or forfeiture restrictions, depending on terms.",
+    "example": "Shares forfeited if service condition fails.|Shares forfeited if service condition fails.",
+    "aliases": [
+      "restricted stock"
+    ],
+    "related": [
+      "fsa-equity-settled"
+    ],
+    "refs": [
+      [
+        "Study reference",
+        "https://www.ifrs.org/issued-standards/list-of-standards/ifrs-2-share-based-payment/"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "fsa",
+    "lesson": "assets-debt",
+    "id": "fsa-rsu",
+    "title": "Restricted stock unit (RSU) · Đơn vị cổ phiếu hạn chế|Restricted stock unit (RSU)",
+    "preview": "Cam kết giao cổ phiếu hoặc tiền trong tương lai; chưa nhất thiết là cổ phiếu lưu hành.|Promise to settle in shares or cash later subject to award terms; not necessarily outstanding shares at grant.",
+    "text": "Cam kết giao cổ phiếu hoặc tiền trong tương lai; chưa nhất thiết là cổ phiếu lưu hành.|Promise to settle in shares or cash later subject to award terms; not necessarily outstanding shares at grant.",
+    "example": "100 RSUs vest after two years.|100 RSUs vest after two years.",
+    "aliases": [
+      "restricted stock unit",
+      "RSU",
+      "RSUs"
+    ],
+    "related": [
+      "fsa-restricted-stock"
+    ],
+    "refs": [
+      [
+        "Study reference",
+        "https://www.ifrs.org/issued-standards/list-of-standards/ifrs-2-share-based-payment/"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "fsa",
+    "lesson": "assets-debt",
+    "id": "fsa-vesting",
+    "title": "Vesting period · Thời gian đạt quyền hưởng|Vesting period",
+    "preview": "Thời gian phải đáp ứng điều kiện để được hưởng thưởng.|Period during which vesting conditions must be satisfied to earn award entitlement.",
+    "text": "Thời gian phải đáp ứng điều kiện để được hưởng thưởng.|Period during which vesting conditions must be satisfied to earn award entitlement.",
+    "example": "Three-year cliff vesting.|Three-year cliff vesting.",
+    "aliases": [
+      "vesting period",
+      "vesting",
+      "cliff vest"
+    ],
+    "related": [
+      "fsa-rsu"
+    ],
+    "refs": [
+      [
+        "Study reference",
+        "https://www.ifrs.org/issued-standards/list-of-standards/ifrs-2-share-based-payment/"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "fsa",
+    "lesson": "assets-debt",
+    "id": "fsa-grant-date-fv",
+    "title": "Grant-date fair value · Giá trị hợp lý ngày cấp|Grant-date fair value",
+    "preview": "Giá trị hợp lý ngày cấp cho thưởng vốn nhân viên theo IFRS2, phản ánh điều kiện phù hợp.|Fair value at grant for employee equity-settled award under IFRS2; incorporates applicable conditions.",
+    "text": "Giá trị hợp lý ngày cấp cho thưởng vốn nhân viên theo IFRS2, phản ánh điều kiện phù hợp.|Fair value at grant for employee equity-settled award under IFRS2; incorporates applicable conditions.",
+    "example": "FV6 per option.|FV6 per option.",
+    "aliases": [
+      "grant-date fair value",
+      "grant FV",
+      "grant-date FV"
+    ],
+    "related": [
+      "fsa-equity-settled"
+    ],
+    "refs": [
+      [
+        "Study reference",
+        "https://www.ifrs.org/issued-standards/list-of-standards/ifrs-2-share-based-payment/"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "fsa",
+    "lesson": "assets-debt",
+    "id": "fsa-vesting-condition",
+    "title": "Vesting condition · Điều kiện hưởng thưởng|Vesting condition",
+    "preview": "Điều kiện phục vụ hoặc hiệu quả; điều kiện thị trường và phi thị trường xử lý khác nhau.|Service or performance requirement; market versus nonmarket affects measurement/quantity treatment.",
+    "text": "Điều kiện phục vụ hoặc hiệu quả; điều kiện thị trường và phi thị trường xử lý khác nhau.|Service or performance requirement; market versus nonmarket affects measurement/quantity treatment.",
+    "example": "Revenue target is nonmarket; share price target is market.|Revenue target is nonmarket; share price target is market.",
+    "aliases": [
+      "vesting condition",
+      "service condition",
+      "nonmarket performance",
+      "market condition"
+    ],
+    "related": [
+      "fsa-vesting"
+    ],
+    "refs": [
+      [
+        "Study reference",
+        "https://gtil01mstr2l7s7sprod.dxcloud.episerver.net/en/insights/articles/ifrs-2-insights/equity-settled-share-based-payment-arrangements-with-employees/"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "fsa",
+    "lesson": "assets-debt",
+    "id": "fsa-award-forfeiture",
+    "title": "Award forfeiture · Mất quyền hưởng thưởng|Award forfeiture",
+    "preview": "Mất quyền hưởng khi không đạt điều kiện; IFRS điều chỉnh số lượng theo phục vụ/hiệu quả phi thị trường.|Failure of applicable vesting condition; IFRS adjusts quantity for service/nonmarket conditions.",
+    "text": "Mất quyền hưởng khi không đạt điều kiện; IFRS điều chỉnh số lượng theo phục vụ/hiệu quả phi thị trường.|Failure of applicable vesting condition; IFRS adjusts quantity for service/nonmarket conditions.",
+    "example": "Expected vest900 falls to840.|Expected vest900 falls to840.",
+    "aliases": [
+      "forfeiture",
+      "forfeitures",
+      "forfeited"
+    ],
+    "related": [
+      "fsa-vesting-condition"
+    ],
+    "refs": [
+      [
+        "Study reference",
+        "https://gtil01mstr2l7s7sprod.dxcloud.episerver.net/en/insights/articles/ifrs-2-insights/equity-settled-share-based-payment-arrangements-with-employees/"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "fsa",
+    "lesson": "assets-debt",
+    "id": "fsa-unrecognized-sbc",
+    "title": "Unrecognized compensation cost · Chi phí thưởng chưa ghi nhận|Unrecognized compensation cost",
+    "preview": "Chi phí được phân bổ cho phục vụ tương lai, hỗ trợ dự báo và xử lý EPS.|Compensation allocated to future service; disclosure useful for expense forecast and EPS treatment.",
+    "text": "Chi phí được phân bổ cho phục vụ tương lai, hỗ trợ dự báo và xử lý EPS.|Compensation allocated to future service; disclosure useful for expense forecast and EPS treatment.",
+    "example": "Remaining service cost under unvested grant.|Remaining service cost under unvested grant.",
+    "aliases": [
+      "unrecognized compensation cost",
+      "unrecognized compensation"
+    ],
+    "related": [
+      "fsa-stock-compensation"
+    ],
+    "refs": [
+      [
+        "Study reference",
+        "https://www.ifrs.org/issued-standards/list-of-standards/ifrs-2-share-based-payment/"
+      ]
+    ],
+    "crossLink": true
   }
 ];
