@@ -10072,13 +10072,15 @@ window.CFA_CONCEPT_DEPTH=[
     "id": "fsa-accounting-profit",
     "title": "Accounting profit · Lợi nhuận kế toán|Accounting profit",
     "preview": "Revenue trừ expense ghi nhận theo framework, khác cash receipts/payments.|Recognized revenues less expenses under the reporting framework, not cash receipts/payments.",
-    "text": "Revenue trừ expense ghi nhận theo framework, khác cash receipts/payments.|Recognized revenues less expenses under the reporting framework, not cash receipts/payments.",
+    "text": "Revenue trừ expense ghi nhận theo framework, khác cash receipts/payments. PBT khác taxable income và cash tax; đọc tax reconciliation.|Recognized revenues less expenses under the reporting framework, not cash receipts/payments. PBT differs from taxable income and cash tax; review the tax reconciliation.",
     "example": "Bán chịu vẫn có thể có profit.|Credit sales may generate profit.",
     "aliases": [
       "accounting profit"
     ],
     "related": [
-      "accrual-accounting"
+      "accrual-accounting",
+      "fsa-taxable-income",
+      "fsa-income-tax-expense"
     ],
     "refs": [
       [
@@ -15739,6 +15741,566 @@ window.CFA_CONCEPT_DEPTH=[
       [
         "Study reference",
         "https://www.ifrs.org/issued-standards/list-of-standards/ifrs-2-share-based-payment/"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "fsa",
+    "lesson": "revenue-tax",
+    "id": "fsa-taxable-income",
+    "title": "Taxable income · Thu nhập chịu thuế|Taxable income",
+    "preview": "Thu nhập theo luật thuế sau điều chỉnh và khấu trừ.|Income determined under tax law after adjustments and deductions.",
+    "text": "Thu nhập theo luật thuế sau điều chỉnh và khấu trừ.|Income determined under tax law after adjustments and deductions.",
+    "example": "PBT100, timing deduction20 →80.|PBT100, timing deduction20 →80.",
+    "aliases": [
+      "taxable income",
+      "taxable profit"
+    ],
+    "related": [
+      "fsa-accounting-profit"
+    ],
+    "refs": [
+      [
+        "Study reference",
+        "https://www.ifrs.org/issued-standards/list-of-standards/ias-12-income-taxes/"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "fsa",
+    "lesson": "revenue-tax",
+    "id": "fsa-current-tax-expense",
+    "title": "Current tax expense · Chi phí thuế hiện hành|Current tax expense",
+    "preview": "Thuế hiện hành ghi nhận, khác số dư chưa trả.|Recognized current tax, distinct from unpaid balance.",
+    "text": "Thuế hiện hành ghi nhận, khác số dư chưa trả.|Recognized current tax, distinct from unpaid balance.",
+    "example": "80×25%=20.|80×25%=20.",
+    "aliases": [
+      "current tax expense",
+      "current tax"
+    ],
+    "related": [
+      "fsa-taxable-income"
+    ],
+    "refs": [
+      [
+        "Study reference",
+        "https://www.ifrs.org/issued-standards/list-of-standards/ias-12-income-taxes/"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "fsa",
+    "lesson": "revenue-tax",
+    "id": "fsa-income-tax-payable",
+    "title": "Income tax payable · Thuế phải trả|Income tax payable",
+    "preview": "Số dư thuế hiện hành chưa thanh toán.|Unpaid current income tax balance.",
+    "text": "Số dư thuế hiện hành chưa thanh toán.|Unpaid current income tax balance.",
+    "example": "4+20−18=6.|4+20−18=6.",
+    "aliases": [
+      "income tax payable",
+      "tax payable",
+      "taxes payable"
+    ],
+    "related": [
+      "fsa-current-tax-expense"
+    ],
+    "refs": [
+      [
+        "Study reference",
+        "https://www.ifrs.org/issued-standards/list-of-standards/ias-12-income-taxes/"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "fsa",
+    "lesson": "revenue-tax",
+    "id": "fsa-income-tax-expense",
+    "title": "Income tax expense · Chi phí thuế thu nhập|Income tax expense",
+    "preview": "Current và deferred tax trong P/L.|Current plus deferred P/L tax.",
+    "text": "Current và deferred tax trong P/L.|Current plus deferred P/L tax.",
+    "example": "20+5=25.|20+5=25.",
+    "aliases": [
+      "income tax expense",
+      "total tax expense",
+      "tax expense"
+    ],
+    "related": [
+      "fsa-current-tax-expense"
+    ],
+    "refs": [
+      [
+        "Study reference",
+        "https://www.ifrs.org/issued-standards/list-of-standards/ias-12-income-taxes/"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "fsa",
+    "lesson": "revenue-tax",
+    "id": "fsa-tax-base",
+    "title": "Tax base · Cơ sở tính thuế|Tax base",
+    "preview": "Giá trị xác định hậu quả thuế khi thu hồi tài sản hoặc trả nợ.|Amount used to determine tax consequences of recovery or settlement.",
+    "text": "Giá trị xác định hậu quả thuế khi thu hồi tài sản hoặc trả nợ.|Amount used to determine tax consequences of recovery or settlement.",
+    "example": "PPE80/base60.|PPE80/base60.",
+    "aliases": [
+      "tax base",
+      "tax bases"
+    ],
+    "related": [
+      "deferred-tax"
+    ],
+    "refs": [
+      [
+        "Study reference",
+        "https://www.ifrs.org/issued-standards/list-of-standards/ias-12-income-taxes/"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "fsa",
+    "lesson": "revenue-tax",
+    "id": "fsa-temporary-difference",
+    "title": "Temporary difference · Chênh lệch tạm thời|Temporary difference",
+    "preview": "Chênh carrying và tax base có hậu quả thuế tương lai.|Carrying/base difference with future tax consequences.",
+    "text": "Chênh carrying và tax base có hậu quả thuế tương lai.|Carrying/base difference with future tax consequences.",
+    "example": "80−60=20.|80−60=20.",
+    "aliases": [
+      "temporary difference",
+      "temporary differences"
+    ],
+    "related": [
+      "fsa-tax-base"
+    ],
+    "refs": [
+      [
+        "Study reference",
+        "https://www.ifrs.org/issued-standards/list-of-standards/ias-12-income-taxes/"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "fsa",
+    "lesson": "revenue-tax",
+    "id": "fsa-permanent-difference",
+    "title": "Permanent difference · Chênh lệch vĩnh viễn|Permanent difference",
+    "preview": "Khoản chênh book-tax không đảo chiều theo luật giả định.|Book-tax difference that never reverses under assumed law.",
+    "text": "Khoản chênh book-tax không đảo chiều theo luật giả định.|Book-tax difference that never reverses under assumed law.",
+    "example": "Fine không deductible.|Nondeductible fine.",
+    "aliases": [
+      "permanent difference",
+      "permanent differences"
+    ],
+    "related": [
+      "fsa-taxable-income"
+    ],
+    "refs": [
+      [
+        "Study reference",
+        "https://www.ifrs.org/issued-standards/list-of-standards/ias-12-income-taxes/"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "fsa",
+    "lesson": "revenue-tax",
+    "id": "fsa-taxable-temporary",
+    "title": "Taxable temporary difference · Chênh lệch chịu thuế|Taxable temporary difference",
+    "preview": "Tạo taxable amounts khi recover/settle; thường DTL.|Creates taxable amounts upon recovery/settlement; generally DTL.",
+    "text": "Tạo taxable amounts khi recover/settle; thường DTL.|Creates taxable amounts upon recovery/settlement; generally DTL.",
+    "example": "PPE80/base60.|PPE80/base60.",
+    "aliases": [
+      "taxable temporary difference",
+      "taxable difference"
+    ],
+    "related": [
+      "fsa-temporary-difference"
+    ],
+    "refs": [
+      [
+        "Study reference",
+        "https://www.ifrs.org/issued-standards/list-of-standards/ias-12-income-taxes/"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "fsa",
+    "lesson": "revenue-tax",
+    "id": "fsa-deductible-temporary",
+    "title": "Deductible temporary difference · Chênh lệch được khấu trừ|Deductible temporary difference",
+    "preview": "Tạo deduction tương lai; DTA nếu đủ tiêu chí.|Produces future deductions; DTA if criteria met.",
+    "text": "Tạo deduction tương lai; DTA nếu đủ tiêu chí.|Produces future deductions; DTA if criteria met.",
+    "example": "Warranty30/base0.|Warranty30/base0.",
+    "aliases": [
+      "deductible temporary difference",
+      "deductible difference"
+    ],
+    "related": [
+      "fsa-temporary-difference"
+    ],
+    "refs": [
+      [
+        "Study reference",
+        "https://www.ifrs.org/issued-standards/list-of-standards/ias-12-income-taxes/"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "fsa",
+    "lesson": "revenue-tax",
+    "id": "fsa-dtl",
+    "title": "Deferred tax liability (DTL) · Nợ thuế hoãn lại|Deferred tax liability (DTL)",
+    "preview": "Thuế tương lai từ taxable differences, có ngoại lệ.|Future tax on taxable differences, subject to exceptions.",
+    "text": "Thuế tương lai từ taxable differences, có ngoại lệ.|Future tax on taxable differences, subject to exceptions.",
+    "example": "20×25%=5.|20×25%=5.",
+    "aliases": [
+      "DTL",
+      "deferred tax liability",
+      "deferred tax liabilities"
+    ],
+    "related": [
+      "fsa-taxable-temporary"
+    ],
+    "refs": [
+      [
+        "Study reference",
+        "https://www.ifrs.org/issued-standards/list-of-standards/ias-12-income-taxes/"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "fsa",
+    "lesson": "revenue-tax",
+    "id": "fsa-dta",
+    "title": "Deferred tax asset (DTA) · Tài sản thuế hoãn lại|Deferred tax asset (DTA)",
+    "preview": "Lợi ích thuế tương lai từ deductible differences/losses/credits, có điều kiện ghi nhận.|Future tax benefit from deductible differences/losses/credits, subject to recognition.",
+    "text": "Lợi ích thuế tương lai từ deductible differences/losses/credits, có điều kiện ghi nhận.|Future tax benefit from deductible differences/losses/credits, subject to recognition.",
+    "example": "20×25%=5.|20×25%=5.",
+    "aliases": [
+      "DTA",
+      "deferred tax asset",
+      "deferred tax assets"
+    ],
+    "related": [
+      "fsa-deductible-temporary"
+    ],
+    "refs": [
+      [
+        "Study reference",
+        "https://www.ifrs.org/issued-standards/list-of-standards/ias-12-income-taxes/"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "fsa",
+    "lesson": "revenue-tax",
+    "id": "fsa-deferred-tax-expense",
+    "title": "Deferred tax expense · Chi phí thuế hoãn lại|Deferred tax expense",
+    "preview": "Phần deferred tax ghi P/L; khác toàn bộ biến động số dư.|Deferred tax recognized in P/L, not all balance changes.",
+    "text": "Phần deferred tax ghi P/L; khác toàn bộ biến động số dư.|Deferred tax recognized in P/L, not all balance changes.",
+    "example": "P/L DTL tăng5 → expense5.|P/L DTL rises5 → expense5.",
+    "aliases": [
+      "deferred tax expense",
+      "deferred tax benefit"
+    ],
+    "related": [
+      "fsa-income-tax-expense"
+    ],
+    "refs": [
+      [
+        "Study reference",
+        "https://www.ifrs.org/issued-standards/list-of-standards/ias-12-income-taxes/"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "fsa",
+    "lesson": "revenue-tax",
+    "id": "fsa-tax-depreciation",
+    "title": "Tax depreciation · Khấu hao tính thuế|Tax depreciation",
+    "preview": "Khấu trừ tài sản theo luật, khác book depreciation.|Asset deductions under tax law, potentially different from book.",
+    "text": "Khấu trừ tài sản theo luật, khác book depreciation.|Asset deductions under tax law, potentially different from book.",
+    "example": "Tax60, book30.|Tax60, book30.",
+    "aliases": [
+      "tax depreciation",
+      "accelerated tax depreciation"
+    ],
+    "related": [
+      "fsa-dtl"
+    ],
+    "refs": [
+      [
+        "Study reference",
+        "https://www.ifrs.org/issued-standards/list-of-standards/ias-12-income-taxes/"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "fsa",
+    "lesson": "revenue-tax",
+    "id": "fsa-tax-loss-carryforward",
+    "title": "Tax loss carryforward · Lỗ thuế chuyển kỳ sau|Tax loss carryforward",
+    "preview": "Unused losses bù future taxable income theo giới hạn luật.|Unused losses offset future taxable profit subject to law.",
+    "text": "Unused losses bù future taxable income theo giới hạn luật.|Unused losses offset future taxable profit subject to law.",
+    "example": "Loss100, potential DTA25.|Loss100, potential DTA25.",
+    "aliases": [
+      "tax loss carryforward",
+      "unused loss",
+      "tax losses"
+    ],
+    "related": [
+      "fsa-dta"
+    ],
+    "refs": [
+      [
+        "Study reference",
+        "https://www.ifrs.org/issued-standards/list-of-standards/ias-12-income-taxes/"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "fsa",
+    "lesson": "revenue-tax",
+    "id": "fsa-valuation-allowance",
+    "title": "Valuation allowance · Dự phòng giảm DTA|Valuation allowance",
+    "preview": "ASC740 contra DTA cho phần more likely than not không thu hồi.|ASC740 contra DTA for amounts more likely than not unrealizable.",
+    "text": "ASC740 contra DTA cho phần more likely than not không thu hồi.|ASC740 contra DTA for amounts more likely than not unrealizable.",
+    "example": "25−10=15.|25−10=15.",
+    "aliases": [
+      "valuation allowance",
+      "valuation allowances"
+    ],
+    "related": [
+      "fsa-tax-loss-carryforward"
+    ],
+    "refs": [
+      [
+        "Study reference",
+        "https://kpmg.com/us/en/articles/2025/income-taxes.html"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "fsa",
+    "lesson": "revenue-tax",
+    "id": "fsa-tax-loss-carryback",
+    "title": "Tax loss carryback · Chuyển lỗ về kỳ trước|Tax loss carryback",
+    "preview": "Bù taxable income kỳ trước nếu luật cho phép, có thể tạo current receivable.|Offset earlier taxable income if allowed, potentially creating current receivable.",
+    "text": "Bù taxable income kỳ trước nếu luật cho phép, có thể tạo current receivable.|Offset earlier taxable income if allowed, potentially creating current receivable.",
+    "example": "Hoàn thuế kỳ trước.|Prior-year refund.",
+    "aliases": [
+      "loss carryback",
+      "tax loss carryback"
+    ],
+    "related": [
+      "fsa-tax-loss-carryforward"
+    ],
+    "refs": [
+      [
+        "Study reference",
+        "https://www.ifrs.org/issued-standards/list-of-standards/ias-12-income-taxes/"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "fsa",
+    "lesson": "revenue-tax",
+    "id": "fsa-tax-rate-remeasurement",
+    "title": "Tax rate remeasurement · Đo lại thuế suất|Tax rate remeasurement",
+    "preview": "Đo deferred balances theo rate reversal và luật đủ điều kiện.|Remeasure deferred balances at reversal rates under qualifying law.",
+    "text": "Đo deferred balances theo rate reversal và luật đủ điều kiện.|Remeasure deferred balances at reversal rates under qualifying law.",
+    "example": "40×30%−40×25%=2.|40×30%−40×25%=2.",
+    "aliases": [
+      "rate change",
+      "rate-change remeasurement",
+      "enacted rates",
+      "substantively enacted"
+    ],
+    "related": [
+      "fsa-dtl"
+    ],
+    "refs": [
+      [
+        "Study reference",
+        "https://www.ifrs.org/issued-standards/list-of-standards/ias-12-income-taxes/"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "fsa",
+    "lesson": "revenue-tax",
+    "id": "fsa-tax-offset",
+    "title": "Deferred tax offset · Bù trừ thuế hoãn lại|Deferred tax offset",
+    "preview": "Net presentation khi đủ tiêu chí; không bù tùy ý giữa quốc gia.|Net presentation only when criteria met; no arbitrary cross-country offset.",
+    "text": "Net presentation khi đủ tiêu chí; không bù tùy ý giữa quốc gia.|Net presentation only when criteria met; no arbitrary cross-country offset.",
+    "example": "DTA25/DTL25 xét riêng.|Assess DTA25/DTL25 separately.",
+    "aliases": [
+      "offset criteria",
+      "deferred tax offset"
+    ],
+    "related": [
+      "fsa-dta"
+    ],
+    "refs": [
+      [
+        "Study reference",
+        "https://www.ifrs.org/issued-standards/list-of-standards/ias-12-income-taxes/"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "fsa",
+    "lesson": "revenue-tax",
+    "id": "fsa-statutory-tax-rate",
+    "title": "Statutory tax rate · Thuế suất luật định|Statutory tax rate",
+    "preview": "Rate pháp định cho taxable base liên quan.|Legal rate for relevant taxable base.",
+    "text": "Rate pháp định cho taxable base liên quan.|Legal rate for relevant taxable base.",
+    "example": "25%.|25%.",
+    "aliases": [
+      "statutory rate",
+      "statutory tax rate"
+    ],
+    "related": [
+      "fsa-taxable-income"
+    ],
+    "refs": [
+      [
+        "Study reference",
+        "https://www.ifrs.org/issued-standards/list-of-standards/ias-12-income-taxes/"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "fsa",
+    "lesson": "revenue-tax",
+    "id": "fsa-effective-tax-rate",
+    "title": "Effective tax rate (ETR) · Thuế suất hiệu dụng|Effective tax rate (ETR)",
+    "preview": "Total P/L income tax expense chia accounting PBT.|Total P/L tax expense divided by book PBT.",
+    "text": "Total P/L income tax expense chia accounting PBT.|Total P/L tax expense divided by book PBT.",
+    "example": "42/200=21%.|42/200=21%.",
+    "aliases": [
+      "effective tax rate",
+      "ETR"
+    ],
+    "related": [
+      "fsa-income-tax-expense"
+    ],
+    "refs": [
+      [
+        "Study reference",
+        "https://www.ifrs.org/issued-standards/list-of-standards/ias-12-income-taxes/"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "fsa",
+    "lesson": "revenue-tax",
+    "id": "fsa-cash-tax-rate",
+    "title": "Cash tax rate · Thuế suất tiền thực trả|Cash tax rate",
+    "preview": "Cash income taxes paid chia PBT theo convention nêu rõ.|Cash taxes paid divided by PBT under stated convention.",
+    "text": "Cash income taxes paid chia PBT theo convention nêu rõ.|Cash taxes paid divided by PBT under stated convention.",
+    "example": "18/100=18%.|18/100=18%.",
+    "aliases": [
+      "cash tax rate"
+    ],
+    "related": [
+      "fsa-cash-tax-paid"
+    ],
+    "refs": [
+      [
+        "Study reference",
+        "https://www.ifrs.org/issued-standards/list-of-standards/ias-12-income-taxes/"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "fsa",
+    "lesson": "revenue-tax",
+    "id": "fsa-tax-rate-reconciliation",
+    "title": "Effective tax rate reconciliation · Đối chiếu thuế suất|Effective tax rate reconciliation",
+    "preview": "Bridge expected statutory tax đến reported expense.|Bridge expected statutory tax to reported expense.",
+    "text": "Bridge expected statutory tax đến reported expense.|Bridge expected statutory tax to reported expense.",
+    "example": "50−8+3−5−4+6=42.|50−8+3−5−4+6=42.",
+    "aliases": [
+      "tax rate reconciliation",
+      "tax reconciliation",
+      "ETR reconciliation"
+    ],
+    "related": [
+      "fsa-effective-tax-rate"
+    ],
+    "refs": [
+      [
+        "Study reference",
+        "https://www.ifrs.org/issued-standards/list-of-standards/ias-12-income-taxes/"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "fsa",
+    "lesson": "revenue-tax",
+    "id": "fsa-tax-credit",
+    "title": "Tax credit · Giảm thuế trực tiếp|Tax credit",
+    "preview": "Giảm tax trực tiếp theo điều kiện, khác deduction giảm taxable base.|Direct tax reduction subject to rules, unlike base deduction.",
+    "text": "Giảm tax trực tiếp theo điều kiện, khác deduction giảm taxable base.|Direct tax reduction subject to rules, unlike base deduction.",
+    "example": "Credit4 giảm thuế4.|Credit4 reduces tax4.",
+    "aliases": [
+      "tax credit",
+      "tax credits"
+    ],
+    "related": [
+      "fsa-statutory-tax-rate"
+    ],
+    "refs": [
+      [
+        "Study reference",
+        "https://www.ifrs.org/issued-standards/list-of-standards/ias-12-income-taxes/"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "fsa",
+    "lesson": "revenue-tax",
+    "id": "fsa-uncertain-tax-treatment",
+    "title": "Uncertain tax treatment · Xử lý thuế chưa chắc chắn|Uncertain tax treatment",
+    "preview": "Vị thế thuế có uncertainty về acceptance; recognition/measurement theo chuẩn.|Tax position with uncertain authority acceptance; recognition/measurement follows framework.",
+    "text": "Vị thế thuế có uncertainty về acceptance; recognition/measurement theo chuẩn.|Tax position with uncertain authority acceptance; recognition/measurement follows framework.",
+    "example": "Disputed deduction.|Disputed deduction.",
+    "aliases": [
+      "uncertain tax treatment",
+      "uncertain tax treatments",
+      "tax contingencies"
+    ],
+    "related": [
+      "fsa-current-tax-expense"
+    ],
+    "refs": [
+      [
+        "Study reference",
+        "https://www.ifrs.org/news-and-events/updates/ifric/2019/ifric-update-june-2019/"
       ]
     ],
     "crossLink": true

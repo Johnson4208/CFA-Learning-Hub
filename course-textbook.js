@@ -7502,5 +7502,455 @@
     "explanation": "(500+20−100−50−30)/20=17.|(500+20−100−50−30)/20=17."
   }
 ]];longLiabilities.refs=[...new Set([...(longLiabilities.refs||[]),...["fsaLongLiabilities","fsaIFRS16","fsaIAS19","fsaIFRS2","fsaLeaseComparison","fsaPensionComparison","fsaSBCGuide"]])];
+
+  // Batch 19: income taxes.
+  Object.assign(sources,{"fsaIncomeTaxes":["CFA Institute · Income taxes","https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/analysis-of-income-taxes"],"fsaIAS12":["IAS 12","https://www.ifrs.org/issued-standards/list-of-standards/ias-12-income-taxes/"],"fsaTaxGAAP":["KPMG · Income taxes comparison","https://kpmg.com/us/en/articles/2025/income-taxes.html"],"fsaTaxUncertainty":["IFRIC · Uncertain tax treatments","https://www.ifrs.org/news-and-events/updates/ifric/2019/ifric-update-june-2019/"]});
+  const incomeTaxes=chapters.fsa['revenue-tax'];incomeTaxes.sections.push(...[
+  {
+    "title": "9.1 — Bốn đại lượng thuế|9.1 — Four tax measures",
+    "text": "Accounting profit (PBT) là lợi nhuận trước thuế theo chuẩn kế toán; taxable income theo luật thuế từng jurisdiction. Current tax expense là thuế hiện hành ghi nhận, có thể gồm điều chỉnh kỳ trước; income tax payable là số dư chưa trả tại ngày báo cáo. Income tax expense trong P/L=current tax+deferred tax expense trong P/L. PBT100, taxable80, rate25%: current20, DTL tăng5 qua P/L → expense25, NI75. Payable đầu4 cuối6: cash taxes paid=4+20−6=18 nếu không other changes. Không coi số dư payable là expense.|Accounting profit (PBT) is book pretax profit; taxable income follows applicable tax law. Current tax expense is recognized current tax, possibly including prior-period adjustments; income tax payable is the unpaid balance at reporting date. P/L tax expense=current plus deferred P/L tax. PBT100, taxable80, rate25%: current20, P/L DTL increase5 gives tax25, NI75. Opening payable4, closing6: cash paid18 absent other changes. The payable balance is not expense."
+  },
+  {
+    "title": "9.2 — Temporary và permanent differences|9.2 — Temporary versus permanent differences",
+    "text": "Temporary difference là chênh carrying amount và tax base có hậu quả khi recover/settle. Tax depreciation nhanh hơn book tạo deduction sớm rồi đảo chiều. Permanent difference không đảo chiều: fine8 nondeductible và exempt interest12, PBT100 → taxable96, current tax24 tại25%, không deferred vì hai khoản đó. Permanent differences ảnh hưởng ETR; pure timing có thể đổi cash tax từng kỳ nhưng không đổi lifetime nominal tax nếu rate và điều kiện giữ nguyên. Kiểm luật thuế, không suy mọi book-tax gap là temporary.|Temporary differences arise between carrying amount and tax base with recovery/settlement consequences. Accelerated tax depreciation brings deductions forward then reverses. Permanent differences do not reverse: PBT100 including nondeductible fine8 and exempt interest12 gives taxable96, tax24 at25%, no deferred tax on those items. Permanent differences affect ETR; pure timing changes cash tax but not nominal lifetime tax if rates and conditions remain unchanged. Check applicable tax law."
+  },
+  {
+    "title": "9.3 — Tax base của tài sản và nợ|9.3 — Tax bases of assets and liabilities",
+    "text": "Asset tax base là future deductible amount against taxable recovery benefits; nếu benefits không taxable thì base bằng carrying. PPE carrying80, future deduction60 → base60. Liability base=carrying−future deductions: warranty liability30 deductible khi trả → base0; loan100 trả gốc không deductible → base100. Revenue received in advance: base=liability−revenue không taxable trong tương lai; advance40 đã taxed khi nhận → base0. Không nhầm tax base entity với giá vốn chứng khoán của nhà đầu tư.|An asset base equals future deductions against taxable recovery; if benefits are nontaxable, base equals carrying. PPE80 with deductions60 has base60. Liability base=carrying less future deductions: warranty30 deductible on payment has base0; loan100 without deduction has base100. Advance revenue base=liability less future nontaxable revenue: advance40 taxed on receipt has base0. Distinguish entity tax base from investor security cost basis."
+  },
+  {
+    "title": "9.4 — Ma trận DTA và DTL|9.4 — DTA/DTL direction matrix",
+    "text": "Asset carrying > base tạo taxable difference và DTL; asset carrying < base tạo deductible difference và DTA nếu đủ recognition. Liability carrying > base tạo DTA, liability carrying < base tạo DTL. Rate25%: asset80/base60 DTL5, asset60/base80 DTA5, liability30/base0 DTA7,5, liability20/base40 DTL5 nếu base hợp lệ. DTA không chắc là tiền phải thu, DTL không phải thuế hiện hành. Có recognition exceptions; xét khả năng sử dụng và luật trước khi tính.|Asset carrying above base produces taxable difference/DTL; below base produces deductible difference/DTA subject to recognition. Liability carrying above base produces DTA; below base produces DTL. At25%: asset80/base60 DTL5, asset60/base80 DTA5, liability30/base0 DTA7.5, liability20/base40 DTL5 assuming valid bases. DTA is not assured cash receivable, DTL is not current tax. Recognition exceptions and realizability matter."
+  },
+  {
+    "title": "9.5 — Case DTL ba năm|9.5 — Three-year DTL roll-forward",
+    "text": "Machine90, residual0, book depreciation30/năm, tax depreciation60/30/0, profit before depreciation100 mỗi năm, tax25%, current paid ngay. Year1 PBT70, taxable40, current10, carrying60/base30, DTL7,5, deferred expense7,5, total tax17,5, NI52,5. Year2 taxable70, current17,5, carrying30/base0, DTL7,5, deferred0, total17,5. Year3 taxable100, current25, carrying/base0, DTL0, deferred benefit7,5, total17,5. Tổng cash tax52,5 bằng total tax52,5, thời điểm khác. Journal year1 debit tax expense17,5, credit current payable10/DTL7,5. Year3 debit tax expense17,5 và DTL7,5, credit payable25; cash payments riêng. Deduction sớm có time value.|Machine90, zero residual, book depreciation30 annually, tax depreciation60/30/0, pre-depreciation profit100, tax25%, current paid immediately. Y1 PBT70, taxable40, current10, carrying60/base30, DTL7.5, deferred expense7.5, total17.5, NI52.5. Y2 taxable70/current17.5, carrying30/base0, DTL7.5, deferred zero, total17.5. Y3 taxable100/current25, carrying/base zero, DTL zero, deferred benefit7.5, total17.5. Lifetime cash and expense52.5 each, timing differs. Y1 debit expense17.5, credit payable10 and DTL7.5. Y3 debit expense17.5 and DTL7.5, credit payable25; payments separate. Earlier deductions have time value."
+  },
+  {
+    "title": "9.6 — Case DTA hai năm|9.6 — Two-year warranty DTA",
+    "text": "Year1 profit trước warranty100, expense20 accrued, tax chỉ deduct khi trả: PBT80, taxable100, current25, liability20/base0, DTA5 giả định recoverable, deferred benefit5, total20, NI60. Year2 profit100, trả20 từ liability, no new expense: taxable80, current20, DTA reverse5, expense25, NI75. Year1 debit DTA5 và tax expense20, credit payable25; year2 debit tax expense25, credit payable20 và DTA5. DTA recognition không tạo cash. Advance revenue taxed trước recognition có thể tạo DTA tương tự.|Y1 profit before warranty100, accrual20 deductible only when paid: PBT80, taxable100, current25, liability20/base0, realizable DTA5, deferred benefit5, total20, NI60. Y2 profit100, pay20 against liability without new expense: taxable80, current20, DTA reverses5, total25, NI75. Y1 debit DTA5 and expense20, credit payable25; Y2 debit expense25, credit payable20 and DTA5. Recognition creates no cash. Advances taxed before book revenue can similarly create DTA."
+  },
+  {
+    "title": "9.7 — Tax loss và valuation allowance|9.7 — Losses and valuation allowance",
+    "text": "Unused loss100 rate25% → potential DTA25. Chỉ 60 taxable profit đủ căn cứ sử dụng trước expiry thì IAS12 recognize15; ASC740 generally gross25 less valuation allowance10 nếu phần đó more likely than not không realize. Net15 trong case, presentation khác. Nếu DTA giảm15→10 do forecast yếu: P/L expense5 nếu P/L origin, không cash loss ngay. Xem reversing taxable differences, recent losses, forecast, tax-planning opportunities, expiry, jurisdiction và limits. Loss carryback nếu luật cho phép có thể current receivable, khác DTA. Không tự coi DTA là asset vô giá trị.|Unused loss100 at25% gives potential DTA25. Only60 supportably usable before expiry: IAS12 recognizes15; ASC740 generally gross25 less valuation allowance10 for the portion more likely than not unrealizable. Net15 in this case, presentation differs. DTA falls15→10: expense5 for P/L-origin item, no immediate cash loss. Inspect taxable reversals, recent losses, forecasts, tax-planning opportunities, expiry, jurisdiction and limits. Permitted carryback may give a current receivable rather than DTA. Do not automatically discard DTAs."
+  },
+  {
+    "title": "9.8 — Đo lại theo thuế suất|9.8 — Tax rate remeasurement",
+    "text": "IAS12 dùng enacted hoặc substantively enacted laws tại reporting date, rate khi expected recovery/settlement và manner of recovery nếu relevant; deferred tax không discount. US GAAP dùng enacted rate. Difference40, rate25%→30%: DTL10→12, P/L expense2 nếu P/L origin theo case; DTA10→12 benefit2 nếu recoverable. Không dùng ETR thay future statutory rate. IFRS tax effect generally follows P/L/OCI/equity origin; US GAAP rate-change remeasurement generally continuing operations, subject to guidance.|IAS12 uses enacted or substantively enacted laws at reporting date, expected recovery/settlement rates and manner where relevant; no discounting. US GAAP uses enacted rates. Difference40, rate25%→30% gives DTL10→12, expense2 for P/L origin; realizable DTA10→12 gives benefit2. Do not substitute ETR for future statutory rates. IFRS generally follows underlying P/L/OCI/equity; US GAAP rate changes generally enter continuing operations subject to guidance."
+  },
+  {
+    "title": "9.9 — Leases, acquisitions và exceptions|9.9 — Leases, acquisitions and exceptions",
+    "text": "IAS12 có ngoại lệ giới hạn như initial goodwill và qualifying initial recognition transactions, certain investments. Initial-recognition exemption đã sửa không áp cho giao dịch tạo equal taxable/deductible differences ban đầu. Lease ROU100, liability100, bases0 theo luật giả định deduction gắn liability: DTL25/DTA25 nếu recognition met; xét offset riêng. Business acquisition identifiable asset FV120/base80, rate25% → DTL10, giảm identifiable net assets và tăng goodwill10 nếu other inputs unchanged. Không tự recognize DTL trên initial goodwill. IAS12 có temporary exception cho Pillar Two deferred taxes.|IAS12 has limited exceptions including initial goodwill, qualifying initial recognition and certain investments. Amended initial-recognition exemption does not cover equal taxable/deductible differences initially arising. Lease ROU100/liability100, both bases zero under assumed law attributing deductions to liability: gross DTL25/DTA25 if recognition criteria met; offset assessed separately. Acquired identifiable asset FV120/base80 at25% gives DTL10, lowering net identifiable assets and raising goodwill10 all else equal. Initial goodwill has its own exception. IAS12 has a temporary Pillar Two deferred tax exception."
+  },
+  {
+    "title": "9.10 — OCI và roll-forward|9.10 — OCI and deferred-tax roll-forward",
+    "text": "IFRS revaluation gain40 trong OCI, base không đổi, tax25% → DTL10, net OCI30, không P/L expense10. DTL đầu10 + P/L6 + OCI10 + acquisition4 − FX1 = cuối29; Δ19 nhưng P/L expense6. Deferred expense=ΔDTL−ΔDTA chỉ trong case mọi movement qua P/L; loại OCI/equity/acquisition/FX. Indirect CFO add back noncash P/L deferred expense một lần. Deferred taxes noncurrent trong classified statement. IFRS offset yêu cầu legally enforceable current tax offset right, same authority và qualifying entity/settlement conditions; không tự net giữa quốc gia.|IFRS revaluation40 in OCI with unchanged base at25% gives DTL10/net OCI30, not P/L tax expense10. Opening DTL10 + P/L6 + OCI10 + acquisition4 − FX1 = closing29; change19 but P/L expense6. Deferred expense=ΔDTL−ΔDTA only if all movements are P/L; strip OCI/equity/acquisition/FX. Add back P/L noncash deferred expense once in indirect CFO. Deferred taxes are noncurrent in classified statements. IFRS offset requires enforceable current-tax offset right, same authority and qualifying entity/settlement conditions; no arbitrary cross-country netting."
+  },
+  {
+    "title": "9.11 — Ba thuế suất|9.11 — Statutory, effective and cash tax rates",
+    "text": "Statutory rate theo luật; ETR=total P/L tax expense/PBT; cash tax rate=cash income taxes paid/PBT theo convention này; current tax expense/PBT là metric khác. PBT100, current20, deferred5, cash18 → statutory25%, ETR25%, cash18%, current20%. PBT0 hoặc near zero làm ratio undefined/uninformative, negative PBT cần cẩn trọng. Refund có thể negative cash rate. DCF dùng sustainable operating cash tax assumptions, không một kỳ historical rate.|Statutory rate follows law; ETR=total P/L income tax/PBT; cash tax rate=cash income taxes paid/PBT in this convention; current tax expense/PBT is distinct. PBT100, current20, deferred5, cash18 gives statutory25%, ETR25%, cash18%, current20%. Zero or tiny PBT makes ratios undefined/uninformative, negative PBT needs care. Refunds may produce negative cash rates. DCF uses sustainable operating cash-tax assumptions."
+  },
+  {
+    "title": "9.12 — Đối chiếu ETR|9.12 — Effective tax rate reconciliation",
+    "text": "PBT200, statutory25% → expected50. Foreign income80 taxed15% thay25%: −8; nondeductible12: +3; exempt20: −5; credit4: −4; DTA valuation reduction qua P/L6: +6. Giả định bases không overlap: total42, ETR21%. Percentage points 25−4+1,5−2,5−2+3=21. Tax credit giảm tax trực tiếp, deduction4 tại25% tiết kiệm1. Geographic mix, incentives, expiry, allowance và rate change ảnh hưởng sustainability. Không suy cash tax từ total42 nếu thiếu current/deferred và payable.|PBT200, statutory25% gives expected50. Foreign income80 at15% instead of25%: −8; nondeductible12: +3; exempt20: −5; credit4: −4; P/L DTA valuation reduction6: +6. Nonoverlapping bases: total42, ETR21%. Percentage-point bridge25−4+1.5−2.5−2+3=21. Credits reduce tax directly; deduction4 at25% saves1. Geography, incentives, expiry, allowances and rates affect sustainability. Total42 alone does not establish cash tax."
+  },
+  {
+    "title": "9.13 — Disclosures và tax uncertainty|9.13 — Disclosures and uncertainty",
+    "text": "Đọc current/deferred split, reconciliation, DTA/DTL by origin, unused losses/credits, expiry, valuation allowance, jurisdiction, uncertain tax treatments và cash taxes. IFRIC23 xét probable acceptance; nếu không probable, reflect uncertainty bằng most likely amount hoặc expected value tùy predictive method. ASC740 có model riêng. DTA15 sắp expiry hai năm: đối chiếu forecast taxable profit, DTL reversal, jurisdiction và limitations. Allowance release có thể tăng NI một lần, không tạo operating profit; low ETR không tự chứng minh gian lận thuế.|Inspect current/deferred split, reconciliation, balances by origin, unused losses/credits, expiry, allowances, jurisdictions, uncertainty and cash tax. IFRIC23 assesses probable acceptance; otherwise reflect uncertainty using most likely amount or expected value, whichever better predicts resolution. ASC740 has its own model. DTA15 nearing two-year expiry calls for checking taxable forecasts, reversals, jurisdiction and limits. Allowance release can raise NI once, not operating profit. Low ETR alone does not establish tax fraud."
+  },
+  {
+    "title": "9.14 — DTA/DTL và ratios|9.14 — Analytical treatment and ratio effects",
+    "text": "DTL dự kiến reverse sớm có thể debt-like; nếu aggregate DTL được replenished do ongoing investment và không dự kiến reverse trong horizon, sensitivity có thể equity-like, không xóa legal obligation. Timing uncertain có thể separate category. Assets200, liabilities120 gồm DTL20, equity80, financial debt70: reported liabilities/equity1,5; analytical reclassify DTL20 to equity →100/100=1, debt/equity .7 thay .875. Nếu downside remove DTA10, assets190/equity70, D/E1.0. Không phải restatement kế toán. Noncurrent deferred items không trực tiếp đổi current ratio ở case này. DTA đánh giá recoverability/timing, không tự loại hết.|DTL expected to reverse soon may be debt-like; ongoing investment replenishing aggregate DTL with no forecast reversal may support equity-like sensitivity, not legal extinguishment. Uncertain timing may warrant a separate category. Assets200/liabilities120 including DTL20/equity80/debt70: reported liabilities/equity1.5; analytical reclassification gives100/100=1, debt/equity .7 versus .875. Downside removal of DTA10 gives assets190/equity70 and D/E1.0. Not an accounting restatement. Noncurrent deferred items do not directly change current ratio here. Assess DTA realizability/timing."
+  },
+  {
+    "title": "9.15 — DCF và cash-tax forecast|9.15 — DCF and cash-tax forecasting",
+    "text": "Forecast unlevered operating cash tax từ taxable operating profit, tax depreciation, deductions, credits, loss utilization và geography; loại financing shield. EBIT80, D&A20, capex35, WCInv12, normalized operating cash tax20 → FCFF33; accelerated depreciation làm tax15 → FCFF38 hôm nay, model reversal sau. Nếu đã forecast reversal, không subtract DTL lại khỏi EV; nếu DTA benefit đã trong forecast, không add DTA lần nữa. WACC after-tax debt cost dùng incremental applicable deductible-interest rate, không mặc định ETR/cash rate. Loss firms có thể delay tax shield. Đây là valuation extension, không tư vấn thuế theo jurisdiction.|Forecast unlevered operating cash taxes from taxable operating profit, tax depreciation, deductions, credits, losses and geography; exclude financing shield. EBIT80, D&A20, capex35, WCInv12, operating tax20 gives FCFF33; accelerated depreciation lowers tax to15 and FCFF rises38 today, model reversal later. Do not subtract DTL again if reversal included in forecast, or add DTA if benefits already included. After-tax debt cost uses applicable incremental deductible-interest rate, not automatically ETR/cash rate. Loss firms may delay shields. Valuation extension, not jurisdiction-specific tax advice."
+  }
+]);incomeTaxes.practice=[...(incomeTaxes.practice||[]),...[
+  {
+    "id": "q2027-fsa9-01",
+    "los": 1,
+    "question": "PBT100, taxable80, tax25%, DTL tăng5 qua P/L. Tổng tax?|PBT100, taxable80, tax25%, DTL rises5 through P/L. Total tax?",
+    "options": [
+      "20|20",
+      "25|25",
+      "18|18"
+    ],
+    "correct": 1,
+    "explanation": "20+5=25.|20+5=25."
+  },
+  {
+    "id": "q2027-fsa9-02",
+    "los": 1,
+    "question": "Payable đầu4, current expense20, cuối6. Cash tax?|Opening payable4, current expense20, closing6. Cash tax?",
+    "options": [
+      "18|18",
+      "20|20",
+      "22|22"
+    ],
+    "correct": 0,
+    "explanation": "4+20−6=18.|4+20−6=18."
+  },
+  {
+    "id": "q2027-fsa9-03",
+    "los": 1,
+    "question": "PBT100 gồm nondeductible fine8 và exempt interest12. Taxable?|PBT100 includes nondeductible fine8 and exempt interest12. Taxable income?",
+    "options": [
+      "104|104",
+      "100|100",
+      "96|96"
+    ],
+    "correct": 2,
+    "explanation": "100+8−12=96.|100+8−12=96."
+  },
+  {
+    "id": "q2027-fsa9-04",
+    "los": 1,
+    "question": "Fine vĩnh viễn không deductible tạo DTA?|Permanently nondeductible fine creates DTA?",
+    "options": [
+      "Có|Yes",
+      "Không|No",
+      "Luôn DTL|Always DTL"
+    ],
+    "correct": 1,
+    "explanation": "Permanent difference không tạo deferred tax.|Permanent differences do not create deferred tax."
+  },
+  {
+    "id": "q2027-fsa9-05",
+    "los": 1,
+    "question": "PPE carrying80, khấu trừ thuế tương lai60. Tax base?|PPE carrying80, future deductions60. Tax base?",
+    "options": [
+      "80|80",
+      "20|20",
+      "60|60"
+    ],
+    "correct": 2,
+    "explanation": "Tax base60.|Tax base60."
+  },
+  {
+    "id": "q2027-fsa9-06",
+    "los": 1,
+    "question": "Warranty liability30, deduction khi trả30. Tax base?|Warranty liability30 deductible on payment. Tax base?",
+    "options": [
+      "0|0",
+      "30|30",
+      "60|60"
+    ],
+    "correct": 0,
+    "explanation": "30−30=0.|30−30=0."
+  },
+  {
+    "id": "q2027-fsa9-07",
+    "los": 1,
+    "question": "Advance liability40 đã taxed khi thu. Tax base?|Advance liability40 taxed on receipt. Tax base?",
+    "options": [
+      "0|0",
+      "40|40",
+      "80|80"
+    ],
+    "correct": 0,
+    "explanation": "40−40=0.|40−40=0."
+  },
+  {
+    "id": "q2027-fsa9-08",
+    "los": 1,
+    "question": "Khoản vay100, trả gốc không được khấu trừ. Tax base?|Loan100, repayment nondeductible. Tax base?",
+    "options": [
+      "0|0",
+      "100|100",
+      "25|25"
+    ],
+    "correct": 1,
+    "explanation": "100−0=100.|100−0=100."
+  },
+  {
+    "id": "q2027-fsa9-09",
+    "los": 2,
+    "question": "Tài sản carrying80/base60, thuế25%. Deferred tax?|Asset carrying80, base60, rate25%. Deferred tax?",
+    "options": [
+      "DTA5|DTA5",
+      "DTL20|DTL20",
+      "DTL5|DTL5"
+    ],
+    "correct": 2,
+    "explanation": "(80−60)×.25=5 DTL.|(80−60)×.25=5 DTL."
+  },
+  {
+    "id": "q2027-fsa9-10",
+    "los": 2,
+    "question": "Nợ30/base0, thuế25%, đủ recoverability. Deferred tax?|Liability30, base0, rate25%, realizable. Deferred tax?",
+    "options": [
+      "DTA7.5|DTA7.5",
+      "DTL7.5|DTL7.5",
+      "DTA30|DTA30"
+    ],
+    "correct": 0,
+    "explanation": "30×.25=7.5 DTA.|30×.25=7.5 DTA."
+  },
+  {
+    "id": "q2027-fsa9-11",
+    "los": 2,
+    "question": "Máy90, book dep30, tax dep60 năm1, rate25%. DTL?|Machine90, book dep30, tax dep60 year1, rate25%. DTL?",
+    "options": [
+      "15|15",
+      "7.5|7.5",
+      "0|0"
+    ],
+    "correct": 1,
+    "explanation": "(60−30)×.25=7.5.|(60−30)×.25=7.5."
+  },
+  {
+    "id": "q2027-fsa9-12",
+    "los": 2,
+    "question": "Cùng case năm3 tax dep0, book dep30, opening DTL7.5. Deferred expense?|Same case year3 tax dep0, book dep30, opening DTL7.5. Deferred expense?",
+    "options": [
+      "7.5|7.5",
+      "0|0",
+      "−7.5|−7.5"
+    ],
+    "correct": 2,
+    "explanation": "DTL đảo chiều.|DTL reverses."
+  },
+  {
+    "id": "q2027-fsa9-13",
+    "los": 2,
+    "question": "Loss100, rate25%, chỉ60 đủ căn cứ sử dụng. IAS12 DTA?|Loss100, rate25%, only60 supportably usable. IAS12 DTA?",
+    "options": [
+      "25|25",
+      "15|15",
+      "10|10"
+    ],
+    "correct": 1,
+    "explanation": "60×.25=15.|60×.25=15."
+  },
+  {
+    "id": "q2027-fsa9-14",
+    "los": 2,
+    "question": "ASC740 gross DTA25, thu hồi15. Allowance?|ASC740 gross DTA25, realizable15. Allowance?",
+    "options": [
+      "10|10",
+      "15|15",
+      "25|25"
+    ],
+    "correct": 0,
+    "explanation": "25−15=10.|25−15=10."
+  },
+  {
+    "id": "q2027-fsa9-15",
+    "los": 2,
+    "question": "Difference40, rate25%→30%, P/L origin. DTL tăng?|Difference40, rate25%→30%, P/L origin. DTL increase?",
+    "options": [
+      "12|12",
+      "10|10",
+      "2|2"
+    ],
+    "correct": 2,
+    "explanation": "40×(.30−.25)=2.|40×(.30−.25)=2."
+  },
+  {
+    "id": "q2027-fsa9-16",
+    "los": 2,
+    "question": "ROU100/nợ thuê100, hai tax base0, thuế25%, đủ tiêu chí. Số dư gộp?|Lease ROU100/liability100, bases0, rate25%, criteria met. Gross balances?",
+    "options": [
+      "Không ghi nhận|No recognition",
+      "DTL50|DTL50",
+      "DTA25, DTL25|DTA25, DTL25"
+    ],
+    "correct": 2,
+    "explanation": "Xét offset riêng.|Assess offset separately."
+  },
+  {
+    "id": "q2027-fsa9-17",
+    "los": 3,
+    "question": "PBT100, tax expense25, cash tax18. ETR?|PBT100, total tax25, cash tax18. ETR?",
+    "options": [
+      "25%|25%",
+      "18%|18%",
+      "20%|20%"
+    ],
+    "correct": 0,
+    "explanation": "25/100=.25.|25/100=.25."
+  },
+  {
+    "id": "q2027-fsa9-18",
+    "los": 3,
+    "question": "Cùng case. Cash tax rate?|Same case. Cash tax rate?",
+    "options": [
+      "25%|25%",
+      "18%|18%",
+      "20%|20%"
+    ],
+    "correct": 1,
+    "explanation": "18/100=.18.|18/100=.18."
+  },
+  {
+    "id": "q2027-fsa9-19",
+    "los": 3,
+    "question": "PBT100, thuế hiện hành20, thuế thực trả18. Current expense/PBT?|PBT100, current20, cash18. Current expense/PBT?",
+    "options": [
+      "20%|20%",
+      "18%|18%",
+      "25%|25%"
+    ],
+    "correct": 0,
+    "explanation": "20/100=.20.|20/100=.20."
+  },
+  {
+    "id": "q2027-fsa9-20",
+    "los": 3,
+    "question": "PBT200, expected tax50, điều chỉnh −8+3−5−4+6. ETR?|PBT200, expected tax50, adjustments −8+3−5−4+6. ETR?",
+    "options": [
+      "25%|25%",
+      "42%|42%",
+      "21%|21%"
+    ],
+    "correct": 2,
+    "explanation": "42/200=.21.|42/200=.21."
+  },
+  {
+    "id": "q2027-fsa9-21",
+    "los": 3,
+    "question": "Khấu trừ taxable income4 tại25%. Tiết kiệm thuế?|Deduction4 at25%. Tax saving?",
+    "options": [
+      "4|4",
+      "1|1",
+      "3|3"
+    ],
+    "correct": 1,
+    "explanation": "4×.25=1.|4×.25=1."
+  },
+  {
+    "id": "q2027-fsa9-22",
+    "los": 3,
+    "question": "PBT0, tax5. ETR?|PBT0, tax5. ETR?",
+    "options": [
+      "Không xác định|Undefined",
+      "5%|5%",
+      "0%|0%"
+    ],
+    "correct": 0,
+    "explanation": "Không chia 0.|Cannot divide by zero."
+  },
+  {
+    "id": "q2027-fsa9-23",
+    "los": 3,
+    "question": "Case accelerated depreciation năm1 PBT70, cash tax10. Cash rate?|Accelerated depreciation case year1 PBT70, cash tax10. Cash rate?",
+    "options": [
+      "25%|25%",
+      "35.71%|35.71%",
+      "14.29%|14.29%"
+    ],
+    "correct": 2,
+    "explanation": "10/70≈14.29%.|10/70≈14.29%."
+  },
+  {
+    "id": "q2027-fsa9-24",
+    "los": 3,
+    "question": "Cùng case năm3 PBT70, cash tax25. Cash rate?|Same case year3 PBT70, cash tax25. Cash rate?",
+    "options": [
+      "25%|25%",
+      "35.71%|35.71%",
+      "14.29%|14.29%"
+    ],
+    "correct": 1,
+    "explanation": "25/70≈35.71%.|25/70≈35.71%."
+  },
+  {
+    "id": "q2027-fsa9-25",
+    "los": 4,
+    "question": "IFRS OCI revaluation40, thuế25%, tax base không đổi. OCI thuần?|IFRS OCI revaluation40, tax25%, base unchanged. Net OCI?",
+    "options": [
+      "40|40",
+      "10|10",
+      "30|30"
+    ],
+    "correct": 2,
+    "explanation": "40−10=30.|40−10=30."
+  },
+  {
+    "id": "q2027-fsa9-26",
+    "los": 4,
+    "question": "DTL đầu10, P/L6, OCI10, acquisition4, FX−1. Cuối kỳ?|DTL opening10, P/L6, OCI10, acquisition4, FX−1. Closing?",
+    "options": [
+      "19|19",
+      "29|29",
+      "16|16"
+    ],
+    "correct": 1,
+    "explanation": "10+6+10+4−1=29.|10+6+10+4−1=29."
+  },
+  {
+    "id": "q2027-fsa9-27",
+    "los": 4,
+    "question": "Cùng case P/L deferred expense?|Same case P/L deferred expense?",
+    "options": [
+      "6|6",
+      "19|19",
+      "29|29"
+    ],
+    "correct": 0,
+    "explanation": "Chỉ P/L movement.|Only P/L movement."
+  },
+  {
+    "id": "q2027-fsa9-28",
+    "los": 4,
+    "question": "Tài sản200, nợ120 gồm DTL20, equity80. Sensitivity chuyển DTL20 sang equity. Liabilities/equity?|Assets200, liabilities120 incl DTL20, equity80. Reclassify DTL20 to equity for sensitivity. Liabilities/equity?",
+    "options": [
+      "1|1",
+      "1.5|1.5",
+      "2|2"
+    ],
+    "correct": 0,
+    "explanation": "100/100=1.|100/100=1."
+  },
+  {
+    "id": "q2027-fsa9-29",
+    "los": 4,
+    "question": "Debt70, equity80, giả định loại DTA10. D/E?|Debt70, equity80; downside DTA removal10. Adjusted debt/equity?",
+    "options": [
+      "0.875|0.875",
+      "0.7|0.7",
+      "1|1"
+    ],
+    "correct": 2,
+    "explanation": "70/(80−10)=1.|70/(80−10)=1."
+  },
+  {
+    "id": "q2027-fsa9-30",
+    "los": 4,
+    "question": "Acquisition asset FV120/base80, thuế25%. DTL?|Acquisition asset FV120/base80, rate25%. DTL?",
+    "options": [
+      "40|40",
+      "10|10",
+      "30|30"
+    ],
+    "correct": 1,
+    "explanation": "(120−80)×.25=10.|(120−80)×.25=10."
+  },
+  {
+    "id": "q2027-fsa9-31",
+    "los": 4,
+    "question": "DCF đã forecast reversal DTL. Trừ DTL lần nữa từ EV?|DCF already forecasts DTL reversal. Subtract DTL again from EV?",
+    "options": [
+      "Không|No",
+      "Có luôn|Always",
+      "Nếu DTL lớn|If DTL large"
+    ],
+    "correct": 0,
+    "explanation": "Tránh double count.|Avoid double counting."
+  },
+  {
+    "id": "q2027-fsa9-32",
+    "los": 4,
+    "question": "EBIT80, thuế operating cash15, D&A20, CapEx35, WCInv12. FCFF?|EBIT80, operating cash tax15, D&A20, CapEx35, WCInv12. FCFF?",
+    "options": [
+      "33|33",
+      "38|38",
+      "53|53"
+    ],
+    "correct": 1,
+    "explanation": "80−15+20−35−12=38.|80−15+20−35−12=38."
+  }
+]];incomeTaxes.refs=[...new Set([...(incomeTaxes.refs||[]),...["fsaIncomeTaxes","fsaIAS12","fsaTaxGAAP","fsaTaxUncertainty"]])];
   window.CFA_TEXTBOOK={chapters,sources,formulas,formatEquation};
 })();
