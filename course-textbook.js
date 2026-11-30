@@ -4682,5 +4682,443 @@
     "explanation": "Red flag không phải proof.|A red flag is not proof."
   }
 ]];income.refs=[...new Set([...(income.refs||[]),...["fsaIncome","fsaIFRS15","fsaIAS33","fsaErrata27"]])];
+
+  // Batch 13: balance sheet analysis.
+  Object.assign(sources,{"fsaBalance":["CFA Institute · Balance sheets","https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/analyzing-balance-sheets"],"fsaIAS38":["IAS 38","https://www.ifrs.org/issued-standards/list-of-standards/ias-38-intangible-assets/"],"fsaIFRS3":["IFRS 3","https://www.ifrs.org/issued-standards/list-of-standards/ifrs-3-business-combinations/"],"fsaIAS36":["IAS 36","https://www.ifrs.org/issued-standards/list-of-standards/ias-36-impairment-of-assets/"],"fsaIFRS9":["IFRS 9","https://www.ifrs.org/issued-standards/list-of-standards/ifrs-9-financial-instruments/"],"fsaIFRS7":["IFRS 7","https://www.ifrs.org/issued-standards/list-of-standards/ifrs-7-financial-instruments-disclosures/"],"fsaIAS37":["IAS 37","https://www.ifrs.org/issued-standards/list-of-standards/ias-37-provisions-contingent-liabilities-and-contingent-assets/"],"fsaCovenants":["IFRS · Covenants","https://www.ifrs.org/news-and-events/news/2022/10/iasb-amends-accounting-standard-to-improve-information-about-long-term-debt-with-covenants/"],"fsaIFRS16":["IFRS 16","https://www.ifrs.org/issued-standards/list-of-standards/ifrs-16-leases/"]});
+  const bs=chapters.fsa['assets-debt'];bs.sections.push(...[
+  {
+    "title": "3.1 — Bản chất bảng cân đối|3.1 — Balance sheet: recognition and measurement",
+    "text": "Asset là economic resource hiện tại do entity kiểm soát từ past events; liability là present obligation chuyển economic resource từ past events. Equity là residual interest, không phải tiền mặt sẵn có. Recognition còn phụ thuộc chuẩn áp dụng; không phải mọi resource kinh tế đều ghi asset. Historical cost, amortized cost, fair value và recoverable amount khác nhau. Ví dụ brand tự xây mạnh nhưng không ghi riêng trên bảng cân đối; khoản debt 100 có thể market value 90. Book value không phải market value hay liquidation proceeds. Xem legal ownership, control, restrictions, liens và notes.|An asset is a present economic resource controlled as a result of past events; a liability is a present obligation to transfer an economic resource from past events. Equity is residual interest, not available cash. Recognition depends on applicable standards; not every economic resource is recognized. Historical cost, amortized cost, fair value and recoverable amount differ. A strong internally built brand may be unrecognized; debt carrying amount 100 may have market value 90. Book value is not market or liquidation value. Inspect control, restrictions, liens and disclosures."
+  },
+  {
+    "title": "3.2 — Tài sản vô hình và quyền sở hữu trí tuệ|3.2 — Intangible assets and intellectual property",
+    "text": "IAS 38 intangible asset là identifiable nonmonetary asset không physical substance; identifiable nếu separable hoặc phát sinh từ contractual/legal rights. Ví dụ patent bảo vệ invention, trademark bảo vệ dấu hiệu thương hiệu, copyright bảo vệ tác phẩm, license cấp quyền theo contract. Goodwill không phải identifiable intangible riêng thuộc IAS 38. Phải xem control, benefits và measurement theo chuẩn; nhân viên giỏi, reputation, customer loyalty không tự tạo recognized asset. Prepaid service hoặc SaaS access không tự là software asset; xem control of underlying resource. Separability không đòi firm thực tế có kế hoạch bán.|IAS 38 intangibles are identifiable nonmonetary assets without physical substance, identifiable through separability or contractual/legal rights. Patents protect inventions, trademarks identify brands, copyrights protect works, licenses grant contractual rights. Goodwill is not a separately identifiable IAS 38 asset. Assess control, benefits and measurement; trained staff, reputation and loyalty do not automatically qualify. A service prepayment or SaaS access is not automatically a software asset; assess control of the resource. Separability does not require an actual sale plan."
+  },
+  {
+    "title": "3.3 — Mua riêng và tự phát triển|3.3 — Purchased versus internally developed intangibles",
+    "text": "Purchased patent giá 100, directly attributable preparation cost 10: initial cost 110 nếu đủ điều kiện; general training/advertising thường expense. IAS 38 research expense; development capitalize từ ngày chứng minh đủ 6 điều kiện: technical feasibility, intention to complete, ability to use/sell, probable future benefits, resources, reliable measurement. Research 20, development trước đủ criteria 15, sau đủ 60: expense 35, asset 60; không reinstate 35. Internally generated brand, publishing titles, customer lists tương tự không ghi asset theo IAS 38. US GAAP thường expense R&D, ngoại lệ phần mềm và quy tắc chuyên biệt. Acquisition có thể nhận diện customer relationships/brand riêng dù target trước đó không ghi.|Purchased patent 100 plus directly attributable preparation 10 gives cost 110 if eligible; general training/advertising usually expensed. IAS 38 research is expensed; development capitalized from the date all six criteria are met: technical feasibility, intention to complete, ability to use/sell, probable future benefits, resources and reliable measurement. Research 20, pre-qualification development 15, qualifying later development 60: expense 35, asset 60; no reinstatement of 35. Internally generated brands, publishing titles and similar customer lists are unrecognized under IAS 38. US GAAP generally expenses R&D, with software and other specific exceptions. Acquisition may recognize identifiable brands/customer relationships previously absent from target books."
+  },
+  {
+    "title": "3.4 — Thời hạn sử dụng và công bố|3.4 — Useful life, amortization and disclosures",
+    "text": "Finite useful life: amortize từ available for use theo pattern consumption, straight-line nếu không xác định đáng tin; residual thường 0 trừ ngoại lệ. Patent cost 110, life 5, residual 0: expense 22/năm, cuối năm 1 asset 88. Indefinite useful life không có foreseeable limit, không đồng nghĩa vĩnh viễn; không amortize, annual impairment test và khi có indicator. Reassess life; chuyển finite khi có căn cứ, xử lý estimate prospectively và test impairment. IAS 38 revaluation chỉ khi active market, hiếm. Đọc gross carrying amount, accumulated amortization/impairment, additions, disposals, useful lives, R&D expense và restrictions. So firm mua IP với firm tự phát triển cần normalize cẩn trọng.|Finite lives are amortized from availability for use in the consumption pattern, straight-line if not reliably determinable; residual is usually zero subject to exceptions. Patent cost 110, five years, zero residual: annual expense 22, year-one carrying amount 88. Indefinite life means no foreseeable limit, not infinite life; no amortization, annual impairment and indicator testing. Reassess life; supported finite-life changes are prospective estimates with impairment assessment. IAS 38 revaluation requires an active market, rare for intangibles. Review gross carrying amounts, accumulated amortization/impairment, additions, disposals, useful lives, R&D expense and restrictions. Compare purchased versus internally developed IP cautiously."
+  },
+  {
+    "title": "3.5 — Goodwill và phân bổ giá mua|3.5 — Goodwill and purchase price allocation",
+    "text": "Trong business combination IFRS 3, goodwill=consideration transferred + NCI measured + fair value previously held interest − acquisition-date identifiable net assets measured under IFRS 3. Giả định mua 100% business giá 150, identifiable assets 180, liabilities 60: net assets 120, goodwill 30. Trong 180 có customer relationship nhận diện 25; không gộp tất cả vào goodwill. Goodwill phản ánh synergies và benefits chưa nhận diện riêng, không phải cash dự trữ. Nếu mua asset group không phải business, không áp goodwill business combination. Internally generated goodwill không ghi nhận. Acquisition costs thông thường expense riêng; issuance costs theo chuẩn liên quan.|Under IFRS 3 business combinations, goodwill=consideration transferred + measured NCI + fair value of previously held interest − acquisition-date identifiable net assets measured under IFRS 3. Buy 100% of a business for 150, identifiable assets 180, liabilities 60: net assets 120, goodwill 30. If assets include identifiable customer relationships of 25, do not bury them in goodwill. Goodwill reflects synergies and unidentifiable benefits, not cash reserves. Asset acquisitions that are not businesses do not use business-combination goodwill. Internally generated goodwill is not recognized. Acquisition-related costs generally expensed; issuance costs follow relevant standards."
+  },
+  {
+    "title": "3.6 — Goodwill toàn phần, một phần và mua rẻ|3.6 — Full and partial goodwill, bargain purchase",
+    "text": "Acquirer mua 80% giá 96, net identifiable assets 100, NCI fair value 24: full goodwill=96+24−100=20. Nếu chọn proportionate NCI 20 cho present ownership interests đủ điều kiện IFRS 3: partial goodwill=96+20−100=16. US GAAP thông thường full goodwill. Goodwill measurement phụ thuộc NCI option và không tự cho thấy acquisition tốt/xấu. Mua 100% giá 85 với net assets 100: reassess measurements và identification trước, rồi bargain purchase gain 15 vào profit/loss nếu xác nhận. Không ghi negative goodwill liability. Acquisition valuation xem purchase price, contingent consideration, net debt và future cash flows.|Acquire 80% for 96, identifiable net assets 100, NCI fair value 24: full goodwill=96+24−100=20. If eligible present ownership NCI is measured proportionately at 20 under IFRS 3: partial goodwill=96+20−100=16. US GAAP generally uses full goodwill. The NCI option affects goodwill and does not establish deal quality. Buy 100% for 85 with net assets 100: reassess identification and measurement, then recognize confirmed bargain gain 15 in profit/loss. Do not record negative goodwill as a liability. Assess price, contingent consideration, net debt and future cash flows."
+  },
+  {
+    "title": "3.7 — Suy giảm goodwill và đơn vị tạo tiền|3.7 — Goodwill impairment and cash-generating units",
+    "text": "IFRS goodwill phân bổ cho CGU/group hưởng synergy, annual test và khi indicator. Recoverable amount=max(value in use, fair value less costs of disposal). CGU carrying 160 gồm goodwill 30; recoverable 135: loss 25 giảm goodwill còn 5, assets/equity giảm 25 trước tax, expense 25, không cash outflow ngay. Loss vượt goodwill phân bổ asset khác subject to floors. Goodwill impairment không reversal theo IAS 36; tài sản khác có điều kiện reversal riêng. US GAAP public-company goodwill testing dùng reporting unit và fair value framework khác; private-company alternatives có thể amortize. Không cộng impairment lại vào valuation mà bỏ evidence về cash-flow deterioration.|IFRS allocates goodwill to benefiting CGUs/groups, tests annually and on indicators. Recoverable amount=max(value in use, fair value less costs of disposal). CGU carrying 160 including goodwill 30, recoverable 135: loss 25 reduces goodwill to five, assets/equity down 25 before tax, expense 25, no immediate cash outflow. Excess losses allocate to other assets subject to floors. IAS 36 prohibits goodwill impairment reversal; other assets have separate reversal rules. US GAAP public-company testing uses reporting units and a different fair-value framework; private-company alternatives may amortize. Do not add impairment back to valuation while ignoring evidence of cash-flow deterioration."
+  },
+  {
+    "title": "3.8 — Công cụ tài chính: phạm vi và ghi nhận|3.8 — Financial instruments: scope and initial recognition",
+    "text": "Financial instrument là contract tạo financial asset ở một entity và financial liability hoặc equity ở entity khác. Cash, receivable, bond holding, equity investment thường là financial assets; inventory/PPE/prepaid service không phải vì không có contractual right to cash. Issued ordinary shares thường equity; redeemable preferred có thể liability theo substance. IFRS 9 recognize khi thành party to contractual provisions; initial fair value, cộng/trừ directly attributable transaction costs nếu không FVTPL (trade receivable có ngoại lệ transaction price). FVTPL transaction costs thường expense. Derecognition asset khi rights expire hoặc transfer đáp ứng criteria; liability khi extinguished. Không nhầm financial asset sale với collateralized borrowing.|A financial instrument is a contract creating a financial asset for one entity and financial liability or equity for another. Cash, receivables, bond holdings and equity investments are typically financial assets; inventory/PPE/service prepayments are not contractual cash rights. Ordinary shares issued generally equity; redeemable preferred may be liability by substance. IFRS 9 recognizes when party to contractual provisions; initially fair value adjusted for direct transaction costs if not FVTPL (qualifying trade receivables use transaction price). FVTPL transaction costs generally expensed. Assets derecognized when rights expire or qualifying transfer occurs, liabilities when extinguished. Distinguish asset sales from collateralized borrowing."
+  },
+  {
+    "title": "3.9 — Phân loại IFRS 9|3.9 — IFRS 9 classification: business model and SPPI",
+    "text": "Debt-type asset: hold to collect + SPPI → amortized cost; collect and sell + SPPI → debt FVOCI; còn lại FVTPL, subject to permitted designations. SPPI xét contractual principal/interest, gồm time value, credit risk, basic lending costs/risk và margin; equity-linked payoff thường không SPPI. Business model ở cấp portfolio management, không phải ý định tùy ý từng bond. Reclassify affected debt assets chỉ khi business model thực sự đổi, hiếm; không đổi vì giá giảm. Equity investments thường FVTPL; eligible non-trading equity có irrevocable initial FVOCI election. Derivatives thường FVTPL trừ hedge accounting phù hợp. Investments in subsidiaries/associates có scope riêng.|Debt-type assets: hold to collect + SPPI → amortized cost; collect and sell + SPPI → debt FVOCI; otherwise FVTPL, subject to permitted designations. SPPI assesses principal and interest including time value, credit risk, basic lending costs/risks and margin; equity-linked payoffs usually fail. Business model is portfolio-level management rather than arbitrary intent for one bond. Reclassify affected debt assets only on genuine business-model change, rare; not because price fell. Equity investments generally FVTPL, with irrevocable initial FVOCI election for eligible non-trading equity. Derivatives generally FVTPL absent applicable hedge accounting. Subsidiary/associate interests have separate scope."
+  },
+  {
+    "title": "3.10 — Giá trị phân bổ và lãi suất thực tế|3.10 — Amortized cost and effective interest",
+    "text": "Bond mua 95, face 100, coupon cash 4, effective interest rate giả định 6% (minh họa một kỳ, không xác định maturity): interest income 5,7, discount accretion 1,7, gross amortized cost cuối 96,7. Nếu fair value cuối 92, không mark toàn bộ chênh lệch thị trường vào P/L tại amortized cost; ECL đánh giá riêng. Với liability cùng số liệu, interest expense 5,7 và carrying tăng 1,7. Premium amortization ngược lại. EIR chiết khấu estimated contractual cash flows theo quy tắc chuẩn về initial carrying amount; không dùng coupon thay EIR. Xem effective interest, maturity, credit allowance và fair-value disclosures.|Bond bought for 95, face 100, cash coupon four, assumed EIR 6% (one-period illustration without specified maturity): interest income 5.7, discount accretion 1.7, closing gross amortized cost 96.7. If fair value is 92, the entire market-value difference is not marked through P/L at amortized cost; assess ECL separately. For a matching liability, expense 5.7 and carrying amount rises 1.7. Premium amortization works oppositely. EIR discounts estimated contractual cash flows to initial carrying amount under applicable rules; coupon is not EIR. Inspect interest, maturity, allowances and fair-value disclosure."
+  },
+  {
+    "title": "3.11 — FVOCI trái phiếu và cổ phiếu khác nhau|3.11 — Debt FVOCI versus equity FVOCI versus FVTPL",
+    "text": "Giả định mua asset 100, fair value 108, không interest/dividends/FX/impairment/cost. FVTPL: asset +8, P/L +8; debt FVOCI: asset +8, OCI +8, cumulative gain recycle vào P/L khi derecognize; eligible equity FVOCI: asset +8, OCI +8, không recycle vào P/L khi bán (có thể chuyển trong equity); dividends thường P/L trừ trường hợp rõ là recovery of investment cost. Debt FVOCI vẫn ghi EIR interest và ECL trong P/L; equity FVOCI không áp ECL. US GAAP debt HTM amortized cost, AFS FVOCI-like, trading FVTPL-like; equity investments trong ASC 321 thường fair value qua net income, ngoại lệ measurement alternative đủ điều kiện. Không map IFRS categories máy móc.|Buy at 100, fair value 108, no interest/dividends/FX/impairment/cost. FVTPL: asset +8, P/L +8; debt FVOCI: asset +8, OCI +8, cumulative gain recycled to P/L upon derecognition; eligible equity FVOCI: asset +8, OCI +8, no P/L recycling on sale (transfer within equity permitted); dividends generally P/L unless clearly recovery of investment cost. Debt FVOCI retains EIR interest and ECL in P/L; equity FVOCI has no ECL model. US GAAP debt HTM amortized cost, AFS FVOCI-like, trading FVTPL-like; ASC 321 equity investments generally fair value through net income, with eligible measurement-alternative exceptions. Categories are not identical across frameworks."
+  },
+  {
+    "title": "3.12 — Tổn thất tín dụng dự kiến|3.12 — Expected credit losses and disclosures",
+    "text": "IFRS 9 ECL áp cho các exposure thuộc scope, gồm amortized-cost debt và debt FVOCI. Stage 1 thường 12-month ECL (lifetime shortfalls từ defaults có thể trong 12 tháng); stage 2 khi significant increase in credit risk dùng lifetime ECL; stage 3 credit-impaired lifetime ECL, interest thường trên net amortized cost. Trade receivables simplified approach dùng lifetime ECL theo điều kiện. Minh họa PD 2%, LGD 50%, EAD 100, bỏ discount: ECL 1 (mô hình một scenario đơn giản; thực tế probability-weighted discounted shortfalls và forward-looking). Gross AR 100, allowance 1, net 99. Debt FVOCI allowance ghi OCI, không trừ thêm khỏi fair-value carrying amount. Xem credit, liquidity, market risk, maturity và fair-value hierarchy disclosures; Level 3 input không tự là fraud.|IFRS 9 ECL covers eligible exposures including amortized-cost debt and debt FVOCI. Stage 1 generally 12-month ECL (lifetime shortfalls from defaults possible within 12 months); stage 2 lifetime ECL after significant credit-risk increase; stage 3 credit-impaired lifetime ECL, interest generally on net amortized cost. Simplified trade-receivable approach uses lifetime ECL as applicable. Illustrative PD 2%, LGD 50%, EAD 100, no discount: ECL one (single scenario; actual model uses probability-weighted discounted shortfalls and forward-looking information). Gross AR 100, allowance one, net 99. Debt FVOCI allowance recognized in OCI without additional deduction from fair-value carrying amount. Review credit/liquidity/market risks, maturities and fair-value hierarchy; Level 3 inputs are not automatic fraud."
+  },
+  {
+    "title": "3.13 — Phân loại nợ ngắn và dài hạn|3.13 — Current versus non-current and covenants",
+    "text": "Current asset/liability xét operating cycle, trading, 12 tháng và criteria cụ thể; inventory dùng cycle có thể current dù bán sau 12 tháng. IFRS debt non-current cần substantive right defer settlement ít nhất 12 tháng tại reporting date và không thỏa current criteria khác. Covenant phải comply vào/trước reporting date ảnh hưởng classification; covenant chỉ phải comply sau reporting date không tự đổi classification tại date, nhưng disclosures risk cần thiết theo chuẩn. Nếu breach tại date làm payable on demand, thường current trừ waiver đủ điều kiện trước/tại date. Refinancing sau date không tự sửa classification IFRS. US GAAP có khác biệt về refinancing và waiver; kiểm framework. Case assets current 90, CL 45, debt 30 chuyển current: ratio từ 2 xuống 1,2, không cash thay đổi ngay.|Current classification considers operating cycle, trading, 12 months and specific criteria; cycle inventory may be current beyond 12 months. IFRS non-current debt needs a substantive right to defer settlement at least 12 months at reporting date and no other current criterion. Covenants required on/before reporting date affect classification; covenants tested only afterwards do not themselves affect classification at that date but may require risk disclosure. Breach at date making debt payable on demand generally means current unless qualifying waiver exists by date. Later refinancing does not automatically fix IFRS classification. US GAAP refinancing and waiver rules differ. Current assets 90, CL 45, debt 30 reclassified current: ratio falls from 2 to 1.2 without immediate cash change."
+  },
+  {
+    "title": "3.14 — Nợ dài hạn, thuê, hưu trí và thuế|3.14 — Long-term debt, leases, pensions and deferred tax",
+    "text": "Long-term borrowings thường amortized cost với EIR, current portion tách. IFRS 16 lessee thường nhận ROU asset và lease liability PV payments, ngoại lệ short-term/low-value theo điều kiện; US GAAP ASC 842 operating/finance leases cũng thường on-balance-sheet nhưng expense pattern khác. Ví dụ lease PV 50: assets/liabilities +50, equity không đổi ban đầu nếu không adjustments. Defined benefit liability/asset dựa funded status và asset ceiling khi áp dụng; DTL/DTA từ temporary differences theo IAS 12, không coi DTL như bond có fixed maturity. Đọc maturity ladder, interest rates, secured/unsecured, covenant, lease terms, pension estimates và tax reversals; không cộng lease liability hai lần vào adjusted debt.|Long-term borrowings generally amortized cost using EIR, separating current portion. IFRS 16 lessees generally recognize ROU assets and PV lease liabilities, subject to short-term/low-value exemptions; US GAAP ASC 842 operating/finance leases generally also on balance sheet but expense patterns differ. Initial lease PV 50 increases assets/liabilities 50, equity unchanged absent adjustments. Defined-benefit funded status and applicable asset ceiling matter; DTL/DTA arise under IAS 12 and DTL is not a fixed-maturity bond. Review maturity ladders, rates, security, covenants, lease terms, pension assumptions and tax reversals; avoid double-counting lease liabilities."
+  },
+  {
+    "title": "3.15 — Dự phòng và nghĩa vụ tiềm tàng|3.15 — Provisions and contingent obligations",
+    "text": "IAS 37 provision khi present legal/constructive obligation từ past event, probable outflow và reliable estimate. Measure best estimate, discount nếu time value material; không lập provision cho future operating loss đơn thuần. Lawsuit probable, best estimate 12: expense và liability +12, equity −12 trước tax, chưa cash. Nếu possible obligation hoặc present obligation không probable/reliably measurable: contingent liability, disclose trừ remote, không ghi nhận theo IAS 37 (ngoại lệ chuẩn khác như IFRS 3). Contingent asset không ghi khi chưa virtually certain; disclose nếu inflow probable. US GAAP probable threshold và measurement có khác biệt. Warranty provision khác reserve equity, và bank loan-loss allowance là contra asset, không IAS 37 provision.|IAS 37 provision requires present legal/constructive obligation from past event, probable outflow and reliable estimate. Measure best estimate, discount when time value is material; no provision solely for future operating losses. Probable lawsuit with best estimate 12: expense/liability +12 and equity −12 before tax, no immediate cash. Possible obligation or present obligation lacking probable outflow/reliable measurement is contingent liability, disclosed unless remote and unrecognized under IAS 37 (other standards such as IFRS 3 have exceptions). Contingent assets unrecognized until virtually certain; disclose probable inflow. US GAAP probability and measurement differ. Warranty provision differs from equity reserves and credit-loss allowances are contra assets, not IAS 37 provisions."
+  },
+  {
+    "title": "3.16 — Tỷ trọng bảng cân đối và thanh khoản|3.16 — Common-size and liquidity ratios",
+    "text": "Case đơn vị triệu: cash 20, short-term marketable investments 10, AR 30, inventory 40, PPE 100, identifiable intangibles 20, goodwill 30; total assets 250. Current liabilities 50, noncurrent interest-bearing debt 80, other noncurrent liabilities 20, equity 100; giả định CL gồm short-term debt 10. Common-size inventory 16%, goodwill 12%, equity 40%. Current ratio=100/50=2; quick=(20+10+30)/50=1,2; cash ratio=(20+10)/50=0,6; working capital 50. Nếu daily cash expenditure 2, defensive interval=60/2=30 ngày (theo định nghĩa quick assets và cash expenditure). Không tính prepaid hay illiquid pledged assets như cash sẵn dùng; kiểm seasonality và credit access.|Illustrative millions: cash 20, short-term marketable investments 10, AR 30, inventory 40, PPE 100, identifiable intangibles 20, goodwill 30; assets 250. Current liabilities 50, noncurrent interest-bearing debt 80, other noncurrent liabilities 20, equity 100; CL includes short-term debt 10. Common-size inventory 16%, goodwill 12%, equity 40%. Current ratio=100/50=2; quick=(20+10+30)/50=1.2; cash ratio=(20+10)/50=0.6; working capital 50. Daily cash expenditure two gives defensive interval=60/2=30 days under quick-assets/cash-expenditure convention. Do not treat prepaid or illiquid pledged assets as freely available cash; examine seasonality and credit access."
+  },
+  {
+    "title": "3.17 — Khả năng thanh toán dài hạn và đòn bẩy|3.17 — Solvency, leverage and ratio mechanics",
+    "text": "Case trên interest-bearing debt=90; debt/assets=36%, debt/equity=0,9; debt/capital=90/(90+100)=47,37%; total liabilities/assets=150/250=60%, khác debt/assets. Equity multiplier cuối kỳ=250/100=2,5; trong DuPont dùng average assets/equity nhất quán. Net debt nếu trừ cash và marketable investments đủ điều kiện=60; nếu chỉ cash=70, ghi convention. Trả CL 10 bằng cash: current assets 90, CL 40, ratio 2,25 tăng dù cash giảm; nếu ratio đầu <1 thì trả cash có thể giảm ratio. Borrow long term 20 nhận cash: assets/liabilities +20, current ratio tăng nhưng debt/equity tăng. Negative equity làm D/E khó diễn giải. So sector và maturity, không gán ngưỡng chung.|Case interest-bearing debt=90; debt/assets=36%, debt/equity=0.9; debt/capital=90/(90+100)=47.37%; total liabilities/assets=150/250=60%, not debt/assets. Ending equity multiplier=250/100=2.5; DuPont uses consistent averages. Net debt after eligible cash and investments=60, or cash only=70; state convention. Pay 10 CL with cash: current assets 90, CL 40, ratio 2.25 rises although cash falls; with starting ratio below one, payment may lower it. Long-term borrowing 20 increases cash/assets/liabilities; current ratio and debt/equity rise. Negative equity makes D/E hard to interpret. Compare sectors and maturity, not universal thresholds."
+  },
+  {
+    "title": "3.18 — Giá trị sổ sách, hữu hình và thị trường|3.18 — Book value, tangible book and market value",
+    "text": "Case equity 100, không NCI/preferred, 20 ordinary shares: BVPS=5. Tangible common book equity theo convention đơn giản=100−30 goodwill−20 identifiable intangibles=50, TBVPS=2,5. Market price 8: market cap 160, P/B 1,6, P/TBV 3,2. Tangible book convention có thể điều chỉnh associated deferred tax, NCI và preferred; ghi rõ, không phải liquidation value. Goodwill impairment 25 (no tax): equity 75, goodwill 5, TBV vẫn 50 theo convention, P/B tăng nếu giá unchanged; không tự làm firm mất cash 25. Công ty software có unrecognized intangible value nên P/B cao không tự overvalued. Asset-based valuation cần fair values, liabilities, claims, disposal costs; DCF dùng future cash flows.|Case equity 100, no NCI/preferred, 20 ordinary shares: BVPS=5. Simplified tangible common book equity=100−30 goodwill−20 identifiable intangibles=50, TBVPS=2.5. Price eight: market cap 160, P/B 1.6, P/TBV 3.2. Tangible book conventions may adjust related deferred tax, NCI and preference equity; disclose, not liquidation value. Goodwill impairment 25 (no tax): equity 75, goodwill five, TBV remains 50 under this convention; P/B rises at unchanged price, with no immediate 25 cash loss. Software firms may have unrecognized intangibles, so high P/B does not establish overvaluation. Asset valuation needs fair values, claims and disposal costs; DCF uses future cash flows."
+  }
+]);bs.practice=[...(bs.practice||[]),...[
+  {
+    "id": "q2027-fsa3-01",
+    "los": 1,
+    "question": "Patent mua 100, trực tiếp chuẩn bị 10 đủ điều kiện. Initial cost?|Patent purchased for 100, eligible direct preparation 10. Initial cost?",
+    "options": [
+      "100",
+      "110",
+      "10"
+    ],
+    "correct": 1,
+    "explanation": "100+10=110.|100+10=110."
+  },
+  {
+    "id": "q2027-fsa3-02",
+    "los": 1,
+    "question": "Research 20, development trước đủ criteria 15, sau đủ 60. IFRS asset?|Research 20, pre-criteria development 15, qualifying later 60. IFRS asset?",
+    "options": [
+      "60",
+      "75",
+      "95"
+    ],
+    "correct": 0,
+    "explanation": "Chỉ từ ngày đủ criteria.|Only from date criteria met."
+  },
+  {
+    "id": "q2027-fsa3-03",
+    "los": 1,
+    "question": "Patent 110, life 5, residual 0, một năm đầy đủ. Carrying?|Patent 110, five-year life, zero residual, one full year. Carrying amount?",
+    "options": [
+      "110",
+      "22",
+      "88"
+    ],
+    "correct": 2,
+    "explanation": "110−22=88.|110−22=88."
+  },
+  {
+    "id": "q2027-fsa3-04",
+    "los": 1,
+    "question": "Indefinite-life intangible theo IAS 38?|Indefinite-life intangible under IAS 38?",
+    "options": [
+      "Amortize 5 năm|Amortize five years",
+      "Không bao giờ test|Never test",
+      "Không amortize; annual impairment test|No amortization; annual impairment test"
+    ],
+    "correct": 2,
+    "explanation": "Indefinite khác infinite.|Indefinite is not infinite."
+  },
+  {
+    "id": "q2027-fsa3-05",
+    "los": 1,
+    "question": "Brand tự xây theo IAS 38, có market reputation cao. Ghi riêng asset?|Internally generated brand under IAS 38 has strong reputation. Recognize separately?",
+    "options": [
+      "Luôn fair value|Always fair value",
+      "Không|No",
+      "Ghi nếu CEO muốn|If CEO wishes"
+    ],
+    "correct": 1,
+    "explanation": "IAS 38 cấm recognition brand tự tạo.|IAS 38 prohibits internally generated brand recognition."
+  },
+  {
+    "id": "q2027-fsa3-06",
+    "los": 1,
+    "question": "SaaS subscription có tự là owned software asset?|Does a SaaS subscription automatically create an owned software asset?",
+    "options": [
+      "Không; xét control và contract|No; assess control and contract",
+      "Có mọi subscription|Yes all subscriptions",
+      "Có nếu trả trước|Yes if prepaid"
+    ],
+    "correct": 0,
+    "explanation": "Service access khác control resource.|Service access differs from resource control."
+  },
+  {
+    "id": "q2027-fsa3-07",
+    "los": 2,
+    "question": "Mua 100% business giá 150, identifiable assets 180, liabilities 60. Goodwill?|Mua 100% business giá 150, identifiable assets 180, liabilities 60. Goodwill?",
+    "options": [
+      "30",
+      "150",
+      "90"
+    ],
+    "correct": 0,
+    "explanation": "150−(180−60)=30.|150−(180−60)=30."
+  },
+  {
+    "id": "q2027-fsa3-08",
+    "los": 2,
+    "question": "Mua 80% giá 96, NCI FV 24, net assets 100. Full goodwill?|Mua 80% giá 96, NCI FV 24, net assets 100. Full goodwill?",
+    "options": [
+      "16",
+      "4",
+      "20"
+    ],
+    "correct": 2,
+    "explanation": "96+24−100=20.|96+24−100=20."
+  },
+  {
+    "id": "q2027-fsa3-09",
+    "los": 2,
+    "question": "Cùng case NCI proportionate 20. Partial goodwill?|Same case, proportionate NCI 20. Partial goodwill?",
+    "options": [
+      "20",
+      "16",
+      "0"
+    ],
+    "correct": 1,
+    "explanation": "96+20−100=16.|96+20−100=16."
+  },
+  {
+    "id": "q2027-fsa3-10",
+    "los": 2,
+    "question": "Mua 100% giá 85, net assets 100, đã reassess. Bargain gain?|Buy 100% for 85, net assets 100, reassessed. Bargain gain?",
+    "options": [
+      "−15",
+      "85",
+      "15"
+    ],
+    "correct": 2,
+    "explanation": "100−85=15.|100−85=15."
+  },
+  {
+    "id": "q2027-fsa3-11",
+    "los": 2,
+    "question": "CGU carrying 160 incl goodwill 30, recoverable 135. Closing goodwill?|CGU carrying 160 incl goodwill 30, recoverable 135. Closing goodwill?",
+    "options": [
+      "5",
+      "25",
+      "30"
+    ],
+    "correct": 0,
+    "explanation": "Loss 25 allocated to goodwill first.|Loss 25 allocated to goodwill first."
+  },
+  {
+    "id": "q2027-fsa3-12",
+    "los": 2,
+    "question": "IAS 36 goodwill impairment đã ghi. Năm sau recoverable tăng, reverse?|IAS 36 goodwill impairment recognized. Recoverable amount rises next year. Reverse?",
+    "options": [
+      "Có toàn bộ|Yes all",
+      "Không|No",
+      "Có nếu cash tăng|Yes if cash rises"
+    ],
+    "correct": 1,
+    "explanation": "Goodwill impairment không reversal.|Goodwill impairment is not reversed."
+  },
+  {
+    "id": "q2027-fsa3-13",
+    "los": 3,
+    "question": "Hold to collect debt, SPPI pass, không designation. Category?|Hold-to-collect debt, passes SPPI, no designation. Category?",
+    "options": [
+      "Debt FVOCI",
+      "Equity FVOCI",
+      "Amortized cost"
+    ],
+    "correct": 2,
+    "explanation": "Hai criteria đủ.|Both criteria met."
+  },
+  {
+    "id": "q2027-fsa3-14",
+    "los": 3,
+    "question": "Collect and sell debt, SPPI pass, không designation. Category?|Collect-and-sell debt, passes SPPI, no designation. Category?",
+    "options": [
+      "Amortized cost",
+      "Debt FVOCI",
+      "Equity FVOCI"
+    ],
+    "correct": 1,
+    "explanation": "Business model collect and sell + SPPI.|Business model collect and sell + SPPI."
+  },
+  {
+    "id": "q2027-fsa3-15",
+    "los": 3,
+    "question": "Bond gross cost 95, EIR 6%, coupon 4. Closing gross cost?|Bond gross cost 95, EIR 6%, coupon 4. Closing gross cost?",
+    "options": [
+      "96.7",
+      "99",
+      "90"
+    ],
+    "correct": 0,
+    "explanation": "95+5.7−4=96.7.|95+5.7−4=96.7."
+  },
+  {
+    "id": "q2027-fsa3-16",
+    "los": 3,
+    "question": "Equity FVOCI gain 8 tại disposal. Recycle P/L?|Equity FVOCI gain 8 on disposal. Recycle to P/L?",
+    "options": [
+      "Không|No",
+      "Có|Yes",
+      "Chỉ 4|Only four"
+    ],
+    "correct": 0,
+    "explanation": "Equity FVOCI không recycling P/L.|Equity FVOCI has no P/L recycling."
+  },
+  {
+    "id": "q2027-fsa3-17",
+    "los": 3,
+    "question": "Debt FVOCI cumulative OCI gain 8, derecognition. Treatment?|Debt FVOCI cumulative OCI gain eight, derecognition. Treatment?",
+    "options": [
+      "Không bao giờ recycle|Never recycle",
+      "Recycle vào P/L|Recycle to P/L",
+      "Ghi debt mới|Record new debt"
+    ],
+    "correct": 1,
+    "explanation": "Debt FVOCI khác equity FVOCI.|Debt FVOCI differs from equity FVOCI."
+  },
+  {
+    "id": "q2027-fsa3-18",
+    "los": 3,
+    "question": "PD 2%, LGD 50%, EAD 100, bỏ discount. ECL đơn giản?|PD 2%, LGD 50%, EAD 100, ignore discount. Simplified ECL?",
+    "options": [
+      "2",
+      "50",
+      "1"
+    ],
+    "correct": 2,
+    "explanation": "0.02×0.5×100=1.|0.02×0.5×100=1."
+  },
+  {
+    "id": "q2027-fsa3-19",
+    "los": 4,
+    "question": "Covenant chỉ phải comply sau reporting date. IFRS classification tại date?|Covenant required only after reporting date. IFRS classification at date?",
+    "options": [
+      "Luôn current|Always current",
+      "Không tự ảnh hưởng; xem disclosure|No automatic effect; assess disclosure",
+      "Luôn noncurrent dù khác criteria|Always noncurrent despite other criteria"
+    ],
+    "correct": 1,
+    "explanation": "Test timing matters.|Test timing matters."
+  },
+  {
+    "id": "q2027-fsa3-20",
+    "los": 4,
+    "question": "Debt breach tại reporting date làm payable on demand, không waiver đủ điều kiện. IFRS?|Debt breach at reporting date makes payable on demand, no qualifying waiver. IFRS?",
+    "options": [
+      "Equity",
+      "Noncurrent luôn|Always noncurrent",
+      "Current"
+    ],
+    "correct": 2,
+    "explanation": "Không có quyền defer phù hợp.|No qualifying deferral right."
+  },
+  {
+    "id": "q2027-fsa3-21",
+    "los": 4,
+    "question": "Probable lawsuit, present obligation, best estimate 12, reliable. IAS 37?|Probable lawsuit, present obligation, reliable best estimate 12. IAS 37?",
+    "options": [
+      "Provision 12",
+      "Chỉ disclose|Disclosure only",
+      "Cash giảm ngay 12|Immediate cash decline 12"
+    ],
+    "correct": 0,
+    "explanation": "Recognize liability, not immediate cash.|Recognize liability, not immediate cash."
+  },
+  {
+    "id": "q2027-fsa3-22",
+    "los": 4,
+    "question": "Possible lawsuit, outflow không probable, không remote. IAS 37?|Possible lawsuit, outflow not probable, not remote. IAS 37?",
+    "options": [
+      "Recognize provision always",
+      "Disclose contingent liability",
+      "Ignore always"
+    ],
+    "correct": 1,
+    "explanation": "Không đủ recognition nhưng cần disclose.|Recognition not met but disclosure required."
+  },
+  {
+    "id": "q2027-fsa3-23",
+    "los": 4,
+    "question": "Lease PV 50, không adjustment ban đầu. Balance sheet effect?|Lease PV 50, không adjustment ban đầu. Balance sheet effect?",
+    "options": [
+      "Assets +50, liabilities +50",
+      "Equity +50",
+      "Cash +50"
+    ],
+    "correct": 0,
+    "explanation": "ROU and lease liability recognized.|ROU and lease liability recognized."
+  },
+  {
+    "id": "q2027-fsa3-24",
+    "los": 4,
+    "question": "Future operating loss dự báo 20, không present obligation. Provision?|Forecast future operating loss 20, no present obligation. Provision?",
+    "options": [
+      "20",
+      "10",
+      "Không|No"
+    ],
+    "correct": 2,
+    "explanation": "Future operating losses alone do not qualify.|Future operating losses alone do not qualify."
+  },
+  {
+    "id": "q2027-fsa3-25",
+    "los": 5,
+    "question": "Case assets 250, inventory 40. Common-size inventory?|Case assets 250, inventory 40. Common-size inventory?",
+    "options": [
+      "40%",
+      "25%",
+      "16%"
+    ],
+    "correct": 2,
+    "explanation": "40/250=.16.|40/250=.16."
+  },
+  {
+    "id": "q2027-fsa3-26",
+    "los": 5,
+    "question": "Cash 20, investments 10, AR 30, inventory 40, CL 50. Quick ratio?|Cash 20, investments 10, AR 30, inventory 40, CL 50. Quick ratio?",
+    "options": [
+      "1.2",
+      "2",
+      "0.6"
+    ],
+    "correct": 0,
+    "explanation": "(20+10+30)/50=1.2.|(20+10+30)/50=1.2."
+  },
+  {
+    "id": "q2027-fsa3-27",
+    "los": 5,
+    "question": "Cùng case cash ratio?|Same case cash ratio?",
+    "options": [
+      "1.2",
+      "0.6",
+      "2"
+    ],
+    "correct": 1,
+    "explanation": "(20+10)/50=.6.|(20+10)/50=.6."
+  },
+  {
+    "id": "q2027-fsa3-28",
+    "los": 5,
+    "question": "Interest-bearing debt 90, equity 100. Debt/capital?|Interest-bearing debt 90, equity 100. Debt/capital?",
+    "options": [
+      "47.37%",
+      "90%",
+      "36%"
+    ],
+    "correct": 0,
+    "explanation": "90/190≈.4737.|90/190≈.4737."
+  },
+  {
+    "id": "q2027-fsa3-29",
+    "los": 5,
+    "question": "Current assets 100, CL 50, trả CL 10 bằng cash. New current ratio?|Current assets 100, CL 50, pay 10 CL with cash. New current ratio?",
+    "options": [
+      "1.8",
+      "2",
+      "2.25"
+    ],
+    "correct": 2,
+    "explanation": "90/40=2.25.|90/40=2.25."
+  },
+  {
+    "id": "q2027-fsa3-30",
+    "los": 5,
+    "question": "Equity 100, goodwill 30, other intangibles 20, ordinary shares 20. TBVPS?|Equity 100, goodwill 30, other intangibles 20, ordinary shares 20. TBVPS?",
+    "options": [
+      "5",
+      "2.5",
+      "3.5"
+    ],
+    "correct": 1,
+    "explanation": "(100−30−20)/20=2.5.|(100−30−20)/20=2.5."
+  }
+]];bs.refs=[...new Set([...(bs.refs||[]),...["fsaBalance","fsaIAS38","fsaIFRS3","fsaIAS36","fsaIFRS9","fsaIFRS7","fsaIAS37","fsaCovenants","fsaIFRS16"]])];
   window.CFA_TEXTBOOK={chapters,sources,formulas,formatEquation};
 })();

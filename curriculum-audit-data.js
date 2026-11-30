@@ -213,9 +213,9 @@ window.CFA_CURRICULUM_AUDIT={
         {
           "key": "fsa-balance",
           "title": "Tài sản, nợ và vốn|Balance-sheet classification",
-          "status": "partial",
+          "status": "developed",
           "unit": "assets-debt",
-          "next": "Thêm intangible assets, financial instruments và ratio analysis.|Expand intangible assets, instruments and ratios."
+          "next": "Đợt 13: 5 mục tiêu, intangibles, goodwill, instruments, nợ dài hạn, ratios, 30 câu; kiểm định độc lập còn thiếu.|Batch 13: five outcomes, intangibles, goodwill, instruments, long-term liabilities, ratios and 30 questions; independent validation pending."
         },
         {
           "key": "fsa-cash",
@@ -557,5 +557,5 @@ window.CFA_CURRICULUM_AUDIT={
     "psm": "https://www.cfainstitute.org/programs/cfa-program/candidate-resources/practical-skills-modules",
     "errata": "https://www.cfainstitute.org/programs/candidate-resources/submit-errata"
   },
-  "stage": "batch-12"
+  "stage": "batch-13"
 };

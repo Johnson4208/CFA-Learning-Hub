@@ -11412,5 +11412,885 @@ window.CFA_CONCEPT_DEPTH=[
       ]
     ],
     "crossLink": true
+  },
+  {
+    "course": "fsa",
+    "lesson": "assets-debt",
+    "id": "fsa-intangible-asset",
+    "title": "Intangible asset · Tài sản vô hình|Intangible asset",
+    "preview": "Identifiable nonmonetary asset không physical substance, subject to recognition criteria.|Identifiable nonmonetary asset without physical substance, subject to recognition criteria.",
+    "text": "Identifiable nonmonetary asset không physical substance, subject to recognition criteria.|Identifiable nonmonetary asset without physical substance, subject to recognition criteria.",
+    "example": "Patent mua riêng.|Separately acquired patent.",
+    "aliases": [
+      "intangible asset",
+      "intangible assets"
+    ],
+    "related": [
+      "asset-liability"
+    ],
+    "refs": [
+      [
+        "Primary guidance",
+        "https://www.ifrs.org/issued-standards/list-of-standards/ias-38-intangible-assets/"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "fsa",
+    "lesson": "assets-debt",
+    "id": "fsa-separability",
+    "title": "Separability · Khả năng tách biệt|Separability",
+    "preview": "Có thể tách và bán/chuyển/license riêng hoặc cùng contract liên quan.|Can be separated and sold, transferred or licensed alone or with related contract.",
+    "text": "Có thể tách và bán/chuyển/license riêng hoặc cùng contract liên quan.|Can be separated and sold, transferred or licensed alone or with related contract.",
+    "example": "License có thể chuyển nhượng.|Transferable license.",
+    "aliases": [
+      "separability",
+      "separable"
+    ],
+    "related": [
+      "fsa-intangible-asset"
+    ],
+    "refs": [
+      [
+        "Primary guidance",
+        "https://www.ifrs.org/issued-standards/list-of-standards/ias-38-intangible-assets/"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "fsa",
+    "lesson": "assets-debt",
+    "id": "fsa-intellectual-property",
+    "title": "Intellectual property · Quyền sở hữu trí tuệ|Intellectual property",
+    "preview": "Quyền pháp lý như patent, trademark, copyright; recognition còn cần chuẩn áp dụng.|Legal rights such as patents, trademarks, copyrights; accounting recognition has further criteria.",
+    "text": "Quyền pháp lý như patent, trademark, copyright; recognition còn cần chuẩn áp dụng.|Legal rights such as patents, trademarks, copyrights; accounting recognition has further criteria.",
+    "example": "Patent bảo vệ invention.|Patent protects an invention.",
+    "aliases": [
+      "intellectual property",
+      "patent",
+      "trademark",
+      "copyright"
+    ],
+    "related": [
+      "fsa-separability"
+    ],
+    "refs": [
+      [
+        "Primary guidance",
+        "https://www.ifrs.org/issued-standards/list-of-standards/ias-38-intangible-assets/"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "fsa",
+    "lesson": "assets-debt",
+    "id": "fsa-development-criteria",
+    "title": "Development capitalization · Vốn hóa phát triển|Development capitalization",
+    "preview": "IAS 38 chỉ vốn hóa từ khi đủ sáu criteria, không khôi phục expense trước.|IAS 38 capitalization begins when six criteria are met; no reinstatement of prior expense.",
+    "text": "IAS 38 chỉ vốn hóa từ khi đủ sáu criteria, không khôi phục expense trước.|IAS 38 capitalization begins when six criteria are met; no reinstatement of prior expense.",
+    "example": "60 qualifying development, 35 expense trước.|60 qualifying development, 35 prior expense.",
+    "aliases": [
+      "development capitalization",
+      "development costs",
+      "technical feasibility"
+    ],
+    "related": [
+      "capitalization"
+    ],
+    "refs": [
+      [
+        "Primary guidance",
+        "https://www.ifrs.org/issued-standards/list-of-standards/ias-38-intangible-assets/"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "fsa",
+    "lesson": "assets-debt",
+    "id": "fsa-finite-life",
+    "title": "Finite useful life · Thời hạn hữu hạn|Finite useful life",
+    "preview": "Amortize từ available for use theo pattern hoặc straight-line phù hợp.|Amortize from availability for use using appropriate pattern or straight line.",
+    "text": "Amortize từ available for use theo pattern hoặc straight-line phù hợp.|Amortize from availability for use using appropriate pattern or straight line.",
+    "example": "110/5=22.|110/5=22.",
+    "aliases": [
+      "finite useful life",
+      "finite life"
+    ],
+    "related": [
+      "fsa-intangible-asset"
+    ],
+    "refs": [
+      [
+        "Primary guidance",
+        "https://www.ifrs.org/issued-standards/list-of-standards/ias-38-intangible-assets/"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "fsa",
+    "lesson": "assets-debt",
+    "id": "fsa-indefinite-life",
+    "title": "Indefinite useful life · Thời hạn không xác định|Indefinite useful life",
+    "preview": "Không foreseeable limit, không amortize, annual impairment và indicator test.|No foreseeable limit, no amortization, annual and indicator impairment testing.",
+    "text": "Không foreseeable limit, không amortize, annual impairment và indicator test.|No foreseeable limit, no amortization, annual and indicator impairment testing.",
+    "example": "Reassess brand life mỗi kỳ.|Reassess brand life each period.",
+    "aliases": [
+      "indefinite useful life",
+      "indefinite life"
+    ],
+    "related": [
+      "fsa-finite-life"
+    ],
+    "refs": [
+      [
+        "Primary guidance",
+        "https://www.ifrs.org/issued-standards/list-of-standards/ias-38-intangible-assets/"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "fsa",
+    "lesson": "assets-debt",
+    "id": "fsa-amortization",
+    "title": "Amortization · Khấu hao tài sản vô hình|Amortization",
+    "preview": "Phân bổ depreciable amount của finite intangible qua useful life.|Allocate depreciable amount of finite intangible over useful life.",
+    "text": "Phân bổ depreciable amount của finite intangible qua useful life.|Allocate depreciable amount of finite intangible over useful life.",
+    "example": "110−22=88 carrying value.|110−22=88 carrying value.",
+    "aliases": [
+      "amortization",
+      "amortize"
+    ],
+    "related": [
+      "fsa-finite-life"
+    ],
+    "refs": [
+      [
+        "Primary guidance",
+        "https://www.ifrs.org/issued-standards/list-of-standards/ias-38-intangible-assets/"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "fsa",
+    "lesson": "assets-debt",
+    "id": "fsa-ppa",
+    "title": "Purchase price allocation · Phân bổ giá mua|Purchase price allocation",
+    "preview": "Đo identifiable assets/liabilities tại acquisition theo IFRS 3 và tính goodwill residual.|Measure identifiable assets/liabilities at acquisition under IFRS 3 and determine residual goodwill.",
+    "text": "Đo identifiable assets/liabilities tại acquisition theo IFRS 3 và tính goodwill residual.|Measure identifiable assets/liabilities at acquisition under IFRS 3 and determine residual goodwill.",
+    "example": "150−(180−60)=30.|150−(180−60)=30.",
+    "aliases": [
+      "purchase price allocation",
+      "PPA"
+    ],
+    "related": [
+      "fsa-intangible-asset"
+    ],
+    "refs": [
+      [
+        "Primary guidance",
+        "https://www.ifrs.org/issued-standards/list-of-standards/ifrs-3-business-combinations/"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "fsa",
+    "lesson": "assets-debt",
+    "id": "fsa-goodwill",
+    "title": "Goodwill · Lợi thế thương mại|Goodwill",
+    "preview": "Residual business combination sau consideration, NCI, prior interest và net identifiable assets.|Residual in business combination after consideration, NCI, prior interest and identifiable net assets.",
+    "text": "Residual business combination sau consideration, NCI, prior interest và net identifiable assets.|Residual in business combination after consideration, NCI, prior interest and identifiable net assets.",
+    "example": "150−120=30.|150−120=30.",
+    "aliases": [
+      "goodwill"
+    ],
+    "related": [
+      "fsa-ppa"
+    ],
+    "refs": [
+      [
+        "Primary guidance",
+        "https://www.ifrs.org/issued-standards/list-of-standards/ifrs-3-business-combinations/"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "fsa",
+    "lesson": "assets-debt",
+    "id": "fsa-full-goodwill",
+    "title": "Full goodwill · Goodwill toàn phần|Full goodwill",
+    "preview": "Dùng NCI fair value trong IFRS 3 calculation.|Uses fair-value NCI in IFRS 3 calculation.",
+    "text": "Dùng NCI fair value trong IFRS 3 calculation.|Uses fair-value NCI in IFRS 3 calculation.",
+    "example": "96+24−100=20.|96+24−100=20.",
+    "aliases": [
+      "full goodwill"
+    ],
+    "related": [
+      "fsa-goodwill"
+    ],
+    "refs": [
+      [
+        "Primary guidance",
+        "https://www.ifrs.org/issued-standards/list-of-standards/ifrs-3-business-combinations/"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "fsa",
+    "lesson": "assets-debt",
+    "id": "fsa-partial-goodwill",
+    "title": "Partial goodwill · Goodwill một phần|Partial goodwill",
+    "preview": "Đo eligible NCI theo tỷ lệ identifiable net assets.|Measure eligible NCI at proportionate identifiable net assets.",
+    "text": "Đo eligible NCI theo tỷ lệ identifiable net assets.|Measure eligible NCI at proportionate identifiable net assets.",
+    "example": "96+20−100=16.|96+20−100=16.",
+    "aliases": [
+      "partial goodwill",
+      "proportionate NCI"
+    ],
+    "related": [
+      "fsa-full-goodwill"
+    ],
+    "refs": [
+      [
+        "Primary guidance",
+        "https://www.ifrs.org/issued-standards/list-of-standards/ifrs-3-business-combinations/"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "fsa",
+    "lesson": "assets-debt",
+    "id": "fsa-bargain-purchase",
+    "title": "Bargain purchase · Mua với giá thấp hơn giá trị tài sản thuần|Bargain purchase",
+    "preview": "Confirmed excess net identifiable assets over consideration/NCI/prior interests, gain P/L sau reassessment.|Confirmed excess of identifiable net assets over consideration/NCI/prior interests, P/L gain after reassessment.",
+    "text": "Confirmed excess net identifiable assets over consideration/NCI/prior interests, gain P/L sau reassessment.|Confirmed excess of identifiable net assets over consideration/NCI/prior interests, P/L gain after reassessment.",
+    "example": "100−85=15.|100−85=15.",
+    "aliases": [
+      "bargain purchase",
+      "bargain purchase gain"
+    ],
+    "related": [
+      "fsa-goodwill"
+    ],
+    "refs": [
+      [
+        "Primary guidance",
+        "https://www.ifrs.org/issued-standards/list-of-standards/ifrs-3-business-combinations/"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "fsa",
+    "lesson": "assets-debt",
+    "id": "fsa-cgu",
+    "title": "Cash-generating unit · Đơn vị tạo tiền|Cash-generating unit",
+    "preview": "Nhóm asset nhỏ nhất tạo cash inflows phần lớn độc lập.|Smallest asset group generating largely independent cash inflows.",
+    "text": "Nhóm asset nhỏ nhất tạo cash inflows phần lớn độc lập.|Smallest asset group generating largely independent cash inflows.",
+    "example": "Một cửa hàng đủ independence.|An independently cash-generating store.",
+    "aliases": [
+      "cash-generating unit",
+      "CGU",
+      "CGUs"
+    ],
+    "related": [
+      "fsa-goodwill"
+    ],
+    "refs": [
+      [
+        "Primary guidance",
+        "https://www.ifrs.org/issued-standards/list-of-standards/ias-36-impairment-of-assets/"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "fsa",
+    "lesson": "assets-debt",
+    "id": "fsa-recoverable-amount",
+    "title": "Recoverable amount · Giá trị có thể thu hồi|Recoverable amount",
+    "preview": "Max value in use và fair value less costs of disposal theo IAS 36.|Maximum of value in use and fair value less costs of disposal under IAS 36.",
+    "text": "Max value in use và fair value less costs of disposal theo IAS 36.|Maximum of value in use and fair value less costs of disposal under IAS 36.",
+    "example": "VIU 130, FVLCD 135 → 135.|VIU 130, FVLCD 135 → 135.",
+    "aliases": [
+      "recoverable amount",
+      "value in use",
+      "fair value less costs of disposal"
+    ],
+    "related": [
+      "fsa-cgu"
+    ],
+    "refs": [
+      [
+        "Primary guidance",
+        "https://www.ifrs.org/issued-standards/list-of-standards/ias-36-impairment-of-assets/"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "fsa",
+    "lesson": "assets-debt",
+    "id": "fsa-goodwill-impairment",
+    "title": "Goodwill impairment · Suy giảm goodwill|Goodwill impairment",
+    "preview": "IAS 36 loss phân bổ goodwill trước, không reversal.|IAS 36 loss allocated to goodwill first, no reversal.",
+    "text": "IAS 36 loss phân bổ goodwill trước, không reversal.|IAS 36 loss allocated to goodwill first, no reversal.",
+    "example": "160−135=25 loss.|160−135=25 loss.",
+    "aliases": [
+      "goodwill impairment"
+    ],
+    "related": [
+      "fsa-recoverable-amount"
+    ],
+    "refs": [
+      [
+        "Primary guidance",
+        "https://www.ifrs.org/issued-standards/list-of-standards/ias-36-impairment-of-assets/"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "fsa",
+    "lesson": "assets-debt",
+    "id": "fsa-financial-instrument",
+    "title": "Financial instrument · Công cụ tài chính|Financial instrument",
+    "preview": "Contract tạo financial asset một bên và financial liability/equity bên khác.|Contract creating financial asset for one party and financial liability/equity for another.",
+    "text": "Contract tạo financial asset một bên và financial liability/equity bên khác.|Contract creating financial asset for one party and financial liability/equity for another.",
+    "example": "Bond holder asset, issuer liability.|Bond holder asset, issuer liability.",
+    "aliases": [
+      "financial instrument",
+      "financial instruments"
+    ],
+    "related": [
+      "financial-instrument-classification"
+    ],
+    "refs": [
+      [
+        "Primary guidance",
+        "https://www.ifrs.org/issued-standards/list-of-standards/ifrs-9-financial-instruments/"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "fsa",
+    "lesson": "assets-debt",
+    "id": "fsa-derecognition",
+    "title": "Derecognition · Xóa ghi nhận|Derecognition",
+    "preview": "Xóa asset/liability khi thỏa điều kiện chuẩn; không chỉ chuyển physical possession.|Remove asset/liability when standard criteria met, not merely possession transfer.",
+    "text": "Xóa asset/liability khi thỏa điều kiện chuẩn; không chỉ chuyển physical possession.|Remove asset/liability when standard criteria met, not merely possession transfer.",
+    "example": "Debt extinguished khi trả đủ.|Debt extinguished on repayment.",
+    "aliases": [
+      "derecognition",
+      "derecognize",
+      "derecognized"
+    ],
+    "related": [
+      "fsa-financial-instrument"
+    ],
+    "refs": [
+      [
+        "Primary guidance",
+        "https://www.ifrs.org/issued-standards/list-of-standards/ifrs-9-financial-instruments/"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "fsa",
+    "lesson": "assets-debt",
+    "id": "fsa-business-model-test",
+    "title": "Business model test · Kiểm mô hình quản lý tài sản|Business model test",
+    "preview": "IFRS 9 xét cách portfolio được quản lý: collect, collect and sell hoặc khác.|IFRS 9 assesses portfolio management: collect, collect and sell or other.",
+    "text": "IFRS 9 xét cách portfolio được quản lý: collect, collect and sell hoặc khác.|IFRS 9 assesses portfolio management: collect, collect and sell or other.",
+    "example": "Treasury portfolio hold to collect.|Treasury portfolio held to collect.",
+    "aliases": [
+      "business model test",
+      "hold to collect",
+      "collect and sell"
+    ],
+    "related": [
+      "sppi"
+    ],
+    "refs": [
+      [
+        "Primary guidance",
+        "https://www.ifrs.org/issued-standards/list-of-standards/ifrs-9-financial-instruments/"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "fsa",
+    "lesson": "assets-debt",
+    "id": "fsa-amortized-cost",
+    "title": "Amortized cost · Giá trị phân bổ|Amortized cost",
+    "preview": "Initial amount điều chỉnh principal, EIR amortization và applicable impairment.|Initial amount adjusted for principal, EIR amortization and applicable impairment.",
+    "text": "Initial amount điều chỉnh principal, EIR amortization và applicable impairment.|Initial amount adjusted for principal, EIR amortization and applicable impairment.",
+    "example": "95+5.7−4=96.7 gross.|95+5.7−4=96.7 gross.",
+    "aliases": [
+      "amortized cost",
+      "amortised cost"
+    ],
+    "related": [
+      "financial-instrument-classification"
+    ],
+    "refs": [
+      [
+        "Primary guidance",
+        "https://www.ifrs.org/issued-standards/list-of-standards/ifrs-9-financial-instruments/"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "fsa",
+    "lesson": "assets-debt",
+    "id": "fsa-eir",
+    "title": "Effective interest rate · Lãi suất thực tế|Effective interest rate",
+    "preview": "Rate chiết khấu cash flows theo quy tắc chuẩn về initial carrying amount.|Rate discounting cash flows to initial carrying amount under applicable rules.",
+    "text": "Rate chiết khấu cash flows theo quy tắc chuẩn về initial carrying amount.|Rate discounting cash flows to initial carrying amount under applicable rules.",
+    "example": "95×6%=5.7 interest.|95×6%=5.7 interest.",
+    "aliases": [
+      "effective interest rate",
+      "EIR",
+      "effective interest"
+    ],
+    "related": [
+      "fsa-amortized-cost"
+    ],
+    "refs": [
+      [
+        "Primary guidance",
+        "https://www.ifrs.org/issued-standards/list-of-standards/ifrs-9-financial-instruments/"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "fsa",
+    "lesson": "assets-debt",
+    "id": "fsa-debt-fvoci",
+    "title": "Debt FVOCI · Trái phiếu FVOCI|Debt FVOCI",
+    "preview": "Fair value carrying; interest/ECL P/L, OCI fair-value changes và recycle khi bán.|Fair-value carrying; interest/ECL in P/L, OCI fair-value changes recycled on sale.",
+    "text": "Fair value carrying; interest/ECL P/L, OCI fair-value changes và recycle khi bán.|Fair-value carrying; interest/ECL in P/L, OCI fair-value changes recycled on sale.",
+    "example": "Gain OCI 8 recycle upon sale.|Gain OCI eight recycled upon sale.",
+    "aliases": [
+      "debt FVOCI"
+    ],
+    "related": [
+      "financial-instrument-classification"
+    ],
+    "refs": [
+      [
+        "Primary guidance",
+        "https://www.ifrs.org/issued-standards/list-of-standards/ifrs-9-financial-instruments/"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "fsa",
+    "lesson": "assets-debt",
+    "id": "fsa-equity-fvoci",
+    "title": "Equity FVOCI · Cổ phiếu FVOCI|Equity FVOCI",
+    "preview": "Eligible non-trading equity initial irrevocable election; không recycle P/L khi bán.|Eligible non-trading equity irrevocable initial election; no P/L recycling on sale.",
+    "text": "Eligible non-trading equity initial irrevocable election; không recycle P/L khi bán.|Eligible non-trading equity irrevocable initial election; no P/L recycling on sale.",
+    "example": "OCI gain 8 remains outside P/L on disposal.|OCI gain eight remains outside P/L on disposal.",
+    "aliases": [
+      "equity FVOCI"
+    ],
+    "related": [
+      "fsa-debt-fvoci"
+    ],
+    "refs": [
+      [
+        "Primary guidance",
+        "https://www.ifrs.org/issued-standards/list-of-standards/ifrs-9-financial-instruments/"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "fsa",
+    "lesson": "assets-debt",
+    "id": "fsa-fvtpl",
+    "title": "Fair value through profit or loss · Giá trị hợp lý qua lãi/lỗ|Fair value through profit or loss",
+    "preview": "Fair-value movements ghi P/L theo category; hedge accounting có ngoại lệ.|Fair-value movements in P/L for category, subject to hedge rules.",
+    "text": "Fair-value movements ghi P/L theo category; hedge accounting có ngoại lệ.|Fair-value movements in P/L for category, subject to hedge rules.",
+    "example": "100→108, P/L gain 8.|100→108, P/L gain eight.",
+    "aliases": [
+      "FVTPL",
+      "fair value through profit or loss"
+    ],
+    "related": [
+      "financial-instrument-classification"
+    ],
+    "refs": [
+      [
+        "Primary guidance",
+        "https://www.ifrs.org/issued-standards/list-of-standards/ifrs-9-financial-instruments/"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "fsa",
+    "lesson": "assets-debt",
+    "id": "fsa-recycling",
+    "title": "Recycling · Tái phân loại OCI|Recycling",
+    "preview": "Chuyển cumulative OCI vào P/L khi chuẩn yêu cầu; equity FVOCI không recycle.|Reclassify cumulative OCI to P/L where required; equity FVOCI does not recycle.",
+    "text": "Chuyển cumulative OCI vào P/L khi chuẩn yêu cầu; equity FVOCI không recycle.|Reclassify cumulative OCI to P/L where required; equity FVOCI does not recycle.",
+    "example": "Debt FVOCI disposal recycles gain.|Debt FVOCI disposal recycles gain.",
+    "aliases": [
+      "recycle",
+      "recycling",
+      "recycled"
+    ],
+    "related": [
+      "fsa-debt-fvoci"
+    ],
+    "refs": [
+      [
+        "Primary guidance",
+        "https://www.ifrs.org/issued-standards/list-of-standards/ifrs-9-financial-instruments/"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "fsa",
+    "lesson": "assets-debt",
+    "id": "fsa-ecl",
+    "title": "Expected credit loss · Tổn thất tín dụng dự kiến|Expected credit loss",
+    "preview": "Probability-weighted discounted cash shortfalls, forward-looking theo IFRS 9.|Probability-weighted discounted cash shortfalls using forward-looking inputs under IFRS 9.",
+    "text": "Probability-weighted discounted cash shortfalls, forward-looking theo IFRS 9.|Probability-weighted discounted cash shortfalls using forward-looking inputs under IFRS 9.",
+    "example": "PD 2%, LGD 50%, EAD 100 → 1 simplified.|PD 2%, LGD 50%, EAD 100 → 1 simplified.",
+    "aliases": [
+      "ECL",
+      "expected credit loss",
+      "expected credit losses"
+    ],
+    "related": [
+      "fsa-amortized-cost"
+    ],
+    "refs": [
+      [
+        "Primary guidance",
+        "https://www.ifrs.org/issued-standards/list-of-standards/ifrs-9-financial-instruments/"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "fsa",
+    "lesson": "assets-debt",
+    "id": "fsa-sicr",
+    "title": "Significant increase in credit risk · Tăng đáng kể rủi ro tín dụng|Significant increase in credit risk",
+    "preview": "IFRS 9 trigger chuyển từ 12-month sang lifetime ECL khi áp dụng.|IFRS 9 trigger for lifetime rather than 12-month ECL where applicable.",
+    "text": "IFRS 9 trigger chuyển từ 12-month sang lifetime ECL khi áp dụng.|IFRS 9 trigger for lifetime rather than 12-month ECL where applicable.",
+    "example": "Credit deterioration after origination.|Credit deterioration after origination.",
+    "aliases": [
+      "significant increase in credit risk",
+      "lifetime ECL",
+      "12-month ECL"
+    ],
+    "related": [
+      "fsa-ecl"
+    ],
+    "refs": [
+      [
+        "Primary guidance",
+        "https://www.ifrs.org/issued-standards/list-of-standards/ifrs-9-financial-instruments/"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "fsa",
+    "lesson": "assets-debt",
+    "id": "fsa-credit-loss-allowance",
+    "title": "Credit-loss allowance · Dự phòng tổn thất tín dụng|Credit-loss allowance",
+    "preview": "Allowance giảm net carrying amortized-cost asset; debt FVOCI xử lý OCI riêng.|Allowance reduces amortized-cost net carrying value; debt FVOCI has separate OCI treatment.",
+    "text": "Allowance giảm net carrying amortized-cost asset; debt FVOCI xử lý OCI riêng.|Allowance reduces amortized-cost net carrying value; debt FVOCI has separate OCI treatment.",
+    "example": "AR 100−1=99.|AR 100−1=99.",
+    "aliases": [
+      "credit-loss allowance",
+      "allowance"
+    ],
+    "related": [
+      "fsa-ecl"
+    ],
+    "refs": [
+      [
+        "Primary guidance",
+        "https://www.ifrs.org/issued-standards/list-of-standards/ifrs-9-financial-instruments/"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "fsa",
+    "lesson": "assets-debt",
+    "id": "fsa-covenant",
+    "title": "Debt covenant · Điều khoản ràng buộc nợ|Debt covenant",
+    "preview": "Contractual constraint; breach có thể ảnh hưởng settlement right/classification.|Contractual constraint; breach may affect settlement rights and classification.",
+    "text": "Contractual constraint; breach có thể ảnh hưởng settlement right/classification.|Contractual constraint; breach may affect settlement rights and classification.",
+    "example": "Debt/EBITDA ceiling.|Debt/EBITDA ceiling.",
+    "aliases": [
+      "covenant",
+      "covenants",
+      "covenant breach"
+    ],
+    "related": [
+      "liquidity-solvency"
+    ],
+    "refs": [
+      [
+        "Primary guidance",
+        "https://www.ifrs.org/news-and-events/news/2022/10/iasb-amends-accounting-standard-to-improve-information-about-long-term-debt-with-covenants/"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "fsa",
+    "lesson": "assets-debt",
+    "id": "fsa-current-portion",
+    "title": "Current portion of long-term debt · Phần nợ dài hạn đến hạn ngắn hạn|Current portion of long-term debt",
+    "preview": "Phần classified current theo thời hạn, cycle và rights theo chuẩn.|Portion classified current under maturity, cycle and rights criteria.",
+    "text": "Phần classified current theo thời hạn, cycle và rights theo chuẩn.|Portion classified current under maturity, cycle and rights criteria.",
+    "example": "Debt 30 reclassified current after breach.|Debt 30 reclassified current after breach.",
+    "aliases": [
+      "current portion",
+      "right to defer settlement"
+    ],
+    "related": [
+      "fsa-covenant"
+    ],
+    "refs": [
+      [
+        "Primary guidance",
+        "https://www.ifrs.org/news-and-events/news/2022/10/iasb-amends-accounting-standard-to-improve-information-about-long-term-debt-with-covenants/"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "fsa",
+    "lesson": "assets-debt",
+    "id": "fsa-provision",
+    "title": "Provision · Nợ dự phòng|Provision",
+    "preview": "Liability timing/amount uncertain, ghi khi IAS 37 criteria đủ.|Liability uncertain in timing/amount, recognized when IAS 37 criteria met.",
+    "text": "Liability timing/amount uncertain, ghi khi IAS 37 criteria đủ.|Liability uncertain in timing/amount, recognized when IAS 37 criteria met.",
+    "example": "Lawsuit best estimate 12.|Lawsuit best estimate 12.",
+    "aliases": [
+      "provision",
+      "provisions"
+    ],
+    "related": [
+      "asset-liability"
+    ],
+    "refs": [
+      [
+        "Primary guidance",
+        "https://www.ifrs.org/issued-standards/list-of-standards/ias-37-provisions-contingent-liabilities-and-contingent-assets/"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "fsa",
+    "lesson": "assets-debt",
+    "id": "fsa-constructive-obligation",
+    "title": "Constructive obligation · Nghĩa vụ ngầm định|Constructive obligation",
+    "preview": "Hành vi tạo kỳ vọng hợp lệ ở bên khác rằng entity thực hiện trách nhiệm.|Conduct creates valid expectation in others that entity will discharge responsibility.",
+    "text": "Hành vi tạo kỳ vọng hợp lệ ở bên khác rằng entity thực hiện trách nhiệm.|Conduct creates valid expectation in others that entity will discharge responsibility.",
+    "example": "Established refund practice.|Established refund practice.",
+    "aliases": [
+      "constructive obligation"
+    ],
+    "related": [
+      "fsa-provision"
+    ],
+    "refs": [
+      [
+        "Primary guidance",
+        "https://www.ifrs.org/issued-standards/list-of-standards/ias-37-provisions-contingent-liabilities-and-contingent-assets/"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "fsa",
+    "lesson": "assets-debt",
+    "id": "fsa-contingent-liability",
+    "title": "Contingent liability · Nợ tiềm tàng|Contingent liability",
+    "preview": "Possible obligation hoặc present obligation không đủ recognition IAS 37, disclose trừ remote.|Possible obligation or present obligation failing IAS 37 recognition, disclose unless remote.",
+    "text": "Possible obligation hoặc present obligation không đủ recognition IAS 37, disclose trừ remote.|Possible obligation or present obligation failing IAS 37 recognition, disclose unless remote.",
+    "example": "Lawsuit possible not probable.|Possible, not probable lawsuit.",
+    "aliases": [
+      "contingent liability",
+      "contingent liabilities"
+    ],
+    "related": [
+      "fsa-provision"
+    ],
+    "refs": [
+      [
+        "Primary guidance",
+        "https://www.ifrs.org/issued-standards/list-of-standards/ias-37-provisions-contingent-liabilities-and-contingent-assets/"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "fsa",
+    "lesson": "assets-debt",
+    "id": "fsa-contingent-asset",
+    "title": "Contingent asset · Tài sản tiềm tàng|Contingent asset",
+    "preview": "Possible asset; disclose probable inflow, recognize khi virtually certain theo IAS 37.|Possible asset; disclose probable inflow, recognize when virtually certain under IAS 37.",
+    "text": "Possible asset; disclose probable inflow, recognize khi virtually certain theo IAS 37.|Possible asset; disclose probable inflow, recognize when virtually certain under IAS 37.",
+    "example": "Uncertain legal compensation claim.|Uncertain legal compensation claim.",
+    "aliases": [
+      "contingent asset",
+      "contingent assets"
+    ],
+    "related": [
+      "fsa-contingent-liability"
+    ],
+    "refs": [
+      [
+        "Primary guidance",
+        "https://www.ifrs.org/issued-standards/list-of-standards/ias-37-provisions-contingent-liabilities-and-contingent-assets/"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "fsa",
+    "lesson": "assets-debt",
+    "id": "fsa-defensive-interval",
+    "title": "Defensive interval ratio · Số ngày tự trang trải|Defensive interval ratio",
+    "preview": "Quick assets / daily cash expenditure theo convention đã nêu.|Quick assets divided by daily cash expenditure under stated convention.",
+    "text": "Quick assets / daily cash expenditure theo convention đã nêu.|Quick assets divided by daily cash expenditure under stated convention.",
+    "example": "60/2=30 days.|60/2=30 days.",
+    "aliases": [
+      "defensive interval",
+      "defensive interval ratio"
+    ],
+    "related": [
+      "liquidity-solvency"
+    ],
+    "refs": [
+      [
+        "Primary guidance",
+        "https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/analyzing-balance-sheets"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "fsa",
+    "lesson": "assets-debt",
+    "id": "fsa-debt-capital",
+    "title": "Debt-to-capital · Nợ trên tổng vốn|Debt-to-capital",
+    "preview": "Interest-bearing debt / (debt + equity), define scope consistently.|Interest-bearing debt divided by debt plus equity, consistent scope.",
+    "text": "Interest-bearing debt / (debt + equity), define scope consistently.|Interest-bearing debt divided by debt plus equity, consistent scope.",
+    "example": "90/190=47.37%.|90/190=47.37%.",
+    "aliases": [
+      "debt/capital",
+      "debt-to-capital"
+    ],
+    "related": [
+      "liquidity-solvency"
+    ],
+    "refs": [
+      [
+        "Primary guidance",
+        "https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/analyzing-balance-sheets"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "fsa",
+    "lesson": "assets-debt",
+    "id": "fsa-tangible-book",
+    "title": "Tangible book value · Giá trị sổ sách hữu hình|Tangible book value",
+    "preview": "Common book equity trừ goodwill và intangibles theo convention, có thể điều chỉnh tax.|Common book equity less goodwill and intangibles under stated convention, possibly tax-adjusted.",
+    "text": "Common book equity trừ goodwill và intangibles theo convention, có thể điều chỉnh tax.|Common book equity less goodwill and intangibles under stated convention, possibly tax-adjusted.",
+    "example": "100−30−20=50.|100−30−20=50.",
+    "aliases": [
+      "tangible book",
+      "TBV",
+      "TBVPS"
+    ],
+    "related": [
+      "fsa-goodwill"
+    ],
+    "refs": [
+      [
+        "Primary guidance",
+        "https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/analyzing-balance-sheets"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "fsa",
+    "lesson": "assets-debt",
+    "id": "fsa-book-value-per-share",
+    "title": "Book value per share · Giá trị sổ sách mỗi cổ phần|Book value per share",
+    "preview": "Equity attributable to ordinary holders / actual shares outstanding tại date.|Equity attributable to ordinary holders divided by actual outstanding shares at date.",
+    "text": "Equity attributable to ordinary holders / actual shares outstanding tại date.|Equity attributable to ordinary holders divided by actual outstanding shares at date.",
+    "example": "100/20=5.|100/20=5.",
+    "aliases": [
+      "BVPS",
+      "book value per share"
+    ],
+    "related": [
+      "fsa-tangible-book"
+    ],
+    "refs": [
+      [
+        "Primary guidance",
+        "https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/analyzing-balance-sheets"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "fsa",
+    "lesson": "assets-debt",
+    "id": "fsa-net-debt",
+    "title": "Net debt · Nợ ròng|Net debt",
+    "preview": "Interest-bearing debt trừ eligible cash/investments theo convention.|Interest-bearing debt less eligible cash/investments under stated convention.",
+    "text": "Interest-bearing debt trừ eligible cash/investments theo convention.|Interest-bearing debt less eligible cash/investments under stated convention.",
+    "example": "90−20−10=60.|90−20−10=60.",
+    "aliases": [
+      "net debt"
+    ],
+    "related": [
+      "fsa-debt-capital"
+    ],
+    "refs": [
+      [
+        "Primary guidance",
+        "https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/analyzing-balance-sheets"
+      ]
+    ],
+    "crossLink": true
   }
 ];
