@@ -6072,5 +6072,503 @@
     "explanation": "Growth và reinvestment phải consistent.|Growth and reinvestment must align."
   }
 ]];cf2.refs=[...new Set([...(cf2.refs||[]),...["fsaCashII","fsaFCFVal","fsaCashRatio","fsaCashErrata","fsaCashIAS7"]])];
+
+  // Batch 16: inventory analysis.
+  Object.assign(sources,{"fsaInventory":["CFA Institute · Inventories","https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/analysis-of-inventories"],"fsaIAS2":["IAS 2","https://www.ifrs.org/issued-standards/list-of-standards/ias-2-inventories/"],"fsaInventoryGAAP":["KPMG · IFRS vs US GAAP","https://kpmg.com/us/en/articles/2023/inventory-accounting.html"],"fsaInventoryOutline":["CFA Institute · 2027 outline","https://www.cfainstitute.org/sites/default/files/2027levelitopicoutline_online.pdf"],"fsaInventoryErrata":["CFA Institute · 2027 errata","https://www.cfainstitute.org/sites/default/files/docs/programs/cfa-program/candidate-resources/2027-cfa-program-level-1-notice.pdf"],"fsaInventoryTax":["IRS · Inventory methods","https://www.irs.gov/publications/p538"]});
+  const inv=chapters.fsa['assets-debt'];inv.sections.push(...[
+  {
+    "title": "6.1 — Bản chất và vòng đời tồn kho|6.1 — Inventory lifecycle",
+    "text": "Inventory là asset giữ để bán trong ordinary course, đang sản xuất để bán, hoặc materials/supplies sẽ tiêu dùng trong sản xuất hoặc cung cấp dịch vụ. Raw materials (RM) → work in progress (WIP) → finished goods (FG) → cost of goods sold (COGS) khi bán. Merchandising firm mua hàng hoàn chỉnh để resale; manufacturing firm chuyển raw materials, direct labor và allocated production overhead vào WIP/FG. Ví dụ RM đầu20 + mua80 − đưa vào sản xuất70 = RM cuối30; WIP đầu10 + materials70 + labor30 + overhead20 − cost of goods manufactured110 = WIP cuối20; FG đầu15 + COGM110 − COGS95 = FG cuối30. Tổng tồn kho cuối80. Cash timing khác expense timing; bán chịu ghi COGS dù cash chưa thu.|Inventory comprises assets held for ordinary-course sale, in production for sale, or materials/supplies consumed in production or services. Raw materials (RM) → work in progress (WIP) → finished goods (FG) → cost of goods sold (COGS) on sale. Merchandisers buy resale goods; manufacturers assign materials, direct labor and production overhead to WIP/FG. Opening RM20 + purchases80 − materials used70 = closing RM30; opening WIP10 + materials70 + labor30 + overhead20 − cost of goods manufactured110 = WIP20; opening FG15 + COGM110 − COGS95 = FG30. Closing total80. Cash timing differs from expense recognition; credit sales recognize COGS before collection."
+  },
+  {
+    "title": "6.2 — Chi phí nào được vốn hóa?|6.2 — Inventoriable costs and period costs",
+    "text": "IAS 2 cost gồm purchase price sau discounts/rebates, import duty và nonrecoverable taxes, transport/handling, conversion costs và other costs để đưa inventory đến location/condition hiện tại. Không gồm recoverable VAT, abnormal waste, storage không cần cho production stage, general admin không đóng góp và selling costs. Ví dụ invoice100, rebate5, freight8, nonrecoverable duty2: inventory105; quảng cáo6 expense riêng. Fixed production overhead phân bổ theo normal capacity: overhead120, normal output1.000, actual low600 do idle → 72 allocated, 48 expense; không tăng unit cost để hấp thụ toàn overhead. Nếu abnormal high production, giảm unit allocation để không ghi cao hơn actual costs. Variable overhead theo actual use. Borrowing costs chỉ vốn hóa qualifying inventory nếu IAS23 áp dụng, lưu ý scope exceptions.|IAS 2 cost includes purchase price net of discounts/rebates, import duties and nonrecoverable taxes, transport/handling, conversion and other costs bringing inventory to its present location/condition. Exclude recoverable VAT, abnormal waste, unnecessary storage, unrelated administration and selling costs. Invoice100, rebate5, freight8, nonrecoverable duty2 yields inventory105; advertising6 is separate expense. Fixed production overhead is allocated using normal capacity: overhead120, normal output1,000, unusually low output600 → allocate72, expense48; do not inflate unit cost to absorb idleness. At abnormally high production reduce unit allocation to avoid exceeding actual costs. Variable overhead uses actual production use. Borrowing costs apply to qualifying inventory only under IAS23 and its scope exceptions."
+  },
+  {
+    "title": "6.3 — Cost flow khác luồng hàng thực|6.3 — Cost flow versus physical flow",
+    "text": "Cost flow assumption phân bổ cost giữa sold units và ending inventory, không tự mô tả hàng nào được giao. Goods available for sale=beginning inventory+purchases (hoặc COGM trong finished-goods schedule); COGS=goods available−ending inventory trước các adjustment khác. Specific identification dùng noninterchangeable hoặc segregated projects, ví dụ hai máy riêng giá10 và16, bán máy16 → COGS16, ending10. Không chọn serial number tùy ý để điều khiển profit. IAS2 FIFO hoặc weighted average cho interchangeable inventory; LIFO không được IAS2 cho phép. US GAAP cho phép LIFO nếu phù hợp. Same nature/use cần consistent cost formula theo IAS2.|A cost flow assumption allocates costs to sold units and ending inventory, not necessarily physical shipment. Goods available=beginning inventory+purchases (or COGM in the finished-goods schedule); COGS=available−ending before other adjustments. Specific identification applies to noninterchangeable items or segregated projects: two individually tracked machines cost10 and16; sell the second → COGS16, ending10. Do not select serial numbers to engineer earnings. IAS2 permits FIFO or weighted average for interchangeable items, not LIFO. US GAAP permits LIFO when appropriate. IAS2 requires consistent formulas for similar nature/use."
+  },
+  {
+    "title": "6.4 — FIFO, LIFO và bình quân: case lạm phát|6.4 — FIFO, LIFO and weighted average: rising costs",
+    "text": "Giả định beginning100 units×10, purchase100×14, sau đó bán120×20; available200 units cost2.400, revenue2.400. FIFO: COGS100×10+20×14=1.280; ending80×14=1.120; gross profit1.120. LIFO: COGS100×14+20×10=1.600; ending80×10=800; gross profit800. Weighted average unit cost12: COGS1.440; ending960; gross profit960. Mỗi phương pháp COGS+ending=2.400; physical units và cash receipts/purchase payments giống nhau. Under rising costs, FIFO thường assets/profit cao hơn LIFO, không phải rule nếu layer liquidation, cost mix hoặc write-down khác.|Beginning100 units×10, purchase100×14, then sell120×20; available200 units cost2,400, revenue2,400. FIFO COGS1,280, ending1,120, gross profit1,120. LIFO COGS1,600, ending800, gross profit800. Weighted average unit cost12: COGS1,440, ending960, gross profit960. Each method reconciles COGS+ending to2,400; physical quantities and pre-tax customer/supplier cash flows are unchanged. Rising costs generally make FIFO assets/profit higher than LIFO, subject to layer liquidation, mix and write-downs."
+  },
+  {
+    "title": "6.5 — Case giảm phát và giá không đổi|6.5 — Falling and constant costs",
+    "text": "Đảo cost: beginning100×14, purchase100×10, bán120×20. FIFO COGS1.600, ending800, GP800; LIFO COGS1.280, ending1.120, GP1.120; weighted average COGS1.440, ending960, GP960. Khi all units cùng cost12, mọi method cho COGS1.440 và ending960. Inflation ở đây là acquisition unit cost của inventory, không nhất thiết CPI; mix và exchange rates có thể đổi cost. FIFO inventory thường gần recent costs; LIFO COGS thường gần recent costs, nhưng không khẳng định replacement cost chính xác nếu prices volatile.|Reverse costs: beginning100×14, purchase100×10, sell120×20. FIFO COGS1,600, ending800, GP800; LIFO COGS1,280, ending1,120, GP1,120; weighted average COGS1,440, ending960, GP960. With all units at12, all methods give COGS1,440 and ending960. Inflation refers to inventory acquisition costs, not necessarily CPI; product mix and FX matter. FIFO ending inventory and LIFO COGS often reflect more recent costs, not exact replacement costs in volatile markets."
+  },
+  {
+    "title": "6.6 — Periodic và perpetual inventory systems|6.6 — Periodic versus perpetual inventory",
+    "text": "Periodic cập nhật COGS cuối kỳ từ count; perpetual cập nhật từng giao dịch. FIFO thường giống nhau nếu transactions/cutoff nhất quán; LIFO và weighted average có thể khác. Timeline đầu100×10, bán60, mua100×14, bán60. Periodic LIFO COGS1.600, ending800; perpetual LIFO COGS60×10+60×14=1.440, ending40×10+40×14=960. Periodic average12: COGS1.440, ending960; moving average sau sale1 còn40×10, purchase100×14 → unit cost1.800/140=12,857143; sale2 cost771,4286; total COGS1.371,4286, ending1.028,5714. FIFO cả hai COGS1.280, ending1.120. Round cuối. Perpetual vẫn cần physical count/cycle counting để phát hiện shrinkage.|Periodic records COGS at period-end from counts; perpetual updates each transaction. FIFO normally agrees with consistent timing; LIFO and average may differ. Timeline opening100×10, sell60, buy100×14, sell60. Periodic LIFO COGS1,600, ending800; perpetual LIFO COGS600+840=1,440, ending960. Periodic average12 gives COGS1,440, ending960; moving average after first sale leaves40×10, purchase100×14 → unit cost1,800/140=12.857143; second sale771.4286; total COGS1,371.4286, ending1,028.5714. FIFO both1,280 and1,120. Round at end. Perpetual still needs physical counts/cycle counts for shrinkage."
+  },
+  {
+    "title": "6.7 — Thuế, lợi nhuận và dòng tiền|6.7 — Tax, profit and cash effects",
+    "text": "Case lạm phát ở trên, giả định cùng taxable costing method như book, tax25% trả ngay, không other expenses, opening inventory và equity giống nhau: FIFO tax280, NI840; LIFO tax200, NI600; average tax240, NI720. FIFO NI cao hơn LIFO240 nhưng CFO thấp hơn80 do cash tax; purchase/payment/customer cash giống nhau. Nếu all purchases paid1.400 và revenue collected2.400, CFO FIFO720, LIFO800, average760. Opening inventory1.000 đã mua kỳ trước; không trừ opening cost lần nữa khỏi cash. Nếu tax method không đổi giữa hai báo cáo hoặc tax chưa trả, cash tax advantage không tự phát sinh. US LIFO tax election có conformity requirements; đây là case giả định, không tư vấn thuế.|Rising-cost case, assume tax costing equals book costing, tax25% paid immediately, no other expenses and identical opening inventory/equity: FIFO tax280 and NI840; LIFO tax200 and NI600; average tax240 and NI720. FIFO NI exceeds LIFO by240 but CFO is80 lower due to cash tax; purchases/customer receipts unchanged. If all current purchases1,400 paid and revenue2,400 collected, CFO FIFO720, LIFO800, average760. Opening inventory1,000 was bought earlier, not another current cash outflow. If tax costing is unchanged or tax not paid, no automatic cash-tax benefit. US LIFO tax election has conformity requirements; illustrative, not tax advice."
+  },
+  {
+    "title": "6.8 — LIFO reserve và điều chỉnh FIFO|6.8 — LIFO reserve and FIFO conversion",
+    "text": "LIFO reserve R=FIFO inventory−LIFO inventory, nếu disclosed alternative là FIFO hoặc consistent approximation; không mặc định mọi reserve disclosure là FIFO. FIFO inventory=reported LIFO+R_end. Từ COGS=begin+purchases−end, COGS_FIFO=COGS_LIFO−(R_end−R_begin). Ví dụ R_begin200, R_end320, LIFO inventory800, LIFO COGS1.600: FIFO inventory1.120, COGS1.480. Tax25%: adjusted NI increase90; cumulative equity adjustment=320×.75=240, hypothetical DTL increase80 nếu tax base LIFO unchanged, no other differences. Đây là analytical restatement, không thay actual tax paid hay CFO. Nếu muốn hypothetical FIFO tax cash, model additional tax riêng; đừng đồng nhất adjustment NI với cash. Reserve âm hoặc falling cần kiểm price declines/liquidation/method scope.|LIFO reserve R=FIFO inventory−LIFO inventory when disclosed alternative is FIFO or consistent approximation; not every reserve uses FIFO. FIFO inventory=reported LIFO+R_end; from inventory identity, COGS_FIFO=COGS_LIFO−(R_end−R_begin). R_begin200, R_end320, LIFO inventory800, COGS1,600 → FIFO inventory1,120 and COGS1,480. At25% tax, adjusted NI increases90; cumulative equity adjustment320×.75=240 and hypothetical DTL80 if LIFO tax basis remains and no other differences. Analytical restatement does not change actual tax payments or CFO. Separately model hypothetical FIFO cash taxes if needed; NI adjustment is not cash. Negative/falling reserve warrants investigation of costs, liquidation and scope."
+  },
+  {
+    "title": "6.9 — LIFO liquidation và lợi nhuận tạm thời|6.9 — LIFO liquidation",
+    "text": "Khi sales vượt replenishment, older cost layers có thể vào COGS. Beginning layer100×5, buy60×12, sell100×20: LIFO COGS60×12+40×5=920; ending60×5=300. Nếu 100 units đều được thay thế ở current cost12, benchmark COGS1.200; reported GP1.080 so với benchmark800, excess280, tax25% → after-tax210. Đây là replacement-cost benchmark, không phải audited adjustment. Liquidation có thể do demand, supply constraints hoặc deliberate drawdown; không tự fraud. Reserve giảm có thể do falling prices dù quantity không giảm. Xem unit volumes, inventory layers, disclosed liquidation effect và recurring margin.|Selling more than replenishment may release older LIFO layers. Opening100×5, buy60×12, sell100×20: LIFO COGS60×12+40×5=920; ending60×5=300. At current replacement cost12 for all100 units, benchmark COGS1,200; reported GP1,080 versus benchmark800, excess280, after-tax210 at25%. Replacement-cost benchmark is not an audited adjustment. Liquidation may reflect demand, supply constraints or deliberate drawdown; not automatic fraud. Reserve decline may instead reflect falling prices. Inspect volumes, layers, disclosed liquidation effects and recurring margin."
+  },
+  {
+    "title": "6.10 — Net realizable value và IAS 2|6.10 — Net realizable value and IAS 2",
+    "text": "NRV=estimated selling price in ordinary course−estimated completion costs−costs necessary to make sale. Không phải fair value: NRV entity-specific, fair value market-participant measure. Cost100, expected price95, completion8, necessary selling costs7 → NRV80, write-down20; carrying80. IAS2 generally item-by-item, grouping chỉ phù hợp related similar items trong điều kiện nhất định, không offset profitable items tùy ý. Raw materials thường không write-down nếu finished goods dự kiến bán at/above cost; nếu cost finished goods vượt NRV, materials có thể write down, replacement cost có thể best available measure. Certain commodity broker-traders và producers có scope/measurement exceptions; case ordinary inventory.|NRV=estimated ordinary-course selling price−completion costs−costs necessary to sell. It differs from fair value: NRV is entity-specific. Cost100, price95, completion8, selling costs7 gives NRV80, write-down20 and carrying80. IAS2 normally tests item by item, with limited grouping of related similar items, not arbitrary offsetting. Materials are generally not written below cost when finished goods are expected to sell at/above cost; otherwise materials may be written down, replacement cost potentially the best measure. Certain commodity broker-traders and producers have measurement exceptions; this case concerns ordinary inventory."
+  },
+  {
+    "title": "6.11 — US GAAP: lower of cost or market|6.11 — US GAAP: LCNRV and LCM",
+    "text": "US GAAP inventory không dùng LIFO hoặc retail inventory method thường lower of cost and NRV. LIFO/retail method vẫn dùng lower of cost or market (LCM); market=replacement cost bounded by ceiling NRV và floor NRV−normal profit margin. Cost100, NRV90, normal profit15, floor75: replacement70 → market75, carrying75; replacement85 → market85; replacement110 → market90. Không dùng raw replacement cost nếu ngoài bounds. IFRS cùng cost100/NRV90 → carrying90. So peer phải kiểm method trước khi áp formula; không nói US GAAP luôn LCM.|US GAAP inventories outside LIFO/retail generally use lower of cost and NRV. LIFO/retail retain lower of cost or market (LCM); market is replacement cost bounded by NRV ceiling and NRV minus normal profit margin floor. Cost100, NRV90, normal profit15 gives floor75: replacement70 → market75, carrying75; replacement85 → market85; replacement110 → market90. Do not use replacement cost outside bounds. IFRS at cost100 and NRV90 gives carrying90. Check methods before comparison; US GAAP is not uniformly LCM."
+  },
+  {
+    "title": "6.12 — Write-down, reversal và tác động báo cáo|6.12 — Write-down, reversal and reporting effects",
+    "text": "IAS2 cost100, NRV75 → loss25, asset/equity giảm25 pre-tax, không cash chi mới; kỳ sau NRV90 khi goods còn held → reversal15, carrying90; NRV110 → reversal tối đa10 thêm, carrying100. Reversal giảm inventory expense kỳ đó. US GAAP annual-period write-down thường establishes new cost basis, không reverse khi recovery (interim guidance có nuance riêng). Giả định no tax, current assets150 incl inventory100, CL60: write-down25 làm CA125, current ratio2,5→2,0833; quick ratio (150−100)/60=.8333 unchanged nếu no other items. Indirect CFO: NI giảm25, net inventory decrease25 offset nếu dùng net change đúng; hoặc add loss và adjust inventory change excluding loss. Không add cả hai. Khi tax deductible, actual cash tax effect phụ thuộc tax rules/timing.|IAS2 cost100, NRV75 gives loss25, assets/equity down25 pre-tax, no new cash payment. Next NRV90 while held → reverse15, carrying90; NRV110 → further reversal limited to10, carrying100. Reversal reduces inventory expense. US GAAP annual write-down generally establishes a new cost basis, no recovery reversal (interim rules have nuances). No tax, current assets150 including inventory100, CL60: write-down25 lowers current ratio from2.5 to2.0833; quick ratio .8333 unchanged absent other items. Indirect CFO: NI down25 and net inventory decline25 offset when using net change, or add loss and exclude it from inventory adjustment. Never both. Cash-tax effects depend on deductibility/timing."
+  },
+  {
+    "title": "6.13 — Inventory turnover, DIO và so sánh|6.13 — Inventory turnover and days on hand",
+    "text": "Inventory turnover=COGS/average inventory; DIO=days in period/turnover, annual convention365. Case beginning1.000 cùng nhau: FIFO avg1.060, turnover1.280/1.060=1,2075, DIO302,2656; LIFO avg900, turnover1.600/900=1,7778, DIO205,3125. Không kết luận LIFO quản lý tốt hơn vì cùng physical flow. Gross margin FIFO46,67%, LIFO33,33%; average40%. DIO là cost-based proxy, không thời gian thực từng item. High turnover có thể do efficiency, stockouts hoặc write-down; CFA prerequisite errata 01/05/2026 làm rõ high inventory turnover ratio. Write-down có thể làm COGS tăng và average inventory giảm, turnover tăng mechanically tùy presentation. CCC=DIO+DSO−DPO; dùng consistent period và purchase denominator cho DPO nếu data có.|Turnover=COGS/average inventory; DIO=period days/turnover, annual convention365. Common beginning1,000: FIFO average1,060, turnover1.2075, DIO302.2656; LIFO average900, turnover1.7778, DIO205.3125. Do not infer superior operations from identical physical flows. Gross margins FIFO46.67%, LIFO33.33%, average40%. DIO is a cost proxy, not actual item age. High turnover can reflect efficiency, stockouts or write-downs; 1 May 2026 CFA prerequisite erratum clarifies the turnover label. Write-down may raise COGS and lower average inventory, mechanically raising turnover depending on presentation. CCC=DIO+DSO−DPO; align periods and use purchases for DPO when available."
+  },
+  {
+    "title": "6.14 — Thuyết minh, cutoff và quyền kiểm soát|6.14 — Disclosures, cutoff and ownership",
+    "text": "Đọc accounting policies, cost formula, carrying amounts theo category, expense recognized, write-down/reversal và reasons, inventory pledged; IAS2 có disclosure riêng cho inventory carried at fair value less costs to sell. US LIFO disclosures có thể cung cấp reserve và material liquidation effect. Consignment: goods gửi đại lý chưa transfer control vẫn có thể thuộc consignor; goods in transit xét contractual transfer terms/control, không chỉ warehouse location; cutoff kiểm goods received/shipped quanh year-end, invoice và returns. Shrinkage, obsolete stock, damaged goods và slow-moving SKUs cần count/aging và valuation. Không coi inventory pledged là unrestricted cash equivalent. Xem external demand, replacement costs, competitor pricing, production/utilization và supplier lead times.|Review policies, cost formulas, carrying amounts by class, expense recognized, write-downs/reversals and reasons, and pledges; IAS2 also addresses inventory at fair value less costs to sell. US LIFO disclosures may provide reserve and material liquidation effects. Consigned goods may remain with consignor economically; goods in transit depend on contractual transfer/control rather than warehouse location. Check year-end receipts, shipments, invoices and returns. Shrinkage, obsolete, damaged and slow-moving goods need counts/aging and valuation. Pledged inventory is not unrestricted cash. Cross-check demand, replacement costs, competitors, capacity utilization and supplier lead times."
+  },
+  {
+    "title": "6.15 — Case phân tích chất lượng tồn kho|6.15 — Inventory quality case",
+    "text": "Retailer sales100→110 (+10%), inventory40→60 (+50%), COGS70→77 (+10%). Year2 avg inventory50, turnover1,54, DIO237,01 nếu365 ngày. Growth inventory vượt sales có thể do stocking ahead, demand slowdown, lead times, inflation hoặc acquisition; không tự fraud. Kiểm RM/WIP/FG mix, stock aging, discounting, returns, sell-through và management guidance. Nếu estimated obsolete stock cost12 NRV4, potential IAS2 write-down8; no tax, ending inventory52, gross profit giảm8 nếu cost of sales presentation. Forecast purchases theo COGS+Δinventory trước noncash adjustments; tránh treating write-down as cash purchase. DCF: overstock kéo WCInv lên, giảm FCFF; liquidation có thể release cash một lần, không extrapolate. Phân biệt inventory book value, collateral value và realizable proceeds.|Retailer sales100→110 (+10%), inventory40→60 (+50%), COGS70→77 (+10%). Year2 average50, turnover1.54, DIO237.01 at365 days. Inventory outpacing sales may reflect stocking, demand slowdown, lead times, inflation or acquisitions; not automatic fraud. Review RM/WIP/FG mix, aging, discounts, returns, sell-through and guidance. Obsolete stock cost12 NRV4 implies possible IAS2 write-down8; no tax, ending52 and gross profit down8 if presented in COGS. Forecast purchases using COGS+inventory change before noncash adjustments; do not treat write-down as purchase cash. Excess stock raises WCInv and lowers FCFF; liquidation can release one-time cash. Distinguish carrying value, collateral and realizable proceeds."
+  }
+]);inv.practice=[...(inv.practice||[]),...[
+  {
+    "id": "q2027-fsa6-01",
+    "los": 1,
+    "question": "Invoice100, rebate5, freight8, nonrecoverable duty2. Inventory cost?|Invoice100, rebate5, freight8, nonrecoverable duty2. Inventory cost?",
+    "options": [
+      "115|115",
+      "105|105",
+      "95|95"
+    ],
+    "correct": 1,
+    "explanation": "100−5+8+2=105.|100−5+8+2=105."
+  },
+  {
+    "id": "q2027-fsa6-02",
+    "los": 1,
+    "question": "Fixed overhead120, normal capacity1000, actual600 do idle. Allocation?|Fixed overhead120, normal1000, actual600 due to idleness. Allocation?",
+    "options": [
+      "72|72",
+      "120|120",
+      "48|48"
+    ],
+    "correct": 0,
+    "explanation": "120/1000×600=72.|120/1000×600=72."
+  },
+  {
+    "id": "q2027-fsa6-03",
+    "los": 1,
+    "question": "Cost100, selling95, completion8, selling cost7. NRV?|Cost100, selling95, completion8, selling cost7. NRV?",
+    "options": [
+      "95|95",
+      "87|87",
+      "80|80"
+    ],
+    "correct": 2,
+    "explanation": "95−8−7=80.|95−8−7=80."
+  },
+  {
+    "id": "q2027-fsa6-04",
+    "los": 1,
+    "question": "IAS2 cost100, NRV80. Write-down?|IAS2 cost100, NRV80. Write-down?",
+    "options": [
+      "20|20",
+      "80|80",
+      "0|0"
+    ],
+    "correct": 0,
+    "explanation": "100−80=20.|100−80=20."
+  },
+  {
+    "id": "q2027-fsa6-05",
+    "los": 1,
+    "question": "US GAAP LIFO: cost100, NRV90, profit15, replacement70. Carrying?|US GAAP LIFO: cost100, NRV90, profit15, replacement70. Carrying?",
+    "options": [
+      "70|70",
+      "90|90",
+      "75|75"
+    ],
+    "correct": 2,
+    "explanation": "Floor75, ceiling90; market75.|Floor75, ceiling90; market75."
+  },
+  {
+    "id": "q2027-fsa6-06",
+    "los": 1,
+    "question": "US GAAP LIFO: cost100, NRV90, profit15, replacement110. Carrying?|US GAAP LIFO: cost100, NRV90, profit15, replacement110. Carrying?",
+    "options": [
+      "100|100",
+      "90|90",
+      "110|110"
+    ],
+    "correct": 1,
+    "explanation": "Ceiling NRV90.|Ceiling NRV90."
+  },
+  {
+    "id": "q2027-fsa6-07",
+    "los": 1,
+    "question": "IAS2 prior write-down100→75, new NRV90, goods still held. Reversal?|IAS2 prior write-down100→75, new NRV90, goods still held. Reversal?",
+    "options": [
+      "25|25",
+      "0|0",
+      "15|15"
+    ],
+    "correct": 2,
+    "explanation": "90−75=15.|90−75=15."
+  },
+  {
+    "id": "q2027-fsa6-08",
+    "los": 1,
+    "question": "IAS2 cost100, carrying75, recovered NRV110. Maximum reversal?|IAS2 cost100, carrying75, recovered NRV110. Maximum reversal?",
+    "options": [
+      "25|25",
+      "35|35",
+      "10|10"
+    ],
+    "correct": 0,
+    "explanation": "Capped at original cost.|Capped at original cost."
+  },
+  {
+    "id": "q2027-fsa6-09",
+    "los": 1,
+    "question": "US GAAP annual write-down, NRV hồi phục kỳ sau. Reversal thông thường?|US GAAP annual write-down, NRV recovers next period. General reversal?",
+    "options": [
+      "Luôn có|Always",
+      "Không|No",
+      "Tùy CEO|CEO discretion"
+    ],
+    "correct": 1,
+    "explanation": "New cost basis generally applies.|New cost basis generally applies."
+  },
+  {
+    "id": "q2027-fsa6-10",
+    "los": 1,
+    "question": "Write-down25, CA150, CL60, no tax. Current ratio mới?|Write-down25, CA150, CL60, no tax. New current ratio?",
+    "options": [
+      "2.5|2.5",
+      "2.9167|2.9167",
+      "2.0833|2.0833"
+    ],
+    "correct": 2,
+    "explanation": "125/60≈2.0833.|125/60≈2.0833."
+  },
+  {
+    "id": "q2027-fsa6-11",
+    "los": 1,
+    "question": "Write-down không có cash/tax effect. Indirect CFO dùng net inventory change, add loss riêng nữa?|Noncash write-down with no tax effect. Indirect CFO uses net inventory change; add loss separately?",
+    "options": [
+      "Có|Yes",
+      "Không|No",
+      "Chỉ khi NRV thấp|Only if NRV low"
+    ],
+    "correct": 1,
+    "explanation": "Tránh double count.|Avoid double counting."
+  },
+  {
+    "id": "q2027-fsa6-12",
+    "los": 2,
+    "question": "100×10, mua100×14, bán120. FIFO COGS?|100×10, buy100×14, sell120. FIFO COGS?",
+    "options": [
+      "1280|1280",
+      "1600|1600",
+      "1440|1440"
+    ],
+    "correct": 0,
+    "explanation": "100×10+20×14=1280.|100×10+20×14=1280."
+  },
+  {
+    "id": "q2027-fsa6-13",
+    "los": 2,
+    "question": "Cùng case. LIFO ending inventory?|Same case. LIFO ending inventory?",
+    "options": [
+      "1120|1120",
+      "960|960",
+      "800|800"
+    ],
+    "correct": 2,
+    "explanation": "80×10=800.|80×10=800."
+  },
+  {
+    "id": "q2027-fsa6-14",
+    "los": 2,
+    "question": "Cùng case. Weighted average COGS?|Same case. Weighted average COGS?",
+    "options": [
+      "1280|1280",
+      "1440|1440",
+      "1600|1600"
+    ],
+    "correct": 1,
+    "explanation": "120×12=1440.|120×12=1440."
+  },
+  {
+    "id": "q2027-fsa6-15",
+    "los": 2,
+    "question": "Falling costs opening100×14, buy100×10, sell120. FIFO ending?|Falling costs opening100×14, buy100×10, sell120. FIFO ending?",
+    "options": [
+      "800|800",
+      "1120|1120",
+      "960|960"
+    ],
+    "correct": 0,
+    "explanation": "80×10=800.|80×10=800."
+  },
+  {
+    "id": "q2027-fsa6-16",
+    "los": 2,
+    "question": "Opening100×10, sell60, buy100×14, sell60. Perpetual LIFO COGS?|Opening100×10, sell60, buy100×14, sell60. Perpetual LIFO COGS?",
+    "options": [
+      "1600|1600",
+      "1440|1440",
+      "1280|1280"
+    ],
+    "correct": 1,
+    "explanation": "600+840=1440.|600+840=1440."
+  },
+  {
+    "id": "q2027-fsa6-17",
+    "los": 2,
+    "question": "Same timeline. Moving average COGS?|Same timeline. Moving average COGS?",
+    "options": [
+      "1440|1440",
+      "1600|1600",
+      "1371.43|1371.43"
+    ],
+    "correct": 2,
+    "explanation": "600+60×1800/140≈1371.43.|600+60×1800/140≈1371.43."
+  },
+  {
+    "id": "q2027-fsa6-18",
+    "los": 2,
+    "question": "Rising cost case revenue2400, FIFO COGS1280, tax25%. NI?|Rising cost case revenue2400, FIFO COGS1280, tax25%. NI?",
+    "options": [
+      "840|840",
+      "600|600",
+      "1120|1120"
+    ],
+    "correct": 0,
+    "explanation": "(2400−1280)×.75=840.|(2400−1280)×.75=840."
+  },
+  {
+    "id": "q2027-fsa6-19",
+    "los": 2,
+    "question": "Cùng case LIFO tax200, FIFO tax280, same cash purchases/receipts, taxes paid. CFO LIFO cao hơn?|Same case, LIFO tax200 vs FIFO280. CFO LIFO higher by?",
+    "options": [
+      "320|320",
+      "240|240",
+      "80|80"
+    ],
+    "correct": 2,
+    "explanation": "280−200=80.|280−200=80."
+  },
+  {
+    "id": "q2027-fsa6-20",
+    "los": 2,
+    "question": "LIFO inventory800, ending reserve320. FIFO inventory?|LIFO inventory800, ending reserve320. FIFO inventory?",
+    "options": [
+      "1120|1120",
+      "480|480",
+      "800|800"
+    ],
+    "correct": 0,
+    "explanation": "800+320=1120.|800+320=1120."
+  },
+  {
+    "id": "q2027-fsa6-21",
+    "los": 2,
+    "question": "LIFO COGS1600, reserve200→320. FIFO COGS?|LIFO COGS1600, reserve200→320. FIFO COGS?",
+    "options": [
+      "1720|1720",
+      "1480|1480",
+      "1280|1280"
+    ],
+    "correct": 1,
+    "explanation": "1600−120=1480.|1600−120=1480."
+  },
+  {
+    "id": "q2027-fsa6-22",
+    "los": 2,
+    "question": "Reserve tăng120, tax25%. FIFO-adjusted NI tăng?|Reserve increases120, tax25%. FIFO-adjusted NI increase?",
+    "options": [
+      "120|120",
+      "90|90",
+      "30|30"
+    ],
+    "correct": 1,
+    "explanation": "120×.75=90.|120×.75=90."
+  },
+  {
+    "id": "q2027-fsa6-23",
+    "los": 2,
+    "question": "R_end320, tax25%, tax basis unchanged. Equity adjustment?|R_end320, tax25%, tax basis unchanged. Equity adjustment?",
+    "options": [
+      "80|80",
+      "320|320",
+      "240|240"
+    ],
+    "correct": 2,
+    "explanation": "320×.75=240.|320×.75=240."
+  },
+  {
+    "id": "q2027-fsa6-24",
+    "los": 2,
+    "question": "Opening100×5, buy60×12, sell100. LIFO liquidation COGS?|Opening100×5, buy60×12, sell100. LIFO liquidation COGS?",
+    "options": [
+      "920|920",
+      "1200|1200",
+      "500|500"
+    ],
+    "correct": 0,
+    "explanation": "60×12+40×5=920.|60×12+40×5=920."
+  },
+  {
+    "id": "q2027-fsa6-25",
+    "los": 2,
+    "question": "Case liquidation, replacement cost12, 100 sold. Reported GP uplift vs replacement benchmark?|Case liquidation, replacement cost12, 100 sold. Reported GP uplift vs replacement benchmark?",
+    "options": [
+      "920|920",
+      "40|40",
+      "280|280"
+    ],
+    "correct": 2,
+    "explanation": "1200−920=280.|1200−920=280."
+  },
+  {
+    "id": "q2027-fsa6-26",
+    "los": 3,
+    "question": "RM đầu20, purchases80, consumed70. Closing RM?|RM opening20, purchases80, used70. Closing RM?",
+    "options": [
+      "10|10",
+      "30|30",
+      "100|100"
+    ],
+    "correct": 1,
+    "explanation": "20+80−70=30.|20+80−70=30."
+  },
+  {
+    "id": "q2027-fsa6-27",
+    "los": 3,
+    "question": "WIP đầu10, production costs120, COGM110. Closing WIP?|Opening WIP10, production costs120, COGM110. Closing WIP?",
+    "options": [
+      "20|20",
+      "10|10",
+      "130|130"
+    ],
+    "correct": 0,
+    "explanation": "10+120−110=20.|10+120−110=20."
+  },
+  {
+    "id": "q2027-fsa6-28",
+    "los": 3,
+    "question": "COGS1600, average inventory900. Turnover?|COGS1600, average inventory900. Turnover?",
+    "options": [
+      "0.5625|0.5625",
+      "2|2",
+      "1.7778|1.7778"
+    ],
+    "correct": 2,
+    "explanation": "1600/900≈1.7778.|1600/900≈1.7778."
+  },
+  {
+    "id": "q2027-fsa6-29",
+    "los": 3,
+    "question": "Annual turnover1.54, 365 days. DIO?|Annual turnover1.54, 365 days. DIO?",
+    "options": [
+      "237.01|237.01",
+      "562.10|562.10",
+      "1.54|1.54"
+    ],
+    "correct": 0,
+    "explanation": "365/1.54≈237.01.|365/1.54≈237.01."
+  },
+  {
+    "id": "q2027-fsa6-30",
+    "los": 3,
+    "question": "High turnover sau write-down. Kết luận?|High turnover after write-down. Conclusion?",
+    "options": [
+      "Chắc chắn hiệu quả hơn|Definitely more efficient",
+      "Có thể do accounting, cần kiểm stockouts và aging|May reflect accounting; inspect stockouts and aging",
+      "Chắc chắn fraud|Definitely fraud"
+    ],
+    "correct": 1,
+    "explanation": "Cost/denominator effects matter.|Cost/denominator effects matter."
+  },
+  {
+    "id": "q2027-fsa6-31",
+    "los": 3,
+    "question": "Inventory+50%, sales+10%. Nên?|Inventory +50%, sales +10%. Action?",
+    "options": [
+      "Tự kết luận fraud|Assume fraud",
+      "Kiểm demand, price, mix và aging|Review demand, prices, mix and aging",
+      "Bỏ qua|Ignore"
+    ],
+    "correct": 1,
+    "explanation": "Red flag không phải proof.|Red flag is not proof."
+  },
+  {
+    "id": "q2027-fsa6-32",
+    "los": 3,
+    "question": "Goods consigned chưa transfer control. Ai thường giữ inventory?|Consigned goods before control transfer. Who usually retains inventory?",
+    "options": [
+      "Consignor|Consignor",
+      "Consignee always|Consignee always",
+      "Auditor|Auditor"
+    ],
+    "correct": 0,
+    "explanation": "Control determines recognition.|Control determines recognition."
+  },
+  {
+    "id": "q2027-fsa6-33",
+    "los": 3,
+    "question": "Pledged inventory có tự là unrestricted cash?|Is pledged inventory automatically unrestricted cash?",
+    "options": [
+      "Có|Yes",
+      "Có nếu audited|Yes if audited",
+      "Không|No"
+    ],
+    "correct": 2,
+    "explanation": "Review collateral and restrictions.|Review collateral and restrictions."
+  },
+  {
+    "id": "q2027-fsa6-34",
+    "los": 3,
+    "question": "CFA errata high inventory ratio nói rõ metric nào?|CFA erratum clarifies which inventory metric?",
+    "options": [
+      "Inventory/revenue only|Inventory/revenue only",
+      "Inventory turnover|Inventory turnover",
+      "Current ratio|Current ratio"
+    ],
+    "correct": 1,
+    "explanation": "Turnover ratio, not generic inventory ratio.|Turnover ratio, not generic inventory ratio."
+  },
+  {
+    "id": "q2027-fsa6-35",
+    "los": 3,
+    "question": "WCInv tăng do overstock, các yếu tố khác giữ nguyên. FCFF?|WCInv rises due to overstock, all else equal. FCFF?",
+    "options": [
+      "Giảm|Falls",
+      "Tăng|Rises",
+      "Không đổi|Unchanged"
+    ],
+    "correct": 0,
+    "explanation": "FCFF subtracts WCInv.|FCFF subtracts WCInv."
+  },
+  {
+    "id": "q2027-fsa6-36",
+    "los": 3,
+    "question": "LIFO reserve giảm. Có chắc liquidation?|LIFO reserve falls. Is liquidation certain?",
+    "options": [
+      "Có luôn|Always",
+      "Chỉ khi tax0|Only if tax zero",
+      "Không; price declines cũng có thể|No; prices may also fall"
+    ],
+    "correct": 2,
+    "explanation": "Inspect layer and price disclosures.|Inspect layer and price disclosures."
+  }
+]];inv.refs=[...new Set([...(inv.refs||[]),...["fsaInventory","fsaIAS2","fsaInventoryGAAP","fsaInventoryOutline","fsaInventoryErrata","fsaInventoryTax"]])];
   window.CFA_TEXTBOOK={chapters,sources,formulas,formatEquation};
 })();

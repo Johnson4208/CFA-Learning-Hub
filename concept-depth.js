@@ -13508,5 +13508,753 @@ window.CFA_CONCEPT_DEPTH=[
       ]
     ],
     "crossLink": true
+  },
+  {
+    "course": "fsa",
+    "lesson": "assets-debt",
+    "id": "fsa-raw-materials",
+    "title": "Raw materials · Nguyên vật liệu|Raw materials",
+    "preview": "Inputs chưa đưa vào production; khác WIP và FG.|Inputs not yet put into production, distinct from WIP and FG.",
+    "text": "Inputs chưa đưa vào production; khác WIP và FG.|Inputs not yet put into production, distinct from WIP and FG.",
+    "example": "20+80−70=30.|20+80−70=30.",
+    "aliases": [
+      "raw materials",
+      "RM"
+    ],
+    "related": [
+      "inventory-cost"
+    ],
+    "refs": [
+      [
+        "Study reference",
+        "https://www.ifrs.org/issued-standards/list-of-standards/ias-2-inventories/"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "fsa",
+    "lesson": "assets-debt",
+    "id": "fsa-work-in-progress",
+    "title": "Work in progress (WIP) · Sản phẩm dở dang|Work in progress (WIP)",
+    "preview": "Costs tích lũy cho goods chưa hoàn thành.|Accumulated costs of unfinished goods.",
+    "text": "Costs tích lũy cho goods chưa hoàn thành.|Accumulated costs of unfinished goods.",
+    "example": "10+70+30+20−110=20.|10+70+30+20−110=20.",
+    "aliases": [
+      "work in progress",
+      "work-in-progress",
+      "WIP"
+    ],
+    "related": [
+      "fsa-raw-materials"
+    ],
+    "refs": [
+      [
+        "Study reference",
+        "https://www.ifrs.org/issued-standards/list-of-standards/ias-2-inventories/"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "fsa",
+    "lesson": "assets-debt",
+    "id": "fsa-finished-goods",
+    "title": "Finished goods · Thành phẩm|Finished goods",
+    "preview": "Goods hoàn thành, held for sale.|Completed goods held for sale.",
+    "text": "Goods hoàn thành, held for sale.|Completed goods held for sale.",
+    "example": "15+110−95=30.|15+110−95=30.",
+    "aliases": [
+      "finished goods",
+      "FG"
+    ],
+    "related": [
+      "fsa-work-in-progress"
+    ],
+    "refs": [
+      [
+        "Study reference",
+        "https://www.ifrs.org/issued-standards/list-of-standards/ias-2-inventories/"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "fsa",
+    "lesson": "assets-debt",
+    "id": "fsa-cogm",
+    "title": "Cost of goods manufactured (COGM) · Giá thành sản phẩm hoàn thành|Cost of goods manufactured (COGM)",
+    "preview": "Beginning WIP + production costs − ending WIP; transfer sang FG.|Beginning WIP plus production costs less ending WIP, transferred to FG.",
+    "text": "Beginning WIP + production costs − ending WIP; transfer sang FG.|Beginning WIP plus production costs less ending WIP, transferred to FG.",
+    "example": "10+120−20=110.|10+120−20=110.",
+    "aliases": [
+      "COGM",
+      "cost of goods manufactured"
+    ],
+    "related": [
+      "fsa-work-in-progress"
+    ],
+    "refs": [
+      [
+        "Study reference",
+        "https://www.ifrs.org/issued-standards/list-of-standards/ias-2-inventories/"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "fsa",
+    "lesson": "assets-debt",
+    "id": "fsa-cogs",
+    "title": "Cost of goods sold (COGS) · Giá vốn hàng bán|Cost of goods sold (COGS)",
+    "preview": "Cost assigned to sold goods, không nhất thiết cash paid kỳ này.|Cost assigned to goods sold, not necessarily current-period cash paid.",
+    "text": "Cost assigned to sold goods, không nhất thiết cash paid kỳ này.|Cost assigned to goods sold, not necessarily current-period cash paid.",
+    "example": "FIFO COGS1,280.|FIFO COGS1,280.",
+    "aliases": [
+      "COGS",
+      "cost of goods sold",
+      "cost of sales"
+    ],
+    "related": [
+      "inventory-cost"
+    ],
+    "refs": [
+      [
+        "Study reference",
+        "https://www.ifrs.org/issued-standards/list-of-standards/ias-2-inventories/"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "fsa",
+    "lesson": "assets-debt",
+    "id": "fsa-inventoriable-costs",
+    "title": "Inventoriable costs · Chi phí cấu thành tồn kho|Inventoriable costs",
+    "preview": "Eligible purchase/conversion/other costs to present location/condition; expense khi sold hoặc written down.|Eligible costs bringing inventory to present location/condition; expensed on sale or write-down.",
+    "text": "Eligible purchase/conversion/other costs to present location/condition; expense khi sold hoặc written down.|Eligible costs bringing inventory to present location/condition; expensed on sale or write-down.",
+    "example": "Invoice100−rebate5+freight8+duty2=105.|Invoice100−rebate5+freight8+duty2=105.",
+    "aliases": [
+      "inventoriable costs",
+      "conversion costs",
+      "purchase costs"
+    ],
+    "related": [
+      "inventory-cost"
+    ],
+    "refs": [
+      [
+        "Study reference",
+        "https://www.ifrs.org/issued-standards/list-of-standards/ias-2-inventories/"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "fsa",
+    "lesson": "assets-debt",
+    "id": "fsa-period-cost",
+    "title": "Period cost · Chi phí trong kỳ|Period cost",
+    "preview": "Cost không đủ asset criteria, expense kỳ phát sinh/tiêu dùng theo chuẩn.|Cost not qualifying as inventory, expensed when incurred/consumed under applicable rules.",
+    "text": "Cost không đủ asset criteria, expense kỳ phát sinh/tiêu dùng theo chuẩn.|Cost not qualifying as inventory, expensed when incurred/consumed under applicable rules.",
+    "example": "Advertising6.|Advertising6.",
+    "aliases": [
+      "period cost",
+      "period costs",
+      "selling costs"
+    ],
+    "related": [
+      "fsa-inventoriable-costs"
+    ],
+    "refs": [
+      [
+        "Study reference",
+        "https://www.ifrs.org/issued-standards/list-of-standards/ias-2-inventories/"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "fsa",
+    "lesson": "assets-debt",
+    "id": "fsa-normal-capacity",
+    "title": "Normal capacity · Công suất bình thường|Normal capacity",
+    "preview": "Expected average production under normal conditions; fixed overhead allocation không inflated do low output.|Expected average normal production; avoid inflating fixed overhead per unit during low output.",
+    "text": "Expected average production under normal conditions; fixed overhead allocation không inflated do low output.|Expected average normal production; avoid inflating fixed overhead per unit during low output.",
+    "example": "120/1000×600=72.|120/1000×600=72.",
+    "aliases": [
+      "normal capacity",
+      "fixed production overhead"
+    ],
+    "related": [
+      "fsa-inventoriable-costs"
+    ],
+    "refs": [
+      [
+        "Study reference",
+        "https://www.ifrs.org/issued-standards/list-of-standards/ias-2-inventories/"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "fsa",
+    "lesson": "assets-debt",
+    "id": "fsa-abnormal-waste",
+    "title": "Abnormal waste · Hao phí bất thường|Abnormal waste",
+    "preview": "Abnormal materials/labor/production costs expense, không capitalize inventory.|Abnormal production waste expensed rather than capitalized into inventory.",
+    "text": "Abnormal materials/labor/production costs expense, không capitalize inventory.|Abnormal production waste expensed rather than capitalized into inventory.",
+    "example": "Idle overhead48.|Idle overhead48.",
+    "aliases": [
+      "abnormal waste",
+      "idle capacity"
+    ],
+    "related": [
+      "fsa-normal-capacity"
+    ],
+    "refs": [
+      [
+        "Study reference",
+        "https://www.ifrs.org/issued-standards/list-of-standards/ias-2-inventories/"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "fsa",
+    "lesson": "assets-debt",
+    "id": "fsa-goods-available",
+    "title": "Goods available for sale · Hàng sẵn để bán|Goods available for sale",
+    "preview": "Opening inventory plus purchases/COGM before allocations to COGS/ending.|Opening inventory plus purchases/COGM before COGS/ending allocation.",
+    "text": "Opening inventory plus purchases/COGM before allocations to COGS/ending.|Opening inventory plus purchases/COGM before COGS/ending allocation.",
+    "example": "1000+1400=2400.|1000+1400=2400.",
+    "aliases": [
+      "goods available for sale"
+    ],
+    "related": [
+      "fsa-cogs"
+    ],
+    "refs": [
+      [
+        "Study reference",
+        "https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/analysis-of-inventories"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "fsa",
+    "lesson": "assets-debt",
+    "id": "fsa-specific-identification",
+    "title": "Specific identification · Đích danh|Specific identification",
+    "preview": "Assign specific cost to individually identifiable noninterchangeable goods/projects.|Assign actual specific costs to noninterchangeable items/projects.",
+    "text": "Assign specific cost to individually identifiable noninterchangeable goods/projects.|Assign actual specific costs to noninterchangeable items/projects.",
+    "example": "Sell machine costing16.|Sell machine costing16.",
+    "aliases": [
+      "specific identification"
+    ],
+    "related": [
+      "fsa-goods-available"
+    ],
+    "refs": [
+      [
+        "Study reference",
+        "https://www.ifrs.org/issued-standards/list-of-standards/ias-2-inventories/"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "fsa",
+    "lesson": "assets-debt",
+    "id": "fsa-fifo",
+    "title": "First-in, first-out (FIFO) · Nhập trước xuất trước|First-in, first-out (FIFO)",
+    "preview": "Older cost layers go to COGS first; ending generally recent costs.|Assign oldest costs first; ending generally reflects recent costs.",
+    "text": "Older cost layers go to COGS first; ending generally recent costs.|Assign oldest costs first; ending generally reflects recent costs.",
+    "example": "100×10+20×14=1280.|100×10+20×14=1280.",
+    "aliases": [
+      "FIFO",
+      "first-in, first-out"
+    ],
+    "related": [
+      "fsa-goods-available"
+    ],
+    "refs": [
+      [
+        "Study reference",
+        "https://www.ifrs.org/issued-standards/list-of-standards/ias-2-inventories/"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "fsa",
+    "lesson": "assets-debt",
+    "id": "fsa-lifo",
+    "title": "Last-in, first-out (LIFO) · Nhập sau xuất trước|Last-in, first-out (LIFO)",
+    "preview": "Recent layers allocated first; US GAAP permits, IFRS prohibits.|Recent layers allocated first; permitted under US GAAP, prohibited under IFRS.",
+    "text": "Recent layers allocated first; US GAAP permits, IFRS prohibits.|Recent layers allocated first; permitted under US GAAP, prohibited under IFRS.",
+    "example": "100×14+20×10=1600.|100×14+20×10=1600.",
+    "aliases": [
+      "LIFO",
+      "last-in, first-out"
+    ],
+    "related": [
+      "fsa-fifo"
+    ],
+    "refs": [
+      [
+        "Study reference",
+        "https://kpmg.com/us/en/articles/2023/inventory-accounting.html"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "fsa",
+    "lesson": "assets-debt",
+    "id": "fsa-weighted-average-cost",
+    "title": "Weighted average cost · Bình quân gia quyền|Weighted average cost",
+    "preview": "Total available cost divided by units in relevant pool/period.|Total available cost divided by units in applicable pool/period.",
+    "text": "Total available cost divided by units in relevant pool/period.|Total available cost divided by units in applicable pool/period.",
+    "example": "2400/200=12.|2400/200=12.",
+    "aliases": [
+      "weighted average cost",
+      "weighted average",
+      "weighted-average cost"
+    ],
+    "related": [
+      "fsa-fifo"
+    ],
+    "refs": [
+      [
+        "Study reference",
+        "https://www.ifrs.org/issued-standards/list-of-standards/ias-2-inventories/"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "fsa",
+    "lesson": "assets-debt",
+    "id": "fsa-periodic-inventory",
+    "title": "Periodic inventory system · Kiểm kê định kỳ|Periodic inventory system",
+    "preview": "COGS determined at period-end from inventory records/count.|COGS determined at period-end using inventory records/counts.",
+    "text": "COGS determined at period-end from inventory records/count.|COGS determined at period-end using inventory records/counts.",
+    "example": "Periodic LIFO1600 in timeline.|Periodic LIFO1600 in timeline.",
+    "aliases": [
+      "periodic inventory",
+      "periodic LIFO",
+      "periodic average",
+      "periodic system"
+    ],
+    "related": [
+      "fsa-goods-available"
+    ],
+    "refs": [
+      [
+        "Study reference",
+        "https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/analysis-of-inventories"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "fsa",
+    "lesson": "assets-debt",
+    "id": "fsa-perpetual-inventory",
+    "title": "Perpetual inventory system · Kê khai thường xuyên|Perpetual inventory system",
+    "preview": "Inventory and cost updated transaction by transaction, still needs counts.|Inventory and cost updated each transaction, physical counts remain necessary.",
+    "text": "Inventory and cost updated transaction by transaction, still needs counts.|Inventory and cost updated each transaction, physical counts remain necessary.",
+    "example": "Perpetual LIFO1440.|Perpetual LIFO1440.",
+    "aliases": [
+      "perpetual inventory",
+      "perpetual LIFO",
+      "perpetual system"
+    ],
+    "related": [
+      "fsa-periodic-inventory"
+    ],
+    "refs": [
+      [
+        "Study reference",
+        "https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/analysis-of-inventories"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "fsa",
+    "lesson": "assets-debt",
+    "id": "fsa-moving-average",
+    "title": "Moving average cost · Bình quân di động|Moving average cost",
+    "preview": "Recompute weighted unit cost after each purchase under perpetual system.|Recompute weighted unit cost after purchases in a perpetual system.",
+    "text": "Recompute weighted unit cost after each purchase under perpetual system.|Recompute weighted unit cost after purchases in a perpetual system.",
+    "example": "1800/140≈12.8571.|1800/140≈12.8571.",
+    "aliases": [
+      "moving average",
+      "moving average cost"
+    ],
+    "related": [
+      "fsa-weighted-average-cost"
+    ],
+    "refs": [
+      [
+        "Study reference",
+        "https://www.ifrs.org/issued-standards/list-of-standards/ias-2-inventories/"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "fsa",
+    "lesson": "assets-debt",
+    "id": "fsa-lifo-reserve",
+    "title": "LIFO reserve · Chênh lệch LIFO–FIFO|LIFO reserve",
+    "preview": "Alternative-cost inventory minus LIFO inventory, verify disclosed basis; FIFO adjustment uses reserve change.|Alternative-cost inventory less LIFO inventory, verify basis; FIFO adjustment uses reserve change.",
+    "text": "Alternative-cost inventory minus LIFO inventory, verify disclosed basis; FIFO adjustment uses reserve change.|Alternative-cost inventory less LIFO inventory, verify basis; FIFO adjustment uses reserve change.",
+    "example": "R_end320−R_begin200=120.|R_end320−R_begin200=120.",
+    "aliases": [
+      "LIFO reserve",
+      "reserve change"
+    ],
+    "related": [
+      "fsa-lifo"
+    ],
+    "refs": [
+      [
+        "Study reference",
+        "https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/analysis-of-inventories"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "fsa",
+    "lesson": "assets-debt",
+    "id": "fsa-lifo-liquidation",
+    "title": "LIFO liquidation · Giải phóng lớp giá LIFO cũ|LIFO liquidation",
+    "preview": "Drawdown can release old layers into COGS; may temporarily boost profit in rising costs.|Drawdown can release old layers into COGS, temporarily boosting profit when costs rise.",
+    "text": "Drawdown can release old layers into COGS; may temporarily boost profit in rising costs.|Drawdown can release old layers into COGS, temporarily boosting profit when costs rise.",
+    "example": "40 older units at5 vs current12.|40 older units at5 vs current12.",
+    "aliases": [
+      "LIFO liquidation",
+      "layer liquidation"
+    ],
+    "related": [
+      "fsa-lifo-reserve"
+    ],
+    "refs": [
+      [
+        "Study reference",
+        "https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/analysis-of-inventories"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "fsa",
+    "lesson": "assets-debt",
+    "id": "fsa-replacement-cost",
+    "title": "Replacement cost · Chi phí thay thế|Replacement cost",
+    "preview": "Cost to acquire comparable inventory currently; distinct from historical cost/NRV.|Current cost to acquire comparable inventory, distinct from historical cost and NRV.",
+    "text": "Cost to acquire comparable inventory currently; distinct from historical cost/NRV.|Current cost to acquire comparable inventory, distinct from historical cost and NRV.",
+    "example": "Current unit cost12.|Current unit cost12.",
+    "aliases": [
+      "replacement cost"
+    ],
+    "related": [
+      "fsa-lifo-liquidation"
+    ],
+    "refs": [
+      [
+        "Study reference",
+        "https://kpmg.com/us/en/articles/2023/inventory-accounting.html"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "fsa",
+    "lesson": "assets-debt",
+    "id": "fsa-nrv",
+    "title": "Net realizable value (NRV) · Giá trị thuần có thể thực hiện|Net realizable value (NRV)",
+    "preview": "Estimated ordinary selling price less completion and selling costs; entity-specific.|Estimated ordinary selling price less completion and selling costs; entity-specific.",
+    "text": "Estimated ordinary selling price less completion and selling costs; entity-specific.|Estimated ordinary selling price less completion and selling costs; entity-specific.",
+    "example": "95−8−7=80.|95−8−7=80.",
+    "aliases": [
+      "NRV",
+      "net realizable value",
+      "net realisable value"
+    ],
+    "related": [
+      "inventory-cost"
+    ],
+    "refs": [
+      [
+        "Study reference",
+        "https://www.ifrs.org/issued-standards/list-of-standards/ias-2-inventories/"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "fsa",
+    "lesson": "assets-debt",
+    "id": "fsa-lcnrv",
+    "title": "Lower of cost and NRV · Giá thấp hơn giữa giá gốc và NRV|Lower of cost and NRV",
+    "preview": "Compare eligible inventory cost with NRV; recognize necessary write-down.|Compare inventory cost with NRV and recognize required write-down.",
+    "text": "Compare eligible inventory cost with NRV; recognize necessary write-down.|Compare inventory cost with NRV and recognize required write-down.",
+    "example": "Cost100, NRV80 →80.|Cost100, NRV80 →80.",
+    "aliases": [
+      "lower of cost and NRV",
+      "lower of cost and net realizable value",
+      "LCNRV"
+    ],
+    "related": [
+      "fsa-nrv"
+    ],
+    "refs": [
+      [
+        "Study reference",
+        "https://www.ifrs.org/issued-standards/list-of-standards/ias-2-inventories/"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "fsa",
+    "lesson": "assets-debt",
+    "id": "fsa-lcm",
+    "title": "Lower of cost or market · Giá thấp hơn giữa giá gốc và thị trường|Lower of cost or market",
+    "preview": "US GAAP LIFO/retail use bounded replacement cost as market.|US GAAP LIFO/retail use replacement cost bounded by ceiling/floor.",
+    "text": "US GAAP LIFO/retail use bounded replacement cost as market.|US GAAP LIFO/retail use replacement cost bounded by ceiling/floor.",
+    "example": "Cost100, market75 →75.|Cost100, market75 →75.",
+    "aliases": [
+      "lower of cost or market",
+      "LCM"
+    ],
+    "related": [
+      "fsa-nrv"
+    ],
+    "refs": [
+      [
+        "Study reference",
+        "https://kpmg.com/us/en/articles/2023/inventory-accounting.html"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "fsa",
+    "lesson": "assets-debt",
+    "id": "fsa-market-ceiling-floor",
+    "title": "Market ceiling and floor · Trần và sàn giá thị trường|Market ceiling and floor",
+    "preview": "LCM ceiling NRV; floor NRV less normal profit margin; constrain replacement cost.|LCM ceiling NRV, floor NRV less normal profit; bound replacement cost.",
+    "text": "LCM ceiling NRV; floor NRV less normal profit margin; constrain replacement cost.|LCM ceiling NRV, floor NRV less normal profit; bound replacement cost.",
+    "example": "NRV90, profit15 → floor75.|NRV90, profit15 → floor75.",
+    "aliases": [
+      "ceiling",
+      "normal profit margin",
+      "market floor"
+    ],
+    "related": [
+      "fsa-lcm"
+    ],
+    "refs": [
+      [
+        "Study reference",
+        "https://kpmg.com/us/en/articles/2023/inventory-accounting.html"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "fsa",
+    "lesson": "assets-debt",
+    "id": "fsa-inventory-write-down",
+    "title": "Inventory write-down · Ghi giảm tồn kho|Inventory write-down",
+    "preview": "Recognize loss when applicable recoverable measurement below cost, no new cash payment.|Recognize loss when applicable inventory measurement falls below cost; no new cash payment.",
+    "text": "Recognize loss when applicable recoverable measurement below cost, no new cash payment.|Recognize loss when applicable inventory measurement falls below cost; no new cash payment.",
+    "example": "100−75=25.|100−75=25.",
+    "aliases": [
+      "inventory write-down",
+      "write-down",
+      "write-downs"
+    ],
+    "related": [
+      "fsa-lcnrv"
+    ],
+    "refs": [
+      [
+        "Study reference",
+        "https://www.ifrs.org/issued-standards/list-of-standards/ias-2-inventories/"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "fsa",
+    "lesson": "assets-debt",
+    "id": "fsa-inventory-reversal",
+    "title": "Inventory write-down reversal · Hoàn nhập ghi giảm tồn kho|Inventory write-down reversal",
+    "preview": "IAS2 reverses qualifying recovery capped at original write-down; US GAAP generally no annual reversal.|IAS2 reverses qualifying recovery up to prior write-down; US GAAP generally prohibits annual reversal.",
+    "text": "IAS2 reverses qualifying recovery capped at original write-down; US GAAP generally no annual reversal.|IAS2 reverses qualifying recovery up to prior write-down; US GAAP generally prohibits annual reversal.",
+    "example": "75→90 gives reversal15.|75→90 gives reversal15.",
+    "aliases": [
+      "inventory reversal",
+      "reversal",
+      "reverse"
+    ],
+    "related": [
+      "fsa-inventory-write-down"
+    ],
+    "refs": [
+      [
+        "Study reference",
+        "https://kpmg.com/us/en/articles/2023/inventory-accounting.html"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "fsa",
+    "lesson": "assets-debt",
+    "id": "fsa-inventory-turnover",
+    "title": "Inventory turnover · Vòng quay tồn kho|Inventory turnover",
+    "preview": "COGS/average inventory; affected by cost formula and write-downs.|COGS divided by average inventory; sensitive to costing and write-downs.",
+    "text": "COGS/average inventory; affected by cost formula and write-downs.|COGS divided by average inventory; sensitive to costing and write-downs.",
+    "example": "1600/900=1.7778.|1600/900=1.7778.",
+    "aliases": [
+      "inventory turnover",
+      "turnover ratio"
+    ],
+    "related": [
+      "fsa-cogs"
+    ],
+    "refs": [
+      [
+        "Study reference",
+        "https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/analysis-of-inventories"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "fsa",
+    "lesson": "assets-debt",
+    "id": "fsa-dio",
+    "title": "Days inventory outstanding (DIO) · Số ngày tồn kho|Days inventory outstanding (DIO)",
+    "preview": "Period days divided by inventory turnover; cost-based proxy.|Period days divided by inventory turnover; cost-based proxy.",
+    "text": "Period days divided by inventory turnover; cost-based proxy.|Period days divided by inventory turnover; cost-based proxy.",
+    "example": "365/1.54≈237.01.|365/1.54≈237.01.",
+    "aliases": [
+      "DIO",
+      "days inventory outstanding",
+      "days of inventory on hand"
+    ],
+    "related": [
+      "fsa-inventory-turnover"
+    ],
+    "refs": [
+      [
+        "Study reference",
+        "https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/analysis-of-inventories"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "fsa",
+    "lesson": "assets-debt",
+    "id": "fsa-inventory-shrinkage",
+    "title": "Inventory shrinkage · Hao hụt tồn kho|Inventory shrinkage",
+    "preview": "Recorded quantities exceed physical stock due to loss/error/damage; reconcile and expense appropriately.|Recorded quantities exceed physical stock from loss/error/damage; reconcile and recognize appropriately.",
+    "text": "Recorded quantities exceed physical stock due to loss/error/damage; reconcile and expense appropriately.|Recorded quantities exceed physical stock from loss/error/damage; reconcile and recognize appropriately.",
+    "example": "Cycle count reveals missing units.|Cycle count reveals missing units.",
+    "aliases": [
+      "shrinkage",
+      "cycle counting"
+    ],
+    "related": [
+      "fsa-perpetual-inventory"
+    ],
+    "refs": [
+      [
+        "Study reference",
+        "https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/analysis-of-inventories"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "fsa",
+    "lesson": "assets-debt",
+    "id": "fsa-inventory-aging",
+    "title": "Inventory aging · Tuổi hàng tồn kho|Inventory aging",
+    "preview": "Age breakdown of units/costs to identify slow-moving and obsolete inventory.|Age distribution of units/costs to identify slow-moving and obsolete goods.",
+    "text": "Age breakdown of units/costs to identify slow-moving and obsolete inventory.|Age distribution of units/costs to identify slow-moving and obsolete goods.",
+    "example": "Old SKU may need NRV review.|Old SKU may need NRV review.",
+    "aliases": [
+      "inventory aging",
+      "stock aging",
+      "slow-moving"
+    ],
+    "related": [
+      "fsa-inventory-write-down"
+    ],
+    "refs": [
+      [
+        "Study reference",
+        "https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/analysis-of-inventories"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "fsa",
+    "lesson": "assets-debt",
+    "id": "fsa-inventory-cutoff",
+    "title": "Inventory cutoff · Khóa sổ tồn kho|Inventory cutoff",
+    "preview": "Assign receipts/shipments to correct period based on control/contract terms.|Assign receipts and shipments to correct period using control/contract terms.",
+    "text": "Assign receipts/shipments to correct period based on control/contract terms.|Assign receipts and shipments to correct period using control/contract terms.",
+    "example": "Goods in transit reviewed at year-end.|Goods in transit reviewed at year-end.",
+    "aliases": [
+      "inventory cutoff",
+      "goods in transit",
+      "cutoff"
+    ],
+    "related": [
+      "fsa-transfer-control"
+    ],
+    "refs": [
+      [
+        "Study reference",
+        "https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/analysis-of-inventories"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "fsa",
+    "lesson": "assets-debt",
+    "id": "fsa-sell-through",
+    "title": "Sell-through · Tỷ lệ bán hết hàng|Sell-through",
+    "preview": "Units sold relative to available/received units over defined period; convention must be explicit.|Units sold relative to available/received units in a defined period; specify convention.",
+    "text": "Units sold relative to available/received units over defined period; convention must be explicit.|Units sold relative to available/received units in a defined period; specify convention.",
+    "example": "120/200=60% available units sold.|120/200=60% available units sold.",
+    "aliases": [
+      "sell-through"
+    ],
+    "related": [
+      "fsa-inventory-aging"
+    ],
+    "refs": [
+      [
+        "Study reference",
+        "https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/analysis-of-inventories"
+      ]
+    ],
+    "crossLink": true
   }
 ];

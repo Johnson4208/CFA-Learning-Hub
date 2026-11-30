@@ -233,10 +233,17 @@ window.CFA_CURRICULUM_AUDIT={
         },
         {
           "key": "fsa-inventory",
-          "title": "Tồn kho và tài sản dài hạn|Inventory and long-lived assets",
+          "title": "Phân tích tồn kho|Inventory analysis",
+          "status": "developed",
+          "unit": "assets-debt",
+          "next": "Đợt 16: 3 LOS, IAS2/US GAAP, costing, reserve, liquidation và 36 câu; kiểm định độc lập còn thiếu.|Batch 16: three outcomes, IAS2/US GAAP, costing, reserve, liquidation and 36 questions; independent validation pending."
+        },
+        {
+          "key": "fsa-long-assets",
+          "title": "Phân tích tài sản dài hạn|Long-term asset analysis",
           "status": "partial",
           "unit": "assets-debt",
-          "next": "Thêm phép tính IFRS/US GAAP, impairment, disposal và ratio effects.|Develop accounting comparisons, impairment, disposal and ratio effects."
+          "next": "Đợt 17: impairment, derecognition, PPE/intangible disclosures và ratio effects.|Batch 17: impairment, derecognition, PPE/intangible disclosures and ratio effects."
         },
         {
           "key": "fsa-debt-tax",
@@ -564,5 +571,5 @@ window.CFA_CURRICULUM_AUDIT={
     "psm": "https://www.cfainstitute.org/programs/cfa-program/candidate-resources/practical-skills-modules",
     "errata": "https://www.cfainstitute.org/programs/candidate-resources/submit-errata"
   },
-  "stage": "batch-15"
+  "stage": "batch-16"
 };
