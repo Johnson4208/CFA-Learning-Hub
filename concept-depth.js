@@ -9928,5 +9928,787 @@ window.CFA_CONCEPT_DEPTH=[
       ]
     ],
     "crossLink": true
+  },
+  {
+    "course": "fsa",
+    "lesson": "framework",
+    "id": "fsa-financial-reporting",
+    "title": "Financial reporting · Báo cáo tài chính|Financial reporting",
+    "preview": "Quá trình lập và công bố thông tin theo framework; khác phân tích của người sử dụng.|Preparing and disclosing information under a framework, distinct from user analysis.",
+    "text": "Quá trình lập và công bố thông tin theo framework; khác phân tích của người sử dụng.|Preparing and disclosing information under a framework, distinct from user analysis.",
+    "example": "Management lập báo cáo, analyst đánh giá.|Management prepares; analysts evaluate.",
+    "aliases": [
+      "financial reporting"
+    ],
+    "related": [
+      "three-statements"
+    ],
+    "refs": [
+      [
+        "Primary guidance",
+        "https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/introduction-financial-statement-analysis"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "fsa",
+    "lesson": "framework",
+    "id": "fsa-financial-analysis",
+    "title": "Financial analysis · Phân tích tài chính|Financial analysis",
+    "preview": "Biến dữ liệu thành đánh giá performance, risk, forecasts và decisions.|Transform data into assessments of performance, risk, forecasts and decisions.",
+    "text": "Biến dữ liệu thành đánh giá performance, risk, forecasts và decisions.|Transform data into assessments of performance, risk, forecasts and decisions.",
+    "example": "So credit coverage và equity valuation.|Compare credit coverage and equity valuation.",
+    "aliases": [
+      "financial analysis",
+      "financial statement analysis"
+    ],
+    "related": [
+      "fsa-financial-reporting"
+    ],
+    "refs": [
+      [
+        "Primary guidance",
+        "https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/introduction-financial-statement-analysis"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "fsa",
+    "lesson": "framework",
+    "id": "fsa-analysis-framework",
+    "title": "Financial analysis framework · Khung phân tích|Financial analysis framework",
+    "preview": "Objective, gather, process, interpret, communicate, follow-up; vòng lặp có evidence.|Objective, gathering, processing, interpretation, communication and follow-up; evidence-based iteration.",
+    "text": "Objective, gather, process, interpret, communicate, follow-up; vòng lặp có evidence.|Objective, gathering, processing, interpretation, communication and follow-up; evidence-based iteration.",
+    "example": "Cập nhật recommendation sau filing mới.|Update recommendation after new filing.",
+    "aliases": [
+      "financial analysis framework",
+      "analysis framework"
+    ],
+    "related": [
+      "fsa-financial-analysis"
+    ],
+    "refs": [
+      [
+        "Primary guidance",
+        "https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/introduction-financial-statement-analysis"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "fsa",
+    "lesson": "framework",
+    "id": "fsa-stock-flow",
+    "title": "Stock versus flow · Số tại thời điểm và số trong kỳ|Stock versus flow",
+    "preview": "Stock đo tại một ngày, flow đo qua khoảng thời gian; không trộn kỳ.|Stock is measured at a date; flow over a period; align periods.",
+    "text": "Stock đo tại một ngày, flow đo qua khoảng thời gian; không trộn kỳ.|Stock is measured at a date; flow over a period; align periods.",
+    "example": "Cash 31/12 khác revenue cả năm.|Year-end cash differs from annual revenue.",
+    "aliases": [
+      "stock versus flow",
+      "stock and flow"
+    ],
+    "related": [
+      "ratio-denominator"
+    ],
+    "refs": [
+      [
+        "Primary guidance",
+        "https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/introduction-financial-statement-analysis"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "fsa",
+    "lesson": "framework",
+    "id": "fsa-changes-equity",
+    "title": "Statement of changes in equity · Báo cáo biến động vốn chủ|Statement of changes in equity",
+    "preview": "Reconcile opening/closing equity qua profit, OCI và giao dịch chủ sở hữu.|Reconcile opening and closing equity through profit, OCI and owner transactions.",
+    "text": "Reconcile opening/closing equity qua profit, OCI và giao dịch chủ sở hữu.|Reconcile opening and closing equity through profit, OCI and owner transactions.",
+    "example": "80+12−4=88 equity cuối.|80+12−4=88 closing equity.",
+    "aliases": [
+      "statement of changes in equity",
+      "changes in equity"
+    ],
+    "related": [
+      "oci"
+    ],
+    "refs": [
+      [
+        "Primary guidance",
+        "https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/introduction-financial-statement-analysis"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "fsa",
+    "lesson": "framework",
+    "id": "fsa-noncontrolling-interest",
+    "title": "Non-controlling interest · Lợi ích cổ đông không kiểm soát|Non-controlling interest",
+    "preview": "Phần equity subsidiary không thuộc parent, trình bày riêng trong consolidated equity.|Subsidiary equity not attributable to parent, separately presented in consolidated equity.",
+    "text": "Phần equity subsidiary không thuộc parent, trình bày riêng trong consolidated equity.|Subsidiary equity not attributable to parent, separately presented in consolidated equity.",
+    "example": "Parent sở hữu 80%, phần 20% là NCI.|Parent holds 80%; outside 20% is NCI.",
+    "aliases": [
+      "non-controlling interest",
+      "non-controlling interests"
+    ],
+    "related": [
+      "fsa-changes-equity"
+    ],
+    "refs": [
+      [
+        "Primary guidance",
+        "https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/introduction-financial-statement-analysis"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "fsa",
+    "lesson": "framework",
+    "id": "fsa-accounting-profit",
+    "title": "Accounting profit · Lợi nhuận kế toán|Accounting profit",
+    "preview": "Revenue trừ expense ghi nhận theo framework, khác cash receipts/payments.|Recognized revenues less expenses under the reporting framework, not cash receipts/payments.",
+    "text": "Revenue trừ expense ghi nhận theo framework, khác cash receipts/payments.|Recognized revenues less expenses under the reporting framework, not cash receipts/payments.",
+    "example": "Bán chịu vẫn có thể có profit.|Credit sales may generate profit.",
+    "aliases": [
+      "accounting profit"
+    ],
+    "related": [
+      "accrual-accounting"
+    ],
+    "refs": [
+      [
+        "Primary guidance",
+        "https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/introduction-financial-statement-analysis"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "fsa",
+    "lesson": "framework",
+    "id": "fsa-economic-profit",
+    "title": "Economic profit · Lợi nhuận kinh tế|Economic profit",
+    "preview": "Lợi nhuận sau capital opportunity cost; EVA đơn giản là NOPAT trừ capital charge.|Profit after capital opportunity cost; simplified EVA is NOPAT less capital charge.",
+    "text": "Lợi nhuận sau capital opportunity cost; EVA đơn giản là NOPAT trừ capital charge.|Profit after capital opportunity cost; simplified EVA is NOPAT less capital charge.",
+    "example": "15−120×10%=3.|15−120×10%=3.",
+    "aliases": [
+      "economic profit"
+    ],
+    "related": [
+      "fsa-accounting-profit"
+    ],
+    "refs": [
+      [
+        "Primary guidance",
+        "https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/introduction-financial-statement-analysis"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "fsa",
+    "lesson": "framework",
+    "id": "fsa-capital-charge",
+    "title": "Capital charge · Chi phí cơ hội vốn|Capital charge",
+    "preview": "Invested capital nhân cost of capital với convention nhất quán.|Invested capital multiplied by cost of capital using consistent conventions.",
+    "text": "Invested capital nhân cost of capital với convention nhất quán.|Invested capital multiplied by cost of capital using consistent conventions.",
+    "example": "120×10%=12.|120×10%=12.",
+    "aliases": [
+      "capital charge"
+    ],
+    "related": [
+      "fsa-economic-profit"
+    ],
+    "refs": [
+      [
+        "Primary guidance",
+        "https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/introduction-financial-statement-analysis"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "fsa",
+    "lesson": "framework",
+    "id": "fsa-standard-setter",
+    "title": "Standard setter · Tổ chức ban hành chuẩn|Standard setter",
+    "preview": "Thiết lập accounting framework, khác cơ quan enforcement.|Sets accounting framework rather than enforcing securities law.",
+    "text": "Thiết lập accounting framework, khác cơ quan enforcement.|Sets accounting framework rather than enforcing securities law.",
+    "example": "IASB phát hành IFRS, FASB thiết lập US GAAP.|IASB issues IFRS, FASB sets US GAAP.",
+    "aliases": [
+      "standard setter",
+      "standard setters",
+      "IASB",
+      "FASB"
+    ],
+    "related": [
+      "fsa-financial-reporting"
+    ],
+    "refs": [
+      [
+        "Primary guidance",
+        "https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/introduction-financial-statement-analysis"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "fsa",
+    "lesson": "framework",
+    "id": "fsa-reporting-regulator",
+    "title": "Regulatory authority · Cơ quan quản lý|Regulatory authority",
+    "preview": "Giám sát tuân thủ reporting và securities rules trong phạm vi quyền hạn.|Oversees reporting and securities compliance in its jurisdiction.",
+    "text": "Giám sát tuân thủ reporting và securities rules trong phạm vi quyền hạn.|Oversees reporting and securities compliance in its jurisdiction.",
+    "example": "SEC giám sát registrants Mỹ.|SEC oversees US registrants.",
+    "aliases": [
+      "regulatory authority",
+      "regulatory authorities",
+      "securities regulators"
+    ],
+    "related": [
+      "fsa-standard-setter"
+    ],
+    "refs": [
+      [
+        "Primary guidance",
+        "https://www.sec.gov/answers/reada10k.htm"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "fsa",
+    "lesson": "framework",
+    "id": "fsa-reporting-comparability",
+    "title": "Comparability · Khả năng so sánh|Comparability",
+    "preview": "Đánh giá số liệu theo scope, period, policy và measurement nhất quán.|Assess information on consistent scope, period, policy and measurement bases.",
+    "text": "Đánh giá số liệu theo scope, period, policy và measurement nhất quán.|Assess information on consistent scope, period, policy and measurement bases.",
+    "example": "Điều chỉnh inventory nếu disclosure đủ.|Adjust inventory where disclosure permits.",
+    "aliases": [
+      "comparability",
+      "adjustment bridge"
+    ],
+    "related": [
+      "common-size"
+    ],
+    "refs": [
+      [
+        "Primary guidance",
+        "https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/introduction-financial-statement-analysis"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "fsa",
+    "lesson": "framework",
+    "id": "fsa-ifrs18",
+    "title": "IFRS 18 · Chuẩn trình bày và công bố mới|IFRS 18",
+    "preview": "Thay IAS 1 cho kỳ năm bắt đầu từ 1/1/2027, áp dụng sớm được phép.|Replaces IAS 1 for annual periods starting 1 Jan 2027; early adoption permitted.",
+    "text": "Thay IAS 1 cho kỳ năm bắt đầu từ 1/1/2027, áp dụng sớm được phép.|Replaces IAS 1 for annual periods starting 1 Jan 2027; early adoption permitted.",
+    "example": "Kiểm subtotal operating profit theo chuẩn mới.|Check operating profit under the new standard.",
+    "aliases": [
+      "IFRS 18"
+    ],
+    "related": [
+      "fsa-reporting-comparability"
+    ],
+    "refs": [
+      [
+        "Primary guidance",
+        "https://www.ifrs.org/issued-standards/list-of-standards/ifrs-18-presentation-and-disclosure-in-financial-statements/"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "fsa",
+    "lesson": "framework",
+    "id": "fsa-mpm",
+    "title": "Management-defined performance measures · Chỉ tiêu hiệu quả do quản lý định nghĩa|Management-defined performance measures",
+    "preview": "Một nhóm subtotal income/expense theo tiêu chí IFRS 18, không phải mọi non-GAAP metric.|A subset of income/expense subtotals meeting IFRS 18 criteria, not all non-GAAP metrics.",
+    "text": "Một nhóm subtotal income/expense theo tiêu chí IFRS 18, không phải mọi non-GAAP metric.|A subset of income/expense subtotals meeting IFRS 18 criteria, not all non-GAAP metrics.",
+    "example": "Xem reconciliation và lý do dùng chỉ tiêu.|Review reconciliation and rationale.",
+    "aliases": [
+      "management-defined performance measures",
+      "MPMs",
+      "MPM"
+    ],
+    "related": [
+      "fsa-ifrs18"
+    ],
+    "refs": [
+      [
+        "Primary guidance",
+        "https://www.ifrs.org/issued-standards/list-of-standards/ifrs-18-presentation-and-disclosure-in-financial-statements/"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "fsa",
+    "lesson": "framework",
+    "id": "fsa-regulatory-filing",
+    "title": "Regulatory filing · Hồ sơ nộp cơ quan quản lý|Regulatory filing",
+    "preview": "Thông tin định kỳ hoặc sự kiện được nộp theo quy định; kiểm thời điểm và scope.|Periodic or event disclosures filed under rules; check timing and scope.",
+    "text": "Thông tin định kỳ hoặc sự kiện được nộp theo quy định; kiểm thời điểm và scope.|Periodic or event disclosures filed under rules; check timing and scope.",
+    "example": "Đọc filing gốc thay headline.|Read original filing rather than headline.",
+    "aliases": [
+      "regulatory filings",
+      "regulatory filing"
+    ],
+    "related": [
+      "fsa-reporting-regulator"
+    ],
+    "refs": [
+      [
+        "Primary guidance",
+        "https://www.sec.gov/answers/reada10k.htm"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "fsa",
+    "lesson": "framework",
+    "id": "fsa-form10k",
+    "title": "Form 10-K · Báo cáo năm Mỹ|Form 10-K",
+    "preview": "Annual filing của domestic registrants, gồm audited statements và disclosures.|Annual domestic registrant filing including audited statements and disclosures.",
+    "text": "Annual filing của domestic registrants, gồm audited statements và disclosures.|Annual domestic registrant filing including audited statements and disclosures.",
+    "example": "Item 8 chứa statements và audit report.|Item 8 contains statements and audit report.",
+    "aliases": [
+      "Form 10-K",
+      "10-K"
+    ],
+    "related": [
+      "fsa-regulatory-filing"
+    ],
+    "refs": [
+      [
+        "Primary guidance",
+        "https://www.sec.gov/answers/reada10k.htm"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "fsa",
+    "lesson": "framework",
+    "id": "fsa-form10q",
+    "title": "Form 10-Q · Báo cáo quý Mỹ|Form 10-Q",
+    "preview": "Interim quarterly filing, thường unaudited statements được review theo yêu cầu.|Quarterly interim filing, generally unaudited statements subject to review requirements.",
+    "text": "Interim quarterly filing, thường unaudited statements được review theo yêu cầu.|Quarterly interim filing, generally unaudited statements subject to review requirements.",
+    "example": "Đọc liquidity update giữa năm.|Review midyear liquidity update.",
+    "aliases": [
+      "Form 10-Q",
+      "10-Q"
+    ],
+    "related": [
+      "fsa-form10k"
+    ],
+    "refs": [
+      [
+        "Primary guidance",
+        "https://www.sec.gov/answers/reada10k.htm"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "fsa",
+    "lesson": "framework",
+    "id": "fsa-form8k",
+    "title": "Form 8-K · Báo cáo sự kiện Mỹ|Form 8-K",
+    "preview": "Current filing cho các sự kiện thuộc yêu cầu SEC.|Current filing for specified SEC-reportable events.",
+    "text": "Current filing cho các sự kiện thuộc yêu cầu SEC.|Current filing for specified SEC-reportable events.",
+    "example": "Auditor change có thể xuất hiện trong 8-K.|Auditor changes may appear in 8-K.",
+    "aliases": [
+      "Form 8-K",
+      "8-K"
+    ],
+    "related": [
+      "fsa-regulatory-filing"
+    ],
+    "refs": [
+      [
+        "Primary guidance",
+        "https://www.sec.gov/answers/reada10k.htm"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "fsa",
+    "lesson": "framework",
+    "id": "fsa-edgar-xbrl",
+    "title": "EDGAR and XBRL · Kho hồ sơ và dữ liệu gắn thẻ|EDGAR and XBRL",
+    "preview": "EDGAR lưu filings; XBRL cấu trúc tags, vẫn cần kiểm đơn vị và nguồn.|EDGAR stores filings; XBRL tags structure data but units and sources need checking.",
+    "text": "EDGAR lưu filings; XBRL cấu trúc tags, vẫn cần kiểm đơn vị và nguồn.|EDGAR stores filings; XBRL tags structure data but units and sources need checking.",
+    "example": "Không nhầm USD thousands với millions.|Do not confuse USD thousands with millions.",
+    "aliases": [
+      "EDGAR",
+      "XBRL"
+    ],
+    "related": [
+      "fsa-form10k"
+    ],
+    "refs": [
+      [
+        "Primary guidance",
+        "https://www.sec.gov/answers/reada10k.htm"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "fsa",
+    "lesson": "framework",
+    "id": "fsa-notes",
+    "title": "Financial statement notes · Thuyết minh báo cáo|Financial statement notes",
+    "preview": "Phần không tách rời giải thích policies, estimates và khoản mục.|Integral disclosures explaining policies, estimates and line items.",
+    "text": "Phần không tách rời giải thích policies, estimates và khoản mục.|Integral disclosures explaining policies, estimates and line items.",
+    "example": "Debt maturity schedule cho thấy refinancing risk.|Debt maturity schedule reveals refinancing risk.",
+    "aliases": [
+      "financial statement notes",
+      "footnotes",
+      "notes"
+    ],
+    "related": [
+      "fsa-financial-reporting"
+    ],
+    "refs": [
+      [
+        "Primary guidance",
+        "https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/introduction-financial-statement-analysis"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "fsa",
+    "lesson": "framework",
+    "id": "fsa-mda",
+    "title": "MD&A · Thảo luận và phân tích của quản lý|MD&A",
+    "preview": "Narrative về performance, liquidity, trends và uncertainty; cần cross-check.|Management narrative on performance, liquidity, trends and uncertainty; cross-check it.",
+    "text": "Narrative về performance, liquidity, trends và uncertainty; cần cross-check.|Management narrative on performance, liquidity, trends and uncertainty; cross-check it.",
+    "example": "So guidance với cash flow.|Compare guidance with cash flow.",
+    "aliases": [
+      "MD&A",
+      "management commentary"
+    ],
+    "related": [
+      "fsa-notes"
+    ],
+    "refs": [
+      [
+        "Primary guidance",
+        "https://www.sec.gov/answers/reada10k.htm"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "fsa",
+    "lesson": "framework",
+    "id": "fsa-non-gaap",
+    "title": "Non-GAAP measure · Chỉ tiêu ngoài GAAP|Non-GAAP measure",
+    "preview": "Thước đo bổ sung cần hiểu definition, reconciliation và recurrence.|Supplemental measure requiring definition, reconciliation and recurrence review.",
+    "text": "Thước đo bổ sung cần hiểu definition, reconciliation và recurrence.|Supplemental measure requiring definition, reconciliation and recurrence review.",
+    "example": "Adjusted profit 28 so với reported 20.|Adjusted profit 28 versus reported 20.",
+    "aliases": [
+      "non-GAAP measures",
+      "non-GAAP measure",
+      "non-GAAP"
+    ],
+    "related": [
+      "earnings-normalization"
+    ],
+    "refs": [
+      [
+        "Primary guidance",
+        "https://www.sec.gov/answers/reada10k.htm"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "fsa",
+    "lesson": "framework",
+    "id": "fsa-reasonable-assurance",
+    "title": "Reasonable assurance · Đảm bảo hợp lý|Reasonable assurance",
+    "preview": "Mức assurance cao nhưng không tuyệt đối về material misstatement.|High but not absolute assurance about material misstatement.",
+    "text": "Mức assurance cao nhưng không tuyệt đối về material misstatement.|High but not absolute assurance about material misstatement.",
+    "example": "Clean opinion không bảo đảm không fraud.|Clean opinion does not guarantee no fraud.",
+    "aliases": [
+      "reasonable assurance"
+    ],
+    "related": [
+      "fsa-financial-reporting"
+    ],
+    "refs": [
+      [
+        "Primary guidance",
+        "https://pcaobus.org/oversight/standards/auditing-standards/details/AS3101"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "fsa",
+    "lesson": "framework",
+    "id": "fsa-audit-materiality",
+    "title": "Audit materiality · Trọng yếu kiểm toán|Audit materiality",
+    "preview": "Độ quan trọng của sai sót theo quy mô và tính chất với users.|Significance of misstatement by magnitude and nature to users.",
+    "text": "Độ quan trọng của sai sót theo quy mô và tính chất với users.|Significance of misstatement by magnitude and nature to users.",
+    "example": "Sai nhỏ che covenant breach có thể trọng yếu.|Small error hiding covenant breach may matter.",
+    "aliases": [
+      "audit materiality",
+      "material misstatement"
+    ],
+    "related": [
+      "fsa-reasonable-assurance"
+    ],
+    "refs": [
+      [
+        "Primary guidance",
+        "https://pcaobus.org/oversight/standards/auditing-standards/details/AS3101"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "fsa",
+    "lesson": "framework",
+    "id": "fsa-icfr",
+    "title": "Internal control over financial reporting · Kiểm soát nội bộ báo cáo tài chính|Internal control over financial reporting",
+    "preview": "Quy trình giảm rủi ro sai sót báo cáo; opinion ICFR khác opinion statements.|Processes reducing reporting misstatement risk; ICFR opinion differs from statement opinion.",
+    "text": "Quy trình giảm rủi ro sai sót báo cáo; opinion ICFR khác opinion statements.|Processes reducing reporting misstatement risk; ICFR opinion differs from statement opinion.",
+    "example": "Review approval và reconciliation.|Review approvals and reconciliations.",
+    "aliases": [
+      "internal control over financial reporting",
+      "ICFR"
+    ],
+    "related": [
+      "fsa-audit-materiality"
+    ],
+    "refs": [
+      [
+        "Primary guidance",
+        "https://pcaobus.org/oversight/standards/auditing-standards/details/AS3101"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "fsa",
+    "lesson": "framework",
+    "id": "fsa-unmodified-opinion",
+    "title": "Unmodified opinion · Ý kiến chấp nhận toàn phần|Unmodified opinion",
+    "preview": "Báo cáo phù hợp về phương diện trọng yếu; US PCAOB gọi unqualified.|Fair presentation in material respects; US PCAOB calls it unqualified.",
+    "text": "Báo cáo phù hợp về phương diện trọng yếu; US PCAOB gọi unqualified.|Fair presentation in material respects; US PCAOB calls it unqualified.",
+    "example": "Không phải bảo đảm solvency.|Not a solvency guarantee.",
+    "aliases": [
+      "unmodified opinion",
+      "unqualified opinion",
+      "clean opinion"
+    ],
+    "related": [
+      "fsa-reasonable-assurance"
+    ],
+    "refs": [
+      [
+        "Primary guidance",
+        "https://pcaobus.org/oversight/standards/auditing-standards/details/AS3101"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "fsa",
+    "lesson": "framework",
+    "id": "fsa-qualified-opinion",
+    "title": "Qualified opinion · Ý kiến ngoại trừ|Qualified opinion",
+    "preview": "ISA-style: vấn đề material nhưng không pervasive, từ sai sót hoặc thiếu evidence.|ISA-style: material but not pervasive issue, from misstatement or evidence limitation.",
+    "text": "ISA-style: vấn đề material nhưng không pervasive, từ sai sót hoặc thiếu evidence.|ISA-style: material but not pervasive issue, from misstatement or evidence limitation.",
+    "example": "Inventory issue giới hạn có thể qualified.|Limited inventory issue may lead to qualification.",
+    "aliases": [
+      "qualified opinion"
+    ],
+    "related": [
+      "fsa-unmodified-opinion"
+    ],
+    "refs": [
+      [
+        "Primary guidance",
+        "https://pcaobus.org/oversight/standards/auditing-standards/details/AS3105"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "fsa",
+    "lesson": "framework",
+    "id": "fsa-adverse-opinion",
+    "title": "Adverse opinion · Ý kiến trái ngược|Adverse opinion",
+    "preview": "Có basis xác định báo cáo sai trọng yếu và pervasive theo ISA-style.|ISA-style: established material and pervasive misstatements.",
+    "text": "Có basis xác định báo cáo sai trọng yếu và pervasive theo ISA-style.|ISA-style: established material and pervasive misstatements.",
+    "example": "Doanh thu giả pervasive đã xác định.|Established pervasive fictitious revenue.",
+    "aliases": [
+      "adverse opinion"
+    ],
+    "related": [
+      "fsa-qualified-opinion"
+    ],
+    "refs": [
+      [
+        "Primary guidance",
+        "https://pcaobus.org/oversight/standards/auditing-standards/details/AS3105"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "fsa",
+    "lesson": "framework",
+    "id": "fsa-disclaimer-opinion",
+    "title": "Disclaimer of opinion · Từ chối đưa ý kiến|Disclaimer of opinion",
+    "preview": "Không có đủ basis để đưa opinion, khác kết luận adverse.|Insufficient basis to express an opinion, distinct from an adverse conclusion.",
+    "text": "Không có đủ basis để đưa opinion, khác kết luận adverse.|Insufficient basis to express an opinion, distinct from an adverse conclusion.",
+    "example": "Thiếu records rộng khắp có thể dẫn disclaimer.|Widespread missing records may lead to disclaimer.",
+    "aliases": [
+      "disclaimer of opinion",
+      "disclaimer"
+    ],
+    "related": [
+      "fsa-adverse-opinion"
+    ],
+    "refs": [
+      [
+        "Primary guidance",
+        "https://pcaobus.org/oversight/standards/auditing-standards/details/AS3105"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "fsa",
+    "lesson": "framework",
+    "id": "fsa-going-concern",
+    "title": "Going concern · Hoạt động liên tục|Going concern",
+    "preview": "Cơ sở lập báo cáo giả định tiếp tục hoạt động, không bảo đảm survival.|Reporting basis assuming continuing operations, not a survival guarantee.",
+    "text": "Cơ sở lập báo cáo giả định tiếp tục hoạt động, không bảo đảm survival.|Reporting basis assuming continuing operations, not a survival guarantee.",
+    "example": "Xem financing uncertainty trong audit report.|Read financing uncertainty in audit report.",
+    "aliases": [
+      "going concern"
+    ],
+    "related": [
+      "fsa-unmodified-opinion"
+    ],
+    "refs": [
+      [
+        "Primary guidance",
+        "https://pcaobus.org/oversight/standards/auditing-standards/details/AS3101"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "fsa",
+    "lesson": "framework",
+    "id": "fsa-kam-cam",
+    "title": "KAM and CAM · Vấn đề kiểm toán trọng yếu|KAM and CAM",
+    "preview": "ISA KAM và PCAOB CAM có định nghĩa riêng; không tự làm opinion modified.|ISA KAM and PCAOB CAM have distinct definitions; not automatic modified opinions.",
+    "text": "ISA KAM và PCAOB CAM có định nghĩa riêng; không tự làm opinion modified.|ISA KAM and PCAOB CAM have distinct definitions; not automatic modified opinions.",
+    "example": "Goodwill valuation uncertainty.|Goodwill valuation uncertainty.",
+    "aliases": [
+      "key audit matters",
+      "critical audit matters",
+      "KAM",
+      "CAM"
+    ],
+    "related": [
+      "fsa-audit-materiality"
+    ],
+    "refs": [
+      [
+        "Primary guidance",
+        "https://pcaobus.org/oversight/standards/auditing-standards/details/AS3101"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "fsa",
+    "lesson": "framework",
+    "id": "fsa-subsequent-events",
+    "title": "Subsequent events · Sự kiện sau ngày báo cáo|Subsequent events",
+    "preview": "Xét evidence của conditions tại reporting date để điều chỉnh hay disclose.|Assess evidence about reporting-date conditions to determine adjustment or disclosure.",
+    "text": "Xét evidence của conditions tại reporting date để điều chỉnh hay disclose.|Assess evidence about reporting-date conditions to determine adjustment or disclosure.",
+    "example": "Customer bankruptcy có thể xác nhận impairment tồn tại trước đó.|Customer bankruptcy may confirm earlier impairment.",
+    "aliases": [
+      "subsequent events",
+      "adjusting event"
+    ],
+    "related": [
+      "fsa-notes"
+    ],
+    "refs": [
+      [
+        "Primary guidance",
+        "https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/introduction-financial-statement-analysis"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "fsa",
+    "lesson": "framework",
+    "id": "fsa-triangulation",
+    "title": "Triangulation · Đối chiếu đa nguồn|Triangulation",
+    "preview": "Kiểm tra claim qua nguồn độc lập và giải thích khác biệt scope/timing.|Cross-check claims with independent evidence and explain scope/timing differences.",
+    "text": "Kiểm tra claim qua nguồn độc lập và giải thích khác biệt scope/timing.|Cross-check claims with independent evidence and explain scope/timing differences.",
+    "example": "So shipment, sales và inventory.|Compare shipments, sales and inventory.",
+    "aliases": [
+      "triangulation",
+      "alternative data"
+    ],
+    "related": [
+      "fsa-analysis-framework"
+    ],
+    "refs": [
+      [
+        "Primary guidance",
+        "https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/introduction-financial-statement-analysis"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "fsa",
+    "lesson": "framework",
+    "id": "fsa-reporting-quality",
+    "title": "Reporting quality versus earnings quality · Chất lượng báo cáo và lợi nhuận|Reporting quality versus earnings quality",
+    "preview": "Reporting quality xét faithful reporting; earnings quality xét sustainability và kinh tế thực.|Reporting quality concerns faithful reporting; earnings quality concerns sustainability and economics.",
+    "text": "Reporting quality xét faithful reporting; earnings quality xét sustainability và kinh tế thực.|Reporting quality concerns faithful reporting; earnings quality concerns sustainability and economics.",
+    "example": "Loss báo trung thực vẫn là báo cáo tốt.|Honestly reported losses can be high-quality reporting.",
+    "aliases": [
+      "reporting quality",
+      "earnings quality"
+    ],
+    "related": [
+      "earnings-normalization"
+    ],
+    "refs": [
+      [
+        "Primary guidance",
+        "https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/introduction-financial-statement-analysis"
+      ]
+    ],
+    "crossLink": true
   }
 ];

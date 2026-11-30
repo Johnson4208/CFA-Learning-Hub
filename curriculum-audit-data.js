@@ -199,9 +199,9 @@ window.CFA_CURRICULUM_AUDIT={
         {
           "key": "fsa-reporting",
           "title": "Nguồn và quy trình phân tích|Reporting evidence and analysis",
-          "status": "partial",
+          "status": "developed",
           "unit": "framework",
-          "next": "Thêm filings, audit opinion, notes và so sánh chuẩn mực.|Add filings, audit opinions, notes and standards comparisons."
+          "next": "Đợt 11: 5 mục tiêu mở đầu, tình huống, IFRS 18, audit và 30 câu; kiểm định độc lập còn thiếu.|Batch 11: five introductory outcomes, cases, IFRS 18, audit and 30 questions; independent validation pending."
         },
         {
           "key": "fsa-income",
@@ -557,5 +557,5 @@ window.CFA_CURRICULUM_AUDIT={
     "psm": "https://www.cfainstitute.org/programs/cfa-program/candidate-resources/practical-skills-modules",
     "errata": "https://www.cfainstitute.org/programs/candidate-resources/submit-errata"
   },
-  "stage": "batch-10"
+  "stage": "batch-11"
 };

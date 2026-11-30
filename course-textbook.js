@@ -3786,5 +3786,463 @@
   }
 ]);
   chapters.ethics['ethical-framework'].refs=[...new Set([...(chapters.ethics['ethical-framework'].refs||[]),'ethOutline'])];
+
+  // Batch 11: Introduction to FSA, five 2027 outcome areas.
+  Object.assign(sources,{
+  "fsa2027": [
+    "CFA Institute · 2027 outline",
+    "https://www.cfainstitute.org/sites/default/files/2027levelitopicoutline_online.pdf"
+  ],
+  "fsaIntro": [
+    "CFA Institute · FSA introduction",
+    "https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/introduction-financial-statement-analysis"
+  ],
+  "fsaSEC": [
+    "SEC · Reading 10-K",
+    "https://www.sec.gov/answers/reada10k.htm"
+  ],
+  "fsaAudit": [
+    "PCAOB · Modified opinions",
+    "https://pcaobus.org/oversight/standards/auditing-standards/details/AS3105"
+  ],
+  "fsaClean": [
+    "PCAOB · Unqualified opinion",
+    "https://pcaobus.org/oversight/standards/auditing-standards/details/AS3101"
+  ],
+  "fsaIFRS18": [
+    "IFRS Foundation · IFRS 18",
+    "https://www.ifrs.org/issued-standards/list-of-standards/ifrs-18-presentation-and-disclosure-in-financial-statements/"
+  ]
+});
+  const fsaIntro=chapters.fsa.framework;
+  fsaIntro.sections.push(...[
+  {
+    "title": "1.1 — Financial reporting và financial analysis|1.1 — Financial reporting and financial analysis",
+    "text": "Financial reporting là quá trình doanh nghiệp lập và công bố thông tin tài chính theo quy định và chuẩn mực; financial analysis là quá trình người sử dụng biến dữ liệu đó thành nhận định về hiệu quả, rủi ro và giá trị. Management chịu trách nhiệm lập báo cáo; auditor đưa ý kiến độc lập; analyst chịu trách nhiệm dự báo và recommendation. Báo cáo không phải bản định giá doanh nghiệp: book equity 80 triệu không chứng minh market value 80 triệu. Equity investor hỏi dòng tiền còn lại, tăng trưởng và giá mua; credit analyst hỏi khả năng trả lãi, gốc, covenant và recovery; supplier hỏi khả năng thanh toán ngắn hạn. Cùng công ty có thể phù hợp cho chủ nợ nhưng cổ phiếu quá đắt. Phân biệt historical evidence, assumptions và forecast.|Financial reporting produces and discloses financial information under applicable requirements; financial analysis converts it into judgments about performance, risks and value. Management prepares the statements, auditors provide an independent opinion, and analysts own forecasts and recommendations. Reports are not valuations: book equity of 80m does not establish market value of 80m. Equity investors focus on residual cash flows, growth and price; credit analysts examine interest, principal, covenants and recovery; suppliers focus on near-term payment. A company can be a reasonable borrower but an overpriced stock. Separate historical evidence, assumptions and forecasts."
+  },
+  {
+    "title": "1.2 — Financial analysis framework: sáu bước|1.2 — Financial analysis framework: six stages",
+    "text": "Bước 1 đặt objective, context, horizon, audience và materiality: ví dụ có nên mua trái phiếu kỳ hạn 3 năm? Bước 2 thu thập báo cáo gốc, notes, filings, industry data và nguồn độc lập; ghi period, currency, consolidated scope và publication date. Bước 3 xử lý: common-size, growth, ratios, normalize các khoản bất thường với reconciliation; giữ bản raw. Bước 4 phân tích/diễn giải: so sánh peer, tìm driver, stress assumptions, phân biệt correlation và causation. Bước 5 báo cáo kết luận, recommendation, uncertainty, risks và assumptions rõ ràng. Bước 6 follow-up: cập nhật khi có earnings, covenant breach, restatement hoặc thay đổi giả định. Đây là vòng lặp; không bắt đầu bằng target price có sẵn rồi tìm dữ liệu ủng hộ.|Stage 1 specifies objective, context, horizon, audience and materiality, such as assessing a three-year bond. Stage 2 gathers original statements, notes, filings, industry data and independent evidence, tracking period, currency, scope and publication date. Stage 3 processes data using common-size, growth, ratios and reconciled normalizations, preserving raw figures. Stage 4 interprets drivers, peers, stressed assumptions and causal limitations. Stage 5 communicates conclusions, recommendations, uncertainty, risks and assumptions. Stage 6 follows up on earnings, covenant breaches, restatements and assumption changes. This is iterative; do not begin with a predetermined target price."
+  },
+  {
+    "title": "1.3 — Các báo cáo và stock versus flow|1.3 — Statements and stock versus flow",
+    "text": "Statement of financial position (balance sheet) là stock ณ một ngày: assets=liabilities+equity. Income statement và statement of cash flows là flow trong kỳ; không so revenue cả năm với revenue quý mà bỏ period. Statement of changes in equity nối opening equity với profit, OCI, contributions, distributions và các thay đổi khác. Notes là phần của báo cáo tài chính, không phải tài liệu tùy ý. Comprehensive income=profit or loss+OCI trong mô hình đơn giản, còn total equity change có thể khác do giao dịch chủ sở hữu. Consolidated statements gồm parent và controlled subsidiaries; non-controlling interest là phần equity của subsidiary thuộc nhà đầu tư ngoài group, không phải khoản nợ tự động.|A statement of financial position is a stock at a date: assets=liabilities+equity. Income and cash flow statements measure flows over a period; do not compare full-year and quarterly sales without adjusting periods. Changes in equity bridge opening equity through profit, OCI, owner contributions, distributions and other changes. Notes form part of financial statements. Comprehensive income combines profit or loss and OCI, while total equity changes may differ because of owner transactions. Consolidated statements include a parent and controlled subsidiaries; non-controlling interests represent outside ownership in subsidiaries, not automatically debt."
+  },
+  {
+    "title": "1.4 — Case liên kết ba báo cáo|1.4 — Integrated statements case",
+    "text": "Ví dụ đơn vị triệu, đầu kỳ cash 30, receivables 20, inventory 30, PPE 70, tổng assets 150; payables 20, debt 50, equity 80. Trong kỳ revenue 100, COGS 55, cash operating expense 20, depreciation 5, interest 4, tax 4; net income 12. Receivables tăng 10, inventory tăng 5, payables tăng 3. Giả định interest/tax đã trả, không thay đổi working capital khác: CFO=12+5−10−5+3=5. Capex cash 15, new debt 10, dividends 4: CFI=−15, CFF=6, cash cuối=26. PPE=70+15−5=80; assets cuối=26+30+35+80=171; liabilities=23+60=83, equity=80+12−4=88. Check 171=83+88. Lãi 12 không đồng nghĩa cash tăng; cash giảm 4 vì capex và funding. Phân loại interest theo giả định case, không coi là quy tắc IFRS chung.|Illustrative millions: opening cash 30, receivables 20, inventory 30 and PPE 70 give assets 150; payables 20, debt 50, equity 80. Revenue 100, COGS 55, cash operating expense 20, depreciation 5, interest 4, tax 4 give net income 12. Receivables rise 10, inventory 5, payables 3. Assume interest/tax paid and no other working capital changes: CFO=12+5−10−5+3=5. Cash capex 15, new debt 10, dividends 4: CFI=−15, CFF=6, closing cash 26. PPE=70+15−5=80; closing assets=26+30+35+80=171; liabilities=23+60=83, equity=80+12−4=88. Check 171=83+88. Profit 12 does not imply cash increased; capex and financing produce a cash decline of 4. Interest classification is a case assumption, not a universal IFRS rule."
+  },
+  {
+    "title": "1.5 — Accounting profit, economic profit và cash flow|1.5 — Accounting profit, economic profit and cash flow",
+    "text": "Accounting profit đo revenue và expense được ghi nhận theo chuẩn mực, không chỉ thu chi tiền. Economic profit trong mô hình EVA đơn giản=NOPAT−WACC×invested capital; đo kết quả sau chi phí cơ hội vốn. Ví dụ EBIT 20, tax rate 25%, NOPAT 15, invested capital đầu kỳ 120, WACC 10%, capital charge 12, economic profit 3. Nếu WACC 14% thì economic profit −1,8 dù net income dương. CFO đo cash hoạt động theo classification, FCFF còn xét capex và điều chỉnh phù hợp. Không đồng nhất economic profit với cash flow hay net income; thống nhất kỳ, capital base và tax assumption.|Accounting profit recognizes revenues and expenses under standards, not simply receipts and payments. In a simplified EVA model, economic profit=NOPAT−WACC×invested capital, reflecting capital opportunity cost. EBIT 20, tax 25%, NOPAT 15, opening invested capital 120, WACC 10% give capital charge 12 and economic profit 3. At WACC 14%, economic profit is −1.8 even with positive net income. CFO reflects operating cash flows under classification rules; FCFF additionally considers capex and appropriate adjustments. Do not equate economic profit with cash flow or net income; align period, capital base and tax assumptions."
+  },
+  {
+    "title": "1.6 — Standard setters và regulators|1.6 — Standard setters and regulators",
+    "text": "IASB phát hành IFRS Accounting Standards; FASB thiết lập US GAAP cho nongovernmental entities tại Mỹ; SEC giám sát disclosure và securities markets Mỹ, có thẩm quyền quy định reporting của registrants. IOSCO thúc đẩy hợp tác giữa securities regulators, không trực tiếp lập báo cáo hay thay cơ quan quốc gia. PCAOB giám sát kiểm toán public companies và broker-dealers thuộc phạm vi Mỹ; audit standards khác accounting standards. IFRS có thể được từng jurisdiction endorse với khác biệt thời điểm; kiểm accounting basis trong notes, không suy ra chuẩn chỉ từ quốc gia niêm yết. Foreign private issuers có thể dùng IFRS as issued by IASB theo điều kiện SEC thay vì US GAAP.|IASB issues IFRS Accounting Standards; FASB sets US GAAP for nongovernmental entities; SEC oversees US securities disclosures and markets with reporting authority over registrants. IOSCO fosters cooperation among securities regulators, not direct statement preparation or replacement of national authorities. PCAOB oversees relevant US public company and broker-dealer audits; auditing standards differ from accounting standards. Jurisdictions may endorse IFRS on different schedules; read the basis of preparation instead of inferring standards from listing location. Eligible foreign private issuers may use IFRS as issued by IASB under SEC rules instead of US GAAP."
+  },
+  {
+    "title": "1.7 — IFRS versus US GAAP: comparability|1.7 — IFRS versus US GAAP: comparability",
+    "text": "Cả hai dùng accrual accounting và yêu cầu judgment; không giản lược IFRS luôn principles còn GAAP luôn rules. Ví dụ US GAAP cho phép LIFO nếu đủ điều kiện, IFRS không; IFRS yêu cầu vốn hóa development costs khi thỏa tiêu chí IAS 38, US GAAP thường expense R&D với ngoại lệ như software; IFRS cho phép revaluation model đối với nhóm PPE phù hợp, US GAAP thông thường không. Khác biệt ảnh hưởng assets, earnings, taxes, ratios và comparability. Tạo adjustment bridge với data notes, ghi rõ khi không đủ dữ liệu; không tự bịa số để chuyển chuẩn. Các bài inventory, assets và income sẽ giải thích chi tiết cơ chế.|Both frameworks use accruals and judgment; avoid reducing IFRS to principles and GAAP to rules. US GAAP permits LIFO where applicable, IFRS does not; IFRS capitalizes development costs meeting IAS 38 criteria, whereas US GAAP generally expenses R&D with exceptions such as software; IFRS permits a revaluation model for eligible PPE classes, ordinary US GAAP does not. Differences affect assets, earnings, taxes, ratios and comparability. Build an adjustment bridge using disclosed data and flag unavailable information rather than invent conversions. Inventory, assets and income lessons develop these mechanisms."
+  },
+  {
+    "title": "1.8 — IFRS 18 và theo dõi effective dates|1.8 — IFRS 18 and monitoring effective dates",
+    "text": "IFRS 18 thay IAS 1 về presentation và disclosure, áp dụng cho annual periods bắt đầu từ 01/01/2027, cho phép áp dụng sớm. Introduces categories trong profit or loss (operating, investing, financing, income taxes, discontinued operations), required subtotals operating profit và profit before financing and income taxes (có ngoại lệ áp dụng liên quan specified main business activities), disclosures management-defined performance measures (MPMs), aggregation/disaggregation. Không đánh đồng IFRS 18 operating profit với EBITDA hay mọi EBIT cũ; classification phụ thuộc business activities. Kiểm first adoption, comparative restatement và reconciliation; không áp chuẩn mới tự động cho dữ liệu lịch sử. Với CFA, dùng convention của curriculum năm thi khi đề chỉ định.|IFRS 18 replaces IAS 1 for presentation and disclosure for annual periods starting on or after 1 January 2027, with early adoption permitted. It introduces profit-or-loss categories (operating, investing, financing, income taxes, discontinued operations), operating profit and profit before financing and income taxes subtotals (subject to applicable specified-main-business-activity exceptions), disclosures for management-defined performance measures (MPMs), and aggregation/disaggregation requirements. Do not equate IFRS 18 operating profit with EBITDA or every historical EBIT definition; classification depends on business activities. Check adoption, restated comparatives and reconciliation; do not apply new presentation automatically to historic reports. Use exam-year conventions when specified."
+  },
+  {
+    "title": "1.9 — Regulatory filings và EDGAR|1.9 — Regulatory filings and EDGAR",
+    "text": "US domestic public issuers thường có Form 10-K annual comprehensive report với audited financial statements, Form 10-Q quarterly report với interim statements thường unaudited nhưng được review theo yêu cầu, Form 8-K current report cho specified events. Foreign private issuers thường dùng 20-F và 6-K; proxy statement DEF 14A có compensation, governance và voting information. Annual report gửi cổ đông có thể khác 10-K, earnings release không thay filing. EDGAR là kho SEC; XBRL hỗ trợ trích xuất nhưng phải kiểm tags, scaling, fiscal period, amendment và original source. Không xem filing date là balance sheet date; tránh look-ahead bias khi backtest.|US domestic public issuers generally file annual Form 10-K with audited financial statements, quarterly Form 10-Q with usually unaudited interim statements subject to review requirements, and Form 8-K for specified events. Foreign private issuers commonly use 20-F and 6-K; DEF 14A proxy statements provide compensation, governance and voting information. A shareholder annual report may differ from the 10-K; earnings releases do not replace filings. EDGAR is the SEC repository; XBRL helps extraction but check tags, scaling, fiscal period, amendments and the original source. Filing date is not balance-sheet date; avoid look-ahead bias."
+  },
+  {
+    "title": "1.10 — Footnotes và supplementary information|1.10 — Footnotes and supplementary information",
+    "text": "Financial statement notes giải thích recognition, measurement, significant judgments, estimates, segment data, debt maturity, commitments, contingencies, related parties, pensions và subsequent events. Ví dụ debt 100 nhưng maturity schedule cho thấy 70 đáo hạn trong 12 tháng; analyst phải kiểm classification, refinancing, covenant và cash access. Segment disclosure giúp tách growth của các business; consolidated margin cao có thể che division đang lỗ. Supplementary schedules bổ sung chi tiết nhưng không phải mọi dữ liệu ngoài statements đều audited. Tìm note reference, reconcile tổng, đọc accounting policy và thay đổi estimate trước khi dùng ratio.|Financial statement notes explain recognition, measurement, significant judgments, estimates, segments, debt maturities, commitments, contingencies, related parties, pensions and subsequent events. Debt of 100 with 70 due within 12 months calls for classification, refinancing, covenant and cash-access checks. Segment information distinguishes business drivers; consolidated margins can mask a losing division. Supplementary schedules add detail but not everything outside statements is audited. Follow note references, reconcile totals, and check policies and estimation changes before using ratios."
+  },
+  {
+    "title": "1.11 — Management commentary, MD&A và non-GAAP|1.11 — Management commentary, MD&A and non-GAAP",
+    "text": "MD&A giải thích results, liquidity, capital resources, trends, uncertainty và critical estimates theo phạm vi yêu cầu; management's narrative hữu ích nhưng có incentives. Non-GAAP measures như adjusted EBITDA có thể hữu ích nếu consistent, transparent và reconciled; không tự là audited GAAP metric. Ví dụ reported operating profit 20, management cộng lại restructuring 3 và stock compensation 5 để ra adjusted 28; kiểm vì sao loại, cash/noncash và recurrence. Nếu restructuring xuất hiện 4 năm liên tiếp, không mặc định nonrecurring. So disclosure với notes, cash flow và peer; IFRS 18 MPM scope không bao gồm mọi non-GAAP metric.|MD&A discusses results, liquidity, capital resources, trends, uncertainties and critical estimates within applicable requirements; management narratives are informative but incentivized. Non-GAAP measures such as adjusted EBITDA can help when consistent, transparent and reconciled; they are not automatically audited GAAP metrics. Reported operating profit 20 plus restructuring 3 and stock compensation 5 yields adjusted 28; assess justification, cash effects and recurrence. Four consecutive years of restructuring should not automatically be treated as nonrecurring. Compare notes, cash flow and peers; IFRS 18 MPM scope does not cover every non-GAAP metric."
+  },
+  {
+    "title": "1.12 — Audit assurance, materiality và internal controls|1.12 — Audit assurance, materiality and internal controls",
+    "text": "Financial statement audit cung cấp reasonable assurance về absence of material misstatement do fraud/error, không absolute assurance. Auditor dùng risk assessment, evidence, sampling và judgment; management vẫn chịu trách nhiệm báo cáo. Audit materiality xét cả định lượng và tính chất; khoản nhỏ có thể trọng yếu khi che covenant breach. Unmodified opinion (US unqualified) không bảo đảm không fraud, không bảo đảm profitability hoặc khả năng trả nợ. Internal control over financial reporting (ICFR) là hệ thống giảm rủi ro misstatement; audit opinion về ICFR nếu áp dụng là ý kiến khác với financial statements. Kiểm independence, scope, date, entity và applicable framework.|A financial statement audit provides reasonable, not absolute, assurance against material misstatements due to fraud or error. Auditors use risk assessment, evidence, sampling and judgment; management remains responsible. Audit materiality reflects size and nature; a small amount concealing a covenant breach may matter. An unmodified (US unqualified) opinion does not guarantee no fraud, profits or solvency. Internal control over financial reporting (ICFR) reduces misstatement risk; an ICFR audit opinion when applicable is distinct from the statement opinion. Check independence, scope, date, entity and reporting framework."
+  },
+  {
+    "title": "1.13 — Bốn audit opinions và cách đọc|1.13 — Four audit opinions and interpretation",
+    "text": "Theo mô hình ISA-style: unmodified khi báo cáo phù hợp trên phương diện trọng yếu; qualified khi identified misstatement hoặc possible effect của thiếu evidence là material nhưng not pervasive; adverse khi identified misstatement material và pervasive; disclaimer khi không đủ evidence và possible effects material/pervasive (các chuẩn cụ thể có điều kiện riêng). US PCAOB gọi clean opinion là unqualified và dùng tiêu chí reporting tương ứng; không coi wording hai hệ giống hệt. Ví dụ inventory 15% assets không kiểm được và không pervasive: qualified có thể phù hợp; records bị mất trên nhiều khoản trọng yếu: disclaimer có thể phù hợp; doanh thu giả pervasive đã được xác định: adverse. Không xếp disclaimer giống adverse: một bên thiếu basis để opine, một bên có basis kết luận sai.|Under an ISA-style framework: unmodified when statements are fairly presented in material respects; qualified for a material but not pervasive identified misstatement or possible effect of insufficient evidence; adverse for identified material and pervasive misstatement; disclaimer when insufficient evidence could have material and pervasive effects (specific standards provide additional conditions). US PCAOB calls a clean opinion unqualified and applies its own reporting criteria; wording is not identical. Unverified inventory limited in scope may warrant qualification; lost records across major areas may warrant disclaimer; established pervasive fictitious revenue may warrant adverse opinion. Disclaimer is lack of a basis to opine, not the same as an adverse conclusion."
+  },
+  {
+    "title": "1.14 — Going concern, KAM/CAM và subsequent events|1.14 — Going concern, KAM/CAM and subsequent events",
+    "text": "Going concern là cơ sở hoạt động tiếp tục, không lời hứa doanh nghiệp sống mãi. Material uncertainty/substantial doubt về going concern có thể được báo riêng mà opinion vẫn unmodified nếu disclosure phù hợp theo chuẩn áp dụng. Key audit matters (KAM, ISA) và critical audit matters (CAM, PCAOB) nêu vấn đề kiểm toán quan trọng theo định nghĩa riêng; không tự là modified opinion hay fraud finding. Ví dụ goodwill impairment có valuation uncertainty lớn, CAM/KAM có thể nêu cách audit xử lý. Subsequent events cần xét xảy ra trước hay sau reporting date và có cung cấp evidence về conditions tại ngày báo cáo; phân biệt adjusting event và non-adjusting disclosure. Analyst kiểm cả sự kiện sau audit date.|Going concern is the continuing-operation basis, not a promise of survival. Material uncertainty or substantial doubt may be separately reported with an unmodified opinion when disclosures are adequate under applicable standards. Key audit matters (ISA) and critical audit matters (PCAOB) identify significant audit issues under distinct definitions, not necessarily modified opinions or fraud findings. Goodwill valuation uncertainty may be a KAM/CAM. Subsequent events depend on timing and whether they provide evidence of conditions at the reporting date; distinguish adjustment from non-adjusting disclosure. Analysts also check events after the audit date."
+  },
+  {
+    "title": "1.15 — Alternative information sources và triangulation|1.15 — Alternative information sources and triangulation",
+    "text": "Ngoài annual/interim statements, dùng earnings calls, investor presentations, regulatory notices, industry reports, economic data, competitors, supplier/customer interviews hợp lệ và alternative data. Source hierarchy không tuyệt đối: audited numbers có assurance nhưng historical, regulator data độc lập nhưng lag, management guidance forward-looking và có bias. Triangulation: issuer nói volumes tăng 20%, kiểm revenue=price×volume, market shipment data, inventory và receivables; khác biệt có thể do scope, pricing, timing chứ không tự fraud. Ghi source date, methodology, license, MNPI restrictions, uncertainty. Không dùng dữ liệu bí mật trọng yếu để trade; liên hệ Ethics II(A) và V(A).|Beyond annual/interim statements use earnings calls, investor presentations, regulatory notices, industry reports, economic data, peers, lawful supplier/customer interviews and alternative data. Source hierarchy is contextual: audited numbers are historical, regulator data may lag, management guidance is forward-looking and incentivized. Triangulate claimed 20% volume growth with price×volume revenue, industry shipments, inventory and receivables; differences may reflect scope, price or timing, not necessarily fraud. Record date, methods, licensing, MNPI constraints and uncertainty. Do not trade on material nonpublic information; connect Ethics II(A) and V(A)."
+  },
+  {
+    "title": "1.16 — Reporting quality versus earnings quality|1.16 — Reporting quality versus earnings quality",
+    "text": "Reporting quality hỏi báo cáo faithfully represents kinh tế, compliant, transparent và decision-useful không. Earnings quality hỏi kết quả underlying business có bền vững, cash-backed và tạo giá trị không. Company báo trung thực loss 20 vì demand giảm có reporting quality cao nhưng results yếu. Company báo lãi cao bằng revenue premature có reporting quality thấp. Red flags như CFO thấp hơn net income, receivables tăng nhanh hơn sales, frequent adjustments, auditor changes là điểm điều tra, không proof. Case ở trên CFO/NI=5/12=41,7%; kiểm collection và inventory build trước kết luận. Phân tích reporting quality đầy đủ sẽ là lượt riêng.|Reporting quality concerns faithful, compliant, transparent and decision-useful reporting. Earnings quality concerns sustainability, cash support and value creation of underlying results. An honestly reported demand-driven loss of 20 may have high reporting quality but weak results. Premature revenue can create high reported profit with poor reporting quality. Low CFO relative to income, faster receivables growth, repeated adjustments and auditor changes warrant investigation, not proof. In the earlier case CFO/NI=5/12=41.7%; examine collections and inventory before concluding. Full reporting-quality analysis follows in a separate batch."
+  }
+]);
+  fsaIntro.practice=[...(fsaIntro.practice||[]),...[
+  {
+    "id": "q2027-fsa1-01",
+    "los": 1,
+    "question": "Bước đầu khi được giao đánh giá bond 3 năm?|First step when asked to assess a three-year bond?",
+    "options": [
+      "Tính target price trước|Compute target price first",
+      "Đặt objective, context và horizon|Define objective, context and horizon",
+      "Chọn peer có return cao|Choose highest-return peer"
+    ],
+    "correct": 1,
+    "explanation": "Framework bắt đầu từ câu hỏi quyết định.|The framework begins with the decision objective."
+  },
+  {
+    "id": "q2027-fsa1-02",
+    "los": 1,
+    "question": "Sau khi công bố recommendation, công ty breach covenant. Bước nào?|After recommendation, the company breaches a covenant. Which stage?",
+    "options": [
+      "Follow-up và đánh giá lại|Follow-up and reassessment",
+      "Không cần làm gì|No action",
+      "Chỉ sửa font|Change font only"
+    ],
+    "correct": 0,
+    "explanation": "Phân tích là vòng lặp.|Analysis is iterative."
+  },
+  {
+    "id": "q2027-fsa1-03",
+    "los": 1,
+    "question": "Raw data khác kỳ và currency. Làm gì trước khi so ratio?|Raw data differ in period and currency. Before comparing ratios?",
+    "options": [
+      "So trực tiếp|Compare directly",
+      "Xóa dữ liệu gốc|Delete raw data",
+      "Chuẩn hóa scope/kỳ/đơn vị, lưu raw|Align scope/period/units and preserve raw"
+    ],
+    "correct": 2,
+    "explanation": "Processing tạo comparability.|Processing improves comparability."
+  },
+  {
+    "id": "q2027-fsa1-04",
+    "los": 1,
+    "question": "Case đầu kỳ cash 30, CFO 5, CFI −15, CFF 6. Cash cuối?|Opening cash 30, CFO 5, CFI −15, CFF 6. Closing cash?",
+    "options": [
+      "34",
+      "26",
+      "36"
+    ],
+    "correct": 1,
+    "explanation": "30+5−15+6=26.|30+5−15+6=26."
+  },
+  {
+    "id": "q2027-fsa1-05",
+    "los": 1,
+    "question": "Net income 12, depreciation 5, AR +10, inventory +5, AP +3. CFO?|Net income 12, depreciation 5, AR +10, inventory +5, AP +3. CFO?",
+    "options": [
+      "5",
+      "25",
+      "−5"
+    ],
+    "correct": 0,
+    "explanation": "12+5−10−5+3=5, giả định không điều chỉnh khác.|12+5−10−5+3=5, no other adjustments."
+  },
+  {
+    "id": "q2027-fsa1-06",
+    "los": 1,
+    "question": "Equity đầu 80, profit 12, dividend 4, không OCI/owner changes khác. Cuối?|Opening equity 80, profit 12, dividend 4, no OCI/other changes. Closing?",
+    "options": [
+      "96",
+      "84",
+      "88"
+    ],
+    "correct": 2,
+    "explanation": "80+12−4=88.|80+12−4=88."
+  },
+  {
+    "id": "q2027-fsa1-07",
+    "los": 2,
+    "question": "Credit analyst quan tâm nhất?|Credit analyst's primary concern?",
+    "options": [
+      "Logo công ty|Company logo",
+      "Khả năng trả lãi và gốc|Interest and principal repayment capacity",
+      "Chỉ EPS tăng|EPS growth alone"
+    ],
+    "correct": 1,
+    "explanation": "Credit tập trung nghĩa vụ và downside.|Credit focuses on obligations and downside."
+  },
+  {
+    "id": "q2027-fsa1-08",
+    "los": 2,
+    "question": "Book equity 80 có chứng minh market value 80?|Does book equity 80 establish market value 80?",
+    "options": [
+      "Không, valuation phụ thuộc cash flows/risk|No, valuation depends on cash flows/risk",
+      "Có theo accounting equation|Yes by accounting equation",
+      "Có nếu audited|Yes if audited"
+    ],
+    "correct": 0,
+    "explanation": "Book value khác market value.|Book value differs from market value."
+  },
+  {
+    "id": "q2027-fsa1-09",
+    "los": 2,
+    "question": "EBIT 20, tax 25%, capital 120, WACC 10%. Economic profit?|EBIT 20, tax 25%, capital 120, WACC 10%. Economic profit?",
+    "options": [
+      "15",
+      "12",
+      "3"
+    ],
+    "correct": 2,
+    "explanation": "20×0.75−120×0.10=3.|20×0.75−120×0.10=3."
+  },
+  {
+    "id": "q2027-fsa1-10",
+    "los": 2,
+    "question": "Với case trên WACC 14%, economic profit?|Same case with WACC 14%, economic profit?",
+    "options": [
+      "1.8",
+      "−1.8",
+      "15"
+    ],
+    "correct": 1,
+    "explanation": "15−16.8=−1.8.|15−16.8=−1.8."
+  },
+  {
+    "id": "q2027-fsa1-11",
+    "los": 2,
+    "question": "CFO 5, net income 12. Nhận định?|CFO 5, net income 12. Interpretation?",
+    "options": [
+      "Điều tra working capital, không kết luận fraud ngay|Investigate working capital, not automatic fraud",
+      "Chắc chắn fraud|Definitely fraud",
+      "CFO luôn phải bằng NI|CFO must equal NI"
+    ],
+    "correct": 0,
+    "explanation": "Accrual và cash timing khác nhau.|Accrual and cash timing differ."
+  },
+  {
+    "id": "q2027-fsa1-12",
+    "los": 2,
+    "question": "Doanh nghiệp báo lỗ trung thực vì demand giảm. Reporting quality?|Company honestly reports demand-driven loss. Reporting quality?",
+    "options": [
+      "Luôn thấp vì lỗ|Always low due to loss",
+      "Chỉ phụ thuộc giá cổ phiếu|Depends only on share price",
+      "Có thể cao dù results yếu|May be high despite weak results"
+    ],
+    "correct": 2,
+    "explanation": "Reporting quality khác results quality.|Reporting quality differs from results quality."
+  },
+  {
+    "id": "q2027-fsa1-13",
+    "los": 3,
+    "question": "Muốn đọc audited annual statements của US domestic issuer. Nguồn?|Audited annual statements for US domestic issuer. Source?",
+    "options": [
+      "Form 8-K luôn|Always Form 8-K",
+      "Form 10-K",
+      "Social media"
+    ],
+    "correct": 1,
+    "explanation": "10-K có annual audited statements.|10-K includes annual audited statements."
+  },
+  {
+    "id": "q2027-fsa1-14",
+    "los": 3,
+    "question": "Muốn xem thay đổi auditor sau annual filing. Nguồn thích hợp?|Auditor change after annual filing. Relevant source?",
+    "options": [
+      "Form 8-K",
+      "Chỉ statement of equity|Only equity statement",
+      "Chỉ chart giá|Only price chart"
+    ],
+    "correct": 0,
+    "explanation": "8-K báo specified events.|8-K reports specified events."
+  },
+  {
+    "id": "q2027-fsa1-15",
+    "los": 3,
+    "question": "Debt 100, 70 đáo hạn trong 12 tháng. Nguồn kiểm?|Debt 100, 70 matures within 12 months. Where to check?",
+    "options": [
+      "Logo auditor|Auditor logo",
+      "Chỉ EPS|EPS alone",
+      "Debt maturity notes và liquidity disclosures|Debt maturity notes and liquidity disclosures"
+    ],
+    "correct": 2,
+    "explanation": "Notes cung cấp maturity và covenant context.|Notes provide maturity and covenant context."
+  },
+  {
+    "id": "q2027-fsa1-16",
+    "los": 3,
+    "question": "Auditor có đủ evidence xác định material pervasive misstatement theo ISA-style. Opinion?|Sufficient evidence of material pervasive misstatement under ISA-style framework. Opinion?",
+    "options": [
+      "Disclaimer",
+      "Adverse",
+      "Unmodified"
+    ],
+    "correct": 1,
+    "explanation": "Adverse dựa vào established misstatement.|Adverse reflects established misstatement."
+  },
+  {
+    "id": "q2027-fsa1-17",
+    "los": 3,
+    "question": "Thiếu evidence rộng khắp, possible effects material/pervasive. Opinion ISA-style?|Widespread evidence limitation, possible material/pervasive effects. ISA-style opinion?",
+    "options": [
+      "Disclaimer",
+      "Adverse luôn|Always adverse",
+      "Unmodified"
+    ],
+    "correct": 0,
+    "explanation": "Disclaimer khác kết luận báo cáo sai.|Disclaimer differs from adverse conclusion."
+  },
+  {
+    "id": "q2027-fsa1-18",
+    "los": 3,
+    "question": "Clean opinion bảo đảm doanh nghiệp không phá sản?|Does a clean opinion guarantee solvency?",
+    "options": [
+      "Có trong 1 năm|Yes for one year",
+      "Có nếu Big Four|Yes if Big Four",
+      "Không|No"
+    ],
+    "correct": 2,
+    "explanation": "Audit assurance không phải credit guarantee.|Audit assurance is not a credit guarantee."
+  },
+  {
+    "id": "q2027-fsa1-19",
+    "los": 4,
+    "question": "Chuẩn nào không cho LIFO?|Which framework prohibits LIFO?",
+    "options": [
+      "US GAAP",
+      "IFRS",
+      "Cả hai đều cho|Both allow"
+    ],
+    "correct": 1,
+    "explanation": "IFRS cấm LIFO; US GAAP có thể cho phép.|IFRS prohibits LIFO; US GAAP may permit it."
+  },
+  {
+    "id": "q2027-fsa1-20",
+    "los": 4,
+    "question": "IFRS 18 bắt buộc cho annual periods bắt đầu từ?|IFRS 18 mandatory for annual periods beginning when?",
+    "options": [
+      "1 January 2027",
+      "1 January 2025",
+      "1 January 2030"
+    ],
+    "correct": 0,
+    "explanation": "Áp dụng sớm được phép.|Early application is permitted."
+  },
+  {
+    "id": "q2027-fsa1-21",
+    "los": 4,
+    "question": "IFRS 18 operating profit có luôn bằng historical EBITDA?|Does IFRS 18 operating profit always equal historical EBITDA?",
+    "options": [
+      "Có|Yes",
+      "Chỉ cần currency giống|If currency matches",
+      "Không|No"
+    ],
+    "correct": 2,
+    "explanation": "Definition và classification khác nhau.|Definitions and classifications differ."
+  },
+  {
+    "id": "q2027-fsa1-22",
+    "los": 4,
+    "question": "Hai firm khác chuẩn; thiếu note để convert. Cách làm?|Two firms use different standards; conversion notes unavailable. Approach?",
+    "options": [
+      "Ước ngẫu nhiên để cân|Invent balancing figure",
+      "Nêu limitation, không bịa adjustment|Disclose limitation; do not invent adjustment",
+      "Bỏ qua khác biệt|Ignore differences"
+    ],
+    "correct": 1,
+    "explanation": "Comparability cần evidence.|Comparability requires evidence."
+  },
+  {
+    "id": "q2027-fsa1-23",
+    "los": 4,
+    "question": "Ai phát hành IFRS Accounting Standards?|Who issues IFRS Accounting Standards?",
+    "options": [
+      "IASB",
+      "SEC",
+      "PCAOB"
+    ],
+    "correct": 0,
+    "explanation": "IASB standard setter; SEC/PCAOB khác vai trò.|IASB sets standards; SEC/PCAOB have different roles."
+  },
+  {
+    "id": "q2027-fsa1-24",
+    "los": 4,
+    "question": "US GAAP R&D và IFRS qualifying development costs khác nhau. Analyst cần?|US GAAP R&D and IFRS qualifying development differ. Analyst should?",
+    "options": [
+      "Coi mọi R&D luôn asset|Treat all R&D as assets",
+      "Coi mọi R&D luôn cash loss|Treat all R&D as cash losses",
+      "Rà recognition, asset và profit effects|Review recognition, asset and profit effects"
+    ],
+    "correct": 2,
+    "explanation": "Khác biệt policy ảnh hưởng ratios.|Policy differences affect ratios."
+  },
+  {
+    "id": "q2027-fsa1-25",
+    "los": 5,
+    "question": "Management claim volume +20%. Kiểm độc lập thế nào?|Management claims volume +20%. How to cross-check?",
+    "options": [
+      "Tin vì CEO nói|Trust CEO alone",
+      "Industry shipments, pricing, revenue, inventory|Industry shipments, pricing, revenue and inventory",
+      "Chỉ nhìn ticker|Look only at ticker"
+    ],
+    "correct": 1,
+    "explanation": "Triangulation tìm corroboration và scope effects.|Triangulation checks corroboration and scope effects."
+  },
+  {
+    "id": "q2027-fsa1-26",
+    "los": 5,
+    "question": "Backtest dùng 10-K công bố tháng 3 như đã biết 31/12. Bias?|Backtest treats March 10-K as known on Dec 31. Bias?",
+    "options": [
+      "Look-ahead bias",
+      "Survivorship bias luôn|Always survivorship bias",
+      "Không có bias|No bias"
+    ],
+    "correct": 0,
+    "explanation": "Dùng publication date thực tế.|Use actual publication date."
+  },
+  {
+    "id": "q2027-fsa1-27",
+    "los": 5,
+    "question": "Adjusted operating profit 28, reported 20. Điều chỉnh 3+5 lặp lại nhiều năm. Cách xử lý?|Adjusted operating profit 28, reported 20. Addbacks 3+5 recur for years. Approach?",
+    "options": [
+      "Tự coi toàn bộ one-off|Assume all one-off",
+      "Chỉ dùng adjusted|Use adjusted only",
+      "Rà recurrence và reconciliation|Review recurrence and reconciliation"
+    ],
+    "correct": 2,
+    "explanation": "Non-GAAP không tự là sustainable earnings.|Non-GAAP is not automatically sustainable earnings."
+  },
+  {
+    "id": "q2027-fsa1-28",
+    "los": 5,
+    "question": "XBRL ghi 1000 với scale khác filing. Nên?|XBRL shows 1000 with scale differing from filing. Action?",
+    "options": [
+      "Tin API tuyệt đối|Trust API absolutely",
+      "Đối chiếu units, tag, period với filing gốc|Check units, tag and period against original filing",
+      "Nhân 100 ngẫu nhiên|Multiply randomly by 100"
+    ],
+    "correct": 1,
+    "explanation": "Data extraction cần validation.|Extracted data needs validation."
+  },
+  {
+    "id": "q2027-fsa1-29",
+    "los": 5,
+    "question": "Analyst nhận merger MNPI khi phỏng vấn supplier. Được trade?|Analyst receives merger MNPI in supplier interview. Trade?",
+    "options": [
+      "Không dựa trên MNPI|No trading based on MNPI",
+      "Có nếu nguồn ngoài công ty|Yes if outside company",
+      "Có nếu không ghi tên nguồn|Yes if anonymous"
+    ],
+    "correct": 0,
+    "explanation": "Ethics II(A) vẫn áp dụng.|Ethics II(A) still applies."
+  },
+  {
+    "id": "q2027-fsa1-30",
+    "los": 5,
+    "question": "Earnings call và audited statements khác scope. Nên?|Earnings call and audited statements differ in scope. What to do?",
+    "options": [
+      "Luôn chọn số cao hơn|Always choose higher figure",
+      "Tự kết luận fraud|Automatically conclude fraud",
+      "Reconcile scope, period và definitions|Reconcile scope, period and definitions"
+    ],
+    "correct": 2,
+    "explanation": "Khác biệt cần giải thích bằng evidence.|Explain differences using evidence."
+  }
+]];
+  fsaIntro.refs=[...new Set([...(fsaIntro.refs||[]),...["fsa2027","fsaIntro","fsaSEC","fsaAudit","fsaClean","fsaIFRS18"]])];
   window.CFA_TEXTBOOK={chapters,sources,formulas,formatEquation};
 })();
