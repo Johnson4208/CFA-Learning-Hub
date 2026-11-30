@@ -9636,5 +9636,597 @@
   }
 ]];
   financialModeling.refs=[...new Set([...(financialModeling.refs||[]),"fsaModeling","fsaModelingPSM"])];
+  // Batch 23: firm and market structures.
+  sources.econFirm=["CFA Institute · Firm and market structures","https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/firm-market-structures"];
+  const econFirm=chapters.economics['market-structure'];
+  econFirm.sections.push(...[
+  {
+    "title": "1.1 — Nền tảng cầu và cung|1.1 — Demand and supply",
+    "text": "Giữ các yếu tố khác không đổi: own-price change gây movement trên đường demand, còn income, preferences, substitute/complement price gây shift. Market demand là tổng horizontal của lượng cầu cá nhân tại mỗi giá. Supply dịch khi input cost, technology hoặc số firms đổi. Với Qd=100−2P, Qs=10+P, equilibrium P30, Q40. Price ceiling20 nếu binding → Qd60, Qs30, shortage30; không tự suy toàn bộ 60 đơn vị được mua.|Holding other factors fixed, an own-price change moves along demand; income, preferences and related prices shift it. Market demand sums individual quantities at each price. Supply shifts with input costs, technology or firm counts. Qd=100−2P and Qs=10+P imply equilibrium P30, Q40. A binding ceiling20 creates demand60, supply30 and shortage30, not 60 completed trades."
+  },
+  {
+    "title": "1.2 — Elasticities|1.2 — Elasticities",
+    "text": "Point own-price elasticity Ed=(dQ/dP)×P/Q, thường âm; dùng magnitude để phân loại elastic (>1), unit (=1), inelastic (<1). Midpoint elasticity dùng ΔQ/average Q chia ΔP/average P. P10→12, Q100→80: midpoint Ed=(−20/90)/(2/11)=−1.222. Cross elasticity dQx/dPy×Py/Qx dương thường substitutes, âm complements; income elasticity dQ/dI×I/Q dương normal, âm inferior. Đây là local/arc measures, không đồng nghĩa slope.|Point own-price elasticity Ed=(dQ/dP)×P/Q, usually negative; absolute magnitude classifies elastic (>1), unit (=1), or inelastic (<1). Midpoint elasticity uses changes relative to average values. P10→12 and Q100→80 give (−20/90)/(2/11)=−1.222. Positive cross elasticity generally indicates substitutes and negative complements; positive income elasticity indicates normal goods and negative inferior goods. Elasticity is not slope."
+  },
+  {
+    "title": "1.3 — Revenue, MR và elasticity|1.3 — Revenue and marginal revenue",
+    "text": "TR=P(Q)×Q; AR=TR/Q=P cho uniform pricing, MR=dTR/dQ=P+Q×dP/dQ. Nếu inverse demand P=100−2Q, TR=100Q−2Q², MR=100−4Q. MR=P(1+1/Ed) khi demand differentiable và Ed signed khác0. Với Q20, P60, Ed=−1.5, MR20. Elastic demand làm MR dương; unit elastic MR0; inelastic MR âm. Revenue maximization MR0 khác profit maximization MR=MC; discrete quantity kiểm incremental TR và TC.|TR=P(Q)Q; AR=TR/Q=P under uniform pricing; MR=dTR/dQ=P+Q×dP/dQ. P=100−2Q gives TR=100Q−2Q² and MR=100−4Q. MR=P(1+1/Ed) with differentiable demand and nonzero signed Ed. At Q20, P60, Ed=−1.5 and MR20. MR is positive on elastic demand, zero at unit elasticity, negative on inelastic demand. Revenue maximization differs from profit maximization; compare incremental revenue and costs for discrete output."
+  },
+  {
+    "title": "1.4 — Production function|1.4 — Production function",
+    "text": "Short run có ít nhất một input cố định; long run mọi input có thể điều chỉnh. Total product TP=Q(L); average product AP=Q/L; marginal product MP=ΔQ/ΔL hoặc derivative. Labor 1,2,3,4 tạo output10,24,36,44 → MP10,14,12,8, AP10,12,12,11. Diminishing marginal returns xuất hiện khi MP giảm với capital cố định, khác diseconomies of scale khi tất cả inputs thay đổi. Nếu wage w cố định và labor là variable input duy nhất, MC=w/MPL khi MPL dương; MP giảm thì MC tăng.|At least one input is fixed in the short run; all inputs can adjust in the long run. TP=Q(L), AP=Q/L and MP=ΔQ/ΔL or derivative. Labor1,2,3,4 produces10,24,36,44: MP10,14,12,8 and AP10,12,12,11. Diminishing marginal returns occur with fixed capital, unlike diseconomies of scale with all inputs adjustable. With constant wage and labor as the only variable input, MC=w/MPL when MPL is positive."
+  },
+  {
+    "title": "1.5 — Cost curves và opportunity cost|1.5 — Cost curves",
+    "text": "TC=FC+VC; AFC=FC/Q; AVC=VC/Q; ATC=TC/Q=AFC+AVC; MC=dTC/dQ=dVC/dQ khi FC constant. MC thấp hơn average kéo average xuống, cao hơn kéo lên; giao tại interior minimum differentiable. Economic cost gồm explicit cost và implicit opportunity cost (owner time, capital). TR200, explicit150, implicit30 → accounting profit50 (giả định explicit=accounting expenses), economic profit20. Zero economic profit vẫn trả đủ normal return; sunk cost không ảnh hưởng quyết định incremental.|TC=FC+VC; AFC=FC/Q; AVC=VC/Q; ATC=AFC+AVC; MC=dTC/dQ=dVC/dQ with constant fixed cost. MC below an average pulls it down, above pulls it up; they intersect at a differentiable interior minimum. Economic cost includes explicit and implicit opportunity costs. TR200, explicit150 and implicit30 give accounting profit50 under simplified assumptions and economic profit20. Zero economic profit covers normal return; sunk costs do not affect incremental decisions."
+  },
+  {
+    "title": "1.6 — Quy tắc tối ưu và kiểm nghiệm|1.6 — Profit optimization",
+    "text": "π(Q)=TR−TC; interior candidate MR=MC; second-order sufficient condition dMR/dQ−dMC/dQ<0. Không chọn giao điểm sai hướng hoặc giả định nghiệm interior luôn tồn tại: so candidates, capacity boundary và Q=0. Với P=40, TC=100+10Q+Q²: MC=10+2Q, Q*=15, TR600, TC475, profit125. Nếu capacity10, tối ưu Q10, profit100. Với nonconvex costs có thể nhiều local maxima; kiểm global profit.|Profit=TR−TC; an interior candidate satisfies MR=MC, with dMR/dQ−dMC/dQ<0 sufficient for a strict local maximum. Compare candidates, capacity boundaries and Q=0. P40 and TC=100+10Q+Q² give MC=10+2Q, Q*=15, TR600, TC475, profit125. Capacity10 implies Q10 and profit100. Nonconvex costs may have multiple local maxima; compare global profits."
+  },
+  {
+    "title": "1.7 — Breakeven và shutdown cạnh tranh hoàn hảo|1.7 — Competitive breakeven and shutdown",
+    "text": "Trong short run fixed cost sunk, firm sản xuất nếu max(TR−VC)≥0, tương đương P≥min AVC cho price taker. Breakeven long-run benchmark của short-run curve là P=min ATC; tại chosen Q, profit0 nếu P=ATC. TC=100+20Q−2Q²+0.1Q³, Q≥0: AVC=20−2Q+.1Q²; min AVC tại Q10, P10; ATC min tại Q≈12.972 (giải .2Q−2−100/Q²=0; khoảng 12.972), P≈18.5922. Tại P10, Q10 và shutdown đều cho loss100. P dưới10 → shutdown. Giữa thresholds có thể operate lỗ nhưng bù một phần sunk FC. Long run exit nếu không thể cover toàn bộ economic cost tại feasible scale.|With sunk fixed costs in the short run, operate if max(TR−VC)≥0, equivalent to P≥min AVC for a price taker. Zero profit at chosen output means P=ATC; min ATC is the break-even price for this cost curve. TC=100+20Q−2Q²+.1Q³ gives AVC=20−2Q+.1Q², minimum at Q10 and P10; ATC minimum occurs near Q12.972 and P18.59 (solve .2Q−2−100/Q²=0). At P10 both Q10 and shutdown lose100. Below10 shut down. Between thresholds production can cover part of sunk FC. Long-run exit depends on covering all economic costs at feasible scale."
+  },
+  {
+    "title": "1.8 — Shutdown trong imperfect competition|1.8 — Shutdown under imperfect competition",
+    "text": "Đường cầu downward sloping: chọn Q tối ưu MR=MC rồi so TR với avoidable cost tại các feasible Q; P(Q*)≥AVC(Q*) là check tại output khi FC sunk, không dùng market price exogenous. P=50−Q, VC=10Q, FC500 sunk: Q20, P30, TR600, VC200, profit−100; shutdown loss−500, nên operate. Nếu avoidable fixed cost450 phải trả chỉ khi hoạt động, contribution400 không đủ → shutdown tốt hơn. Long-run entry/exit và contract obligations cần xem riêng.|A downward-sloping demand firm chooses candidate output using MR=MC, then compares revenue with avoidable costs across feasible outputs. P(Q*)≥AVC(Q*) is a check at output when all fixed costs are sunk, not an exogenous-price rule. P=50−Q, VC=10Q, sunk FC500 gives Q20, P30, TR600, VC200, profit−100 versus shutdown−500. If 450 fixed cost is avoidable only by shutting down, contribution400 is insufficient. Assess long-run entry/exit and contractual commitments separately."
+  },
+  {
+    "title": "1.9 — Economies và diseconomies of scale|1.9 — Scale economies",
+    "text": "LRAC là minimum unit cost tại mỗi Q khi mọi inputs điều chỉnh; economies of scale nếu LRAC giảm, constant nếu phẳng, diseconomies nếu tăng. Minimum efficient scale (MES) là output thấp nhất đạt minimum LRAC. Specialized labor, fixed setup spread, procurement và technology có thể giảm cost; coordination/bureaucracy có thể tăng. Returns to scale là production concept: scale all inputs theo factor k, so output với k; liên hệ cost khi input prices fixed. Không nhầm learning curve (cumulative experience) hoặc economies of scope (joint production).|LRAC is minimum unit cost at each output with all inputs adjustable. Falling, flat and rising LRAC indicate economies, constant and diseconomies of scale. MES is the smallest output achieving minimum LRAC. Specialization, setup spreading, procurement and technology can reduce costs; coordination can raise them. Returns to scale concerns output when all inputs scale together, related to cost under fixed input prices. Distinguish learning effects and economies of scope."
+  },
+  {
+    "title": "1.10 — Bốn cấu trúc thị trường|1.10 — Four market structures",
+    "text": "Perfect competition: nhiều firms nhỏ, homogeneous products, low entry barriers, price taker. Monopolistic competition: nhiều differentiated firms, relatively low entry barriers, downward firm demand. Oligopoly: ít firms đáng kể, strategic interdependence, barriers có thể cao, homogeneous hoặc differentiated. Pure monopoly: một seller trong relevant market, significant entry barriers, no close substitute. Market boundaries quan trọng: một hãng duy nhất trong địa phương chưa chắc monopoly nếu substitutes/imports cạnh tranh. Real markets nằm giữa ideal types.|Perfect competition has many small firms, homogeneous products, low entry barriers and price taking. Monopolistic competition has many differentiated firms, relatively low barriers and downward firm demand. Oligopoly has a few significant interdependent firms and potentially high barriers, with homogeneous or differentiated goods. Pure monopoly has one seller in a relevant market, significant entry barriers and no close substitutes. Market definition matters, including imports and substitutes. Real markets lie between ideal types."
+  },
+  {
+    "title": "1.11 — Perfect competition short và long run|1.11 — Competitive equilibrium",
+    "text": "Market supply/demand quyết định P; firm demand horizontal, MR=AR=P. Firm short-run supply là rising MC segment trên min AVC theo convex standard assumptions; market supply cộng ngang. Entry nếu economic profit dương, exit nếu âm; trong long-run competitive equilibrium với identical firms, free entry/exit và constant input prices, P=MR=MC=min LRAC, economic profit0. Accounting profit có thể dương. Không suy market supply always horizontal: industry input costs có thể đổi theo expansion.|Market demand and supply determine P; firm demand is horizontal and MR=AR=P. Under standard convex costs, short-run firm supply is rising MC above minimum AVC; market supply sums quantities. Entry follows positive economic profit and exit negative profit. With identical firms, free entry/exit and constant input prices, long-run equilibrium has P=MR=MC=min LRAC and zero economic profit. Accounting profit can remain positive. Industry supply need not be horizontal if input costs change."
+  },
+  {
+    "title": "1.12 — Monopolistic competition short run|1.12 — Differentiated competition",
+    "text": "Firm demand downward do differentiation; MR dưới P. P=80−Q, TC=100+20Q: MR80−2Q, MC20 → Q30, P50, profit=1500−700=800. Không lấy P=MC để maximize private profit. Marketing, service, quality và branding có thể shift demand hoặc giảm elasticity, nhưng tăng expense. Price discrimination chỉ khi ability to segment, prevent resale và lawful; so incremental benefit/cost, không đơn thuần tăng price.|Differentiation gives downward-sloping demand and MR below P. P=80−Q and TC=100+20Q imply MR80−2Q, MC20, Q30, P50 and profit800. P=MC is not the private profit-maximizing rule. Marketing, service and quality may shift demand or reduce elasticity but cost money. Price discrimination requires segmentation, resale constraints and legality; evaluate incremental benefits and costs."
+  },
+  {
+    "title": "1.13 — Monopolistic competition long run|1.13 — Long-run differentiated equilibrium",
+    "text": "Entry làm residual demand mỗi firm dịch/đổi elasticity cho tới tangency với ATC trong standard free-entry equilibrium: P=ATC, MR=MC, economic profit0, P>MC và thường Q<minimum ATC output (excess capacity). Ví dụ TC=100+10Q+Q², demand P=50−2Q: Q*=20/3≈6.667, profit≈33.333; entry làm demand intercept giảm tới a=10+2√300≈44.641, Q=√(100/3)≈5.774, P≈33.094=ATC. Tại Q này min ATC ở Q10, nên excess capacity. Đây là stylized model, differentiation và entry barriers thực tế thay đổi kết quả.|Entry shifts residual demand until tangency with ATC in the standard free-entry equilibrium: P=ATC, MR=MC, zero economic profit, P>MC and usually output below minimum ATC (excess capacity). TC=100+10Q+Q² and P=50−2Q give Q*=20/3≈6.667 and profit≈33.333. Entry lowers intercept to 10+2√300≈44.641, Q=√(100/3)≈5.774 and P≈33.094=ATC. Minimum ATC is at Q10, so capacity is underused. This is a stylized model."
+  },
+  {
+    "title": "1.14 — Pure monopoly và welfare|1.14 — Monopoly and welfare",
+    "text": "P=100−2Q, MC20 constant, FC0: monopoly MR100−4Q=20 → Q20, P60, profit800. Competitive benchmark P=MC20, Q40. Consumer surplus monopoly=.5×(100−60)×20=400; competitive=.5×80×40=1600; monopoly producer surplus800, deadweight loss400. Monopoly không có unique supply curve độc lập demand. Natural monopoly khi relevant market demand nằm trong falling average cost range; marginal-cost regulation có thể không cover ATC; average-cost pricing và subsidies có trade-offs.|P=100−2Q, constant MC20 and zero FC: monopoly chooses Q20, P60 and profit800. Competitive benchmark P20, Q40. Monopoly consumer surplus400, competitive consumer surplus1600; monopoly producer surplus800 and deadweight loss400. Monopoly has no unique demand-independent supply curve. Natural monopoly can occur where demand lies in the falling average-cost range; marginal-cost regulation may not cover ATC, while average-cost pricing and subsidies involve trade-offs."
+  },
+  {
+    "title": "1.15 — Oligopoly: strategic interdependence|1.15 — Oligopoly strategy",
+    "text": "Không có một universal oligopoly supply curve hay optimal price/output; kết quả phụ thuộc assumptions về strategic variables, timing, differentiation và capacity. Cournot quantity simultaneous, Bertrand price simultaneous, Stackelberg quantity leader/follower, kinked demand giải thích price rigidity. Payoff matrix: hai firms cooperate trong một ví dụ lý thuyết nhận (8,8), một firm defect khi kia cooperate (12,2) hoặc (2,12), cả hai defect (4,4). Defect là dominant action, (4,4) Nash equilibrium; joint optimum khác individual equilibrium. Collusion thực tế có thể bất hợp pháp; đây là phân tích kinh tế, không phải hướng dẫn phối hợp giá.|Oligopoly has no universal supply curve or outcome; strategic variables, timing, differentiation and capacity matter. Cournot uses simultaneous quantities, Bertrand simultaneous prices, Stackelberg quantity leadership and kinked demand price rigidity. Illustrative payoffs: mutual cooperation(8,8), unilateral defection(12,2)/(2,12), mutual defection(4,4). Defection dominates and (4,4) is Nash equilibrium, distinct from joint optimum. Actual collusion may be unlawful; this is economic analysis."
+  },
+  {
+    "title": "1.16 — Cournot duopoly|1.16 — Cournot duopoly",
+    "text": "Inverse demand P=100−Q, Q=q1+q2, constant MC20, FC0. Firm1 profit=(80−q1−q2)q1; best response q1=(80−q2)/2 nếu positive. Firm2 đối xứng. Nash q1=q2=80/3≈26.667, Q≈53.333, P≈46.667, mỗi profit≈711.111. Monopoly Q40 P60; competitive benchmark Q80 P20. General symmetric n firms, P=a−bQ, MC=c: qi=(a−c)/(b(n+1)), P=(a+nc)/(n+1), nếu a>c và unconstrained. Kết quả chỉ đúng assumptions này.|Inverse demand P=100−Q, Q=q1+q2, constant MC20 and no FC. Firm1 profit=(80−q1−q2)q1, so best response q1=(80−q2)/2 if positive; firm2 symmetric. Nash q1=q2=80/3≈26.667, total≈53.333, P≈46.667 and profit≈711.111 each. Monopoly Q40 P60; competitive Q80 P20. For symmetric n firms, P=a−bQ and MC=c, qi=(a−c)/(b(n+1)), P=(a+nc)/(n+1) if a>c and unconstrained. Results depend on assumptions."
+  },
+  {
+    "title": "1.17 — Bertrand và Stackelberg|1.17 — Price and leadership models",
+    "text": "Bertrand homogeneous goods, identical constant MC20, unlimited capacity, one-shot simultaneous prices: standard equilibrium P=20; differentiation, capacity limits, asymmetric costs hoặc repeated games thay đổi. Stackelberg dùng cùng Cournot demand nhưng leader chọn q1 trước, follower phản ứng (80−q1)/2. Leader maximize (40−.5q1)q1 → q1=40, q2=20, P40, profit leader800, follower400. Không dùng kết quả này cho price leadership hay bất kỳ ngành thực tế nếu assumptions không đúng.|Homogeneous Bertrand competition with identical constant MC20, unlimited capacity and simultaneous one-shot pricing yields P20; differentiation, capacity, asymmetric costs or repeated interactions alter results. Stackelberg with the same quantity demand has follower response (80−q1)/2; leader maximizes (40−.5q1)q1, choosing40, follower20, P40, profits800 and400. This is quantity leadership, not a general result for real industries."
+  },
+  {
+    "title": "1.18 — Kinked demand và pricing strategy|1.18 — Kinked demand and pricing",
+    "text": "Kinked demand giả định rivals ít match price increases (upper segment elastic) nhưng match cuts (lower segment less elastic); MR discontinuity tại kink, MC đổi trong gap có thể không đổi P,Q. Ví dụ P=60−Q khi Q≤20, P=80−2Q khi Q≥20: kink Q20,P40; MR bên trái20, bên phải0. MC10 hoặc15 nằm gap, tối ưu Q20 trong model; không giải thích initial price và không đảm bảo price rigidity thực tế. Differentiation, capacity, entry, reactions và regulations chi phối pricing; mô hình là conditional.|Kinked demand assumes rivals do not match price rises (more elastic upper segment) but match cuts (less elastic lower segment), producing an MR gap. P=60−Q for Q≤20 and P=80−2Q for Q≥20 creates kink Q20,P40; left MR20, right MR0. MC10 or15 within the gap leaves output20 in this model. It does not determine the initial price or guarantee actual rigidity. Pricing depends on differentiation, capacity, entry, reactions and regulation."
+  },
+  {
+    "title": "1.19 — Concentration measures|1.19 — Concentration metrics",
+    "text": "CR_k=sum k largest market shares. HHI=sum all shares squared: percent scale 0–10000; fractional scale 0–1. Shares40,30,20,10% → CR3=90%, HHI=3000 (fraction .30). Merger of 20% and10% changes HHI by 2×20×10=400 to3400 assuming other shares unchanged. Equal n firms HHI=10000/n. HHI nhạy với large firms, CR bỏ phân bố bên ngoài top k. Không tự kết luận monopoly hay legal violation; relevant market, potential entrants, imports, substitution, time, local concentration, capacity và data quality quan trọng. Legal thresholds vary by jurisdiction/time.|CR_k sums the k largest market shares. HHI sums every squared share: percent scale 0–10000 or fractional scale 0–1. Shares40,30,20,10% imply CR3=90% and HHI3000 (.30). Combining 20% and10% raises HHI by400 to3400 holding other shares fixed. Equal n firms give10000/n. HHI emphasizes large firms; CR ignores the distribution outside top k. Neither establishes monopoly or legal violation: market boundaries, entrants, imports, substitution, timing, local concentration and data quality matter."
+  },
+  {
+    "title": "1.20 — Integrated investment case|1.20 — Investment application",
+    "text": "Doanh nghiệp packaging P10, Q100, unit VC6, FC250 → profit150. Rival entry làm P giảm5% và Q giảm10%: TR855, VC540, FC250 →65 (−56.67%). Nếu FC là sunk trong short run, contribution315 vẫn dương; long-run phải kiểm reinvestment, economic cost, entry và differentiation. Model valuation không extrapolate peak margins vô hạn; forecast share, price, volume, input cost, scale, CapEx và terminal return. Một firm với HHI ngành cao vẫn có thể chịu buyer power và substitutes. Mọi số liệu giả định; legal pricing/competition rules không được thay bằng screening ratios.|Packaging firm P10, Q100, unit VC6 and FC250 earns150. Rival entry reduces P5% and Q10%: revenue855, VC540 and FC250 give65 (−56.67%). If FC is sunk in the short run, contribution315 remains positive; long-run viability requires reinvestment, economic costs, entry and differentiation analysis. Forecast share, prices, volume, costs, scale, investment and terminal returns rather than perpetuating peak margins. High industry HHI does not eliminate buyer power or substitutes. Figures are hypothetical; legal rules are not replaced by screens."
+  }
+]);
+  econFirm.practice=[...(econFirm.practice||[]),...[
+  {
+    "id": "q2027-econ1-01",
+    "los": 1,
+    "question": "Qd=100−2P, Qs=10+P. Equilibrium P?|Qd=100−2P, Qs=10+P. Equilibrium P?",
+    "options": [
+      "30|30",
+      "40|40",
+      "20|20"
+    ],
+    "correct": 0,
+    "explanation": "100−2P=10+P.|100−2P=10+P."
+  },
+  {
+    "id": "q2027-econ1-02",
+    "los": 1,
+    "question": "P10→12, Q100→80. Midpoint Ed?|P10→12, Q100→80. Midpoint Ed?",
+    "options": [
+      "−1|−1",
+      "−1.222|−1.222",
+      "−2|−2"
+    ],
+    "correct": 1,
+    "explanation": "(−20/90)/(2/11).|(−20/90)/(2/11)."
+  },
+  {
+    "id": "q2027-econ1-03",
+    "los": 1,
+    "question": "Labor2 output24, labor3 output36. MP?|Labor2 output24, labor3 output36. MP?",
+    "options": [
+      "36|36",
+      "18|18",
+      "12|12"
+    ],
+    "correct": 2,
+    "explanation": "36−24=12.|36−24=12."
+  },
+  {
+    "id": "q2027-econ1-04",
+    "los": 1,
+    "question": "TR200, explicit150, implicit30. Economic profit?|TR200, explicit150, implicit30. Economic profit?",
+    "options": [
+      "20|20",
+      "50|50",
+      "80|80"
+    ],
+    "correct": 0,
+    "explanation": "200−150−30=20.|200−150−30=20."
+  },
+  {
+    "id": "q2027-econ1-05",
+    "los": 1,
+    "question": "FC100, VC200, Q20. ATC?|FC100, VC200, Q20. ATC?",
+    "options": [
+      "10|10",
+      "15|15",
+      "5|5"
+    ],
+    "correct": 1,
+    "explanation": "300/20=15.|300/20=15."
+  },
+  {
+    "id": "q2027-econ1-06",
+    "los": 1,
+    "question": "P40, TC=100+10Q+Q². Optimal Q unconstrained?|P40, TC=100+10Q+Q². Optimal Q unconstrained?",
+    "options": [
+      "30|30",
+      "10|10",
+      "15|15"
+    ],
+    "correct": 2,
+    "explanation": "40=10+2Q.|40=10+2Q."
+  },
+  {
+    "id": "q2027-econ1-07",
+    "los": 1,
+    "question": "Cùng case, capacity10. Profit?|Same case, capacity10. Profit?",
+    "options": [
+      "100|100",
+      "125|125",
+      "0|0"
+    ],
+    "correct": 0,
+    "explanation": "400−(100+100+100)=100.|400−(100+100+100)=100."
+  },
+  {
+    "id": "q2027-econ1-08",
+    "los": 1,
+    "question": "Sunk FC100, TR60, VC45 at optimal positive Q. Operate or shut down?|Sunk FC100, TR60, VC45 at optimal positive Q. Operate or shut down?",
+    "options": [
+      "Shutdown|Shutdown",
+      "Operate|Operate",
+      "Indifferent|Indifferent"
+    ],
+    "correct": 1,
+    "explanation": "Contribution15 reduces loss.|Contribution15 reduces loss."
+  },
+  {
+    "id": "q2027-econ1-09",
+    "los": 1,
+    "question": "P below minimum AVC for price taker, all FC sunk. Action?|P below minimum AVC for price taker, all FC sunk. Action?",
+    "options": [
+      "Increase output|Increase output",
+      "Exit immediately forever|Exit immediately forever",
+      "Short-run shutdown|Short-run shutdown"
+    ],
+    "correct": 2,
+    "explanation": "No output covers variable costs.|No output covers variable costs."
+  },
+  {
+    "id": "q2027-econ1-10",
+    "los": 1,
+    "question": "P=ATC at chosen positive Q. Economic profit?|P=ATC at chosen positive Q. Economic profit?",
+    "options": [
+      "0|0",
+      "Positive|Positive",
+      "Negative|Negative"
+    ],
+    "correct": 0,
+    "explanation": "TR=TC.|TR=TC."
+  },
+  {
+    "id": "q2027-econ1-11",
+    "los": 1,
+    "question": "LRAC giảm khi Q tăng?|LRAC falls as Q rises?",
+    "options": [
+      "Diminishing marginal returns|Diminishing marginal returns",
+      "Economies of scale|Economies of scale",
+      "Diseconomies|Diseconomies"
+    ],
+    "correct": 1,
+    "explanation": "All inputs adjustable.|All inputs adjustable."
+  },
+  {
+    "id": "q2027-econ1-12",
+    "los": 1,
+    "question": "MP giảm khi labor tăng và capital fixed?|MP declines as labor rises at fixed capital?",
+    "options": [
+      "Economies of scope|Economies of scope",
+      "Increasing returns to scale|Increasing returns to scale",
+      "Diminishing marginal returns|Diminishing marginal returns"
+    ],
+    "correct": 2,
+    "explanation": "One input varies.|One input varies."
+  },
+  {
+    "id": "q2027-econ1-13",
+    "los": 2,
+    "question": "Homogeneous goods, many small firms, low barriers?|Homogeneous goods, many small firms, low barriers?",
+    "options": [
+      "Perfect competition|Perfect competition",
+      "Monopoly|Monopoly",
+      "Oligopoly|Oligopoly"
+    ],
+    "correct": 0,
+    "explanation": "Price takers.|Price takers."
+  },
+  {
+    "id": "q2027-econ1-14",
+    "los": 2,
+    "question": "Many differentiated sellers, low barriers?|Many differentiated sellers, low barriers?",
+    "options": [
+      "Perfect competition|Perfect competition",
+      "Monopolistic competition|Monopolistic competition",
+      "Pure monopoly|Pure monopoly"
+    ],
+    "correct": 1,
+    "explanation": "Differentiation plus entry.|Differentiation plus entry."
+  },
+  {
+    "id": "q2027-econ1-15",
+    "los": 2,
+    "question": "Few strategically interdependent firms?|Few strategically interdependent firms?",
+    "options": [
+      "Pure monopoly|Pure monopoly",
+      "Perfect competition|Perfect competition",
+      "Oligopoly|Oligopoly"
+    ],
+    "correct": 2,
+    "explanation": "Rival decisions matter.|Rival decisions matter."
+  },
+  {
+    "id": "q2027-econ1-16",
+    "los": 2,
+    "question": "Single seller, no close substitute, substantial barriers?|Single seller, no close substitute, substantial barriers?",
+    "options": [
+      "Pure monopoly|Pure monopoly",
+      "Monopolistic competition|Monopolistic competition",
+      "Perfect competition|Perfect competition"
+    ],
+    "correct": 0,
+    "explanation": "Within relevant market.|Within relevant market."
+  },
+  {
+    "id": "q2027-econ1-17",
+    "los": 2,
+    "question": "Price taker: MR equals?|Price taker: MR equals?",
+    "options": [
+      "ATC always|ATC always",
+      "P|P",
+      "Zero|Zero"
+    ],
+    "correct": 1,
+    "explanation": "Firm demand horizontal.|Firm demand horizontal."
+  },
+  {
+    "id": "q2027-econ1-18",
+    "los": 2,
+    "question": "Competitive free entry long-run standard case economic profit?|Competitive free entry long-run standard case economic profit?",
+    "options": [
+      "Positive always|Positive always",
+      "Negative always|Negative always",
+      "Zero|Zero"
+    ],
+    "correct": 2,
+    "explanation": "Normal profit included in costs.|Normal profit included in costs."
+  },
+  {
+    "id": "q2027-econ1-19",
+    "los": 2,
+    "question": "P=100−2Q, MC20. Monopoly output?|P=100−2Q, MC20. Monopoly output?",
+    "options": [
+      "20|20",
+      "40|40",
+      "60|60"
+    ],
+    "correct": 0,
+    "explanation": "100−4Q=20.|100−4Q=20."
+  },
+  {
+    "id": "q2027-econ1-20",
+    "los": 2,
+    "question": "Same case monopoly price?|Same case monopoly price?",
+    "options": [
+      "20|20",
+      "60|60",
+      "40|40"
+    ],
+    "correct": 1,
+    "explanation": "100−2×20=60.|100−2×20=60."
+  },
+  {
+    "id": "q2027-econ1-21",
+    "los": 3,
+    "question": "P=80−Q, TC=100+20Q. MR?|P=80−Q, TC=100+20Q. MR?",
+    "options": [
+      "80−Q|80−Q",
+      "20|20",
+      "80−2Q|80−2Q"
+    ],
+    "correct": 2,
+    "explanation": "Differentiate TR.|Differentiate TR."
+  },
+  {
+    "id": "q2027-econ1-22",
+    "los": 3,
+    "question": "Same differentiated firm optimal Q?|Same differentiated firm optimal Q?",
+    "options": [
+      "30|30",
+      "60|60",
+      "20|20"
+    ],
+    "correct": 0,
+    "explanation": "80−2Q=20.|80−2Q=20."
+  },
+  {
+    "id": "q2027-econ1-23",
+    "los": 3,
+    "question": "Same case price?|Same case price?",
+    "options": [
+      "30|30",
+      "50|50",
+      "20|20"
+    ],
+    "correct": 1,
+    "explanation": "80−30=50.|80−30=50."
+  },
+  {
+    "id": "q2027-econ1-24",
+    "los": 3,
+    "question": "Same case economic profit?|Same case economic profit?",
+    "options": [
+      "900|900",
+      "1500|1500",
+      "800|800"
+    ],
+    "correct": 2,
+    "explanation": "1500−700=800.|1500−700=800."
+  },
+  {
+    "id": "q2027-econ1-25",
+    "los": 3,
+    "question": "Standard long-run monopolistic competition relation?|Standard long-run monopolistic competition relation?",
+    "options": [
+      "P=ATC>MC|P=ATC>MC",
+      "P=MC=ATC always|P=MC=ATC always",
+      "P<MC always|P<MC always"
+    ],
+    "correct": 0,
+    "explanation": "Entry eliminates economic profit, markup remains.|Entry eliminates economic profit, markup remains."
+  },
+  {
+    "id": "q2027-econ1-26",
+    "los": 3,
+    "question": "Excess capacity refers to?|Excess capacity refers to?",
+    "options": [
+      "Output above min ATC|Output above min ATC",
+      "Output below min ATC quantity|Output below min ATC quantity",
+      "Zero output|Zero output"
+    ],
+    "correct": 1,
+    "explanation": "Tangency on falling ATC in standard model.|Tangency on falling ATC in standard model."
+  },
+  {
+    "id": "q2027-econ1-27",
+    "los": 4,
+    "question": "P=100−q1−q2, MC20. Firm1 Cournot reaction?|P=100−q1−q2, MC20. Firm1 Cournot reaction?",
+    "options": [
+      "q1=80−q2|q1=80−q2",
+      "q1=q2|q1=q2",
+      "q1=(80−q2)/2|q1=(80−q2)/2"
+    ],
+    "correct": 2,
+    "explanation": "First-order profit condition.|First-order profit condition."
+  },
+  {
+    "id": "q2027-econ1-28",
+    "los": 4,
+    "question": "Same symmetric duopoly each output?|Same symmetric duopoly each output?",
+    "options": [
+      "26.667|26.667",
+      "40|40",
+      "20|20"
+    ],
+    "correct": 0,
+    "explanation": "80/3.|80/3."
+  },
+  {
+    "id": "q2027-econ1-29",
+    "los": 4,
+    "question": "Same case price?|Same case price?",
+    "options": [
+      "20|20",
+      "46.667|46.667",
+      "60|60"
+    ],
+    "correct": 1,
+    "explanation": "100−160/3.|100−160/3."
+  },
+  {
+    "id": "q2027-econ1-30",
+    "los": 4,
+    "question": "Homogeneous Bertrand identical MC20, unlimited capacity. P?|Homogeneous Bertrand identical MC20, unlimited capacity. P?",
+    "options": [
+      "60|60",
+      "46.667|46.667",
+      "20|20"
+    ],
+    "correct": 2,
+    "explanation": "Standard price equilibrium at MC.|Standard price equilibrium at MC."
+  },
+  {
+    "id": "q2027-econ1-31",
+    "los": 4,
+    "question": "Stackelberg same demand and MC, leader Q?|Stackelberg same demand and MC, leader Q?",
+    "options": [
+      "40|40",
+      "26.667|26.667",
+      "20|20"
+    ],
+    "correct": 0,
+    "explanation": "Maximize (40−.5q)q.|Maximize (40−.5q)q."
+  },
+  {
+    "id": "q2027-econ1-32",
+    "los": 4,
+    "question": "Same Stackelberg follower Q?|Same Stackelberg follower Q?",
+    "options": [
+      "40|40",
+      "20|20",
+      "26.667|26.667"
+    ],
+    "correct": 1,
+    "explanation": "(80−40)/2.|(80−40)/2."
+  },
+  {
+    "id": "q2027-econ1-33",
+    "los": 4,
+    "question": "Kinked demand: MC stays within MR gap. Standard implication?|Kinked demand: MC stays within MR gap. Standard implication?",
+    "options": [
+      "Price must rise|Price must rise",
+      "Output must double|Output must double",
+      "Price and output may remain unchanged|Price and output may remain unchanged"
+    ],
+    "correct": 2,
+    "explanation": "Conditional on kink model.|Conditional on kink model."
+  },
+  {
+    "id": "q2027-econ1-34",
+    "los": 4,
+    "question": "Payoffs (8,8), (12,2)/(2,12), (4,4). Nash in illustrated prisoner's dilemma?|Payoffs (8,8), (12,2)/(2,12), (4,4). Nash in illustrated prisoner's dilemma?",
+    "options": [
+      "(4,4)|(4,4)",
+      "(8,8)|(8,8)",
+      "(12,2)|(12,2)"
+    ],
+    "correct": 0,
+    "explanation": "Defection dominant for both.|Defection dominant for both."
+  },
+  {
+    "id": "q2027-econ1-35",
+    "los": 5,
+    "question": "Shares40,30,20,10%. CR3?|Shares40,30,20,10%. CR3?",
+    "options": [
+      "70%|70%",
+      "90%|90%",
+      "100%|100%"
+    ],
+    "correct": 1,
+    "explanation": "40+30+20=90.|40+30+20=90."
+  },
+  {
+    "id": "q2027-econ1-36",
+    "los": 5,
+    "question": "Same shares. HHI percent scale?|Same shares. HHI percent scale?",
+    "options": [
+      "0.3|0.3",
+      "9000|9000",
+      "3000|3000"
+    ],
+    "correct": 2,
+    "explanation": "1600+900+400+100=3000.|1600+900+400+100=3000."
+  },
+  {
+    "id": "q2027-econ1-37",
+    "los": 5,
+    "question": "Merge20% and10%, other shares fixed. ΔHHI?|Merge20% and10%, other shares fixed. ΔHHI?",
+    "options": [
+      "400|400",
+      "300|300",
+      "600|600"
+    ],
+    "correct": 0,
+    "explanation": "2×20×10=400.|2×20×10=400."
+  },
+  {
+    "id": "q2027-econ1-38",
+    "los": 5,
+    "question": "Four equal firms. HHI percent scale?|Four equal firms. HHI percent scale?",
+    "options": [
+      "4000|4000",
+      "2500|2500",
+      "625|625"
+    ],
+    "correct": 1,
+    "explanation": "4×25²=2500.|4×25²=2500."
+  },
+  {
+    "id": "q2027-econ1-39",
+    "los": 5,
+    "question": "HHI high proves unlawful monopoly?|HHI cao chứng minh độc quyền trái luật?",
+    "options": [
+      "Yes|Yes",
+      "Only with profits|Only with profits",
+      "No|No"
+    ],
+    "correct": 2,
+    "explanation": "Market definition and legal framework matter.|Market definition and legal framework matter."
+  },
+  {
+    "id": "q2027-econ1-40",
+    "los": 5,
+    "question": "CR4 limitation?|Giới hạn CR4?",
+    "options": [
+      "Ignores distribution outside top four|Ignores distribution outside top four",
+      "Uses all squared shares|Uses all squared shares",
+      "Always identifies entry barriers|Always identifies entry barriers"
+    ],
+    "correct": 0,
+    "explanation": "It sums top shares only.|It sums top shares only."
+  },
+  {
+    "id": "q2027-econ1-41",
+    "los": 5,
+    "question": "Market narrowly defined ignoring substitutes may do what?|Market narrowly defined ignoring substitutes may do what?",
+    "options": [
+      "Always lower HHI|Always lower HHI",
+      "Overstate concentration|Overstate concentration",
+      "Eliminate barriers|Eliminate barriers"
+    ],
+    "correct": 1,
+    "explanation": "Market boundaries affect shares.|Market boundaries affect shares."
+  },
+  {
+    "id": "q2027-econ1-42",
+    "los": 5,
+    "question": "Packaging P9.5, Q90, VC/unit6, FC250. Profit?|Packaging P9.5, Q90, VC/unit6, FC250. Profit?",
+    "options": [
+      "150|150",
+      "315|315",
+      "65|65"
+    ],
+    "correct": 2,
+    "explanation": "855−540−250=65.|855−540−250=65."
+  }
+]];
+  econFirm.refs=[...new Set([...(econFirm.refs||[]),"econFirm"])];
   window.CFA_TEXTBOOK={chapters,sources,formulas,formatEquation};
 })();

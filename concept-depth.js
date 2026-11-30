@@ -18152,5 +18152,799 @@ window.CFA_CONCEPT_DEPTH=[
       ]
     ],
     "crossLink": true
+  },
+  {
+    "course": "economics",
+    "lesson": "market-structure",
+    "id": "econ-own-price-elasticity",
+    "title": "Own-price elasticity · Co giãn theo giá|Own-price elasticity",
+    "preview": "Độ nhạy % lượng cầu với % giá chính sản phẩm; signed thường âm.|Sensitivity of quantity demanded to own price; usually negative.",
+    "text": "Độ nhạy % lượng cầu với % giá chính sản phẩm; signed thường âm.|Sensitivity of quantity demanded to own price; usually negative.",
+    "example": "Ed=−1.5.|Ed=−1.5.",
+    "aliases": [
+      "Own-price elasticity"
+    ],
+    "related": [
+      "market-structures"
+    ],
+    "refs": [
+      [
+        "Study reference",
+        "https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/firm-market-structures"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "economics",
+    "lesson": "market-structure",
+    "id": "econ-midpoint-elasticity",
+    "title": "Midpoint elasticity · Co giãn trung điểm|Midpoint elasticity",
+    "preview": "Arc elasticity dùng average price và average quantity để tránh phụ thuộc hướng.|Arc elasticity uses average price and quantity to avoid direction dependence.",
+    "text": "Arc elasticity dùng average price và average quantity để tránh phụ thuộc hướng.|Arc elasticity uses average price and quantity to avoid direction dependence.",
+    "example": "−1.222.|−1.222.",
+    "aliases": [
+      "Midpoint elasticity"
+    ],
+    "related": [
+      "market-structures"
+    ],
+    "refs": [
+      [
+        "Study reference",
+        "https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/firm-market-structures"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "economics",
+    "lesson": "market-structure",
+    "id": "econ-total-product",
+    "title": "Total product · Tổng sản lượng|Total product",
+    "preview": "Tổng output của input combination.|Total output from an input combination.",
+    "text": "Tổng output của input combination.|Total output from an input combination.",
+    "example": "L3→Q36.|L3→Q36.",
+    "aliases": [
+      "Total product"
+    ],
+    "related": [
+      "market-structures"
+    ],
+    "refs": [
+      [
+        "Study reference",
+        "https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/firm-market-structures"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "economics",
+    "lesson": "market-structure",
+    "id": "econ-average-product",
+    "title": "Average product · Sản phẩm bình quân|Average product",
+    "preview": "Output chia số đơn vị input.|Output divided by units of input.",
+    "text": "Output chia số đơn vị input.|Output divided by units of input.",
+    "example": "36/3=12.|36/3=12.",
+    "aliases": [
+      "Average product"
+    ],
+    "related": [
+      "market-structures"
+    ],
+    "refs": [
+      [
+        "Study reference",
+        "https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/firm-market-structures"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "economics",
+    "lesson": "market-structure",
+    "id": "econ-marginal-product",
+    "title": "Marginal product · Sản phẩm cận biên|Marginal product",
+    "preview": "Output tăng thêm từ một đơn vị input, giữ inputs khác cố định.|Incremental output from one input holding others fixed.",
+    "text": "Output tăng thêm từ một đơn vị input, giữ inputs khác cố định.|Incremental output from one input holding others fixed.",
+    "example": "36−24=12.|36−24=12.",
+    "aliases": [
+      "Marginal product"
+    ],
+    "related": [
+      "market-structures"
+    ],
+    "refs": [
+      [
+        "Study reference",
+        "https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/firm-market-structures"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "economics",
+    "lesson": "market-structure",
+    "id": "econ-diminishing-marginal-returns",
+    "title": "Diminishing marginal returns · Năng suất cận biên giảm dần|Diminishing marginal returns",
+    "preview": "MP giảm khi tăng một input với input khác cố định.|MP declines with one input rising and others fixed.",
+    "text": "MP giảm khi tăng một input với input khác cố định.|MP declines with one input rising and others fixed.",
+    "example": "MP14→12→8.|MP14→12→8.",
+    "aliases": [
+      "Diminishing marginal returns"
+    ],
+    "related": [
+      "market-structures"
+    ],
+    "refs": [
+      [
+        "Study reference",
+        "https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/firm-market-structures"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "economics",
+    "lesson": "market-structure",
+    "id": "econ-average-fixed-cost",
+    "title": "Average fixed cost · Định phí bình quân|Average fixed cost",
+    "preview": "FC/Q khi Q dương.|Fixed cost per unit at positive output.",
+    "text": "FC/Q khi Q dương.|Fixed cost per unit at positive output.",
+    "example": "100/10=10.|100/10=10.",
+    "aliases": [
+      "Average fixed cost"
+    ],
+    "related": [
+      "market-structures"
+    ],
+    "refs": [
+      [
+        "Study reference",
+        "https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/firm-market-structures"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "economics",
+    "lesson": "market-structure",
+    "id": "econ-average-variable-cost",
+    "title": "Average variable cost · Biến phí bình quân|Average variable cost",
+    "preview": "VC/Q; so contribution để đánh giá shutdown khi fixed sunk.|Variable cost per unit; relevant to shutdown with sunk fixed costs.",
+    "text": "VC/Q; so contribution để đánh giá shutdown khi fixed sunk.|Variable cost per unit; relevant to shutdown with sunk fixed costs.",
+    "example": "200/20=10.|200/20=10.",
+    "aliases": [
+      "Average variable cost"
+    ],
+    "related": [
+      "market-structures"
+    ],
+    "refs": [
+      [
+        "Study reference",
+        "https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/firm-market-structures"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "economics",
+    "lesson": "market-structure",
+    "id": "econ-average-total-cost",
+    "title": "Average total cost · Tổng chi phí bình quân|Average total cost",
+    "preview": "TC/Q=AFC+AVC.|Total cost per unit equals AFC plus AVC.",
+    "text": "TC/Q=AFC+AVC.|Total cost per unit equals AFC plus AVC.",
+    "example": "700/30=23.33.|700/30=23.33.",
+    "aliases": [
+      "Average total cost"
+    ],
+    "related": [
+      "market-structures"
+    ],
+    "refs": [
+      [
+        "Study reference",
+        "https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/firm-market-structures"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "economics",
+    "lesson": "market-structure",
+    "id": "econ-marginal-cost",
+    "title": "Marginal cost · Chi phí cận biên|Marginal cost",
+    "preview": "Derivative TC hoặc incremental TC per unit; không phải ATC.|Derivative of TC or incremental TC per unit, not ATC.",
+    "text": "Derivative TC hoặc incremental TC per unit; không phải ATC.|Derivative of TC or incremental TC per unit, not ATC.",
+    "example": "TC=100+10Q+Q² → MC=10+2Q.|TC=100+10Q+Q² → MC=10+2Q.",
+    "aliases": [
+      "Marginal cost"
+    ],
+    "related": [
+      "market-structures"
+    ],
+    "refs": [
+      [
+        "Study reference",
+        "https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/firm-market-structures"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "economics",
+    "lesson": "market-structure",
+    "id": "econ-average-revenue",
+    "title": "Average revenue · Doanh thu bình quân|Average revenue",
+    "preview": "TR/Q=P trong uniform pricing.|TR/Q equals price under uniform pricing.",
+    "text": "TR/Q=P trong uniform pricing.|TR/Q equals price under uniform pricing.",
+    "example": "600/20=30.|600/20=30.",
+    "aliases": [
+      "Average revenue"
+    ],
+    "related": [
+      "market-structures"
+    ],
+    "refs": [
+      [
+        "Study reference",
+        "https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/firm-market-structures"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "economics",
+    "lesson": "market-structure",
+    "id": "econ-normal-profit",
+    "title": "Normal profit · Lợi nhuận bình thường|Normal profit",
+    "preview": "Opportunity cost của nguồn lực; đã nằm trong economic cost.|Opportunity cost of resources included in economic cost.",
+    "text": "Opportunity cost của nguồn lực; đã nằm trong economic cost.|Opportunity cost of resources included in economic cost.",
+    "example": "Economic profit0 vẫn cover normal return.|Economic profit0 vẫn cover normal return.",
+    "aliases": [
+      "Normal profit"
+    ],
+    "related": [
+      "market-structures"
+    ],
+    "refs": [
+      [
+        "Study reference",
+        "https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/firm-market-structures"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "economics",
+    "lesson": "market-structure",
+    "id": "econ-implicit-cost",
+    "title": "Implicit cost · Chi phí cơ hội ẩn|Implicit cost",
+    "preview": "Giá trị alternative tốt nhất của nguồn lực tự sở hữu, không nhất thiết cash expense.|Opportunity cost of owned resources, not necessarily cash expense.",
+    "text": "Giá trị alternative tốt nhất của nguồn lực tự sở hữu, không nhất thiết cash expense.|Opportunity cost of owned resources, not necessarily cash expense.",
+    "example": "Owner time worth30.|Owner time worth30.",
+    "aliases": [
+      "Implicit cost"
+    ],
+    "related": [
+      "market-structures"
+    ],
+    "refs": [
+      [
+        "Study reference",
+        "https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/firm-market-structures"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "economics",
+    "lesson": "market-structure",
+    "id": "econ-avoidable-cost",
+    "title": "Avoidable cost · Chi phí tránh được|Avoidable cost",
+    "preview": "Khoản cost không phát sinh nếu chọn phương án khác trong horizon.|Cost avoided by selecting another action within the horizon.",
+    "text": "Khoản cost không phát sinh nếu chọn phương án khác trong horizon.|Cost avoided by selecting another action within the horizon.",
+    "example": "Avoidable fixed450.|Avoidable fixed450.",
+    "aliases": [
+      "Avoidable cost"
+    ],
+    "related": [
+      "market-structures"
+    ],
+    "refs": [
+      [
+        "Study reference",
+        "https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/firm-market-structures"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "economics",
+    "lesson": "market-structure",
+    "id": "econ-diseconomies-of-scale",
+    "title": "Diseconomies of scale · Bất lợi quy mô|Diseconomies of scale",
+    "preview": "LRAC tăng khi output tăng.|LRAC increases as output increases.",
+    "text": "LRAC tăng khi output tăng.|LRAC increases as output increases.",
+    "example": "Coordination costs.|Coordination costs.",
+    "aliases": [
+      "Diseconomies of scale"
+    ],
+    "related": [
+      "market-structures"
+    ],
+    "refs": [
+      [
+        "Study reference",
+        "https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/firm-market-structures"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "economics",
+    "lesson": "market-structure",
+    "id": "econ-minimum-efficient-scale",
+    "title": "Minimum efficient scale · Quy mô hiệu quả tối thiểu|Minimum efficient scale",
+    "preview": "Output nhỏ nhất đạt minimum LRAC.|Smallest output attaining minimum LRAC.",
+    "text": "Output nhỏ nhất đạt minimum LRAC.|Smallest output attaining minimum LRAC.",
+    "example": "Compare MES with market demand.|Compare MES with market demand.",
+    "aliases": [
+      "Minimum efficient scale"
+    ],
+    "related": [
+      "market-structures"
+    ],
+    "refs": [
+      [
+        "Study reference",
+        "https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/firm-market-structures"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "economics",
+    "lesson": "market-structure",
+    "id": "econ-returns-to-scale",
+    "title": "Returns to scale · Hiệu suất theo quy mô|Returns to scale",
+    "preview": "Output response khi scale tất cả inputs cùng tỷ lệ.|Output response to proportional scaling of all inputs.",
+    "text": "Output response khi scale tất cả inputs cùng tỷ lệ.|Output response to proportional scaling of all inputs.",
+    "example": "Inputs×2, output×2.5.|Inputs×2, output×2.5.",
+    "aliases": [
+      "Returns to scale"
+    ],
+    "related": [
+      "market-structures"
+    ],
+    "refs": [
+      [
+        "Study reference",
+        "https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/firm-market-structures"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "economics",
+    "lesson": "market-structure",
+    "id": "econ-economies-of-scope",
+    "title": "Economies of scope · Lợi thế phạm vi|Economies of scope",
+    "preview": "Joint production cost thấp hơn sản xuất riêng tổng cộng.|Joint production costs less than separate production.",
+    "text": "Joint production cost thấp hơn sản xuất riêng tổng cộng.|Joint production costs less than separate production.",
+    "example": "Shared distribution.|Shared distribution.",
+    "aliases": [
+      "Economies of scope"
+    ],
+    "related": [
+      "market-structures"
+    ],
+    "refs": [
+      [
+        "Study reference",
+        "https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/firm-market-structures"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "economics",
+    "lesson": "market-structure",
+    "id": "econ-price-taker",
+    "title": "Price taker · Bên chấp nhận giá|Price taker",
+    "preview": "Firm không thể ảnh hưởng market price trong ideal competition.|Firm cannot influence market price in ideal competition.",
+    "text": "Firm không thể ảnh hưởng market price trong ideal competition.|Firm cannot influence market price in ideal competition.",
+    "example": "P=MR.|P=MR.",
+    "aliases": [
+      "Price taker"
+    ],
+    "related": [
+      "market-structures"
+    ],
+    "refs": [
+      [
+        "Study reference",
+        "https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/firm-market-structures"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "economics",
+    "lesson": "market-structure",
+    "id": "econ-pure-monopoly",
+    "title": "Pure monopoly · Độc quyền thuần túy|Pure monopoly",
+    "preview": "Một seller trong relevant market với significant entry barriers.|One seller in relevant market with substantial entry barriers.",
+    "text": "Một seller trong relevant market với significant entry barriers.|One seller in relevant market with substantial entry barriers.",
+    "example": "No close substitute.|No close substitute.",
+    "aliases": [
+      "Pure monopoly"
+    ],
+    "related": [
+      "market-structures"
+    ],
+    "refs": [
+      [
+        "Study reference",
+        "https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/firm-market-structures"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "economics",
+    "lesson": "market-structure",
+    "id": "econ-natural-monopoly",
+    "title": "Natural monopoly · Độc quyền tự nhiên|Natural monopoly",
+    "preview": "Một producer có thể phục vụ relevant market với cost thấp hơn nhiều producers.|One producer may serve relevant market at lower cost than multiple firms.",
+    "text": "Một producer có thể phục vụ relevant market với cost thấp hơn nhiều producers.|One producer may serve relevant market at lower cost than multiple firms.",
+    "example": "Falling LRAC over demand range.|Falling LRAC over demand range.",
+    "aliases": [
+      "Natural monopoly"
+    ],
+    "related": [
+      "market-structures"
+    ],
+    "refs": [
+      [
+        "Study reference",
+        "https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/firm-market-structures"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "economics",
+    "lesson": "market-structure",
+    "id": "econ-excess-capacity",
+    "title": "Excess capacity · Công suất dư|Excess capacity",
+    "preview": "Output dưới minimum ATC trong standard differentiated equilibrium.|Output below minimum ATC in standard differentiated equilibrium.",
+    "text": "Output dưới minimum ATC trong standard differentiated equilibrium.|Output below minimum ATC in standard differentiated equilibrium.",
+    "example": "Q5.77 vs minimum ATC Q10.|Q5.77 vs minimum ATC Q10.",
+    "aliases": [
+      "Excess capacity"
+    ],
+    "related": [
+      "market-structures"
+    ],
+    "refs": [
+      [
+        "Study reference",
+        "https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/firm-market-structures"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "economics",
+    "lesson": "market-structure",
+    "id": "econ-consumer-surplus",
+    "title": "Consumer surplus · Thặng dư tiêu dùng|Consumer surplus",
+    "preview": "Willingness to pay trừ actual payment, tổng trên units purchased.|Willingness to pay less actual payment across purchased units.",
+    "text": "Willingness to pay trừ actual payment, tổng trên units purchased.|Willingness to pay less actual payment across purchased units.",
+    "example": "Triangle .5×40×20=400.|Triangle .5×40×20=400.",
+    "aliases": [
+      "Consumer surplus"
+    ],
+    "related": [
+      "market-structures"
+    ],
+    "refs": [
+      [
+        "Study reference",
+        "https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/firm-market-structures"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "economics",
+    "lesson": "market-structure",
+    "id": "econ-producer-surplus",
+    "title": "Producer surplus · Thặng dư sản xuất|Producer surplus",
+    "preview": "Revenue trừ variable opportunity costs theo standard short-run model.|Revenue less variable opportunity costs in standard short-run model.",
+    "text": "Revenue trừ variable opportunity costs theo standard short-run model.|Revenue less variable opportunity costs in standard short-run model.",
+    "example": "800 at monopoly case.|800 at monopoly case.",
+    "aliases": [
+      "Producer surplus"
+    ],
+    "related": [
+      "market-structures"
+    ],
+    "refs": [
+      [
+        "Study reference",
+        "https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/firm-market-structures"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "economics",
+    "lesson": "market-structure",
+    "id": "econ-deadweight-loss",
+    "title": "Deadweight loss · Tổn thất vô ích|Deadweight loss",
+    "preview": "Mất total surplus so với efficient benchmark dưới assumptions.|Lost total surplus relative to efficient benchmark under assumptions.",
+    "text": "Mất total surplus so với efficient benchmark dưới assumptions.|Lost total surplus relative to efficient benchmark under assumptions.",
+    "example": "400 in monopoly case.|400 in monopoly case.",
+    "aliases": [
+      "Deadweight loss"
+    ],
+    "related": [
+      "market-structures"
+    ],
+    "refs": [
+      [
+        "Study reference",
+        "https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/firm-market-structures"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "economics",
+    "lesson": "market-structure",
+    "id": "econ-strategic-interdependence",
+    "title": "Strategic interdependence · Phụ thuộc chiến lược|Strategic interdependence",
+    "preview": "Payoff của firm phụ thuộc choices của rivals.|Firm payoff depends on rivals' choices.",
+    "text": "Payoff của firm phụ thuộc choices của rivals.|Firm payoff depends on rivals' choices.",
+    "example": "Quantity reaction.|Quantity reaction.",
+    "aliases": [
+      "Strategic interdependence"
+    ],
+    "related": [
+      "market-structures"
+    ],
+    "refs": [
+      [
+        "Study reference",
+        "https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/firm-market-structures"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "economics",
+    "lesson": "market-structure",
+    "id": "econ-best-response",
+    "title": "Best response · Phản ứng tối ưu|Best response",
+    "preview": "Action maximize payoff given rival actions.|Action maximizing payoff given rival actions.",
+    "text": "Action maximize payoff given rival actions.|Action maximizing payoff given rival actions.",
+    "example": "q1=(80−q2)/2.|q1=(80−q2)/2.",
+    "aliases": [
+      "Best response"
+    ],
+    "related": [
+      "market-structures"
+    ],
+    "refs": [
+      [
+        "Study reference",
+        "https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/firm-market-structures"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "economics",
+    "lesson": "market-structure",
+    "id": "econ-nash-equilibrium",
+    "title": "Nash equilibrium · Cân bằng Nash|Nash equilibrium",
+    "preview": "Không bên nào gain bằng unilateral deviation giữ choices bên khác.|No player gains from unilateral deviation given others' choices.",
+    "text": "Không bên nào gain bằng unilateral deviation giữ choices bên khác.|No player gains from unilateral deviation given others' choices.",
+    "example": "Mutual defection in example.|Mutual defection in example.",
+    "aliases": [
+      "Nash equilibrium"
+    ],
+    "related": [
+      "market-structures"
+    ],
+    "refs": [
+      [
+        "Study reference",
+        "https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/firm-market-structures"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "economics",
+    "lesson": "market-structure",
+    "id": "econ-dominant-strategy",
+    "title": "Dominant strategy · Chiến lược trội|Dominant strategy",
+    "preview": "Action tốt hơn alternatives với mọi rival choice (strict version).|Action better than alternatives for every rival choice (strict version).",
+    "text": "Action tốt hơn alternatives với mọi rival choice (strict version).|Action better than alternatives for every rival choice (strict version).",
+    "example": "Defect in illustrative matrix.|Defect in illustrative matrix.",
+    "aliases": [
+      "Dominant strategy"
+    ],
+    "related": [
+      "market-structures"
+    ],
+    "refs": [
+      [
+        "Study reference",
+        "https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/firm-market-structures"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "economics",
+    "lesson": "market-structure",
+    "id": "econ-cournot-model",
+    "title": "Cournot model · Mô hình Cournot|Cournot model",
+    "preview": "Firms chọn quantity đồng thời, price từ market demand.|Firms choose quantities simultaneously and price clears market.",
+    "text": "Firms chọn quantity đồng thời, price từ market demand.|Firms choose quantities simultaneously and price clears market.",
+    "example": "q1=q2=26.667.|q1=q2=26.667.",
+    "aliases": [
+      "Cournot model"
+    ],
+    "related": [
+      "market-structures"
+    ],
+    "refs": [
+      [
+        "Study reference",
+        "https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/firm-market-structures"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "economics",
+    "lesson": "market-structure",
+    "id": "econ-bertrand-model",
+    "title": "Bertrand model · Mô hình Bertrand|Bertrand model",
+    "preview": "Firms chọn price đồng thời; homogeneous identical-cost unlimited-capacity benchmark P=MC.|Simultaneous pricing; standard homogeneous identical-cost unlimited-capacity benchmark P=MC.",
+    "text": "Firms chọn price đồng thời; homogeneous identical-cost unlimited-capacity benchmark P=MC.|Simultaneous pricing; standard homogeneous identical-cost unlimited-capacity benchmark P=MC.",
+    "example": "P20.|P20.",
+    "aliases": [
+      "Bertrand model"
+    ],
+    "related": [
+      "market-structures"
+    ],
+    "refs": [
+      [
+        "Study reference",
+        "https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/firm-market-structures"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "economics",
+    "lesson": "market-structure",
+    "id": "econ-stackelberg-model",
+    "title": "Stackelberg model · Mô hình Stackelberg|Stackelberg model",
+    "preview": "Quantity leader chọn trước, follower best response.|Quantity leader moves first and follower best responds.",
+    "text": "Quantity leader chọn trước, follower best response.|Quantity leader moves first and follower best responds.",
+    "example": "q1=40, q2=20.|q1=40, q2=20.",
+    "aliases": [
+      "Stackelberg model"
+    ],
+    "related": [
+      "market-structures"
+    ],
+    "refs": [
+      [
+        "Study reference",
+        "https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/firm-market-structures"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "economics",
+    "lesson": "market-structure",
+    "id": "econ-kinked-demand",
+    "title": "Kinked demand · Đường cầu gãy|Kinked demand",
+    "preview": "Assumed asymmetric rival responses tạo MR gap và possible price rigidity.|Asymmetric rival responses create an MR gap and possible price rigidity.",
+    "text": "Assumed asymmetric rival responses tạo MR gap và possible price rigidity.|Asymmetric rival responses create an MR gap and possible price rigidity.",
+    "example": "MC10 within MR gap0–20.|MC10 within MR gap0–20.",
+    "aliases": [
+      "Kinked demand"
+    ],
+    "related": [
+      "market-structures"
+    ],
+    "refs": [
+      [
+        "Study reference",
+        "https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/firm-market-structures"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "economics",
+    "lesson": "market-structure",
+    "id": "econ-concentration-ratio",
+    "title": "Concentration ratio · Tỷ lệ tập trung|Concentration ratio",
+    "preview": "Tổng market share của top k firms.|Sum of market shares of top k firms.",
+    "text": "Tổng market share của top k firms.|Sum of market shares of top k firms.",
+    "example": "CR3=90%.|CR3=90%.",
+    "aliases": [
+      "Concentration ratio"
+    ],
+    "related": [
+      "market-structures"
+    ],
+    "refs": [
+      [
+        "Study reference",
+        "https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/firm-market-structures"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "economics",
+    "lesson": "market-structure",
+    "id": "econ-hhi",
+    "title": "Herfindahl–Hirschman Index · Chỉ số HHI|Herfindahl–Hirschman Index",
+    "preview": "Tổng squared shares, ghi scale percent hoặc fractional.|Sum of squared shares, stating percent or fractional scale.",
+    "text": "Tổng squared shares, ghi scale percent hoặc fractional.|Sum of squared shares, stating percent or fractional scale.",
+    "example": "40²+30²+20²+10²=3000.|40²+30²+20²+10²=3000.",
+    "aliases": [
+      "Herfindahl–Hirschman Index",
+      "HHI",
+      "Herfindahl-Hirschman Index"
+    ],
+    "related": [
+      "market-structures"
+    ],
+    "refs": [
+      [
+        "Study reference",
+        "https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/firm-market-structures"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "economics",
+    "lesson": "market-structure",
+    "id": "econ-relevant-market",
+    "title": "Relevant market · Thị trường liên quan|Relevant market",
+    "preview": "Product/geography boundaries dựa substitution và competitive constraints.|Product/geographic boundaries based on substitution and competitive constraints.",
+    "text": "Product/geography boundaries dựa substitution và competitive constraints.|Product/geographic boundaries based on substitution and competitive constraints.",
+    "example": "Imports may constrain domestic sellers.|Imports may constrain domestic sellers.",
+    "aliases": [
+      "Relevant market"
+    ],
+    "related": [
+      "market-structures"
+    ],
+    "refs": [
+      [
+        "Study reference",
+        "https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/firm-market-structures"
+      ]
+    ],
+    "crossLink": true
   }
 ];

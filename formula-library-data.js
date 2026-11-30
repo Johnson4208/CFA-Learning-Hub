@@ -1810,6 +1810,206 @@ window.CFA_FORMULA_DATA={
       "vars": "Steady state, positive incremental ROIC and sustainable g.|Steady state, positive incremental ROIC and sustainable growth.",
       "example": "3%/12%=25%.|3%/12%=25%.",
       "trap": "Không dùng ROE cho FCFF; kiểm g, ROIC assumptions.|Do not use ROE for FCFF; validate assumptions."
+    },
+    {
+      "id": "econ-own-price-elasticity",
+      "c": "economics",
+      "u": "market-structure",
+      "name": "Co giãn giá điểm|Point price elasticity",
+      "eq": "Ed=frac(dQ;dP)×frac(P;Q)",
+      "vars": "Q lượng, P giá tại điểm.|Q quantity, P price at point.",
+      "example": "−.5×60/20=−1.5.|−.5×60/20=−1.5.",
+      "trap": "Dùng signed Ed trong MR.|Use signed Ed for MR."
+    },
+    {
+      "id": "econ-midpoint-elasticity",
+      "c": "economics",
+      "u": "market-structure",
+      "name": "Co giãn trung điểm|Midpoint elasticity",
+      "eq": "Ed=frac(frac(ΔQ;AverageQ);frac(ΔP;AverageP))",
+      "vars": "Δ là thay đổi cuối−đầu.|Changes are ending minus beginning.",
+      "example": "(−20/90)/(2/11)=−1.222.|(−20/90)/(2/11)=−1.222.",
+      "trap": "Mẫu số zero không xác định.|Zero denominator undefined."
+    },
+    {
+      "id": "econ-cross-price-elasticity",
+      "c": "economics",
+      "u": "market-structure",
+      "name": "Co giãn chéo|Cross-price elasticity",
+      "eq": "Exy=frac(dQx;dPy)×frac(Py;Qx)",
+      "vars": "Qx lượng hàng x; Py giá hàng y.|Quantity of x and price of y.",
+      "example": "Positive for typical substitutes.|Positive for typical substitutes.",
+      "trap": "Ceteris paribus.|Ceteris paribus."
+    },
+    {
+      "id": "econ-income-elasticity",
+      "c": "economics",
+      "u": "market-structure",
+      "name": "Co giãn thu nhập|Income elasticity",
+      "eq": "Ei=frac(dQ;dI)×frac(I;Q)",
+      "vars": "I thu nhập; Q lượng cầu.|I income and Q demand.",
+      "example": "Ei=−0.5 for an inferior good.|Ei=−0.5 for an inferior good.",
+      "trap": "Không nhầm own-price elasticity.|Not own-price elasticity."
+    },
+    {
+      "id": "econ-average-product",
+      "c": "economics",
+      "u": "market-structure",
+      "name": "Sản phẩm bình quân|Average product",
+      "eq": "AP=frac(Q;L)",
+      "vars": "L số labor units, Q output.|Labor units and output.",
+      "example": "36/3=12.|36/3=12.",
+      "trap": "L>0.|L>0."
+    },
+    {
+      "id": "econ-marginal-product",
+      "c": "economics",
+      "u": "market-structure",
+      "name": "Sản phẩm cận biên|Marginal product",
+      "eq": "MP=frac(ΔQ;ΔL)",
+      "vars": "Giữ inputs khác cố định.|Hold other inputs fixed.",
+      "example": "(36−24)/(3−2)=12.|(36−24)/(3−2)=12.",
+      "trap": "Discrete approximation.|Discrete approximation."
+    },
+    {
+      "id": "econ-average-fixed-cost",
+      "c": "economics",
+      "u": "market-structure",
+      "name": "Định phí bình quân|Average fixed cost",
+      "eq": "AFC=frac(FC;Q)",
+      "vars": "FC fixed cost; Q>0.|FC fixed cost; Q>0.",
+      "example": "100/10=10.|100/10=10.",
+      "trap": "Không defined tại Q0.|Undefined at Q0."
+    },
+    {
+      "id": "econ-average-variable-cost",
+      "c": "economics",
+      "u": "market-structure",
+      "name": "Biến phí bình quân|Average variable cost",
+      "eq": "AVC=frac(VC;Q)",
+      "vars": "VC variable cost; Q>0.|VC variable cost; Q>0.",
+      "example": "200/20=10.|200/20=10.",
+      "trap": "Shutdown rule giả định FC sunk.|Shutdown rule assumes sunk FC."
+    },
+    {
+      "id": "econ-average-total-cost",
+      "c": "economics",
+      "u": "market-structure",
+      "name": "Tổng chi phí bình quân|Average total cost",
+      "eq": "ATC=frac(TC;Q)",
+      "vars": "TC=FC+VC; Q>0.|TC=FC+VC; Q>0.",
+      "example": "700/30≈23.33.|700/30≈23.33.",
+      "trap": "Economic versus accounting cost.|Economic versus accounting cost."
+    },
+    {
+      "id": "econ-marginal-cost",
+      "c": "economics",
+      "u": "market-structure",
+      "name": "Chi phí cận biên|Marginal cost",
+      "eq": "MC=frac(dTC;dQ)",
+      "vars": "Derivative TC theo output.|TC derivative with respect to output.",
+      "example": "TC=100+10Q+Q² → MC=10+2Q.|TC=100+10Q+Q² → MC=10+2Q.",
+      "trap": "Discrete use ΔTC/ΔQ.|Discrete use ΔTC/ΔQ."
+    },
+    {
+      "id": "econ-marginal-revenue",
+      "c": "economics",
+      "u": "market-structure",
+      "name": "Doanh thu cận biên|Marginal revenue",
+      "eq": "MR=frac(dTR;dQ)",
+      "vars": "TR=P(Q)×Q.|TR=P(Q)×Q.",
+      "example": "P=100−2Q → MR=100−4Q.|P=100−2Q → MR=100−4Q.",
+      "trap": "MR≠P in downward demand.|MR≠P in downward demand."
+    },
+    {
+      "id": "econ-mr-elasticity",
+      "c": "economics",
+      "u": "market-structure",
+      "name": "MR và độ co giãn|MR and elasticity",
+      "eq": "MR=P×(1+frac(1;Ed))",
+      "vars": "Ed signed, differentiable demand.|Signed Ed, differentiable demand.",
+      "example": "60×(1−1/1.5)=20.|60×(1−1/1.5)=20.",
+      "trap": "Ed≠0.|Ed≠0."
+    },
+    {
+      "id": "econ-economic-profit",
+      "c": "economics",
+      "u": "market-structure",
+      "name": "Lợi nhuận kinh tế|Economic profit",
+      "eq": "Profit=TR−ExplicitCost−ImplicitCost",
+      "vars": "Economic costs include opportunity costs.|Economic costs include opportunity costs.",
+      "example": "200−150−30=20.|200−150−30=20.",
+      "trap": "Accounting expenses may differ.|Accounting expenses may differ."
+    },
+    {
+      "id": "econ-linear-monopoly-output",
+      "c": "economics",
+      "u": "market-structure",
+      "name": "Sản lượng monopoly tuyến tính|Linear monopoly output",
+      "eq": "Q*=frac(a−c;2×b)",
+      "vars": "P=a−bQ; MC=c, b>0, a>c.|P=a−bQ; MC=c, b>0, a>c.",
+      "example": "(100−20)/(2×2)=20.|(100−20)/(2×2)=20.",
+      "trap": "Interior candidate; check avoidable costs/capacity.|Interior candidate; check avoidable costs/capacity."
+    },
+    {
+      "id": "econ-cournot-quantity",
+      "c": "economics",
+      "u": "market-structure",
+      "name": "Sản lượng Cournot đối xứng|Symmetric Cournot quantity",
+      "eq": "q_i=frac(a−c;b×(n+1))",
+      "vars": "P=a−bQ; identical MC=c, n firms.|P=a−bQ; identical MC=c, n firms.",
+      "example": "80/3≈26.667.|80/3≈26.667.",
+      "trap": "Simultaneous homogeneous quantity; unconstrained.|Simultaneous homogeneous quantity; unconstrained."
+    },
+    {
+      "id": "econ-cournot-price",
+      "c": "economics",
+      "u": "market-structure",
+      "name": "Giá Cournot đối xứng|Symmetric Cournot price",
+      "eq": "P=frac(a+n×c;n+1)",
+      "vars": "Same symmetric Cournot assumptions.|Same symmetric Cournot assumptions.",
+      "example": "(100+2×20)/3≈46.667.|(100+2×20)/3≈46.667.",
+      "trap": "Not universal oligopoly price.|Not universal oligopoly price."
+    },
+    {
+      "id": "econ-concentration-ratio",
+      "c": "economics",
+      "u": "market-structure",
+      "name": "Tỷ lệ tập trung|Concentration ratio",
+      "eq": "CR_k=Σs_i",
+      "vars": "Sum top k shares only.|Sum top k shares only.",
+      "example": "40%+30%+20%=90%.|40%+30%+20%=90%.",
+      "trap": "Same relevant market.|Same relevant market."
+    },
+    {
+      "id": "econ-hhi",
+      "c": "economics",
+      "u": "market-structure",
+      "name": "Chỉ số HHI|Herfindahl–Hirschman Index",
+      "eq": "HHI=Σs_i²",
+      "vars": "All firm shares; percent scale 0–10000.|All firm shares; percent scale 0–10000.",
+      "example": "40²+30²+20²+10²=3000.|40²+30²+20²+10²=3000.",
+      "trap": "Fraction scale 0–1; no legal conclusion.|Fraction scale 0–1; no legal conclusion."
+    },
+    {
+      "id": "econ-hhi-merger-change",
+      "c": "economics",
+      "u": "market-structure",
+      "name": "Thay đổi HHI giả định sáp nhập|Merger HHI change",
+      "eq": "ΔHHI=2×s_A×s_B",
+      "vars": "Other shares fixed, same scale.|Other shares fixed, same scale.",
+      "example": "2×20×10=400.|2×20×10=400.",
+      "trap": "Not a prediction of actual post-merger shares.|Not a prediction of actual post-merger shares."
+    },
+    {
+      "id": "econ-consumer-surplus-linear",
+      "c": "economics",
+      "u": "market-structure",
+      "name": "Thặng dư cầu tuyến tính|Linear consumer surplus",
+      "eq": "CS=frac(1;2)×(P_max−P)×Q",
+      "vars": "Linear demand, uniform price.|Linear demand, uniform price.",
+      "example": ".5×(100−60)×20=400.|.5×(100−60)×20=400.",
+      "trap": "Not generally triangular for nonlinear demand.|Not generally triangular for nonlinear demand."
     }
   ],
   "meta": {

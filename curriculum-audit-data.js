@@ -157,9 +157,9 @@ window.CFA_CURRICULUM_AUDIT={
         {
           "key": "economics-firm",
           "title": "Cạnh tranh và quyết định sản xuất|Firm decisions under competition",
-          "status": "partial",
+          "status": "developed",
           "unit": "market-structure",
-          "next": "Thêm economies of scale, concentration và pricing theo cấu trúc.|Expand scale, concentration and pricing."
+          "next": "Đợt 23: 5 LOS, 20 mục, 36 khái niệm, 20 công thức, 42 câu; kiểm định độc lập còn thiếu.|Batch 23: five outcomes, 20 sections, 36 concepts, 20 formulas, 42 questions; independent review pending."
         },
         {
           "key": "economics-cycle",
@@ -592,5 +592,5 @@ window.CFA_CURRICULUM_AUDIT={
     "psm": "https://www.cfainstitute.org/programs/cfa-program/candidate-resources/practical-skills-modules",
     "errata": "https://www.cfainstitute.org/programs/candidate-resources/submit-errata"
   },
-  "stage": "batch-22"
+  "stage": "batch-23"
 };
