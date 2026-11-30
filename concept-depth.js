@@ -9522,5 +9522,411 @@ window.CFA_CONCEPT_DEPTH=[
       ]
     ],
     "crossLink": true
+  },
+  {
+    "course": "ethics",
+    "lesson": "client-duties",
+    "id": "ethics-gips",
+    "title": "Global Investment Performance Standards · Chuẩn hiệu quả đầu tư|Global Investment Performance Standards",
+    "preview": "Chuẩn tự nguyện về đo lường và trình bày hiệu quả.|Voluntary performance measurement and presentation standards.",
+    "text": "Chuẩn tự nguyện về đo lường và trình bày hiệu quả.|Voluntary performance measurement and presentation standards.",
+    "example": "Firm áp chuẩn trước claim.|Firm adopts standards before claiming.",
+    "aliases": [
+      "GIPS",
+      "Global Investment Performance Standards"
+    ],
+    "related": [
+      "ethics-performance-presentation"
+    ],
+    "refs": [
+      [
+        "GIPS guidance",
+        "https://www.gipsstandards.org/standards/gips-standards-for-firms/gips-standards-handbook-for-firms/"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "ethics",
+    "lesson": "client-duties",
+    "id": "ethics-gips-fair",
+    "title": "Fair representation · Trình bày công bằng|Fair representation",
+    "preview": "Không chọn lọc dữ liệu để tạo impression sai.|Avoid selective reporting that creates a misleading impression.",
+    "text": "Không chọn lọc dữ liệu để tạo impression sai.|Avoid selective reporting that creates a misleading impression.",
+    "example": "Giữ lịch sử account lỗ.|Retain losing account history.",
+    "aliases": [
+      "fair representation"
+    ],
+    "related": [
+      "ethics-cherry-picking"
+    ],
+    "refs": [
+      [
+        "GIPS guidance",
+        "https://www.gipsstandards.org/standards/gips-standards-for-firms/gips-standards-handbook-for-firms/"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "ethics",
+    "lesson": "client-duties",
+    "id": "ethics-gips-disclosure",
+    "title": "Full disclosure · Công bố đầy đủ|Full disclosure",
+    "preview": "Thông tin trọng yếu về cách tính, phí và scope.|Material context on methods, fees and scope.",
+    "text": "Thông tin trọng yếu về cách tính, phí và scope.|Material context on methods, fees and scope.",
+    "example": "Nêu gross/net và benchmark.|Identify gross/net and benchmark.",
+    "aliases": [
+      "full disclosure"
+    ],
+    "related": [
+      "ethics-gips-fair"
+    ],
+    "refs": [
+      [
+        "GIPS guidance",
+        "https://www.gipsstandards.org/standards/gips-standards-for-firms/gips-standards-handbook-for-firms/"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "ethics",
+    "lesson": "client-duties",
+    "id": "ethics-gips-firm",
+    "title": "Firm definition · Định nghĩa công ty|Firm definition",
+    "preview": "Đơn vị quản lý đầu tư riêng thực sự trình bày với khách.|Genuine distinct investment management business presented to clients.",
+    "text": "Đơn vị quản lý đầu tư riêng thực sự trình bày với khách.|Genuine distinct investment management business presented to clients.",
+    "example": "Không bỏ desk lỗ.|Do not exclude losing desks.",
+    "aliases": [
+      "firm definition"
+    ],
+    "related": [
+      "ethics-gips"
+    ],
+    "refs": [
+      [
+        "GIPS guidance",
+        "https://www.gipsstandards.org/standards/gips-standards-for-firms/gips-standards-handbook-for-firms/"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "ethics",
+    "lesson": "client-duties",
+    "id": "ethics-gips-compliance",
+    "title": "Claim of compliance · Tuyên bố tuân thủ|Claim of compliance",
+    "preview": "Toàn firm đáp ứng mọi requirement áp dụng, không claim một composite.|Firm-wide satisfaction of applicable requirements, not composite-only compliance.",
+    "text": "Toàn firm đáp ứng mọi requirement áp dụng, không claim một composite.|Firm-wide satisfaction of applicable requirements, not composite-only compliance.",
+    "example": "Không claim riêng fund thắng.|Do not claim only winning fund.",
+    "aliases": [
+      "claim of compliance",
+      "firm-wide"
+    ],
+    "related": [
+      "ethics-gips-firm"
+    ],
+    "refs": [
+      [
+        "GIPS guidance",
+        "https://www.gipsstandards.org/standards/gips-standards-for-firms/gips-standards-handbook-for-firms/"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "ethics",
+    "lesson": "client-duties",
+    "id": "ethics-gips-discretion",
+    "title": "Investment discretion · Quyền tự quyết đầu tư|Investment discretion",
+    "preview": "Khả năng triển khai strategy thay vì chỉ quyền đặt lệnh.|Ability to implement a strategy rather than merely place orders.",
+    "text": "Khả năng triển khai strategy thay vì chỉ quyền đặt lệnh.|Ability to implement a strategy rather than merely place orders.",
+    "example": "Hạn chế 5 mã có thể cản strategy.|Five-stock restriction may impede strategy.",
+    "aliases": [
+      "investment discretion"
+    ],
+    "related": [
+      "ethics-fund-mandate"
+    ],
+    "refs": [
+      [
+        "GIPS guidance",
+        "https://www.gipsstandards.org/standards/gips-standards-for-firms/gips-standards-handbook-for-firms/"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "ethics",
+    "lesson": "client-duties",
+    "id": "ethics-gips-segregated",
+    "title": "Segregated account · Tài khoản quản lý riêng|Segregated account",
+    "preview": "Tài sản quản lý riêng theo mandate một khách.|Assets separately managed under one client's mandate.",
+    "text": "Tài sản quản lý riêng theo mandate một khách.|Assets separately managed under one client's mandate.",
+    "example": "Tài khoản pension có IPS riêng.|Pension account has own IPS.",
+    "aliases": [
+      "segregated account",
+      "segregated accounts"
+    ],
+    "related": [
+      "ethics-gips-discretion"
+    ],
+    "refs": [
+      [
+        "GIPS guidance",
+        "https://www.gipsstandards.org/standards/gips-standards-for-firms/gips-standards-handbook-for-firms/"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "ethics",
+    "lesson": "client-duties",
+    "id": "ethics-gips-pooled",
+    "title": "Pooled fund · Quỹ tập hợp vốn|Pooled fund",
+    "preview": "Vehicle gộp tiền nhiều investor thành một quỹ.|Vehicle pooling capital from multiple investors.",
+    "text": "Vehicle gộp tiền nhiều investor thành một quỹ.|Vehicle pooling capital from multiple investors.",
+    "example": "Quỹ mở nhiều unitholders.|Open-end fund with multiple unitholders.",
+    "aliases": [
+      "pooled fund",
+      "pooled funds"
+    ],
+    "related": [
+      "ethics-gips-segregated"
+    ],
+    "refs": [
+      [
+        "GIPS guidance",
+        "https://www.gipsstandards.org/standards/gips-standards-for-firms/gips-standards-handbook-for-firms/"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "ethics",
+    "lesson": "client-duties",
+    "id": "ethics-gips-composite",
+    "title": "Composite · Nhóm danh mục cùng chiến lược|Composite",
+    "preview": "Nhóm portfolio cùng mandate hoặc strategy để báo hiệu quả.|Group of portfolios with a defined mandate or strategy for performance reporting.",
+    "text": "Nhóm portfolio cùng mandate hoặc strategy để báo hiệu quả.|Group of portfolios with a defined mandate or strategy for performance reporting.",
+    "example": "Gom portfolio growth equity.|Group growth equity portfolios.",
+    "aliases": [
+      "composite",
+      "composites"
+    ],
+    "related": [
+      "ethics-gips-discretion"
+    ],
+    "refs": [
+      [
+        "GIPS guidance",
+        "https://www.gipsstandards.org/standards/gips-standards-for-firms/gips-standards-handbook-for-firms/"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "ethics",
+    "lesson": "client-duties",
+    "id": "ethics-gips-eligibility",
+    "title": "Composite eligibility · Điều kiện thuộc composite|Composite eligibility",
+    "preview": "Quy tắc inclusion/removal nhất quán, không dựa outcome.|Consistent inclusion/removal rules independent of outcomes.",
+    "text": "Quy tắc inclusion/removal nhất quán, không dựa outcome.|Consistent inclusion/removal rules independent of outcomes.",
+    "example": "Account đủ điều kiện dù lỗ.|Include eligible losing account.",
+    "aliases": [
+      "composite eligibility",
+      "eligibility"
+    ],
+    "related": [
+      "ethics-gips-composite"
+    ],
+    "refs": [
+      [
+        "GIPS guidance",
+        "https://www.gipsstandards.org/standards/gips-standards-for-firms/gips-standards-handbook-for-firms/"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "ethics",
+    "lesson": "client-duties",
+    "id": "ethics-gips-weighted",
+    "title": "Asset-weighted return · Lợi suất trọng số tài sản|Asset-weighted return",
+    "preview": "Trọng số theo tài sản, ví dụ đơn giản không flow.|Returns weighted by assets in a simplified no-flow example.",
+    "text": "Trọng số theo tài sản, ví dụ đơn giản không flow.|Returns weighted by assets in a simplified no-flow example.",
+    "example": "6×8% và 4×−2% trên 10 =4%.|6×8% and 4×−2% over 10 =4%.",
+    "aliases": [
+      "asset-weighted return"
+    ],
+    "related": [
+      "ethics-gips-composite"
+    ],
+    "refs": [
+      [
+        "GIPS guidance",
+        "https://www.gipsstandards.org/standards/gips-standards-for-firms/gips-standards-handbook-for-firms/"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "ethics",
+    "lesson": "client-duties",
+    "id": "ethics-gips-gross",
+    "title": "Gross-of-fees return · Lợi suất trước phí quản lý|Gross-of-fees return",
+    "preview": "GIPS composite đã phản ánh transaction costs.|GIPS composite return reflects transaction costs before management fees.",
+    "text": "GIPS composite đã phản ánh transaction costs.|GIPS composite return reflects transaction costs before management fees.",
+    "example": "100 lên 108 sau trading cost: 8%.|100 to 108 after trading costs: 8%.",
+    "aliases": [
+      "gross-of-fees return",
+      "gross-of-fees"
+    ],
+    "related": [
+      "ethics-gips-weighted"
+    ],
+    "refs": [
+      [
+        "GIPS guidance",
+        "https://www.gipsstandards.org/standards/gips-standards-for-firms/gips-standards-handbook-for-firms/"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "ethics",
+    "lesson": "client-duties",
+    "id": "ethics-gips-net",
+    "title": "Net-of-fees return · Lợi suất sau phí quản lý|Net-of-fees return",
+    "preview": "Phản ánh thêm management fees; pooled report có quy tắc riêng.|Also reflects management fees; pooled reporting has separate rules.",
+    "text": "Phản ánh thêm management fees; pooled report có quy tắc riêng.|Also reflects management fees; pooled reporting has separate rules.",
+    "example": "108 trừ fee 1: net 7%.|108 minus fee 1: net 7%.",
+    "aliases": [
+      "net-of-fees return",
+      "net-of-fees"
+    ],
+    "related": [
+      "ethics-gips-gross"
+    ],
+    "refs": [
+      [
+        "GIPS guidance",
+        "https://www.gipsstandards.org/standards/gips-standards-for-firms/gips-standards-handbook-for-firms/"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "ethics",
+    "lesson": "client-duties",
+    "id": "ethics-gips-history",
+    "title": "Performance history · Lịch sử hiệu quả|Performance history",
+    "preview": "Chuỗi return hợp lệ, không xóa giai đoạn xấu.|Valid return series without removal of unfavorable periods.",
+    "text": "Chuỗi return hợp lệ, không xóa giai đoạn xấu.|Valid return series without removal of unfavorable periods.",
+    "example": "Giữ năm âm trong report.|Retain negative year.",
+    "aliases": [
+      "performance history"
+    ],
+    "related": [
+      "ethics-gips-fair"
+    ],
+    "refs": [
+      [
+        "GIPS guidance",
+        "https://www.gipsstandards.org/standards/gips-standards-for-firms/gips-standards-handbook-for-firms/"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "ethics",
+    "lesson": "client-duties",
+    "id": "ethics-gips-error",
+    "title": "Material error · Sai sót trọng yếu|Material error",
+    "preview": "Sai sót quan trọng với người sử dụng; sửa theo policy.|Error significant to users, corrected under applicable policy.",
+    "text": "Sai sót quan trọng với người sử dụng; sửa theo policy.|Error significant to users, corrected under applicable policy.",
+    "example": "Sai phí khiến net return cao giả.|Fee error overstates net return.",
+    "aliases": [
+      "material error"
+    ],
+    "related": [
+      "ethics-gips-disclosure"
+    ],
+    "refs": [
+      [
+        "GIPS guidance",
+        "https://www.gipsstandards.org/standards/gips-standards-for-firms/gips-standards-handbook-for-firms/"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "ethics",
+    "lesson": "client-duties",
+    "id": "ethics-gips-verification",
+    "title": "Independent verification · Xác minh độc lập|Independent verification",
+    "preview": "Kiểm policy và thực thi toàn firm; khuyến nghị, không bắt buộc.|Firm-wide testing of policies and implementation; recommended, not mandatory.",
+    "text": "Kiểm policy và thực thi toàn firm; khuyến nghị, không bắt buộc.|Firm-wide testing of policies and implementation; recommended, not mandatory.",
+    "example": "Verifier kiểm policy toàn firm.|Verifier tests firm-wide policies.",
+    "aliases": [
+      "independent verification",
+      "verification"
+    ],
+    "related": [
+      "ethics-gips-compliance"
+    ],
+    "refs": [
+      [
+        "GIPS guidance",
+        "https://www.gipsstandards.org/standards/gips-standards-for-verifiers/"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "ethics",
+    "lesson": "client-duties",
+    "id": "ethics-gips-examination",
+    "title": "Performance examination · Kiểm tra hiệu quả riêng|Performance examination",
+    "preview": "Kiểm riêng composite hoặc pooled fund, khác verification.|Specific composite or pooled fund examination, distinct from verification.",
+    "text": "Kiểm riêng composite hoặc pooled fund, khác verification.|Specific composite or pooled fund examination, distinct from verification.",
+    "example": "Kiểm riêng equity composite.|Examine equity composite separately.",
+    "aliases": [
+      "performance examination"
+    ],
+    "related": [
+      "ethics-gips-verification"
+    ],
+    "refs": [
+      [
+        "GIPS guidance",
+        "https://www.gipsstandards.org/standards/gips-standards-for-verifiers/"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "ethics",
+    "lesson": "ethical-framework",
+    "id": "ethics-ethics-remediation",
+    "title": "Remediation · Khắc phục|Remediation",
+    "preview": "Sửa vấn đề, giữ bằng chứng và giảm tái diễn.|Correct problems, preserve evidence and reduce recurrence.",
+    "text": "Sửa vấn đề, giữ bằng chứng và giảm tái diễn.|Correct problems, preserve evidence and reduce recurrence.",
+    "example": "Sửa report và lưu log.|Correct report and retain logs.",
+    "aliases": [
+      "remediation",
+      "remedy"
+    ],
+    "related": [
+      "ethics-audit-trail"
+    ],
+    "refs": [
+      [
+        "2027 outline",
+        "https://www.cfainstitute.org/sites/default/files/2027levelitopicoutline_online.pdf"
+      ]
+    ],
+    "crossLink": true
   }
 ];

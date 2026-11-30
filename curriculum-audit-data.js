@@ -132,6 +132,20 @@ window.CFA_CURRICULUM_AUDIT={
           "status": "developed",
           "unit": "ethical-framework",
           "next": "Đợt 9: bài giảng, tình huống, kiểm soát và câu hỏi song ngữ; còn kiểm định độc lập.|Batch 9: teaching, scenarios, controls and bilingual questions; independent review pending."
+        },
+        {
+          "key": "ethics-code",
+          "title": "Cấu trúc Code và thực thi|Code structure and enforcement",
+          "status": "developed",
+          "unit": "ethical-framework",
+          "next": "Đợt 6 và 10: nội dung và câu hỏi; còn kiểm định độc lập.|Batches 6 and 10: teaching and questions; independent review pending."
+        },
+        {
+          "key": "ethics-application",
+          "title": "Vận dụng tích hợp|Integrated ethical application",
+          "status": "developed",
+          "unit": "ethical-framework",
+          "next": "Đợt 10: 33 mục tiêu, GIPS bổ trợ điểm riêng.|Batch 10: 33 outcomes; separately scored GIPS supplement."
         }
       ]
     },
@@ -543,5 +557,5 @@ window.CFA_CURRICULUM_AUDIT={
     "psm": "https://www.cfainstitute.org/programs/cfa-program/candidate-resources/practical-skills-modules",
     "errata": "https://www.cfainstitute.org/programs/candidate-resources/submit-errata"
   },
-  "stage": "batch-9"
+  "stage": "batch-10"
 };

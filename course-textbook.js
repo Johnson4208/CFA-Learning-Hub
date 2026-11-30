@@ -3593,5 +3593,198 @@
   }
 ];
   for(const [u,ss] of Object.entries(eth4Sections)){const c=chapters.ethics[u];c.sections.push(...ss);c.practice=[...(c.practice||[]),...eth4Practice.filter(q=>u==='ethical-framework'?q.standard.startsWith('VII'):!q.standard.startsWith('VII'))];c.refs=[...new Set([...(c.refs||[]),'eth2027',...Object.keys({"ethVIA":["CFA Institute · Standard VI(A)","https://www.cfainstitute.org/standards/professionals/code-ethics-standards/standards-of-practice-vi-a"],"ethVIB":["CFA Institute · Standard VI(B)","https://www.cfainstitute.org/standards/professionals/code-ethics-standards/standards-of-practice-vi-b"],"ethVIC":["CFA Institute · Standard VI(C)","https://www.cfainstitute.org/standards/professionals/code-ethics-standards/standards-of-practice-vi-c"],"ethVIIA":["CFA Institute · Standard VII(A)","https://www.cfainstitute.org/standards/professionals/code-ethics-standards/standards-of-practice-vii-a"],"ethVIIB":["CFA Institute · Standard VII(B)","https://www.cfainstitute.org/standards/professionals/code-ethics-standards/standards-of-practice-vii-b"]}).filter(k=>u==='ethical-framework'?k.startsWith('ethVII'):!k.startsWith('ethVII'))])];}
+
+  // Batch 10: Ethics application and supplemental GIPS.
+  Object.assign(sources,{"gipsFirm":["GIPS · Firms handbook","https://www.gipsstandards.org/standards/gips-standards-for-firms/gips-standards-handbook-for-firms/"],"gipsVerify":["GIPS · Verifiers","https://www.gipsstandards.org/standards/gips-standards-for-verifiers/"],"gipsIntro":["CFA Institute · Introduction (2026)","https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/introduction-gips"],"ethOutline":["CFA Institute · 2027 outline","https://www.cfainstitute.org/sites/default/files/2027levelitopicoutline_online.pdf"]});
+  chapters.ethics['client-duties'].sections.push(...[
+  {
+    "title": "GIPS — Phạm vi|GIPS — Scope",
+    "text": "Global Investment Performance Standards (GIPS) là chuẩn tự nguyện về đo lường và báo cáo hiệu quả đầu tư. Outline Level I 2027 không có LOS GIPS riêng dù trang giới thiệu vẫn nhắc GIPS và bài đọc 2026 có module riêng. Xác nhận theo LES năm thi; học bổ trợ, không tính điểm vào bài 33 câu. GIPS không thay Standard III(D).|Global Investment Performance Standards (GIPS) are voluntary investment performance reporting standards. The public 2027 Level I outline omits separate GIPS outcomes although the exam overview mentions GIPS and the 2026 curriculum includes a reading. Confirm in exam-year LES; supplemental study, excluded from core score. GIPS does not replace III(D)."
+  },
+  {
+    "title": "GIPS — Fair representation và full disclosure|GIPS — Fair representation and full disclosure",
+    "text": "Fair representation tránh chọn account hoặc giai đoạn thắng; full disclosure giải thích phương pháp, phí, benchmark và scope. Hai manager có return 12% không nhất thiết tương đương nếu một số gross, một số net. GIPS giúp investor so sánh và tăng confidence, không bảo đảm performance hay suitability. Không claim GIPS vẫn phải trình bày trung thực theo III(D).|Fair representation avoids cherry-picking winners or periods; full disclosure explains methodology, fees, benchmark and scope. Two managers returning 12% are not necessarily comparable if one reports gross and the other net. GIPS improves comparability and confidence, not guaranteed returns or suitability. III(D) applies even without a GIPS claim."
+  },
+  {
+    "title": "GIPS — Firm definition và claim of compliance|GIPS — Firm definition and claim of compliance",
+    "text": "Firm definition là đơn vị quản lý đầu tư riêng thực sự được trình bày với khách; không loại desk lỗ chỉ để claim. Claim of compliance ở phạm vi toàn firm, đáp ứng mọi yêu cầu áp dụng, không có partial claim. Asset owner có bộ chuẩn riêng; software vendor, cá nhân và composite không tự claim theo chuẩn firms. Verification khuyến nghị, không bắt buộc. Nếu luật xung đột, tuân luật và disclosure theo chuẩn.|Firm definition is a genuine distinct investment business presented to clients; do not exclude losing desks to claim. A claim of compliance is firm-wide and requires all applicable provisions, not partial compliance. Asset owners have separate standards; vendors, individuals and composites cannot independently claim under the firms standards. Verification is recommended, not mandatory. Follow conflicting law and disclose as required."
+  },
+  {
+    "title": "GIPS — Investment discretion và loại portfolio|GIPS — Investment discretion and portfolio types",
+    "text": "Investment discretion là khả năng triển khai strategy, không chỉ quyền đặt lệnh. Hạn chế chỉ được mua 5 mã có thể cản broad equity strategy; phân loại theo hạn chế thực tế và policy trước khi biết return. Segregated account là tài khoản riêng, pooled fund gom vốn. Actual fee-paying discretionary segregated accounts phải vào ít nhất một composite và mọi composite phù hợp; pooled funds cùng điều kiện vào các composite đáp ứng định nghĩa. Không bắt buộc lập composite chỉ cho pooled-only strategy không được cung cấp dưới dạng segregated account.|Investment discretion means ability to implement the strategy, not merely authority to trade. A five-stock restriction may prevent broad equity implementation; classify using actual restrictions and predetermined policies. A segregated account is separately managed; a pooled fund combines capital. Actual fee-paying discretionary segregated accounts must belong to at least one composite and all matching composites; equivalent pooled funds belong to matching composites. A pooled-only strategy not offered as a segregated account does not require a dedicated composite."
+  },
+  {
+    "title": "GIPS — Composite eligibility và lịch sử|GIPS — Composite eligibility and history",
+    "text": "Composite gom portfolio cùng mục tiêu hoặc strategy, không phải quỹ chung. Composite eligibility gồm điều kiện minimum size, mandate, inclusion/removal nhất quán. Account đã đóng vẫn giữ performance lịch sử qua kỳ cuối đủ điều kiện; không xóa vì lỗ. Model portfolio không phải actual portfolio. Một account có thể thuộc nhiều composite phù hợp nhưng total firm assets không đếm trùng.|A composite groups portfolios with a defined strategy or objective, not a pooled vehicle. Composite eligibility includes consistent minimum size, mandate and inclusion/removal policies. Retain terminated accounts' history through their last eligible period; do not delete losses. A model portfolio is not actual performance. Accounts can belong to multiple matching composites but total firm assets count each asset once."
+  },
+  {
+    "title": "GIPS — Asset-weighted return, TWR và MWR|GIPS — Asset-weighted return, TWR and MWR",
+    "text": "Không external flow: A 6 triệu return 8%, B 4 triệu return −2%; asset-weighted return=(6×0,08−4×0,02)/10=4%, không phải trung bình đơn giản 3%. TWR liên kết subperiod returns để giảm tác động external cash flows; MWR phản ánh thời gian và quy mô flow. GIPS có điều kiện cụ thể khi dùng MWR và phương pháp định giá, ví dụ này chỉ minh họa kỳ không flow.|Without external flows: A 6m returns 8%, B 4m returns −2%; asset-weighted return=(6×0.08−4×0.02)/10=4%, not the simple average of 3%. TWR links subperiod returns to reduce external flow impact; MWR reflects timing and size of flows. GIPS specifies conditions for MWR and valuation methods; this is only a no-flow illustration."
+  },
+  {
+    "title": "GIPS — Gross-of-fees và net-of-fees|GIPS — Gross-of-fees and net-of-fees",
+    "text": "Gross-of-fees return của composite đã trừ transaction costs; net-of-fees return còn phản ánh management fees. Pooled fund report có quy tắc tổng phí riêng. Ví dụ vốn 100, sau transaction costs có 108, management fee cuối kỳ 1: gross 8%, net 7%. Công bố cách tính actual/model fee, không so gross A với net B như bằng chứng skill.|Composite gross-of-fees return reflects transaction costs; net-of-fees return also reflects management fees. Pooled fund reports have specific total expense rules. Example: start 100, after trading costs 108, period-end management fee 1: gross 8%, net 7%. Disclose actual/model fee method; comparing gross A with net B is not evidence of skill."
+  },
+  {
+    "title": "GIPS — Performance history và material error|GIPS — Performance history and material error",
+    "text": "GIPS TWR report thông thường cần tối thiểu 5 năm phù hợp hoặc từ inception nếu ngắn hơn; thêm từng năm tới ít nhất 10 năm. MWR report có quy tắc riêng. Benchmark cần phù hợp strategy; nếu không có benchmark phù hợp, giải thích. Material error cần policy trọng yếu, sửa report và báo người nhận theo requirement; không chỉ sửa âm thầm website.|Typical GIPS TWR reports require five compliant years or since inception if shorter; build to at least ten years. MWR reports have separate rules. Benchmarks should fit strategy or explain absence of an appropriate benchmark. Material errors require a materiality policy, corrected reports and notification as applicable, not silent website edits."
+  },
+  {
+    "title": "GIPS — Independent verification và performance examination|GIPS — Independent verification and performance examination",
+    "text": "Independent verification do verifier độc lập kiểm thiết kế và thực thi policy toàn firm về maintenance, calculation, presentation và distribution. Khuyến nghị chứ không bắt buộc; không bảo đảm mọi return đúng. Performance examination kiểm riêng composite hoặc pooled fund theo yêu cầu áp dụng. Không gọi composite verified chỉ vì firm được verification.|Independent verification tests firm-wide design and implementation of relevant maintenance, calculation, presentation and distribution policies. Recommended, not mandatory; it does not guarantee every return. A performance examination separately tests a specific composite or pooled fund. Do not call a composite verified solely because the firm was verified."
+  },
+  {
+    "title": "GIPS — Case tích hợp|GIPS — Integrated case",
+    "text": "A 6 triệu +8%, B 4 triệu −2%, C 2 triệu −15%, cùng strategy đủ điều kiện, không flows: (0,48−0,08−0,30)/12=0,8333%. Chỉ đưa A tạo 8% là cherry-picking. Nếu C thực sự không thể thực hiện strategy, phân loại theo policy có trước và ghi lý do, không loại vì lỗ. Kiểm eligibility, reconcile, calculate, review fee/benchmark, approve, archive và sửa lỗi. Liên hệ I(C), III(D), IV(C), V(C).|A 6m +8%, B 4m −2%, C 2m −15%, same eligible strategy and no flows: (0.48−0.08−0.30)/12=0.8333%. Reporting A alone as 8% cherry-picks. If C truly cannot implement strategy, classify under pre-existing policy and document why, not because of losses. Review eligibility, reconcile, calculate, check fees/benchmark, approve, archive and correct errors. Connect I(C), III(D), IV(C), V(C)."
+  }
+]);
+  chapters.ethics['client-duties'].practice=[...(chapters.ethics['client-duties'].practice||[]),...[
+  {
+    "id": "eth-gips-01",
+    "group": "GIPS",
+    "unit": "client-duties",
+    "tag": "Scope",
+    "question": "Ai claim GIPS for Firms?|Who claims under GIPS for Firms?",
+    "options": [
+      "Analyst riêng|Individual analyst",
+      "Firm đáp ứng mọi yêu cầu áp dụng|Firm meeting applicable requirements",
+      "Composite tốt nhất|Best composite"
+    ],
+    "correct": 1,
+    "explanation": "Claim toàn firm.|Firm-wide claim."
+  },
+  {
+    "id": "eth-gips-02",
+    "group": "GIPS",
+    "unit": "client-duties",
+    "tag": "Eligibility",
+    "question": "Account lỗ nhưng đủ composite definition. Loại?|Losing account meets composite definition. Exclude?",
+    "options": [
+      "Không|No",
+      "Có nếu lỗ lớn|Yes large loss",
+      "Có nếu khách rời|Yes client leaves"
+    ],
+    "correct": 0,
+    "explanation": "Không loại theo return.|Do not exclude based on returns."
+  },
+  {
+    "id": "eth-gips-03",
+    "group": "GIPS",
+    "unit": "client-duties",
+    "tag": "Weighted return",
+    "question": "6 triệu +8%, 4 triệu −2%, không flow. Return?|6m +8%, 4m −2%, no flows. Return?",
+    "options": [
+      "3%",
+      "8%",
+      "4%"
+    ],
+    "correct": 2,
+    "explanation": "(6×.08−4×.02)/10=.04.|(6×.08−4×.02)/10=.04."
+  },
+  {
+    "id": "eth-gips-04",
+    "group": "GIPS",
+    "unit": "client-duties",
+    "tag": "Fees",
+    "question": "100 lên 108 sau trading costs, fee quản lý 1 cuối kỳ. Gross/net?|100 to 108 after trading costs, management fee 1 at end. Gross/net?",
+    "options": [
+      "7% / 8%",
+      "8% / 7%",
+      "8% / 8%"
+    ],
+    "correct": 1,
+    "explanation": "Gross đã trừ trading cost, net thêm management fee.|Gross reflects trading costs; net deducts management fee."
+  },
+  {
+    "id": "eth-gips-05",
+    "group": "GIPS",
+    "unit": "client-duties",
+    "tag": "Verification",
+    "question": "Verification bắt buộc để claim?|Verification mandatory for claim?",
+    "options": [
+      "Không, khuyến nghị|No, recommended",
+      "Có mọi firm|Yes all firms",
+      "Chỉ firm lỗ|Only losing firms"
+    ],
+    "correct": 0,
+    "explanation": "Verification không thay requirement.|Verification does not replace requirements."
+  },
+  {
+    "id": "eth-gips-06",
+    "group": "GIPS",
+    "unit": "client-duties",
+    "tag": "Examination",
+    "question": "Verification firm bảo đảm mọi composite return?|Firm verification guarantees each composite return?",
+    "options": [
+      "Có|Yes",
+      "Có nếu firm lớn|Yes large firms",
+      "Không, examination là kiểm riêng|No, examination is separate"
+    ],
+    "correct": 2,
+    "explanation": "Verification kiểm policy toàn firm.|Verification tests firm-wide policies."
+  },
+  {
+    "id": "eth-gips-07",
+    "group": "GIPS",
+    "unit": "client-duties",
+    "tag": "Pooled strategy",
+    "question": "Pooled-only strategy không có segregated offering. Luôn cần composite riêng?|Pooled-only strategy not offered as segregated account. Always need composite?",
+    "options": [
+      "Có mọi fund|Yes all funds",
+      "Không theo chuẩn 2020|No under 2020 standards",
+      "Không cần report nào|No reports needed"
+    ],
+    "correct": 1,
+    "explanation": "Không bắt buộc composite riêng, report vẫn áp dụng.|No separate composite required; reporting still applies."
+  },
+  {
+    "id": "eth-gips-08",
+    "group": "GIPS",
+    "unit": "client-duties",
+    "tag": "History",
+    "question": "TWR report có lịch sử đủ điều kiện 3 năm. Initial history?|TWR report has 3 eligible years. Initial history?",
+    "options": [
+      "Từ inception, thêm dần|Since inception, build over time",
+      "Giả lập thêm 2 năm|Simulate two years",
+      "Đợi 10 năm|Wait ten years"
+    ],
+    "correct": 0,
+    "explanation": "Dưới 5 năm dùng inception.|Shorter than five years uses inception."
+  },
+  {
+    "id": "eth-gips-09",
+    "group": "GIPS",
+    "unit": "client-duties",
+    "tag": "Assets",
+    "question": "Portfolio 2 triệu thuộc 2 composite. Total firm assets?|Portfolio 2m in 2 composites. Contribution to total firm assets?",
+    "options": [
+      "4 triệu|4 million",
+      "0",
+      "2 triệu|2 million"
+    ],
+    "correct": 2,
+    "explanation": "Không đếm trùng.|Do not double count."
+  }
+]];
+  chapters.ethics['client-duties'].refs=[...new Set([...(chapters.ethics['client-duties'].refs||[]),'gipsIntro','gipsFirm','gipsVerify'])];
+  chapters.ethics['ethical-framework'].sections.push(...[
+  {
+    "title": "Ethics — Role, facts, duty và remedy|Ethics — Role, facts, duty and remedy",
+    "text": "Xác định role, duty, facts đã biết lúc quyết định, phân biệt requirement và recommended procedure, rồi chọn hành động phù hợp. Không chọn phương án nghiêm nhất chỉ vì nghiêm. Nhận MNPI ngoài ý muốn, dừng lệnh và hỏi compliance không tự chứng minh misuse. Luật và Code: tuân yêu cầu nghiêm hơn khi có khác biệt.|Identify role, duties, facts known at decision time, distinguish requirements from recommendations, then assess conduct and remedies. The harshest answer is not automatically correct. Accidentally receiving MNPI and stopping trades to consult compliance does not establish misuse. Follow stricter governing requirements."
+  },
+  {
+    "title": "Ethics — Phân biệt các chuẩn gần nhau|Ethics — Distinguishing adjacent standards",
+    "text": "I(B) independence, VI(A) tránh/disclose conflict, IV(B) written consent cho benefit xung đột employer. III(A) lợi ích khách, III(B) fair dealing, III(C) suitability, VI(B) transaction priority. V(A) basis, V(B) communication, V(C) records. Một hành vi có thể vi phạm nhiều chuẩn; most directly cần chọn duty gần facts nhất.|I(B) independence, VI(A) conflict avoidance/disclosure, IV(B) written consent for conflicting benefits. III(A) client interests, III(B) fair dealing, III(C) suitability, VI(B) priority. V(A) basis, V(B) communication, V(C) records. Multiple standards may apply; most directly asks for the duty closest to the stated facts."
+  },
+  {
+    "title": "Ethics — Case platform recommendation|Ethics — Recommendation platform case",
+    "text": "Platform nhận commission, AI ưu tiên mã trả phí cao và analyst dùng rumor chưa kiểm. V(A) kiểm basis, VI(A) conflict, I(B) independence, III(C) suitability, V(B) disclosure phí/risk. Concentration cần xem liquidity và capacity; không tự là manipulation nếu không có ý định gây hiểu nhầm. Sửa objective, independent review, suitability filters, conflict register, audit trail và supervision. Remediation không chỉ thêm disclaimer.|A platform receives commissions, AI favors high-fee tickers and analysts use unchecked rumors. V(A) basis, VI(A) conflicts, I(B) independence, III(C) suitability, V(B) fee/risk disclosure. Concentration warrants liquidity and capacity review, not automatic manipulation without deceptive intent. Redesign objectives, independent review, suitability filters, conflict register, audit trail and supervision. Remediation requires more than a disclaimer."
+  },
+  {
+    "title": "Ethics — Đánh giá 33 mục tiêu|Ethics — 33-outcome assessment",
+    "text": "Mở Curriculum Coverage Map: bài 33 câu original theo 10 nhóm mục tiêu outline 2027, gợi ý 50 phút, điểm theo nhóm và giải thích. Câu GIPS riêng 9 câu. Làm không xem notes; sau chấm giải thích distractors và mở bài liên quan. Đây không phải đề chính thức, ngưỡng đỗ hoặc kiểm định độc lập.|Open Curriculum Coverage Map: 33 original questions across ten 2027 outline groups, suggested 50 minutes, group scores and explanations. Nine separate GIPS questions. Attempt without notes, then explain distractors and revisit related lessons. Not an official exam, pass threshold or independent validation."
+  }
+]);
+  chapters.ethics['ethical-framework'].refs=[...new Set([...(chapters.ethics['ethical-framework'].refs||[]),'ethOutline'])];
   window.CFA_TEXTBOOK={chapters,sources,formulas,formatEquation};
 })();
