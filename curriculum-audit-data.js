@@ -227,9 +227,9 @@ window.CFA_CURRICULUM_AUDIT={
         {
           "key": "fsa-cash-ii",
           "title": "Phân tích dòng tiền (II)|Cash flow analysis (II)",
-          "status": "partial",
+          "status": "developed",
           "unit": "cash-quality",
-          "next": "Lượt 15: common-size cash flow, FCFF/FCFE, performance và coverage ratios.|Batch 15: common-size cash flow, FCFF/FCFE, performance and coverage ratios."
+          "next": "Đợt 15: 2 LOS, common-size, 4 cách tính FCFF, FCFE, 11 tỷ số, 35 câu; DCF bổ trợ; kiểm định độc lập còn thiếu.|Batch 15: two outcomes, common-size, four FCFF routes, FCFE, 11 ratios and 35 questions; DCF extension; independent validation pending."
         },
         {
           "key": "fsa-inventory",
@@ -564,5 +564,5 @@ window.CFA_CURRICULUM_AUDIT={
     "psm": "https://www.cfainstitute.org/programs/cfa-program/candidate-resources/practical-skills-modules",
     "errata": "https://www.cfainstitute.org/programs/candidate-resources/submit-errata"
   },
-  "stage": "batch-14"
+  "stage": "batch-15"
 };

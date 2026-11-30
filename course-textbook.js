@@ -5578,5 +5578,499 @@
     "explanation": "SMBA-specific classification.|SMBA-specific classification."
   }
 ]];cf1.refs=[...new Set([...(cf1.refs||[]),...["fsaCashI","fsaIAS7","fsaCash18","fsaCashTransition","fsaCashOutline"]])];
+
+  // Batch 15: Cash flow analysis, FCF and ratios.
+  Object.assign(sources,{"fsaCashII":["CFA Institute · Cash flows II","https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/analyzing-statements-of-cash-flows-ii"],"fsaFCFVal":["CFA Institute · Free cash flow valuation (Level II extension)","https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/free-cash-flow-valuation"],"fsaCashRatio":["IFT · Cash flow ratios (supplemental)","https://ift.world/booklets/fra-understanding-cash-flow-statements-part4/"],"fsaCashErrata":["CFA Institute · 2027 errata","https://www.cfainstitute.org/sites/default/files/docs/programs/cfa-program/candidate-resources/2027-cfa-program-level-1-notice.pdf"],"fsaCashIAS7":["IAS 7","https://www.ifrs.org/issued-standards/list-of-standards/ias-7-statement-of-cash-flows.html/"]});
+  const cf2=chapters.fsa['cash-quality'];cf2.sections.push(...[
+  {
+    "title": "5.1 — Nguồn và mục đích sử dụng tiền|5.1 — Sources and uses of cash",
+    "text": "Đọc reported cash flows theo ba câu hỏi: business tạo cash từ đâu, reinvest bao nhiêu và financing gap lấp thế nào. CFO dương, CFI âm, CFF âm có thể là firm trưởng thành tái đầu tư và trả vốn; CFO âm, CFI âm, CFF dương có thể là startup đầu tư bằng vốn huy động, nhưng cũng có thể distress. Không kết luận lifecycle từ dấu. Kiểm cash runway, debt maturity, restricted cash, acquisition, industry và seasonality. CFI dương do bán PPE không nhất thiết tốt; CFF dương do vay không phải operating performance.|Read reported flows through sources, reinvestment and funding gaps. Positive CFO with negative CFI/CFF may indicate a mature reinvesting and distributing firm; negative CFO/CFI and positive CFF may indicate a financed startup or distress. Signs alone do not establish lifecycle. Check cash runway, maturities, restricted cash, acquisitions, industry and seasonality. Positive CFI from disposals is not necessarily good; borrowing is not operating performance."
+  },
+  {
+    "title": "5.2 — Chuẩn hóa dòng tiền theo doanh thu|5.2 — Revenue-based common-size cash flows",
+    "text": "Chia từng cash flow line cho net revenue cùng kỳ và scope; outflows giữ dấu âm nếu trình bày signed. A sales 300, CFO 60,5, CFI −35, CFF −10: 20,17%, −11,67%, −3,33%; cash change 15,5/300=5,17% nếu không FX. B sales600, CFO90: CFO margin15%, thấp hơn A dù absolute CFO cao hơn. Kiểm gross/net revenue principal-agent, currency, seasonality và interest classification. Revenue zero hoặc rất nhỏ làm base không meaningful; không gán ratio 0.|Divide each cash-flow line by same-period, same-scope revenue; retain signed outflows. A sales300, CFO60.5, CFI−35, CFF−10: 20.17%, −11.67%, −3.33%; cash change 5.17% absent FX. B sales600, CFO90: margin15%, below A despite higher absolute CFO. Check principal-agent revenue presentation, currency, seasonality and interest classification. Zero or tiny revenue makes the base uninformative; do not assign zero."
+  },
+  {
+    "title": "5.3 — Chuẩn hóa tổng thu và tổng chi|5.3 — Gross receipts and payments common-size",
+    "text": "Chia mỗi inflow cho total gross inflows, mỗi outflow magnitude cho total gross outflows; mỗi nhóm riêng cộng 100%. Customer receipts280, borrowing25, inflows305: khách91,80%, vay8,20%. Operating payments219,5 gồm lãi/thuế, capex35, principal20, dividends15, outflows289,5: capex12,09%, principal6,91%. Không dùng net categories như gross flows. Cần direct lines hoặc disclosures; thiếu dữ liệu thì ghi limitation. CFA errata 15/04/2026 sửa Exhibit 3 trang161: financing net outflow −2.220 thay −2.120. Case này tự biên soạn.|Divide inflows by gross receipts and outflow magnitudes by gross payments; each group separately sums to 100%. Customer receipts280, borrowing25: 305 total, 91.80% and 8.20%. Operating payments219.5 including interest/taxes, capex35, principal20, dividends15: 289.5 outflows, capex12.09%, principal6.91%. Net categories are not gross flows. Use direct lines or disclosures and flag missing data. The 15 April 2026 CFA erratum corrects Exhibit 3 page161 financing net outflow from −2,120 to −2,220. This case is original."
+  },
+  {
+    "title": "5.4 — Tính bền vững và chuyển đổi tiền|5.4 — Cash sustainability and conversion",
+    "text": "CFO năm1 60, năm2 90 gồm AP tăng tạm35: normalized scenario 55 nếu timing reversal, không phải số audited. Cash conversion CFO/NI là analytical variant, khác cash-to-income CFA CFO/operating income. So nhiều kỳ, advances, factoring, supplier finance, tax refunds, stock compensation, working-capital releases. CFO âm do tăng inventory có thể hợp lý nếu demand/collections hỗ trợ. CFO dương nhờ trì hoãn supplier có thể đảo chiều. Đọc notes; không gán fraud từ một tỷ số.|CFO year1 60, year2 90 includes temporary AP increase35: normalized scenario55 if temporary timing, not an audited amount. CFO/NI is an analytical conversion measure, distinct from CFA cash-to-income CFO/operating income. Examine periods, advances, factoring, supplier finance, tax refunds, share compensation and working-capital releases. Negative CFO from inventory growth can be justified by demand/collections; supplier delays may reverse. Read notes rather than inferring fraud from one ratio."
+  },
+  {
+    "title": "5.5 — FCFF và FCFE dành cho ai|5.5 — Capital claims: FCFF and FCFE",
+    "text": "FCFF là cash khả dụng cho capital providers sau operating costs, operating taxes và reinvestment, trước debt service và equity distributions. FCFE là cash khả dụng cho common equity sau debt financing và reinvestment; không phải dividends thực trả. FCFF unlevered, FCFE levered. FCFF33, after-tax interest7,5, net borrowing5: FCFE30,5. Nếu net borrowing−15, FCFE10,5, FCFF giữ33 khi business không đổi. Preferred stock, NCI và nonoperating items cần xử lý riêng; case giả định chỉ debt và common equity.|FCFF is cash available to capital providers after operating costs, operating taxes and reinvestment, before debt service and equity distributions. FCFE is available to common equity after debt financing and reinvestment, not dividends paid. FCFF is unlevered, FCFE levered. FCFF33, after-tax interest7.5, net borrowing5: FCFE30.5. If net borrowing−15, FCFE10.5 with unchanged FCFF. Preferred stock, NCI and nonoperating items need separate treatment; example assumes only debt and common equity."
+  },
+  {
+    "title": "5.6 — Đầu tư vốn cố định và lưu động|5.6 — FCInv and WCInv",
+    "text": "FCInv là cash investment vào operating long-term assets, thường net relevant disposal proceeds nếu dùng net convention; gross CapEx khác net investment. Capex40, disposal proceeds5 → FCInv35. WCInv là increase noncash operating WC, loại debt, excess cash và financing accounts. AR+8, inventory+7, AP+3 → WCInv12. Positive WCInv trừ FCF, negative release cộng. CFO đã reflect WCInv thì không trừ lần nữa. Loại FX, acquisition, write-down và noncash additions. Không double count sale proceeds.|FCInv is cash invested in operating long-term assets, often net of relevant disposal proceeds under a net convention; gross capex differs. Capex40 less proceeds5 gives FCInv35. WCInv is the increase in noncash operating WC excluding debt, excess cash and financing accounts. AR+8, inventory+7, AP+3 give 12. Positive investment reduces FCF; a release increases it. Do not subtract WCInv again from CFO. Remove FX, acquisitions, write-downs and noncash additions. Do not double count disposal proceeds."
+  },
+  {
+    "title": "5.7 — Tính FCFF và FCFE từ NI|5.7 — FCFF and FCFE from net income",
+    "text": "FCFF=NI+NCC+Int×(1−T)−FCInv−WCInv; FCFE=NI+NCC−FCInv−WCInv+net borrowing. NCC là net noncash adjustments thích hợp, không cộng mọi expense. NI common earnings, Int interest expense, T rate áp dụng cho shield. EBIT80, D&A20, interest10, T25%, NI52,5; NCC20, FCInv35, WCInv12, borrowing ròng5. FCFF=52,5+20+7,5−35−12=33; FCFE=52,5+20−35−12+5=30,5. Giả định interest accrued=paid, deductible ngay, tax expense=current cash tax, không preferred/NCI/nonoperating items.|FCFF=NI+NCC+Int×(1−T)−FCInv−WCInv; FCFE=NI+NCC−FCInv−WCInv+net borrowing. NCC is appropriate net noncash adjustments, not every expense. NI common earnings, Int interest expense, T applicable shield rate. EBIT80, D&A20, interest10, T25% give NI52.5; NCC20, FCInv35, WCInv12, net borrowing5. FCFF=52.5+20+7.5−35−12=33; FCFE=52.5+20−35−12+5=30.5. Assume accrued=paid interest, immediate deductibility, current expense=cash tax, no preferred/NCI/nonoperating items."
+  },
+  {
+    "title": "5.8 — Tính từ EBIT và EBITDA|5.8 — FCFF from EBIT and EBITDA",
+    "text": "NOPAT=normalized operating EBIT×(1−T). Khi D&A là noncash charge duy nhất, FCFF=EBIT×(1−T)+D&A−FCInv−WCInv. EBITDA route=EBITDA×(1−T)+D&A×T−FCInv−WCInv; cộng D&A×T vì tax tính trên EBIT không phải EBITDA. EBIT80, EBITDA100, D&A20, T25%, FCInv35, WCInv12: 60+20−35−12=33 và 75+5−35−12=33. EBITDA không phải FCF; không cộng full D&A sau EBITDA×(1−T). Nếu tax depreciation khác book, loss carryforward hoặc nondeductibility, lập cash tax model nhất quán.|NOPAT=normalized operating EBIT×(1−T). With D&A the sole noncash charge, FCFF=EBIT×(1−T)+D&A−FCInv−WCInv. EBITDA route=EBITDA×(1−T)+D&A×T−FCInv−WCInv; tax is computed on EBIT, not EBITDA. EBIT80, EBITDA100, D&A20, T25%, FCInv35, WCInv12 give 60+20−35−12=33 and 75+5−35−12=33. EBITDA is not FCF; do not add full D&A after tax-adjusted EBITDA. Use consistent cash-tax modeling for differing tax depreciation, losses or nondeductibility."
+  },
+  {
+    "title": "5.9 — Tính từ CFO và phân loại lãi vay|5.9 — CFO route and interest classification bridge",
+    "text": "Case interest paid trong CFO, deductible ngay: CFO=52,5+20−12=60,5; FCFF=60,5+7,5−35=33; FCFE=60,5−35+5=30,5. Nếu interest paid10 chuyển CFF, reported CFO70,5 nhưng cash tax17,5 vẫn chứa shield2,5. FCFF=70,5−2,5−35=33; FCFE=70,5−10−35+5=30,5. Không cộng after-tax interest lần nữa. Normalize CFO về classification nhất quán, remove nonoperating cash và estimate unlevered cash taxes. Actual shield có thể khác Int×T; interest expense khác paid, capitalized interest hoặc tax classification cần bridge chi tiết. Case IFRS18 không specified main business activities.|With interest in CFO and immediately deductible: CFO=52.5+20−12=60.5; FCFF=60.5+7.5−35=33; FCFE=60.5−35+5=30.5. Moving paid interest10 to CFF makes reported CFO70.5 but cash taxes17.5 retain shield2.5. FCFF=70.5−2.5−35=33; FCFE=70.5−10−35+5=30.5. Do not add after-tax interest twice. Normalize classifications, remove nonoperating cash and estimate unlevered taxes. Actual shield may differ from Int×T; expense/payment differences, capitalization or tax classification require detailed adjustments. IFRS18 example assumes no specified main business activities."
+  },
+  {
+    "title": "5.10 — Vay ròng, cổ tức và cơ cấu vốn|5.10 — Net borrowing and distributions",
+    "text": "Net borrowing=cash debt proceeds−principal repaid; debt carrying change còn FX/accretion/noncash lease. Borrow25, repay20 →5. Dividends15 và buybacks là uses of FCFE, không trừ khi tính FCFE; share issue không phải cash flow tạo cho common holders. FCFE30,5, dividend15 không đảm bảo phần còn lại có thể trả vì covenants, regulation, legal restrictions. Vay nhiều tăng FCFE hiện tại nhưng tăng risk, financing costs và future debt service, không tự tăng FCFF.|Net borrowing=cash debt proceeds−principal repaid; book debt changes include FX/accretion/noncash leases. Borrow25, repay20 gives five. Dividends15 and repurchases are uses of FCFE, not deductions in FCFE; share issuance is not cash generated for common holders. FCFE30.5 versus dividends15 does not guarantee distribution capacity because of covenants, regulation and restrictions. More debt can raise current FCFE but future risk and service increase; FCFF does not automatically rise."
+  },
+  {
+    "title": "5.11 — CapEx duy trì và mở rộng|5.11 — Maintenance and growth CapEx",
+    "text": "Maintenance CapEx duy trì capacity hiện tại, growth CapEx mở rộng capacity hoặc efficiency; statements thường không tách rõ. Depreciation proxy thô vì historical cost, asset age, inflation, technology. CFO60,5, capex35 gồm estimate maintenance20/growth15: CFO−total=25,5; CFO−maintenance=40,5 là scenario trước growth investment, không phải FCFF33. Không bỏ growth CapEx khi forecast growth từ đầu tư đó. Kiểm management disclosures, replacement cycles, unit capacity và sensitivity; align growth, reinvestment, ROIC.|Maintenance CapEx sustains capacity; growth CapEx expands capacity or efficiency; statements rarely split precisely. Depreciation is a rough proxy due to cost, asset age, inflation and technology. CFO60.5, capex35 with estimated maintenance20/growth15: CFO−total=25.5; CFO−maintenance=40.5 is a pre-growth scenario, not FCFF33. Do not omit investment supporting forecast growth. Review disclosures, replacement cycles, capacity and sensitivity; align growth, reinvestment and ROIC."
+  },
+  {
+    "title": "5.12 — Tỷ số hiệu quả: doanh thu, tài sản và vốn|5.12 — Performance ratios: revenue, assets, equity",
+    "text": "CFO60,5 sau interest/tax, net revenue300, average assets250, average equity125: cash flow to revenue=20,17%; cash return on assets=24,2%; cash return on equity=48,4%. Không phải accounting ROA/ROE. Dùng opening/closing averages hoặc representative time averages khi material changes; align parent/consolidated scope. Classification có thể tăng cash ratios dù economics không đổi, normalize peers. Negative equity hoặc denominator zero cần flag.|CFO60.5 after interest/tax, revenue300, average assets250, average equity125 give cash flow to revenue20.17%, cash return on assets24.2%, cash return on equity48.4%. Not accounting ROA/ROE. Use beginning/ending or representative time averages and align entity scope. Classification can increase cash ratios without economic change; normalize peers. Flag negative equity or zero denominators."
+  },
+  {
+    "title": "5.13 — Tỷ số tiền trên thu nhập và mỗi cổ phần|5.13 — Cash to income and cash per share",
+    "text": "Cash to income CFA=CFO/operating income: 60,5/80=0,75625. CFO/NI=60,5/52,5≈1,1524 là metric khác. Cash flow per share=(CFO−preferred dividends)/common shares outstanding theo convention module, ghi share-count basis; 20 shares không đổi, no preferred →3,025; nếu preferred dividends5 thì2,775 với CFO unchanged. Không phải EPS hay FCFE/share; chưa trừ reinvestment và financing. Operating income không dương làm ratio khó diễn giải.|CFA cash to income=CFO/operating income: 60.5/80=.75625. CFO/NI=60.5/52.5≈1.1524 is different. Cash flow per share=(CFO−preferred dividends)/common shares outstanding under module convention; state share-count basis. Constant20 shares and no preferred give3.025; preferred dividends5 give2.775 with unchanged CFO. Not EPS or FCFE/share; investment and financing remain. Nonpositive operating income complicates interpretation."
+  },
+  {
+    "title": "5.14 — Tỷ số bảo đảm nợ và lãi vay|5.14 — Debt and cash interest coverage",
+    "text": "Debt coverage=CFO/total debt: 60,5/100=.605 với interest-bearing debt cuối kỳ100; không phải thời gian trả nợ chắc chắn. Cash interest coverage=(CFO+interest paid+taxes paid)/interest paid nếu cả hai đã trừ CFO: (60,5+10+17,5)/10=8,8. Nếu interest nằm CFF, CFO70,5: (70,5+17,5)/10=8,8; không cộng interest twice. Nếu tax ngoài CFO, không add khoản chưa deduct. Interest paid zero → undefined, không gán 0. EBIT interest coverage80/10=8 là accrual measure khác.|Debt coverage=CFO/total debt: 60.5/100=.605 with ending interest-bearing debt100, not guaranteed repayment time. Cash interest coverage=(CFO+interest paid+taxes paid)/interest paid if both deducted: (60.5+10+17.5)/10=8.8. With interest in CFF, CFO70.5: (70.5+17.5)/10=8.8; no double addback. Do not add taxes outside CFO. Zero paid interest is undefined, not zero. EBIT coverage80/10=8 is a distinct accrual measure."
+  },
+  {
+    "title": "5.15 — Tỷ số chi đầu tư, trả gốc và cổ tức|5.15 — Reinvestment, repayment and dividend coverage",
+    "text": "CFO60,5, gross long-term asset purchases35, long-term principal repayment20, dividends15. Reinvestment=60,5/35=1,7286; debt payment=60,5/20=3,025; dividend payment=60,5/15=4,0333; investing and financing coverage=60,5/(35+20+15)=.8643. Không dùng net CFI+CFF −45 thay gross outflows70. Từng coverage >1 không đảm bảo cover đồng thời. Under1 cần nguồn khác/cash reserves, không tự bankruptcy. Kiểm debt maturities, mandatory investment và dividend flexibility.|CFO60.5, gross long-term asset purchases35, long-term principal20, dividends15. Reinvestment=1.7286, debt payment=3.025, dividend payment=4.0333, investing and financing coverage=60.5/70=.8643. Do not use net CFI+CFF −45 rather than gross outflows70. Individual ratios above one do not establish simultaneous coverage. Below one calls for other sources/reserves, not automatic bankruptcy. Review maturity, mandatory investment and distribution flexibility."
+  },
+  {
+    "title": "5.16 — Mở rộng DCF: dòng tiền và suất chiết khấu|5.16 — DCF extension: match cash flow and discount rate",
+    "text": "FCFF discount WACC cho operating assets; FCFE discount cost of equity cho common equity. WACC=market equity weight×Ke+market debt weight×Kd×(1−T) khi no preferred. Ví dụ forward FCFF năm1=33, WACC10%, g3%, sustainable perpetual growth/reinvestment: operating value=33/(.10−.03)=471,43. Excess cash20, market debt100, no other claims: equity391,43, 20 shares →19,57/share. Không add operating cash đã valued, trừ NCI/preferred phù hợp; không trừ debt lần nữa từ FCFE valuation. g<WACC hoặc g<Ke tương ứng. WACC11% → operating value412,5. Đây là bridge Level II, không phải full coverage hay stock forecast.|Discount FCFF at WACC for operating assets; FCFE at cost of equity for common equity. WACC uses market equity weight×Ke plus market debt weight×Kd×(1−T), absent preferred. Forward year-one FCFF33, WACC10%, g3%, sustainable perpetual growth/reinvestment: operating value471.43. Excess cash20, market debt100, no other claims: common equity391.43, 20 shares →19.57/share. Do not add already-valued operating cash, adjust NCI/preferred and do not subtract debt again from FCFE valuation. Require g<WACC or g<Ke respectively. WACC11% gives412.5. Level II bridge, not full coverage or stock forecast."
+  },
+  {
+    "title": "5.17 — Case tổng hợp và kiểm tra|5.17 — Integrated case and checks",
+    "text": "Revenue300, EBIT80, D&A20, interest10, tax25%, NI52,5, WCInv12, cash capex35, borrow25 repay20 dividends15. CFO60,5, CFI−35, CFF−10, cash change15,5. Direct receipts280/payments219,5 giả định cùng totals. FCFF33, FCFE30,5, CFO−capex25,5; FCFE−dividends15,5=net cash change vì không other flows. Kiểm 4 routes FCFF, FCFE và classification bridge. Không extrapolate cash ratios một kỳ bất thường. Bank/insurer có debt/interest mang tính operating; industrial FCFF/CapEx models thường không phù hợp, dùng sector-specific equity/regulated capital analysis.|Revenue300, EBIT80, D&A20, interest10, tax25%, NI52.5, WCInv12, capex35, borrow25 repay20 dividends15. CFO60.5, CFI−35, CFF−10, cash change15.5. Direct receipts280/payments219.5 assume matching totals. FCFF33, FCFE30.5, CFO−capex25.5; FCFE−dividends15.5 equals cash change absent other flows. Reconcile four FCFF routes, FCFE and classification. Do not extrapolate one unusual period. Banks/insurers have operational debt and interest; conventional industrial FCFF/CapEx models often fail, use sector-specific equity/regulated-capital analysis."
+  }
+]);cf2.practice=[...(cf2.practice||[]),...[
+  {
+    "id": "q2027-fsa5-01",
+    "los": 1,
+    "question": "Sales300, CFO60.5. CFO margin?|Sales300, CFO60.5. CFO margin?",
+    "options": [
+      "24.2%|24.2%",
+      "15%|15%",
+      "20.17%|20.17%"
+    ],
+    "correct": 2,
+    "explanation": "60.5/300≈20.17%.|60.5/300≈20.17%."
+  },
+  {
+    "id": "q2027-fsa5-02",
+    "los": 1,
+    "question": "A sales300 CFO60.5, B sales600 CFO90. Margin cao hơn?|A sales300 CFO60.5, B sales600 CFO90. Higher margin?",
+    "options": [
+      "A|A",
+      "B|B",
+      "Bằng nhau|Equal"
+    ],
+    "correct": 0,
+    "explanation": "A20.17%, B15%.|A20.17%, B15%."
+  },
+  {
+    "id": "q2027-fsa5-03",
+    "los": 1,
+    "question": "CFO60.5, CFI−35, CFF−10, no FX. Cash change?|CFO60.5, CFI−35, CFF−10, no FX. Cash change?",
+    "options": [
+      "25.5|25.5",
+      "15.5|15.5",
+      "105.5|105.5"
+    ],
+    "correct": 1,
+    "explanation": "60.5−35−10=15.5.|60.5−35−10=15.5."
+  },
+  {
+    "id": "q2027-fsa5-04",
+    "los": 1,
+    "question": "Thu khách280, vay25. Tỷ trọng thu khách?|Receipts280, borrowing25. Customer share?",
+    "options": [
+      "8.20%|8.20%",
+      "91.80%|91.80%",
+      "93.33%|93.33%"
+    ],
+    "correct": 1,
+    "explanation": "280/305≈91.80%.|280/305≈91.80%."
+  },
+  {
+    "id": "q2027-fsa5-05",
+    "los": 1,
+    "question": "Gross outflows289.5, capex35. Capex share?|Gross outflows289.5, capex35. Capex share?",
+    "options": [
+      "11.67%|11.67%",
+      "35%|35%",
+      "12.09%|12.09%"
+    ],
+    "correct": 2,
+    "explanation": "35/289.5≈12.09%.|35/289.5≈12.09%."
+  },
+  {
+    "id": "q2027-fsa5-06",
+    "los": 1,
+    "question": "CFO90 gồm AP tăng tạm35. Normalized scenario?|CFO90 includes temporary AP35. Normalized scenario?",
+    "options": [
+      "55|55",
+      "125|125",
+      "90|90"
+    ],
+    "correct": 0,
+    "explanation": "90−35=55; chỉ là kịch bản.|90−35=55; a scenario only."
+  },
+  {
+    "id": "q2027-fsa5-07",
+    "los": 1,
+    "question": "CFO/CFI âm, CFF dương. Kết luận?|Negative CFO/CFI, positive CFF. Conclusion?",
+    "options": [
+      "Xem funding, lifecycle, risk|Assess funding, lifecycle, risk",
+      "Chắc chắn phá sản|Definitely bankrupt",
+      "Luôn startup tốt|Always healthy startup"
+    ],
+    "correct": 0,
+    "explanation": "Dấu không đủ.|Signs alone insufficient."
+  },
+  {
+    "id": "q2027-fsa5-08",
+    "los": 1,
+    "question": "CFI dương do bán PPE. Operating strength?|Positive CFI from PPE sale. Operating strength?",
+    "options": [
+      "Luôn có|Always",
+      "Có nếu CFO âm|Yes if CFO negative",
+      "Không tự động|Not necessarily"
+    ],
+    "correct": 2,
+    "explanation": "Sale proceeds không phải recurring CFO.|Sale proceeds are not recurring CFO."
+  },
+  {
+    "id": "q2027-fsa5-09",
+    "los": 1,
+    "question": "Chỉ net categories, đủ tính gross receipts share?|Only net categories, sufficient for gross receipt share?",
+    "options": [
+      "Có|Yes",
+      "Không|No",
+      "Dùng CFI|Use CFI"
+    ],
+    "correct": 1,
+    "explanation": "Cần gross data.|Gross data required."
+  },
+  {
+    "id": "q2027-fsa5-10",
+    "los": 1,
+    "question": "Transfer nội bộ CCE. Net cash effect?|Transfer within CCE. Net cash effect?",
+    "options": [
+      "Dương|Positive",
+      "Âm|Negative",
+      "0|0"
+    ],
+    "correct": 2,
+    "explanation": "Chuyển trong CCE không tạo cash flow.|Transfers within CCE excluded."
+  },
+  {
+    "id": "q2027-fsa5-11",
+    "los": 1,
+    "question": "CFO tăng nhờ factoring. Analyst làm gì?|CFO rises via factoring. Analyst action?",
+    "options": [
+      "Kiểm substance/recurrence|Check substance/recurrence",
+      "Luôn fraud|Always fraud",
+      "Luôn extrapolate|Always extrapolate"
+    ],
+    "correct": 0,
+    "explanation": "Kiểm obligations và timing.|Check obligations and timing."
+  },
+  {
+    "id": "q2027-fsa5-12",
+    "los": 1,
+    "question": "Revenue zero, CFO/revenue?|Revenue zero, CFO/revenue?",
+    "options": [
+      "0%|0%",
+      "Không xác định|Undefined",
+      "100%|100%"
+    ],
+    "correct": 1,
+    "explanation": "Không chia 0.|Do not divide by zero."
+  },
+  {
+    "id": "q2027-fsa5-13",
+    "los": 2,
+    "question": "NI52.5, NCC20, interest10, T25%, FCInv35, WCInv12. FCFF?|NI52.5, NCC20, interest10, T25%, FCInv35, WCInv12. FCFF?",
+    "options": [
+      "25.5|25.5",
+      "33|33",
+      "40.5|40.5"
+    ],
+    "correct": 1,
+    "explanation": "52.5+20+7.5−35−12=33.|52.5+20+7.5−35−12=33."
+  },
+  {
+    "id": "q2027-fsa5-14",
+    "los": 2,
+    "question": "CFO60.5 after interest, FCInv35, net borrowing5. FCFE?|CFO60.5 after interest, FCInv35, net borrowing5. FCFE?",
+    "options": [
+      "30.5|30.5",
+      "25.5|25.5",
+      "33|33"
+    ],
+    "correct": 0,
+    "explanation": "60.5−35+5=30.5.|60.5−35+5=30.5."
+  },
+  {
+    "id": "q2027-fsa5-15",
+    "los": 2,
+    "question": "EBIT80, T25%, D&A20, FCInv35, WCInv12. FCFF?|EBIT80, T25%, D&A20, FCInv35, WCInv12. FCFF?",
+    "options": [
+      "45|45",
+      "60|60",
+      "33|33"
+    ],
+    "correct": 2,
+    "explanation": "60+20−35−12=33.|60+20−35−12=33."
+  },
+  {
+    "id": "q2027-fsa5-16",
+    "los": 2,
+    "question": "EBITDA100, D&A20, T25%, FCInv35, WCInv12. FCFF?|EBITDA100, D&A20, T25%, FCInv35, WCInv12. FCFF?",
+    "options": [
+      "33|33",
+      "48|48",
+      "28|28"
+    ],
+    "correct": 0,
+    "explanation": "75+5−35−12=33.|75+5−35−12=33."
+  },
+  {
+    "id": "q2027-fsa5-17",
+    "los": 2,
+    "question": "Interest10 chuyển CFF, CFO70.5, tax shield2.5, FCInv35. FCFF?|Interest10 in CFF, CFO70.5, tax shield2.5, FCInv35. FCFF?",
+    "options": [
+      "43|43",
+      "33|33",
+      "35.5|35.5"
+    ],
+    "correct": 1,
+    "explanation": "70.5−2.5−35=33.|70.5−2.5−35=33."
+  },
+  {
+    "id": "q2027-fsa5-18",
+    "los": 2,
+    "question": "CFO70.5 excludes interest10, FCInv35, net borrowing5. FCFE?|CFO70.5 excludes interest10, FCInv35, net borrowing5. FCFE?",
+    "options": [
+      "40.5|40.5",
+      "35.5|35.5",
+      "30.5|30.5"
+    ],
+    "correct": 2,
+    "explanation": "70.5−10−35+5=30.5.|70.5−10−35+5=30.5."
+  },
+  {
+    "id": "q2027-fsa5-19",
+    "los": 2,
+    "question": "AR+8 inventory+7 AP+3, no other changes. WCInv?|AR+8 inventory+7 AP+3, no other changes. WCInv?",
+    "options": [
+      "18|18",
+      "−12|−12",
+      "12|12"
+    ],
+    "correct": 2,
+    "explanation": "8+7−3=12.|8+7−3=12."
+  },
+  {
+    "id": "q2027-fsa5-20",
+    "los": 2,
+    "question": "CFO đã reflect WCInv. Trừ lại khi tính FCFF?|CFO reflects WCInv. Deduct again?",
+    "options": [
+      "Không|No",
+      "Có|Yes",
+      "Chỉ positive|Only if positive"
+    ],
+    "correct": 0,
+    "explanation": "Trùng adjustment.|Double counting."
+  },
+  {
+    "id": "q2027-fsa5-21",
+    "los": 2,
+    "question": "Borrow25 repay20, debt carrying tăng9. Net borrowing?|Borrow25 repay20, book debt rises9. Net borrowing?",
+    "options": [
+      "9|9",
+      "5|5",
+      "25|25"
+    ],
+    "correct": 1,
+    "explanation": "25−20=5.|25−20=5."
+  },
+  {
+    "id": "q2027-fsa5-22",
+    "los": 2,
+    "question": "CFO60.5, avg assets250. Cash ROA?|CFO60.5, avg assets250. Cash ROA?",
+    "options": [
+      "24.2%|24.2%",
+      "20.17%|20.17%",
+      "48.4%|48.4%"
+    ],
+    "correct": 0,
+    "explanation": "60.5/250=.242.|60.5/250=.242."
+  },
+  {
+    "id": "q2027-fsa5-23",
+    "los": 2,
+    "question": "CFO60.5, avg equity125. Cash ROE?|CFO60.5, avg equity125. Cash ROE?",
+    "options": [
+      "24.2%|24.2%",
+      "60.5%|60.5%",
+      "48.4%|48.4%"
+    ],
+    "correct": 2,
+    "explanation": "60.5/125=.484.|60.5/125=.484."
+  },
+  {
+    "id": "q2027-fsa5-24",
+    "los": 2,
+    "question": "CFO60.5, operating income80, NI52.5. Cash to income?|CFO60.5, operating income80, NI52.5. Cash to income?",
+    "options": [
+      "1.1524|1.1524",
+      "0.75625|0.75625",
+      "0.875|0.875"
+    ],
+    "correct": 1,
+    "explanation": "60.5/80=.75625.|60.5/80=.75625."
+  },
+  {
+    "id": "q2027-fsa5-25",
+    "los": 2,
+    "question": "CFO60.5, preferred dividends5, constant shares20. Cash per share?|CFO60.5, preferred dividends5, constant shares20. Cash per share?",
+    "options": [
+      "3.025|3.025",
+      "2.775|2.775",
+      "2.625|2.625"
+    ],
+    "correct": 1,
+    "explanation": "(60.5−5)/20=2.775.|(60.5−5)/20=2.775."
+  },
+  {
+    "id": "q2027-fsa5-26",
+    "los": 2,
+    "question": "CFO60.5, total debt100. Debt coverage?|CFO60.5, total debt100. Debt coverage?",
+    "options": [
+      "1.653|1.653",
+      "6.05|6.05",
+      "0.605|0.605"
+    ],
+    "correct": 2,
+    "explanation": "60.5/100=.605.|60.5/100=.605."
+  },
+  {
+    "id": "q2027-fsa5-27",
+    "los": 2,
+    "question": "CFO60.5 includes interest10 and taxes17.5. Cash interest coverage?|CFO60.5 includes interest10 and taxes17.5. Cash interest coverage?",
+    "options": [
+      "8.8|8.8",
+      "6.05|6.05",
+      "8|8"
+    ],
+    "correct": 0,
+    "explanation": "(60.5+10+17.5)/10=8.8.|(60.5+10+17.5)/10=8.8."
+  },
+  {
+    "id": "q2027-fsa5-28",
+    "los": 2,
+    "question": "CFO70.5 excludes interest10, includes tax17.5. Cash interest coverage?|CFO70.5 excludes interest10, includes tax17.5. Cash interest coverage?",
+    "options": [
+      "9.8|9.8",
+      "7.05|7.05",
+      "8.8|8.8"
+    ],
+    "correct": 2,
+    "explanation": "(70.5+17.5)/10=8.8.|(70.5+17.5)/10=8.8."
+  },
+  {
+    "id": "q2027-fsa5-29",
+    "los": 2,
+    "question": "CFO60.5, gross capex35. Reinvestment?|CFO60.5, gross capex35. Reinvestment?",
+    "options": [
+      "0.5785|0.5785",
+      "1.7286|1.7286",
+      "0.425|0.425"
+    ],
+    "correct": 1,
+    "explanation": "60.5/35≈1.7286.|60.5/35≈1.7286."
+  },
+  {
+    "id": "q2027-fsa5-30",
+    "los": 2,
+    "question": "CFO60.5, principal paid20. Debt payment?|CFO60.5, principal paid20. Debt payment?",
+    "options": [
+      "3.025|3.025",
+      "0.3306|0.3306",
+      "0.605|0.605"
+    ],
+    "correct": 0,
+    "explanation": "60.5/20=3.025.|60.5/20=3.025."
+  },
+  {
+    "id": "q2027-fsa5-31",
+    "los": 2,
+    "question": "CFO60.5, dividends paid15. Dividend payment?|CFO60.5, dividends paid15. Dividend payment?",
+    "options": [
+      "4.0333|4.0333",
+      "0.2479|0.2479",
+      "3.025|3.025"
+    ],
+    "correct": 0,
+    "explanation": "60.5/15≈4.0333.|60.5/15≈4.0333."
+  },
+  {
+    "id": "q2027-fsa5-32",
+    "los": 2,
+    "question": "CFO60.5, gross investing/financing outflows70, net45. Combined coverage?|CFO60.5, gross investing/financing outflows70, net45. Combined coverage?",
+    "options": [
+      "1.3444|1.3444",
+      "1.157|1.157",
+      "0.8643|0.8643"
+    ],
+    "correct": 2,
+    "explanation": "60.5/70≈.8643.|60.5/70≈.8643."
+  },
+  {
+    "id": "q2027-fsa5-33",
+    "los": 2,
+    "question": "Forward FCFF33, WACC10%, g3%. Operating value?|Forward FCFF33, WACC10%, g3%. Operating value?",
+    "options": [
+      "330|330",
+      "471.43|471.43",
+      "1100|1100"
+    ],
+    "correct": 1,
+    "explanation": "33/(.10−.03)≈471.43.|33/(.10−.03)≈471.43."
+  },
+  {
+    "id": "q2027-fsa5-34",
+    "los": 2,
+    "question": "Suất chiết khấu FCFE?|FCFE discount rate?",
+    "options": [
+      "Cost of equity|Cost of equity",
+      "WACC|WACC",
+      "Pre-tax cost of debt|Pre-tax cost of debt"
+    ],
+    "correct": 0,
+    "explanation": "Khớp common equity claim.|Match common equity claim."
+  },
+  {
+    "id": "q2027-fsa5-35",
+    "los": 2,
+    "question": "Forecast growth dựa vào growth CapEx. Bỏ CapEx này khỏi FCF?|Forecast growth depends on growth CapEx. Omit this from FCF?",
+    "options": [
+      "Luôn có|Always",
+      "Nếu depreciation thấp|If depreciation low",
+      "Không|No"
+    ],
+    "correct": 2,
+    "explanation": "Growth và reinvestment phải consistent.|Growth and reinvestment must align."
+  }
+]];cf2.refs=[...new Set([...(cf2.refs||[]),...["fsaCashII","fsaFCFVal","fsaCashRatio","fsaCashErrata","fsaCashIAS7"]])];
   window.CFA_TEXTBOOK={chapters,sources,formulas,formatEquation};
 })();

@@ -12882,5 +12882,631 @@ window.CFA_CONCEPT_DEPTH=[
       ]
     ],
     "crossLink": true
+  },
+  {
+    "course": "fsa",
+    "lesson": "cash-quality",
+    "id": "fsa-cash-sources",
+    "title": "Sources and uses of cash · Nguồn và sử dụng tiền|Sources and uses of cash",
+    "preview": "Tách operating, disposal, funding và reinvestment/claims.|Separate operations, disposals, funding and reinvestment/claims.",
+    "text": "Tách operating, disposal, funding và reinvestment/claims.|Separate operations, disposals, funding and reinvestment/claims.",
+    "example": "Vay không tạo revenue.|Borrowing does not generate revenue.",
+    "aliases": [
+      "sources and uses",
+      "funding gap"
+    ],
+    "related": [
+      "fsa-cash-flow-reconciliation"
+    ],
+    "refs": [
+      [
+        "Study reference",
+        "https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/analyzing-statements-of-cash-flows-ii"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "fsa",
+    "lesson": "cash-quality",
+    "id": "fsa-cash-common-size",
+    "title": "Common-size cash flow · Dòng tiền tỷ trọng|Common-size cash flow",
+    "preview": "Chuẩn hóa theo revenue hoặc gross receipts/payments với base riêng.|Normalize using revenue or separate gross receipt/payment totals.",
+    "text": "Chuẩn hóa theo revenue hoặc gross receipts/payments với base riêng.|Normalize using revenue or separate gross receipt/payment totals.",
+    "example": "60.5/300=20.17%.|60.5/300=20.17%.",
+    "aliases": [
+      "common-size cash flow",
+      "common-size cash flows"
+    ],
+    "related": [
+      "common-size"
+    ],
+    "refs": [
+      [
+        "Study reference",
+        "https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/analyzing-statements-of-cash-flows-ii"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "fsa",
+    "lesson": "cash-quality",
+    "id": "fsa-gross-inflows",
+    "title": "Gross cash inflows · Tổng tiền vào gộp|Gross cash inflows",
+    "preview": "Tổng receipts trước offset, khác net categories.|Receipts before offsets, distinct from net categories.",
+    "text": "Tổng receipts trước offset, khác net categories.|Receipts before offsets, distinct from net categories.",
+    "example": "280+25=305.|280+25=305.",
+    "aliases": [
+      "gross cash inflows",
+      "gross inflows",
+      "total inflows"
+    ],
+    "related": [
+      "fsa-cash-common-size"
+    ],
+    "refs": [
+      [
+        "Study reference",
+        "https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/analyzing-statements-of-cash-flows-ii"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "fsa",
+    "lesson": "cash-quality",
+    "id": "fsa-gross-outflows",
+    "title": "Gross cash outflows · Tổng tiền ra gộp|Gross cash outflows",
+    "preview": "Tổng magnitude payments trước offset receipts.|Magnitude of total payments before offsetting receipts.",
+    "text": "Tổng magnitude payments trước offset receipts.|Magnitude of total payments before offsetting receipts.",
+    "example": "219.5+35+20+15=289.5.|219.5+35+20+15=289.5.",
+    "aliases": [
+      "gross cash outflows",
+      "gross outflows",
+      "total outflows"
+    ],
+    "related": [
+      "fsa-gross-inflows"
+    ],
+    "refs": [
+      [
+        "Study reference",
+        "https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/analyzing-statements-of-cash-flows-ii"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "fsa",
+    "lesson": "cash-quality",
+    "id": "fsa-cash-sustainability",
+    "title": "Cash flow sustainability · Tính bền vững dòng tiền|Cash flow sustainability",
+    "preview": "Cash generation qua nhiều kỳ sau timing và one-offs.|Cash generation across periods after timing and one-offs.",
+    "text": "Cash generation qua nhiều kỳ sau timing và one-offs.|Cash generation across periods after timing and one-offs.",
+    "example": "CFO90 trừ AP tăng tạm35 →55.|CFO90 less temporary AP rise35 →55.",
+    "aliases": [
+      "cash flow sustainability",
+      "normalized scenario",
+      "sustainable operations"
+    ],
+    "related": [
+      "cash-conversion"
+    ],
+    "refs": [
+      [
+        "Study reference",
+        "https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/analyzing-statements-of-cash-flows-ii"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "fsa",
+    "lesson": "cash-quality",
+    "id": "fsa-fcff",
+    "title": "Free cash flow to the firm (FCFF) · Dòng tiền tự do doanh nghiệp|Free cash flow to the firm (FCFF)",
+    "preview": "Cash cho capital providers sau operating tax/reinvestment, trước financing distributions.|Cash for capital providers after operating taxes/reinvestment, before financing distributions.",
+    "text": "Cash cho capital providers sau operating tax/reinvestment, trước financing distributions.|Cash for capital providers after operating taxes/reinvestment, before financing distributions.",
+    "example": "60.5+7.5−35=33.|60.5+7.5−35=33.",
+    "aliases": [
+      "FCFF",
+      "free cash flow to the firm"
+    ],
+    "related": [
+      "free-cash-flow"
+    ],
+    "refs": [
+      [
+        "Study reference",
+        "https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/analyzing-statements-of-cash-flows-ii"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "fsa",
+    "lesson": "cash-quality",
+    "id": "fsa-fcfe",
+    "title": "Free cash flow to equity (FCFE) · Dòng tiền tự do cổ đông|Free cash flow to equity (FCFE)",
+    "preview": "Cash cho common equity sau reinvestment và net debt financing, không phải dividend.|Cash for common equity after reinvestment and net debt financing, not dividends.",
+    "text": "Cash cho common equity sau reinvestment và net debt financing, không phải dividend.|Cash for common equity after reinvestment and net debt financing, not dividends.",
+    "example": "60.5−35+5=30.5.|60.5−35+5=30.5.",
+    "aliases": [
+      "FCFE",
+      "free cash flow to equity"
+    ],
+    "related": [
+      "fsa-fcff"
+    ],
+    "refs": [
+      [
+        "Study reference",
+        "https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/analyzing-statements-of-cash-flows-ii"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "fsa",
+    "lesson": "cash-quality",
+    "id": "fsa-fixed-capital-investment",
+    "title": "Fixed capital investment (FCInv) · Đầu tư vốn cố định|Fixed capital investment (FCInv)",
+    "preview": "Cash đầu tư operating long-term assets, ghi rõ gross/net convention.|Cash invested in operating long-term assets under stated gross/net convention.",
+    "text": "Cash đầu tư operating long-term assets, ghi rõ gross/net convention.|Cash invested in operating long-term assets under stated gross/net convention.",
+    "example": "40−5=35.|40−5=35.",
+    "aliases": [
+      "FCInv",
+      "fixed capital investment",
+      "net investment"
+    ],
+    "related": [
+      "fsa-cash-capex"
+    ],
+    "refs": [
+      [
+        "Study reference",
+        "https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/free-cash-flow-valuation"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "fsa",
+    "lesson": "cash-quality",
+    "id": "fsa-working-capital-investment",
+    "title": "Working capital investment (WCInv) · Đầu tư vốn lưu động|Working capital investment (WCInv)",
+    "preview": "Increase noncash operating WC, loại financing/noncash changes, không trừ hai lần.|Increase in noncash operating WC excluding financing/noncash changes; avoid double deduction.",
+    "text": "Increase noncash operating WC, loại financing/noncash changes, không trừ hai lần.|Increase in noncash operating WC excluding financing/noncash changes; avoid double deduction.",
+    "example": "8+7−3=12.|8+7−3=12.",
+    "aliases": [
+      "WCInv",
+      "working capital investment"
+    ],
+    "related": [
+      "fsa-operating-working-capital"
+    ],
+    "refs": [
+      [
+        "Study reference",
+        "https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/free-cash-flow-valuation"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "fsa",
+    "lesson": "cash-quality",
+    "id": "fsa-noncash-charges",
+    "title": "Noncash charges (NCC) · Điều chỉnh phi tiền|Noncash charges (NCC)",
+    "preview": "Net adjustments thích hợp từ NI sang cash, tránh double count.|Appropriate net adjustments from NI to cash, avoid double counting.",
+    "text": "Net adjustments thích hợp từ NI sang cash, tránh double count.|Appropriate net adjustments from NI to cash, avoid double counting.",
+    "example": "D&A20 trong case.|D&A20 in example.",
+    "aliases": [
+      "NCC",
+      "noncash charges"
+    ],
+    "related": [
+      "fsa-indirect-method"
+    ],
+    "refs": [
+      [
+        "Study reference",
+        "https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/free-cash-flow-valuation"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "fsa",
+    "lesson": "cash-quality",
+    "id": "fsa-nopat",
+    "title": "Net operating profit after tax (NOPAT) · Lợi nhuận hoạt động sau thuế|Net operating profit after tax (NOPAT)",
+    "preview": "Normalized unlevered operating profit sau operating tax, không financing interest.|Normalized unlevered operating profit after operating taxes, excluding financing interest.",
+    "text": "Normalized unlevered operating profit sau operating tax, không financing interest.|Normalized unlevered operating profit after operating taxes, excluding financing interest.",
+    "example": "80×.75=60.|80×.75=60.",
+    "aliases": [
+      "NOPAT",
+      "net operating profit after tax"
+    ],
+    "related": [
+      "fsa-economic-profit"
+    ],
+    "refs": [
+      [
+        "Study reference",
+        "https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/free-cash-flow-valuation"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "fsa",
+    "lesson": "cash-quality",
+    "id": "fsa-interest-tax-shield",
+    "title": "Interest tax shield · Lá chắn thuế lãi vay|Interest tax shield",
+    "preview": "Giảm tax do deductible interest; Int×T nếu đủ điều kiện.|Tax reduction from deductible interest; Int×T if conditions apply.",
+    "text": "Giảm tax do deductible interest; Int×T nếu đủ điều kiện.|Tax reduction from deductible interest; Int×T if conditions apply.",
+    "example": "10×25%=2.5.|10×25%=2.5.",
+    "aliases": [
+      "tax shield",
+      "interest tax shield",
+      "after-tax interest"
+    ],
+    "related": [
+      "fsa-interest-paid"
+    ],
+    "refs": [
+      [
+        "Study reference",
+        "https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/free-cash-flow-valuation"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "fsa",
+    "lesson": "cash-quality",
+    "id": "fsa-net-borrowing",
+    "title": "Net borrowing · Vay ròng bằng tiền|Net borrowing",
+    "preview": "Cash proceeds trừ principal repayment, khác book change có noncash.|Cash debt proceeds less principal repayments, distinct from book movements.",
+    "text": "Cash proceeds trừ principal repayment, khác book change có noncash.|Cash debt proceeds less principal repayments, distinct from book movements.",
+    "example": "25−20=5.|25−20=5.",
+    "aliases": [
+      "net borrowing",
+      "net debt financing"
+    ],
+    "related": [
+      "fsa-debt-rollforward"
+    ],
+    "refs": [
+      [
+        "Study reference",
+        "https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/free-cash-flow-valuation"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "fsa",
+    "lesson": "cash-quality",
+    "id": "fsa-maintenance-capex",
+    "title": "Maintenance CapEx · Đầu tư duy trì|Maintenance CapEx",
+    "preview": "Chi duy trì existing productive capacity; thường ước tính.|Investment sustaining productive capacity; often estimated.",
+    "text": "Chi duy trì existing productive capacity; thường ước tính.|Investment sustaining productive capacity; often estimated.",
+    "example": "20 trong capex35.|20 out of capex35.",
+    "aliases": [
+      "maintenance CapEx",
+      "maintenance investment"
+    ],
+    "related": [
+      "fsa-cash-capex"
+    ],
+    "refs": [
+      [
+        "Study reference",
+        "https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/analyzing-statements-of-cash-flows-ii"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "fsa",
+    "lesson": "cash-quality",
+    "id": "fsa-growth-capex",
+    "title": "Growth CapEx · Đầu tư mở rộng|Growth CapEx",
+    "preview": "Chi tăng capacity/efficiency; forecast growth cần nhất quán reinvestment.|Investment expanding capacity/efficiency; forecast growth must align with reinvestment.",
+    "text": "Chi tăng capacity/efficiency; forecast growth cần nhất quán reinvestment.|Investment expanding capacity/efficiency; forecast growth must align with reinvestment.",
+    "example": "15 trong capex35.|15 out of capex35.",
+    "aliases": [
+      "growth CapEx",
+      "growth investment"
+    ],
+    "related": [
+      "fsa-maintenance-capex"
+    ],
+    "refs": [
+      [
+        "Study reference",
+        "https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/analyzing-statements-of-cash-flows-ii"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "fsa",
+    "lesson": "cash-quality",
+    "id": "fsa-cash-flow-revenue",
+    "title": "Cash flow to revenue · Dòng tiền trên doanh thu|Cash flow to revenue",
+    "preview": "CFO/net revenue cùng kỳ.|Same-period CFO divided by net revenue.",
+    "text": "CFO/net revenue cùng kỳ.|Same-period CFO divided by net revenue.",
+    "example": "60.5/300=20.17%.|60.5/300=20.17%.",
+    "aliases": [
+      "cash flow to revenue",
+      "CFO margin"
+    ],
+    "related": [
+      "fsa-cash-common-size"
+    ],
+    "refs": [
+      [
+        "Study reference",
+        "https://ift.world/booklets/fra-understanding-cash-flow-statements-part4/"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "fsa",
+    "lesson": "cash-quality",
+    "id": "fsa-cash-roa",
+    "title": "Cash return on assets · Lợi suất tiền trên tài sản|Cash return on assets",
+    "preview": "CFO/average assets, khác accounting ROA.|CFO divided by average assets, not accounting ROA.",
+    "text": "CFO/average assets, khác accounting ROA.|CFO divided by average assets, not accounting ROA.",
+    "example": "60.5/250=24.2%.|60.5/250=24.2%.",
+    "aliases": [
+      "cash return on assets",
+      "cash ROA"
+    ],
+    "related": [
+      "fsa-cash-flow-revenue"
+    ],
+    "refs": [
+      [
+        "Study reference",
+        "https://ift.world/booklets/fra-understanding-cash-flow-statements-part4/"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "fsa",
+    "lesson": "cash-quality",
+    "id": "fsa-cash-roe",
+    "title": "Cash return on equity · Lợi suất tiền trên vốn|Cash return on equity",
+    "preview": "CFO/average shareholders' equity; chú ý scope và equity âm.|CFO divided by average equity; check scope and negative equity.",
+    "text": "CFO/average shareholders' equity; chú ý scope và equity âm.|CFO divided by average equity; check scope and negative equity.",
+    "example": "60.5/125=48.4%.|60.5/125=48.4%.",
+    "aliases": [
+      "cash return on equity",
+      "cash ROE"
+    ],
+    "related": [
+      "fsa-cash-roa"
+    ],
+    "refs": [
+      [
+        "Study reference",
+        "https://ift.world/booklets/fra-understanding-cash-flow-statements-part4/"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "fsa",
+    "lesson": "cash-quality",
+    "id": "fsa-cash-to-income",
+    "title": "Cash to income · Tiền trên lợi nhuận hoạt động|Cash to income",
+    "preview": "CFO/operating income theo module, khác CFO/NI.|CFO divided by operating income under module convention, not CFO/NI.",
+    "text": "CFO/operating income theo module, khác CFO/NI.|CFO divided by operating income under module convention, not CFO/NI.",
+    "example": "60.5/80=.75625.|60.5/80=.75625.",
+    "aliases": [
+      "cash to income",
+      "cash-to-income"
+    ],
+    "related": [
+      "fsa-cash-flow-revenue"
+    ],
+    "refs": [
+      [
+        "Study reference",
+        "https://ift.world/booklets/fra-understanding-cash-flow-statements-part4/"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "fsa",
+    "lesson": "cash-quality",
+    "id": "fsa-cash-per-share",
+    "title": "Cash flow per share · Tiền trên mỗi cổ phần|Cash flow per share",
+    "preview": "CFO trừ preferred dividends chia common shares, khác EPS/FCFE.|CFO less preferred dividends divided by common shares, not EPS/FCFE.",
+    "text": "CFO trừ preferred dividends chia common shares, khác EPS/FCFE.|CFO less preferred dividends divided by common shares, not EPS/FCFE.",
+    "example": "60.5/20=3.025.|60.5/20=3.025.",
+    "aliases": [
+      "cash flow per share",
+      "cash per share"
+    ],
+    "related": [
+      "fsa-basic-eps"
+    ],
+    "refs": [
+      [
+        "Study reference",
+        "https://ift.world/booklets/fra-understanding-cash-flow-statements-part4/"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "fsa",
+    "lesson": "cash-quality",
+    "id": "fsa-cash-debt-coverage",
+    "title": "Debt coverage ratio · Tỷ số tiền trên nợ|Debt coverage ratio",
+    "preview": "CFO/total debt theo convention, không phải kỳ trả nợ chắc chắn.|CFO divided by total debt, not guaranteed repayment duration.",
+    "text": "CFO/total debt theo convention, không phải kỳ trả nợ chắc chắn.|CFO divided by total debt, not guaranteed repayment duration.",
+    "example": "60.5/100=.605.|60.5/100=.605.",
+    "aliases": [
+      "debt coverage",
+      "debt coverage ratio"
+    ],
+    "related": [
+      "fsa-net-debt"
+    ],
+    "refs": [
+      [
+        "Study reference",
+        "https://ift.world/booklets/fra-understanding-cash-flow-statements-part4/"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "fsa",
+    "lesson": "cash-quality",
+    "id": "fsa-cash-interest-coverage",
+    "title": "Cash interest coverage · Khả năng trả lãi bằng tiền|Cash interest coverage",
+    "preview": "CFO trước cash interest/tax chia interest paid; add back chỉ khoản đã deduct.|CFO before cash interest/tax divided by interest paid; add back only deductions.",
+    "text": "CFO trước cash interest/tax chia interest paid; add back chỉ khoản đã deduct.|CFO before cash interest/tax divided by interest paid; add back only deductions.",
+    "example": "(60.5+10+17.5)/10=8.8.|(60.5+10+17.5)/10=8.8.",
+    "aliases": [
+      "cash interest coverage",
+      "interest coverage"
+    ],
+    "related": [
+      "fsa-interest-tax-shield"
+    ],
+    "refs": [
+      [
+        "Study reference",
+        "https://ift.world/booklets/fra-understanding-cash-flow-statements-part4/"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "fsa",
+    "lesson": "cash-quality",
+    "id": "fsa-reinvestment-ratio",
+    "title": "Reinvestment ratio · Tỷ số tự tài trợ đầu tư|Reinvestment ratio",
+    "preview": "CFO/gross cash paid for long-term assets.|CFO divided by gross cash paid for long-term assets.",
+    "text": "CFO/gross cash paid for long-term assets.|CFO divided by gross cash paid for long-term assets.",
+    "example": "60.5/35≈1.7286.|60.5/35≈1.7286.",
+    "aliases": [
+      "reinvestment ratio",
+      "reinvestment coverage"
+    ],
+    "related": [
+      "fsa-cash-capex"
+    ],
+    "refs": [
+      [
+        "Study reference",
+        "https://ift.world/booklets/fra-understanding-cash-flow-statements-part4/"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "fsa",
+    "lesson": "cash-quality",
+    "id": "fsa-debt-payment-ratio",
+    "title": "Debt payment ratio · Tỷ số trả gốc|Debt payment ratio",
+    "preview": "CFO/cash long-term principal repayment, khác debt coverage stock.|CFO divided by cash long-term principal repayment, distinct from debt coverage stock.",
+    "text": "CFO/cash long-term principal repayment, khác debt coverage stock.|CFO divided by cash long-term principal repayment, distinct from debt coverage stock.",
+    "example": "60.5/20=3.025.|60.5/20=3.025.",
+    "aliases": [
+      "debt payment ratio",
+      "debt payment"
+    ],
+    "related": [
+      "fsa-cash-debt-coverage"
+    ],
+    "refs": [
+      [
+        "Study reference",
+        "https://ift.world/booklets/fra-understanding-cash-flow-statements-part4/"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "fsa",
+    "lesson": "cash-quality",
+    "id": "fsa-dividend-payment-ratio",
+    "title": "Dividend payment ratio · Tỷ số trả cổ tức|Dividend payment ratio",
+    "preview": "CFO/dividends thực trả, không đo legal distributability.|CFO divided by dividends paid, not legal distributability.",
+    "text": "CFO/dividends thực trả, không đo legal distributability.|CFO divided by dividends paid, not legal distributability.",
+    "example": "60.5/15≈4.0333.|60.5/15≈4.0333.",
+    "aliases": [
+      "dividend payment ratio",
+      "dividend payment"
+    ],
+    "related": [
+      "fsa-dividend-payable"
+    ],
+    "refs": [
+      [
+        "Study reference",
+        "https://ift.world/booklets/fra-understanding-cash-flow-statements-part4/"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "fsa",
+    "lesson": "cash-quality",
+    "id": "fsa-invest-fin-coverage",
+    "title": "Investing and financing coverage · Trang trải đầu tư và tài trợ|Investing and financing coverage",
+    "preview": "CFO/gross investing/financing outflows, không dùng net.|CFO divided by gross investing/financing outflows, not net.",
+    "text": "CFO/gross investing/financing outflows, không dùng net.|CFO divided by gross investing/financing outflows, not net.",
+    "example": "60.5/70≈.8643.|60.5/70≈.8643.",
+    "aliases": [
+      "investing and financing coverage",
+      "investing/financing coverage"
+    ],
+    "related": [
+      "fsa-gross-outflows"
+    ],
+    "refs": [
+      [
+        "Study reference",
+        "https://ift.world/booklets/fra-understanding-cash-flow-statements-part4/"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "fsa",
+    "lesson": "cash-quality",
+    "id": "fsa-operating-value",
+    "title": "Operating asset value · Giá trị tài sản hoạt động|Operating asset value",
+    "preview": "PV expected FCFF at WACC, tách nonoperating assets.|PV of expected FCFF at WACC, excluding separately valued nonoperating assets.",
+    "text": "PV expected FCFF at WACC, tách nonoperating assets.|PV of expected FCFF at WACC, excluding separately valued nonoperating assets.",
+    "example": "33/(.10−.03)≈471.43.|33/(.10−.03)≈471.43.",
+    "aliases": [
+      "operating value",
+      "operating asset value"
+    ],
+    "related": [
+      "wacc-detail"
+    ],
+    "refs": [
+      [
+        "Study reference",
+        "https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/free-cash-flow-valuation"
+      ]
+    ],
+    "crossLink": true
   }
 ];
