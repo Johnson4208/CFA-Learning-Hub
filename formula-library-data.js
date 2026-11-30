@@ -2010,6 +2010,186 @@ window.CFA_FORMULA_DATA={
       "vars": "Linear demand, uniform price.|Linear demand, uniform price.",
       "example": ".5×(100−60)×20=400.|.5×(100−60)×20=400.",
       "trap": "Not generally triangular for nonlinear demand.|Not generally triangular for nonlinear demand."
+    },
+    {
+      "id": "econ-output-gap",
+      "c": "economics",
+      "u": "business-cycle",
+      "name": "Khoảng cách sản lượng|Output gap",
+      "eq": "Gap=frac(ActualGDP−PotentialGDP;PotentialGDP)",
+      "vars": "GDP thực cùng kỳ, potential là estimate.|Matched real GDP and estimated potential.",
+      "example": "(980−1000)/1000=−2%.|(980−1000)/1000=−2%.",
+      "trap": "Không phải GDP growth.|Not GDP growth."
+    },
+    {
+      "id": "econ-gdp-deflator",
+      "c": "economics",
+      "u": "business-cycle",
+      "name": "GDP deflator|GDP deflator",
+      "eq": "Deflator=frac(NominalGDP;RealGDP)×100",
+      "vars": "GDP cùng kỳ, cùng base.|Matched GDP and base.",
+      "example": "1050/1000×100=105.|1050/1000×100=105.",
+      "trap": "Khác CPI.|Not CPI."
+    },
+    {
+      "id": "econ-annualized-quarter-growth",
+      "c": "economics",
+      "u": "business-cycle",
+      "name": "Tăng trưởng quý annualized|Annualized quarterly growth",
+      "eq": "g_A=(1+g_Q)^4−1",
+      "vars": "g_Q quarterly growth dạng decimal.|Quarterly growth in decimal.",
+      "example": "1.01^4−1≈4.06%.|1.01^4−1≈4.06%.",
+      "trap": "Không phải YoY.|Not YoY."
+    },
+    {
+      "id": "econ-loan-to-value",
+      "c": "economics",
+      "u": "business-cycle",
+      "name": "Tỷ lệ LTV|Loan-to-value ratio",
+      "eq": "LTV=frac(Debt;CollateralValue)",
+      "vars": "Debt và eligible collateral cùng ngày.|Same-date debt and eligible collateral.",
+      "example": "70/80=87.5%.|70/80=87.5%.",
+      "trap": "Covenant definitions may differ.|Covenant definitions may differ."
+    },
+    {
+      "id": "econ-credit-spread",
+      "c": "economics",
+      "u": "business-cycle",
+      "name": "Chênh lệch tín dụng|Credit spread",
+      "eq": "Spread=y_C−y_B",
+      "vars": "Yields comparable maturity, currency and conventions.|Yields comparable maturity, currency and conventions.",
+      "example": "6%−3.5%=250bps.|6%−3.5%=250bps.",
+      "trap": "Không trực tiếp là PD.|Not direct PD."
+    },
+    {
+      "id": "econ-diffusion-index",
+      "c": "economics",
+      "u": "business-cycle",
+      "name": "Chỉ số độ rộng|Diffusion index",
+      "eq": "DI=frac(N_up+0.5×N_flat;N)×100",
+      "vars": "Half-weight unchanged convention; N total.|Half-weight unchanged convention; N total.",
+      "example": "(6+.5×2)/10×100=70.|(6+.5×2)/10×100=70.",
+      "trap": "Check methodology.|Check methodology."
+    },
+    {
+      "id": "econ-capacity-utilization",
+      "c": "economics",
+      "u": "business-cycle",
+      "name": "Sử dụng công suất|Capacity utilization",
+      "eq": "CU=frac(ActualOutput;EstimatedCapacity)×100",
+      "vars": "Actual output và estimated capacity.|Matched output and estimated capacity.",
+      "example": "80/100×100=80.|80/100×100=80.",
+      "trap": "Capacity is estimated.|Capacity is estimated."
+    },
+    {
+      "id": "econ-unemployment-rate",
+      "c": "economics",
+      "u": "business-cycle",
+      "name": "Tỷ lệ thất nghiệp|Unemployment rate",
+      "eq": "UR=frac(Unemployed;Employed+Unemployed)",
+      "vars": "Survey-defined labor force.|Survey-defined labor force.",
+      "example": "40/640=6.25%.|40/640=6.25%.",
+      "trap": "Không chia population.|Do not divide by population."
+    },
+    {
+      "id": "econ-participation-rate",
+      "c": "economics",
+      "u": "business-cycle",
+      "name": "Tỷ lệ tham gia|Participation rate",
+      "eq": "LFPR=frac(LaborForce;WorkingAgePopulation)",
+      "vars": "Defined working-age population and labor force.|Defined working-age population and labor force.",
+      "example": "640/1000=64%.|640/1000=64%.",
+      "trap": "Match survey definitions.|Match survey definitions."
+    },
+    {
+      "id": "econ-employment-population",
+      "c": "economics",
+      "u": "business-cycle",
+      "name": "Tỷ lệ có việc/dân số|Employment-population ratio",
+      "eq": "EPR=frac(Employed;WorkingAgePopulation)",
+      "vars": "Defined population and employed.|Defined population and employed.",
+      "example": "600/1000=60%.|600/1000=60%.",
+      "trap": "Not one minus unemployment.|Not one minus unemployment."
+    },
+    {
+      "id": "econ-real-wage-growth",
+      "c": "economics",
+      "u": "business-cycle",
+      "name": "Tăng trưởng lương thực|Real wage growth",
+      "eq": "g_R=frac(1+g_N;1+Inflation)−1",
+      "vars": "Nominal wage and relevant inflation.|Nominal wage and relevant inflation.",
+      "example": "1.03/1.04−1≈−.96%.|1.03/1.04−1≈−.96%.",
+      "trap": "Match periods.|Match periods."
+    },
+    {
+      "id": "econ-saving-rate",
+      "c": "economics",
+      "u": "business-cycle",
+      "name": "Tỷ lệ tiết kiệm|Saving rate",
+      "eq": "SR=frac(DisposableIncome−Consumption;DisposableIncome)",
+      "vars": "Simplified household identity.|Simplified household identity.",
+      "example": "(100−92)/100=8%.|(100−92)/100=8%.",
+      "trap": "Official definitions may differ.|Official definitions may differ."
+    },
+    {
+      "id": "econ-book-to-bill",
+      "c": "economics",
+      "u": "business-cycle",
+      "name": "Đơn hàng/giao hàng|Book-to-bill ratio",
+      "eq": "BTB=frac(NewOrders;Shipments)",
+      "vars": "Orders and shipments matched scope.|Orders and shipments matched scope.",
+      "example": "120/100=1.2.|120/100=1.2.",
+      "trap": "Cancellations affect backlog.|Cancellations affect backlog."
+    },
+    {
+      "id": "econ-inventory-sales",
+      "c": "economics",
+      "u": "business-cycle",
+      "name": "Tồn kho/doanh thu|Inventory-to-sales",
+      "eq": "ISR=frac(EndingInventory;PeriodSales)",
+      "vars": "Ending stock and period sales same basis.|Ending stock and period sales same basis.",
+      "example": "75/100=.75 months.|75/100=.75 months.",
+      "trap": "Khác DIO.|Not DIO."
+    },
+    {
+      "id": "econ-months-of-supply",
+      "c": "economics",
+      "u": "business-cycle",
+      "name": "Số tháng nguồn cung|Months of supply",
+      "eq": "MOS=frac(ListedHomes;MonthlyHomeSales)",
+      "vars": "Matched housing market scope.|Matched housing market scope.",
+      "example": "600/100=6.|600/100=6.",
+      "trap": "Zero sales undefined.|Zero sales undefined."
+    },
+    {
+      "id": "econ-mortgage-payment",
+      "c": "economics",
+      "u": "business-cycle",
+      "name": "Tiền trả mortgage|Mortgage payment",
+      "eq": "PMT=frac(Principal×r;1−(1+r)^{−n})",
+      "vars": "r monthly rate; n payments; fixed amortizing loan.|r monthly rate; n payments; fixed amortizing loan.",
+      "example": "200000,4%/12,360 months≈954.83.|200000,4%/12,360 months≈954.83.",
+      "trap": "At zero rate use principal/n; excludes fees.|At zero rate use principal/n; excludes fees."
+    },
+    {
+      "id": "econ-terms-of-trade",
+      "c": "economics",
+      "u": "business-cycle",
+      "name": "Điều kiện thương mại|Terms of trade",
+      "eq": "TOT=frac(ExportPriceIndex;ImportPriceIndex)×100",
+      "vars": "Matched price index bases.|Matched price index bases.",
+      "example": "120/110×100≈109.09.|120/110×100≈109.09.",
+      "trap": "Not net exports.|Not net exports."
+    },
+    {
+      "id": "econ-yield-curve-slope",
+      "c": "economics",
+      "u": "business-cycle",
+      "name": "Độ dốc lợi suất|Yield curve slope",
+      "eq": "Slope=y_Long−y_Short",
+      "vars": "Matched yield conventions and issuer/currency.|Matched yield conventions and issuer/currency.",
+      "example": "4%−4.5%=−50bps.|4%−4.5%=−50bps.",
+      "trap": "Inversion is not certainty.|Inversion is not certainty."
     }
   ],
   "meta": {

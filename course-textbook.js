@@ -225,7 +225,7 @@
   ],W('Khách mới trả 70; chi phí biến đổi 50; máy còn trống; định phí cũ không đổi.|A customer offers 70; variable cost is 50, capacity is spare and existing fixed costs unchanged.','Contribution 20 có thể hữu ích, nhưng kiểm tra ảnh hưởng giá khách cũ và chi phí tăng thêm khác.|Contribution of 20 can be useful, subject to price spillovers and other incremental costs.'),
     'Có ít đối thủ có chắc pricing power cao?|Do few rivals guarantee pricing power?', 'Không; substitutes, buyer power, regulation và khả năng entry có thể giới hạn giá.|No; substitutes, buyer power, regulation and entry can constrain prices.');
   add('economics','business-cycle',[
-    B('Chu kỳ và mức hoạt động|Cycles and activity levels','Expansion, peak, contraction và recovery mô tả diễn biến chứ không là lịch cố định. Leading indicators gợi ý tương lai; coincident phản ánh hiện tại; lagging phản ứng sau. Dữ liệu có thể sửa và các ngành đổi khác nhau.','Expansion, peak, contraction and recovery describe patterns, not a fixed calendar. Leading indicators signal, coincident indicators reflect current activity and lagging indicators follow. Data are revised and sectors differ.'),
+    B('Chu kỳ và mức hoạt động|Cycles and activity levels','Recovery, expansion, slowdown và contraction mô tả các pha; peak/trough là turning points, không là lịch cố định. Leading indicators gợi ý tương lai; coincident phản ánh hiện tại; lagging phản ứng sau. Dữ liệu có thể sửa và các ngành đổi khác nhau.','Recovery, expansion, slowdown and contraction describe phases; peaks and troughs are turning points, not a fixed calendar. Leading indicators signal, coincident indicators reflect current activity and lagging indicators follow. Data are revised and sectors differ.'),
     B('Tín dụng khuếch đại|Credit amplification','Tài sản thế chấp tăng giúp vay và chi tiêu; khi giá giảm, lender siết và forced selling có thể đẩy giá giảm thêm. Với doanh nghiệp chu kỳ, peak earnings không nên được giả định là mức bình thường dài hạn.','Higher collateral supports credit and spending; falling prices may tighten lending and trigger forced sales. Peak cyclical earnings should not automatically become long-run normalized profits.')
   ],W('Nhà sản xuất có margin 20% ở full capacity, lịch sử bình thường 10%.|A manufacturer earns 20% margin at full capacity versus a normal historical 10%.','Dự báo cả sản lượng và margin chuẩn hóa; định giá trên peak profit có thể làm cổ phiếu trông rẻ giả.|Normalize both volume and margins; valuation on peak profit can appear artificially cheap.'),
     'Một chỉ báo giảm có đủ kết luận suy thoái?|Does one weak indicator establish recession?', 'Không; so nhiều nguồn, revisions, breadth và thời điểm.|No; consider multiple sources, revisions, breadth and timing.');
@@ -10228,5 +10228,653 @@
   }
 ]];
   econFirm.refs=[...new Set([...(econFirm.refs||[]),"econFirm"])];
+  // Batch 24: understanding business cycles.
+  Object.assign(sources,{"econCycles":["CFA Institute · Understanding business cycles","https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/understanding-business-cycles"],"econCyclesErrata":["CFA Institute · 2027 errata (inventory-sales correction)","https://www.cfainstitute.org/sites/default/files/docs/programs/cfa-program/candidate-resources/2027-cfa-program-level-1-notice.pdf"]});
+  const econCycles=chapters.economics['business-cycle'];
+  econCycles.sections.push(...[
+  {
+    "title": "2.1 — GDP và các loại chu kỳ|2.1 — GDP and cycle types",
+    "text": "Classical cycle xét mức real GDP; growth cycle xét gap so trend/potential; growth-rate cycle xét tốc độ tăng. Actual100→103→104, potential100→104→108: output vẫn tăng nhưng tăng trưởng giảm từ3% xuống0.97% và gap xấu đi. Hai quý GDP âm không phải định nghĩa recession phổ quát. Cần xem độ rộng, độ sâu, thời gian và phương pháp dating.|Classical cycles concern real GDP levels, growth cycles deviations from trend/potential, and growth-rate cycles changes in growth. Actual100→103→104 versus potential100→104→108 means rising output, slowing growth from3% to0.97%, and worsening gaps. Two negative quarters are not a universal recession definition; consider breadth, depth, duration and dating methods."
+  },
+  {
+    "title": "2.2 — GDP, deflator, output gap|2.2 — GDP, deflator and output gap",
+    "text": "GDP=C+I+G+X−M, I gồm fixed investment và inventory investment, không gồm mua cổ phiếu; G không gồm transfer trực tiếp. C600 I150 G200 X100 M120→930. Deflator=nominal/real GDP×100: 1050/1000→105. Gap=(actual−potential)/potential:980/1000→−2%. QoQ1% annualized=1.01^4−1≈4.06%, không phải YoY; chain-volume components có thể không cộng được.|GDP=C+I+G+X−M; I includes fixed and inventory investment rather than security purchases, G excludes direct transfers. C600 I150 G200 X100 M120 gives930. Deflator=nominal/real GDP×100;1050/1000 gives105. Gap=(actual−potential)/potential;980 vs1000 gives−2%. Quarterly1% annualizes to4.06%, not YoY; chain-volume components may not add."
+  },
+  {
+    "title": "2.3 — Bốn giai đoạn kinh tế|2.3 — Four phases",
+    "text": "Recovery: slack lớn nhưng activity cải thiện; expansion: output tăng nhanh tương đối và gap có thể dương; slowdown: growth yếu đi, positive gap thu hẹp; contraction: activity suy yếu và gap có thể âm. Peak/trough là turning points, không phải phase có độ dài cố định. Level và gap có thể đạt turning point khác ngày. Nếu potential tăng2%, actual tăng1% thì actual/potential giảm dù GDP vẫn tăng.|Recovery brings improvement from substantial slack; expansion strengthens activity and may move output above potential; slowdown narrows a positive gap; contraction brings weakness and possibly a negative gap. Peaks and troughs are turning points, not fixed-duration phases. Level and gap turning points can differ. If potential grows2% and actual1%, actual/potential declines despite positive GDP growth."
+  },
+  {
+    "title": "2.4 — AD, AS và nguồn gốc shock|2.4 — AD, AS and shocks",
+    "text": "AD phản ánh spending, SRAS phụ thuộc input costs, wage, productivity và capacity. Demand shock dương thường nâng output và price level ngắn hạn; adverse supply shock có thể giảm output và nâng price level (stagflation). Long-run potential là estimate dựa labor, capital, productivity. Tightening demand không tự tạo thêm nguồn cung energy; analyst cần tách price shock khỏi volume shock.|AD reflects spending, SRAS depends on costs, wages, productivity and capacity. A positive demand shock often raises short-run output and prices; an adverse supply shock can lower output and raise prices (stagflation). Potential output is estimated from labor, capital and productivity. Demand tightening does not itself increase energy supply; distinguish price from volume shocks."
+  },
+  {
+    "title": "2.5 — Các lý thuyết chu kỳ (bổ trợ)|2.5 — Cycle theories (extension)",
+    "text": "Keynesian nhấn mạnh demand và nominal rigidity; monetarist nhấn mạnh money/nominal spending và policy errors; real business cycle nhấn mạnh real productivity shocks; Austrian tradition nhấn mạnh credit distortions; New Keynesian kết hợp optimizing agents và sticky prices. Dùng theories để xây hypotheses, kiểm evidence, không coi một trường phái giải thích mọi cycle.|Keynesian approaches emphasize demand and nominal rigidity; monetarists money and policy errors; real business cycle models productivity shocks; Austrian approaches credit distortions; New Keynesian models optimizing agents and sticky prices. Use these as testable frameworks rather than universal explanations."
+  },
+  {
+    "title": "2.6 — Credit cycle|2.6 — Credit cycle",
+    "text": "Income và collateral mạnh có thể hỗ trợ lending standards dễ hơn, risk premium thấp và leverage tăng; khi earnings/asset prices giảm, lenders siết standards, refinancing đắt và defaults tăng, spending giảm tiếp. Credit cycle có thể dài hơn business cycle. Monitor credit growth, standards, spreads, debt-service ratios, maturity và capital buffers; growth cao không tự chứng minh underwriting yếu.|Strong income and collateral may support easier lending, lower risk premiums and rising leverage. Falling earnings or asset values can tighten standards, raise refinancing costs and defaults, further depressing spending. Credit cycles may outlast business cycles. Monitor credit growth, standards, spreads, debt service, maturities and capital buffers; fast growth alone does not prove weak underwriting."
+  },
+  {
+    "title": "2.7 — Financial accelerator|2.7 — Financial accelerator",
+    "text": "Collateral100, debt70→LTV70%, equity30. Collateral giảm20% còn80, LTV87.5%, equity10 giảm66.67%. Với covenant LTV≤80%, repayment6 hoặc collateral bổ sung7.5 nếu lender cho phép. Forced sales có thể kéo collateral khác giảm và siết credit tiếp. Debt overhang khiến borrower ưu tiên trả nợ ngay cả khi rates giảm. Phân biệt illiquidity và insolvency.|Collateral100, debt70 gives70% LTV and equity30. A20% collateral decline to80 gives87.5% LTV and equity10, down66.67%. An80% LTV cap requires repayment6 or additional eligible collateral7.5. Forced selling may weaken other collateral and tighten credit further. Debt overhang can encourage repayment despite lower rates. Distinguish illiquidity and insolvency."
+  },
+  {
+    "title": "2.8 — Credit spreads và ngân hàng|2.8 — Credit spreads and banks",
+    "text": "Corporate yield6%, comparable benchmark3.5%→250bps. Benchmark giảm100bps nhưng spread tăng150bps, corporate yield tăng50bps lên6.5%. Spread gồm expected loss, risk premium, liquidity và technical factors; không trực tiếp là PD. Bank funding ngắn và assets dài tạo maturity mismatch; deposit stability, provisions, capital và liquidity ảnh hưởng khả năng cho vay. Credit impulse xét thay đổi flow credit so GDP theo convention, khác growth của debt stock.|Corporate yield6% versus comparable benchmark3.5% gives250bps. A100bp benchmark fall with150bp spread widening raises corporate yield50bps to6.5%. Spread includes loss, risk, liquidity and technical components; not direct PD. Short funding and long assets create bank maturity mismatch; deposits, provisions, capital and liquidity affect lending. Credit impulse concerns changes in credit flow relative to GDP, not debt-stock growth."
+  },
+  {
+    "title": "2.9 — Leading, coincident, lagging|2.9 — Indicator timing",
+    "text": "New orders và permits thường leading; industrial production, real income/sales và payroll thường coincident; unemployment duration và một số price measures thường lagging. Initial claims có thể dẫn trước unemployment rate. Yield curve có predictive value nhưng không chắc chắn. Composite index kết hợp series standardized; diffusion đo breadth: 6 up,2 unchanged,2 down cho70% nếu half-weight unchanged, 60% nếu chỉ đếm up. Xem methodology, release, revision, seasonality và data vintage.|Orders and permits often lead; production, real income/sales and payroll often coincide; unemployment duration and some prices lag. Initial claims may lead the unemployment rate. Yield curves can be informative but are not certain. Composite indicators combine standardized series; diffusion measures breadth: six up, two flat, two down yields70% with half-weight flat or60% up-only. Check methodology, release dates, revisions, seasonality and data vintages."
+  },
+  {
+    "title": "2.10 — Resource use và capacity|2.10 — Resource use and capacity",
+    "text": "Capacity utilization=actual industrial output/estimated capacity. 80/100=80%. Firms thường tăng hours/overtime trước permanent hiring hoặc capex, khi bottleneck xuất hiện wage và marginal cost có thể tăng. Slowdown giảm overtime, temporary jobs; contraction idle capacity. Utilization giảm có thể vì capacity mới tăng chứ không chỉ production giảm. Industrial production không đại diện toàn bộ service economy.|Capacity utilization=actual industrial output/estimated capacity;80/100=80%. Firms may raise hours before hiring or capex; bottlenecks can raise wages and marginal costs. Slowdowns can reduce overtime and temporary jobs; contractions leave idle capacity. Utilization may fall when capacity expands. Industrial production does not cover the entire service economy."
+  },
+  {
+    "title": "2.11 — Labor market|2.11 — Labor market",
+    "text": "Population1000, employed600, unemployed40 theo survey actively seeking/available→LF640, UR6.25%, participation64%, employment/pop60%. Nếu20 unemployed ngừng tìm việc, UR20/620=3.23% nhưng không có việc mới. Frictional do search, structural do skill/location mismatch, cyclical do demand yếu. Kiểm payroll, hours, vacancies, wages, underemployment và survey scope, tránh kết luận recovery chỉ từ UR giảm.|Population1000, employed600 and unemployed40 under active-search/availability rules implies LF640, unemployment6.25%, participation64%, employment/pop60%. If20 stop searching, unemployment falls to3.23% without job creation. Frictional unemployment reflects search, structural mismatch, cyclical weak demand. Check payroll, hours, vacancies, wages, underemployment and survey scope rather than relying only on unemployment."
+  },
+  {
+    "title": "2.12 — Inflation và real wages|2.12 — Inflation and real wages",
+    "text": "CPI125→130 cho inflation4%; wage nominal+3%→real 1.03/1.04−1≈−0.96%. Core inflation loại một số volatile items theo methodology, PPI khác CPI basket. Disinflation là inflation rate giảm, có thể vẫn dương; deflation là price level giảm. Wage và inflation có thể lag, supply shock tạo inflation cao trong downturn. So MoM, YoY, base effect và seasonal adjustment.|CPI125→130 yields4% inflation; nominal wage growth3% implies real growth1.03/1.04−1≈−0.96%. Core excludes selected volatile items by methodology, PPI differs from CPI. Disinflation means declining inflation, possibly positive; deflation means falling prices. Wages and prices may lag and supply shocks may raise inflation during weakness. Distinguish MoM, YoY, base effects and seasonality."
+  },
+  {
+    "title": "2.13 — Consumer activity|2.13 — Household demand",
+    "text": "Consumption phụ thuộc disposable income, confidence, wealth, savings, debt service, credit access. Durables như cars thường cyclical hơn necessities. Retail sales nominal+6%, relevant price+4%→real≈1.92%. Disposable income100, consumption92→saving rate8% trong identity giản lược. Confidence đo kỳ vọng chứ không phải actual spending; kiểm real consumption, labor và credit data.|Consumption depends on disposable income, confidence, wealth, savings, debt service and credit. Durables such as cars are often more cyclical than necessities. Nominal retail sales6% with relevant inflation4% imply real growth1.92%. Income100 and consumption92 gives8% saving rate in a simplified identity. Confidence measures expectations, not actual spending; check consumption, labor and credit."
+  },
+  {
+    "title": "2.14 — Business activity và PMI|2.14 — Business activity and PMI",
+    "text": "Orders, backlog, shipments, PMI, utilization, capex intentions hỗ trợ forecast. Book-to-bill120/100=1.2, backlog tăng20 nếu không cancellations/other changes. PMI thường trên50 là cải thiện so tháng trước, dưới50 là suy yếu; không phải GDP growth%. PMI48→49 vẫn dưới neutral. Capex phụ thuộc expected demand, cost of funding và spare capacity; xem survey coverage và components.|Orders, backlog, shipments, PMI, utilization and capex plans inform forecasts. Book-to-bill120/100=1.2 adds20 to backlog absent cancellations or other changes. Conventional PMI above50 indicates improvement versus the prior month, below50 deterioration, not GDP growth. PMI48→49 is still below neutral. Investment depends on expected demand, funding and spare capacity; inspect survey coverage and components."
+  },
+  {
+    "title": "2.15 — Inventory cycle và erratum 2027|2.15 — Inventory cycle and 2027 erratum",
+    "text": "Inventory-to-sales=ending stock/period sales cùng basis, monthly ratio đo months of sales, khác DIO dùng COGS và average stock. Áp dụng đính chính 9 Mar 2026: cuối recovery tỷ số thấp do sales tăng nhanh hơn production; expansion restock đưa ratio về normal; slowdown unsold stock làm ratio lên cao; contraction cắt output và giảm stock đưa ratio về normal. Ví dụ 75/100=.75,120/120=1,150/100=1.5,90/90=1. Unplanned accumulation có thể nâng GDP hiện tại dù báo production cuts sau đó.|Inventory-to-sales=ending stock/period sales on consistent bases; monthly ratio measures months of sales, unlike DIO based on average stock and COGS. The 9 Mar 2026 correction describes low late-recovery ratios, expansion restocking toward normal, elevated slowdown ratios and normalization during contraction. Illustrative ratios .75,1,1.5,1 arise from75/100,120/120,150/100,90/90. Unplanned stock accumulation may raise current GDP while signaling later production cuts."
+  },
+  {
+    "title": "2.16 — Housing cycle|2.16 — Housing cycle",
+    "text": "Housing demand phụ thuộc price, income, mortgage rates, demographics, credit và expectations. Permits thường trước starts, starts trước completions. Existing-home transfer không trực tiếp là new residential investment, broker services có thể tính GDP. Months of supply600 listings/100 monthly sales=6. Supply lag và financing conditions ảnh hưởng price và volume khác nhau; credit tightening có thể tăng cancellations và giảm starts.|Housing demand depends on prices, income, mortgage rates, demographics, credit and expectations. Permits often precede starts, which precede completions. Existing-home transfers are not new residential investment, though brokerage services may enter GDP. Listings600/monthly sales100 gives six months of supply. Supply lags and financing affect price and quantity differently; tighter credit may increase cancellations and reduce starts."
+  },
+  {
+    "title": "2.17 — Mortgage affordability (bổ trợ)|2.17 — Mortgage affordability (extension)",
+    "text": "Fixed-rate amortizing loan payment=principal×r/[1−(1+r)^(-n)], r monthly, n months. Loan200000, 30 năm, nominal annual4%/12→954.83/tháng;7%/12→1330.60, tăng khoảng39.35%, chưa phí, thuế, insurance. Fixed-rate existing borrowers ít chịu payment shock ngay, new/refinancing borrowers và adjustable-rate resets nhạy hơn. Không suy house price phải giảm cùng tỷ lệ.|Fixed amortizing payment=principal×r/[1−(1+r)^(-n)] with monthly r and n payments. A200000,30-year loan costs954.83/month at4% nominal annual and1330.60 at7%, about39.35% more, excluding fees, taxes and insurance. Existing fixed-rate borrowers are less immediately exposed than new/refinancing or resetting adjustable-rate borrowers. House prices need not decline proportionately."
+  },
+  {
+    "title": "2.18 — External trade|2.18 — External trade",
+    "text": "Exports phụ thuộc foreign demand, FX, competitiveness, supply; imports phụ thuộc domestic demand và input needs. Expansion có thể làm imports tăng nhanh hơn exports. X100 M120→NX−20; X110 M140→−30, change−10 trong additive constant-price example. Terms of trade=export price index/import price index×100,120/110→109.09, khác trade balance. Depreciation có thể tăng competitiveness theo thời gian nhưng import prices tăng; contracts và elasticity ảnh hưởng J-curve.|Exports depend on foreign demand, FX, competitiveness and supply; imports on domestic demand and inputs. Expansion may raise imports faster. X100 M120 gives−20; X110 M140 gives−30, a decline10 in an additive constant-price example. Terms of trade=export/import price indices×100,120/110 gives109.09, distinct from the trade balance. Depreciation may improve competitiveness over time while raising import costs; contracts and elasticities influence the J-curve."
+  },
+  {
+    "title": "2.19 — Yield curve và financial signals|2.19 — Yield curve and financial signals",
+    "text": "10Y4%,2Y4.5%→slope−50bps. Expectations, term premium, safe-haven demand và bond supply có thể đổi slope; inversion không dự báo chắc chắn recession hoặc ngày xảy ra. Equities phản ánh expectations và risk premium; kiểm credit spreads, lending standards, real rates. Real ex ante rate=(1+i)/(1+expected inflation)−1 cùng horizon. Rate cuts do weakness không tự bảo đảm equity gains.|10Y4% versus2Y4.5% gives−50bps. Expectations, term premiums, safe-haven demand and bond supply change slopes; inversion is not a certain or precisely timed recession signal. Equities reflect expectations and risk premiums; inspect spreads, standards and real rates. Ex ante real rate=(1+i)/(1+expected inflation)−1 over matched horizons. Rate cuts responding to weakness do not guarantee equity gains."
+  },
+  {
+    "title": "2.20 — Nowcast và xác định pha|2.20 — Nowcasting and phase diagnosis",
+    "text": "Giả định orders PMI47→51, claims giảm, permits tăng, GDP growth−0.5%→+0.2%, unemployment vẫn tăng, inventory-sales giảm. Recovery là hypothesis hợp lý nhưng alternative là stimulus/restocking tạm thời. Kiểm breadth nhiều tháng, credit, real sales, revisions; dùng data vintage tại decision date để tránh look-ahead bias. Nowcast estimate current activity trước official release, không phải official GDP.|Suppose orders PMI47→51, claims decline, permits rise, GDP growth−0.5%→+0.2%, unemployment still rises and inventory-sales falls. Recovery is plausible, but temporary stimulus/restocking is an alternative. Check multi-month breadth, credit, real sales and revisions; use decision-date data vintages to avoid look-ahead bias. Nowcasts estimate current activity before official releases."
+  },
+  {
+    "title": "2.21 — Case: FSA, earnings và credit|2.21 — Case: earnings, valuation and credit",
+    "text": "Cyclical manufacturer peak sales600 margin20%→EBIT120; mid-cycle500×12%=60; downturn420×8%=33.6. EV600→peak EV/EBIT5× nhưng normalized10×. Debt200 interest10→coverage12× ở peak,6× mid-cycle; refinance rate8%→interest16 và downturn coverage2.1×. Forecast volumes, margins, inventory, CapEx, financing, covenant và cash; defensive sectors cũng chịu valuation/rate risk.|A cyclical manufacturer earns EBIT120 at peak sales600 and margin20%,60 at mid-cycle500×12%,33.6 at downturn420×8%. EV600 gives peak EV/EBIT5× versus normalized10×. Debt200 and interest10 give coverage12× at peak and6× mid-cycle; refinancing at8% raises interest to16 and downturn coverage falls to2.1×. Model volumes, margins, inventory, CapEx, financing, covenants and cash; defensive sectors still face rate and valuation risks."
+  },
+  {
+    "title": "2.22 — Scenario dashboard|2.22 — Scenario dashboard",
+    "text": "Recovery probability.3 EBIT80, expansion.4 EBIT120, contraction.3 EBIT35→expected EBIT82.5. Weights là giả định analyst, không phải automatically inferred probabilities. Cập nhật evidence, so actuals và record reasoning. GDP tốt nhưng dưới expectations có thể đi cùng equity decline. Valuation dùng scenario cash flows và discount assumptions nhất quán, tránh double-count risk. Không xem sector rotation như guarantee.|Recovery probability.3 EBIT80, expansion.4 EBIT120 and contraction.3 EBIT35 imply expected EBIT82.5. Weights are analyst assumptions, not automatically inferred probabilities. Update with evidence and record reasoning. GDP growth below expectations may coincide with equity declines. Use coherent scenario cash flows and discount assumptions without double-counting risk. Sector rotation is not guaranteed."
+  }
+]);
+  econCycles.practice=[...(econCycles.practice||[]),...[
+  {
+    "id": "q2027-econ2-01",
+    "los": 1,
+    "question": "Real GDP100→103→104. Tăng trưởng cuối kỳ?|Real GDP100→103→104. Last growth?",
+    "options": [
+      "0.97%|0.97%",
+      "4%|4%",
+      "3%|3%"
+    ],
+    "correct": 0,
+    "explanation": "104/103−1≈.9709%.|104/103−1≈.9709%."
+  },
+  {
+    "id": "q2027-econ2-02",
+    "los": 1,
+    "question": "Actual980, potential1000. Output gap?|Actual980, potential1000. Output gap?",
+    "options": [
+      "2%|2%",
+      "−2%|−2%",
+      "−20%|−20%"
+    ],
+    "correct": 1,
+    "explanation": "(980−1000)/1000=−2%.|(980−1000)/1000=−2%."
+  },
+  {
+    "id": "q2027-econ2-03",
+    "los": 1,
+    "question": "Actual tăng chậm hơn potential. Gap?|Actual grows slower than potential. Gap?",
+    "options": [
+      "Always positive|Always positive",
+      "Unchanged|Unchanged",
+      "Less positive or more negative|Less positive or more negative"
+    ],
+    "correct": 2,
+    "explanation": "Actual/potential falls.|Actual/potential falls."
+  },
+  {
+    "id": "q2027-econ2-04",
+    "los": 1,
+    "question": "Chu kỳ mức real GDP?|Cycle of real GDP levels?",
+    "options": [
+      "Classical cycle|Classical cycle",
+      "Growth rate cycle|Growth rate cycle",
+      "Credit spread|Credit spread"
+    ],
+    "correct": 0,
+    "explanation": "Xét level.|Concerns levels."
+  },
+  {
+    "id": "q2027-econ2-05",
+    "los": 1,
+    "question": "C600 I150 G200 X100 M120. GDP?|C600 I150 G200 X100 M120. GDP?",
+    "options": [
+      "1170|1170",
+      "930|930",
+      "950|950"
+    ],
+    "correct": 1,
+    "explanation": "600+150+200+100−120=930.|600+150+200+100−120=930."
+  },
+  {
+    "id": "q2027-econ2-06",
+    "los": 1,
+    "question": "Nominal1050, real1000. Deflator?|Nominal1050, real1000. Deflator?",
+    "options": [
+      "95.24|95.24",
+      "5|5",
+      "105|105"
+    ],
+    "correct": 2,
+    "explanation": "1050/1000×100.|1050/1000×100."
+  },
+  {
+    "id": "q2027-econ2-07",
+    "los": 1,
+    "question": "QoQ1%. Annualized?|QoQ1%. Annualized?",
+    "options": [
+      "4.06%|4.06%",
+      "1%|1%",
+      "12%|12%"
+    ],
+    "correct": 0,
+    "explanation": "1.01^4−1≈.0406.|1.01^4−1≈.0406."
+  },
+  {
+    "id": "q2027-econ2-08",
+    "los": 1,
+    "question": "Adverse supply shock thường gây?|Adverse supply shock typically causes?",
+    "options": [
+      "Output↑ price↓|Output↑ price↓",
+      "Output↓ price↑|Output↓ price↑",
+      "Both↑|Both↑"
+    ],
+    "correct": 1,
+    "explanation": "SRAS shifts inward.|SRAS shifts inward."
+  },
+  {
+    "id": "q2027-econ2-09",
+    "los": 1,
+    "question": "Hai quý âm là định nghĩa recession phổ quát?|Two negative quarters universally define recession?",
+    "options": [
+      "Yes|Yes",
+      "Only if inflation rises|Only if inflation rises",
+      "No|No"
+    ],
+    "correct": 2,
+    "explanation": "Dating methods vary.|Dating methods vary."
+  },
+  {
+    "id": "q2027-econ2-10",
+    "los": 1,
+    "question": "Positive gap thu hẹp, growth vẫn dương. Pha hợp lý?|Positive gap narrows, growth still positive. Plausible phase?",
+    "options": [
+      "Slowdown|Slowdown",
+      "Only recovery from deep negative gap|Only recovery from deep negative gap",
+      "No phase|No phase"
+    ],
+    "correct": 0,
+    "explanation": "Growth below potential growth.|Growth below potential growth."
+  },
+  {
+    "id": "q2027-econ2-11",
+    "los": 2,
+    "question": "Collateral100 debt70. LTV?|Collateral100 debt70. LTV?",
+    "options": [
+      "30%|30%",
+      "70%|70%",
+      "142.86%|142.86%"
+    ],
+    "correct": 1,
+    "explanation": "70/100=.7.|70/100=.7."
+  },
+  {
+    "id": "q2027-econ2-12",
+    "los": 2,
+    "question": "Collateral80 debt70. LTV?|Collateral80 debt70. LTV?",
+    "options": [
+      "70%|70%",
+      "80%|80%",
+      "87.5%|87.5%"
+    ],
+    "correct": 2,
+    "explanation": "70/80=.875.|70/80=.875."
+  },
+  {
+    "id": "q2027-econ2-13",
+    "los": 2,
+    "question": "Same case LTV cap80%. Repayment?|Same case LTV cap80%. Repayment?",
+    "options": [
+      "6|6",
+      "16|16",
+      "10|10"
+    ],
+    "correct": 0,
+    "explanation": "70−.8×80=6.|70−.8×80=6."
+  },
+  {
+    "id": "q2027-econ2-14",
+    "los": 2,
+    "question": "Equity30→10. Decline?|Equity30→10. Decline?",
+    "options": [
+      "20%|20%",
+      "66.67%|66.67%",
+      "87.5%|87.5%"
+    ],
+    "correct": 1,
+    "explanation": "20/30.|20/30."
+  },
+  {
+    "id": "q2027-econ2-15",
+    "los": 2,
+    "question": "Corporate6%, benchmark3.5%. Spread?|Corporate6%, benchmark3.5%. Spread?",
+    "options": [
+      "350bps|350bps",
+      "60bps|60bps",
+      "250bps|250bps"
+    ],
+    "correct": 2,
+    "explanation": "2.5 percentage points.|2.5 percentage points."
+  },
+  {
+    "id": "q2027-econ2-16",
+    "los": 2,
+    "question": "Benchmark−100bps, spread+150bps. Yield change?|Benchmark−100bps, spread+150bps. Yield change?",
+    "options": [
+      "+50bps|+50bps",
+      "−50bps|−50bps",
+      "+250bps|+250bps"
+    ],
+    "correct": 0,
+    "explanation": "−100+150=50.|−100+150=50."
+  },
+  {
+    "id": "q2027-econ2-17",
+    "los": 2,
+    "question": "Spread trực tiếp bằng PD?|Spread directly equals PD?",
+    "options": [
+      "Yes|Yes",
+      "No|No",
+      "Only banks|Only banks"
+    ],
+    "correct": 1,
+    "explanation": "Risk and liquidity also matter.|Risk and liquidity also matter."
+  },
+  {
+    "id": "q2027-econ2-18",
+    "los": 2,
+    "question": "Collateral↓, credit↓, asset sales kéo prices↓. Mechanism?|Collateral↓, credit↓, asset sales kéo prices↓. Mechanism?",
+    "options": [
+      "Deflator|Deflator",
+      "Frictional unemployment|Frictional unemployment",
+      "Financial accelerator|Financial accelerator"
+    ],
+    "correct": 2,
+    "explanation": "Balance-sheet feedback.|Balance-sheet feedback."
+  },
+  {
+    "id": "q2027-econ2-19",
+    "los": 2,
+    "question": "Credit cycle và business cycle luôn cùng duration?|Must both cycles have same duration?",
+    "options": [
+      "No|No",
+      "Yes|Yes",
+      "Only recovery|Only recovery"
+    ],
+    "correct": 0,
+    "explanation": "Credit cycles may last longer.|Credit cycles may last longer."
+  },
+  {
+    "id": "q2027-econ2-20",
+    "los": 2,
+    "question": "Rate cuts nhưng borrower ưu tiên trả debt. Lý do?|Rate cuts but borrowers prioritize repayments. Reason?",
+    "options": [
+      "Higher potential necessarily|Higher potential necessarily",
+      "Debt overhang|Debt overhang",
+      "PMI arithmetic|PMI arithmetic"
+    ],
+    "correct": 1,
+    "explanation": "Debt constrains spending.|Debt constrains spending."
+  },
+  {
+    "id": "q2027-econ2-21",
+    "los": 3,
+    "question": "6 up,2 flat,2 down. Half-weight diffusion?|6 up,2 flat,2 down. Half-weight diffusion?",
+    "options": [
+      "60|60",
+      "80|80",
+      "70|70"
+    ],
+    "correct": 2,
+    "explanation": "(6+.5×2)/10×100.|(6+.5×2)/10×100."
+  },
+  {
+    "id": "q2027-econ2-22",
+    "los": 3,
+    "question": "New orders thường là?|New orders typically?",
+    "options": [
+      "Leading|Leading",
+      "Lagging|Lagging",
+      "Always coincident|Always coincident"
+    ],
+    "correct": 0,
+    "explanation": "Orders may turn before output.|Orders may turn before output."
+  },
+  {
+    "id": "q2027-econ2-23",
+    "los": 3,
+    "question": "Unemployment rate đổi sau activity. Loại?|Unemployment turns after activity. Type?",
+    "options": [
+      "Leading|Leading",
+      "Lagging|Lagging",
+      "Never indicator|Never indicator"
+    ],
+    "correct": 1,
+    "explanation": "Labor adjustment can lag.|Labor adjustment can lag."
+  },
+  {
+    "id": "q2027-econ2-24",
+    "los": 3,
+    "question": "Output80 capacity100. Utilization?|Output80 capacity100. Utilization?",
+    "options": [
+      "20%|20%",
+      "125%|125%",
+      "80%|80%"
+    ],
+    "correct": 2,
+    "explanation": "80/100.|80/100."
+  },
+  {
+    "id": "q2027-econ2-25",
+    "los": 3,
+    "question": "E600 U40 population1000. UR?|E600 U40 population1000. UR?",
+    "options": [
+      "6.25%|6.25%",
+      "4%|4%",
+      "60%|60%"
+    ],
+    "correct": 0,
+    "explanation": "40/640.|40/640."
+  },
+  {
+    "id": "q2027-econ2-26",
+    "los": 3,
+    "question": "Same data. Participation?|Same data. Participation?",
+    "options": [
+      "60%|60%",
+      "64%|64%",
+      "6.25%|6.25%"
+    ],
+    "correct": 1,
+    "explanation": "640/1000.|640/1000."
+  },
+  {
+    "id": "q2027-econ2-27",
+    "los": 3,
+    "question": "20 unemployed ngừng tìm việc, E giữ nguyên. UR mới?|20 stop searching, employment unchanged. New UR?",
+    "options": [
+      "2%|2%",
+      "6.25%|6.25%",
+      "3.23%|3.23%"
+    ],
+    "correct": 2,
+    "explanation": "20/620≈3.23%.|20/620≈3.23%."
+  },
+  {
+    "id": "q2027-econ2-28",
+    "los": 3,
+    "question": "Skill mismatch after industry change?|Skill mismatch after industry change?",
+    "options": [
+      "Structural unemployment|Structural unemployment",
+      "Frictional only|Frictional only",
+      "Cyclical only|Cyclical only"
+    ],
+    "correct": 0,
+    "explanation": "Persistent mismatch.|Persistent mismatch."
+  },
+  {
+    "id": "q2027-econ2-29",
+    "los": 3,
+    "question": "CPI125→130. Inflation?|CPI125→130. Inflation?",
+    "options": [
+      "5%|5%",
+      "4%|4%",
+      "3.85%|3.85%"
+    ],
+    "correct": 1,
+    "explanation": "130/125−1.|130/125−1."
+  },
+  {
+    "id": "q2027-econ2-30",
+    "los": 3,
+    "question": "Nominal wage+3%, price+4%. Real growth?|Nominal wage+3%, price+4%. Real growth?",
+    "options": [
+      "+1%|+1%",
+      "−4%|−4%",
+      "−0.96%|−0.96%"
+    ],
+    "correct": 2,
+    "explanation": "1.03/1.04−1.|1.03/1.04−1."
+  },
+  {
+    "id": "q2027-econ2-31",
+    "los": 3,
+    "question": "Nominal retail+6%, price+4%. Real growth?|Nominal retail+6%, price+4%. Real growth?",
+    "options": [
+      "1.92%|1.92%",
+      "2.4%|2.4%",
+      "10%|10%"
+    ],
+    "correct": 0,
+    "explanation": "1.06/1.04−1.|1.06/1.04−1."
+  },
+  {
+    "id": "q2027-econ2-32",
+    "los": 3,
+    "question": "Disposable income100 consumption92. Saving rate?|Disposable income100 consumption92. Saving rate?",
+    "options": [
+      "92%|92%",
+      "8%|8%",
+      "12%|12%"
+    ],
+    "correct": 1,
+    "explanation": "8/100.|8/100."
+  },
+  {
+    "id": "q2027-econ2-33",
+    "los": 3,
+    "question": "Orders120 shipments100. Book-to-bill?|Orders120 shipments100. Book-to-bill?",
+    "options": [
+      "0.833|0.833",
+      "20|20",
+      "1.2|1.2"
+    ],
+    "correct": 2,
+    "explanation": "120/100.|120/100."
+  },
+  {
+    "id": "q2027-econ2-34",
+    "los": 3,
+    "question": "PMI48→49. Diễn giải?|PMI48→49. Interpretation?",
+    "options": [
+      "Still below neutral|Still below neutral",
+      "GDP growth49%|GDP growth49%",
+      "Guaranteed expansion|Guaranteed expansion"
+    ],
+    "correct": 0,
+    "explanation": "49 below50.|49 below50."
+  },
+  {
+    "id": "q2027-econ2-35",
+    "los": 3,
+    "question": "Theo erratum 2027, inventory-sales cuối recovery thường?|Per 2027 erratum, late-recovery ratio?",
+    "options": [
+      "High|High",
+      "Low|Low",
+      "Always unchanged|Always unchanged"
+    ],
+    "correct": 1,
+    "explanation": "Sales can outpace output.|Sales can outpace output."
+  },
+  {
+    "id": "q2027-econ2-36",
+    "los": 3,
+    "question": "Expansion restocking đưa ratio về?|Expansion restocking tends to restore ratio to?",
+    "options": [
+      "Zero|Zero",
+      "Infinity|Infinity",
+      "Normal|Normal"
+    ],
+    "correct": 2,
+    "explanation": "Firms replenish inventory.|Firms replenish inventory."
+  },
+  {
+    "id": "q2027-econ2-37",
+    "los": 3,
+    "question": "Stock150 monthly sales100. Ratio?|Stock150 monthly sales100. Ratio?",
+    "options": [
+      "1.5 months|1.5 months",
+      "0.667 months|0.667 months",
+      "150 days|150 days"
+    ],
+    "correct": 0,
+    "explanation": "150/100.|150/100."
+  },
+  {
+    "id": "q2027-econ2-38",
+    "los": 3,
+    "question": "Listings600 monthly sales100. Months supply?|Listings600 monthly sales100. Months supply?",
+    "options": [
+      "0.167|0.167",
+      "6|6",
+      "60|60"
+    ],
+    "correct": 1,
+    "explanation": "600/100.|600/100."
+  },
+  {
+    "id": "q2027-econ2-39",
+    "los": 3,
+    "question": "Housing permits typically precede?|Housing permits typically precede?",
+    "options": [
+      "All recessions exactly|All recessions exactly",
+      "Claims always|Claims always",
+      "Housing starts|Housing starts"
+    ],
+    "correct": 2,
+    "explanation": "Permits precede construction.|Permits precede construction."
+  },
+  {
+    "id": "q2027-econ2-40",
+    "los": 3,
+    "question": "Loan200000, fixed30yr, annual nominal4%, monthly amortization. Payment?|Loan200000, fixed30yr, annual nominal4%, monthly amortization. Payment?",
+    "options": [
+      "954.83|954.83",
+      "666.67|666.67",
+      "1330.60|1330.60"
+    ],
+    "correct": 0,
+    "explanation": "Annuity formula.|Annuity formula."
+  },
+  {
+    "id": "q2027-econ2-41",
+    "los": 3,
+    "question": "X110 M140. NX?|X110 M140. NX?",
+    "options": [
+      "30|30",
+      "−30|−30",
+      "250|250"
+    ],
+    "correct": 1,
+    "explanation": "110−140.|110−140."
+  },
+  {
+    "id": "q2027-econ2-42",
+    "los": 3,
+    "question": "Export price index120 import110. TOT?|Export price index120 import110. TOT?",
+    "options": [
+      "10|10",
+      "91.67|91.67",
+      "109.09|109.09"
+    ],
+    "correct": 2,
+    "explanation": "120/110×100.|120/110×100."
+  },
+  {
+    "id": "q2027-econ2-43",
+    "los": 3,
+    "question": "10Y4%,2Y4.5%. Slope?|10Y4%,2Y4.5%. Slope?",
+    "options": [
+      "−50bps|−50bps",
+      "+50bps|+50bps",
+      "−450bps|−450bps"
+    ],
+    "correct": 0,
+    "explanation": "4−4.5 percentage points.|4−4.5 percentage points."
+  },
+  {
+    "id": "q2027-econ2-44",
+    "los": 3,
+    "question": "EV600 peak EBIT120 normalized60. Normalized EV/EBIT?|EV600 peak EBIT120 normalized60. Normalized EV/EBIT?",
+    "options": [
+      "5×|5×",
+      "10×|10×",
+      "12×|12×"
+    ],
+    "correct": 1,
+    "explanation": "600/60.|600/60."
+  },
+  {
+    "id": "q2027-econ2-45",
+    "los": 3,
+    "question": "EBIT33.6 interest16. Coverage?|EBIT33.6 interest16. Coverage?",
+    "options": [
+      "12×|12×",
+      "6×|6×",
+      "2.1×|2.1×"
+    ],
+    "correct": 2,
+    "explanation": "33.6/16.|33.6/16."
+  },
+  {
+    "id": "q2027-econ2-46",
+    "los": 3,
+    "question": "Probabilities .3,.4,.3; EBIT80,120,35. Expected EBIT?|Probabilities .3,.4,.3; EBIT80,120,35. Expected EBIT?",
+    "options": [
+      "82.5|82.5",
+      "78.33|78.33",
+      "120|120"
+    ],
+    "correct": 0,
+    "explanation": ".3×80+.4×120+.3×35.|.3×80+.4×120+.3×35."
+  }
+]];
+  econCycles.refs=[...new Set([...(econCycles.refs||[]),"econCycles","econCyclesErrata"])];
   window.CFA_TEXTBOOK={chapters,sources,formulas,formatEquation};
 })();

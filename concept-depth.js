@@ -18946,5 +18946,1020 @@ window.CFA_CONCEPT_DEPTH=[
       ]
     ],
     "crossLink": true
+  },
+  {
+    "course": "economics",
+    "lesson": "business-cycle",
+    "id": "econ-classical-cycle",
+    "title": "Classical cycle · Chu kỳ mức sản lượng|Classical cycle",
+    "preview": "Biến động mức real economic activity.|Fluctuations in real activity levels.",
+    "text": "Biến động mức real economic activity.|Fluctuations in real activity levels.",
+    "example": "100→98→101.|100→98→101.",
+    "aliases": [
+      "Classical cycle"
+    ],
+    "related": [
+      "credit-cycle"
+    ],
+    "refs": [
+      [
+        "Study reference",
+        "https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/understanding-business-cycles"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "economics",
+    "lesson": "business-cycle",
+    "id": "econ-growth-cycle",
+    "title": "Growth cycle · Chu kỳ quanh xu hướng|Growth cycle",
+    "preview": "Actual output so trend/potential.|Output relative to trend/potential.",
+    "text": "Actual output so trend/potential.|Output relative to trend/potential.",
+    "example": "Actual104, potential108.|Actual104, potential108.",
+    "aliases": [
+      "Growth cycle"
+    ],
+    "related": [
+      "credit-cycle"
+    ],
+    "refs": [
+      [
+        "Study reference",
+        "https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/understanding-business-cycles"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "economics",
+    "lesson": "business-cycle",
+    "id": "econ-growth-rate-cycle",
+    "title": "Growth rate cycle · Chu kỳ tốc độ tăng trưởng|Growth rate cycle",
+    "preview": "Biến động tốc độ tăng real activity.|Fluctuations in real growth rates.",
+    "text": "Biến động tốc độ tăng real activity.|Fluctuations in real growth rates.",
+    "example": "3%→1%.|3%→1%.",
+    "aliases": [
+      "Growth rate cycle"
+    ],
+    "related": [
+      "credit-cycle"
+    ],
+    "refs": [
+      [
+        "Study reference",
+        "https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/understanding-business-cycles"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "economics",
+    "lesson": "business-cycle",
+    "id": "econ-potential-gdp",
+    "title": "Potential GDP · GDP tiềm năng|Potential GDP",
+    "preview": "Sản lượng bền vững với resource utilization bình thường, là estimate.|Sustainable output at normal resource use, estimated.",
+    "text": "Sản lượng bền vững với resource utilization bình thường, là estimate.|Sustainable output at normal resource use, estimated.",
+    "example": "Potential1000.|Potential1000.",
+    "aliases": [
+      "Potential GDP"
+    ],
+    "related": [
+      "credit-cycle"
+    ],
+    "refs": [
+      [
+        "Study reference",
+        "https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/understanding-business-cycles"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "economics",
+    "lesson": "business-cycle",
+    "id": "econ-recovery",
+    "title": "Recovery phase · Phục hồi|Recovery phase",
+    "preview": "Activity cải thiện từ mức yếu, slack còn lớn.|Activity improves from weakness while slack remains.",
+    "text": "Activity cải thiện từ mức yếu, slack còn lớn.|Activity improves from weakness while slack remains.",
+    "example": "Orders recover.|Orders recover.",
+    "aliases": [
+      "Recovery phase"
+    ],
+    "related": [
+      "credit-cycle"
+    ],
+    "refs": [
+      [
+        "Study reference",
+        "https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/understanding-business-cycles"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "economics",
+    "lesson": "business-cycle",
+    "id": "econ-expansion",
+    "title": "Expansion phase · Mở rộng|Expansion phase",
+    "preview": "Activity mạnh lên, slack thu hẹp.|Activity strengthens and slack shrinks.",
+    "text": "Activity mạnh lên, slack thu hẹp.|Activity strengthens and slack shrinks.",
+    "example": "Hiring rises.|Hiring rises.",
+    "aliases": [
+      "Expansion phase"
+    ],
+    "related": [
+      "credit-cycle"
+    ],
+    "refs": [
+      [
+        "Study reference",
+        "https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/understanding-business-cycles"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "economics",
+    "lesson": "business-cycle",
+    "id": "econ-slowdown",
+    "title": "Slowdown phase · Giảm tốc|Slowdown phase",
+    "preview": "Growth chậm lại dù output vẫn có thể tăng.|Growth slows even if output rises.",
+    "text": "Growth chậm lại dù output vẫn có thể tăng.|Growth slows even if output rises.",
+    "example": "Growth4%→1%.|Growth4%→1%.",
+    "aliases": [
+      "Slowdown phase"
+    ],
+    "related": [
+      "credit-cycle"
+    ],
+    "refs": [
+      [
+        "Study reference",
+        "https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/understanding-business-cycles"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "economics",
+    "lesson": "business-cycle",
+    "id": "econ-contraction",
+    "title": "Contraction phase · Thu hẹp|Contraction phase",
+    "preview": "Activity suy yếu, gap có thể âm.|Weak activity, potentially negative output gap.",
+    "text": "Activity suy yếu, gap có thể âm.|Weak activity, potentially negative output gap.",
+    "example": "Idle capacity.|Idle capacity.",
+    "aliases": [
+      "Contraction phase"
+    ],
+    "related": [
+      "credit-cycle"
+    ],
+    "refs": [
+      [
+        "Study reference",
+        "https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/understanding-business-cycles"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "economics",
+    "lesson": "business-cycle",
+    "id": "econ-gdp-deflator",
+    "title": "GDP deflator · Chỉ số giảm phát GDP|GDP deflator",
+    "preview": "Nominal GDP/real GDP×100 cùng base.|Nominal GDP/real GDP×100 on consistent bases.",
+    "text": "Nominal GDP/real GDP×100 cùng base.|Nominal GDP/real GDP×100 on consistent bases.",
+    "example": "1050/1000×100=105.|1050/1000×100=105.",
+    "aliases": [
+      "GDP deflator"
+    ],
+    "related": [
+      "credit-cycle"
+    ],
+    "refs": [
+      [
+        "Study reference",
+        "https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/understanding-business-cycles"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "economics",
+    "lesson": "business-cycle",
+    "id": "econ-aggregate-demand",
+    "title": "Aggregate demand · Tổng cầu|Aggregate demand",
+    "preview": "Planned aggregate spending theo price level.|Planned aggregate spending at given price levels.",
+    "text": "Planned aggregate spending theo price level.|Planned aggregate spending at given price levels.",
+    "example": "Consumption shock.|Consumption shock.",
+    "aliases": [
+      "Aggregate demand"
+    ],
+    "related": [
+      "credit-cycle"
+    ],
+    "refs": [
+      [
+        "Study reference",
+        "https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/understanding-business-cycles"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "economics",
+    "lesson": "business-cycle",
+    "id": "econ-aggregate-supply",
+    "title": "Aggregate supply · Tổng cung|Aggregate supply",
+    "preview": "Output cung ứng phụ thuộc price level, costs và capacity.|Output supplied given prices, costs and capacity.",
+    "text": "Output cung ứng phụ thuộc price level, costs và capacity.|Output supplied given prices, costs and capacity.",
+    "example": "Energy shock.|Energy shock.",
+    "aliases": [
+      "Aggregate supply"
+    ],
+    "related": [
+      "credit-cycle"
+    ],
+    "refs": [
+      [
+        "Study reference",
+        "https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/understanding-business-cycles"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "economics",
+    "lesson": "business-cycle",
+    "id": "econ-stagflation",
+    "title": "Stagflation · Đình lạm|Stagflation",
+    "preview": "Activity yếu cùng inflation cao.|Weak activity with elevated inflation.",
+    "text": "Activity yếu cùng inflation cao.|Weak activity with elevated inflation.",
+    "example": "Adverse supply shock.|Adverse supply shock.",
+    "aliases": [
+      "Stagflation"
+    ],
+    "related": [
+      "credit-cycle"
+    ],
+    "refs": [
+      [
+        "Study reference",
+        "https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/understanding-business-cycles"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "economics",
+    "lesson": "business-cycle",
+    "id": "econ-financial-accelerator",
+    "title": "Financial accelerator · Khuếch đại tài chính|Financial accelerator",
+    "preview": "Balance sheet và collateral khuếch đại shocks qua credit.|Balance sheets and collateral amplify shocks through credit.",
+    "text": "Balance sheet và collateral khuếch đại shocks qua credit.|Balance sheets and collateral amplify shocks through credit.",
+    "example": "Collateral↓, credit↓.|Collateral↓, credit↓.",
+    "aliases": [
+      "Financial accelerator"
+    ],
+    "related": [
+      "credit-cycle"
+    ],
+    "refs": [
+      [
+        "Study reference",
+        "https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/understanding-business-cycles"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "economics",
+    "lesson": "business-cycle",
+    "id": "econ-loan-to-value",
+    "title": "Loan-to-value ratio · Tỷ lệ vay/tài sản|Loan-to-value ratio",
+    "preview": "Debt/eligible collateral, cùng thời điểm.|Debt divided by eligible collateral on the same date.",
+    "text": "Debt/eligible collateral, cùng thời điểm.|Debt divided by eligible collateral on the same date.",
+    "example": "70/80=87.5%.|70/80=87.5%.",
+    "aliases": [
+      "Loan-to-value ratio",
+      "LTV"
+    ],
+    "related": [
+      "credit-cycle"
+    ],
+    "refs": [
+      [
+        "Study reference",
+        "https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/understanding-business-cycles"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "economics",
+    "lesson": "business-cycle",
+    "id": "econ-deleveraging",
+    "title": "Deleveraging · Giảm đòn bẩy|Deleveraging",
+    "preview": "Giảm debt so assets/equity.|Reducing debt relative to assets/equity.",
+    "text": "Giảm debt so assets/equity.|Reducing debt relative to assets/equity.",
+    "example": "Repay6.|Repay6.",
+    "aliases": [
+      "Deleveraging"
+    ],
+    "related": [
+      "credit-cycle"
+    ],
+    "refs": [
+      [
+        "Study reference",
+        "https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/understanding-business-cycles"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "economics",
+    "lesson": "business-cycle",
+    "id": "econ-debt-overhang",
+    "title": "Debt overhang · Gánh nặng nợ|Debt overhang",
+    "preview": "Nợ hiện hữu hạn chế incentives hoặc funding cho investment.|Existing debt constrains investment incentives or funding.",
+    "text": "Nợ hiện hữu hạn chế incentives hoặc funding cho investment.|Existing debt constrains investment incentives or funding.",
+    "example": "Prioritize repayments.|Prioritize repayments.",
+    "aliases": [
+      "Debt overhang"
+    ],
+    "related": [
+      "credit-cycle"
+    ],
+    "refs": [
+      [
+        "Study reference",
+        "https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/understanding-business-cycles"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "economics",
+    "lesson": "business-cycle",
+    "id": "econ-lending-standards",
+    "title": "Lending standards · Tiêu chuẩn tín dụng|Lending standards",
+    "preview": "Eligibility, collateral, covenants và terms.|Eligibility, collateral, covenants and terms.",
+    "text": "Eligibility, collateral, covenants và terms.|Eligibility, collateral, covenants and terms.",
+    "example": "Tighter underwriting.|Tighter underwriting.",
+    "aliases": [
+      "Lending standards"
+    ],
+    "related": [
+      "credit-cycle"
+    ],
+    "refs": [
+      [
+        "Study reference",
+        "https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/understanding-business-cycles"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "economics",
+    "lesson": "business-cycle",
+    "id": "econ-credit-impulse",
+    "title": "Credit impulse · Xung lực tín dụng|Credit impulse",
+    "preview": "Thay đổi flow credit relative to GDP theo convention.|Change in credit flow relative to GDP under stated convention.",
+    "text": "Thay đổi flow credit relative to GDP theo convention.|Change in credit flow relative to GDP under stated convention.",
+    "example": "Credit flow weakens.|Credit flow weakens.",
+    "aliases": [
+      "Credit impulse"
+    ],
+    "related": [
+      "credit-cycle"
+    ],
+    "refs": [
+      [
+        "Study reference",
+        "https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/understanding-business-cycles"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "economics",
+    "lesson": "business-cycle",
+    "id": "econ-leading-indicator",
+    "title": "Leading indicator · Chỉ báo dẫn dắt|Leading indicator",
+    "preview": "Thường đổi hướng trước overall activity.|Often turns before overall activity.",
+    "text": "Thường đổi hướng trước overall activity.|Often turns before overall activity.",
+    "example": "New orders.|New orders.",
+    "aliases": [
+      "Leading indicator"
+    ],
+    "related": [
+      "credit-cycle"
+    ],
+    "refs": [
+      [
+        "Study reference",
+        "https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/understanding-business-cycles"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "economics",
+    "lesson": "business-cycle",
+    "id": "econ-coincident-indicator",
+    "title": "Coincident indicator · Chỉ báo đồng thời|Coincident indicator",
+    "preview": "Thường đổi hướng gần overall activity.|Often turns near overall activity.",
+    "text": "Thường đổi hướng gần overall activity.|Often turns near overall activity.",
+    "example": "Industrial production.|Industrial production.",
+    "aliases": [
+      "Coincident indicator"
+    ],
+    "related": [
+      "credit-cycle"
+    ],
+    "refs": [
+      [
+        "Study reference",
+        "https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/understanding-business-cycles"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "economics",
+    "lesson": "business-cycle",
+    "id": "econ-lagging-indicator",
+    "title": "Lagging indicator · Chỉ báo trễ|Lagging indicator",
+    "preview": "Thường phản ứng sau overall activity.|Often reacts after overall activity.",
+    "text": "Thường phản ứng sau overall activity.|Often reacts after overall activity.",
+    "example": "Unemployment duration.|Unemployment duration.",
+    "aliases": [
+      "Lagging indicator"
+    ],
+    "related": [
+      "credit-cycle"
+    ],
+    "refs": [
+      [
+        "Study reference",
+        "https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/understanding-business-cycles"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "economics",
+    "lesson": "business-cycle",
+    "id": "econ-diffusion-index",
+    "title": "Diffusion index · Chỉ số độ rộng|Diffusion index",
+    "preview": "Share improving, có thể half-weight unchanged.|Share improving, possibly half-weighting unchanged.",
+    "text": "Share improving, có thể half-weight unchanged.|Share improving, possibly half-weighting unchanged.",
+    "example": "(6+.5×2)/10=70%.|(6+.5×2)/10=70%.",
+    "aliases": [
+      "Diffusion index"
+    ],
+    "related": [
+      "credit-cycle"
+    ],
+    "refs": [
+      [
+        "Study reference",
+        "https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/understanding-business-cycles"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "economics",
+    "lesson": "business-cycle",
+    "id": "econ-composite-indicator",
+    "title": "Composite indicator · Chỉ báo tổng hợp|Composite indicator",
+    "preview": "Kết hợp series theo methodology.|Combines series under a methodology.",
+    "text": "Kết hợp series theo methodology.|Combines series under a methodology.",
+    "example": "Composite leading index.|Composite leading index.",
+    "aliases": [
+      "Composite indicator"
+    ],
+    "related": [
+      "credit-cycle"
+    ],
+    "refs": [
+      [
+        "Study reference",
+        "https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/understanding-business-cycles"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "economics",
+    "lesson": "business-cycle",
+    "id": "econ-data-vintage",
+    "title": "Data vintage · Phiên bản dữ liệu|Data vintage",
+    "preview": "Release version available tại một ngày.|Release version available on a date.",
+    "text": "Release version available tại một ngày.|Release version available on a date.",
+    "example": "Initial vs revised GDP.|Initial vs revised GDP.",
+    "aliases": [
+      "Data vintage"
+    ],
+    "related": [
+      "credit-cycle"
+    ],
+    "refs": [
+      [
+        "Study reference",
+        "https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/understanding-business-cycles"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "economics",
+    "lesson": "business-cycle",
+    "id": "econ-capacity-utilization",
+    "title": "Capacity utilization · Sử dụng công suất|Capacity utilization",
+    "preview": "Output/estimated capacity.|Output divided by estimated capacity.",
+    "text": "Output/estimated capacity.|Output divided by estimated capacity.",
+    "example": "80/100=80%.|80/100=80%.",
+    "aliases": [
+      "Capacity utilization"
+    ],
+    "related": [
+      "credit-cycle"
+    ],
+    "refs": [
+      [
+        "Study reference",
+        "https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/understanding-business-cycles"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "economics",
+    "lesson": "business-cycle",
+    "id": "econ-labor-force",
+    "title": "Labor force · Lực lượng lao động|Labor force",
+    "preview": "Employed+unemployed theo survey.|Employed plus unemployed per survey.",
+    "text": "Employed+unemployed theo survey.|Employed plus unemployed per survey.",
+    "example": "600+40=640.|600+40=640.",
+    "aliases": [
+      "Labor force"
+    ],
+    "related": [
+      "credit-cycle"
+    ],
+    "refs": [
+      [
+        "Study reference",
+        "https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/understanding-business-cycles"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "economics",
+    "lesson": "business-cycle",
+    "id": "econ-unemployment-rate",
+    "title": "Unemployment rate · Tỷ lệ thất nghiệp|Unemployment rate",
+    "preview": "Unemployed/labor force.|Unemployed divided by labor force.",
+    "text": "Unemployed/labor force.|Unemployed divided by labor force.",
+    "example": "40/640=6.25%.|40/640=6.25%.",
+    "aliases": [
+      "Unemployment rate"
+    ],
+    "related": [
+      "credit-cycle"
+    ],
+    "refs": [
+      [
+        "Study reference",
+        "https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/understanding-business-cycles"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "economics",
+    "lesson": "business-cycle",
+    "id": "econ-participation-rate",
+    "title": "Labor force participation rate · Tỷ lệ tham gia|Labor force participation rate",
+    "preview": "Labor force/working-age population.|Labor force divided by working-age population.",
+    "text": "Labor force/working-age population.|Labor force divided by working-age population.",
+    "example": "640/1000=64%.|640/1000=64%.",
+    "aliases": [
+      "Labor force participation rate"
+    ],
+    "related": [
+      "credit-cycle"
+    ],
+    "refs": [
+      [
+        "Study reference",
+        "https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/understanding-business-cycles"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "economics",
+    "lesson": "business-cycle",
+    "id": "econ-employment-population",
+    "title": "Employment-population ratio · Tỷ lệ có việc/dân số|Employment-population ratio",
+    "preview": "Employed/defined working-age population.|Employed divided by defined working-age population.",
+    "text": "Employed/defined working-age population.|Employed divided by defined working-age population.",
+    "example": "600/1000=60%.|600/1000=60%.",
+    "aliases": [
+      "Employment-population ratio"
+    ],
+    "related": [
+      "credit-cycle"
+    ],
+    "refs": [
+      [
+        "Study reference",
+        "https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/understanding-business-cycles"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "economics",
+    "lesson": "business-cycle",
+    "id": "econ-frictional-unemployment",
+    "title": "Frictional unemployment · Thất nghiệp tìm việc|Frictional unemployment",
+    "preview": "Do search/matching.|Due to job search and matching.",
+    "text": "Do search/matching.|Due to job search and matching.",
+    "example": "Between jobs.|Between jobs.",
+    "aliases": [
+      "Frictional unemployment"
+    ],
+    "related": [
+      "credit-cycle"
+    ],
+    "refs": [
+      [
+        "Study reference",
+        "https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/understanding-business-cycles"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "economics",
+    "lesson": "business-cycle",
+    "id": "econ-structural-unemployment",
+    "title": "Structural unemployment · Thất nghiệp cơ cấu|Structural unemployment",
+    "preview": "Do persistent skill/location mismatch.|Due to persistent skill/location mismatch.",
+    "text": "Do persistent skill/location mismatch.|Due to persistent skill/location mismatch.",
+    "example": "Skills mismatch.|Skills mismatch.",
+    "aliases": [
+      "Structural unemployment"
+    ],
+    "related": [
+      "credit-cycle"
+    ],
+    "refs": [
+      [
+        "Study reference",
+        "https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/understanding-business-cycles"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "economics",
+    "lesson": "business-cycle",
+    "id": "econ-cyclical-unemployment",
+    "title": "Cyclical unemployment · Thất nghiệp chu kỳ|Cyclical unemployment",
+    "preview": "Do aggregate demand weakness.|Due to weak aggregate demand.",
+    "text": "Do aggregate demand weakness.|Due to weak aggregate demand.",
+    "example": "Layoffs in downturn.|Layoffs in downturn.",
+    "aliases": [
+      "Cyclical unemployment"
+    ],
+    "related": [
+      "credit-cycle"
+    ],
+    "refs": [
+      [
+        "Study reference",
+        "https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/understanding-business-cycles"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "economics",
+    "lesson": "business-cycle",
+    "id": "econ-real-disposable-income",
+    "title": "Real disposable income · Thu nhập khả dụng thực|Real disposable income",
+    "preview": "Disposable income điều chỉnh price level.|Disposable income adjusted for prices.",
+    "text": "Disposable income điều chỉnh price level.|Disposable income adjusted for prices.",
+    "example": "Real purchasing power.|Real purchasing power.",
+    "aliases": [
+      "Real disposable income"
+    ],
+    "related": [
+      "credit-cycle"
+    ],
+    "refs": [
+      [
+        "Study reference",
+        "https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/understanding-business-cycles"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "economics",
+    "lesson": "business-cycle",
+    "id": "econ-durable-goods",
+    "title": "Durable goods · Hàng lâu bền|Durable goods",
+    "preview": "Hàng dùng nhiều kỳ, thường nhạy cycle.|Goods used over multiple periods, often cyclical.",
+    "text": "Hàng dùng nhiều kỳ, thường nhạy cycle.|Goods used over multiple periods, often cyclical.",
+    "example": "Cars.|Cars.",
+    "aliases": [
+      "Durable goods"
+    ],
+    "related": [
+      "credit-cycle"
+    ],
+    "refs": [
+      [
+        "Study reference",
+        "https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/understanding-business-cycles"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "economics",
+    "lesson": "business-cycle",
+    "id": "econ-book-to-bill",
+    "title": "Book-to-bill ratio · Đơn hàng/giao hàng|Book-to-bill ratio",
+    "preview": "Orders/shipments hoặc billings cùng scope.|Orders divided by shipments or billings in matched scope.",
+    "text": "Orders/shipments hoặc billings cùng scope.|Orders divided by shipments or billings in matched scope.",
+    "example": "120/100=1.2.|120/100=1.2.",
+    "aliases": [
+      "Book-to-bill ratio"
+    ],
+    "related": [
+      "credit-cycle"
+    ],
+    "refs": [
+      [
+        "Study reference",
+        "https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/understanding-business-cycles"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "economics",
+    "lesson": "business-cycle",
+    "id": "econ-pmi",
+    "title": "Purchasing Managers' Index · Chỉ số PMI|Purchasing Managers' Index",
+    "preview": "Survey diffusion,50 thường neutral; không phải GDP growth.|Survey diffusion,50 generally neutral; not GDP growth.",
+    "text": "Survey diffusion,50 thường neutral; không phải GDP growth.|Survey diffusion,50 generally neutral; not GDP growth.",
+    "example": "49 remains below50.|49 remains below50.",
+    "aliases": [
+      "Purchasing Managers' Index",
+      "PMI"
+    ],
+    "related": [
+      "credit-cycle"
+    ],
+    "refs": [
+      [
+        "Study reference",
+        "https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/understanding-business-cycles"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "economics",
+    "lesson": "business-cycle",
+    "id": "econ-inventory-sales-ratio",
+    "title": "Inventory-to-sales ratio · Tồn kho/doanh thu|Inventory-to-sales ratio",
+    "preview": "Ending stock/period sales, khác DIO; low cuối recovery và restock expansion theo erratum 2027.|Ending stock/period sales, unlike DIO; low late recovery and restocking expansion per 2027 erratum.",
+    "text": "Ending stock/period sales, khác DIO; low cuối recovery và restock expansion theo erratum 2027.|Ending stock/period sales, unlike DIO; low late recovery and restocking expansion per 2027 erratum.",
+    "example": "75/100=.75 months.|75/100=.75 months.",
+    "aliases": [
+      "Inventory-to-sales ratio",
+      "Inventory-sales ratio"
+    ],
+    "related": [
+      "credit-cycle"
+    ],
+    "refs": [
+      [
+        "Study reference",
+        "https://www.cfainstitute.org/sites/default/files/docs/programs/cfa-program/candidate-resources/2027-cfa-program-level-1-notice.pdf"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "economics",
+    "lesson": "business-cycle",
+    "id": "econ-unplanned-inventory",
+    "title": "Unplanned inventory investment · Tồn kho ngoài kế hoạch|Unplanned inventory investment",
+    "preview": "Stock change khác target vì sales surprise.|Stock change differing from plan due to sales surprises.",
+    "text": "Stock change khác target vì sales surprise.|Stock change differing from plan due to sales surprises.",
+    "example": "Unsold inventory builds.|Unsold inventory builds.",
+    "aliases": [
+      "Unplanned inventory investment"
+    ],
+    "related": [
+      "credit-cycle"
+    ],
+    "refs": [
+      [
+        "Study reference",
+        "https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/understanding-business-cycles"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "economics",
+    "lesson": "business-cycle",
+    "id": "econ-housing-starts",
+    "title": "Housing starts · Nhà ở khởi công|Housing starts",
+    "preview": "New residential construction starts theo official scope.|New residential construction starts under official definitions.",
+    "text": "New residential construction starts theo official scope.|New residential construction starts under official definitions.",
+    "example": "Permits precede starts.|Permits precede starts.",
+    "aliases": [
+      "Housing starts"
+    ],
+    "related": [
+      "credit-cycle"
+    ],
+    "refs": [
+      [
+        "Study reference",
+        "https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/understanding-business-cycles"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "economics",
+    "lesson": "business-cycle",
+    "id": "econ-months-of-supply",
+    "title": "Months of supply · Số tháng nguồn cung|Months of supply",
+    "preview": "Listings/monthly sales cùng scope.|Listings divided by monthly sales in matched scope.",
+    "text": "Listings/monthly sales cùng scope.|Listings divided by monthly sales in matched scope.",
+    "example": "600/100=6.|600/100=6.",
+    "aliases": [
+      "Months of supply"
+    ],
+    "related": [
+      "credit-cycle"
+    ],
+    "refs": [
+      [
+        "Study reference",
+        "https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/understanding-business-cycles"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "economics",
+    "lesson": "business-cycle",
+    "id": "econ-housing-affordability",
+    "title": "Housing affordability · Khả năng chi trả nhà ở|Housing affordability",
+    "preview": "Housing costs so với income và financing terms.|Housing costs relative to income and financing terms.",
+    "text": "Housing costs so với income và financing terms.|Housing costs relative to income and financing terms.",
+    "example": "Rates rise, payments rise.|Rates rise, payments rise.",
+    "aliases": [
+      "Housing affordability"
+    ],
+    "related": [
+      "credit-cycle"
+    ],
+    "refs": [
+      [
+        "Study reference",
+        "https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/understanding-business-cycles"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "economics",
+    "lesson": "business-cycle",
+    "id": "econ-terms-of-trade",
+    "title": "Terms of trade · Điều kiện thương mại|Terms of trade",
+    "preview": "Export/import price indices×100, khác NX.|Export/import price indices×100, unlike net exports.",
+    "text": "Export/import price indices×100, khác NX.|Export/import price indices×100, unlike net exports.",
+    "example": "120/110×100=109.09.|120/110×100=109.09.",
+    "aliases": [
+      "Terms of trade"
+    ],
+    "related": [
+      "credit-cycle"
+    ],
+    "refs": [
+      [
+        "Study reference",
+        "https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/understanding-business-cycles"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "economics",
+    "lesson": "business-cycle",
+    "id": "econ-yield-curve-inversion",
+    "title": "Yield curve inversion · Đảo ngược đường cong lợi suất|Yield curve inversion",
+    "preview": "Short yield vượt long yield trên maturities đã chọn.|Short yield exceeds long yield at selected maturities.",
+    "text": "Short yield vượt long yield trên maturities đã chọn.|Short yield exceeds long yield at selected maturities.",
+    "example": "4%−4.5%=−50bps.|4%−4.5%=−50bps.",
+    "aliases": [
+      "Yield curve inversion"
+    ],
+    "related": [
+      "credit-cycle"
+    ],
+    "refs": [
+      [
+        "Study reference",
+        "https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/understanding-business-cycles"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "economics",
+    "lesson": "business-cycle",
+    "id": "econ-nowcast",
+    "title": "Nowcast · Dự báo hiện tại|Nowcast",
+    "preview": "Estimate current activity trước official release.|Estimate current activity before official release.",
+    "text": "Estimate current activity trước official release.|Estimate current activity before official release.",
+    "example": "GDP nowcast.|GDP nowcast.",
+    "aliases": [
+      "Nowcast"
+    ],
+    "related": [
+      "credit-cycle"
+    ],
+    "refs": [
+      [
+        "Study reference",
+        "https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/understanding-business-cycles"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "economics",
+    "lesson": "business-cycle",
+    "id": "econ-cyclical-sector",
+    "title": "Cyclical sector · Ngành nhạy chu kỳ|Cyclical sector",
+    "preview": "Earnings nhạy activity và financing.|Earnings sensitive to activity and financing.",
+    "text": "Earnings nhạy activity và financing.|Earnings sensitive to activity and financing.",
+    "example": "Capital goods.|Capital goods.",
+    "aliases": [
+      "Cyclical sector"
+    ],
+    "related": [
+      "credit-cycle"
+    ],
+    "refs": [
+      [
+        "Study reference",
+        "https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/understanding-business-cycles"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "economics",
+    "lesson": "business-cycle",
+    "id": "econ-defensive-sector",
+    "title": "Defensive sector · Ngành phòng thủ|Defensive sector",
+    "preview": "Demand tương đối ổn định, không miễn risk.|Relatively stable demand, not risk-free.",
+    "text": "Demand tương đối ổn định, không miễn risk.|Relatively stable demand, not risk-free.",
+    "example": "Necessities.|Necessities.",
+    "aliases": [
+      "Defensive sector"
+    ],
+    "related": [
+      "credit-cycle"
+    ],
+    "refs": [
+      [
+        "Study reference",
+        "https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/understanding-business-cycles"
+      ]
+    ],
+    "crossLink": true
   }
 ];

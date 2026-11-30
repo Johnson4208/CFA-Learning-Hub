@@ -164,9 +164,9 @@ window.CFA_CURRICULUM_AUDIT={
         {
           "key": "economics-cycle",
           "title": "Chu kỳ và chỉ báo|Cycles and indicators",
-          "status": "partial",
+          "status": "developed",
           "unit": "business-cycle",
-          "next": "Phân tích housing, employment, trade và credit theo pha.|Compare housing, employment, trade and credit through phases."
+          "next": "Đợt 24: 3 LOS, 22 mục, 46 khái niệm, 18 công thức, 46 câu; đã áp dụng đính chính 2027, kiểm định độc lập còn thiếu.|Batch 24: three outcomes, 22 sections, 46 concepts, 18 formulas, 46 questions; erratum incorporated, independent review pending."
         },
         {
           "key": "economics-policy",
@@ -592,5 +592,5 @@ window.CFA_CURRICULUM_AUDIT={
     "psm": "https://www.cfainstitute.org/programs/cfa-program/candidate-resources/practical-skills-modules",
     "errata": "https://www.cfainstitute.org/programs/candidate-resources/submit-errata"
   },
-  "stage": "batch-23"
+  "stage": "batch-24"
 };
