@@ -10,7 +10,7 @@ function buildIndex(cs,book,extra){
  const result=[];
  for(const c of cs)for(const u of c.units){
   const key=c.id+'/'+u.id,over=book?.formulas?.[key],eq=over?.[0]||u.formula;
-  const base={course:c.id,courseTitle:c.title,levels:c.levels,unit:u.id,unitTitle:u.title,unitIndex:u.index,lead:u.lead,caseTitle:u.caseTitle,caseFacts:u.caseFacts,caseQuestion:u.caseQuestion,solution:u.solution};
+  const base={course:c.id,courseTitle:c.title,levels:u.levels||c.levels,unit:u.id,unitTitle:u.title,unitIndex:u.index,lead:u.lead,caseTitle:u.caseTitle,caseFacts:u.caseFacts,caseQuestion:u.caseQuestion,solution:u.solution};
   if(eq)result.push({...base,id:key,name:extra.meta[key]||u.title,eq,vars:over?.[1]||u.symbols||'',trap:u.examTrap||'',source:'course'});
   for(const f of extra.rows)if(f.c===c.id&&f.u===u.id)result.push({...base,...f,source:'supplement'});
  }

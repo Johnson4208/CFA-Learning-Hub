@@ -44,7 +44,7 @@ for(const course of courseList){
       assert.ok(rendered.includes('id="textbook-worked"'));
       assert.ok(rendered.includes(ctx.escapeText(ctx.translated(chapter.question))));
       assert.ok(rendered.includes(ctx.escapeText(ctx.translated(chapter.answer))));
-      assert.ok(!rendered.includes('undefined'));
+      assert.ok(!/(?:>|["'])undefined(?:<|["'])/.test(rendered),'rendered placeholder '+course.id+'/'+unit.id+'/'+lang);
       assert.ok(!rendered.replace(/<math\b[\s\S]*?<\/math>/g,'').includes('|'),'untranslated separator outside mathematical conditions');
       const ids=[...rendered.matchAll(/\bid="([^"]+)"/g)].map(m=>m[1]);
       assert.equal(new Set(ids).size,ids.length,'duplicate IDs');

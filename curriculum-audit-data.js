@@ -169,25 +169,47 @@ window.CFA_CURRICULUM_AUDIT={
           "next": "Đợt 24: 3 LOS, 22 mục, 46 khái niệm, 18 công thức, 46 câu; đã áp dụng đính chính 2027, kiểm định độc lập còn thiếu.|Batch 24: three outcomes, 22 sections, 46 concepts, 18 formulas, 46 questions; erratum incorporated, independent review pending."
         },
         {
-          "key": "economics-policy",
-          "title": "Công cụ và truyền dẫn chính sách|Policy instruments and transmission",
-          "status": "partial",
-          "unit": "policy",
-          "next": "Thêm giới hạn tài khóa, mục tiêu ngân hàng trung ương và độ trễ.|Expand fiscal limits, central-bank objectives and lags."
+          "key": "economics-fiscal",
+          "title": "Chính sách tài khóa|Fiscal Policy",
+          "status": "developed",
+          "unit": "fiscal-policy",
+          "next": "Batch25: 4 LOS,13 tiểu mục,10 concepts,6 formulas,24 questions; numerical/schema checks passed, independent review pending.|Batch25: 4 outcomes,13 sections,10 concepts,6 formulas,24 questions; numerical/schema checks passed, independent review pending."
+        },
+        {
+          "key": "economics-monetary",
+          "title": "Chính sách tiền tệ|Monetary Policy",
+          "status": "developed",
+          "unit": "monetary-policy",
+          "next": "Batch26: 4 LOS,12 tiểu mục,10 concepts,4 formulas,20 questions; kiểm định độc lập còn thiếu.|Batch26: 4 outcomes,12 sections,10 concepts,4 formulas,20 questions; independent review pending."
+        },
+        {
+          "key": "economics-geopolitics",
+          "title": "Nhập môn địa chính trị|Introduction to Geopolitics",
+          "status": "developed",
+          "unit": "geopolitics",
+          "next": "Batch27:6 LOS,11 tiểu mục,10 concepts,2 supplementary formulas,24 questions; independent academic review pending.|Batch27:6 outcomes,11 sections,10 concepts,2 supplementary formulas,24 questions; independent academic review pending."
         },
         {
           "key": "economics-trade",
-          "title": "Thương mại và địa chính trị|Trade and geopolitics",
-          "status": "gap",
-          "unit": "business-cycle",
-          "next": "Thêm lợi ích, rào cản thương mại và rủi ro địa chính trị.|Develop trade benefits, barriers and geopolitical risks."
+          "title": "Thương mại quốc tế|International Trade",
+          "status": "developed",
+          "unit": "international-trade",
+          "next": "Batch28:3 LOS,11 tiểu mục,9 concepts,5 formulas,20 questions; kiểm định độc lập còn thiếu.|Batch28:3 outcomes,11 sections,9 concepts,5 formulas,20 questions; independent review pending."
         },
         {
-          "key": "economics-fx",
-          "title": "Dòng vốn, chế độ tỷ giá và cross-rates|Capital flows, FX regimes and cross-rates",
-          "status": "partial",
-          "unit": "fx",
-          "next": "Thêm capital restrictions, cross-rate và forward points.|Add capital restrictions, cross-rates and forward points."
+          "key": "economics-capital-flows-fx",
+          "legacyKey": "economics-fx",
+          "title": "Dòng vốn và thị trường ngoại hối|Capital Flows and the FX Market",
+          "status": "developed",
+          "unit": "capital-flows-fx",
+          "next": "Đợt 29: 3 mục tiêu, 12 tiểu mục, 8 khái niệm, 4 công thức, 20 câu; kiểm định độc lập còn thiếu.|Batch 29: 3 outcomes, 12 sections, 8 concepts, 4 formulas, 20 questions; independent review pending."
+        },
+        {
+          "key": "economics-exchange-calculations",
+          "title": "Tính toán tỷ giá|Exchange Rate Calculations",
+          "status": "developed",
+          "unit": "exchange-rate-calculations",
+          "next": "Đợt 30: 2 mục tiêu, 11 tiểu mục, 7 khái niệm, 7 công thức, 24 câu; kiểm định độc lập còn thiếu.|Batch 30: 2 outcomes, 11 sections, 7 concepts, 7 formulas, 24 questions; independent review pending."
         }
       ]
     },
@@ -592,5 +614,5 @@ window.CFA_CURRICULUM_AUDIT={
     "psm": "https://www.cfainstitute.org/programs/cfa-program/candidate-resources/practical-skills-modules",
     "errata": "https://www.cfainstitute.org/programs/candidate-resources/submit-errata"
   },
-  "stage": "batch-24"
+  "stage": "batch-30"
 };

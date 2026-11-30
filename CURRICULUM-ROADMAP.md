@@ -1,5 +1,11 @@
 # CFA Learning Hub — 2027 development ledger
 
+## Work continuation: baseline regression, 30 November 2026
+- Confirmed upstream `5bc26e54248b7b6f8bd86c44774cf82ebaa0ea80` (Batch 24) in a fresh checkout. Earlier uncommitted drafts from a different checkout are not used.
+- Executed the full Node suite: initially 24/30 passed. Six failures were stale fixed counts/batch assertions or the legitimate mathematical word `undefined` being mistaken for an interpolation error. Updated assertions to preserve uniqueness, minimum historical coverage and actual placeholder checks.
+- Re-executed all 30 test files: 30 passed, zero failures. This is regression evidence, not independent academic review or browser validation.
+- Replaced the obsolete single-document README with current architecture and preservation requirements. Continuing Batch 25 Fiscal Policy, then the remaining official Economics modules separately.
+
 Independent study aid. Official outlines and errata remain authoritative. No readiness guarantee.
 
 ## Batch 1 — baseline
@@ -97,3 +103,36 @@ Each subsequent batch: map exact outcomes privately against official outline; wr
 
 ## Batch 24 — Understanding business cycles
 - 22 bilingual sections, 46 linked concepts, 18 formula additions and 46 questions (10/10/26) across three 2027 outcomes. Cycle types/phases, credit feedback, resource and labor use, prices, consumers, investment, housing, trade, indicators and valuation. Incorporated inventory-sales erratum dated 9 Mar 2026. Sources: https://www.cfainstitute.org/sites/default/files/2027levelitopicoutline_online.pdf; https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/understanding-business-cycles; https://www.cfainstitute.org/sites/default/files/docs/programs/cfa-program/candidate-resources/2027-cfa-program-level-1-notice.pdf. 32 in-memory arithmetic comparisons, schema and ID checks; full Node/browser and independent review pending. Next: fiscal policy and monetary policy (separate official modules, combined internal audit group).
+
+## Batch 25 — Fiscal Policy
+- Separate additive lesson preserving the five previous Economics unit IDs and all browser storage. Four original LOS paraphrases map to13 sections,10 linked concepts,6 formulas,3 cases and24 questions.
+- Applied the15 January2026 erratum in the public2027 notice: deficit increases are usually, not invariably, expansionary. Debt dynamics and the open-economy multiplier are labeled supplementary models with explicit assumptions.
+- Added a module registry and outcome traceability including section, concept, formula, example and question IDs. Formula examples render through existing MathML; new answer orders are stably permuted with aligned VI/EN options.
+- Executed schema, bilingual render, uniqueness, link, numerical and preservation tests. Desktop browser smoke verified the fiscal modal, math and question rendering. Independent academic validation and mobile browser testing remain.
+
+## Batch 26 — Monetary Policy
+- Separate lesson:4 outcomes,12 sections,10 concepts,4 formulas,3 cases and20 original questions. Covers mandate, tools, transmission, targeting/limits and fiscal interaction; Fed ample-reserve practice is distinguished from simplified examination models.
+- Full Node regression:31/31 test files passed, including additive-module rendering and preservation of legacy notes/drafts/completion. Real-rate and floating-debt cases independently recomputed. Browser coverage for the monetary lesson and independent academic validation remain pending.
+- Current public errata issue checked:September2026; this does not establish that LES has no newer correction.2026 public refreshers are labeled as references;2027 outline governs scope.
+- Internal audit groups now74 after splitting the former combined policy group. This denominator change is taxonomy, not proof of improved exam readiness. Next:Geopolitics, International Trade, Capital Flows/FX and Exchange Rate Calculations.
+
+## Batch 27 — Introduction to Geopolitics
+- Six original outcome paraphrases,11 bilingual sections,10 concepts,2 supplementary tools,3 cases and24 questions. State/non-state terminology follows4 May2026 erratum; IMF/World Bank/WTO roles distinguished. Transmission mapped through cash flow and portfolio suitability.
+- Executed schema, bilingual rendering, unique-ID, in-context-link and scenario arithmetic checks. Independent academic review and browser smoke for this module remain pending at this checkpoint.
+
+## Batch 28 — International Trade
+- Three outcomes,11 sections,9 concepts,5 formulas,3 cases and20 questions. Comparative cost, tariff welfare, quotas, subsidies, integration and creation/diversion use explicit assumptions.
+- Independently checked opportunity costs, post-tariff revenue, welfare transfers and deadweight loss. Internal audit groups now75 after separating the combined trade/geopolitics group.
+- Next:Capital Flows/FX, then Exchange Rate Calculations. Independent academic verification, remaining Level I subjects and separate Level II/III curricula remain unfinished.
+
+## Batch 29 — Capital Flows and the FX Market
+- Three outcomes, 12 bilingual sections, eight concepts, four formulas, three original cases and 20 questions. Explicit quotation units, asymmetric reciprocal returns, real-exchange-rate conventions, regimes, capital restrictions, currency exposure and hedged/unhedged return interpretation.
+- Real exchange rates are distinguished from real interest rates. Currency and maturity mismatches are separate. Changes in a real-exchange-rate index need consistent individual time series, not a common base year across countries.
+
+## Batch 30 — Exchange Rate Calculations and Economics release checkpoint
+- Two outcomes, 11 bilingual sections, seven concepts, seven formulas, three cases and 24 questions. Cross-rates, inversion and spreads, covered replication, simple/effective rates, points, annualization, forward price/value and matched importer hedges. Cross-rate question 02 now states currency units; trade question 01 states a linear production frontier.
+- Batches 25–30 together: six separate Level I modules, 22 original LOS paraphrases, 70 sections, 54 concepts, 28 formula rows, 18 worked cases, 132 questions and six Decision Lab scenarios. The generated coverage artifact links individual outcomes to selected concepts/formulas, sections, examples and question IDs. Internal audit groups: 76 after splitting the former FX group; the changed denominator is taxonomy, not an exam-readiness percentage.
+- Checks: all 32 Node test files passed at the release checkpoint. Numerical regression independently recomputes 43 selected question answers plus four cash-flow checks; it does not validate every claim. Legacy notes, drafts and completion IDs are retained. Local concept definitions take precedence over broader legacy aliases.
+- Desktop browser smoke: all six modules open; mathematical notation and concept links render. Quiz grading, VI/EN switching and persistence after reload verified. New lessons appear in Decision Lab; the forward-points case produces the explained $2,500 funding gap avoided. Formula/Concept Library inclusion verified; new module entries correctly filter to Level I. Existing responsive wiring tests pass; an actual narrow-device browser pass remains pending.
+- A separate bounded editorial review identified and prompted the exchange-rate, opportunity-cost and government-debt corrections above. This is not formal independent academic validation. Public 2027 outline and September 2026 errata were used; 2026 public refresher readings retain their actual year labels.
+- Next exact scope: Corporate Finance, beginning Organizational Forms, Corporate Issuer Features, and Ownership, then Investors/Stakeholders, Governance, Working Capital, Capital Investments, Capital Structure and Business Models. The remaining Level I investment subjects, separate Level II/III, mock exams, PSM and final academic validation are unfinished.

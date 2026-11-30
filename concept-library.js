@@ -10,7 +10,7 @@ let level='all',course='all',query='',page=1,mode='all',chosen=null;
 const size=24;
 function buildIndex(courses,book){
  const out=[];
- const add=(c,u,kind,title,text,extra='',alias='')=>{if(!title||!text)return;out.push({id:'concept-'+out.length,course:c.id,courseTitle:c.title,levels:c.levels,unit:u.id,unitTitle:u.title,unitIndex:u.index,kind,title,text,extra,alias})};
+ const add=(c,u,kind,title,text,extra='',alias='')=>{if(!title||!text)return;out.push({id:'concept-'+out.length,course:c.id,courseTitle:c.title,levels:u.levels||c.levels,unit:u.id,unitTitle:u.title,unitIndex:u.index,kind,title,text,extra,alias})};
  for(const c of courses)for(const u of c.units){
   const chapter=book?.chapters?.[c.id]?.[u.id];
   add(c,u,'lesson',u.title,u.lead);

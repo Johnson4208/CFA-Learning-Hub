@@ -6,7 +6,8 @@ const regexEscape=s=>s.replace(/[.*+?^${}()|[\]\\]/g,'\\$&');
 const norm=s=>String(s).normalize('NFC').toLocaleLowerCase();
 const lang=()=>document.documentElement.lang==='en'?1:0;
 const local=(c,u)=>(window.CFA_CONCEPT_DEPTH||[]).filter(x=>x.course===c&&x.lesson===u);
-const available=(c,u)=>[...(window.CFA_CONCEPT_DEPTH||[]).filter(x=>x.crossLink),...local(c,u).filter(x=>!x.crossLink)];
+// Resolve an alias to its local lesson definition before broader cross-topic entries.
+const available=(c,u)=>[...local(c,u),...(window.CFA_CONCEPT_DEPTH||[]).filter(x=>x.crossLink&&(x.course!==c||x.lesson!==u))];
 const part=(s,i)=>String(s??'').split('|')[i]??String(s??'').split('|')[0];
 const tokenize=s=>norm(s).match(/[\p{L}\p{N}]+/gu)||[];
 function matcher(items){

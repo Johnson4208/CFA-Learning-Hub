@@ -307,7 +307,7 @@
 @media(min-width:768px) and (max-width:1199px) and (pointer:fine){body>.cfa-mobile-nav{position:sticky;top:56px;z-index:29}}
 @media(min-width:1200px) and (pointer:fine){body>.cfa-mobile-nav{display:none!important}}
 </style>
-<link rel="stylesheet" href="curriculum-audit.css?v=20261129-audit1">
+<link rel="stylesheet" href="curriculum-audit.css?v=20261130-econ4">
 <link rel="stylesheet" href="quant-review.css?v=20261129-quant5">
 </head>
 <body class="bg-base-white text-ink-primary font-sans min-h-screen flex flex-col">
@@ -433,7 +433,7 @@
         <!-- Thanh tiến độ ngang mảnh -->
         <div class="space-y-1.5">
           <div class="flex items-center justify-between text-xs">
-            <span class="text-ink-secondary" data-i18n="overallMasteryLabel">Tiến độ nắm vững tổng thể</span>
+            <span class="text-ink-secondary" data-i18n="overallMasteryLabel">Tiến độ hoàn thành bài học</span>
             <span class="font-mono font-semibold text-ink-primary">
               <span id="overall-mastery-pct">0%</span>
               <span class="text-ink-muted font-normal ml-1">(<span id="mastered-los-count">0</span>/8 LOS)</span>
@@ -960,7 +960,7 @@
         btnQuickAccess: 'Truy cập nhanh',
         libraryHeading: 'Sổ tay ôn tập CFA Level I',
         btnSourceMaterial: 'Tài liệu nguồn (IFT 2027)',
-        overallMasteryLabel: 'Tiến độ nắm vững tổng thể',
+        overallMasteryLabel: 'Tiến độ hoàn thành bài học',
         filterAll: 'Tất cả',
         filterStudying: 'Đang học',
         filterCompleted: 'Hoàn thành',
@@ -981,7 +981,7 @@
         btnQuickAccess: 'Quick Access',
         libraryHeading: 'CFA Level I Study Notebook',
         btnSourceMaterial: 'Source Notes (IFT 2027)',
-        overallMasteryLabel: 'Overall mastery progress',
+        overallMasteryLabel: 'Lesson completion progress',
         filterAll: 'All',
         filterStudying: 'In Progress',
         filterCompleted: 'Completed',
@@ -2075,9 +2075,12 @@ function renderQuizView(){
   const picker=body.querySelector('.lesson-picker-dropdown');
   const trigger=picker.querySelector('summary');
   const menu=picker.querySelector('.lesson-picker-menu');
+  const reviewModules=studyLevel==='I'?(window.CFA_CURRICULUM_MODULES||[]):[];
   let selected=selectedLessons.get(studyLevel)??'';
-  if(selected!==''&&!rows[Number(selected)])selected='';
-  trigger.querySelector('.lesson-picker-value').textContent=selected===''?translated('Chọn một bài để bắt đầu|Select a lesson to begin'):translated(rows[Number(selected)][1]);
+  if(selected!==''&&!selected.startsWith('module:')&&!rows[Number(selected)])selected='';
+  const selectedModule=selected.startsWith('module:')?reviewModules.find(x=>x.id===selected.slice(7)):null;
+  if(selected.startsWith('module:')&&!selectedModule)selected='';
+  trigger.querySelector('.lesson-picker-value').textContent=selected===''?translated('Chọn một bài để bắt đầu|Select a lesson to begin'):selectedModule?translated(selectedModule.title):translated(rows[Number(selected)][1]);
   for(const [name,,indices] of stages[studyLevel]){
     const section=document.createElement('section');
     section.className='lesson-picker-group';
@@ -2113,6 +2116,11 @@ function renderQuizView(){
     });
     menu.append(section);
   }
+  if(reviewModules.length){
+    const section=document.createElement('section');section.className='lesson-picker-group';
+    const heading=document.createElement('h4');heading.textContent=translated('Các module 2027 mới|New 2027 modules');section.append(heading);
+    for(const m of reviewModules){const b=document.createElement('button');b.type='button';b.className='lesson-picker-option';b.textContent=translated(m.title);b.setAttribute('aria-pressed',String(selected==='module:'+m.id));b.onclick=()=>{selectedLessons.set(studyLevel,'module:'+m.id);renderQuizView()};section.append(b)}menu.append(section);
+  }
   picker.addEventListener('keydown',event=>{
     if(event.key==='Escape'&&picker.open){
       event.preventDefault();
@@ -2122,6 +2130,7 @@ function renderQuizView(){
     }
   });
   if(selected==='')return;
+  if(selectedModule){window.CFA_MODULE_PRACTICE?.render(body,selectedModule.id);return;}
   const row=rows[Number(selected)],key=lessonKey(row);
   const options=lessonOptions[row[1].split('|')[1]];
   const attempt=lessonReviews.get(key)??{order:[0,1,2],answer:null,graded:false};
@@ -2192,21 +2201,31 @@ function setLevel(value){studyLevel=value.split(' ').pop();state.level='LVL '+st
   <script src="core-depth.js?v=20261127-core2"></script>
   <script src="course-keywords.js?v=20261128-term-audit2"></script>
   <script src="concept-depth.js?v=20261130-econ2"></script>
-  <script src="inline-concepts.js?v=20261129-foundations1"></script>
-  <script src="curriculum-audit-data.js?v=20261130-econ2"></script>
+  <script src="inline-concepts.js?v=20261130-econ4"></script>
+  <script src="curriculum-audit-data.js?v=20261130-econ4"></script>
   <script src="quant-review-data.js?v=20261129-quant5b"></script>
   <script src="quant-review.js?v=20261130-ethics5"></script>
   <script src="ethics-review-data.js?v=20261130-ethics5"></script>
   <script src="ethics-review.js?v=20261130-ethics5"></script>
-  <script src="curriculum-audit.js?v=20261130-ethics5"></script>
-  <script src="deep-course.js?v=20261129-quant2"></script>
-  <script src="concept-library.js?v=20261129-foundations2"></script>
+  <script src="curriculum-audit.js?v=20261130-econ4"></script>
+  <script src="curriculum/registry.js?v=20261130-econ4"></script>
+  <script src="curriculum/fiscal-policy.js?v=20261130-econ4"></script>
+  <script src="curriculum/monetary-policy.js?v=20261130-econ4"></script>
+  <script src="curriculum/geopolitics.js?v=20261130-econ4"></script>
+  <script src="curriculum/international-trade.js?v=20261130-econ4"></script>
+  <script src="curriculum/capital-flows-fx.js?v=20261130-econ4"></script>
+  <script src="curriculum/exchange-rate-calculations.js?v=20261130-econ4"></script>
+  <script src="deep-course.js?v=20261130-econ4"></script>
+  <script src="curriculum/practice.js?v=20261130-econ4"></script>
+  <script src="concept-library.js?v=20261130-econ4"></script>
   <script src="concept-preview.js?v=20261129-mobile3"></script>
   <script src="formula-library-data.js?v=20261130-econ2"></script>
   <script src="formula-applications.js?v=20261128-accuracy3"></script>
-  <script src="formula-library.js?v=20261128-audit2"></script>
+  <script>window.CFA_MODULE_REGISTRY?.attachFormulas();</script>
+  <script src="formula-library.js?v=20261130-econ4"></script>
   <script src="note-pen.js?v=20261129-mobile3"></script>
   <script src="decision-lab-cases.js?v=20261129-numerics2"></script>
+  <script src="curriculum/decision-cases.js?v=20261130-econ4"></script>
   <script src="decision-lab.js?v=20261129-numerics2"></script>
 </body></html>
 

@@ -1,0 +1,1002 @@
+{
+  "year": 2027,
+  "scope": "Newly developed modules only; older module/LOS mappings remain a separate unfinished task.",
+  "idPolicy": "All internal-* IDs are local identifiers; letters record ordinal positions in the linked official outline.",
+  "modules": [
+    {
+      "level": "I",
+      "subject": "economics",
+      "module": "Fiscal Policy",
+      "lesson": "economics/fiscal-policy",
+      "source": "https://www.cfainstitute.org/sites/default/files/2027levelitopicoutline_online.pdf",
+      "pdfPage": 6,
+      "errataSource": "https://www.cfainstitute.org/sites/default/files/docs/programs/cfa-program/candidate-resources/2027-cfa-program-level-1-notice.pdf",
+      "outcomes": [
+        {
+          "internalId": "internal-2027-I-fiscal-policy-a",
+          "letter": "a",
+          "summary": "So sánh chủ thể, công cụ và cơ chế của chính sách tài khóa với tiền tệ.|Compare fiscal and monetary authorities, instruments and transmission.",
+          "source": "https://www.cfainstitute.org/sites/default/files/2027levelitopicoutline_online.pdf",
+          "pdfPage": 6,
+          "sections": [
+            "fp-boundary",
+            "fp-demand"
+          ],
+          "concepts": [
+            "fp-fiscal-policy"
+          ],
+          "formulas": [],
+          "examples": [
+            "fp-budget-case"
+          ],
+          "questions": [
+            "fp-q01",
+            "fp-q02",
+            "fp-q03",
+            "fp-q04",
+            "fp-q23",
+            "fp-q24"
+          ],
+          "status": {
+            "content": "developed",
+            "numerical": "see-regression-evidence; not-independently-validated",
+            "academic": "not-independently-reviewed",
+            "browser": "see-module-checkpoint",
+            "coverage": "internally-mapped"
+          },
+          "lesson": "economics/fiscal-policy"
+        },
+        {
+          "internalId": "internal-2027-I-fiscal-policy-b",
+          "letter": "b",
+          "summary": "Giải thích mục tiêu tài khóa và lập luận về ý nghĩa kinh tế của nợ công/GDP.|Explain fiscal objectives and competing views on debt relative to GDP.",
+          "source": "https://www.cfainstitute.org/sites/default/files/2027levelitopicoutline_online.pdf",
+          "pdfPage": 6,
+          "sections": [
+            "fp-objectives",
+            "fp-stock-flow",
+            "fp-debt",
+            "fp-dynamics",
+            "fp-investment"
+          ],
+          "concepts": [
+            "fp-primary-balance",
+            "fp-debt-ratio",
+            "fp-crowding-out",
+            "fp-ricardian"
+          ],
+          "formulas": [
+            "fp-overall-balance",
+            "fp-primary",
+            "fp-debt-dynamics"
+          ],
+          "examples": [
+            "fp-budget-case",
+            "fp-debt-case"
+          ],
+          "questions": [
+            "fp-q05",
+            "fp-q06",
+            "fp-q07",
+            "fp-q08",
+            "fp-q09",
+            "fp-q10"
+          ],
+          "status": {
+            "content": "developed",
+            "numerical": "see-regression-evidence; not-independently-validated",
+            "academic": "not-independently-reviewed",
+            "browser": "see-module-checkpoint",
+            "coverage": "internally-mapped"
+          },
+          "lesson": "economics/fiscal-policy"
+        },
+        {
+          "internalId": "internal-2027-I-fiscal-policy-c",
+          "letter": "c",
+          "summary": "Đánh giá công cụ thuế, chi tiêu và chuyển giao cùng ưu nhược điểm.|Evaluate taxes, purchases and transfers, including trade-offs.",
+          "source": "https://www.cfainstitute.org/sites/default/files/2027levelitopicoutline_online.pdf",
+          "pdfPage": 6,
+          "sections": [
+            "fp-demand",
+            "fp-tools",
+            "fp-tax",
+            "fp-multiplier",
+            "fp-investment"
+          ],
+          "concepts": [
+            "fp-transfer",
+            "fp-multiplier"
+          ],
+          "formulas": [
+            "fp-spending-multiplier",
+            "fp-tax-multiplier",
+            "fp-open-multiplier"
+          ],
+          "examples": [
+            "fp-budget-case",
+            "fp-stance-case"
+          ],
+          "questions": [
+            "fp-q11",
+            "fp-q12",
+            "fp-q13",
+            "fp-q14",
+            "fp-q15",
+            "fp-q16"
+          ],
+          "status": {
+            "content": "developed",
+            "numerical": "see-regression-evidence; not-independently-validated",
+            "academic": "not-independently-reviewed",
+            "browser": "see-module-checkpoint",
+            "coverage": "internally-mapped"
+          },
+          "lesson": "economics/fiscal-policy"
+        },
+        {
+          "internalId": "internal-2027-I-fiscal-policy-d",
+          "letter": "d",
+          "summary": "Nhận diện lập trường tài khóa, quá trình thực thi và các trở ngại.|Assess fiscal stance, implementation and constraints.",
+          "source": "https://www.cfainstitute.org/sites/default/files/2027levelitopicoutline_online.pdf",
+          "pdfPage": 6,
+          "sections": [
+            "fp-stabilizers",
+            "fp-erratum",
+            "fp-lags",
+            "fp-investment"
+          ],
+          "concepts": [
+            "fp-automatic-stabilizer",
+            "fp-structural-balance",
+            "fp-policy-lag",
+            "fp-crowding-out"
+          ],
+          "formulas": [
+            "fp-overall-balance",
+            "fp-primary"
+          ],
+          "examples": [
+            "fp-budget-case",
+            "fp-stance-case"
+          ],
+          "questions": [
+            "fp-q17",
+            "fp-q18",
+            "fp-q19",
+            "fp-q20",
+            "fp-q21",
+            "fp-q22"
+          ],
+          "status": {
+            "content": "developed",
+            "numerical": "see-regression-evidence; not-independently-validated",
+            "academic": "not-independently-reviewed",
+            "browser": "see-module-checkpoint",
+            "coverage": "internally-mapped"
+          },
+          "lesson": "economics/fiscal-policy"
+        }
+      ],
+      "validation": {
+        "schema": "see-tests/curriculum-modules.test.cjs",
+        "numerical": "see-tests/economics-numerics.test.cjs; sampled question and case recomputations, not independent academic validation",
+        "academic": "pending-independent-review",
+        "browser": "see-CURRICULUM-ROADMAP.md"
+      }
+    },
+    {
+      "level": "I",
+      "subject": "economics",
+      "module": "Monetary Policy",
+      "lesson": "economics/monetary-policy",
+      "source": "https://www.cfainstitute.org/sites/default/files/2027levelitopicoutline_online.pdf",
+      "pdfPage": 6,
+      "errataSource": "https://www.cfainstitute.org/sites/default/files/docs/programs/cfa-program/candidate-resources/2027-cfa-program-level-1-notice.pdf",
+      "outcomes": [
+        {
+          "internalId": "internal-2027-I-monetary-policy-a",
+          "letter": "a",
+          "summary": "Giải thích chức năng và mục tiêu của ngân hàng trung ương.|Explain central-bank functions and policy objectives.",
+          "source": "https://www.cfainstitute.org/sites/default/files/2027levelitopicoutline_online.pdf",
+          "pdfPage": 6,
+          "sections": [
+            "mp-mandate",
+            "mp-money"
+          ],
+          "concepts": [
+            "mp-mandate",
+            "mp-lolr",
+            "mp-reserves"
+          ],
+          "formulas": [],
+          "examples": [
+            "mp-real-case"
+          ],
+          "questions": [
+            "mp-q01",
+            "mp-q02",
+            "mp-q03",
+            "mp-q04"
+          ],
+          "status": {
+            "content": "developed",
+            "numerical": "see-regression-evidence; not-independently-validated",
+            "academic": "not-independently-reviewed",
+            "browser": "see-module-checkpoint",
+            "coverage": "internally-mapped"
+          },
+          "lesson": "economics/monetary-policy"
+        },
+        {
+          "internalId": "internal-2027-I-monetary-policy-b",
+          "letter": "b",
+          "summary": "Nối công cụ điều hành với cơ chế truyền dẫn và phản ứng kinh tế, giá cả, lãi suất, tỷ giá.|Connect instruments to transmission, activity, inflation, rates and currencies.",
+          "source": "https://www.cfainstitute.org/sites/default/files/2027levelitopicoutline_online.pdf",
+          "pdfPage": 6,
+          "sections": [
+            "mp-money",
+            "mp-tools",
+            "mp-modern",
+            "mp-channels",
+            "mp-real",
+            "mp-lags"
+          ],
+          "concepts": [
+            "mp-reserves",
+            "mp-ample-reserves",
+            "mp-transmission",
+            "mp-neutral-rate",
+            "mp-policy-surprise"
+          ],
+          "formulas": [
+            "mp-real-rate",
+            "mp-borrowing-rate",
+            "mp-interest-sensitivity",
+            "mp-money-multiplier"
+          ],
+          "examples": [
+            "mp-real-case",
+            "mp-corporate-case"
+          ],
+          "questions": [
+            "mp-q05",
+            "mp-q06",
+            "mp-q07",
+            "mp-q08",
+            "mp-q09",
+            "mp-q10"
+          ],
+          "status": {
+            "content": "developed",
+            "numerical": "see-regression-evidence; not-independently-validated",
+            "academic": "not-independently-reviewed",
+            "browser": "see-module-checkpoint",
+            "coverage": "internally-mapped"
+          },
+          "lesson": "economics/monetary-policy"
+        },
+        {
+          "internalId": "internal-2027-I-monetary-policy-c",
+          "letter": "c",
+          "summary": "Đánh giá phẩm chất thể chế, các chế độ mục tiêu và giới hạn tiền tệ.|Evaluate institutional effectiveness, targeting frameworks and policy limits.",
+          "source": "https://www.cfainstitute.org/sites/default/files/2027levelitopicoutline_online.pdf",
+          "pdfPage": 6,
+          "sections": [
+            "mp-modern",
+            "mp-institutions",
+            "mp-targets",
+            "mp-limitations",
+            "mp-lags"
+          ],
+          "concepts": [
+            "mp-credibility",
+            "mp-qe",
+            "mp-trilemma",
+            "mp-neutral-rate"
+          ],
+          "formulas": [
+            "mp-real-rate"
+          ],
+          "examples": [
+            "mp-real-case",
+            "mp-mix-case"
+          ],
+          "questions": [
+            "mp-q11",
+            "mp-q12",
+            "mp-q13",
+            "mp-q14",
+            "mp-q15",
+            "mp-q16"
+          ],
+          "status": {
+            "content": "developed",
+            "numerical": "see-regression-evidence; not-independently-validated",
+            "academic": "not-independently-reviewed",
+            "browser": "see-module-checkpoint",
+            "coverage": "internally-mapped"
+          },
+          "lesson": "economics/monetary-policy"
+        },
+        {
+          "internalId": "internal-2027-I-monetary-policy-d",
+          "letter": "d",
+          "summary": "Phân tích phối hợp hoặc xung đột giữa tài khóa và tiền tệ.|Analyze monetary–fiscal interaction.",
+          "source": "https://www.cfainstitute.org/sites/default/files/2027levelitopicoutline_online.pdf",
+          "pdfPage": 6,
+          "sections": [
+            "mp-policy-mix",
+            "mp-case-bridge"
+          ],
+          "concepts": [
+            "mp-transmission",
+            "mp-policy-surprise"
+          ],
+          "formulas": [
+            "mp-interest-sensitivity"
+          ],
+          "examples": [
+            "mp-corporate-case",
+            "mp-mix-case"
+          ],
+          "questions": [
+            "mp-q17",
+            "mp-q18",
+            "mp-q19",
+            "mp-q20"
+          ],
+          "status": {
+            "content": "developed",
+            "numerical": "see-regression-evidence; not-independently-validated",
+            "academic": "not-independently-reviewed",
+            "browser": "see-module-checkpoint",
+            "coverage": "internally-mapped"
+          },
+          "lesson": "economics/monetary-policy"
+        }
+      ],
+      "validation": {
+        "schema": "see-tests/curriculum-modules.test.cjs",
+        "numerical": "see-tests/economics-numerics.test.cjs; sampled question and case recomputations, not independent academic validation",
+        "academic": "pending-independent-review",
+        "browser": "see-CURRICULUM-ROADMAP.md"
+      }
+    },
+    {
+      "level": "I",
+      "subject": "economics",
+      "module": "Introduction to Geopolitics",
+      "lesson": "economics/geopolitics",
+      "source": "https://www.cfainstitute.org/sites/default/files/2027levelitopicoutline_online.pdf",
+      "pdfPage": 6,
+      "errataSource": "https://www.cfainstitute.org/sites/default/files/docs/programs/cfa-program/candidate-resources/2027-cfa-program-level-1-notice.pdf",
+      "outcomes": [
+        {
+          "internalId": "internal-2027-I-geopolitics-a",
+          "letter": "a",
+          "summary": "Phân tích quan hệ quốc tế bằng lợi ích và lựa chọn hợp tác hay cạnh tranh của các chủ thể.|Analyze international relations through actors’ interests and cooperation or competition.",
+          "source": "https://www.cfainstitute.org/sites/default/files/2027levelitopicoutline_online.pdf",
+          "pdfPage": 6,
+          "sections": [
+            "gp-actors",
+            "gp-archetypes"
+          ],
+          "concepts": [
+            "gp-state-actor",
+            "gp-non-state"
+          ],
+          "formulas": [],
+          "examples": [
+            "gp-supply-case"
+          ],
+          "questions": [
+            "gp-q01",
+            "gp-q02",
+            "gp-q03",
+            "gp-q04"
+          ],
+          "status": {
+            "content": "developed",
+            "numerical": "see-regression-evidence; not-independently-validated",
+            "academic": "not-independently-reviewed",
+            "browser": "see-module-checkpoint",
+            "coverage": "internally-mapped"
+          },
+          "lesson": "economics/geopolitics"
+        },
+        {
+          "internalId": "internal-2027-I-geopolitics-b",
+          "letter": "b",
+          "summary": "Liên hệ lựa chọn địa chính trị với hội nhập kinh tế và tài chính quốc tế.|Connect geopolitical choices with economic and financial globalization.",
+          "source": "https://www.cfainstitute.org/sites/default/files/2027levelitopicoutline_online.pdf",
+          "pdfPage": 6,
+          "sections": [
+            "gp-archetypes",
+            "gp-globalization",
+            "gp-erratum"
+          ],
+          "concepts": [
+            "gp-globalization",
+            "gp-fragmentation"
+          ],
+          "formulas": [],
+          "examples": [
+            "gp-supply-case"
+          ],
+          "questions": [
+            "gp-q05",
+            "gp-q06",
+            "gp-q07"
+          ],
+          "status": {
+            "content": "developed",
+            "numerical": "see-regression-evidence; not-independently-validated",
+            "academic": "not-independently-reviewed",
+            "browser": "see-module-checkpoint",
+            "coverage": "internally-mapped"
+          },
+          "lesson": "economics/geopolitics"
+        },
+        {
+          "internalId": "internal-2027-I-geopolitics-c",
+          "letter": "c",
+          "summary": "Phân biệt nhiệm vụ của IMF, World Bank và WTO.|Distinguish the missions of the IMF, World Bank and WTO.",
+          "source": "https://www.cfainstitute.org/sites/default/files/2027levelitopicoutline_online.pdf",
+          "pdfPage": 6,
+          "sections": [
+            "gp-institutions"
+          ],
+          "concepts": [
+            "gp-imf",
+            "gp-world-bank",
+            "gp-wto"
+          ],
+          "formulas": [],
+          "examples": [
+            "gp-institution-case"
+          ],
+          "questions": [
+            "gp-q08",
+            "gp-q09",
+            "gp-q10",
+            "gp-q11"
+          ],
+          "status": {
+            "content": "developed",
+            "numerical": "see-regression-evidence; not-independently-validated",
+            "academic": "not-independently-reviewed",
+            "browser": "see-module-checkpoint",
+            "coverage": "internally-mapped"
+          },
+          "lesson": "economics/geopolitics"
+        },
+        {
+          "internalId": "internal-2027-I-geopolitics-d",
+          "letter": "d",
+          "summary": "Nhận diện dạng rủi ro và cách phát triển của bất định địa chính trị.|Identify geopolitical risk forms and their development.",
+          "source": "https://www.cfainstitute.org/sites/default/files/2027levelitopicoutline_online.pdf",
+          "pdfPage": 6,
+          "sections": [
+            "gp-erratum",
+            "gp-risk-types",
+            "gp-scenarios"
+          ],
+          "concepts": [
+            "gp-event-risk",
+            "gp-signpost",
+            "gp-velocity"
+          ],
+          "formulas": [],
+          "examples": [
+            "gp-supply-case",
+            "gp-value-case"
+          ],
+          "questions": [
+            "gp-q12",
+            "gp-q13",
+            "gp-q14",
+            "gp-q15"
+          ],
+          "status": {
+            "content": "developed",
+            "numerical": "see-regression-evidence; not-independently-validated",
+            "academic": "not-independently-reviewed",
+            "browser": "see-module-checkpoint",
+            "coverage": "internally-mapped"
+          },
+          "lesson": "economics/geopolitics"
+        },
+        {
+          "internalId": "internal-2027-I-geopolitics-e",
+          "letter": "e",
+          "summary": "So sánh công cụ an ninh, kinh tế và tài chính cùng kênh tác động.|Compare security, economic and financial instruments and transmission.",
+          "source": "https://www.cfainstitute.org/sites/default/files/2027levelitopicoutline_online.pdf",
+          "pdfPage": 6,
+          "sections": [
+            "gp-tools",
+            "gp-firm-map"
+          ],
+          "concepts": [
+            "gp-fragmentation",
+            "gp-velocity"
+          ],
+          "formulas": [
+            "gp-disruption-cost"
+          ],
+          "examples": [
+            "gp-supply-case",
+            "gp-value-case"
+          ],
+          "questions": [
+            "gp-q16",
+            "gp-q17",
+            "gp-q18",
+            "gp-q19"
+          ],
+          "status": {
+            "content": "developed",
+            "numerical": "see-regression-evidence; not-independently-validated",
+            "academic": "not-independently-reviewed",
+            "browser": "see-module-checkpoint",
+            "coverage": "internally-mapped"
+          },
+          "lesson": "economics/geopolitics"
+        },
+        {
+          "internalId": "internal-2027-I-geopolitics-f",
+          "letter": "f",
+          "summary": "Chuyển rủi ro địa chính trị thành phân tích securities, portfolio và suitability.|Translate geopolitical risks into security, portfolio and suitability analysis.",
+          "source": "https://www.cfainstitute.org/sites/default/files/2027levelitopicoutline_online.pdf",
+          "pdfPage": 6,
+          "sections": [
+            "gp-scenarios",
+            "gp-firm-map",
+            "gp-valuation",
+            "gp-portfolio"
+          ],
+          "concepts": [
+            "gp-signpost",
+            "gp-velocity",
+            "gp-event-risk"
+          ],
+          "formulas": [
+            "gp-scenario-value",
+            "gp-disruption-cost"
+          ],
+          "examples": [
+            "gp-supply-case",
+            "gp-value-case"
+          ],
+          "questions": [
+            "gp-q20",
+            "gp-q21",
+            "gp-q22",
+            "gp-q23",
+            "gp-q24"
+          ],
+          "status": {
+            "content": "developed",
+            "numerical": "see-regression-evidence; not-independently-validated",
+            "academic": "not-independently-reviewed",
+            "browser": "see-module-checkpoint",
+            "coverage": "internally-mapped"
+          },
+          "lesson": "economics/geopolitics"
+        }
+      ],
+      "validation": {
+        "schema": "see-tests/curriculum-modules.test.cjs",
+        "numerical": "see-tests/economics-numerics.test.cjs; sampled question and case recomputations, not independent academic validation",
+        "academic": "pending-independent-review",
+        "browser": "see-CURRICULUM-ROADMAP.md"
+      }
+    },
+    {
+      "level": "I",
+      "subject": "economics",
+      "module": "International Trade",
+      "lesson": "economics/international-trade",
+      "source": "https://www.cfainstitute.org/sites/default/files/2027levelitopicoutline_online.pdf",
+      "pdfPage": 6,
+      "errataSource": "https://www.cfainstitute.org/sites/default/files/docs/programs/cfa-program/candidate-resources/2027-cfa-program-level-1-notice.pdf",
+      "outcomes": [
+        {
+          "internalId": "internal-2027-I-international-trade-a",
+          "letter": "a",
+          "summary": "Giải thích lợi ích tổng thể và chi phí phân phối/điều chỉnh của thương mại.|Explain aggregate gains and distributional/adjustment costs of trade.",
+          "source": "https://www.cfainstitute.org/sites/default/files/2027levelitopicoutline_online.pdf",
+          "pdfPage": 6,
+          "sections": [
+            "tr-opportunity",
+            "tr-ppc",
+            "tr-gains",
+            "tr-strategy"
+          ],
+          "concepts": [
+            "tr-comparative",
+            "tr-opportunity-cost"
+          ],
+          "formulas": [
+            "tr-opportunity-ratio"
+          ],
+          "examples": [
+            "tr-comparative-case",
+            "tr-diversion-case"
+          ],
+          "questions": [
+            "tr-q01",
+            "tr-q02",
+            "tr-q03",
+            "tr-q04",
+            "tr-q05",
+            "tr-q06"
+          ],
+          "status": {
+            "content": "developed",
+            "numerical": "see-regression-evidence; not-independently-validated",
+            "academic": "not-independently-reviewed",
+            "browser": "see-module-checkpoint",
+            "coverage": "internally-mapped"
+          },
+          "lesson": "economics/international-trade"
+        },
+        {
+          "internalId": "internal-2027-I-international-trade-b",
+          "letter": "b",
+          "summary": "So sánh tariffs, quotas, export subsidies và các hệ quả kinh tế.|Compare tariffs, quotas, export subsidies and their economic effects.",
+          "source": "https://www.cfainstitute.org/sites/default/files/2027levelitopicoutline_online.pdf",
+          "pdfPage": 6,
+          "sections": [
+            "tr-tariff",
+            "tr-welfare",
+            "tr-quota",
+            "tr-subsidy",
+            "tr-business"
+          ],
+          "concepts": [
+            "tr-tariff",
+            "tr-quota",
+            "tr-quota-rent",
+            "tr-deadweight"
+          ],
+          "formulas": [
+            "tr-imports",
+            "tr-tariff-revenue",
+            "tr-tariff-dwl",
+            "tr-subsidy-cost"
+          ],
+          "examples": [
+            "tr-tariff-case"
+          ],
+          "questions": [
+            "tr-q07",
+            "tr-q08",
+            "tr-q09",
+            "tr-q10",
+            "tr-q11",
+            "tr-q12",
+            "tr-q13",
+            "tr-q14"
+          ],
+          "status": {
+            "content": "developed",
+            "numerical": "see-regression-evidence; not-independently-validated",
+            "academic": "not-independently-reviewed",
+            "browser": "see-module-checkpoint",
+            "coverage": "internally-mapped"
+          },
+          "lesson": "economics/international-trade"
+        },
+        {
+          "internalId": "internal-2027-I-international-trade-c",
+          "letter": "c",
+          "summary": "Phân biệt động cơ và mức độ hội nhập của trade blocs, common markets và economic unions.|Distinguish trading-bloc motives and degrees of economic integration.",
+          "source": "https://www.cfainstitute.org/sites/default/files/2027levelitopicoutline_online.pdf",
+          "pdfPage": 6,
+          "sections": [
+            "tr-blocs",
+            "tr-creation",
+            "tr-strategy"
+          ],
+          "concepts": [
+            "tr-fta",
+            "tr-customs-union",
+            "tr-diversion"
+          ],
+          "formulas": [],
+          "examples": [
+            "tr-diversion-case"
+          ],
+          "questions": [
+            "tr-q15",
+            "tr-q16",
+            "tr-q17",
+            "tr-q18",
+            "tr-q19",
+            "tr-q20"
+          ],
+          "status": {
+            "content": "developed",
+            "numerical": "see-regression-evidence; not-independently-validated",
+            "academic": "not-independently-reviewed",
+            "browser": "see-module-checkpoint",
+            "coverage": "internally-mapped"
+          },
+          "lesson": "economics/international-trade"
+        }
+      ],
+      "validation": {
+        "schema": "see-tests/curriculum-modules.test.cjs",
+        "numerical": "see-tests/economics-numerics.test.cjs; sampled question and case recomputations, not independent academic validation",
+        "academic": "pending-independent-review",
+        "browser": "see-CURRICULUM-ROADMAP.md"
+      }
+    },
+    {
+      "level": "I",
+      "subject": "economics",
+      "module": "Capital Flows and the FX Market",
+      "lesson": "economics/capital-flows-fx",
+      "source": "https://www.cfainstitute.org/sites/default/files/2027levelitopicoutline_online.pdf",
+      "pdfPage": 6,
+      "errataSource": "https://www.cfainstitute.org/sites/default/files/docs/programs/cfa-program/candidate-resources/2027-cfa-program-level-1-notice.pdf",
+      "outcomes": [
+        {
+          "internalId": "internal-2027-I-capital-flows-fx-a",
+          "letter": "a",
+          "summary": "Mô tả market/participants, phân biệt danh nghĩa–real và tính thay đổi giá trị tiền tệ đúng chiều.|Explain participants and functions, nominal/real rates and directional currency changes.",
+          "source": "https://www.cfainstitute.org/sites/default/files/2027levelitopicoutline_online.pdf",
+          "pdfPage": 6,
+          "sections": [
+            "cf-market",
+            "cf-quote",
+            "cf-inverse",
+            "cf-real",
+            "cf-flows",
+            "cf-investment"
+          ],
+          "concepts": [
+            "cf-domestic-quote",
+            "cf-reciprocal",
+            "cf-real-rate"
+          ],
+          "formulas": [
+            "cf-foreign-change",
+            "cf-domestic-change",
+            "cf-real-index"
+          ],
+          "examples": [
+            "cf-quote-case",
+            "cf-real-case"
+          ],
+          "questions": [
+            "cf-q01",
+            "cf-q02",
+            "cf-q03",
+            "cf-q04",
+            "cf-q05",
+            "cf-q06",
+            "cf-q07"
+          ],
+          "status": {
+            "content": "developed",
+            "numerical": "see-regression-evidence; not-independently-validated",
+            "academic": "not-independently-reviewed",
+            "browser": "see-module-checkpoint",
+            "coverage": "internally-mapped"
+          },
+          "lesson": "economics/capital-flows-fx"
+        },
+        {
+          "internalId": "internal-2027-I-capital-flows-fx-b",
+          "letter": "b",
+          "summary": "So sánh exchange-rate regimes và truyền dẫn qua trade/dòng vốn.|Compare regimes and their transmission through trade and capital flows.",
+          "source": "https://www.cfainstitute.org/sites/default/files/2027levelitopicoutline_online.pdf",
+          "pdfPage": 6,
+          "sections": [
+            "cf-flows",
+            "cf-regimes",
+            "cf-peg",
+            "cf-trade-effect",
+            "cf-balance-sheet",
+            "cf-investment"
+          ],
+          "concepts": [
+            "cf-currency-board",
+            "cf-peg",
+            "cf-mismatch",
+            "cf-sudden-stop"
+          ],
+          "formulas": [
+            "cf-domestic-return"
+          ],
+          "examples": [
+            "cf-real-case",
+            "cf-cfo-case"
+          ],
+          "questions": [
+            "cf-q08",
+            "cf-q09",
+            "cf-q10",
+            "cf-q11",
+            "cf-q12",
+            "cf-q13",
+            "cf-q14"
+          ],
+          "status": {
+            "content": "developed",
+            "numerical": "see-regression-evidence; not-independently-validated",
+            "academic": "not-independently-reviewed",
+            "browser": "see-module-checkpoint",
+            "coverage": "internally-mapped"
+          },
+          "lesson": "economics/capital-flows-fx"
+        },
+        {
+          "internalId": "internal-2027-I-capital-flows-fx-c",
+          "letter": "c",
+          "summary": "Giải thích mục tiêu và đánh đổi của hạn chế dòng vốn.|Explain objectives and trade-offs of capital restrictions.",
+          "source": "https://www.cfainstitute.org/sites/default/files/2027levelitopicoutline_online.pdf",
+          "pdfPage": 6,
+          "sections": [
+            "cf-controls",
+            "cf-costs",
+            "cf-investment"
+          ],
+          "concepts": [
+            "cf-controls",
+            "cf-sudden-stop"
+          ],
+          "formulas": [],
+          "examples": [
+            "cf-cfo-case"
+          ],
+          "questions": [
+            "cf-q15",
+            "cf-q16",
+            "cf-q17",
+            "cf-q18",
+            "cf-q19",
+            "cf-q20"
+          ],
+          "status": {
+            "content": "developed",
+            "numerical": "see-regression-evidence; not-independently-validated",
+            "academic": "not-independently-reviewed",
+            "browser": "see-module-checkpoint",
+            "coverage": "internally-mapped"
+          },
+          "lesson": "economics/capital-flows-fx"
+        }
+      ],
+      "validation": {
+        "schema": "see-tests/curriculum-modules.test.cjs",
+        "numerical": "see-tests/economics-numerics.test.cjs; sampled question and case recomputations, not independent academic validation",
+        "academic": "pending-independent-review",
+        "browser": "see-CURRICULUM-ROADMAP.md"
+      }
+    },
+    {
+      "level": "I",
+      "subject": "economics",
+      "module": "Exchange Rate Calculations",
+      "lesson": "economics/exchange-rate-calculations",
+      "source": "https://www.cfainstitute.org/sites/default/files/2027levelitopicoutline_online.pdf",
+      "pdfPage": 7,
+      "errataSource": "https://www.cfainstitute.org/sites/default/files/docs/programs/cfa-program/candidate-resources/2027-cfa-program-level-1-notice.pdf",
+      "outcomes": [
+        {
+          "internalId": "internal-2027-I-exchange-rate-calculations-a",
+          "letter": "a",
+          "summary": "Tính và diễn giải cross-rates với đơn vị rõ; dùng đúng phía báo giá khi cần.|Calculate and interpret cross-rates with explicit units and executable sides where relevant.",
+          "source": "https://www.cfainstitute.org/sites/default/files/2027levelitopicoutline_online.pdf",
+          "pdfPage": 7,
+          "sections": [
+            "xc-units",
+            "xc-bidask",
+            "xc-cross-spread",
+            "xc-arbitrage",
+            "xc-cfo"
+          ],
+          "concepts": [
+            "xc-cross",
+            "xc-bid-ask"
+          ],
+          "formulas": [
+            "xc-cross-rate"
+          ],
+          "examples": [
+            "xc-cross-case",
+            "xc-budget-case"
+          ],
+          "questions": [
+            "xc-q01",
+            "xc-q02",
+            "xc-q03",
+            "xc-q04",
+            "xc-q05",
+            "xc-q06",
+            "xc-q07",
+            "xc-q08",
+            "xc-q09",
+            "xc-q10",
+            "xc-q24"
+          ],
+          "status": {
+            "content": "developed",
+            "numerical": "see-regression-evidence; not-independently-validated",
+            "academic": "not-independently-reviewed",
+            "browser": "see-module-checkpoint",
+            "coverage": "internally-mapped"
+          },
+          "lesson": "economics/exchange-rate-calculations"
+        },
+        {
+          "internalId": "internal-2027-I-exchange-rate-calculations-b",
+          "letter": "b",
+          "summary": "Giải thích spot–forward–interest replication, tính forward/points/premium và phân biệt với dự báo spot.|Explain spot–forward–interest replication, calculate forwards/points/premiums and distinguish them from forecasts.",
+          "source": "https://www.cfainstitute.org/sites/default/files/2027levelitopicoutline_online.pdf",
+          "pdfPage": 7,
+          "sections": [
+            "xc-forward-price",
+            "xc-cip",
+            "xc-direction",
+            "xc-points",
+            "xc-time",
+            "xc-arb-forward",
+            "xc-cfo"
+          ],
+          "concepts": [
+            "xc-cip",
+            "xc-forward-points",
+            "xc-forward-premium",
+            "xc-basis",
+            "xc-hedge-notional"
+          ],
+          "formulas": [
+            "xc-forward-simple",
+            "xc-forward-effective",
+            "xc-points-rate",
+            "xc-period-premium",
+            "xc-annual-premium",
+            "xc-hedged-cost"
+          ],
+          "examples": [
+            "xc-cip-case",
+            "xc-budget-case"
+          ],
+          "questions": [
+            "xc-q11",
+            "xc-q12",
+            "xc-q13",
+            "xc-q14",
+            "xc-q15",
+            "xc-q16",
+            "xc-q17",
+            "xc-q18",
+            "xc-q19",
+            "xc-q20",
+            "xc-q21",
+            "xc-q22",
+            "xc-q23"
+          ],
+          "status": {
+            "content": "developed",
+            "numerical": "see-regression-evidence; not-independently-validated",
+            "academic": "not-independently-reviewed",
+            "browser": "see-module-checkpoint",
+            "coverage": "internally-mapped"
+          },
+          "lesson": "economics/exchange-rate-calculations"
+        }
+      ],
+      "validation": {
+        "schema": "see-tests/curriculum-modules.test.cjs",
+        "numerical": "see-tests/economics-numerics.test.cjs; sampled question and case recomputations, not independent academic validation",
+        "academic": "pending-independent-review",
+        "browser": "see-CURRICULUM-ROADMAP.md"
+      }
+    }
+  ]
+}
