@@ -241,9 +241,9 @@ window.CFA_CURRICULUM_AUDIT={
         {
           "key": "fsa-long-assets",
           "title": "Phân tích tài sản dài hạn|Long-term asset analysis",
-          "status": "partial",
+          "status": "developed",
           "unit": "assets-debt",
-          "next": "Đợt 17: impairment, derecognition, PPE/intangible disclosures và ratio effects.|Batch 17: impairment, derecognition, PPE/intangible disclosures and ratio effects."
+          "next": "Đợt 17: 3 LOS, IAS16/36/38, depreciation, impairment, derecognition, disclosures và 36 câu; còn kiểm định độc lập.|Batch 17: three outcomes, depreciation, impairment, derecognition, disclosures and 36 questions; independent validation pending."
         },
         {
           "key": "fsa-debt-tax",
@@ -571,5 +571,5 @@ window.CFA_CURRICULUM_AUDIT={
     "psm": "https://www.cfainstitute.org/programs/cfa-program/candidate-resources/practical-skills-modules",
     "errata": "https://www.cfainstitute.org/programs/candidate-resources/submit-errata"
   },
-  "stage": "batch-16"
+  "stage": "batch-17"
 };

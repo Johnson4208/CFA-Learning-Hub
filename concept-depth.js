@@ -14256,5 +14256,652 @@ window.CFA_CONCEPT_DEPTH=[
       ]
     ],
     "crossLink": true
+  },
+  {
+    "course": "fsa",
+    "lesson": "assets-debt",
+    "id": "fsa-ppe-recognition",
+    "title": "PPE recognition · Ghi nhận tài sản hữu hình|PPE recognition",
+    "preview": "Tài sản tangible dùng nhiều kỳ, phải thỏa recognition criteria; cost gồm eligible direct preparation.|Tangible multi-period assets subject to recognition criteria; cost includes eligible preparation.",
+    "text": "Tài sản tangible dùng nhiều kỳ, phải thỏa recognition criteria; cost gồm eligible direct preparation.|Tangible multi-period assets subject to recognition criteria; cost includes eligible preparation.",
+    "example": "Machine initial cost115.|Machine initial cost115.",
+    "aliases": [
+      "PPE recognition",
+      "initial cost"
+    ],
+    "related": [
+      "ppe-detail"
+    ],
+    "refs": [
+      [
+        "Study reference",
+        "https://www.ifrs.org/issued-standards/list-of-standards/ias-16-property-plant-and-equipment/"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "fsa",
+    "lesson": "assets-debt",
+    "id": "fsa-restoration-obligation",
+    "title": "Restoration obligation · Nghĩa vụ tháo dỡ phục hồi|Restoration obligation",
+    "preview": "PV nghĩa vụ đủ điều kiện ghi liability và phần cost của PPE, không phải immediate cash.|PV of qualifying obligation recognized as liability and PPE cost, not immediate cash.",
+    "text": "PV nghĩa vụ đủ điều kiện ghi liability và phần cost của PPE, không phải immediate cash.|PV of qualifying obligation recognized as liability and PPE cost, not immediate cash.",
+    "example": "Dismantling PV10.|Dismantling PV10.",
+    "aliases": [
+      "restoration obligation",
+      "dismantling obligation"
+    ],
+    "related": [
+      "fsa-provision"
+    ],
+    "refs": [
+      [
+        "Study reference",
+        "https://www.ifrs.org/issued-standards/list-of-standards/ias-16-property-plant-and-equipment/"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "fsa",
+    "lesson": "assets-debt",
+    "id": "fsa-available-for-use",
+    "title": "Available for use · Sẵn sàng sử dụng|Available for use",
+    "preview": "Asset đã ở location/condition cần cho intended operation; bắt đầu depreciation.|Asset is in location/condition necessary for intended operation; depreciation begins.",
+    "text": "Asset đã ở location/condition cần cho intended operation; bắt đầu depreciation.|Asset is in location/condition necessary for intended operation; depreciation begins.",
+    "example": "Machine installed, ready but idle.|Installed ready machine, temporarily idle.",
+    "aliases": [
+      "available for use"
+    ],
+    "related": [
+      "fsa-ppe-recognition"
+    ],
+    "refs": [
+      [
+        "Study reference",
+        "https://www.ifrs.org/issued-standards/list-of-standards/ias-16-property-plant-and-equipment/"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "fsa",
+    "lesson": "assets-debt",
+    "id": "fsa-component-depreciation",
+    "title": "Component depreciation · Khấu hao bộ phận|Component depreciation",
+    "preview": "Significant components with different useful lives depreciated separately under IAS16.|Significant components with differing lives depreciated separately under IAS16.",
+    "text": "Significant components with different useful lives depreciated separately under IAS16.|Significant components with differing lives depreciated separately under IAS16.",
+    "example": "Engine80/8 + frame120/20 =16.|Engine80/8 + frame120/20 =16.",
+    "aliases": [
+      "component depreciation",
+      "major inspection"
+    ],
+    "related": [
+      "ppe-detail"
+    ],
+    "refs": [
+      [
+        "Study reference",
+        "https://www.ifrs.org/issued-standards/list-of-standards/ias-16-property-plant-and-equipment/"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "fsa",
+    "lesson": "assets-debt",
+    "id": "fsa-depreciable-amount",
+    "title": "Depreciable amount · Giá trị phải khấu hao|Depreciable amount",
+    "preview": "Cost or substituted amount less residual value.|Cost or substituted amount less residual value.",
+    "text": "Cost or substituted amount less residual value.|Cost or substituted amount less residual value.",
+    "example": "120−20=100.|120−20=100.",
+    "aliases": [
+      "depreciable amount",
+      "depreciable base"
+    ],
+    "related": [
+      "depreciation-impairment"
+    ],
+    "refs": [
+      [
+        "Study reference",
+        "https://www.ifrs.org/issued-standards/list-of-standards/ias-16-property-plant-and-equipment/"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "fsa",
+    "lesson": "assets-debt",
+    "id": "fsa-residual-value",
+    "title": "Residual value · Giá trị còn lại ước tính|Residual value",
+    "preview": "Estimated current net disposal proceeds if at end-life age/condition.|Estimated current net disposal proceeds at expected end-life age/condition.",
+    "text": "Estimated current net disposal proceeds if at end-life age/condition.|Estimated current net disposal proceeds at expected end-life age/condition.",
+    "example": "Cost120, residual20.|Cost120, residual20.",
+    "aliases": [
+      "residual value",
+      "salvage value"
+    ],
+    "related": [
+      "fsa-depreciable-amount"
+    ],
+    "refs": [
+      [
+        "Study reference",
+        "https://www.ifrs.org/issued-standards/list-of-standards/ias-16-property-plant-and-equipment/"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "fsa",
+    "lesson": "assets-debt",
+    "id": "fsa-useful-life",
+    "title": "Useful life · Thời gian hữu ích|Useful life",
+    "preview": "Expected entity use period or output, distinct from physical/legal life.|Expected entity use period or output, distinct from physical/legal life.",
+    "text": "Expected entity use period or output, distinct from physical/legal life.|Expected entity use period or output, distinct from physical/legal life.",
+    "example": "Machine usable for five years by entity.|Machine usable for five years by entity.",
+    "aliases": [
+      "useful life",
+      "remaining life"
+    ],
+    "related": [
+      "fsa-residual-value"
+    ],
+    "refs": [
+      [
+        "Study reference",
+        "https://www.ifrs.org/issued-standards/list-of-standards/ias-16-property-plant-and-equipment/"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "fsa",
+    "lesson": "assets-debt",
+    "id": "fsa-accumulated-depreciation",
+    "title": "Accumulated depreciation · Khấu hao lũy kế|Accumulated depreciation",
+    "preview": "Cumulative depreciation contra asset, not cash reserve.|Cumulative depreciation contra asset, not a cash reserve.",
+    "text": "Cumulative depreciation contra asset, not cash reserve.|Cumulative depreciation contra asset, not a cash reserve.",
+    "example": "Cost120 less accumulated70.|Cost120 less accumulated70.",
+    "aliases": [
+      "accumulated depreciation"
+    ],
+    "related": [
+      "fsa-depreciable-amount"
+    ],
+    "refs": [
+      [
+        "Study reference",
+        "https://www.ifrs.org/issued-standards/list-of-standards/ias-16-property-plant-and-equipment/"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "fsa",
+    "lesson": "assets-debt",
+    "id": "fsa-straight-line",
+    "title": "Straight-line depreciation · Khấu hao đường thẳng|Straight-line depreciation",
+    "preview": "Depreciable amount / useful life when even consumption.|Depreciable amount divided by life for even consumption.",
+    "text": "Depreciable amount / useful life when even consumption.|Depreciable amount divided by life for even consumption.",
+    "example": "100/5=20.|100/5=20.",
+    "aliases": [
+      "straight-line",
+      "straight-line depreciation"
+    ],
+    "related": [
+      "fsa-useful-life"
+    ],
+    "refs": [
+      [
+        "Study reference",
+        "https://www.ifrs.org/issued-standards/list-of-standards/ias-16-property-plant-and-equipment/"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "fsa",
+    "lesson": "assets-debt",
+    "id": "fsa-declining-balance",
+    "title": "Double declining balance · Khấu hao số dư giảm dần kép|Double declining balance",
+    "preview": "Twice straight-line rate on opening carrying, capped at residual in simplified schedule.|Twice straight-line rate on opening carrying, capped at residual in simplified schedule.",
+    "text": "Twice straight-line rate on opening carrying, capped at residual in simplified schedule.|Twice straight-line rate on opening carrying, capped at residual in simplified schedule.",
+    "example": "120×40%=48.|120×40%=48.",
+    "aliases": [
+      "double declining balance",
+      "DDB",
+      "declining balance"
+    ],
+    "related": [
+      "fsa-straight-line"
+    ],
+    "refs": [
+      [
+        "Study reference",
+        "https://www.ifrs.org/issued-standards/list-of-standards/ias-16-property-plant-and-equipment/"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "fsa",
+    "lesson": "assets-debt",
+    "id": "fsa-units-production",
+    "title": "Units of production · Khấu hao theo sản lượng|Units of production",
+    "preview": "Depreciable amount / total expected units × actual units.|Depreciable amount divided by expected units times actual units.",
+    "text": "Depreciable amount / total expected units × actual units.|Depreciable amount divided by expected units times actual units.",
+    "example": "100/50000×8000=16.|100/50000×8000=16.",
+    "aliases": [
+      "units of production",
+      "units-of-production"
+    ],
+    "related": [
+      "fsa-depreciable-amount"
+    ],
+    "refs": [
+      [
+        "Study reference",
+        "https://www.ifrs.org/issued-standards/list-of-standards/ias-16-property-plant-and-equipment/"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "fsa",
+    "lesson": "assets-debt",
+    "id": "fsa-cost-model",
+    "title": "Cost model · Mô hình giá gốc|Cost model",
+    "preview": "Carrying cost net accumulated depreciation and impairment.|Cost net accumulated depreciation and impairment.",
+    "text": "Carrying cost net accumulated depreciation and impairment.|Cost net accumulated depreciation and impairment.",
+    "example": "120−70−10=40.|120−70−10=40.",
+    "aliases": [
+      "cost model",
+      "historical cost model"
+    ],
+    "related": [
+      "fsa-accumulated-depreciation"
+    ],
+    "refs": [
+      [
+        "Study reference",
+        "https://www.ifrs.org/issued-standards/list-of-standards/ias-16-property-plant-and-equipment/"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "fsa",
+    "lesson": "assets-debt",
+    "id": "fsa-revaluation-model",
+    "title": "Revaluation model · Mô hình đánh giá lại|Revaluation model",
+    "preview": "Eligible whole class measured at revalued amount, updated sufficiently regularly.|Eligible whole class measured at revalued amount, updated sufficiently regularly.",
+    "text": "Eligible whole class measured at revalued amount, updated sufficiently regularly.|Eligible whole class measured at revalued amount, updated sufficiently regularly.",
+    "example": "Carrying80 → FV110.|Carrying80 → FV110.",
+    "aliases": [
+      "revaluation model",
+      "revaluation"
+    ],
+    "related": [
+      "fsa-cost-model"
+    ],
+    "refs": [
+      [
+        "Study reference",
+        "https://www.ifrs.org/issued-standards/list-of-standards/ias-16-property-plant-and-equipment/"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "fsa",
+    "lesson": "assets-debt",
+    "id": "fsa-revaluation-surplus",
+    "title": "Revaluation surplus · Thặng dư đánh giá lại|Revaluation surplus",
+    "preview": "Equity accumulation of qualifying OCI revaluation increases; decrease offsets same-asset surplus first.|Equity accumulation of qualifying OCI revaluation gains; declines offset same-asset surplus first.",
+    "text": "Equity accumulation of qualifying OCI revaluation increases; decrease offsets same-asset surplus first.|Equity accumulation of qualifying OCI revaluation gains; declines offset same-asset surplus first.",
+    "example": "OCI30 then decrease45: OCI−30, P/L−15.|OCI30 then decrease45: OCI−30, P/L−15.",
+    "aliases": [
+      "revaluation surplus",
+      "revaluation decrease"
+    ],
+    "related": [
+      "fsa-revaluation-model"
+    ],
+    "refs": [
+      [
+        "Study reference",
+        "https://www.ifrs.org/issued-standards/list-of-standards/ias-16-property-plant-and-equipment/"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "fsa",
+    "lesson": "assets-debt",
+    "id": "fsa-impairment-indicator",
+    "title": "Impairment indicator · Dấu hiệu suy giảm|Impairment indicator",
+    "preview": "Evidence triggers asset/CGU testing under relevant standard; annual tests also apply to selected assets.|Evidence triggers applicable asset/CGU testing; annual tests also apply to selected assets.",
+    "text": "Evidence triggers asset/CGU testing under relevant standard; annual tests also apply to selected assets.|Evidence triggers applicable asset/CGU testing; annual tests also apply to selected assets.",
+    "example": "Obsolescence, damage, falling demand.|Obsolescence, damage, falling demand.",
+    "aliases": [
+      "impairment indicator",
+      "impairment indicators",
+      "obsolescence"
+    ],
+    "related": [
+      "depreciation-impairment"
+    ],
+    "refs": [
+      [
+        "Study reference",
+        "https://www.ifrs.org/issued-standards/list-of-standards/ias-36-impairment-of-assets/"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "fsa",
+    "lesson": "assets-debt",
+    "id": "fsa-value-in-use",
+    "title": "Value in use (VIU) · Giá trị sử dụng|Value in use (VIU)",
+    "preview": "Discounted entity-specific cash flows from use and ultimate disposal under IAS36.|Discounted entity-specific cash flows from use and ultimate disposal under IAS36.",
+    "text": "Discounted entity-specific cash flows from use and ultimate disposal under IAS36.|Discounted entity-specific cash flows from use and ultimate disposal under IAS36.",
+    "example": "VIU78 vs FVLCD85.|VIU78 vs FVLCD85.",
+    "aliases": [
+      "VIU",
+      "value in use"
+    ],
+    "related": [
+      "fsa-recoverable-amount"
+    ],
+    "refs": [
+      [
+        "Study reference",
+        "https://www.ifrs.org/issued-standards/list-of-standards/ias-36-impairment-of-assets/"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "fsa",
+    "lesson": "assets-debt",
+    "id": "fsa-fvlcd",
+    "title": "Fair value less costs of disposal · Giá trị hợp lý trừ chi phí thanh lý|Fair value less costs of disposal",
+    "preview": "Market-participant fair value net direct disposal costs, distinct from VIU.|Market-based fair value net direct disposal costs, distinct from VIU.",
+    "text": "Market-participant fair value net direct disposal costs, distinct from VIU.|Market-based fair value net direct disposal costs, distinct from VIU.",
+    "example": "FV88 less costs3 =85.|FV88 less costs3 =85.",
+    "aliases": [
+      "FVLCD",
+      "fair value less costs of disposal"
+    ],
+    "related": [
+      "fsa-value-in-use"
+    ],
+    "refs": [
+      [
+        "Study reference",
+        "https://www.ifrs.org/issued-standards/list-of-standards/ias-36-impairment-of-assets/"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "fsa",
+    "lesson": "assets-debt",
+    "id": "fsa-asc360-screen",
+    "title": "ASC 360 recoverability test · Kiểm tra khả năng thu hồi US GAAP|ASC 360 recoverability test",
+    "preview": "Held-and-used in-scope asset first compared against undiscounted cash flows; if fails use fair value loss.|In-scope held-and-used asset first compared against undiscounted flows; if failed measure loss to fair value.",
+    "text": "Held-and-used in-scope asset first compared against undiscounted cash flows; if fails use fair value loss.|In-scope held-and-used asset first compared against undiscounted flows; if failed measure loss to fair value.",
+    "example": "Carrying100, undiscounted110 passes.|Carrying100, undiscounted110 passes.",
+    "aliases": [
+      "recoverability test",
+      "undiscounted cash flows",
+      "ASC360",
+      "ASC 360"
+    ],
+    "related": [
+      "fsa-impairment-indicator"
+    ],
+    "refs": [
+      [
+        "Study reference",
+        "https://www.ey.com/content/dam/ey-unified-site/ey-com/en-us/technical/accountinglink/documents/ey-ifrs29495-261us-01-21-2026.pdf"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "fsa",
+    "lesson": "assets-debt",
+    "id": "fsa-impairment-reversal-cap",
+    "title": "Impairment reversal cap · Giới hạn hoàn nhập suy giảm|Impairment reversal cap",
+    "preview": "IAS36 eligible non-goodwill reversal cannot exceed hypothetical carrying without prior loss.|IAS36 eligible non-goodwill reversal capped at hypothetical no-impairment carrying.",
+    "text": "IAS36 eligible non-goodwill reversal cannot exceed hypothetical carrying without prior loss.|IAS36 eligible non-goodwill reversal capped at hypothetical no-impairment carrying.",
+    "example": "min(90,80)−56=24.|min(90,80)−56=24.",
+    "aliases": [
+      "impairment reversal",
+      "no-impairment carrying"
+    ],
+    "related": [
+      "fsa-recoverable-amount"
+    ],
+    "refs": [
+      [
+        "Study reference",
+        "https://www.ifrs.org/issued-standards/list-of-standards/ias-36-impairment-of-assets/"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "fsa",
+    "lesson": "assets-debt",
+    "id": "fsa-cgu-allocation-floor",
+    "title": "CGU allocation floor · Sàn phân bổ suy giảm CGU|CGU allocation floor",
+    "preview": "Individual asset floor highest of measurable FVLCD, determinable VIU and zero.|Individual floor highest of measurable FVLCD, determinable VIU and zero.",
+    "text": "Individual asset floor highest of measurable FVLCD, determinable VIU and zero.|Individual floor highest of measurable FVLCD, determinable VIU and zero.",
+    "example": "Residual loss allocated only above floor.|Residual loss allocated only above floor.",
+    "aliases": [
+      "CGU allocation",
+      "individual floors"
+    ],
+    "related": [
+      "fsa-cgu"
+    ],
+    "refs": [
+      [
+        "Study reference",
+        "https://www.ifrs.org/issued-standards/list-of-standards/ias-36-impairment-of-assets/"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "fsa",
+    "lesson": "assets-debt",
+    "id": "fsa-asset-disposal-gain",
+    "title": "Asset disposal gain or loss · Lãi lỗ thanh lý|Asset disposal gain or loss",
+    "preview": "Net disposal proceeds less carrying amount; different from total cash received.|Net disposal proceeds less carrying amount, distinct from total cash received.",
+    "text": "Net disposal proceeds less carrying amount; different from total cash received.|Net disposal proceeds less carrying amount, distinct from total cash received.",
+    "example": "45−40=5 gain.|45−40=5 gain.",
+    "aliases": [
+      "disposal gain",
+      "disposal loss",
+      "gain on disposal"
+    ],
+    "related": [
+      "fsa-disposal-proceeds"
+    ],
+    "refs": [
+      [
+        "Study reference",
+        "https://www.ifrs.org/issued-standards/list-of-standards/ias-16-property-plant-and-equipment/"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "fsa",
+    "lesson": "assets-debt",
+    "id": "fsa-held-for-sale",
+    "title": "Held for sale · Tài sản giữ để bán|Held for sale",
+    "preview": "Qualifying sale classification; lower of carrying and FVLCTS within scope, stop depreciation.|Qualifying sale classification; lower of carrying and FVLCTS within scope, stop depreciation.",
+    "text": "Qualifying sale classification; lower of carrying and FVLCTS within scope, stop depreciation.|Qualifying sale classification; lower of carrying and FVLCTS within scope, stop depreciation.",
+    "example": "80 vs 75−5 →70.|80 vs 75−5 →70.",
+    "aliases": [
+      "held for sale",
+      "held-for-sale"
+    ],
+    "related": [
+      "fsa-asset-disposal-gain"
+    ],
+    "refs": [
+      [
+        "Study reference",
+        "https://www.ifrs.org/issued-standards/list-of-standards/ifrs-5-non-current-assets-held-for-sale-and-discontinued-operations/"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "fsa",
+    "lesson": "assets-debt",
+    "id": "fsa-fvlcts",
+    "title": "Fair value less costs to sell · Giá trị hợp lý trừ chi phí bán|Fair value less costs to sell",
+    "preview": "Measurement input for eligible held-for-sale assets, distinct from use valuation.|Measurement input for eligible held-for-sale assets, distinct from use valuation.",
+    "text": "Measurement input for eligible held-for-sale assets, distinct from use valuation.|Measurement input for eligible held-for-sale assets, distinct from use valuation.",
+    "example": "75−5=70.|75−5=70.",
+    "aliases": [
+      "FVLCTS",
+      "fair value less costs to sell"
+    ],
+    "related": [
+      "fsa-held-for-sale"
+    ],
+    "refs": [
+      [
+        "Study reference",
+        "https://www.ifrs.org/issued-standards/list-of-standards/ifrs-5-non-current-assets-held-for-sale-and-discontinued-operations/"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "fsa",
+    "lesson": "assets-debt",
+    "id": "fsa-asset-average-age",
+    "title": "Average age of PPE · Tuổi bình quân tài sản|Average age of PPE",
+    "preview": "Approx accumulated depreciation/current annual depreciation for stable straight-line base.|Approximate accumulated depreciation/current depreciation for stable straight-line base.",
+    "text": "Approx accumulated depreciation/current annual depreciation for stable straight-line base.|Approximate accumulated depreciation/current depreciation for stable straight-line base.",
+    "example": "200/50=4 years.|200/50=4 years.",
+    "aliases": [
+      "average age",
+      "asset age"
+    ],
+    "related": [
+      "fsa-accumulated-depreciation"
+    ],
+    "refs": [
+      [
+        "Study reference",
+        "https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/analysis-of-long-term-assets"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "fsa",
+    "lesson": "assets-debt",
+    "id": "fsa-asset-total-life",
+    "title": "Estimated total useful life · Ước tính tổng tuổi hữu ích|Estimated total useful life",
+    "preview": "Approx depreciable cost/annual depreciation under stated stable assumptions.|Approximate depreciable cost/annual depreciation under stated stable assumptions.",
+    "text": "Approx depreciable cost/annual depreciation under stated stable assumptions.|Approximate depreciable cost/annual depreciation under stated stable assumptions.",
+    "example": "500/50=10 years, residual zero.|500/50=10 years, residual zero.",
+    "aliases": [
+      "total useful life",
+      "total life"
+    ],
+    "related": [
+      "fsa-asset-average-age"
+    ],
+    "refs": [
+      [
+        "Study reference",
+        "https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/analysis-of-long-term-assets"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "fsa",
+    "lesson": "assets-debt",
+    "id": "fsa-asset-remaining-life",
+    "title": "Estimated remaining useful life · Ước tính tuổi hữu ích còn lại|Estimated remaining useful life",
+    "preview": "Approx remaining depreciable amount/current depreciation for stable straight-line base.|Approximate remaining depreciable amount/current depreciation for stable straight-line base.",
+    "text": "Approx remaining depreciable amount/current depreciation for stable straight-line base.|Approximate remaining depreciable amount/current depreciation for stable straight-line base.",
+    "example": "300/50=6 years.|300/50=6 years.",
+    "aliases": [
+      "remaining useful life",
+      "remaining depreciable"
+    ],
+    "related": [
+      "fsa-asset-total-life"
+    ],
+    "refs": [
+      [
+        "Study reference",
+        "https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/analysis-of-long-term-assets"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "fsa",
+    "lesson": "assets-debt",
+    "id": "fsa-capex-depreciation",
+    "title": "CapEx to depreciation · Chi đầu tư trên khấu hao|CapEx to depreciation",
+    "preview": "Proxy comparing cash capital spending with accounting allocation, not a universal maintenance measure.|Proxy comparing cash capital spending with accounting allocation, not a universal maintenance measure.",
+    "text": "Proxy comparing cash capital spending with accounting allocation, not a universal maintenance measure.|Proxy comparing cash capital spending with accounting allocation, not a universal maintenance measure.",
+    "example": "30/50=.6.|30/50=.6.",
+    "aliases": [
+      "capex/depreciation",
+      "capex to depreciation"
+    ],
+    "related": [
+      "fsa-maintenance-capex"
+    ],
+    "refs": [
+      [
+        "Study reference",
+        "https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/analysis-of-long-term-assets"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "fsa",
+    "lesson": "assets-debt",
+    "id": "fsa-ipr-and-d",
+    "title": "Acquired in-process R&D · Nghiên cứu phát triển dở dang mua lại|Acquired in-process R&D",
+    "preview": "US business-combination acquired IPR&D generally fair value and indefinite-lived until completion/abandonment; asset acquisition differs.|US business-combination IPR&D generally fair value and indefinite-lived until completion/abandonment; asset acquisition differs.",
+    "text": "US business-combination acquired IPR&D generally fair value and indefinite-lived until completion/abandonment; asset acquisition differs.|US business-combination IPR&D generally fair value and indefinite-lived until completion/abandonment; asset acquisition differs.",
+    "example": "Acquired unfinished drug project.|Acquired unfinished drug project.",
+    "aliases": [
+      "in-process R&D",
+      "IPR&D"
+    ],
+    "related": [
+      "fsa-development-criteria"
+    ],
+    "refs": [
+      [
+        "Study reference",
+        "https://www.ey.com/content/dam/ey-unified-site/ey-com/en-us/technical/accountinglink/documents/ey-ifrs29495-261us-01-21-2026.pdf"
+      ]
+    ],
+    "crossLink": true
   }
 ];

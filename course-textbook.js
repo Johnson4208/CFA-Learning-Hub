@@ -6570,5 +6570,507 @@
     "explanation": "Inspect layer and price disclosures.|Inspect layer and price disclosures."
   }
 ]];inv.refs=[...new Set([...(inv.refs||[]),...["fsaInventory","fsaIAS2","fsaInventoryGAAP","fsaInventoryOutline","fsaInventoryErrata","fsaInventoryTax"]])];
+
+  // Batch 17: analysis of long-term assets.
+  Object.assign(sources,{"fsaLongAssets":["CFA Institute · Long-term assets","https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/analysis-of-long-term-assets"],"fsaIAS16":["IAS 16","https://www.ifrs.org/issued-standards/list-of-standards/ias-16-property-plant-and-equipment/"],"fsaIAS36":["IAS 36","https://www.ifrs.org/issued-standards/list-of-standards/ias-36-impairment-of-assets/"],"fsaIAS38":["IAS 38","https://www.ifrs.org/issued-standards/list-of-standards/ias-38-intangible-assets/"],"fsaIFRS5":["IFRS 5","https://www.ifrs.org/issued-standards/list-of-standards/ifrs-5-non-current-assets-held-for-sale-and-discontinued-operations/"],"fsaIFRS3":["IFRS 3","https://www.ifrs.org/issued-standards/list-of-standards/ifrs-3-business-combinations/"],"fsaLongGAAP":["EY · US GAAP and IFRS comparison","https://www.ey.com/content/dam/ey-unified-site/ey-com/en-us/technical/accountinglink/documents/ey-ifrs29495-261us-01-21-2026.pdf"]});
+  const longAssets=chapters.fsa['assets-debt'];longAssets.sections.push(...[
+  {
+    "title": "7.1 — Ghi nhận PPE và chi phí ban đầu|7.1 — PPE recognition and initial cost",
+    "text": "PPE là tài sản hữu hình dùng trong production, supply, rental hoặc administration qua nhiều kỳ. IAS 16 ghi nhận khi probable future benefits và cost đo đáng tin. Ví dụ machine invoice100, discount5, transport4, installation6, present value dismantling obligation10: initial cost115; training3 và advertising2 expense. Restoration obligation +10 là liability, không phải cash capex 10 ngay. Cost dừng capitalize khi asset ở location/condition cần để vận hành theo dự kiến; start depreciation khi available for use, không chờ sản xuất đủ công suất. Chi sửa chữa thường xuyên expense; replacement/major inspection đủ criteria capitalize và derecognize old component. Land và building tách; land thường không depreciate trừ useful life hữu hạn.|PPE is tangible property used for production, supply, rental or administration over multiple periods. IAS 16 recognition requires probable benefits and reliably measurable cost. Machine invoice100, discount5, transport4, installation6, PV dismantling obligation10: initial cost115; training3 and advertising2 are expenses. Restoration liability10 is not immediate cash capex. Capitalization ends when the asset is in the location and condition necessary for intended operation; depreciation begins when available for use, not at full production. Routine servicing is expensed; qualifying replacement/inspection is capitalized and the old component derecognized. Land and buildings are separate; land normally has no depreciation unless its life is limited."
+  },
+  {
+    "title": "7.2 — Ba nguồn hình thành tài sản vô hình|7.2 — Three sources of intangible assets",
+    "text": "So ba doanh nghiệp có cùng công nghệ: A mua patent riêng giá100; B research30, development trước đủ criteria20, sau đủ criteria50; C mua business giá150, fair value identifiable technology80, other identifiable net assets50, goodwill20, giả định mua 100%. Theo IFRS A recognize100, B expense50 và capitalize50, C recognize technology80 và goodwill20 riêng. Purchased intangible initial cost; internally developed IAS38 cần chứng minh đủ sáu điều kiện ở lượt 13; business combination nhận identifiable intangible tại acquisition-date fair value theo IFRS3, kể cả chưa recorded bởi target. US GAAP R&D thường expense, software exceptions; acquired in-process R&D trong business combination thường recognized at fair value và indefinite-lived đến completion/abandonment, asset acquisition khác. Không suy firm nhiều intangible recorded có technology tốt hơn.|Three firms with equivalent technology: A buys a patent for100; B spends research30, pre-criteria development20 and qualifying development50; C acquires a business for150 with identifiable technology fair value80, other net identifiable assets50 and goodwill20, assuming 100% acquisition. IFRS A recognizes100; B expenses50 and capitalizes50; C recognizes technology80 separately from goodwill20. Purchased intangibles use cost; internally developed assets require IAS38's six criteria described in batch13; business combinations recognize identifiable intangibles at acquisition-date fair value, even if absent from target books. US GAAP generally expenses R&D with software exceptions; business-combination acquired in-process R&D is generally recognized at fair value and indefinite-lived until completion/abandonment; asset acquisitions differ. Larger recorded intangibles do not prove superior technology."
+  },
+  {
+    "title": "7.3 — Depreciation, amortization và economic wear|7.3 — Depreciation, amortization and economic wear",
+    "text": "Depreciable amount=cost−residual value; depreciation là systematic allocation không phải mark-to-market hay cash reserve. Machine cost120, residual20, useful life5, available đầu năm: straight-line expense20 mỗi năm, carrying cuối năm1=100. Useful life là kỳ/production units entity dự kiến sử dụng, khác physical life và legal life. Residual value là ước tính disposal proceeds hiện tại nếu asset đã ở tuổi/condition cuối useful life, net disposal costs. IAS16 review life, residual và method ít nhất mỗi year-end; change từ new information xử lý prospective theo IAS8. Finite intangibles amortize; indefinite intangibles không amortize nhưng annual impairment test, không phải infinite life.|Depreciable amount=cost−residual value; depreciation is systematic allocation rather than market marking or a cash reserve. Machine cost120, residual20, life5, available at year-start: straight-line expense20 annually, first-year carrying100. Useful life is the entity's expected usage period/units, distinct from physical and legal life. Residual value estimates current disposal proceeds at expected end-of-life age/condition, net of disposal costs. IAS16 reviews life, residual and method at least annually; changes from new information are prospective under IAS8. Finite intangibles amortize; indefinite intangibles do not, but are tested annually for impairment."
+  },
+  {
+    "title": "7.4 — So sánh phương pháp khấu hao|7.4 — Depreciation methods",
+    "text": "Cùng machine120, residual20, life5: straight-line20/năm. Double declining balance (DDB) rate2/5=40% trên opening carrying: năm1 48, năm2 28,8, năm3 17,28, năm4 5,92 (cap tại residual20), năm5 0 theo convention minh họa không switch. Nếu policy switch to straight-line, schedule có thể khác. Units of production: estimated total50.000 units, year1 production8.000, rate100/50.000=.002 mỗi unit, expense16. Method phải phản ánh consumption pattern; không dùng revenue-based depreciation PPE theo IAS16. Tất cả schedule không vượt depreciable amount100; DDB cap prevents below residual. Accelerated depreciation làm NI thấp hơn sớm nhưng không tự đổi cash nếu tax method unchanged.|Same machine120, residual20, life5: straight-line20 yearly. DDB at2/5=40% of opening carrying: year1 48, year2 28.8, year3 17.28, year4 5.92 capped at residual20, year5 zero under illustrative no-switch convention. A switch-to-straight-line policy can differ. Units of production: expected50,000 units, year1 output8,000, rate100/50,000=.002 per unit, expense16. Match consumption pattern; IAS16 prohibits revenue-based PPE depreciation. Total expense cannot exceed depreciable100; cap DDB at residual. Accelerated depreciation reduces early profit but does not change cash if tax costing remains unchanged."
+  },
+  {
+    "title": "7.5 — Component depreciation và estimate change|7.5 — Component depreciation and estimate changes",
+    "text": "Aircraft cost200 gồm engine80 life8 và frame120 life20, residual0: component depreciation10+6=16/year theo IAS16 nếu significant parts có khác useful lives. Không lấy 200/20=10. Machine120 residual20 life5 sau2 năm carrying80; new remaining life4, revised residual8: future depreciation=(80−8)/4=18. Không restate prior depreciation20 nếu estimate cũ hợp lý. Nếu asset idle, depreciation thường tiếp tục (units-of-production có thể zero nếu không production); held for sale theo IFRS5 mới dừng theo criteria. Kiểm life changes có lý do kỹ thuật, không kết luận gian lận chỉ vì giảm depreciation.|Aircraft cost200 comprises engine80 life8 and frame120 life20, zero residual: component depreciation10+6=16 per year under IAS16 for significant parts with different lives, not 200/20=10. Machine120 residual20 life5 has carrying80 after two years; new remaining life4 and residual8 give future depreciation18. Do not restate valid prior estimates. Depreciation generally continues when idle (usage method may yield zero output expense); qualifying held-for-sale classification stops it under IFRS5. Examine technical support for life changes rather than assuming fraud."
+  },
+  {
+    "title": "7.6 — Cost model và revaluation model|7.6 — Cost and revaluation models",
+    "text": "Cost model=cost−accumulated depreciation−impairment. IFRS IAS16 permits revaluation for whole asset class if fair value reliably measurable; regular enough to avoid material differences. US GAAP ordinary PPE cost model, no routine upward revaluation. Asset carrying80, fair value110: upward30 normally OCI/revaluation surplus unless reversing prior P/L decrease for same asset. Later fair value65 from carrying110 (assume no intervening depreciation): decrease45, OCI −30 against existing surplus, P/L loss15. Later increase may reverse prior P/L loss first. Tax effects ignored. Revaluation itself no cash, raises asset/equity and subsequent depreciation; surplus may transfer directly to retained earnings as used/disposed, not recycle through P/L. IAS38 revaluation only active market, rare.|Cost model equals cost less accumulated depreciation and impairment. IAS16 permits revaluation of a whole class when fair value is reliably measurable, sufficiently regularly to prevent material differences. Ordinary US GAAP PPE uses cost, without routine upward revaluation. Carrying80, fair value110: increase30 normally OCI/surplus unless reversing prior same-asset P/L decrease. Then fair value65 from110 with no intervening depreciation: decrease45, OCI−30 against surplus, P/L loss15. Later increases may reverse prior P/L losses first. Ignore tax. Revaluation creates no cash but increases assets/equity and future depreciation; surplus may transfer directly to retained earnings as used/disposed, not through P/L. IAS38 revaluation requires an active market."
+  },
+  {
+    "title": "7.7 — IAS 36: dấu hiệu và phép đo impairment|7.7 — IAS 36 indicators and measurement",
+    "text": "External indicators: market value decline, technology/regulatory change, rate increases; internal: damage, obsolescence, worse performance or restructuring. Test when indicators exist; goodwill, indefinite-life intangible, intangible not yet available for use annual test plus indicators. Recoverable amount=max(value in use, fair value less costs of disposal). VIU discounted entity-specific cash flows from asset in current condition, excludes financing and income tax in IAS36 model; no double risk in cash flows/rate. FVLCD market-based net disposal costs. Carrying100, VIU78, FVLCD85 → recoverable85, loss15 for cost model, not22. If independent cash inflows not identifiable, use appropriate CGU. Inventory, financial assets and deferred taxes have other standards.|Indicators include falling market values, technology/regulatory changes, higher rates, damage, obsolescence or worse performance. Test on indicators; goodwill, indefinite-life and not-yet-available intangibles also annually. Recoverable amount=max(VIU,FVLCD). VIU discounts entity-specific use/disposal cash flows in current condition, excluding financing and income tax in IAS36 measurement; avoid double-counting risk. FVLCD uses market-based value net of disposal costs. Carrying100, VIU78, FVLCD85 → recoverable85, cost-model loss15, not22. If independent inflows are not identifiable, use the appropriate CGU. Inventory, financial assets and deferred tax follow other standards."
+  },
+  {
+    "title": "7.8 — US GAAP ASC 360: phép thử hai bước|7.8 — US GAAP ASC 360 two-step test",
+    "text": "Áp cho held-and-used PPE/finite-life intangibles thuộc scope ASC360, không áp cho mọi asset. Khi indicator: step1 carrying so undiscounted expected cash flows from use/disposition; nếu carrying vượt undiscounted flows thì step2 loss=carrying−fair value. Case A carrying100, undiscounted110, FV88, IFRS VIU78/FVLCD85: IFRS loss15, US GAAP không loss vì pass step1. Case B undiscounted90, FV80, IFRS VIU78/FVLCD77: US loss20; IFRS loss22. Không dùng discounted flows trong US recoverability screen; không lấy undiscounted flows làm write-down target. ASC350 goodwill và indefinite-lived intangibles có tests riêng, không áp ASC360 shortcut.|For held-and-used PPE/finite-life intangibles within ASC360, not all assets: on indicators compare carrying value with undiscounted expected use/disposal cash flows. If carrying exceeds them, measure loss as carrying less fair value. Case A carrying100, undiscounted110, FV88, IFRS VIU78/FVLCD85: IFRS loss15, US no loss because recoverability passes. Case B undiscounted90, FV80, IFRS VIU78/FVLCD77: US loss20, IFRS loss22. Do not discount the US screening flows or use their sum as the write-down target. ASC350 goodwill and indefinite-life intangible tests differ."
+  },
+  {
+    "title": "7.9 — Impairment reversal và khấu hao sau suy giảm|7.9 — Impairment reversal and subsequent depreciation",
+    "text": "Cost-model asset carrying100, remaining5 years, residual0, IAS36 recoverable70: loss30; next-year depreciation14, carrying56. Sau năm đó recoverable90; no-impairment carrying hypothetical80. Nếu có change in estimates supporting recovery, reversal=min(90,80)−56=24; carrying80, future depreciation80/4=20. Không reverse lên90. US GAAP held-and-used asset không reverse loss; carrying vẫn56 nếu no further impairment. Goodwill impairment không reverse theo IAS36. Revalued assets apply revaluation treatment as relevant. Reversal không tự tạo cash; update forecasts dựa evidence, không chỉ add-back accounting loss.|Cost-model asset carrying100, remaining five years, zero residual, recoverable70: loss30; following depreciation14, carrying56. Then recoverable90; without impairment carrying would be80. If changed estimates support reversal, min(90,80)−56=24, carrying80, future depreciation80/4=20. Do not restore to90. US held-and-used asset impairment is not reversed; carrying remains56 absent further impairment. IAS36 goodwill impairment is not reversed. Revalued assets follow applicable revaluation treatment. Reversals do not create cash; update forecasts using evidence."
+  },
+  {
+    "title": "7.10 — CGU, goodwill và giới hạn phân bổ|7.10 — CGU allocation and floors",
+    "text": "CGU carrying160 gồm goodwill30, machine80, other asset50, recoverable110: loss50. Allocate goodwill30 trước, residual20 pro rata 80:50 → machine loss12,3077, other7,6923, assuming no individual floors. Remaining assets67,6923 và42,3077. IAS36 không giảm individual asset dưới highest of measurable FVLCD, determinable VIU and zero; redistribute residual khi floor binds. Goodwill loss không reverse; other eligible assets có caps. US GAAP reporting unit goodwill khác CGU, test order và measurement khác, không bê nguyên case sang US.|CGU carrying160 comprises goodwill30, machine80 and other50, recoverable110: loss50. Allocate30 to goodwill first, remaining20 pro rata80:50 → losses12.3077 and7.6923 assuming no floors. Remaining67.6923 and42.3077. IAS36 individual assets are not reduced below highest of measurable FVLCD, determinable VIU and zero; redistribute when a floor binds. Goodwill losses are irreversible; other eligible assets have caps. US reporting-unit goodwill testing differs in order and measurement."
+  },
+  {
+    "title": "7.11 — Thanh lý và xóa ghi nhận|7.11 — Disposal and derecognition",
+    "text": "Derecognize PPE/intangible khi disposed hoặc không còn future benefits từ use/disposal. Machine cost120, accumulated depreciation70, impairment10 → carrying40. Gross sale cash48, selling costs3, net proceeds45: gain5. Remove gross asset120 và contra balances80, recognize net proceeds45 và gain5. Nếu fully cash and disposal costs paid, net investing cash45 (presentation subject to gross/net rules); indirect CFO subtract gain5 from NI, không subtract proceeds45. Abandonment no proceeds → loss40, noncash. Depreciate through disposal date unless held for sale. Gain thường không revenue từ ordinary business, exceptions for assets routinely sold after rental under IAS16.|Derecognize PPE/intangibles on disposal or when no future use/disposal benefits remain. Cost120, accumulated depreciation70, impairment10 → carrying40. Gross cash proceeds48, selling costs3, net45: gain5. Remove gross asset120 and contra balances80, record net proceeds45 and gain5. If entirely cash, net investing effect45 subject to gross/net presentation rules; indirect CFO removes gain5, not proceeds45. Abandonment with no proceeds produces noncash loss40. Depreciate until disposal unless held for sale. Gain generally not ordinary revenue; IAS16 has exceptions for routine sales of previously rented assets."
+  },
+  {
+    "title": "7.12 — Held for sale và discontinued operations|7.12 — Held for sale and discontinued operations",
+    "text": "IFRS5 khi carrying recovered principally through sale, asset available for immediate sale in present condition, sale highly probable, management committed, active marketing at reasonable price và normally expected within one year (exceptions). Measure immediately before classification under existing standards, then lower of carrying and FVLCTS for assets in measurement scope, cease depreciation/amortization, separately present. Carrying80, FV75, costs to sell5 →70, loss10; next recovery FVLCTS76 may recognize gain6 subject to cumulative impairment limits. Held-for-sale asset không tự discontinued operation; latter requires qualifying major component as batch12. Nếu plan no longer meets criteria, reclassify and apply IFRS5 measurement on exit. US ASC360 held-for-sale has separate rules from held-and-used.|IFRS5 applies when recovery is principally through sale, available for immediate sale as is, highly probable sale, management commitment, active marketing at reasonable price and ordinarily completion within a year subject to exceptions. Measure first under existing standards then lower of carrying and FVLCTS for in-scope assets, stop depreciation/amortization and present separately. Carrying80, FV75, selling costs5 →70, loss10; later FVLCTS76 may yield gain6 subject to cumulative impairment caps. Held for sale does not automatically mean discontinued operations; a qualifying major component is required. If criteria cease, reclassify using IFRS5 exit measurement. US ASC360 held-for-sale rules differ from held-and-used."
+  },
+  {
+    "title": "7.13 — Ảnh hưởng lên báo cáo và ratios|7.13 — Statement and ratio effects",
+    "text": "Case no tax: opening assets200, equity100, debt80; current-year NI30 before impairment, average assets200 and average equity100 before impairment. Year-end loss20 → closing assets/equity down20, NI10; revised averages190/90 assuming opening unchanged. ROA30/200=15% →10/190=5,26%; ROE30/100=30%→10/90=11,11%. Year-end D/E80/100=.8→80/80=1. Asset turnover sales300/avg assets200=1.5→300/190=1.579; higher turnover not improved operations. Next-year depreciation lower can mechanically boost NI; do not conclude future ROA direction without numerator/denominator. CFO unchanged under noncash/no tax assumption, reconcile loss add-back once; tax basis may create DTA or change cash tax.|No-tax case: opening assets200, equity100, debt80; current NI30 before impairment, average assets200 and equity100 before impairment. Year-end loss20 lowers closing assets/equity by20 and NI to10; revised averages190/90 assuming opening unchanged. ROA15% →5.26%; ROE30% →11.11%. Ending D/E .8 →1. Asset turnover sales300/200=1.5 →300/190=1.579, not improved operations. Lower future depreciation can mechanically increase income; future ROA direction depends on both numerator and denominator. CFO unchanged for noncash/no-tax loss, add back once; tax basis may create deferred or cash-tax effects."
+  },
+  {
+    "title": "7.14 — Đọc thuyết minh và roll-forward|7.14 — Disclosures and roll-forward",
+    "text": "Read gross carrying amount, accumulated depreciation/impairment, methods, lives/rates, additions, disposals, acquisitions, FX, revaluations, restrictions/pledges, commitments, impairment events and assumptions. Example opening net PPE100, cash additions30, noncash lease15, acquisition10, disposal carrying12, depreciation20, impairment5, FX−3 → closing115. CapEx cash30 không phải ΔPPE15 hay total additions55. For intangibles separate finite/indefinite, internally generated vs other where required, amortization, R&D expense, significant individual items and commitments. For revalued assets examine date, valuation inputs and surplus. Reconcile notes to balance sheet, income and cash flow; check currency and consolidation scope.|Read gross cost, accumulated depreciation/impairment, methods, lives/rates, additions, disposals, acquisitions, FX, revaluations, restrictions/pledges, commitments, impairment events and assumptions. Opening net PPE100, cash additions30, noncash lease15, acquisition10, disposal carrying12, depreciation20, impairment5, FX−3 → closing115. Cash capex30 is neither PPE change15 nor total additions55. For intangibles examine finite/indefinite, internally generated versus other where required, amortization, R&D expense, significant individual items and commitments. For revaluation inspect date, valuation inputs and surplus. Reconcile notes to statements and align currency/consolidation."
+  },
+  {
+    "title": "7.15 — Tuổi tài sản và nhu cầu thay thế|7.15 — Asset age and replacement analysis",
+    "text": "Với depreciable PPE cost500, accumulated depreciation200, annual depreciation50, zero residual và straight-line stable mix: approximate average age=200/50=4 years; total useful life=500/50=10; remaining life=(500−200)/50=6. Nếu residual50, use depreciable base450 và remaining depreciable250, estimates9/5 years. Loại land, construction in progress, goodwill, impairment khỏi base hoặc adjust rõ. Acquisitions, FX, disposals, accelerated methods và inflation làm proxy lệch; annual depreciation có thể không representative. Capex/depreciation30/50=.6 có thể underinvestment hoặc maturity/efficiency; không tự kết luận. Xem capacity utilization, physical age, replacement price và maintenance backlog.|For depreciable PPE cost500, accumulated depreciation200 and annual depreciation50, zero residual, stable straight-line mix: approximate average age=4 years, total useful life=10, remaining=6. With residual50 use depreciable base450 and remaining250: estimates9 and5 years. Exclude land, construction in progress, goodwill and impairment from the base or adjust explicitly. Acquisitions, FX, disposals, accelerated methods and inflation distort these proxies; annual depreciation may be unrepresentative. Capex/depreciation30/50=.6 may reflect underinvestment or maturity/efficiency, not proof. Inspect utilization, physical age, replacement prices and maintenance backlog."
+  },
+  {
+    "title": "7.16 — Case phân tích chất lượng tài sản và DCF|7.16 — Asset quality and DCF case",
+    "text": "Hai firms cùng sales300, operating cash flow70, assets identical physical capacity; A fully depreciated machine vẫn dùng, B vừa thay máy và depreciation cao hơn. A book assets thấp làm ROA/turnover cao mechanically; replacement capex có thể sắp đến. Không normalize depreciation tùy ý: estimate replacement cycle, maintenance vs growth, price inflation, operating cost, capacity. If forecast normalized EBIT80, tax25%, D&A20, cash capex45, WCInv5 → FCFF30; nếu analyst nhầm capex=depreciation20 thì FCFF55, overstates25. Revaluation gain và impairment reversal không tự là FCFF; impairment evidence có thể signal lower future flows. Use separate tax depreciation and economic investment assumptions when needed.|Two firms share sales300, CFO70 and physical capacity; A uses fully depreciated machinery, B recently replaced its machine and has higher depreciation. A's low book assets mechanically raise ROA/turnover; replacement capex may be approaching. Estimate replacement cycles, maintenance/growth, inflation, costs and capacity rather than arbitrary depreciation normalization. Forecast normalized EBIT80, tax25%, D&A20, cash capex45, WCInv5 → FCFF30; equating capex with depreciation20 yields55, overstating25. Revaluation gains and impairment reversals are not FCFF; impairment evidence may signal lower future flows. Model tax depreciation and economic investment separately as needed."
+  }
+]);longAssets.practice=[...(longAssets.practice||[]),...[
+  {
+    "id": "q2027-fsa7-01",
+    "los": 1,
+    "question": "Research30, development trước đủ điều kiện20, sau đủ50. Tài sản IAS38?|Research30, development before criteria20, after criteria50. IAS38 asset?",
+    "options": [
+      "70|70",
+      "50|50",
+      "100|100"
+    ],
+    "correct": 1,
+    "explanation": "Only qualifying costs from recognition date.|Only qualifying costs from recognition date."
+  },
+  {
+    "id": "q2027-fsa7-02",
+    "los": 1,
+    "question": "Patent mua riêng100, đủ recognition. Initial value?|Separately acquired patent100, eligible. Initial value?",
+    "options": [
+      "0|0",
+      "50|50",
+      "100|100"
+    ],
+    "correct": 2,
+    "explanation": "Eligible purchased cost.|Eligible purchased cost."
+  },
+  {
+    "id": "q2027-fsa7-03",
+    "los": 1,
+    "question": "Mua business150, technology nhận diện80, tài sản thuần khác50. Goodwill?|Business bought150, identifiable technology80 and other net assets50. Goodwill?",
+    "options": [
+      "20|20",
+      "70|70",
+      "150|150"
+    ],
+    "correct": 0,
+    "explanation": "150−80−50=20.|150−80−50=20."
+  },
+  {
+    "id": "q2027-fsa7-04",
+    "los": 1,
+    "question": "Technology chưa recorded ở target nhưng identifiable trong business combination. Treatment?|Target unrecorded identifiable technology in business combination. Treatment?",
+    "options": [
+      "Always expense|Always expense",
+      "Recognize at acquisition-date fair value|Recognize at acquisition-date fair value",
+      "Always goodwill|Always goodwill"
+    ],
+    "correct": 1,
+    "explanation": "Identifiable acquisition asset distinct from goodwill.|Identifiable acquisition asset distinct from goodwill."
+  },
+  {
+    "id": "q2027-fsa7-05",
+    "los": 1,
+    "question": "R&D nội bộ theo US GAAP, không thuộc ngoại lệ. Xử lý?|US GAAP R&D internally incurred, no exception. Treatment?",
+    "options": [
+      "Expense|Expense",
+      "Capitalize|Capitalize",
+      "OCI|OCI"
+    ],
+    "correct": 0,
+    "explanation": "General R&D expensing.|General R&D expensing."
+  },
+  {
+    "id": "q2027-fsa7-06",
+    "los": 1,
+    "question": "Indefinite-life intangible theo IAS38. Amortize?|Indefinite-life intangible under IAS38. Amortize?",
+    "options": [
+      "5 years|5 years",
+      "Always 10 years|Always 10 years",
+      "Không; annual impairment test|No; annual impairment test"
+    ],
+    "correct": 2,
+    "explanation": "Indefinite is not infinite.|Indefinite is not infinite."
+  },
+  {
+    "id": "q2027-fsa7-07",
+    "los": 1,
+    "question": "IAS38 intangible revaluation cần điều kiện thị trường nào?|IAS38 intangible revaluation requires what market condition?",
+    "options": [
+      "Any management estimate|Any management estimate",
+      "Positive earnings|Positive earnings",
+      "Active market|Active market"
+    ],
+    "correct": 2,
+    "explanation": "Active markets are rare for intangibles.|Active markets are rare for intangibles."
+  },
+  {
+    "id": "q2027-fsa7-08",
+    "los": 1,
+    "question": "So firm tự phát triển với firm mua IP. Book assets khác nhau có chứng minh quality khác nhau?|Different book assets for developed versus acquired IP prove quality difference?",
+    "options": [
+      "Luôn có|Always",
+      "Không|No",
+      "Chỉ nếu audited|Only if audited"
+    ],
+    "correct": 1,
+    "explanation": "Recognition origin affects carrying amounts.|Recognition origin affects carrying amounts."
+  },
+  {
+    "id": "q2027-fsa7-09",
+    "los": 2,
+    "question": "Máy giá100, discount5, vận chuyển4, lắp đặt6, PV tháo dỡ10. Giá gốc?|Machine invoice100, discount5, transport4, installation6, restoration PV10. Cost?",
+    "options": [
+      "115|115",
+      "105|105",
+      "120|120"
+    ],
+    "correct": 0,
+    "explanation": "100−5+4+6+10=115.|100−5+4+6+10=115."
+  },
+  {
+    "id": "q2027-fsa7-10",
+    "los": 2,
+    "question": "PPE120, residual20, life5. Khấu hao đường thẳng mỗi năm?|PPE120, residual20, life5. Straight-line annual depreciation?",
+    "options": [
+      "24|24",
+      "40|40",
+      "20|20"
+    ],
+    "correct": 2,
+    "explanation": "(120−20)/5=20.|(120−20)/5=20."
+  },
+  {
+    "id": "q2027-fsa7-11",
+    "los": 2,
+    "question": "PPE120, DDB40%, năm1. Khấu hao?|PPE120, DDB40%, year1. Depreciation?",
+    "options": [
+      "40|40",
+      "48|48",
+      "24|24"
+    ],
+    "correct": 1,
+    "explanation": "120×.4=48.|120×.4=48."
+  },
+  {
+    "id": "q2027-fsa7-12",
+    "los": 2,
+    "question": "Giá trị phải khấu hao100, dự kiến50000 units, thực tế8000. Khấu hao?|Depreciable100, expected50000 units, actual8000. Units-of-production depreciation?",
+    "options": [
+      "16|16",
+      "20|20",
+      "8|8"
+    ],
+    "correct": 0,
+    "explanation": "100×8000/50000=16.|100×8000/50000=16."
+  },
+  {
+    "id": "q2027-fsa7-13",
+    "los": 2,
+    "question": "Engine80 life8, frame120 life20, residual0. Khấu hao bộ phận?|Engine80 life8, frame120 life20, no residual. Component depreciation?",
+    "options": [
+      "10|10",
+      "16|16",
+      "25|25"
+    ],
+    "correct": 1,
+    "explanation": "80/8+120/20=16.|80/8+120/20=16."
+  },
+  {
+    "id": "q2027-fsa7-14",
+    "los": 2,
+    "question": "Carrying80, life còn4, residual mới8. Khấu hao tương lai?|Carrying80, revised remaining life4, residual8. Prospective depreciation?",
+    "options": [
+      "18|18",
+      "20|20",
+      "16|16"
+    ],
+    "correct": 0,
+    "explanation": "(80−8)/4=18.|(80−8)/4=18."
+  },
+  {
+    "id": "q2027-fsa7-15",
+    "los": 2,
+    "question": "Carrying80, IFRS revaluation110, không lỗ trước đó. OCI?|Carrying80, IFRS revaluation110, no prior loss. OCI?",
+    "options": [
+      "0|0",
+      "−30|−30",
+      "30|30"
+    ],
+    "correct": 2,
+    "explanation": "Upward revaluation in OCI in this case.|Upward revaluation in OCI in this case."
+  },
+  {
+    "id": "q2027-fsa7-16",
+    "los": 2,
+    "question": "Carrying đã đánh giá lại110, surplus30, FV mới65. Lỗ P/L?|Revalued110, surplus30, next revaluation65. P/L loss?",
+    "options": [
+      "15|15",
+      "45|45",
+      "30|30"
+    ],
+    "correct": 0,
+    "explanation": "Decrease45 less surplus30.|Decrease45 less surplus30."
+  },
+  {
+    "id": "q2027-fsa7-17",
+    "los": 2,
+    "question": "IAS36 carrying100, VIU78, FVLCD85. Khoản suy giảm?|IAS36 carrying100, VIU78, FVLCD85. Loss?",
+    "options": [
+      "22|22",
+      "0|0",
+      "15|15"
+    ],
+    "correct": 2,
+    "explanation": "100−max(78,85)=15.|100−max(78,85)=15."
+  },
+  {
+    "id": "q2027-fsa7-18",
+    "los": 2,
+    "question": "ASC360 held-and-used carrying100, dòng tiền chưa chiết khấu110, FV88. Lỗ?|ASC360 held-use carrying100, undiscounted110, FV88. Loss?",
+    "options": [
+      "12|12",
+      "0|0",
+      "10|10"
+    ],
+    "correct": 1,
+    "explanation": "Recoverability test passes.|Recoverability test passes."
+  },
+  {
+    "id": "q2027-fsa7-19",
+    "los": 2,
+    "question": "ASC360 carrying100, dòng tiền chưa chiết khấu90, FV80. Lỗ?|ASC360 carrying100, undiscounted90, FV80. Loss?",
+    "options": [
+      "20|20",
+      "10|10",
+      "0|0"
+    ],
+    "correct": 0,
+    "explanation": "Fails screen, measure at fair value.|Fails screen, measure at fair value."
+  },
+  {
+    "id": "q2027-fsa7-20",
+    "los": 2,
+    "question": "IFRS carrying56, recoverable90, carrying giả định không suy giảm80. Hoàn nhập?|IFRS carrying after impairment56, recoverable90, hypothetical no impairment80. Reversal?",
+    "options": [
+      "34|34",
+      "24|24",
+      "14|14"
+    ],
+    "correct": 1,
+    "explanation": "min(90,80)−56=24.|min(90,80)−56=24."
+  },
+  {
+    "id": "q2027-fsa7-21",
+    "los": 2,
+    "question": "IAS36 goodwill impairment sau đó recovery. Reversal?|IAS36 goodwill impairment later recovery. Reversal?",
+    "options": [
+      "Có toàn bộ|Yes all",
+      "Có đến cost|Yes up to cost",
+      "Không|No"
+    ],
+    "correct": 2,
+    "explanation": "Goodwill impairment cannot be reversed.|Goodwill impairment cannot be reversed."
+  },
+  {
+    "id": "q2027-fsa7-22",
+    "los": 2,
+    "question": "CGU loss50, goodwill30. Phần loss còn lại phân bổ tài sản khác?|CGU loss50, goodwill30. Residual loss for other assets before floors?",
+    "options": [
+      "50|50",
+      "30|30",
+      "20|20"
+    ],
+    "correct": 2,
+    "explanation": "Goodwill first; residual20.|Goodwill first; residual20."
+  },
+  {
+    "id": "q2027-fsa7-23",
+    "los": 2,
+    "question": "PPE cost120, khấu hao lũy kế70, impairment10, thu thuần45. Lãi thanh lý?|PPE cost120, accumulated depreciation70, impairment10, net proceeds45. Gain?",
+    "options": [
+      "5|5",
+      "45|45",
+      "−5|−5"
+    ],
+    "correct": 0,
+    "explanation": "45−(120−70−10)=5.|45−(120−70−10)=5."
+  },
+  {
+    "id": "q2027-fsa7-24",
+    "los": 2,
+    "question": "Tài sản giữ để bán đủ điều kiện, carrying80, FV75, chi phí bán5. Giá trị?|Held-for-sale eligible asset carrying80, FV75, selling costs5. Carrying?",
+    "options": [
+      "75|75",
+      "70|70",
+      "80|80"
+    ],
+    "correct": 1,
+    "explanation": "min(80,75−5)=70.|min(80,75−5)=70."
+  },
+  {
+    "id": "q2027-fsa7-25",
+    "los": 2,
+    "question": "Qualifying IFRS5 held for sale, depreciation?|Qualifying IFRS5 held for sale, depreciation?",
+    "options": [
+      "Tiếp tục|Continues",
+      "Dừng|Ceases",
+      "Double|Double"
+    ],
+    "correct": 1,
+    "explanation": "Stop depreciation after classification.|Stop depreciation after classification."
+  },
+  {
+    "id": "q2027-fsa7-26",
+    "los": 2,
+    "question": "Impairment cuối kỳ20, không thuế/tiền mặt. CFO thay đổi sau điều chỉnh?|Year-end impairment20, no tax/cash. CFO effect after correct indirect reconciliation?",
+    "options": [
+      "−20|−20",
+      "20|20",
+      "0|0"
+    ],
+    "correct": 2,
+    "explanation": "Noncash loss added back once.|Noncash loss added back once."
+  },
+  {
+    "id": "q2027-fsa7-27",
+    "los": 3,
+    "question": "Net PPE đầu100, cash additions30, phi tiền15, acquisition10, disposal12, khấu hao20, impairment5, FX−3. Cuối kỳ?|Opening net PPE100, cash adds30, noncash15, acquisition10, disposal12, depreciation20, impairment5, FX−3. Close?",
+    "options": [
+      "115|115",
+      "130|130",
+      "145|145"
+    ],
+    "correct": 0,
+    "explanation": "100+30+15+10−12−20−5−3=115.|100+30+15+10−12−20−5−3=115."
+  },
+  {
+    "id": "q2027-fsa7-28",
+    "los": 3,
+    "question": "Cùng case. Cash capex?|Same case. Cash capex?",
+    "options": [
+      "55|55",
+      "30|30",
+      "15|15"
+    ],
+    "correct": 1,
+    "explanation": "Separate acquisition and noncash movements.|Separate acquisition and noncash movements."
+  },
+  {
+    "id": "q2027-fsa7-29",
+    "los": 3,
+    "question": "PPE phải khấu hao500, lũy kế200, khấu hao năm50. Tuổi bình quân?|Gross depreciable PPE500, accumulated200, annual depreciation50. Approx age?",
+    "options": [
+      "6|6",
+      "10|10",
+      "4|4"
+    ],
+    "correct": 2,
+    "explanation": "200/50=4.|200/50=4."
+  },
+  {
+    "id": "q2027-fsa7-30",
+    "los": 3,
+    "question": "Cùng case residual0. Tổng tuổi hữu ích ước tính?|Same case residual zero. Approx total useful life?",
+    "options": [
+      "10|10",
+      "4|4",
+      "6|6"
+    ],
+    "correct": 0,
+    "explanation": "500/50=10.|500/50=10."
+  },
+  {
+    "id": "q2027-fsa7-31",
+    "los": 3,
+    "question": "Cùng case residual0. Tuổi còn lại?|Same case residual zero. Approx remaining life?",
+    "options": [
+      "4|4",
+      "10|10",
+      "6|6"
+    ],
+    "correct": 2,
+    "explanation": "(500−200)/50=6.|(500−200)/50=6."
+  },
+  {
+    "id": "q2027-fsa7-32",
+    "los": 3,
+    "question": "Cùng case residual50. Tuổi còn lại?|Same case residual50. Approx remaining life?",
+    "options": [
+      "6|6",
+      "5|5",
+      "9|9"
+    ],
+    "correct": 1,
+    "explanation": "(500−200−50)/50=5.|(500−200−50)/50=5."
+  },
+  {
+    "id": "q2027-fsa7-33",
+    "los": 3,
+    "question": "Sales300, tài sản bình quân190 sau impairment. Vòng quay?|Sales300, avg assets190 after impairment. Asset turnover?",
+    "options": [
+      "1.5789|1.5789",
+      "1.5|1.5",
+      "0.6333|0.6333"
+    ],
+    "correct": 0,
+    "explanation": "300/190≈1.579.|300/190≈1.579."
+  },
+  {
+    "id": "q2027-fsa7-34",
+    "los": 3,
+    "question": "Debt80, equity cuối80 sau impairment. Debt/equity?|Debt80, ending equity80 after impairment. Debt/equity?",
+    "options": [
+      "0.8|0.8",
+      "1.25|1.25",
+      "1|1"
+    ],
+    "correct": 2,
+    "explanation": "80/80=1.|80/80=1."
+  },
+  {
+    "id": "q2027-fsa7-35",
+    "los": 3,
+    "question": "Capex30, depreciation50. Does .6 alone prove underinvestment?|Capex30, depreciation50. Does .6 alone prove underinvestment?",
+    "options": [
+      "Có|Yes",
+      "Không|No",
+      "Chỉ nếu profitable|Only if profitable"
+    ],
+    "correct": 1,
+    "explanation": "Assess replacement cycle and capacity.|Assess replacement cycle and capacity."
+  },
+  {
+    "id": "q2027-fsa7-36",
+    "los": 3,
+    "question": "EBIT80, thuế25%, D&A20, capex45, WCInv5. FCFF?|EBIT80, T25%, D&A20, capex45, WCInv5. FCFF?",
+    "options": [
+      "30|30",
+      "55|55",
+      "60|60"
+    ],
+    "correct": 0,
+    "explanation": "60+20−45−5=30.|60+20−45−5=30."
+  }
+]];longAssets.refs=[...new Set([...(longAssets.refs||[]),...["fsaLongAssets","fsaIAS16","fsaIAS36","fsaIAS38","fsaIFRS5","fsaIFRS3","fsaLongGAAP"]])];
   window.CFA_TEXTBOOK={chapters,sources,formulas,formatEquation};
 })();
