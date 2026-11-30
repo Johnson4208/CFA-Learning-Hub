@@ -49,3 +49,6 @@ Each subsequent batch: map exact outcomes privately against official outline; wr
 
 ## Batch 8 — Ethics Standards IV and V
 - 16 original bilingual sections, 25 concept entries, 30 original questions across six subsections. Topics: departing employees, outside compensation, reasonable supervision, external research, model validation, costs and risks, evidence retention. Public CFA Institute guidance linked. Isolated structural and arithmetic checks; independent review and full browser/Node suite remain. Next: VI/VII, GIPS and cumulative Ethics review.
+
+## Batch 9 — Ethics Standards VI and VII
+- 14 bilingual sections, 28 concepts and 30 original questions; all five subsections developed. Avoid/disclose revision, beneficial ownership, trading priority, referral economics, program integrity and credential usage. All 23 Code and Standards subsections developed internally, not independently validated. GIPS and cumulative Ethics review remain. No exam readiness claim.

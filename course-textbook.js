@@ -3144,5 +3144,454 @@
   }
 ];
   for(const [u,ss] of Object.entries(eth3Sections)){const c=chapters.ethics[u];c.sections.push(...ss);c.practice=[...(c.practice||[]),...eth3Practice.filter(q=>u==='conflicts'?q.standard.startsWith('IV'):q.standard.startsWith('V'))];c.refs=[...new Set([...(c.refs||[]),'eth2027',...Object.keys({"ethIVA":["CFA Institute · Standard IV(A)","https://www.cfainstitute.org/standards/professionals/code-ethics-standards/standards-of-practice-iv-a"],"ethIVB":["CFA Institute · Standard IV(B)","https://www.cfainstitute.org/standards/professionals/code-ethics-standards/standards-of-practice-iv-b"],"ethIVC":["CFA Institute · Standard IV(C)","https://www.cfainstitute.org/standards/professionals/code-ethics-standards/standards-of-practice-iv-c"],"ethVA":["CFA Institute · Standard V(A)","https://www.cfainstitute.org/standards/professionals/code-ethics-standards/standards-of-practice-v-a"],"ethVB":["CFA Institute · Standard V(B)","https://www.cfainstitute.org/standards/professionals/code-ethics-standards/standards-of-practice-v-b"],"ethVC":["CFA Institute · Standard V(C)","https://www.cfainstitute.org/standards/professionals/code-ethics-standards/standards-of-practice-v-c"]}).filter(k=>u==='conflicts'?k.startsWith('ethIV'):!k.startsWith('ethIV'))])];}
+
+  // Batch 9: conflicts and CFA responsibilities.
+  Object.assign(sources,{
+  "ethVIA": [
+    "CFA Institute · Standard VI(A)",
+    "https://www.cfainstitute.org/standards/professionals/code-ethics-standards/standards-of-practice-vi-a"
+  ],
+  "ethVIB": [
+    "CFA Institute · Standard VI(B)",
+    "https://www.cfainstitute.org/standards/professionals/code-ethics-standards/standards-of-practice-vi-b"
+  ],
+  "ethVIC": [
+    "CFA Institute · Standard VI(C)",
+    "https://www.cfainstitute.org/standards/professionals/code-ethics-standards/standards-of-practice-vi-c"
+  ],
+  "ethVIIA": [
+    "CFA Institute · Standard VII(A)",
+    "https://www.cfainstitute.org/standards/professionals/code-ethics-standards/standards-of-practice-vii-a"
+  ],
+  "ethVIIB": [
+    "CFA Institute · Standard VII(B)",
+    "https://www.cfainstitute.org/standards/professionals/code-ethics-standards/standards-of-practice-vii-b"
+  ]
+});
+  const eth4Sections={
+  "conflicts": [
+    {
+      "title": "VI(A) — Xung đột thực tế, tiềm năng và biểu hiện|VI(A) — Actual, potential and apparent conflicts",
+      "text": "Actual conflict là lợi ích cạnh tranh đang tồn tại; potential conflict có thể ảnh hưởng quyết định tương lai; apparent conflict là tình huống người ngoài có lý do nghi ngờ tính khách quan dù chưa có thiên vị. Ví dụ: platform tư vấn nhận phí cao hơn khi bán Fund A, trong khi Fund B rẻ hơn với cùng exposure. Không đợi có thiệt hại mới xử lý. Lập bản đồ bên hưởng lợi, người chịu cost và người ra quyết định; tránh conflict hợp lý, nếu không thể tránh thì disclosure đầy đủ và giảm thiểu.|An actual conflict exists now, a potential conflict may influence a future decision, and an apparent conflict can reasonably undermine perceived objectivity without proven bias. Example: a platform earns more for Fund A although Fund B offers similar exposure at lower cost. Do not wait for losses. Map beneficiaries, cost bearers and decision makers; avoid reasonably avoidable conflicts and disclose and mitigate those that remain."
+    },
+    {
+      "title": "VI(A) — Conflict mitigation và prominent disclosure|VI(A) — Conflict mitigation and prominent disclosure",
+      "text": "Conflict mitigation gồm recusal, independent review, thay đổi incentive hoặc information barrier. Prominent disclosure dùng chữ dễ thấy, ngôn ngữ rõ, xác định bên liên quan, lợi ích và ảnh hưởng đến judgment; không giấu trong footer. Ví dụ firm được issuer trả phí advisory: nêu mối quan hệ trong research và cách tách review, cập nhật khi arrangement thay đổi trọng yếu. Báo employer kịp thời; khách hiện tại và tiềm năng phải có thông tin phù hợp. Disclosure không sửa MNPI trading, unsuitable advice hay rating bị mua chuộc.|Conflict mitigation includes recusal, independent review, incentive redesign or information barriers. Prominent disclosure is visible and understandable, explaining parties, benefits and possible effects on judgment; do not bury it in a footer. Example: a firm earns issuer advisory fees; explain the relationship and review separation in research, updating material changes. Notify the employer promptly and inform affected clients and prospects. Disclosure cannot cure MNPI trading, unsuitable advice or purchased ratings."
+    },
+    {
+      "title": "VI(A) — Beneficial ownership, directorship và proprietary trading|VI(A) — Beneficial ownership, directorship and proprietary trading",
+      "text": "Beneficial ownership không chỉ tên trên giấy: quyền hưởng lợi kinh tế, biểu quyết hoặc định đoạt trực tiếp/gián tiếp có thể tạo conflict. Analyst sở hữu cổ phiếu qua tài khoản do mình điều khiển vẫn phải tránh hoặc công bố khi recommend. Directorship tạo nghĩa vụ với cổ đông, equity compensation và khả năng nhận MNPI. Proprietary trading là firm dùng vốn mình để giao dịch; market making có thể khiến firm là đối tác của lệnh khách. Kiểm firm conflicts đã biết, không tự giả định mọi giao dịch đều độc lập. Biện pháp có thể là chuyển coverage cho analyst độc lập.|Beneficial ownership goes beyond registered title: economic interests, voting or disposal authority directly or indirectly may create conflicts. An analyst recommending shares held in a controlled account must address the interest. Directorship creates shareholder duties, possible equity compensation and access to MNPI. Proprietary trading uses firm capital; market making may put the firm on the other side of a client trade. Check known firm conflicts rather than assume independence. Independent reassignment of coverage may help."
+    },
+    {
+      "title": "VI(A) — Incentive conflict, fee rebates và platform design|VI(A) — Incentive conflict, fee rebates and platform design",
+      "text": "Một platform nhận 0,3% AUM mỗi năm từ Fund X; nếu khách đầu tư 200.000 USD, khoản firm nhận là 600 USD/năm nếu AUM không đổi. Đây là incentive conflict, không tự đồng nghĩa khách bị tính thêm 600 USD; phải kiểm hợp đồng và expense structure. Fee rebates, revenue sharing và cross-selling có thể thiên lệch ranking. Nếu AI ranking tự ưu tiên sản phẩm trả hoa hồng, phải sửa objective, giám sát kết quả, disclosure và giữ suitability; không thể coi algorithm là bên chịu trách nhiệm. VI(A) xử lý conflict; III(A) và III(C) vẫn chi phối recommendation.|A platform receives 0.3% of AUM annually from Fund X; on USD 200,000 unchanged AUM the firm earns USD 600 per year. This is an incentive conflict, not necessarily a separate USD 600 client charge; inspect agreements and expenses. Fee rebates, revenue sharing and cross-selling may bias rankings. If AI rankings favor commission-paying products, revise objectives, monitor outputs, disclose and preserve suitability; the algorithm is not accountable in place of the professional. VI(A) addresses conflicts; III(A) and III(C) still govern recommendations."
+    },
+    {
+      "title": "VI(B) — Transaction priority, front-running and adequate opportunity|VI(B) — Transaction priority, front-running và adequate opportunity",
+      "text": "Không dùng kiến thức về lệnh sắp tới của khách hoặc employer để hưởng lợi cá nhân. Front-running là đặt giao dịch trước lệnh/khuyến nghị đã biết nhằm tận dụng tác động hoặc cơ hội. Khách phải được cơ hội thực tế tiếp nhận và hành động trước firm proprietary trades khi có conflict; client và employer đều có ưu tiên trước personal accounts. Adequate opportunity phụ thuộc kênh, thanh khoản, thời gian và policy; không có một số giờ chung. Ví dụ desk biết report Buy chưa phát hành: không mua cho firm trước khi khách có cơ hội phù hợp.|Do not exploit knowledge of pending client or employer transactions for personal benefit. Front-running takes advantage of known forthcoming orders or recommendations. Clients need a genuine opportunity to receive and act before conflicting proprietary activity; client and employer transactions take priority over personal accounts. Adequate opportunity depends on distribution, liquidity, timing and policy, not a universal number of hours. Example: a desk knows a Buy report is unpublished; do not buy for the firm before clients have an appropriate opportunity."
+    },
+    {
+      "title": "VI(B) — Family accounts và personal financial needs|VI(B) — Family accounts and personal financial needs",
+      "text": "Family account không phải luôn xếp cuối: nếu là khách thực sự của firm, áp dụng tiêu chí suitability và allocation như khách tương đương, không thiên vị cũng không phạt vì quan hệ gia đình. Nếu analyst có beneficial interest, tuân preclearance/reporting áp dụng. Có thể bán tài sản vì nhu cầu tài chính riêng dù đang recommend Buy nếu khách không bị bất lợi, không trục lợi từ lệnh khách và tuân policy. Ví dụ cần tiền học phí, đã kiểm lệnh khách, disclosure và approval phù hợp; sự trái chiều không tự động vi phạm.|A family account is not automatically last: a genuine firm client receives the same suitability and allocation treatment as comparable clients, without favor or penalty. Beneficial interests may trigger applicable preclearance and reporting. Personal liquidity needs may justify selling despite a Buy recommendation if clients are not disadvantaged, pending client activity is not exploited, and policy is followed. Example: tuition payment after checking client orders and applicable disclosure and approval; opposite direction alone is not a violation."
+    },
+    {
+      "title": "VI(B) — Preclearance, blackout periods và scarce offerings|VI(B) — Preclearance, blackout periods and scarce offerings",
+      "text": "Preclearance là duyệt trước personal trade, không phải giấy miễn mọi nghĩa vụ. Blackout period giới hạn giao dịch quanh research/order; firm đặt theo risk. Restricted list, duplicate confirmations và holdings reporting giúp đối chiếu independent broker records. IPO và private placements khan hiếm dễ tạo ưu đãi hoặc chiếm cơ hội của khách; tránh hoặc hạn chế theo policy, xin duyệt nếu được phép. Ví dụ 600 shares cho nhu cầu hợp lệ 1.000, khách A cần 700 và B 300: nếu pro rata phù hợp, chia 420/180; không lấy 100 cho nhân viên trước.|Preclearance approves a personal trade in advance, not a waiver of every duty. Blackout periods restrict trading around research/orders under risk-based policies. Restricted lists, duplicate confirmations and holdings reports support independent checks. Scarce IPOs and private placements can divert client opportunities or constitute favors; avoid or restrict under policy and preclear permitted participation. Example: 600 shares against eligible demand of 1,000, client A 700 and B 300: appropriate pro rata allocation is 420/180, not 100 to employees first."
+    },
+    {
+      "title": "VI(C) — Referral fees, internal referrals và noncash benefits|VI(C) — Referral fees, internal referrals and noncash benefits",
+      "text": "Referral fee là lợi ích trao hoặc nhận do giới thiệu sản phẩm/dịch vụ; có thể cash, research, reciprocal referrals hoặc thưởng giữa phòng ban. Công bố cho employer, khách và khách tiềm năng khi phù hợp trước khi ký thỏa thuận dịch vụ; nêu bản chất, cơ chế tính, thời gian và giá trị USD ước tính. Ví dụ introducer nhận 500 USD cộng 10% advisory fee 2.000 USD mỗi năm: năm đầu 700 USD, năm tiếp theo 200 USD nếu fee không đổi; không giấu phần recurring. Không phải khoản nào cũng tăng chi phí trực tiếp nhưng đều có thể tạo bias.|A referral fee is a benefit paid or received for recommending products or services, including research, reciprocal referrals or internal departmental rewards. Inform appropriate employers, clients and prospects before formal service agreements, explaining nature, calculation, duration and estimated monetary value. Example: an introducer receives USD 500 plus 10% of a USD 2,000 annual advisory fee: USD 700 in year one and USD 200 thereafter if unchanged. Do not omit recurring payments. Bias can exist without a direct incremental client charge."
+    },
+    {
+      "title": "VI(C) — Referral governance và kiểm soát chồng chuẩn|VI(C) — Referral governance and overlapping standards",
+      "text": "Referral register nên ghi người trả/nhận, dịch vụ, value estimate, approval, ngày disclosure và review. Guidance khuyến nghị cập nhật employer ít nhất hàng quý với chương trình đã duyệt; không biến khuyến nghị thành luật chung. Nếu firm cấm referral fee thì disclosure không cho phép nhận. Nếu benefit gây conflict với employer, IV(B) cũng có thể đòi written consent; nếu routing làm execution kém, III(A) vẫn áp dụng. Tình huống: tư vấn nhận phí giới thiệu broker đắt hơn, phải đánh giá chất lượng execution và không chọn chỉ vì lợi ích cá nhân.|A referral register can track payer, recipient, service, estimated value, approval, disclosure date and review. Guidance recommends at least quarterly employer updates for approved arrangements, not a universal statutory rule. A firm prohibition cannot be overridden by disclosure. Employer conflicts may also trigger IV(B) written consent; inferior routing still raises III(A). Case: an adviser earns a referral benefit from a more expensive broker; assess execution quality and do not choose merely for personal gain."
+    }
+  ],
+  "ethical-framework": [
+    {
+      "title": "VII(A) — Exam confidentiality và permitted study|VII(A) — Exam confidentiality and permitted study",
+      "text": "Exam confidentiality bảo vệ cả nội dung chi tiết và thông tin chủ đề/công thức đã xuất hiện hoặc không xuất hiện trong kỳ thi chưa được CFA Institute công bố. Sau kỳ thi, không lập memory dump, gửi screenshot hay kể formula đã thi vào study group. Được học từ official public outline, câu tự tạo và tài liệu đã công bố; có thể nói cảm nhận chung về trải nghiệm mà không tiết lộ nội dung. Ví dụ review app luyện thi bằng câu tự viết từ syllabus, không thu thập trí nhớ thí sinh. Quy tắc này cũng áp dụng chat riêng và mạng xã hội.|Exam confidentiality protects question content and information about topics or formulas tested or omitted until authorized public release. Do not produce memory dumps, share screenshots or report tested formulas to study groups. Use public outlines, original questions and released materials; discuss general experiences without revealing content. Example: build a study app with original syllabus-based questions rather than candidate recollections. Private chats and social networks are not exceptions."
+    },
+    {
+      "title": "VII(A) — Exam integrity, volunteer confidentiality và criticism|VII(A) — Exam integrity, volunteer confidentiality and criticism",
+      "text": "Exam integrity bao gồm trung thực, không trợ giúp trái phép và tuân testing policies của từng chương trình. Volunteer confidentiality bảo vệ draft questions, thảo luận và scoring nội bộ; không được đổi quyền tiếp cận thành lợi thế kinh doanh. Có thể phản đối chính sách, phí, lịch thi hoặc phương pháp quản lý một cách trung thực mà không tiết lộ confidential material. Ví dụ người chấm đề mở khóa ôn thi riêng: không dùng tài liệu nội bộ để bán dịch vụ. Nếu gặp suspected leak, không phát tán lại để chứng minh; báo CFA Institute qua kênh phù hợp.|Exam integrity includes honesty, no unauthorized assistance and compliance with program-specific testing policies. Volunteer confidentiality covers draft items, deliberations and internal scoring; access must not become a commercial advantage. Honest criticism of fees, schedules or governance is allowed without exposing confidential content. Example: an exam volunteer teaching a private course must not monetize internal material. Report suspected leaks appropriately without redistributing them."
+    },
+    {
+      "title": "VII(B) — Candidate status, exam completion và partial designation|VII(B) — Candidate status, exam completion and partial designation",
+      "text": "Candidate status phụ thuộc được chấp nhận và đang đăng ký kỳ thi cụ thể hoặc đã thi nhưng chưa nhận kết quả. Đã pass Level I nhưng chưa đăng ký Level II không tự là Level II candidate; có thể nêu sự kiện đã pass. Passing all three exams không tự cấp charter: còn yêu cầu kinh nghiệm, membership và phê duyệt áp dụng. Partial designation như gắn CFA Level I sau tên gây hiểu nhầm; tránh ghi ngày dự kiến được charter. Dùng factual achievement và current status chính xác trên CV, LinkedIn, website và email.|Candidate status depends on acceptance and enrollment for a specified exam or awaiting results after sitting it. Passing Level I without enrolling for Level II does not make someone a Level II candidate; state the factual pass instead. Passing all exams alone does not award the charter: experience, membership and applicable approval remain. Partial designations such as postnominal CFA Level I mislead; avoid expected charter dates. Describe factual achievements and current status accurately across CVs, profiles, websites and email."
+    },
+    {
+      "title": "VII(B) — Charterholder status, lapsed membership và reinstatement|VII(B) — Charterholder status, lapsed membership and reinstatement",
+      "text": "Charterholder status và quyền dùng designation cần duy trì điều kiện membership hàng năm, gồm agreement, Professional Conduct Statement và dues áp dụng. Lapsed membership làm mất quyền trình bày mình đang là charterholder; gỡ designation ở mọi kênh cho đến khi reinstatement hợp lệ. Có thể mô tả lịch sử từng là charterholder một cách đúng sự thật. Nghỉ hưu không tự miễn nghĩa vụ; dùng quy trình retired membership nếu đủ điều kiện. Không gắn designation với pseudonym dùng để che giấu danh tính.|Current charterholder status and use rights require ongoing annual membership requirements, including agreement, Professional Conduct Statement and applicable dues. Lapsed membership removes the right to present oneself as a current charterholder; remove designation references until valid reinstatement. Truthful historical descriptions are permissible. Retirement alone does not waive requirements; use formal retired membership if eligible. Do not attach the designation to a pseudonym concealing identity."
+    },
+    {
+      "title": "VII(B) — Credential claims, performance claims và institutional endorsement|VII(B) — Credential claims, performance claims and institutional endorsement",
+      "text": "Credential claims nêu sự kiện có thể kiểm chứng, không bảo đảm năng lực vượt trội hay investment return. Ví dụ firm có 4 charterholders và benchmark excess return 2% trong năm trước: có thể trình bày riêng nếu đúng và performance report phù hợp; không suy ra charter gây alpha hay bảo đảm năm tới. Không ngụ ý CFA Institute phê duyệt sản phẩm chỉ vì người tạo có charter. Website CFA Learning Hub là tài liệu độc lập, không chính thức, không thay thế curriculum được cấp phép. Kiểm marketing, bio, logo và statements trước khi phát hành.|Credential claims describe verifiable facts, not guaranteed superior skill or investment returns. Example: a firm employs four charterholders and earned 2% excess return last year; report separately if accurate and appropriately presented, without attributing alpha to the charter or promising future results. Do not imply institutional endorsement merely because a creator holds a charter. CFA Learning Hub is an independent study aid, not official curriculum. Review marketing, biographies, marks and statements before publication."
+    }
+  ]
+};
+  const eth4Practice=[
+  {
+    "id": "q2027-eth4-01",
+    "standard": "VI(A)",
+    "question": "Analyst có cổ phiếu công ty được coverage. Xử lý?|Analyst holds stock in a covered company. Action?",
+    "options": [
+      "Chỉ báo khi lỗ|Report only on losses",
+      "Tránh conflict hoặc công bố đầy đủ phù hợp|Avoid conflict or disclose fully as appropriate",
+      "Không cần nếu không bán|No need if not selling"
+    ],
+    "correct": 1,
+    "explanation": "Ownership có thể lệch judgment.|Ownership can bias judgment."
+  },
+  {
+    "id": "q2027-eth4-02",
+    "standard": "VI(A)",
+    "question": "Disclosure được giấu trong footer khó đọc. Đủ?|Disclosure buried in unreadable footer. Sufficient?",
+    "options": [
+      "Không, cần nổi bật và dễ hiểu|No; prominent and understandable",
+      "Có vì tồn tại|Yes; it exists",
+      "Có nếu report dài|Yes if report long"
+    ],
+    "correct": 0,
+    "explanation": "Tính hiệu quả quan trọng hơn tồn tại hình thức.|Effective communication matters."
+  },
+  {
+    "id": "q2027-eth4-03",
+    "standard": "VI(A)",
+    "question": "Firm trả bonus theo doanh số Fund A. Conflict chưa gây lỗ. Cần xử lý?|Firm pays Fund A sales bonus; no loss yet. Address?",
+    "options": [
+      "Không đến khi có lỗ|Not until loss",
+      "Không nếu bonus hợp pháp|No if bonus legal",
+      "Có, đánh giá và tránh hoặc disclose|Yes; assess and avoid or disclose"
+    ],
+    "correct": 2,
+    "explanation": "Potential conflict vẫn cần xử lý.|Potential conflicts still matter."
+  },
+  {
+    "id": "q2027-eth4-04",
+    "standard": "VI(A)",
+    "question": "Platform nhận 0,3% AUM trên 200.000 USD không đổi. Benefit năm?|Platform receives 0.3% of unchanged USD 200,000 AUM. Annual benefit?",
+    "options": [
+      "60 USD|USD 60",
+      "600 USD|USD 600",
+      "6.000 USD|USD 6,000"
+    ],
+    "correct": 1,
+    "explanation": "200000×0,003=600.|200000×0.003=600."
+  },
+  {
+    "id": "q2027-eth4-05",
+    "standard": "VI(A)",
+    "question": "Analyst nhận MNPI qua directorship. Disclosure conflict có cho phép giao dịch?|Analyst receives MNPI through board role. Conflict disclosure permits trading?",
+    "options": [
+      "Không, II(A) vẫn áp dụng|No; II(A) still applies",
+      "Có nếu khách đồng ý|Yes if clients consent",
+      "Có nếu firm biết|Yes if firm knows"
+    ],
+    "correct": 0,
+    "explanation": "Disclosure không chữa MNPI trading.|Disclosure cannot cure MNPI trading."
+  },
+  {
+    "id": "q2027-eth4-06",
+    "standard": "VI(A)",
+    "question": "Arrangement fee thay đổi trọng yếu. Best practice?|Fee arrangement changes materially. Best practice?",
+    "options": [
+      "Giữ disclosure cũ|Keep old disclosure",
+      "Chỉ đổi logo|Change logo only",
+      "Cập nhật disclosure kịp thời|Update disclosure promptly"
+    ],
+    "correct": 2,
+    "explanation": "Thông tin phải phản ánh conflict hiện tại.|Information should reflect current conflicts."
+  },
+  {
+    "id": "q2027-eth4-07",
+    "standard": "VI(B)",
+    "question": "Desk mua tự doanh trước report Buy chưa đến khách. Vấn đề?|Desk buys for firm before clients receive Buy report. Issue?",
+    "options": [
+      "Được vì không phải personal|Allowed because not personal",
+      "Không cho khách adequate opportunity|Denies clients adequate opportunity",
+      "Được nếu report đúng|Allowed if report accurate"
+    ],
+    "correct": 1,
+    "explanation": "Client priority cũng liên quan tự doanh.|Client priority also concerns proprietary trading."
+  },
+  {
+    "id": "q2027-eth4-08",
+    "standard": "VI(B)",
+    "question": "Tài khoản cha mẹ là khách trả phí, suitable. Allocation?|Parents are fee-paying clients and suitable. Allocation?",
+    "options": [
+      "Áp tiêu chí như khách tương đương|Apply same criteria as comparable clients",
+      "Luôn xếp cuối|Always last",
+      "Luôn xếp đầu|Always first"
+    ],
+    "correct": 0,
+    "explanation": "Không thiên vị hoặc bất lợi vì quan hệ.|Neither favor nor penalize family relationship."
+  },
+  {
+    "id": "q2027-eth4-09",
+    "standard": "VI(B)",
+    "question": "600 shares; nhu cầu A 700 B 300, pro rata phù hợp. A nhận?|600 shares; A demands 700 B 300; pro rata appropriate. A receives?",
+    "options": [
+      "300",
+      "500",
+      "420"
+    ],
+    "correct": 2,
+    "explanation": "600×700/1000=420.|600×700/1000=420."
+  },
+  {
+    "id": "q2027-eth4-10",
+    "standard": "VI(B)",
+    "question": "Analyst cần tiền cá nhân và bán ngược Buy; không lợi dụng khách, tuân policy. Tự động vi phạm?|Analyst sells against Buy for personal cash needs, no client exploitation, policy followed. Automatic breach?",
+    "options": [
+      "Có mọi trường hợp|Yes always",
+      "Không|No",
+      "Chỉ được nếu khách mua thêm|Only if clients buy more"
+    ],
+    "correct": 1,
+    "explanation": "Giao dịch ngược recommendation có thể hợp lý.|Opposite-direction trades can be justified."
+  },
+  {
+    "id": "q2027-eth4-11",
+    "standard": "VI(B)",
+    "question": "Preclearance đã được duyệt nhưng analyst biết lệnh khách chưa thực hiện. Có thể trục lợi?|Trade precleared but analyst knows pending client order. May exploit?",
+    "options": [
+      "Không|No",
+      "Có vì đã duyệt|Yes, approved",
+      "Có nếu lợi nhuận nhỏ|Yes if small profit"
+    ],
+    "correct": 0,
+    "explanation": "Approval không miễn duty.|Approval does not waive duty."
+  },
+  {
+    "id": "q2027-eth4-12",
+    "standard": "VI(B)",
+    "question": "Personal IPO bị firm cấm. Analyst disclosure đầy đủ. Được mua?|Firm bans employee IPO purchases. Full disclosure made. May buy?",
+    "options": [
+      "Có vì disclose|Yes; disclosed",
+      "Có nếu mua qua tài khoản khác|Yes via another account",
+      "Không, tuân restriction|No; follow restriction"
+    ],
+    "correct": 2,
+    "explanation": "Disclosure không bỏ policy.|Disclosure does not override policy."
+  },
+  {
+    "id": "q2027-eth4-13",
+    "standard": "VI(C)",
+    "question": "Adviser nhận 500 USD ban đầu và 10% fee năm 2.000 USD. Năm đầu?|Adviser receives USD 500 upfront plus 10% of USD 2,000 annual fee. First year?",
+    "options": [
+      "500 USD|USD 500",
+      "700 USD|USD 700",
+      "200 USD|USD 200"
+    ],
+    "correct": 1,
+    "explanation": "500+200=700.|500+200=700."
+  },
+  {
+    "id": "q2027-eth4-14",
+    "standard": "VI(C)",
+    "question": "Firm trả thưởng giới thiệu giữa hai phòng ban. Có thuộc VI(C)?|Firm rewards referrals between departments. Within VI(C)?",
+    "options": [
+      "Có, công bố phù hợp|Yes; disclose appropriately",
+      "Không vì nội bộ|No; internal",
+      "Không nếu cùng manager|No if same manager"
+    ],
+    "correct": 0,
+    "explanation": "Internal referrals có thể gây bias.|Internal referrals can bias advice."
+  },
+  {
+    "id": "q2027-eth4-15",
+    "standard": "VI(C)",
+    "question": "Broker đổi research miễn phí lấy referrals. Cần công bố?|Broker supplies free research for referrals. Disclose?",
+    "options": [
+      "Không vì không cash|No; noncash",
+      "Chỉ nếu research sai|Only if research wrong",
+      "Có, gồm bản chất và giá trị ước tính|Yes; nature and estimated value"
+    ],
+    "correct": 2,
+    "explanation": "Noncash consideration cũng liên quan.|Noncash consideration counts."
+  },
+  {
+    "id": "q2027-eth4-16",
+    "standard": "VI(C)",
+    "question": "Khách sắp ký service agreement, referral arrangement đã biết. Khi nào báo?|Client about to sign service agreement; referral arrangement known. When disclose?",
+    "options": [
+      "Sau năm đầu|After first year",
+      "Trước khi ký|Before agreement",
+      "Chỉ khi khách hỏi|Only on request"
+    ],
+    "correct": 1,
+    "explanation": "Khách cần thông tin để đánh giá trước cam kết.|Client needs information before commitment."
+  },
+  {
+    "id": "q2027-eth4-17",
+    "standard": "VI(C)",
+    "question": "CFA guidance về employer updates cho referral program đã duyệt?|CFA guidance on employer updates for approved referral program?",
+    "options": [
+      "Ít nhất hàng quý|At least quarterly",
+      "Luôn mỗi ngày theo luật|Daily by universal law",
+      "Không bao giờ|Never"
+    ],
+    "correct": 0,
+    "explanation": "Đây là recommended compliance practice.|This is a recommended compliance practice."
+  },
+  {
+    "id": "q2027-eth4-18",
+    "standard": "VI(C)",
+    "question": "Referral fee khiến adviser chọn broker có execution kém. Disclosure đủ?|Referral fee leads adviser to inferior broker execution. Disclosure sufficient?",
+    "options": [
+      "Có nếu fee nhỏ|Yes if small",
+      "Có nếu broker là bạn|Yes if friend",
+      "Không, vẫn xét III(A)|No; III(A) remains"
+    ],
+    "correct": 2,
+    "explanation": "Client duty không biến mất.|Client duty remains."
+  },
+  {
+    "id": "q2027-eth4-19",
+    "standard": "VII(A)",
+    "question": "Sau kỳ thi, candidate đăng công thức nào xuất hiện. Có được?|After exam, candidate posts which formula appeared. Allowed?",
+    "options": [
+      "Có nếu không nói số câu|Yes if no question number",
+      "Không, nội dung thi bảo mật|No; exam content confidential",
+      "Có trong private group|Yes in private group"
+    ],
+    "correct": 1,
+    "explanation": "Thông tin chủ đề/công thức cũng được bảo vệ.|Topic and formula information is protected."
+  },
+  {
+    "id": "q2027-eth4-20",
+    "standard": "VII(A)",
+    "question": "Study group dùng câu tự tạo từ outline công khai. Được?|Study group uses original questions from public outline. Allowed?",
+    "options": [
+      "Có nếu không vi phạm quy định khác|Yes absent other rule violations",
+      "Không, mọi trao đổi bị cấm|No, all discussion banned",
+      "Chỉ sau thi Level III|Only after Level III"
+    ],
+    "correct": 0,
+    "explanation": "Học từ public material được phép.|Study with public material is permitted."
+  },
+  {
+    "id": "q2027-eth4-21",
+    "standard": "VII(A)",
+    "question": "Volunteer bán course dựa trên draft questions nội bộ. Hành vi?|Volunteer sells course based on internal draft questions. Conduct?",
+    "options": [
+      "Được vì câu chưa thi|Allowed because not tested",
+      "Được nếu đổi tên|Allowed if renamed",
+      "Vi phạm bảo mật|Breaches confidentiality"
+    ],
+    "correct": 2,
+    "explanation": "Quyền tiếp cận không cho quyền khai thác.|Access does not authorize exploitation."
+  },
+  {
+    "id": "q2027-eth4-22",
+    "standard": "VII(A)",
+    "question": "Candidate phê bình phí thi công khai, không tiết lộ nội dung. Vi phạm?|Candidate publicly criticizes exam fees without confidential content. Breach?",
+    "options": [
+      "Có mọi ý kiến tiêu cực|Yes, any criticism",
+      "Không chỉ vì phê bình|Not merely for criticism",
+      "Chỉ được nói tích cực|Only positive statements allowed"
+    ],
+    "correct": 1,
+    "explanation": "Phản biện chính sách được phép.|Policy criticism is permitted."
+  },
+  {
+    "id": "q2027-eth4-23",
+    "standard": "VII(A)",
+    "question": "Candidate nhận tài liệu nghi là đề leak. Nên làm gì?|Candidate receives suspected leaked exam content. Action?",
+    "options": [
+      "Không phát tán, báo kênh phù hợp|Do not redistribute; report appropriately",
+      "Post toàn bộ để hỏi|Post all to ask others",
+      "Bán lại|Resell it"
+    ],
+    "correct": 0,
+    "explanation": "Bảo vệ exam integrity.|Protect exam integrity."
+  },
+  {
+    "id": "q2027-eth4-24",
+    "standard": "VII(A)",
+    "question": "Người thi dùng trợ giúp trái testing policy, không đạt điểm cao. Vi phạm?|Exam taker uses unauthorized assistance but scores poorly. Breach?",
+    "options": [
+      "Không nếu fail|No if failed",
+      "Không nếu không ai biết|No if undetected",
+      "Có, kết quả không chữa hành vi|Yes; result does not cure conduct"
+    ],
+    "correct": 2,
+    "explanation": "Testing policy áp dụng bất kể điểm.|Testing policies apply regardless of score."
+  },
+  {
+    "id": "q2027-eth4-25",
+    "standard": "VII(B)",
+    "question": "Pass Level I, chưa đăng ký Level II. CV phù hợp?|Passed Level I, not enrolled in Level II. Appropriate CV?",
+    "options": [
+      "Tự nhận Level II candidate|Claim Level II candidacy",
+      "Nêu đã pass Level I|State passing Level I",
+      "Gắn hậu tố CFA Level I|Use CFA Level I suffix"
+    ],
+    "correct": 1,
+    "explanation": "Thành tích khác current candidate status.|Achievement differs from current candidacy."
+  },
+  {
+    "id": "q2027-eth4-26",
+    "standard": "VII(B)",
+    "question": "Đã thi, đang chờ kết quả, đáp ứng định nghĩa khác. Candidate status?|Sat exam, awaiting results, other criteria met. Candidate status?",
+    "options": [
+      "Vẫn là candidate|Still candidate",
+      "Đã là charterholder|Already charterholder",
+      "Không bao giờ là candidate|Never candidate"
+    ],
+    "correct": 0,
+    "explanation": "Awaiting results có thể vẫn đủ tư cách.|Awaiting results can preserve candidacy."
+  },
+  {
+    "id": "q2027-eth4-27",
+    "standard": "VII(B)",
+    "question": "Pass cả ba cấp, chưa được cấp charter. Có ghi suffix CFA?|Passed all exams, charter not awarded. Use CFA suffix?",
+    "options": [
+      "Có ngay khi pass|Yes immediately after pass",
+      "Có nếu đã đi làm|Yes if employed",
+      "Không|No"
+    ],
+    "correct": 2,
+    "explanation": "Exam completion khác charter award.|Exam completion differs from award."
+  },
+  {
+    "id": "q2027-eth4-28",
+    "standard": "VII(B)",
+    "question": "Charterholder membership hết hiệu lực. Gắn CFA trên LinkedIn?|Charterholder membership lapsed. CFA on LinkedIn?",
+    "options": [
+      "Có vì từng pass|Yes because passed exams",
+      "Không đến khi quyền được khôi phục|No until rights restored",
+      "Có nếu đã nghỉ hưu tự động|Yes automatically on retirement"
+    ],
+    "correct": 1,
+    "explanation": "Quyền hiện tại phụ thuộc điều kiện membership.|Current rights depend on membership requirements."
+  },
+  {
+    "id": "q2027-eth4-29",
+    "standard": "VII(B)",
+    "question": "Firm nói đội ngũ charterholders bảo đảm alpha dương. Đúng?|Firm claims charterholder team guarantees positive alpha. Appropriate?",
+    "options": [
+      "Không, phóng đại lợi ích|No; exaggerates benefits",
+      "Có nếu team có kinh nghiệm|Yes if experienced",
+      "Có nếu năm ngoái lãi|Yes if profitable last year"
+    ],
+    "correct": 0,
+    "explanation": "Credential không bảo đảm returns.|Credentials do not guarantee returns."
+  },
+  {
+    "id": "q2027-eth4-30",
+    "standard": "VII(B)",
+    "question": "Candidate ghi năm dự kiến nhận charter như một chứng chỉ tương lai. Phù hợp?|Candidate lists expected charter year as future credential. Appropriate?",
+    "options": [
+      "Có nếu dự đoán hợp lý|Yes if plausible",
+      "Có nếu đã pass Level II|Yes if passed Level II",
+      "Không, chỉ nêu status và thành tích thực|No; state actual status and achievement"
+    ],
+    "correct": 2,
+    "explanation": "Không hứa thời điểm cấp charter.|Do not predict award dates."
+  }
+];
+  for(const [u,ss] of Object.entries(eth4Sections)){const c=chapters.ethics[u];c.sections.push(...ss);c.practice=[...(c.practice||[]),...eth4Practice.filter(q=>u==='ethical-framework'?q.standard.startsWith('VII'):!q.standard.startsWith('VII'))];c.refs=[...new Set([...(c.refs||[]),'eth2027',...Object.keys({"ethVIA":["CFA Institute · Standard VI(A)","https://www.cfainstitute.org/standards/professionals/code-ethics-standards/standards-of-practice-vi-a"],"ethVIB":["CFA Institute · Standard VI(B)","https://www.cfainstitute.org/standards/professionals/code-ethics-standards/standards-of-practice-vi-b"],"ethVIC":["CFA Institute · Standard VI(C)","https://www.cfainstitute.org/standards/professionals/code-ethics-standards/standards-of-practice-vi-c"],"ethVIIA":["CFA Institute · Standard VII(A)","https://www.cfainstitute.org/standards/professionals/code-ethics-standards/standards-of-practice-vii-a"],"ethVIIB":["CFA Institute · Standard VII(B)","https://www.cfainstitute.org/standards/professionals/code-ethics-standards/standards-of-practice-vii-b"]}).filter(k=>u==='ethical-framework'?k.startsWith('ethVII'):!k.startsWith('ethVII'))])];}
   window.CFA_TEXTBOOK={chapters,sources,formulas,formatEquation};
 })();

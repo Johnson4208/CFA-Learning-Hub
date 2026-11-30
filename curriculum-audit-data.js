@@ -122,16 +122,16 @@ window.CFA_CURRICULUM_AUDIT={
         {
           "key": "ethics-std-vi",
           "title": "Standard VI: Conflicts of Interest|Standard VI: Conflicts of Interest",
-          "status": "partial",
+          "status": "developed",
           "unit": "conflicts",
-          "next": "Đào sâu disclosure, priority và referral fees.|Expand disclosure, priority and referral fees."
+          "next": "Đợt 9: bài giảng, tình huống, kiểm soát và câu hỏi song ngữ; còn kiểm định độc lập.|Batch 9: teaching, scenarios, controls and bilingual questions; independent review pending."
         },
         {
           "key": "ethics-std-vii",
           "title": "Standard VII: CFA responsibilities|Standard VII: CFA responsibilities",
-          "status": "gap",
+          "status": "developed",
           "unit": "ethical-framework",
-          "next": "Tách hành vi trong chương trình CFA và cách sử dụng designation.|Add conduct in the CFA Program and designation usage."
+          "next": "Đợt 9: bài giảng, tình huống, kiểm soát và câu hỏi song ngữ; còn kiểm định độc lập.|Batch 9: teaching, scenarios, controls and bilingual questions; independent review pending."
         }
       ]
     },
@@ -543,5 +543,5 @@ window.CFA_CURRICULUM_AUDIT={
     "psm": "https://www.cfainstitute.org/programs/cfa-program/candidate-resources/practical-skills-modules",
     "errata": "https://www.cfainstitute.org/programs/candidate-resources/submit-errata"
   },
-  "stage": "batch-8"
+  "stage": "batch-9"
 };

@@ -8896,5 +8896,631 @@ window.CFA_CONCEPT_DEPTH=[
       ]
     ],
     "crossLink": true
+  },
+  {
+    "course": "ethics",
+    "lesson": "conflicts",
+    "id": "ethics-actual-conflict",
+    "title": "Actual conflict · Xung đột thực tế|Actual conflict",
+    "preview": "Lợi ích cạnh tranh hiện hữu có thể làm lệch phán đoán.|An existing competing interest that may distort judgment.",
+    "text": "Lợi ích cạnh tranh hiện hữu có thể làm lệch phán đoán.|An existing competing interest that may distort judgment.",
+    "example": "Analyst sở hữu cổ phiếu đang recommend.|Analyst holds shares being recommended.",
+    "aliases": [
+      "actual conflict"
+    ],
+    "related": [
+      "ethics-agency-conflict"
+    ],
+    "refs": [
+      [
+        "CFA Institute · Standard VI(A)",
+        "https://www.cfainstitute.org/standards/professionals/code-ethics-standards/standards-of-practice-vi-a"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "ethics",
+    "lesson": "conflicts",
+    "id": "ethics-potential-conflict",
+    "title": "Potential conflict · Xung đột tiềm năng|Potential conflict",
+    "preview": "Điều kiện có thể tạo thiên lệch trong quyết định sau này.|Circumstances that may bias future decisions.",
+    "text": "Điều kiện có thể tạo thiên lệch trong quyết định sau này.|Circumstances that may bias future decisions.",
+    "example": "Bonus dự kiến nếu khách mua Fund X.|Potential bonus if client buys Fund X.",
+    "aliases": [
+      "potential conflict"
+    ],
+    "related": [
+      "ethics-actual-conflict"
+    ],
+    "refs": [
+      [
+        "CFA Institute · Standard VI(A)",
+        "https://www.cfainstitute.org/standards/professionals/code-ethics-standards/standards-of-practice-vi-a"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "ethics",
+    "lesson": "conflicts",
+    "id": "ethics-apparent-conflict",
+    "title": "Apparent conflict · Biểu hiện xung đột|Apparent conflict",
+    "preview": "Tình huống gây nghi ngờ hợp lý về khách quan dù chưa chứng minh thiên vị.|Circumstances reasonably undermining perceived objectivity without proven bias.",
+    "text": "Tình huống gây nghi ngờ hợp lý về khách quan dù chưa chứng minh thiên vị.|Circumstances reasonably undermining perceived objectivity without proven bias.",
+    "example": "Quan hệ gia đình với vendor đang được chọn.|Family ties to a vendor under selection.",
+    "aliases": [
+      "apparent conflict"
+    ],
+    "related": [
+      "ethics-potential-conflict"
+    ],
+    "refs": [
+      [
+        "CFA Institute · Standard VI(A)",
+        "https://www.cfainstitute.org/standards/professionals/code-ethics-standards/standards-of-practice-vi-a"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "ethics",
+    "lesson": "conflicts",
+    "id": "ethics-conflict-mitigation",
+    "title": "Conflict mitigation · Giảm thiểu xung đột|Conflict mitigation",
+    "preview": "Thay đổi cơ chế, phân quyền, review hoặc recusal để giảm tác động còn lại.|Redesign incentives, authority, review or recusal to reduce remaining conflicts.",
+    "text": "Thay đổi cơ chế, phân quyền, review hoặc recusal để giảm tác động còn lại.|Redesign incentives, authority, review or recusal to reduce remaining conflicts.",
+    "example": "Chuyển coverage cho analyst độc lập.|Reassign coverage to independent analyst.",
+    "aliases": [
+      "conflict mitigation",
+      "recusal"
+    ],
+    "related": [
+      "ethics-actual-conflict"
+    ],
+    "refs": [
+      [
+        "CFA Institute · Standard VI(A)",
+        "https://www.cfainstitute.org/standards/professionals/code-ethics-standards/standards-of-practice-vi-a"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "ethics",
+    "lesson": "conflicts",
+    "id": "ethics-prominent-disclosure",
+    "title": "Prominent disclosure · Công bố dễ nhận thấy|Prominent disclosure",
+    "preview": "Thông tin đầy đủ, rõ và dễ tiếp cận; không chôn trong điều khoản nhỏ.|Complete, understandable and visible information rather than buried boilerplate.",
+    "text": "Thông tin đầy đủ, rõ và dễ tiếp cận; không chôn trong điều khoản nhỏ.|Complete, understandable and visible information rather than buried boilerplate.",
+    "example": "Nêu issuer relationship ngay trong report.|Show issuer relationship in report.",
+    "aliases": [
+      "prominent disclosure"
+    ],
+    "related": [
+      "ethics-conflict-mitigation"
+    ],
+    "refs": [
+      [
+        "CFA Institute · Standard VI(A)",
+        "https://www.cfainstitute.org/standards/professionals/code-ethics-standards/standards-of-practice-vi-a"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "ethics",
+    "lesson": "conflicts",
+    "id": "ethics-beneficial-ownership",
+    "title": "Beneficial ownership · Sở hữu hưởng lợi|Beneficial ownership",
+    "preview": "Quyền hưởng lợi, biểu quyết hoặc định đoạt trực tiếp hay gián tiếp; khác tên đăng ký.|Direct or indirect economic interest, voting or disposal power; distinct from registered title.",
+    "text": "Quyền hưởng lợi, biểu quyết hoặc định đoạt trực tiếp hay gián tiếp; khác tên đăng ký.|Direct or indirect economic interest, voting or disposal power; distinct from registered title.",
+    "example": "Tài khoản đứng tên người khác nhưng analyst kiểm soát.|Account under another name controlled by analyst.",
+    "aliases": [
+      "beneficial ownership",
+      "beneficial interest"
+    ],
+    "related": [
+      "trade-priority"
+    ],
+    "refs": [
+      [
+        "CFA Institute · Standard VI(A)",
+        "https://www.cfainstitute.org/standards/professionals/code-ethics-standards/standards-of-practice-vi-a"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "ethics",
+    "lesson": "conflicts",
+    "id": "ethics-directorship",
+    "title": "Directorship · Vai trò thành viên hội đồng|Directorship",
+    "preview": "Vai trò có nghĩa vụ riêng với công ty và cổ đông, có thể nhận MNPI và quyền lợi tài chính.|Board role with company/shareholder duties and possible MNPI and compensation.",
+    "text": "Vai trò có nghĩa vụ riêng với công ty và cổ đông, có thể nhận MNPI và quyền lợi tài chính.|Board role with company/shareholder duties and possible MNPI and compensation.",
+    "example": "Director nhận stock options của issuer.|Director receives issuer options.",
+    "aliases": [
+      "directorship"
+    ],
+    "related": [
+      "mnpi-detail"
+    ],
+    "refs": [
+      [
+        "CFA Institute · Standard VI(A)",
+        "https://www.cfainstitute.org/standards/professionals/code-ethics-standards/standards-of-practice-vi-a"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "ethics",
+    "lesson": "conflicts",
+    "id": "ethics-proprietary-trading",
+    "title": "Proprietary trading · Giao dịch tự doanh|Proprietary trading",
+    "preview": "Firm giao dịch bằng vốn mình thay vì chỉ thực hiện lệnh khách.|Firm trades its own capital rather than merely executing client orders.",
+    "text": "Firm giao dịch bằng vốn mình thay vì chỉ thực hiện lệnh khách.|Firm trades its own capital rather than merely executing client orders.",
+    "example": "Dealer bán từ inventory của firm.|Dealer sells from firm inventory.",
+    "aliases": [
+      "proprietary trading",
+      "proprietary trades"
+    ],
+    "related": [
+      "trade-priority"
+    ],
+    "refs": [
+      [
+        "CFA Institute · Standard VI(A)",
+        "https://www.cfainstitute.org/standards/professionals/code-ethics-standards/standards-of-practice-vi-a"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "ethics",
+    "lesson": "conflicts",
+    "id": "ethics-revenue-sharing",
+    "title": "Revenue sharing · Chia sẻ doanh thu|Revenue sharing",
+    "preview": "Bên phân phối nhận một phần doanh thu sản phẩm, có thể thiên lệch recommendation.|Distributor receives a portion of product revenue, potentially biasing advice.",
+    "text": "Bên phân phối nhận một phần doanh thu sản phẩm, có thể thiên lệch recommendation.|Distributor receives a portion of product revenue, potentially biasing advice.",
+    "example": "Platform nhận 0,3% AUM từ fund.|Platform receives 0.3% of fund AUM.",
+    "aliases": [
+      "revenue sharing",
+      "fee rebates"
+    ],
+    "related": [
+      "ethics-fee-disclosure"
+    ],
+    "refs": [
+      [
+        "CFA Institute · Standard VI(A)",
+        "https://www.cfainstitute.org/standards/professionals/code-ethics-standards/standards-of-practice-vi-a"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "ethics",
+    "lesson": "conflicts",
+    "id": "ethics-front-running",
+    "title": "Front-running · Giao dịch đón trước|Front-running",
+    "preview": "Tận dụng thông tin lệnh hoặc recommendation chưa thực hiện để hưởng lợi.|Exploit knowledge of forthcoming orders or recommendations for advantage.",
+    "text": "Tận dụng thông tin lệnh hoặc recommendation chưa thực hiện để hưởng lợi.|Exploit knowledge of forthcoming orders or recommendations for advantage.",
+    "example": "Mua cá nhân trước lệnh mua lớn của khách.|Personal purchase before a large client buy.",
+    "aliases": [
+      "front-running"
+    ],
+    "related": [
+      "trade-priority"
+    ],
+    "refs": [
+      [
+        "CFA Institute · Standard VI(B)",
+        "https://www.cfainstitute.org/standards/professionals/code-ethics-standards/standards-of-practice-vi-b"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "ethics",
+    "lesson": "conflicts",
+    "id": "ethics-adequate-opportunity",
+    "title": "Adequate opportunity · Cơ hội hành động phù hợp|Adequate opportunity",
+    "preview": "Khách có thời gian và điều kiện thực tế để nhận, hiểu và hành động; không có thời hạn chung.|Genuine chance to receive, assimilate and act; no universal elapsed time.",
+    "text": "Khách có thời gian và điều kiện thực tế để nhận, hiểu và hành động; không có thời hạn chung.|Genuine chance to receive, assimilate and act; no universal elapsed time.",
+    "example": "Đợi khách nhận report trước conflicting firm trades.|Allow clients to receive report before conflicting firm trades.",
+    "aliases": [
+      "adequate opportunity"
+    ],
+    "related": [
+      "ethics-front-running"
+    ],
+    "refs": [
+      [
+        "CFA Institute · Standard VI(B)",
+        "https://www.cfainstitute.org/standards/professionals/code-ethics-standards/standards-of-practice-vi-b"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "ethics",
+    "lesson": "conflicts",
+    "id": "ethics-family-account",
+    "title": "Family account · Tài khoản gia đình|Family account",
+    "preview": "Khách thật được đối xử ngang khách tương đương; beneficial interest có thể cần reporting.|Genuine client accounts receive equal treatment; beneficial interests may require reporting.",
+    "text": "Khách thật được đối xử ngang khách tương đương; beneficial interest có thể cần reporting.|Genuine client accounts receive equal treatment; beneficial interests may require reporting.",
+    "example": "Không xếp cuối account trả phí chỉ vì là cha mẹ.|Do not place fee-paying parents last merely for relationship.",
+    "aliases": [
+      "family account",
+      "family accounts"
+    ],
+    "related": [
+      "ethics-beneficial-ownership"
+    ],
+    "refs": [
+      [
+        "CFA Institute · Standard VI(B)",
+        "https://www.cfainstitute.org/standards/professionals/code-ethics-standards/standards-of-practice-vi-b"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "ethics",
+    "lesson": "conflicts",
+    "id": "ethics-preclearance",
+    "title": "Preclearance · Duyệt giao dịch trước|Preclearance",
+    "preview": "Kiểm conflict trước personal trade theo policy; không miễn nghĩa vụ khác.|Review conflicts before personal trading under policy; does not waive other duties.",
+    "text": "Kiểm conflict trước personal trade theo policy; không miễn nghĩa vụ khác.|Review conflicts before personal trading under policy; does not waive other duties.",
+    "example": "Gửi lệnh dự kiến cho compliance.|Submit planned order to compliance.",
+    "aliases": [
+      "preclearance"
+    ],
+    "related": [
+      "ethics-front-running"
+    ],
+    "refs": [
+      [
+        "CFA Institute · Standard VI(B)",
+        "https://www.cfainstitute.org/standards/professionals/code-ethics-standards/standards-of-practice-vi-b"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "ethics",
+    "lesson": "conflicts",
+    "id": "ethics-blackout-period",
+    "title": "Blackout period · Thời kỳ hạn chế giao dịch|Blackout period",
+    "preview": "Thời gian hạn chế personal trades quanh hoạt động khách/research theo policy.|Policy-defined restriction on personal trading around client or research activity.",
+    "text": "Thời gian hạn chế personal trades quanh hoạt động khách/research theo policy.|Policy-defined restriction on personal trading around client or research activity.",
+    "example": "Không trade trong thời gian report chuẩn bị phát hành.|No trade during report preparation window.",
+    "aliases": [
+      "blackout period",
+      "blackout periods"
+    ],
+    "related": [
+      "ethics-preclearance"
+    ],
+    "refs": [
+      [
+        "CFA Institute · Standard VI(B)",
+        "https://www.cfainstitute.org/standards/professionals/code-ethics-standards/standards-of-practice-vi-b"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "ethics",
+    "lesson": "conflicts",
+    "id": "ethics-duplicate-confirmations",
+    "title": "Duplicate confirmations · Xác nhận giao dịch bản sao|Duplicate confirmations",
+    "preview": "Broker gửi xác nhận độc lập cho firm để kiểm giao dịch employee.|Broker sends independent confirmations to firm to monitor employee trades.",
+    "text": "Broker gửi xác nhận độc lập cho firm để kiểm giao dịch employee.|Broker sends independent confirmations to firm to monitor employee trades.",
+    "example": "Compliance đối chiếu personal-trade log.|Compliance reconciles employee trade logs.",
+    "aliases": [
+      "duplicate confirmations"
+    ],
+    "related": [
+      "ethics-audit-trail"
+    ],
+    "refs": [
+      [
+        "CFA Institute · Standard VI(B)",
+        "https://www.cfainstitute.org/standards/professionals/code-ethics-standards/standards-of-practice-vi-b"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "ethics",
+    "lesson": "conflicts",
+    "id": "ethics-referral-fee",
+    "title": "Referral fee · Phí giới thiệu|Referral fee",
+    "preview": "Tiền hoặc lợi ích đổi lấy recommendation/giới thiệu; cả trả và nhận đều có thể phải công bố.|Payment or benefit for a recommendation or referral; both paid and received arrangements may require disclosure.",
+    "text": "Tiền hoặc lợi ích đổi lấy recommendation/giới thiệu; cả trả và nhận đều có thể phải công bố.|Payment or benefit for a recommendation or referral; both paid and received arrangements may require disclosure.",
+    "example": "Adviser nhận phí khi giới thiệu broker.|Adviser earns a broker referral fee.",
+    "aliases": [
+      "referral fee",
+      "referral fees"
+    ],
+    "related": [
+      "ethics-revenue-sharing"
+    ],
+    "refs": [
+      [
+        "CFA Institute · Standard VI(C)",
+        "https://www.cfainstitute.org/standards/professionals/code-ethics-standards/standards-of-practice-vi-c"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "ethics",
+    "lesson": "conflicts",
+    "id": "ethics-internal-referral",
+    "title": "Internal referral · Giới thiệu nội bộ|Internal referral",
+    "preview": "Thưởng giới thiệu giữa phòng ban hoặc công ty cùng nhóm; không được miễn chỉ vì nội bộ.|Reward for referral within a firm or group; internal status does not exempt disclosure.",
+    "text": "Thưởng giới thiệu giữa phòng ban hoặc công ty cùng nhóm; không được miễn chỉ vì nội bộ.|Reward for referral within a firm or group; internal status does not exempt disclosure.",
+    "example": "Bank thưởng staff giới thiệu wealth services.|Bank rewards staff referring wealth services.",
+    "aliases": [
+      "internal referrals",
+      "internal referral"
+    ],
+    "related": [
+      "ethics-referral-fee"
+    ],
+    "refs": [
+      [
+        "CFA Institute · Standard VI(C)",
+        "https://www.cfainstitute.org/standards/professionals/code-ethics-standards/standards-of-practice-vi-c"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "ethics",
+    "lesson": "conflicts",
+    "id": "ethics-reciprocal-referral",
+    "title": "Reciprocal referral · Giới thiệu qua lại|Reciprocal referral",
+    "preview": "Trao đổi khách hoặc cơ hội kinh doanh có giá trị kinh tế thay tiền mặt.|Exchange of clients or opportunities with economic value rather than cash.",
+    "text": "Trao đổi khách hoặc cơ hội kinh doanh có giá trị kinh tế thay tiền mặt.|Exchange of clients or opportunities with economic value rather than cash.",
+    "example": "Broker và adviser giới thiệu khách cho nhau.|Broker and adviser exchange referrals.",
+    "aliases": [
+      "reciprocal referrals",
+      "reciprocal referral"
+    ],
+    "related": [
+      "ethics-referral-fee"
+    ],
+    "refs": [
+      [
+        "CFA Institute · Standard VI(C)",
+        "https://www.cfainstitute.org/standards/professionals/code-ethics-standards/standards-of-practice-vi-c"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "ethics",
+    "lesson": "conflicts",
+    "id": "ethics-referral-register",
+    "title": "Referral register · Sổ theo dõi phí giới thiệu|Referral register",
+    "preview": "Hồ sơ arrangement, approval, ước tính giá trị, disclosure và review định kỳ.|Record of arrangements, approvals, estimated value, disclosures and periodic review.",
+    "text": "Hồ sơ arrangement, approval, ước tính giá trị, disclosure và review định kỳ.|Record of arrangements, approvals, estimated value, disclosures and periodic review.",
+    "example": "Lưu phí ước tính và ngày báo khách.|Retain estimated fees and client notice date.",
+    "aliases": [
+      "referral register"
+    ],
+    "related": [
+      "ethics-audit-trail"
+    ],
+    "refs": [
+      [
+        "CFA Institute · Standard VI(C)",
+        "https://www.cfainstitute.org/standards/professionals/code-ethics-standards/standards-of-practice-vi-c"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "ethics",
+    "lesson": "ethical-framework",
+    "id": "ethics-exam-confidentiality",
+    "title": "Exam confidentiality · Bảo mật kỳ thi|Exam confidentiality",
+    "preview": "Không tiết lộ nội dung hoặc thông tin chủ đề thi chưa được phép công bố.|Protect exam content and topic information not authorized for public release.",
+    "text": "Không tiết lộ nội dung hoặc thông tin chủ đề thi chưa được phép công bố.|Protect exam content and topic information not authorized for public release.",
+    "example": "Không kể công thức đã xuất hiện.|Do not reveal which formula appeared.",
+    "aliases": [
+      "exam confidentiality"
+    ],
+    "related": [
+      "ethics-confidentiality"
+    ],
+    "refs": [
+      [
+        "CFA Institute · Standard VII(A)",
+        "https://www.cfainstitute.org/standards/professionals/code-ethics-standards/standards-of-practice-vii-a"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "ethics",
+    "lesson": "ethical-framework",
+    "id": "ethics-exam-integrity",
+    "title": "Exam integrity · Tính toàn vẹn kỳ thi|Exam integrity",
+    "preview": "Trung thực và tuân quy định về trợ giúp, an ninh, tài liệu và hành vi thi.|Honesty and compliance with assistance, security, materials and conduct rules.",
+    "text": "Trung thực và tuân quy định về trợ giúp, an ninh, tài liệu và hành vi thi.|Honesty and compliance with assistance, security, materials and conduct rules.",
+    "example": "Chỉ dùng tài liệu được phép.|Use only permitted materials.",
+    "aliases": [
+      "exam integrity"
+    ],
+    "related": [
+      "ethics-exam-confidentiality"
+    ],
+    "refs": [
+      [
+        "CFA Institute · Standard VII(A)",
+        "https://www.cfainstitute.org/standards/professionals/code-ethics-standards/standards-of-practice-vii-a"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "ethics",
+    "lesson": "ethical-framework",
+    "id": "ethics-volunteer-confidentiality",
+    "title": "Volunteer confidentiality · Bảo mật tình nguyện viên|Volunteer confidentiality",
+    "preview": "Không dùng thông tin nội bộ của chương trình cho người không được phép hoặc mục đích riêng.|Do not use internal program information for unauthorized recipients or private advantage.",
+    "text": "Không dùng thông tin nội bộ của chương trình cho người không được phép hoặc mục đích riêng.|Do not use internal program information for unauthorized recipients or private advantage.",
+    "example": "Không chia sẻ draft scoring rubric.|Do not share draft scoring rubrics.",
+    "aliases": [
+      "volunteer confidentiality"
+    ],
+    "related": [
+      "ethics-exam-confidentiality"
+    ],
+    "refs": [
+      [
+        "CFA Institute · Standard VII(A)",
+        "https://www.cfainstitute.org/standards/professionals/code-ethics-standards/standards-of-practice-vii-a"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "ethics",
+    "lesson": "ethical-framework",
+    "id": "ethics-candidate-status",
+    "title": "Candidate status · Tư cách ứng viên|Candidate status",
+    "preview": "Tư cách hiện hành khi đáp ứng định nghĩa CFA Institute về đăng ký kỳ thi hoặc chờ kết quả.|Current standing under CFA Institute enrollment or awaiting-results criteria.",
+    "text": "Tư cách hiện hành khi đáp ứng định nghĩa CFA Institute về đăng ký kỳ thi hoặc chờ kết quả.|Current standing under CFA Institute enrollment or awaiting-results criteria.",
+    "example": "Pass Level I chưa đăng ký tiếp: nêu pass, không tự nhận Level II candidate.|Passed Level I without further enrollment: state pass, not Level II candidacy.",
+    "aliases": [
+      "candidate status"
+    ],
+    "related": [
+      "ethics-exam-integrity"
+    ],
+    "refs": [
+      [
+        "CFA Institute · Standard VII(B)",
+        "https://www.cfainstitute.org/standards/professionals/code-ethics-standards/standards-of-practice-vii-b"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "ethics",
+    "lesson": "ethical-framework",
+    "id": "ethics-partial-designation",
+    "title": "Partial designation · Danh xưng từng phần|Partial designation",
+    "preview": "Không biến kết quả pass một cấp thành hậu tố nghề nghiệp chưa được cấp.|Do not convert a passed exam level into an unauthorized professional suffix.",
+    "text": "Không biến kết quả pass một cấp thành hậu tố nghề nghiệp chưa được cấp.|Do not convert a passed exam level into an unauthorized professional suffix.",
+    "example": "Nêu đã pass Level I thay vì hậu tố CFA Level I.|State passing Level I rather than suffix CFA Level I.",
+    "aliases": [
+      "partial designation"
+    ],
+    "related": [
+      "ethics-candidate-status"
+    ],
+    "refs": [
+      [
+        "CFA Institute · Standard VII(B)",
+        "https://www.cfainstitute.org/standards/professionals/code-ethics-standards/standards-of-practice-vii-b"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "ethics",
+    "lesson": "ethical-framework",
+    "id": "ethics-charterholder-status",
+    "title": "Charterholder status · Tư cách charterholder|Charterholder status",
+    "preview": "Quyền sử dụng danh xưng sau khi được cấp và duy trì điều kiện áp dụng.|Designation rights after award and ongoing satisfaction of applicable requirements.",
+    "text": "Quyền sử dụng danh xưng sau khi được cấp và duy trì điều kiện áp dụng.|Designation rights after award and ongoing satisfaction of applicable requirements.",
+    "example": "Kiểm membership trước khi dùng suffix.|Check membership before using suffix.",
+    "aliases": [
+      "charterholder status"
+    ],
+    "related": [
+      "ethics-candidate-status"
+    ],
+    "refs": [
+      [
+        "CFA Institute · Standard VII(B)",
+        "https://www.cfainstitute.org/standards/professionals/code-ethics-standards/standards-of-practice-vii-b"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "ethics",
+    "lesson": "ethical-framework",
+    "id": "ethics-lapsed-membership",
+    "title": "Lapsed membership · Tư cách thành viên hết hiệu lực|Lapsed membership",
+    "preview": "Không còn đáp ứng yêu cầu membership; không được tự nhận hiện là charterholder khi chưa phục hồi quyền.|Membership requirements no longer met; do not claim current charterholder status before rights are restored.",
+    "text": "Không còn đáp ứng yêu cầu membership; không được tự nhận hiện là charterholder khi chưa phục hồi quyền.|Membership requirements no longer met; do not claim current charterholder status before rights are restored.",
+    "example": "Gỡ designation khỏi CV và email.|Remove designation from CV and email.",
+    "aliases": [
+      "lapsed membership"
+    ],
+    "related": [
+      "ethics-charterholder-status"
+    ],
+    "refs": [
+      [
+        "CFA Institute · Standard VII(B)",
+        "https://www.cfainstitute.org/standards/professionals/code-ethics-standards/standards-of-practice-vii-b"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "ethics",
+    "lesson": "ethical-framework",
+    "id": "ethics-reinstatement",
+    "title": "Reinstatement · Khôi phục tư cách|Reinstatement",
+    "preview": "Quy trình chính thức để phục hồi membership và quyền áp dụng.|Formal process to restore membership and applicable rights.",
+    "text": "Quy trình chính thức để phục hồi membership và quyền áp dụng.|Formal process to restore membership and applicable rights.",
+    "example": "Hoàn tất quy trình trước khi dùng suffix lại.|Complete process before restoring suffix.",
+    "aliases": [
+      "reinstatement"
+    ],
+    "related": [
+      "ethics-lapsed-membership"
+    ],
+    "refs": [
+      [
+        "CFA Institute · Standard VII(B)",
+        "https://www.cfainstitute.org/standards/professionals/code-ethics-standards/standards-of-practice-vii-b"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "ethics",
+    "lesson": "ethical-framework",
+    "id": "ethics-credential-claims",
+    "title": "Credential claims · Tuyên bố về chứng chỉ|Credential claims",
+    "preview": "Thông tin xác thực về thành tích và status, không suy ra bảo đảm performance hoặc endorsement.|Verifiable achievement and status statements, not guarantees of returns or endorsement.",
+    "text": "Thông tin xác thực về thành tích và status, không suy ra bảo đảm performance hoặc endorsement.|Verifiable achievement and status statements, not guarantees of returns or endorsement.",
+    "example": "Nêu pass các cấp đúng sự thật, không hứa alpha.|Accurately state exam passes without promising alpha.",
+    "aliases": [
+      "credential claims",
+      "institutional endorsement"
+    ],
+    "related": [
+      "ethics-misrepresentation"
+    ],
+    "refs": [
+      [
+        "CFA Institute · Standard VII(B)",
+        "https://www.cfainstitute.org/standards/professionals/code-ethics-standards/standards-of-practice-vii-b"
+      ]
+    ],
+    "crossLink": true
   }
 ];
