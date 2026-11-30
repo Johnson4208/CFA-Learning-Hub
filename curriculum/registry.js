@@ -67,7 +67,7 @@
     const book=window.CFA_TEXTBOOK;
     const refKeys=refs.map((ref,i)=>{const key='module-'+m.id+'-'+i;book.sources[key]=ref;return key});
     const first=m.examples[0];
-    book.chapters[m.course][m.id]={title:m.title,sections:m.sections,worked:{facts:first.facts,answer:first.answer},workedExamples:m.examples.slice(1),question:m.recall,answer:m.recallAnswer,practice:m.questions,formulaRows:m.formulas,refs:refKeys,module:m.id};
+    book.chapters[m.course][m.id]={title:m.title,sections:m.sections,table:m.table,models:m.models,worked:{facts:first.facts,answer:first.answer},workedExamples:m.examples.slice(1),question:m.recall,answer:m.recallAnswer,practice:m.questions,formulaRows:m.formulas,refs:refKeys,module:m.id};
     if(m.formulas.length)book.formulas[m.course+'/'+m.id]=[m.formulas[0].eq,m.formulas[0].vars];
     for(const c of m.concepts)window.CFA_CONCEPT_DEPTH.push({...c,course:m.course,lesson:m.id,crossLink:true,refs});
     (window.CFA_ADDITIONAL_UNITS??=[]).push({course:m.course,unit:{id:m.id,title:m.title,lead:m.lead,points:m.outcomes.map(x=>x.summary),caseTitle:first.title,caseFacts:first.facts,caseQuestion:m.recall,solution:first.answer,source:m.refs[0][1],moduleYear:2027}});

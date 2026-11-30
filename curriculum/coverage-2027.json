@@ -180,7 +180,7 @@
       ],
       "validation": {
         "schema": "see-tests/curriculum-modules.test.cjs",
-        "numerical": "see-tests/economics-numerics.test.cjs; sampled question and case recomputations, not independent academic validation",
+        "numerical": "tests/economics-numerics.test.cjs; sampled question and case recomputations, not independent academic validation",
         "academic": "pending-independent-review",
         "browser": "see-CURRICULUM-ROADMAP.md"
       }
@@ -358,7 +358,7 @@
       ],
       "validation": {
         "schema": "see-tests/curriculum-modules.test.cjs",
-        "numerical": "see-tests/economics-numerics.test.cjs; sampled question and case recomputations, not independent academic validation",
+        "numerical": "tests/economics-numerics.test.cjs; sampled question and case recomputations, not independent academic validation",
         "academic": "pending-independent-review",
         "browser": "see-CURRICULUM-ROADMAP.md"
       }
@@ -587,7 +587,7 @@
       ],
       "validation": {
         "schema": "see-tests/curriculum-modules.test.cjs",
-        "numerical": "see-tests/economics-numerics.test.cjs; sampled question and case recomputations, not independent academic validation",
+        "numerical": "tests/economics-numerics.test.cjs; sampled question and case recomputations, not independent academic validation",
         "academic": "pending-independent-review",
         "browser": "see-CURRICULUM-ROADMAP.md"
       }
@@ -728,7 +728,7 @@
       ],
       "validation": {
         "schema": "see-tests/curriculum-modules.test.cjs",
-        "numerical": "see-tests/economics-numerics.test.cjs; sampled question and case recomputations, not independent academic validation",
+        "numerical": "tests/economics-numerics.test.cjs; sampled question and case recomputations, not independent academic validation",
         "academic": "pending-independent-review",
         "browser": "see-CURRICULUM-ROADMAP.md"
       }
@@ -872,7 +872,7 @@
       ],
       "validation": {
         "schema": "see-tests/curriculum-modules.test.cjs",
-        "numerical": "see-tests/economics-numerics.test.cjs; sampled question and case recomputations, not independent academic validation",
+        "numerical": "tests/economics-numerics.test.cjs; sampled question and case recomputations, not independent academic validation",
         "academic": "pending-independent-review",
         "browser": "see-CURRICULUM-ROADMAP.md"
       }
@@ -993,7 +993,1100 @@
       ],
       "validation": {
         "schema": "see-tests/curriculum-modules.test.cjs",
-        "numerical": "see-tests/economics-numerics.test.cjs; sampled question and case recomputations, not independent academic validation",
+        "numerical": "tests/economics-numerics.test.cjs; sampled question and case recomputations, not independent academic validation",
+        "academic": "pending-independent-review",
+        "browser": "see-CURRICULUM-ROADMAP.md"
+      }
+    },
+    {
+      "level": "I",
+      "subject": "corporate-finance",
+      "module": "Organizational Forms, Corporate Issuer Features, and Ownership",
+      "lesson": "corporate-finance/organizational-forms",
+      "source": "https://www.cfainstitute.org/sites/default/files/2027levelitopicoutline_online.pdf",
+      "pdfPage": 9,
+      "errataSource": "https://www.cfainstitute.org/sites/default/files/docs/programs/cfa-program/candidate-resources/2027-cfa-program-level-1-notice.pdf",
+      "outcomes": [
+        {
+          "internalId": "internal-2027-I-organizational-forms-a",
+          "letter": "a",
+          "summary": "So sánh hình thức kinh doanh theo tư cách pháp lý, trách nhiệm, thuế và khả năng huy động vốn.|Compare business forms through legal identity, liability, taxation and financing access.",
+          "source": "https://www.cfainstitute.org/sites/default/files/2027levelitopicoutline_online.pdf",
+          "pdfPage": 9,
+          "sections": [
+            "of-anatomy",
+            "of-proprietorship",
+            "of-partners",
+            "of-corporation",
+            "of-liability",
+            "of-tax-funding",
+            "of-analyst-check"
+          ],
+          "concepts": [
+            "of-sole",
+            "of-partnership",
+            "of-limited-liability",
+            "of-entity"
+          ],
+          "formulas": [],
+          "examples": [
+            "of-entity-case",
+            "of-control-case"
+          ],
+          "questions": [
+            "of-q01",
+            "of-q02",
+            "of-q03",
+            "of-q04",
+            "of-q05",
+            "of-q06",
+            "of-q07",
+            "of-q08"
+          ],
+          "status": {
+            "content": "developed",
+            "numerical": "see-regression-evidence; not-independently-validated",
+            "academic": "not-independently-reviewed",
+            "browser": "see-module-checkpoint",
+            "coverage": "internally-mapped"
+          },
+          "lesson": "corporate-finance/organizational-forms"
+        },
+        {
+          "internalId": "internal-2027-I-organizational-forms-b",
+          "letter": "b",
+          "summary": "Giải thích đặc điểm của công ty và hệ quả đối với tài sản, chủ sở hữu và quản lý.|Explain corporate features and their consequences for assets, owners and managers.",
+          "source": "https://www.cfainstitute.org/sites/default/files/2027levelitopicoutline_online.pdf",
+          "pdfPage": 9,
+          "sections": [
+            "of-anatomy",
+            "of-corporation",
+            "of-liability",
+            "of-equity",
+            "of-decision-rights",
+            "of-fundraising",
+            "of-analyst-check"
+          ],
+          "concepts": [
+            "of-entity",
+            "of-shareholder",
+            "of-book-equity",
+            "of-board",
+            "of-primary"
+          ],
+          "formulas": [
+            "of-accounting-equity",
+            "of-ownership"
+          ],
+          "examples": [
+            "of-entity-case",
+            "of-issue-case"
+          ],
+          "questions": [
+            "of-q09",
+            "of-q10",
+            "of-q11",
+            "of-q12",
+            "of-q13",
+            "of-q14",
+            "of-q15",
+            "of-q16"
+          ],
+          "status": {
+            "content": "developed",
+            "numerical": "see-regression-evidence; not-independently-validated",
+            "academic": "not-independently-reviewed",
+            "browser": "see-module-checkpoint",
+            "coverage": "internally-mapped"
+          },
+          "lesson": "corporate-finance/organizational-forms"
+        },
+        {
+          "internalId": "internal-2027-I-organizational-forms-c",
+          "letter": "c",
+          "summary": "Phân biệt sở hữu công khai và tư nhân theo giao dịch, công bố thông tin và huy động vốn.|Compare public and private ownership through trading, disclosure and funding.",
+          "source": "https://www.cfainstitute.org/sites/default/files/2027levelitopicoutline_online.pdf",
+          "pdfPage": 9,
+          "sections": [
+            "of-fundraising",
+            "of-public",
+            "of-control",
+            "of-analyst-check"
+          ],
+          "concepts": [
+            "of-public-private",
+            "of-secondary",
+            "of-voting",
+            "of-beneficial"
+          ],
+          "formulas": [
+            "of-dilution",
+            "of-vote-share"
+          ],
+          "examples": [
+            "of-issue-case",
+            "of-control-case"
+          ],
+          "questions": [
+            "of-q17",
+            "of-q18",
+            "of-q19",
+            "of-q20",
+            "of-q21",
+            "of-q22",
+            "of-q23",
+            "of-q24"
+          ],
+          "status": {
+            "content": "developed",
+            "numerical": "see-regression-evidence; not-independently-validated",
+            "academic": "not-independently-reviewed",
+            "browser": "see-module-checkpoint",
+            "coverage": "internally-mapped"
+          },
+          "lesson": "corporate-finance/organizational-forms"
+        }
+      ],
+      "validation": {
+        "schema": "see-tests/curriculum-modules.test.cjs",
+        "numerical": "tests/corporate-numerics.test.cjs; sampled question and case recomputations, not independent academic validation",
+        "academic": "pending-independent-review",
+        "browser": "see-CURRICULUM-ROADMAP.md"
+      }
+    },
+    {
+      "level": "I",
+      "subject": "corporate-finance",
+      "module": "Investors and Other Stakeholders",
+      "lesson": "corporate-finance/investors-stakeholders",
+      "source": "https://www.cfainstitute.org/sites/default/files/2027levelitopicoutline_online.pdf",
+      "pdfPage": 9,
+      "errataSource": "https://www.cfainstitute.org/sites/default/files/docs/programs/cfa-program/candidate-resources/2027-cfa-program-level-1-notice.pdf",
+      "outcomes": [
+        {
+          "internalId": "internal-2027-I-investors-stakeholders-a",
+          "letter": "a",
+          "summary": "Đối chiếu quyền đòi tiền và động cơ của chủ nợ với cổ đông.|Contrast creditor and shareholder claims and incentives.",
+          "source": "https://www.cfainstitute.org/sites/default/files/2027levelitopicoutline_online.pdf",
+          "pdfPage": 9,
+          "sections": [
+            "is-perspective",
+            "is-debt",
+            "is-equity",
+            "is-waterfall",
+            "is-risk-shifting",
+            "is-hybrids"
+          ],
+          "concepts": [
+            "is-creditor",
+            "is-residual",
+            "is-priority",
+            "is-risk-shift",
+            "is-hybrid"
+          ],
+          "formulas": [
+            "is-debt-payoff",
+            "is-equity-payoff"
+          ],
+          "examples": [
+            "is-risk-case",
+            "is-supplier-case"
+          ],
+          "questions": [
+            "is-q01",
+            "is-q02",
+            "is-q03",
+            "is-q04",
+            "is-q05",
+            "is-q06",
+            "is-q07",
+            "is-q08"
+          ],
+          "status": {
+            "content": "developed",
+            "numerical": "see-regression-evidence; not-independently-validated",
+            "academic": "not-independently-reviewed",
+            "browser": "see-module-checkpoint",
+            "coverage": "internally-mapped"
+          },
+          "lesson": "corporate-finance/investors-stakeholders"
+        },
+        {
+          "internalId": "internal-2027-I-investors-stakeholders-b",
+          "letter": "b",
+          "summary": "Phân tích các nhóm liên quan cùng mục tiêu trùng nhau hoặc xung đột.|Analyze stakeholder groups and aligned or conflicting objectives.",
+          "source": "https://www.cfainstitute.org/sites/default/files/2027levelitopicoutline_online.pdf",
+          "pdfPage": 9,
+          "sections": [
+            "is-map",
+            "is-alignment",
+            "is-conflicts"
+          ],
+          "concepts": [
+            "is-stakeholder",
+            "is-human-capital",
+            "is-social-license"
+          ],
+          "formulas": [],
+          "examples": [
+            "is-risk-case",
+            "is-water-case",
+            "is-supplier-case"
+          ],
+          "questions": [
+            "is-q09",
+            "is-q10",
+            "is-q11",
+            "is-q12",
+            "is-q13",
+            "is-q14",
+            "is-q15",
+            "is-q16"
+          ],
+          "status": {
+            "content": "developed",
+            "numerical": "see-regression-evidence; not-independently-validated",
+            "academic": "not-independently-reviewed",
+            "browser": "see-module-checkpoint",
+            "coverage": "internally-mapped"
+          },
+          "lesson": "corporate-finance/investors-stakeholders"
+        },
+        {
+          "internalId": "internal-2027-I-investors-stakeholders-c",
+          "letter": "c",
+          "summary": "Nhận diện yếu tố môi trường, xã hội và quản trị có ý nghĩa khi đánh giá doanh nghiệp.|Identify financially relevant environmental, social and governance factors.",
+          "source": "https://www.cfainstitute.org/sites/default/files/2027levelitopicoutline_online.pdf",
+          "pdfPage": 9,
+          "sections": [
+            "is-materiality",
+            "is-risks",
+            "is-forecast"
+          ],
+          "concepts": [
+            "is-materiality",
+            "is-physical-transition",
+            "is-governance-channel"
+          ],
+          "formulas": [
+            "is-operating-impact"
+          ],
+          "examples": [
+            "is-water-case",
+            "is-supplier-case"
+          ],
+          "questions": [
+            "is-q17",
+            "is-q18",
+            "is-q19",
+            "is-q20",
+            "is-q21",
+            "is-q22",
+            "is-q23",
+            "is-q24"
+          ],
+          "status": {
+            "content": "developed",
+            "numerical": "see-regression-evidence; not-independently-validated",
+            "academic": "not-independently-reviewed",
+            "browser": "see-module-checkpoint",
+            "coverage": "internally-mapped"
+          },
+          "lesson": "corporate-finance/investors-stakeholders"
+        }
+      ],
+      "validation": {
+        "schema": "see-tests/curriculum-modules.test.cjs",
+        "numerical": "tests/corporate-numerics.test.cjs; sampled question and case recomputations, not independent academic validation",
+        "academic": "pending-independent-review",
+        "browser": "see-CURRICULUM-ROADMAP.md"
+      }
+    },
+    {
+      "level": "I",
+      "subject": "corporate-finance",
+      "module": "Corporate Governance: Conflicts, Mechanisms, Risks, and Benefits",
+      "lesson": "corporate-finance/corporate-governance",
+      "source": "https://www.cfainstitute.org/sites/default/files/2027levelitopicoutline_online.pdf",
+      "pdfPage": 9,
+      "errataSource": "https://www.cfainstitute.org/sites/default/files/docs/programs/cfa-program/candidate-resources/2027-cfa-program-level-1-notice.pdf",
+      "outcomes": [
+        {
+          "internalId": "internal-2027-I-corporate-governance-a",
+          "letter": "a",
+          "summary": "Chẩn đoán quan hệ ủy quyền và xung đột giữa người quản lý, cổ đông và các nhóm liên quan.|Diagnose agency relationships and conflicts among managers, owners and other constituencies.",
+          "source": "https://www.cfainstitute.org/sites/default/files/2027levelitopicoutline_online.pdf",
+          "pdfPage": 9,
+          "sections": [
+            "cg-agency",
+            "cg-info",
+            "cg-manager",
+            "cg-controller",
+            "cg-creditor"
+          ],
+          "concepts": [
+            "cg-agency",
+            "cg-information",
+            "cg-minority",
+            "cg-risk-shift"
+          ],
+          "formulas": [],
+          "examples": [
+            "cg-rent-case",
+            "cg-bonus-case",
+            "cg-covenant-case"
+          ],
+          "questions": [
+            "cg-q01",
+            "cg-q02",
+            "cg-q03",
+            "cg-q04",
+            "cg-q05",
+            "cg-q06",
+            "cg-q07",
+            "cg-q08"
+          ],
+          "status": {
+            "content": "developed",
+            "numerical": "see-regression-evidence; not-independently-validated",
+            "academic": "not-independently-reviewed",
+            "browser": "see-module-checkpoint",
+            "coverage": "internally-mapped"
+          },
+          "lesson": "corporate-finance/corporate-governance"
+        },
+        {
+          "internalId": "internal-2027-I-corporate-governance-b",
+          "letter": "b",
+          "summary": "Chọn cơ chế quản trị và hợp đồng phù hợp với xung đột và rủi ro đã xác định.|Select governance and contractual mechanisms for identified conflicts and risks.",
+          "source": "https://www.cfainstitute.org/sites/default/files/2027levelitopicoutline_online.pdf",
+          "pdfPage": 9,
+          "sections": [
+            "cg-board-design",
+            "cg-rpt-process",
+            "cg-compensation",
+            "cg-reporting",
+            "cg-external"
+          ],
+          "concepts": [
+            "cg-board",
+            "cg-related-party",
+            "cg-pay",
+            "cg-covenant",
+            "cg-assurance"
+          ],
+          "formulas": [],
+          "examples": [
+            "cg-rent-case",
+            "cg-bonus-case",
+            "cg-covenant-case"
+          ],
+          "questions": [
+            "cg-q09",
+            "cg-q10",
+            "cg-q11",
+            "cg-q12",
+            "cg-q13",
+            "cg-q14",
+            "cg-q15",
+            "cg-q16"
+          ],
+          "status": {
+            "content": "developed",
+            "numerical": "see-regression-evidence; not-independently-validated",
+            "academic": "not-independently-reviewed",
+            "browser": "see-module-checkpoint",
+            "coverage": "internally-mapped"
+          },
+          "lesson": "corporate-finance/corporate-governance"
+        },
+        {
+          "internalId": "internal-2027-I-corporate-governance-c",
+          "letter": "c",
+          "summary": "Liên hệ chất lượng quản trị với vận hành, quyền nhà đầu tư và rủi ro tài chính.|Connect governance quality with operations, investor protection and financial risk.",
+          "source": "https://www.cfainstitute.org/sites/default/files/2027levelitopicoutline_online.pdf",
+          "pdfPage": 9,
+          "sections": [
+            "cg-value",
+            "cg-checklist"
+          ],
+          "concepts": [
+            "cg-value-leak",
+            "cg-accountability"
+          ],
+          "formulas": [
+            "cg-loss-present-value"
+          ],
+          "examples": [
+            "cg-rent-case",
+            "cg-bonus-case",
+            "cg-covenant-case"
+          ],
+          "questions": [
+            "cg-q17",
+            "cg-q18",
+            "cg-q19",
+            "cg-q20",
+            "cg-q21",
+            "cg-q22",
+            "cg-q23",
+            "cg-q24"
+          ],
+          "status": {
+            "content": "developed",
+            "numerical": "see-regression-evidence; not-independently-validated",
+            "academic": "not-independently-reviewed",
+            "browser": "see-module-checkpoint",
+            "coverage": "internally-mapped"
+          },
+          "lesson": "corporate-finance/corporate-governance"
+        }
+      ],
+      "validation": {
+        "schema": "see-tests/curriculum-modules.test.cjs",
+        "numerical": "tests/corporate-numerics.test.cjs; sampled question and case recomputations, not independent academic validation",
+        "academic": "pending-independent-review",
+        "browser": "see-CURRICULUM-ROADMAP.md"
+      }
+    },
+    {
+      "level": "I",
+      "subject": "corporate-finance",
+      "module": "Working Capital and Liquidity",
+      "lesson": "corporate-finance/working-capital-liquidity",
+      "source": "https://www.cfainstitute.org/sites/default/files/2027levelitopicoutline_online.pdf",
+      "pdfPage": 10,
+      "errataSource": "https://www.cfainstitute.org/sites/default/files/docs/programs/cfa-program/candidate-resources/2027-cfa-program-level-1-notice.pdf",
+      "outcomes": [
+        {
+          "internalId": "internal-2027-I-working-capital-liquidity-a",
+          "letter": "a",
+          "summary": "Giải thích và so sánh chu kỳ chuyển đổi tiền với dữ liệu nhất quán.|Explain and compare cash-conversion cycles using consistent data.",
+          "source": "https://www.cfainstitute.org/sites/default/files/2027levelitopicoutline_online.pdf",
+          "pdfPage": 10,
+          "sections": [
+            "wc-timeline",
+            "wc-definitions",
+            "wc-days",
+            "wc-ccc",
+            "wc-compare"
+          ],
+          "concepts": [
+            "wc-cycle",
+            "wc-denominators"
+          ],
+          "formulas": [
+            "wc-dio",
+            "wc-dso",
+            "wc-dpo",
+            "wc-ccc"
+          ],
+          "examples": [
+            "wc-cycle-case",
+            "wc-discount-case"
+          ],
+          "questions": [
+            "wc-q01",
+            "wc-q02",
+            "wc-q03",
+            "wc-q04",
+            "wc-q05",
+            "wc-q06",
+            "wc-q07",
+            "wc-q08"
+          ],
+          "status": {
+            "content": "developed",
+            "numerical": "see-regression-evidence; not-independently-validated",
+            "academic": "not-independently-reviewed",
+            "browser": "see-module-checkpoint",
+            "coverage": "internally-mapped"
+          },
+          "lesson": "corporate-finance/working-capital-liquidity"
+        },
+        {
+          "internalId": "internal-2027-I-working-capital-liquidity-b",
+          "letter": "b",
+          "summary": "Đánh giá khả năng thanh toán ngắn hạn bằng tỷ số, chất lượng tài sản và thời điểm tiền.|Assess short-term payment capacity through ratios, asset quality and cash timing.",
+          "source": "https://www.cfainstitute.org/sites/default/files/2027levelitopicoutline_online.pdf",
+          "pdfPage": 10,
+          "sections": [
+            "wc-timeline",
+            "wc-ratios",
+            "wc-forecast",
+            "wc-drags"
+          ],
+          "concepts": [
+            "wc-liquidity",
+            "wc-drag-pull",
+            "wc-forecast"
+          ],
+          "formulas": [
+            "wc-current",
+            "wc-quick",
+            "wc-cash"
+          ],
+          "examples": [
+            "wc-cash-case",
+            "wc-discount-case"
+          ],
+          "questions": [
+            "wc-q09",
+            "wc-q10",
+            "wc-q11",
+            "wc-q12",
+            "wc-q13",
+            "wc-q14",
+            "wc-q15",
+            "wc-q16"
+          ],
+          "status": {
+            "content": "developed",
+            "numerical": "see-regression-evidence; not-independently-validated",
+            "academic": "not-independently-reviewed",
+            "browser": "see-module-checkpoint",
+            "coverage": "internally-mapped"
+          },
+          "lesson": "corporate-finance/working-capital-liquidity"
+        },
+        {
+          "internalId": "internal-2027-I-working-capital-liquidity-c",
+          "letter": "c",
+          "summary": "So sánh chính sách đầu tư, tài trợ và quản lý vốn lưu động cùng các đánh đổi.|Compare working-capital investment, financing and management trade-offs.",
+          "source": "https://www.cfainstitute.org/sites/default/files/2027levelitopicoutline_online.pdf",
+          "pdfPage": 10,
+          "sections": [
+            "wc-definitions",
+            "wc-policies",
+            "wc-actions",
+            "wc-discounts",
+            "wc-supplier"
+          ],
+          "concepts": [
+            "wc-policy",
+            "wc-trade-credit",
+            "wc-factoring",
+            "wc-supplier-finance"
+          ],
+          "formulas": [
+            "wc-net-operating",
+            "wc-discount-apr",
+            "wc-discount-ear",
+            "wc-interest"
+          ],
+          "examples": [
+            "wc-cycle-case",
+            "wc-cash-case",
+            "wc-discount-case"
+          ],
+          "questions": [
+            "wc-q17",
+            "wc-q18",
+            "wc-q19",
+            "wc-q20",
+            "wc-q21",
+            "wc-q22",
+            "wc-q23",
+            "wc-q24"
+          ],
+          "status": {
+            "content": "developed",
+            "numerical": "see-regression-evidence; not-independently-validated",
+            "academic": "not-independently-reviewed",
+            "browser": "see-module-checkpoint",
+            "coverage": "internally-mapped"
+          },
+          "lesson": "corporate-finance/working-capital-liquidity"
+        }
+      ],
+      "validation": {
+        "schema": "see-tests/curriculum-modules.test.cjs",
+        "numerical": "tests/corporate-numerics.test.cjs; sampled question and case recomputations, not independent academic validation",
+        "academic": "pending-independent-review",
+        "browser": "see-CURRICULUM-ROADMAP.md"
+      }
+    },
+    {
+      "level": "I",
+      "subject": "corporate-finance",
+      "module": "Capital Investments and Capital Allocation",
+      "lesson": "corporate-finance/capital-investments-allocation",
+      "source": "https://www.cfainstitute.org/sites/default/files/2027levelitopicoutline_online.pdf",
+      "pdfPage": 10,
+      "errataSource": "https://www.cfainstitute.org/sites/default/files/docs/programs/cfa-program/candidate-resources/2027-cfa-program-level-1-notice.pdf",
+      "outcomes": [
+        {
+          "internalId": "internal-2027-I-capital-investments-allocation-a",
+          "letter": "a",
+          "summary": "Phân loại mục đích đầu tư và hệ quả đối với rủi ro, dòng tiền và lựa chọn.|Classify investment purposes and consequences for risk, cash flows and choice.",
+          "source": "https://www.cfainstitute.org/sites/default/files/2027levelitopicoutline_online.pdf",
+          "pdfPage": 10,
+          "sections": [
+            "ci-types"
+          ],
+          "concepts": [
+            "ci-project-types"
+          ],
+          "formulas": [],
+          "examples": [
+            "ci-ranking-case",
+            "ci-cash-case"
+          ],
+          "questions": [
+            "ci-q01",
+            "ci-q02",
+            "ci-q03",
+            "ci-q04",
+            "ci-q05",
+            "ci-q06",
+            "ci-q07"
+          ],
+          "status": {
+            "content": "developed",
+            "numerical": "see-regression-evidence; not-independently-validated",
+            "academic": "not-independently-reviewed",
+            "browser": "see-module-checkpoint",
+            "coverage": "internally-mapped"
+          },
+          "lesson": "corporate-finance/capital-investments-allocation"
+        },
+        {
+          "internalId": "internal-2027-I-capital-investments-allocation-b",
+          "letter": "b",
+          "summary": "Thực hiện quy trình phân bổ, tính NPV/IRR/ROIC và phân biệt cách sử dụng.|Apply an allocation process, calculate NPV/IRR/ROIC and distinguish their uses.",
+          "source": "https://www.cfainstitute.org/sites/default/files/2027levelitopicoutline_online.pdf",
+          "pdfPage": 10,
+          "sections": [
+            "ci-process",
+            "ci-npv",
+            "ci-irr",
+            "ci-multiple",
+            "ci-roic"
+          ],
+          "concepts": [
+            "ci-npv",
+            "ci-irr",
+            "ci-roic",
+            "ci-mutual"
+          ],
+          "formulas": [
+            "ci-npv-formula",
+            "ci-one-year-irr",
+            "ci-irr-root",
+            "ci-roic-formula",
+            "ci-economic-profit"
+          ],
+          "examples": [
+            "ci-ranking-case",
+            "ci-cash-case",
+            "ci-pilot-case"
+          ],
+          "questions": [
+            "ci-q08",
+            "ci-q09",
+            "ci-q10",
+            "ci-q11",
+            "ci-q12",
+            "ci-q13",
+            "ci-q14"
+          ],
+          "status": {
+            "content": "developed",
+            "numerical": "see-regression-evidence; not-independently-validated",
+            "academic": "not-independently-reviewed",
+            "browser": "see-module-checkpoint",
+            "coverage": "internally-mapped"
+          },
+          "lesson": "corporate-finance/capital-investments-allocation"
+        },
+        {
+          "internalId": "internal-2027-I-capital-investments-allocation-c",
+          "letter": "c",
+          "summary": "Xây dòng tiền tăng thêm sau thuế và nhận diện sai lầm phân bổ.|Build incremental after-tax cash flows and recognize allocation pitfalls.",
+          "source": "https://www.cfainstitute.org/sites/default/files/2027levelitopicoutline_online.pdf",
+          "pdfPage": 10,
+          "sections": [
+            "ci-multiple",
+            "ci-incremental",
+            "ci-tax-working",
+            "ci-rate",
+            "ci-errors"
+          ],
+          "concepts": [
+            "ci-incremental",
+            "ci-sunk",
+            "ci-opportunity",
+            "ci-working-capital"
+          ],
+          "formulas": [
+            "ci-operating-cash"
+          ],
+          "examples": [
+            "ci-ranking-case",
+            "ci-cash-case"
+          ],
+          "questions": [
+            "ci-q15",
+            "ci-q16",
+            "ci-q17",
+            "ci-q18",
+            "ci-q19",
+            "ci-q20",
+            "ci-q21"
+          ],
+          "status": {
+            "content": "developed",
+            "numerical": "see-regression-evidence; not-independently-validated",
+            "academic": "not-independently-reviewed",
+            "browser": "see-module-checkpoint",
+            "coverage": "internally-mapped"
+          },
+          "lesson": "corporate-finance/capital-investments-allocation"
+        },
+        {
+          "internalId": "internal-2027-I-capital-investments-allocation-d",
+          "letter": "d",
+          "summary": "Nhận diện quyền chọn thực về thời điểm, mở rộng, linh hoạt và từ bỏ.|Identify timing, expansion, flexibility and abandonment real options.",
+          "source": "https://www.cfainstitute.org/sites/default/files/2027levelitopicoutline_online.pdf",
+          "pdfPage": 10,
+          "sections": [
+            "ci-options",
+            "ci-decision-tree"
+          ],
+          "concepts": [
+            "ci-real-option"
+          ],
+          "formulas": [
+            "ci-flexible-pilot"
+          ],
+          "examples": [
+            "ci-pilot-case"
+          ],
+          "questions": [
+            "ci-q22",
+            "ci-q23",
+            "ci-q24",
+            "ci-q25",
+            "ci-q26",
+            "ci-q27",
+            "ci-q28"
+          ],
+          "status": {
+            "content": "developed",
+            "numerical": "see-regression-evidence; not-independently-validated",
+            "academic": "not-independently-reviewed",
+            "browser": "see-module-checkpoint",
+            "coverage": "internally-mapped"
+          },
+          "lesson": "corporate-finance/capital-investments-allocation"
+        }
+      ],
+      "validation": {
+        "schema": "see-tests/curriculum-modules.test.cjs",
+        "numerical": "tests/corporate-numerics.test.cjs; sampled question and case recomputations, not independent academic validation",
+        "academic": "pending-independent-review",
+        "browser": "see-CURRICULUM-ROADMAP.md"
+      }
+    },
+    {
+      "level": "I",
+      "subject": "corporate-finance",
+      "module": "Capital Structure",
+      "lesson": "corporate-finance/capital-structure",
+      "source": "https://www.cfainstitute.org/sites/default/files/2027levelitopicoutline_online.pdf",
+      "pdfPage": 10,
+      "errataSource": "https://www.cfainstitute.org/sites/default/files/docs/programs/cfa-program/candidate-resources/2027-cfa-program-level-1-notice.pdf",
+      "outcomes": [
+        {
+          "internalId": "internal-2027-I-capital-structure-a",
+          "letter": "a",
+          "summary": "Tính và diễn giải chi phí vốn bình quân theo nguồn tài trợ phù hợp.|Calculate and interpret a matched weighted-average financing cost.",
+          "source": "https://www.cfainstitute.org/sites/default/files/2027levelitopicoutline_online.pdf",
+          "pdfPage": 10,
+          "sections": [
+            "cs-required",
+            "cs-weights",
+            "cs-tax",
+            "cs-use"
+          ],
+          "concepts": [
+            "cs-cost-capital",
+            "cs-market-weights",
+            "cs-tax-shield"
+          ],
+          "formulas": [
+            "cs-wacc",
+            "cs-wacc-preferred"
+          ],
+          "examples": [
+            "cs-wacc-case",
+            "cs-mm-case"
+          ],
+          "questions": [
+            "cs-q01",
+            "cs-q02",
+            "cs-q03",
+            "cs-q04",
+            "cs-q05",
+            "cs-q06",
+            "cs-q07"
+          ],
+          "status": {
+            "content": "developed",
+            "numerical": "see-regression-evidence; not-independently-validated",
+            "academic": "not-independently-reviewed",
+            "browser": "see-module-checkpoint",
+            "coverage": "internally-mapped"
+          },
+          "lesson": "corporate-finance/capital-structure"
+        },
+        {
+          "internalId": "internal-2027-I-capital-structure-b",
+          "letter": "b",
+          "summary": "Phân tích yếu tố doanh nghiệp và thị trường chi phối cấu trúc và chi phí vốn.|Analyze issuer and market influences on financing mix and capital costs.",
+          "source": "https://www.cfainstitute.org/sites/default/files/2027levelitopicoutline_online.pdf",
+          "pdfPage": 10,
+          "sections": [
+            "cs-use",
+            "cs-business-risk",
+            "cs-market",
+            "cs-scenarios"
+          ],
+          "concepts": [
+            "cs-business-financial",
+            "cs-flexibility",
+            "cs-current-debt-cost"
+          ],
+          "formulas": [
+            "cs-interest-coverage"
+          ],
+          "examples": [
+            "cs-wacc-case",
+            "cs-mm-case",
+            "cs-target-case"
+          ],
+          "questions": [
+            "cs-q08",
+            "cs-q09",
+            "cs-q10",
+            "cs-q11",
+            "cs-q12",
+            "cs-q13",
+            "cs-q14"
+          ],
+          "status": {
+            "content": "developed",
+            "numerical": "see-regression-evidence; not-independently-validated",
+            "academic": "not-independently-reviewed",
+            "browser": "see-module-checkpoint",
+            "coverage": "internally-mapped"
+          },
+          "lesson": "corporate-finance/capital-structure"
+        },
+        {
+          "internalId": "internal-2027-I-capital-structure-c",
+          "letter": "c",
+          "summary": "Giải thích các kết quả Modigliani–Miller dưới giả định không thuế và có thuế công ty.|Explain Modigliani–Miller results under no-tax and corporate-tax assumptions.",
+          "source": "https://www.cfainstitute.org/sites/default/files/2027levelitopicoutline_online.pdf",
+          "pdfPage": 10,
+          "sections": [
+            "cs-mm1",
+            "cs-mm2"
+          ],
+          "concepts": [
+            "cs-mm-no-tax",
+            "cs-mm-tax"
+          ],
+          "formulas": [
+            "cs-mm-equity",
+            "cs-mm-tax-value",
+            "cs-mm-tax-equity"
+          ],
+          "examples": [
+            "cs-mm-case",
+            "cs-target-case"
+          ],
+          "questions": [
+            "cs-q15",
+            "cs-q16",
+            "cs-q17",
+            "cs-q18",
+            "cs-q19",
+            "cs-q20",
+            "cs-q21"
+          ],
+          "status": {
+            "content": "developed",
+            "numerical": "see-regression-evidence; not-independently-validated",
+            "academic": "not-independently-reviewed",
+            "browser": "see-module-checkpoint",
+            "coverage": "internally-mapped"
+          },
+          "lesson": "corporate-finance/capital-structure"
+        },
+        {
+          "internalId": "internal-2027-I-capital-structure-d",
+          "letter": "d",
+          "summary": "Phân biệt cấu trúc tối ưu, mục tiêu và tỷ lệ đang quan sát.|Distinguish optimal, target and observed capital structures.",
+          "source": "https://www.cfainstitute.org/sites/default/files/2027levelitopicoutline_online.pdf",
+          "pdfPage": 10,
+          "sections": [
+            "cs-tradeoff",
+            "cs-target",
+            "cs-scenarios"
+          ],
+          "concepts": [
+            "cs-tradeoff",
+            "cs-target"
+          ],
+          "formulas": [],
+          "examples": [
+            "cs-wacc-case",
+            "cs-target-case"
+          ],
+          "questions": [
+            "cs-q22",
+            "cs-q23",
+            "cs-q24",
+            "cs-q25",
+            "cs-q26",
+            "cs-q27",
+            "cs-q28"
+          ],
+          "status": {
+            "content": "developed",
+            "numerical": "see-regression-evidence; not-independently-validated",
+            "academic": "not-independently-reviewed",
+            "browser": "see-module-checkpoint",
+            "coverage": "internally-mapped"
+          },
+          "lesson": "corporate-finance/capital-structure"
+        }
+      ],
+      "validation": {
+        "schema": "see-tests/curriculum-modules.test.cjs",
+        "numerical": "tests/corporate-numerics.test.cjs; sampled question and case recomputations, not independent academic validation",
+        "academic": "pending-independent-review",
+        "browser": "see-CURRICULUM-ROADMAP.md"
+      }
+    },
+    {
+      "level": "I",
+      "subject": "corporate-finance",
+      "module": "Business Models",
+      "lesson": "corporate-finance/business-models",
+      "source": "https://www.cfainstitute.org/sites/default/files/2027levelitopicoutline_online.pdf",
+      "pdfPage": 10,
+      "errataSource": "https://www.cfainstitute.org/sites/default/files/docs/programs/cfa-program/candidate-resources/2027-cfa-program-level-1-notice.pdf",
+      "outcomes": [
+        {
+          "internalId": "internal-2027-I-business-models-a",
+          "letter": "a",
+          "summary": "Giải thích khách hàng, đề xuất giá trị, kênh, giá và hoạt động tạo/thu giá trị.|Explain customers, value propositions, channels, pricing and value delivery/capture.",
+          "source": "https://www.cfainstitute.org/sites/default/files/2027levelitopicoutline_online.pdf",
+          "pdfPage": 10,
+          "sections": [
+            "bm-separate",
+            "bm-customer",
+            "bm-value",
+            "bm-drivers",
+            "bm-costs",
+            "bm-memo"
+          ],
+          "concepts": [
+            "bm-payer",
+            "bm-proposition",
+            "bm-value-chain",
+            "bm-channel",
+            "bm-unit-economics"
+          ],
+          "formulas": [
+            "bm-unit-contribution"
+          ],
+          "examples": [
+            "bm-platform-case",
+            "bm-saas-case",
+            "bm-franchise-case"
+          ],
+          "questions": [
+            "bm-q01",
+            "bm-q02",
+            "bm-q03",
+            "bm-q04",
+            "bm-q05",
+            "bm-q06",
+            "bm-q07",
+            "bm-q08",
+            "bm-q09",
+            "bm-q10"
+          ],
+          "status": {
+            "content": "developed",
+            "numerical": "see-regression-evidence; not-independently-validated",
+            "academic": "not-independently-reviewed",
+            "browser": "see-module-checkpoint",
+            "coverage": "internally-mapped"
+          },
+          "lesson": "corporate-finance/business-models"
+        },
+        {
+          "internalId": "internal-2027-I-business-models-b",
+          "letter": "b",
+          "summary": "So sánh mô hình truyền thống, kỹ thuật số và kết hợp theo động lực kinh tế và giới hạn.|Compare established, digital and hybrid models through economic drivers and limits.",
+          "source": "https://www.cfainstitute.org/sites/default/files/2027levelitopicoutline_online.pdf",
+          "pdfPage": 10,
+          "sections": [
+            "bm-costs",
+            "bm-traditional",
+            "bm-digital",
+            "bm-cohorts",
+            "bm-accounting",
+            "bm-memo"
+          ],
+          "concepts": [
+            "bm-recurring",
+            "bm-marketplace",
+            "bm-retention",
+            "bm-franchise",
+            "bm-cohort"
+          ],
+          "formulas": [
+            "bm-mrr",
+            "bm-take-rate",
+            "bm-ltv",
+            "bm-payback",
+            "bm-nrr"
+          ],
+          "examples": [
+            "bm-platform-case",
+            "bm-saas-case",
+            "bm-franchise-case"
+          ],
+          "questions": [
+            "bm-q11",
+            "bm-q12",
+            "bm-q13",
+            "bm-q14",
+            "bm-q15",
+            "bm-q16",
+            "bm-q17",
+            "bm-q18",
+            "bm-q19",
+            "bm-q20"
+          ],
+          "status": {
+            "content": "developed",
+            "numerical": "see-regression-evidence; not-independently-validated",
+            "academic": "not-independently-reviewed",
+            "browser": "see-module-checkpoint",
+            "coverage": "internally-mapped"
+          },
+          "lesson": "corporate-finance/business-models"
+        }
+      ],
+      "validation": {
+        "schema": "see-tests/curriculum-modules.test.cjs",
+        "numerical": "tests/corporate-numerics.test.cjs; sampled question and case recomputations, not independent academic validation",
         "academic": "pending-independent-review",
         "browser": "see-CURRICULUM-ROADMAP.md"
       }

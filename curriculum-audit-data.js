@@ -311,45 +311,52 @@ window.CFA_CURRICULUM_AUDIT={
       "items": [
         {
           "key": "corporate-finance-organization",
-          "title": "Loại hình và chủ thể doanh nghiệp|Ownership and organizational forms",
-          "status": "partial",
-          "unit": "governance",
-          "next": "Liên kết Foundation vào yêu cầu Corporate Finance và thêm bài thi.|Map foundation material and add exam practice."
+          "title": "Hình thức, đặc điểm và sở hữu|Organizational Forms, Features and Ownership",
+          "unit": "organizational-forms",
+          "status": "developed",
+          "next": "Đợt 31: 3 mục tiêu, nội dung và bài tập tự biên soạn; kiểm định học thuật độc lập còn thiếu.|Batch 31: 3 outcomes, original explanations and practice; independent academic review pending."
         },
         {
           "key": "corporate-finance-stakeholders",
-          "title": "Lợi ích, ESG và quản trị|Stakeholders, ESG and governance",
-          "status": "partial",
-          "unit": "governance",
-          "next": "Thêm cơ chế quản trị, ESG và xung đột claim.|Expand governance, ESG and claim conflicts."
+          "title": "Nhà đầu tư và các bên liên quan|Investors and Other Stakeholders",
+          "unit": "investors-stakeholders",
+          "status": "developed",
+          "next": "Đợt 32: 3 mục tiêu, nội dung và bài tập tự biên soạn; kiểm định học thuật độc lập còn thiếu.|Batch 32: 3 outcomes, original explanations and practice; independent academic review pending."
+        },
+        {
+          "key": "corporate-finance-governance",
+          "title": "Quản trị: xung đột và cơ chế|Governance: Conflicts and Mechanisms",
+          "unit": "corporate-governance",
+          "status": "developed",
+          "next": "Đợt 33: 3 mục tiêu, nội dung và bài tập tự biên soạn; kiểm định học thuật độc lập còn thiếu.|Batch 33: 3 outcomes, original explanations and practice; independent academic review pending."
         },
         {
           "key": "corporate-finance-liquidity",
-          "title": "Vốn lưu động và thanh khoản|Liquidity and working capital",
-          "status": "partial",
-          "unit": "working-capital",
-          "next": "So sánh doanh nghiệp bằng CCC và tình huống tài trợ.|Compare issuers using CCC and funding cases."
+          "title": "Vốn lưu động và thanh khoản|Working Capital and Liquidity",
+          "unit": "working-capital-liquidity",
+          "status": "developed",
+          "next": "Đợt 34: 3 mục tiêu, nội dung và bài tập tự biên soạn; kiểm định học thuật độc lập còn thiếu.|Batch 34: 3 outcomes, original explanations and practice; independent academic review pending."
         },
         {
           "key": "corporate-finance-capital-investment",
-          "title": "Đầu tư và phân bổ vốn|Investment and capital allocation",
-          "status": "partial",
-          "unit": "npv",
-          "next": "Luyện NPV/IRR/ROIC, các loại dự án, real options và traps.|Practice project types, valuation metrics, real options and pitfalls."
+          "title": "Đầu tư và phân bổ vốn|Capital Investments and Allocation",
+          "unit": "capital-investments-allocation",
+          "status": "developed",
+          "next": "Đợt 35: 4 mục tiêu, nội dung và bài tập tự biên soạn; kiểm định học thuật độc lập còn thiếu.|Batch 35: 4 outcomes, original explanations and practice; independent academic review pending."
         },
         {
           "key": "corporate-finance-capital-structure",
-          "title": "Cơ cấu vốn và MM|Capital structure and MM",
-          "status": "partial",
-          "unit": "wacc",
-          "next": "Thêm MM I/II với và không thuế, target/optimal structure.|Add MM I/II with and without taxes and target structure."
+          "title": "Cấu trúc vốn|Capital Structure",
+          "unit": "capital-structure",
+          "status": "developed",
+          "next": "Đợt 36: 4 mục tiêu, nội dung và bài tập tự biên soạn; kiểm định học thuật độc lập còn thiếu.|Batch 36: 4 outcomes, original explanations and practice; independent academic review pending."
         },
         {
           "key": "corporate-finance-models",
-          "title": "Mô hình kinh doanh|Business model comparison",
-          "status": "partial",
-          "unit": "governance",
-          "next": "Tích hợp 8 mô hình Foundation và bài tập so sánh.|Connect foundation models to comparative exercises."
+          "title": "Mô hình kinh doanh|Business Models",
+          "unit": "business-models",
+          "status": "developed",
+          "next": "Đợt 37: 2 mục tiêu, nội dung và bài tập tự biên soạn; kiểm định học thuật độc lập còn thiếu.|Batch 37: 2 outcomes, original explanations and practice; independent academic review pending."
         }
       ]
     },
@@ -614,5 +621,5 @@ window.CFA_CURRICULUM_AUDIT={
     "psm": "https://www.cfainstitute.org/programs/cfa-program/candidate-resources/practical-skills-modules",
     "errata": "https://www.cfainstitute.org/programs/candidate-resources/submit-errata"
   },
-  "stage": "batch-30"
+  "stage": "batch-37"
 };
