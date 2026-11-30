@@ -1660,6 +1660,156 @@ window.CFA_FORMULA_DATA={
       "vars": "Cohort khách hiện hữu; không gồm khách mới.|Existing customer cohort excluding new customers.",
       "example": "(100−10−5+20)/100=105%.|(100−10−5+20)/100=105%.",
       "trap": "Không nhầm customer retention.|Not customer retention."
+    },
+    {
+      "id": "fsa-sales-price-volume",
+      "c": "fsa",
+      "u": "forecast",
+      "name": "Doanh thu theo giá và lượng|Sales from price and volume",
+      "eq": "Sales=P×Q",
+      "vars": "P: giá; Q: lượng bán cùng kỳ.|P: price; Q: units sold.",
+      "example": "10.5×55=577.5.|10.5×55=577.5.",
+      "trap": "Cộng theo segment, tránh double count.|Sum segments without double counting."
+    },
+    {
+      "id": "fsa-sales-growth-bridge",
+      "c": "fsa",
+      "u": "forecast",
+      "name": "Tăng trưởng giá và sản lượng|Price-volume growth",
+      "eq": "g_S=(1+g_P)×(1+g_Q)−1",
+      "vars": "g_P và g_Q: thay đổi giá và lượng cùng kỳ.|Matched price and volume growth.",
+      "example": "1.05×1.1−1=15.5%.|1.05×1.1−1=15.5%.",
+      "trap": "Có interaction term; mix cần model riêng.|Includes interaction; model mix separately."
+    },
+    {
+      "id": "fsa-market-share-sales",
+      "c": "fsa",
+      "u": "forecast",
+      "name": "Doanh thu theo thị phần|Market size × market share",
+      "eq": "Sales=MarketSize×MarketShare",
+      "vars": "Market size theo giá trị, share cùng market.|Market value and share of same market.",
+      "example": "1100×.22=242.|1100×.22=242.",
+      "trap": "Không dùng volume share với value market nếu prices khác.|Avoid mixing volume share with value market."
+    },
+    {
+      "id": "fsa-forecast-ar",
+      "c": "fsa",
+      "u": "forecast",
+      "name": "Dự báo phải thu cuối kỳ|Closing receivables forecast",
+      "eq": "AR_end=frac(Sales×DSO_end;Days)",
+      "vars": "DSO_end là convention closing balance; Days cùng kỳ.|Closing-balance DSO convention; matched days.",
+      "example": "600×43.8/365=72.|600×43.8/365=72.",
+      "trap": "Average DSO cần giải closing khác.|Average DSO requires different closing calculation."
+    },
+    {
+      "id": "fsa-forecast-inventory",
+      "c": "fsa",
+      "u": "forecast",
+      "name": "Dự báo tồn kho cuối kỳ|Closing inventory forecast",
+      "eq": "Inv_end=frac(COGS×DIO_end;Days)",
+      "vars": "DIO_end dùng closing inventory; COGS cùng kỳ.|Closing inventory DIO and matched COGS.",
+      "example": "360×(365/6)/365=60.|360×(365/6)/365=60.",
+      "trap": "Seasonality có thể thay closing.|Seasonality can alter closing balance."
+    },
+    {
+      "id": "fsa-forecast-ap",
+      "c": "fsa",
+      "u": "forecast",
+      "name": "Dự báo phải trả cuối kỳ|Closing payables forecast",
+      "eq": "AP_end=frac(Purchases×DPO_end;Days)",
+      "vars": "DPO_end dùng closing AP; purchases cùng kỳ.|Closing AP DPO and matched purchases.",
+      "example": "400×43.8/365=48.|400×43.8/365=48.",
+      "trap": "COGS proxy khi thiếu purchases, ghi rõ.|Disclose COGS proxy when purchases unavailable."
+    },
+    {
+      "id": "fsa-average-to-closing",
+      "c": "fsa",
+      "u": "forecast",
+      "name": "Số dư cuối từ bình quân|Implied closing balance",
+      "eq": "Closing=2×Average−Opening",
+      "vars": "Simple two-point average; opening cùng kỳ.|Simple two-point average and matched opening.",
+      "example": "2×72−60=84.|2×72−60=84.",
+      "trap": "Không dùng với weighted average khác.|Not valid for other weighted averages."
+    },
+    {
+      "id": "fsa-ppe-roll",
+      "c": "fsa",
+      "u": "forecast",
+      "name": "Biến động PPE ròng|Net PPE roll-forward",
+      "eq": "PPE₁=PPE₀+CapEx−DA−DisposalBV−Impairment+Other",
+      "vars": "DA ở đây là PPE depreciation; DisposalBV là carrying amount.|DA here is PPE depreciation; DisposalBV is carrying amount.",
+      "example": "170+50−20=200.|170+50−20=200.",
+      "trap": "Proceeds không phải carrying amount.|Proceeds are not carrying amount."
+    },
+    {
+      "id": "fsa-debt-roll",
+      "c": "fsa",
+      "u": "forecast",
+      "name": "Biến động nợ|Debt roll-forward",
+      "eq": "Debt₁=Debt₀+Draws−Repayments+Noncash",
+      "vars": "Debt cùng scope; noncash như FX và PIK.|Consistent debt scope; noncash includes FX and PIK.",
+      "example": "100+6−10=96.|100+6−10=96.",
+      "trap": "Không đưa noncash vào CFF.|Exclude noncash from CFF."
+    },
+    {
+      "id": "fsa-cash-roll",
+      "c": "fsa",
+      "u": "forecast",
+      "name": "Đối chiếu tiền|Cash reconciliation",
+      "eq": "Cash₁=Cash₀+CFO+CFI+CFF+FX",
+      "vars": "FX effect khi applicable; cash definition nhất quán.|FX effect when applicable; consistent cash definition.",
+      "example": "20+78−50−28=20.|20+78−50−28=20.",
+      "trap": "Không dùng plug che imbalance.|Do not plug away imbalance."
+    },
+    {
+      "id": "fsa-funding-draw",
+      "c": "fsa",
+      "u": "forecast",
+      "name": "Khoản vay cần bổ sung|Required financing draw",
+      "eq": "Draw=max(0;MinCash−PreFundingCash)",
+      "vars": "Giả định facility đủ và được phép draw.|Assume sufficient eligible facility capacity.",
+      "example": "max(0;20−14)=6.|max(0;20−14)=6.",
+      "trap": "Nếu headroom hạn chế, cap draw và báo shortfall.|Cap draw at headroom and report shortfall."
+    },
+    {
+      "id": "fsa-real-sales-growth",
+      "c": "fsa",
+      "u": "forecast",
+      "name": "Tăng trưởng doanh thu thực|Real sales growth",
+      "eq": "g_real=frac(1+g_nominal;1+Inflation)−1",
+      "vars": "Inflation là relevant output price growth.|Relevant output price growth.",
+      "example": "1.0815/1.05−1=3%.|1.0815/1.05−1=3%.",
+      "trap": "CPI có thể không đại diện output prices.|CPI may not represent output prices."
+    },
+    {
+      "id": "fsa-pass-through",
+      "c": "fsa",
+      "u": "forecast",
+      "name": "Tỷ lệ chuyển chi phí theo tiền|Dollar cost pass-through",
+      "eq": "PassThrough=frac(DeltaPrice;DeltaUnitCost)",
+      "vars": "Δprice, Δunit cost cùng currency và unit.|Price and unit cost changes in same currency and unit.",
+      "example": ".4/.6=66.67%.|.4/.6=66.67%.",
+      "trap": "Khác tỷ lệ thay đổi giá theo %; cost change0 undefined.|Distinct from percentage-price elasticity; zero cost change undefined."
+    },
+    {
+      "id": "fsa-target-price-margin",
+      "c": "fsa",
+      "u": "forecast",
+      "name": "Giá duy trì biên lợi nhuận|Price preserving gross margin",
+      "eq": "P=frac(UnitCost;1−TargetGM)",
+      "vars": "Unit cost; TargetGM là gross margin target <100%.|Unit cost and target gross margin below100%.",
+      "example": "6.6/.6=11.|6.6/.6=11.",
+      "trap": "Giả định unit cost gồm đúng COGS, demand có thể giảm.|Match COGS scope; demand may fall."
+    },
+    {
+      "id": "fsa-stable-reinvestment",
+      "c": "fsa",
+      "u": "forecast",
+      "name": "Tỷ lệ tái đầu tư dài hạn|Stable reinvestment rate",
+      "eq": "RR=frac(g;IncrementalROIC)",
+      "vars": "Steady state, positive incremental ROIC and sustainable g.|Steady state, positive incremental ROIC and sustainable growth.",
+      "example": "3%/12%=25%.|3%/12%=25%.",
+      "trap": "Không dùng ROE cho FCFF; kiểm g, ROIC assumptions.|Do not use ROE for FCFF; validate assumptions."
     }
   ],
   "meta": {

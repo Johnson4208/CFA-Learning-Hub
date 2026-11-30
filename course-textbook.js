@@ -8988,5 +8988,653 @@
   }
 ]];
   analysisTechniques.refs=[...new Set([...(analysisTechniques.refs||[]),"fsaAnalysisTechniques"])];
+  // Batch 22: introductory financial statement modeling.
+  Object.assign(sources,{"fsaModeling":["CFA Institute · Financial statement modeling","https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/introduction-to-financial-statement-modeling"],"fsaModelingPSM":["CFA Institute · Practical skills module (separate requirement)","https://www.cfainstitute.org/programs/cfa-program/candidate-resources/practical-skills-modules/financial-modelling"]});
+  const financialModeling=chapters.fsa['forecast'];
+  financialModeling.sections.push(...[
+  {
+    "title": "12.1 — Mục đích và kiến trúc model|12.1 — Model architecture",
+    "text": "Financial statement modeling chuyển hiểu biết về business thành dự báo có thể kiểm tra. Tách historical actuals, assumptions, operating schedules, financing schedules, three statements, checks và valuation. Pro forma ở đây là báo cáo dự phóng, khác adjusted non-GAAP earnings. Chọn mục đích (equity, credit, budget), đơn vị, period, fiscal year, currency và accounting framework; giữ source và version của mỗi giả định. Không hard-code outputs; không dùng cash như số tùy ý để che mất cân đối.|Modeling translates business understanding into testable projections. Separate historical actuals, assumptions, operating schedules, financing schedules, statements, checks and valuation. Pro forma here means projected statements, not adjusted non-GAAP earnings. Define purpose, units, fiscal period, currency and reporting framework; document assumption sources and versions. Do not hard-code outputs or use arbitrary cash to hide an imbalance."
+  },
+  {
+    "title": "12.2 — Revenue drivers: top-down và bottom-up|12.2 — Revenue drivers",
+    "text": "Top-down: industry size × market share, hoặc TAM→SAM→SOM dựa vào capacity và competition; market1000 tăng10%, share20%→22% cho sales242 (tăng21% từ200). Bottom-up: Σ price_i×volume_i theo segment, geography, channel hoặc customer cohorts. Subscription: opening subscribers+adds−churn=closing; revenue dựa average active customers và ARPU, không dùng closing count cho cả năm. Kiểm tra top-down với production capacity, distribution và hợp đồng; forecast theo segment rồi aggregate, tránh double count intra-group sales.|Top-down forecasts industry size times share or reachable market constrained by capacity and competition: market1000 grows10%, share20%→22%, sales242 versus200 (+21%). Bottom-up sums price times volume by segment, geography, channel or cohort. Subscription closing users=opening+adds−churn; revenue uses average active users and ARPU rather than year-end users for the full year. Reconcile both approaches with capacity, distribution and contracts; eliminate intragroup sales."
+  },
+  {
+    "title": "12.3 — Price, volume, mix, FX|12.3 — Revenue bridge",
+    "text": "Một sản phẩm sales=P×Q; growth=(1+g_price)(1+g_volume)−1. P10→10.5, Q50→55: sales500→577.5, +15.5%, không phải15%; bridge theo base price effect25, base volume effect50, interaction2.5. Mix thay đổi khi nhóm sản phẩm có giá/margin khác nhau; currency translation có thể tăng reported sales mà local demand không tăng. Nếu local sales110 và tỷ giá home/local từ1 xuống0.9, home sales99 thay vì100: local +10%, reported −1%. Tách organic, acquisition, FX, price và volume theo convention.|For one product sales=P×Q; growth=(1+g_price)(1+g_volume)−1. P10→10.5, Q50→55 gives500→577.5 (+15.5%), with price effect25, volume50 and interaction2.5. Mix changes when product prices or margins differ. FX can alter reported sales without demand change: local sales110 and home/local FX1→.9 gives99 versus100, local+10% but reported−1%. Separate organic, acquisition, FX, price and volume effects consistently."
+  },
+  {
+    "title": "12.4 — Cost structure và operating leverage|12.4 — Costs and operating leverage",
+    "text": "Variable cost=unit variable cost×volume, fixed cost trong relevant range không đổi; semi-variable và step costs cần schedule. Sales500, variable300, fixed cash100, D&A20 → EBIT80; sales600 nếu variable60% và fixed giữ nguyên → EBIT120 (+50% khi sales+20%). DOL tại base=contribution200/EBIT80=2.5, chỉ local nếu assumptions giữ. Gross margin có thể forecast từ unit cost hoặc %sales, nhưng wage inflation, commodity exposure, capacity expansion làm % đổi. Tách D&A khỏi cash opex nếu có PPE schedule để không trừ hai lần.|Variable cost equals unit cost times volume, fixed costs hold within a relevant range, and semi-variable or step costs need schedules. Sales500, variable300, fixed cash100, D&A20 gives EBIT80; at sales600 with variable60% and unchanged fixed costs, EBIT120 (+50% versus sales+20%). Base DOL=200/80=2.5 under stated assumptions. Wage inflation, commodity exposure and capacity expansion can change cost ratios. Separate depreciation from cash expenses when using a PPE schedule."
+  },
+  {
+    "title": "12.5 — Working capital schedules|12.5 — Working capital schedules",
+    "text": "Forecast closing AR=closing-balance convention DSO×sales/days; inventory=DIO×COGS/days; AP=DPO×purchases/days; dùng average convention thì phải giải closing=2×target average−opening (simple average). Có thể dùng %sales hoặc %COGS khi ổn định; kiểm seasonality và cash terms. Operating NWC=noncash operating CA−nondebt operating CL, loại financing cash/debt. ΔNWC>0 là cash investment, CFO giảm. Case opening AR60, inv50, AP40 → NWC70; closing72,60,48 →84; Δ14.|Forecast closing AR=closing-balance DSO times sales/days, inventory=DIO times COGS/days, AP=DPO times purchases/days. If using simple average conventions, closing=2×target average−opening. Percentage drivers may be suitable when stable; inspect seasonality and terms. Operating NWC excludes financing cash and debt. Rising NWC consumes cash. Opening AR60, inventory50, AP40 gives NWC70; closing72,60,48 gives84; investment14."
+  },
+  {
+    "title": "12.6 — PPE, CapEx và depreciation|12.6 — Capital assets schedule",
+    "text": "Net PPE_close=PPE_open+CapEx−D&A−carrying amount disposals−impairment+other movements. Tách maintenance CapEx (duy trì năng lực) và growth CapEx (mở rộng); depreciation theo asset vintage, useful life, commissioning date và method. Không giả định CapEx=D&A mọi kỳ; tăng capacity theo step. Opening170, CapEx50, D&A20, không other movements → closing200. Nếu thêm disposal carrying10 và proceeds12, PPE giảm10, CFI thu12, P/L gain2; CFO indirect loại gain2.|Closing net PPE=opening+CapEx−depreciation−carrying amount disposed−impairment+other movements. Separate maintenance and growth CapEx; model asset vintages, useful lives, commissioning and methods. CapEx need not equal depreciation; capacity can expand in steps. Opening170, CapEx50, depreciation20 gives200. Disposal with carrying10 and proceeds12 reduces PPE10, adds12 to investing cash flow and gain2 to earnings; subtract gain2 in indirect CFO."
+  },
+  {
+    "title": "12.7 — Debt, interest, taxes và equity|12.7 — Financing schedules",
+    "text": "Debt_close=debt_open+draws−repayments+noncash movements. Interest dựa opening debt nếu draw/repay cuối kỳ; average debt nếu timing đều, có thể tạo circularity khi draw phụ thuộc cash và cash phụ thuộc interest. Dùng opening-balance approximation, algebraic solution hoặc controlled iteration, kiểm convergence; không tắt lỗi mà không hiểu. Current/deferred tax có schedule riêng nếu material; case đơn giản tax expense=cash tax=t×PBT với PBT dương. Equity_close=equity_open+NI−dividends+issuances−buybacks+OCI+other; dividends không phải expense.|Closing debt=opening+draws−repayments+noncash changes. Opening debt interest fits end-period transactions; average balances may create circularity when borrowing depends on cash and cash on interest. Use an opening approximation, algebraic solution or controlled iteration with convergence checks. Model current and deferred taxes separately when material; simple case uses cash and book tax equal to t×positive PBT. Closing equity=opening+NI−dividends+issuances−buybacks+OCI+other. Dividends are not expense."
+  },
+  {
+    "title": "12.8 — Liquidity plug và funding policy|12.8 — Funding policy",
+    "text": "Cash_pre=opening cash+CFO+CFI+CFF trước discretionary funding. Draw=max(0,min cash−cash_pre) chỉ nếu facility có đủ headroom và điều kiện; sau draw cash=cash_pre+draw. Nếu thiếu capacity, model phải báo funding shortfall, không ghi cash âm như tài sản khả dụng. Excess cash có thể giữ, trả debt hoặc phân phối tùy policy; không sweep và dividend cùng khoản tiền hai lần. Case cash_pre14, min20, facility headroom30 → draw6. Nếu headroom4, draw4, cash18 và shortfall2. Debt schedule phải nhận draw.|Pre-funding cash=opening cash plus operating, investing and financing cash flows before discretionary funding. Draw=max(0,minimum cash−pre-funding cash) only within facility headroom and conditions. Report a funding shortfall when capacity is insufficient. Excess cash can be held, swept into debt repayment or distributed under policy; avoid double-counting. Pre-cash14, min20, headroom30 gives draw6; headroom4 gives draw4, cash18 and shortfall2. Link draws to debt."
+  },
+  {
+    "title": "12.9 — Case hai năm: assumptions và opening BS|12.9 — Two-year case assumptions",
+    "text": "Doanh nghiệp giả định, đơn vị triệu; Y0 sales500, opening Y1 cash20, AR60, inventory50, PPE170 → assets300; AP40, interest debt100, equity160 → claims300. Y1/Y2 sales600/660, COGS60%sales, cash opex20%sales, D&A20/25, CapEx50/45. Closing AR12%sales, inventory10%sales, AP8%sales (closing convention, không phải average days); interest10% opening debt, tax20% positive PBT, dividends24/30, scheduled debt repayment10 mỗi năm, min cash20, sufficient revolver, no excess sweep. Draws cuối kỳ, không OCI, noncash debt, disposal, lease hay DTA/DTL. Interest paid operating, dividends paid financing theo giả định US GAAP case.|Hypothetical company, millions. Y0 sales500; opening Y1 cash20, AR60, inventory50, PPE170 = assets300; AP40, debt100, equity160 = claims300. Y1/Y2 sales600/660, COGS60%, cash opex20%, depreciation20/25, CapEx50/45. Closing AR12%, inventory10%, AP8% of sales, a closing convention. Interest10% of opening debt, tax20% positive PBT, dividends24/30, scheduled debt repayment10 each year, minimum cash20, sufficient revolver, no excess sweep. End-period draws; no OCI, noncash debt, disposal, leases or deferred tax. Interest paid operating and dividends paid financing under this US GAAP illustration."
+  },
+  {
+    "title": "12.10 — Case: income statements|12.10 — Case income statements",
+    "text": "Y1: revenue600−COGS360=GP240; cash opex120 và D&A20 → EBIT100; interest10 → PBT90; tax18 → NI72. Y2: revenue660−396=264; cash opex132 và D&A25 → EBIT107; opening debt96×10%=9.6; PBT97.4; tax19.48; NI77.92. EPS chỉ forecast khi share schedule rõ. Tax simplification không dùng cho losses/complex tax tự động; D&A không phải cash payment.|Y1: revenue600−COGS360=GP240; cash opex120 and depreciation20 give EBIT100; interest10, PBT90, tax18, NI72. Y2: revenue660−396=264; cash opex132 and depreciation25 give EBIT107; opening debt96×10%=9.6, PBT97.4, tax19.48, NI77.92. Forecast EPS with a share schedule. Do not automatically extend simplified tax to losses or complex situations; depreciation is noncash."
+  },
+  {
+    "title": "12.11 — Case: cash flow statements|12.11 — Case cash flows",
+    "text": "Y1 ΔAR12, Δinv10, ΔAP8 → ΔNWC14. CFO=72+20−14=78; CFI=−50; CFF trước draw=−24−10=−34; cash_pre=20+78−50−34=14; draw6 → CFF−28; closing cash20. Y2 ΔAR7.2, Δinv6, ΔAP4.8 → ΔNWC8.4. CFO=77.92+25−8.4=94.52; CFI−45, CFF−30−10=−40, closing cash29.52, không draw. Direct CFO check Y1 customer receipts588, supplier payments362 (COGS360+Δinv10−ΔAP8), cash opex120, interest10, taxes18 →78. Cả hai methods khớp.|Y1 ΔAR12, Δinventory10, ΔAP8 gives ΔNWC14. CFO=72+20−14=78; CFI−50; pre-draw CFF−24−10=−34; pre-cash14, draw6, final CFF−28, closing cash20. Y2 ΔAR7.2, Δinventory6, ΔAP4.8 gives ΔNWC8.4. CFO=77.92+25−8.4=94.52; CFI−45, CFF−40, closing cash29.52, no draw. Y1 direct CFO: customer receipts588, supplier payments362 (360+10−8), cash opex120, interest10, tax18 gives78. Methods reconcile."
+  },
+  {
+    "title": "12.12 — Case: balance sheets và checks|12.12 — Case balance sheets and checks",
+    "text": "Y1 assets cash20+AR72+inv60+PPE200=352. Claims AP48+debt96+equity208=352; equity160+72−24=208; debt100−10+6=96. Y2 assets29.52+79.2+66+220=394.72; claims52.8+86+255.92=394.72; equity208+77.92−30=255.92, debt96−10=86. Checks từng kỳ: A−L−E=0; cash close−open=CFO+CFI+CFF; equity, debt, PPE và NWC schedules reconcile. Float tolerance nhỏ, không round intermediate để che lỗi. Check cash floor, headroom, negative inventory và unexplained other balances.|Y1 assets cash20+AR72+inventory60+PPE200=352. Claims AP48+debt96+equity208=352; equity160+72−24=208, debt100−10+6=96. Y2 assets29.52+79.2+66+220=394.72; claims52.8+86+255.92=394.72; equity208+77.92−30=255.92, debt96−10=86. Check each period: A−L−E=0; change in cash equals CFO+CFI+CFF; equity, debt, PPE and NWC schedules reconcile. Use small floating tolerance and avoid rounding to conceal errors. Check cash floor, headroom and unexplained balances."
+  },
+  {
+    "title": "12.13 — Case: FCF và credit|12.13 — Case free cash flow and credit",
+    "text": "Y1 FCFF=100×.8+20−50−14=36; cũng CFO78+interest10×.8−50=36 theo classification case. FCFE=CFO−CapEx+net borrowing=78−50−4=24. Y2 FCFF=107×.8+25−45−8.4=57.2; FCFE=94.52−45−10=39.52. FCFE khác dividends (Y2 dividend30) và cash retained9.52. Interest coverage Y1=10×, Y2≈11.15×; dù coverage mạnh, Y1 vẫn cần draw vì đầu tư và funding policy. Discount FCFF với WACC và FCFE với cost of equity, không mix claims.|Y1 FCFF=100×.8+20−50−14=36, also CFO78+interest10×.8−50=36 with case classification. FCFE=CFO−CapEx+net borrowing=78−50−4=24. Y2 FCFF=107×.8+25−45−8.4=57.2; FCFE=94.52−45−10=39.52. FCFE differs from dividends (Y2 dividend30) and retained cash9.52. Interest coverage Y1=10×, Y2≈11.15×; strong coverage does not prevent Y1 borrowing because of investment and funding policy. Discount FCFF at WACC and FCFE at cost of equity."
+  },
+  {
+    "title": "12.14 — Behavioral biases I|12.14 — Forecast biases I",
+    "text": "Overconfidence: confidence interval quá hẹp; mitigation calibration, historical error, scenario range. Illusion of control: tin model phức tạp kiểm soát được outcome; phân biệt input controllable và external shock, stress test. Conservatism bias: cập nhật chậm khi evidence mới; lập review triggers và cập nhật priors. Anchoring: bám guidance hoặc historical number; lập independent forecast trước khi đọc consensus. Ví dụ guidance growth15% nhưng order data hỗ trợ5%: xây base rate và bridge, không chỉ lấy trung bình vô căn cứ.|Overconfidence narrows forecast ranges; calibrate with historical errors and scenarios. Illusion of control confuses model complexity with control; distinguish controllable inputs from external shocks and stress-test. Conservatism underweights new evidence; establish review triggers and update priors. Anchoring fixes on guidance or history; build an independent forecast before reading consensus. Guidance15% versus orders supporting5% calls for a base-rate bridge, not an arbitrary midpoint."
+  },
+  {
+    "title": "12.15 — Behavioral biases II|12.15 — Forecast biases II",
+    "text": "Representativeness: extrapolate growth gần đây hoặc bỏ qua base rates; so cohort dài và cycle. Confirmation: tìm dữ liệu ủng hộ thesis; viết falsification criteria, red-team. Availability: tin event nổi bật quá mức; dùng sample đại diện. Herding: đi theo consensus vì career risk; independent assumptions, ghi disagreement. Optimism/management bias và incentives: so prior guidance với actuals, không tự cho guidance sai. Mitigation là quy trình kiểm tra, không bảo đảm hết bias.|Representativeness extrapolates recent outcomes and ignores base rates; use long cohorts and cycles. Confirmation seeks supportive evidence; set falsification criteria and red-team. Availability overweights salient events; use representative samples. Herding follows consensus under career pressure; document independent assumptions and disagreements. Compare management guidance against actuals to assess optimism and incentives without assuming dishonesty. Process safeguards reduce but do not eliminate bias."
+  },
+  {
+    "title": "12.16 — Porter's Five Forces: cấu trúc ngành|12.16 — Five Forces and industry economics",
+    "text": "Rivalry: cạnh tranh mạnh thường hạn chế price/margin, tăng marketing. Threat of entrants: barriers (scale, IP, regulation, network) ảnh hưởng khả năng giữ share và excess returns. Substitutes: phương án khác đáp ứng cùng nhu cầu, đặt trần willingness to pay. Buyer power: tập trung khách, low switching cost tạo discount, dài credit terms. Supplier power: input độc quyền, switching khó làm unit cost tăng hoặc prepayment. Five Forces đánh giá cấu trúc ngành, không phải checklist chấm điểm cứng; firm positioning có thể khác ngành.|Rivalry can limit prices and margins and raise marketing costs. Entrant threat depends on scale, IP, regulation and network barriers, influencing share and excess returns. Substitutes constrain willingness to pay. Powerful buyers may demand discounts and longer terms; powerful suppliers may raise input prices or require prepayment. The forces describe industry structure rather than a rigid scorecard; individual firm positioning can differ."
+  },
+  {
+    "title": "12.17 — Chuyển Five Forces thành model inputs|12.17 — Translating forces into forecast drivers",
+    "text": "Ví dụ hãng bao bì bán P10, Q60, variable cost6/unit, fixed120 → EBIT120. Buyer yêu cầu discount5%, volume giữ60 → revenue570, EBIT90; supplier tăng cost/unit10% lên6.6, giá vẫn9.5 → EBIT54. Nếu buyer kéo payment terms làm closing AR thêm10, cash giảm10 ngoài profit effects. Countermeasure differentiation/contract indexation có thể tăng pass-through nhưng cần evidence. Link mỗi force với price, quantity, churn, cost, WC, CapEx hoặc terminal ROIC, không gán cùng impact hai lần.|Packaging firm sells at10, volume60, variable cost6/unit and fixed120: EBIT120. Buyer demands5% discount with unchanged volume: revenue570, EBIT90. Supplier also raises unit cost10% to6.6 at price9.5: EBIT54. Longer buyer terms increasing closing AR10 consume another10 cash. Differentiation or indexed contracts can improve pass-through if supported. Map each force to price, volume, churn, cost, WC, investment or terminal ROIC without double-counting."
+  },
+  {
+    "title": "12.18 — Inflation, deflation và real growth|12.18 — Inflation and real growth",
+    "text": "Nominal growth=(1+real growth)(1+price inflation)−1; real=(1+nominal)/(1+inflation)−1. Volume+3%, price+5% → sales+8.15%; nominal sales+8.15% với relevant output inflation5% → real+3%. CPI không tự bằng ngành price index; company mix, pricing power, currency và geographic exposure làm khác. Deflation −4% và volume+2% → nominal −2.08%; disinflation là tốc độ inflation giảm nhưng vẫn dương. Historical nominal ratios có thể đổi khi prices và costs khác timing.|Nominal growth=(1+real growth)(1+price inflation)−1; real=(1+nominal)/(1+inflation)−1. Volume+3%, price+5% yields sales+8.15%; deflating by relevant5% gives real+3%. CPI need not equal an industry's output price index; mix, currency and geography matter. Deflation−4% with volume+2% gives nominal−2.08%. Disinflation means a falling inflation rate, potentially still positive. Historical nominal ratios can shift as prices and costs move at different times."
+  },
+  {
+    "title": "12.19 — Cost inflation và pass-through|12.19 — Cost inflation and pass-through",
+    "text": "P10, unit cost6, gross profit/unit4 (40%). Cost+10%→6.6; price+4%→10.4; GP/unit3.8, margin36.54%. Full dollar cost pass-through tăng price lên10.6, GP/unit4 nhưng margin37.74%; giữ margin40% cần P=6.6/.6=11 (+10%). Pass-through ratio cần convention: Δprice/Δunit cost = .4/.6=66.67% theo dollar. Forecast lags, contract reset, substitution elasticity, inventory FIFO/LIFO, wage inflation, interest rate, replacement CapEx và working capital; không đồng nhất CPI với mọi cost.|P10, unit cost6, unit gross profit4 (40%). Cost+10% to6.6 and price+4% to10.4 gives gross profit3.8 and margin36.54%. Full dollar cost pass-through raises price to10.6, preserving profit4 but margin37.74%; preserving40% requires price11 (+10%). Dollar pass-through=.4/.6=66.67% under stated convention. Forecast lags, contract resets, substitution, inventory costing, wages, rates, replacement investment and working capital; CPI is not every cost index."
+  },
+  {
+    "title": "12.20 — Explicit horizon và long-term fade|12.20 — Forecast horizon and fade",
+    "text": "Horizon đủ để business đạt normalized margins/growth/capital structure, bao gồm cycle, capacity build, patent expiry, contract visibility, restructurings; không có fixed 5 năm bắt buộc. Early years chi tiết theo drivers; later years fade growth/margin/ROIC về sustainable assumptions. Công ty cyclic dùng mid-cycle assumptions; startup cần path đến cash generation và dilution/funding. Không giữ high growth vô hạn nếu vượt long-run economy trong cùng currency. Forecast uncertainty tăng theo thời gian; dùng scenarios, ranges và review.|Choose a horizon long enough to reach normalized growth, margins and financing, considering cycles, capacity, patents, contracts and restructuring; five years is not mandatory. Use detailed drivers early and fade growth, margins and ROIC toward sustainable levels later. Cyclicals need mid-cycle assumptions, startups need a path to cash generation and funding. Perpetual growth cannot indefinitely outrun the economy in the same currency. Use scenarios and ranges as uncertainty increases."
+  },
+  {
+    "title": "12.21 — Terminal value và reinvestment (bổ trợ)|12.21 — Terminal value and reinvestment extension",
+    "text": "Gordon TV_n=FCFF_(n+1)/(WACC−g), WACC>g, stable growth, consistent nominal cash/rate/currency. Stable g=ROIC×reinvestment rate dưới giả định steady state; NOPAT_(n+1)100, g3%, incremental ROIC12% → reinvestment rate25%, FCFF75; WACC9% → TV1250. Không dùng NOPAT100 làm FCFF và vẫn giả định growth3%. Nếu ROIC giảm6%, reinvestment50%, FCFF50, TV833.33 tại rates giữ nguyên. Discount TV về t0, không cộng trực tiếp. Exit multiple dùng peer/normalized metrics, có market assumptions; tránh double count. Chi tiết DCF tiếp tục trong Equity.|Gordon TV_n=FCFF_(n+1)/(WACC−g), WACC>g, stable growth and consistent nominal currency. Stable g=ROIC×reinvestment rate under steady-state assumptions. Next-year NOPAT100, g3%, incremental ROIC12% implies reinvestment25%, FCFF75; WACC9% gives TV1250. Do not treat NOPAT100 as FCFF while retaining growth3%. ROIC6% implies reinvestment50%, FCFF50 and TV833.33 at unchanged rates. Discount terminal value to present. Exit multiples embed market assumptions; avoid double-counting. DCF continues in Equity."
+  },
+  {
+    "title": "12.22 — Model audit, scenarios và decision|12.22 — Model audit and decision",
+    "text": "Model kiểm balance, cash, schedule continuity, sign, unit, formulas, zero-denominator, missing data; run downside/base/upside consistent assumptions, not arbitrary percentage changes. So actual vs forecast và bridge price/volume/mix/cost/FX. Example probabilities .25/.50/.25 và NI40/72/100 → expected NI71; không tự coi expected NI là base case hay discounted value. Stress combined demand fall/cost inflation, covenant, cash floor và debt headroom. Record model limitations and evidence. Independent official mock exams và PSM là bước riêng; case này không thay thế CFA-required PSM.|Audit balance, cash, schedule continuity, signs, units, formulas, zero denominators and missing data. Run coherent downside/base/upside assumptions. Bridge actual-versus-forecast price, volume, mix, costs and FX. Probabilities .25/.50/.25 with NI40/72/100 give expected NI71, not automatically base-case earnings or discounted value. Stress demand, input inflation, covenants, cash floor and debt headroom. Document limitations and evidence. Official mock exams and the required practical skills module remain separate."
+  }
+]);
+  financialModeling.practice=[...(financialModeling.practice||[]),...[
+  {
+    "id": "q2027-fsa12-01",
+    "los": 1,
+    "question": "Market1100, share22%. Sales?|Market1100, share22%. Sales?",
+    "options": [
+      "242|242",
+      "220|220",
+      "2200|2200"
+    ],
+    "correct": 0,
+    "explanation": "1100×.22=242.|1100×.22=242."
+  },
+  {
+    "id": "q2027-fsa12-02",
+    "los": 1,
+    "question": "Price+5%, volume+10%. Sales growth?|Price+5%, volume+10%. Sales growth?",
+    "options": [
+      "15%|15%",
+      "15.5%|15.5%",
+      "10.5%|10.5%"
+    ],
+    "correct": 1,
+    "explanation": "1.05×1.1−1=.155.|1.05×1.1−1=.155."
+  },
+  {
+    "id": "q2027-fsa12-03",
+    "los": 1,
+    "question": "Opening AR60, target simple average72. Closing AR?|Opening AR60, target simple average72. Closing AR?",
+    "options": [
+      "72|72",
+      "78|78",
+      "84|84"
+    ],
+    "correct": 2,
+    "explanation": "2×72−60=84.|2×72−60=84."
+  },
+  {
+    "id": "q2027-fsa12-04",
+    "los": 1,
+    "question": "Opening NWC70, closing84. Cash investment?|Opening NWC70, closing84. Cash investment?",
+    "options": [
+      "14|14",
+      "−14|−14",
+      "84|84"
+    ],
+    "correct": 0,
+    "explanation": "84−70=14.|84−70=14."
+  },
+  {
+    "id": "q2027-fsa12-05",
+    "los": 1,
+    "question": "Opening PPE170, CapEx50, depreciation20. Closing?|Opening PPE170, CapEx50, depreciation20. Closing?",
+    "options": [
+      "190|190",
+      "200|200",
+      "240|240"
+    ],
+    "correct": 1,
+    "explanation": "170+50−20=200.|170+50−20=200."
+  },
+  {
+    "id": "q2027-fsa12-06",
+    "los": 1,
+    "question": "Case Y1 sales600, COGS360, cash opex120, D&A20. EBIT?|Case Y1 sales600, COGS360, cash opex120, D&A20. EBIT?",
+    "options": [
+      "120|120",
+      "240|240",
+      "100|100"
+    ],
+    "correct": 2,
+    "explanation": "600−360−120−20=100.|600−360−120−20=100."
+  },
+  {
+    "id": "q2027-fsa12-07",
+    "los": 1,
+    "question": "Case Y1 EBIT100, interest10, tax20%. NI?|Case Y1 EBIT100, interest10, tax20%. NI?",
+    "options": [
+      "72|72",
+      "90|90",
+      "80|80"
+    ],
+    "correct": 0,
+    "explanation": "(100−10)×.8=72.|(100−10)×.8=72."
+  },
+  {
+    "id": "q2027-fsa12-08",
+    "los": 1,
+    "question": "Case Y1 NI72, D&A20, ΔNWC14. CFO?|Case Y1 NI72, D&A20, ΔNWC14. CFO?",
+    "options": [
+      "106|106",
+      "78|78",
+      "58|58"
+    ],
+    "correct": 1,
+    "explanation": "72+20−14=78.|72+20−14=78."
+  },
+  {
+    "id": "q2027-fsa12-09",
+    "los": 1,
+    "question": "Case Y1 opening cash20, CFO78, CFI−50, dividends24, repayment10. Pre-funding cash?|Case Y1 opening cash20, CFO78, CFI−50, dividends24, repayment10. Pre-funding cash?",
+    "options": [
+      "24|24",
+      "20|20",
+      "14|14"
+    ],
+    "correct": 2,
+    "explanation": "20+78−50−24−10=14.|20+78−50−24−10=14."
+  },
+  {
+    "id": "q2027-fsa12-10",
+    "los": 1,
+    "question": "Min cash20, pre-cash14, facility headroom30. Draw?|Min cash20, pre-cash14, facility headroom30. Draw?",
+    "options": [
+      "6|6",
+      "14|14",
+      "20|20"
+    ],
+    "correct": 0,
+    "explanation": "20−14=6.|20−14=6."
+  },
+  {
+    "id": "q2027-fsa12-11",
+    "los": 1,
+    "question": "Opening debt100, repayment10, draw6. Closing debt?|Opening debt100, repayment10, draw6. Closing debt?",
+    "options": [
+      "90|90",
+      "96|96",
+      "106|106"
+    ],
+    "correct": 1,
+    "explanation": "100−10+6=96.|100−10+6=96."
+  },
+  {
+    "id": "q2027-fsa12-12",
+    "los": 1,
+    "question": "Opening equity160, NI72, dividends24. Closing equity?|Opening equity160, NI72, dividends24. Closing equity?",
+    "options": [
+      "232|232",
+      "184|184",
+      "208|208"
+    ],
+    "correct": 2,
+    "explanation": "160+72−24=208.|160+72−24=208."
+  },
+  {
+    "id": "q2027-fsa12-13",
+    "los": 1,
+    "question": "Case Y2 opening debt96, interest10%. Interest?|Case Y2 opening debt96, interest10%. Interest?",
+    "options": [
+      "9.6|9.6",
+      "10|10",
+      "8.6|8.6"
+    ],
+    "correct": 0,
+    "explanation": "96×.1=9.6.|96×.1=9.6."
+  },
+  {
+    "id": "q2027-fsa12-14",
+    "los": 1,
+    "question": "Case Y2 NI77.92, D&A25, ΔNWC8.4. CFO?|Case Y2 NI77.92, D&A25, ΔNWC8.4. CFO?",
+    "options": [
+      "86.12|86.12",
+      "94.52|94.52",
+      "102.92|102.92"
+    ],
+    "correct": 1,
+    "explanation": "77.92+25−8.4=94.52.|77.92+25−8.4=94.52."
+  },
+  {
+    "id": "q2027-fsa12-15",
+    "los": 1,
+    "question": "Case Y2 closing cash?|Tiền cuối Y2?",
+    "options": [
+      "20|20",
+      "39.52|39.52",
+      "29.52|29.52"
+    ],
+    "correct": 2,
+    "explanation": "20+94.52−45−40=29.52.|20+94.52−45−40=29.52."
+  },
+  {
+    "id": "q2027-fsa12-16",
+    "los": 1,
+    "question": "Case Y1 FCFF with EBIT100, tax20%, DA20, CapEx50, ΔNWC14?|Case Y1 FCFF with EBIT100, tax20%, DA20, CapEx50, ΔNWC14?",
+    "options": [
+      "36|36",
+      "24|24",
+      "50|50"
+    ],
+    "correct": 0,
+    "explanation": "100×.8+20−50−14=36.|100×.8+20−50−14=36."
+  },
+  {
+    "id": "q2027-fsa12-17",
+    "los": 2,
+    "question": "Forecast range quá hẹp do tin độ chính xác của mình?|Excessively narrow forecast range from confidence in precision?",
+    "options": [
+      "Anchoring|Anchoring",
+      "Overconfidence|Overconfidence",
+      "Herding|Herding"
+    ],
+    "correct": 1,
+    "explanation": "Calibration và historical errors.|Calibrate using historical errors."
+  },
+  {
+    "id": "q2027-fsa12-18",
+    "los": 2,
+    "question": "Tin model kiểm soát commodity shocks?|Believing a model controls commodity shocks?",
+    "options": [
+      "Confirmation|Confirmation",
+      "Availability|Availability",
+      "Illusion of control|Illusion of control"
+    ],
+    "correct": 2,
+    "explanation": "Stress external inputs.|Stress external inputs."
+  },
+  {
+    "id": "q2027-fsa12-19",
+    "los": 2,
+    "question": "Bám guidance cũ dù có forecast độc lập?|Fixating on initial guidance?",
+    "options": [
+      "Anchoring|Anchoring",
+      "Herding|Herding",
+      "Overconfidence|Overconfidence"
+    ],
+    "correct": 0,
+    "explanation": "Tạo independent estimate.|Build an independent estimate."
+  },
+  {
+    "id": "q2027-fsa12-20",
+    "los": 2,
+    "question": "Chậm cập nhật khi orders giảm rõ rệt?|Slow update after clear order deterioration?",
+    "options": [
+      "Availability|Availability",
+      "Conservatism bias|Conservatism bias",
+      "Representativeness|Representativeness"
+    ],
+    "correct": 1,
+    "explanation": "Review triggers và evidence.|Use review triggers and evidence."
+  },
+  {
+    "id": "q2027-fsa12-21",
+    "los": 2,
+    "question": "Chỉ đọc dữ liệu ủng hộ thesis?|Only reading evidence supporting a thesis?",
+    "options": [
+      "Anchoring|Anchoring",
+      "Herding|Herding",
+      "Confirmation bias|Confirmation bias"
+    ],
+    "correct": 2,
+    "explanation": "Tìm evidence phản bác.|Seek disconfirming evidence."
+  },
+  {
+    "id": "q2027-fsa12-22",
+    "los": 2,
+    "question": "Extrapolate growth một quý, bỏ base rate?|Extrapolate one quarter while ignoring base rates?",
+    "options": [
+      "Representativeness|Representativeness",
+      "Confirmation|Confirmation",
+      "Illusion of control|Illusion of control"
+    ],
+    "correct": 0,
+    "explanation": "So long-cycle data.|Compare long-cycle data."
+  },
+  {
+    "id": "q2027-fsa12-23",
+    "los": 2,
+    "question": "Theo consensus vì career risk?|Follow consensus because of career risk?",
+    "options": [
+      "Availability|Availability",
+      "Herding|Herding",
+      "Conservatism|Conservatism"
+    ],
+    "correct": 1,
+    "explanation": "Document independent assumptions.|Document independent assumptions."
+  },
+  {
+    "id": "q2027-fsa12-24",
+    "los": 2,
+    "question": "Tin headline nổi bật đại diện mọi rủi ro?|Treating a salient headline as representative of risk?",
+    "options": [
+      "Anchoring|Anchoring",
+      "Confirmation|Confirmation",
+      "Availability|Availability"
+    ],
+    "correct": 2,
+    "explanation": "Dùng sample đại diện.|Use representative samples."
+  },
+  {
+    "id": "q2027-fsa12-25",
+    "los": 3,
+    "question": "Khách hàng tập trung ép discount thuộc lực nào?|Concentrated customers demand discounts: which force?",
+    "options": [
+      "Buyer power|Buyer power",
+      "Supplier power|Supplier power",
+      "Entry threat|Entry threat"
+    ],
+    "correct": 0,
+    "explanation": "Buyer bargaining power.|Buyer bargaining power."
+  },
+  {
+    "id": "q2027-fsa12-26",
+    "los": 3,
+    "question": "Input độc quyền tăng giá thuộc lực nào?|Monopolized inputs raise prices: which force?",
+    "options": [
+      "Rivalry|Rivalry",
+      "Supplier power|Supplier power",
+      "Substitution|Substitution"
+    ],
+    "correct": 1,
+    "explanation": "Supplier bargaining power.|Supplier bargaining power."
+  },
+  {
+    "id": "q2027-fsa12-27",
+    "los": 3,
+    "question": "Video calls giảm nhu cầu đi công tác là?|Video calls reducing business travel are?",
+    "options": [
+      "Entry barrier|Entry barrier",
+      "Buyer power|Buyer power",
+      "Substitutes|Substitutes"
+    ],
+    "correct": 2,
+    "explanation": "Cùng nhu cầu khác giải pháp.|Alternative meeting method."
+  },
+  {
+    "id": "q2027-fsa12-28",
+    "los": 3,
+    "question": "P10, Q60, cost6, fixed120. EBIT after 5% price cut only?|P10, Q60, cost6, fixed120. EBIT after 5% price cut only?",
+    "options": [
+      "90|90",
+      "120|120",
+      "54|54"
+    ],
+    "correct": 0,
+    "explanation": "9.5×60−6×60−120=90.|9.5×60−6×60−120=90."
+  },
+  {
+    "id": "q2027-fsa12-29",
+    "los": 3,
+    "question": "Cùng case, cost lên6.6 và price9.5. EBIT?|Same case, cost6.6 and price9.5. EBIT?",
+    "options": [
+      "90|90",
+      "54|54",
+      "36|36"
+    ],
+    "correct": 1,
+    "explanation": "(9.5−6.6)×60−120=54.|(9.5−6.6)×60−120=54."
+  },
+  {
+    "id": "q2027-fsa12-30",
+    "los": 3,
+    "question": "Customer kéo terms làm AR tăng10. Cash effect ceteris paribus?|Customer terms raise AR10. Cash effect all else equal?",
+    "options": [
+      "+10|+10",
+      "0|0",
+      "−10|−10"
+    ],
+    "correct": 2,
+    "explanation": "ΔAR consumes cash.|ΔAR consumes cash."
+  },
+  {
+    "id": "q2027-fsa12-31",
+    "los": 4,
+    "question": "Price+5%, volume+3%. Nominal growth?|Price+5%, volume+3%. Nominal growth?",
+    "options": [
+      "8.15%|8.15%",
+      "8%|8%",
+      "5.3%|5.3%"
+    ],
+    "correct": 0,
+    "explanation": "1.05×1.03−1=.0815.|1.05×1.03−1=.0815."
+  },
+  {
+    "id": "q2027-fsa12-32",
+    "los": 4,
+    "question": "Nominal growth8.15%, output inflation5%. Real growth?|Nominal growth8.15%, output inflation5%. Real growth?",
+    "options": [
+      "3.15%|3.15%",
+      "3%|3%",
+      "13.15%|13.15%"
+    ],
+    "correct": 1,
+    "explanation": "1.0815/1.05−1=.03.|1.0815/1.05−1=.03."
+  },
+  {
+    "id": "q2027-fsa12-33",
+    "los": 4,
+    "question": "Price−4%, volume+2%. Nominal growth?|Price−4%, volume+2%. Nominal growth?",
+    "options": [
+      "−2%|−2%",
+      "+2.08%|+2.08%",
+      "−2.08%|−2.08%"
+    ],
+    "correct": 2,
+    "explanation": ".96×1.02−1=−.0208.|.96×1.02−1=−.0208."
+  },
+  {
+    "id": "q2027-fsa12-34",
+    "los": 4,
+    "question": "Price10.4, unit cost6.6. Gross margin?|Price10.4, unit cost6.6. Gross margin?",
+    "options": [
+      "36.54%|36.54%",
+      "40%|40%",
+      "37.74%|37.74%"
+    ],
+    "correct": 0,
+    "explanation": "(10.4−6.6)/10.4≈36.54%.|(10.4−6.6)/10.4≈36.54%."
+  },
+  {
+    "id": "q2027-fsa12-35",
+    "los": 4,
+    "question": "Cost6.6, target margin40%. Price?|Cost6.6, target margin40%. Price?",
+    "options": [
+      "10.6|10.6",
+      "11|11",
+      "9.24|9.24"
+    ],
+    "correct": 1,
+    "explanation": "6.6/(1−.4)=11.|6.6/(1−.4)=11."
+  },
+  {
+    "id": "q2027-fsa12-36",
+    "los": 4,
+    "question": "Δprice.4, Δcost.6. Dollar pass-through?|Δprice.4, Δcost.6. Dollar pass-through?",
+    "options": [
+      "150%|150%",
+      "40%|40%",
+      "66.67%|66.67%"
+    ],
+    "correct": 2,
+    "explanation": ".4/.6≈66.67%.|.4/.6≈66.67%."
+  },
+  {
+    "id": "q2027-fsa12-37",
+    "los": 4,
+    "question": "CPI có luôn là output price index doanh nghiệp?|Is CPI always the firm's output price index?",
+    "options": [
+      "Không|No",
+      "Có|Yes",
+      "Nếu công ty lớn|If large"
+    ],
+    "correct": 0,
+    "explanation": "Match relevant price exposure.|Match relevant price exposure."
+  },
+  {
+    "id": "q2027-fsa12-38",
+    "los": 4,
+    "question": "Inflation giảm từ6% xuống3% vẫn dương gọi là?|Inflation falls from6% to3%, still positive?",
+    "options": [
+      "Deflation|Deflation",
+      "Disinflation|Disinflation",
+      "Recession|Recession"
+    ],
+    "correct": 1,
+    "explanation": "Price level vẫn tăng.|Price level still rises."
+  },
+  {
+    "id": "q2027-fsa12-39",
+    "los": 5,
+    "question": "Explicit horizon nên kết thúc khi nào?|When should explicit horizon end?",
+    "options": [
+      "Luôn 5 năm|Always five years",
+      "Ngay khi sales tăng|As soon as sales grow",
+      "Khi assumptions đạt trạng thái bền vững có cơ sở|When supported normalized assumptions are reached"
+    ],
+    "correct": 2,
+    "explanation": "Xét business cycle và competitive position.|Consider cycle and competitive position."
+  },
+  {
+    "id": "q2027-fsa12-40",
+    "los": 5,
+    "question": "Cyclical peak margins nên dùng mãi trong terminal?|Perpetuate cyclical peak margins in terminal?",
+    "options": [
+      "Không|No",
+      "Có|Yes",
+      "Nếu EPS cao|If EPS high"
+    ],
+    "correct": 0,
+    "explanation": "Normalize across cycle.|Normalize across cycle."
+  },
+  {
+    "id": "q2027-fsa12-41",
+    "los": 5,
+    "question": "Stable g3%, incremental ROIC12%. Reinvestment rate?|Stable g3%, incremental ROIC12%. Reinvestment rate?",
+    "options": [
+      "4%|4%",
+      "25%|25%",
+      "36%|36%"
+    ],
+    "correct": 1,
+    "explanation": ".03/.12=.25.|.03/.12=.25."
+  },
+  {
+    "id": "q2027-fsa12-42",
+    "los": 5,
+    "question": "Next NOPAT100, stable reinvestment25%. FCFF?|Next NOPAT100, stable reinvestment25%. FCFF?",
+    "options": [
+      "100|100",
+      "25|25",
+      "75|75"
+    ],
+    "correct": 2,
+    "explanation": "100×(1−.25)=75.|100×(1−.25)=75."
+  },
+  {
+    "id": "q2027-fsa12-43",
+    "los": 5,
+    "question": "Next FCFF75, WACC9%, g3%. Terminal value at horizon?|Next FCFF75, WACC9%, g3%. Terminal value at horizon?",
+    "options": [
+      "1250|1250",
+      "833.33|833.33",
+      "750|750"
+    ],
+    "correct": 0,
+    "explanation": "75/(.09−.03)=1250.|75/(.09−.03)=1250."
+  },
+  {
+    "id": "q2027-fsa12-44",
+    "los": 5,
+    "question": "Gordon formula WACC≤g. Appropriate action?|Gordon formula WACC≤g. Appropriate action?",
+    "options": [
+      "Use negative TV|Use negative TV",
+      "Reassess assumptions|Reassess assumptions",
+      "Set TV=0|Set TV=0"
+    ],
+    "correct": 1,
+    "explanation": "Không hội tụ theo Gordon.|Gordon model does not converge."
+  },
+  {
+    "id": "q2027-fsa12-45",
+    "los": 5,
+    "question": "TV ở cuối horizon khi tính PV t0 phải?|Terminal value at horizon in present valuation?",
+    "options": [
+      "Add without discount|Add without discount",
+      "Multiply by g|Multiply by g",
+      "Discount to t0|Discount to t0"
+    ],
+    "correct": 2,
+    "explanation": "Match discount rate and horizon.|Match discount rate and horizon."
+  },
+  {
+    "id": "q2027-fsa12-46",
+    "los": 5,
+    "question": "NI scenarios40/72/100, weights.25/.5/.25. Expected NI?|NI scenarios40/72/100, weights.25/.5/.25. Expected NI?",
+    "options": [
+      "71|71",
+      "72|72",
+      "70|70"
+    ],
+    "correct": 0,
+    "explanation": ".25×40+.5×72+.25×100=71.|.25×40+.5×72+.25×100=71."
+  }
+]];
+  financialModeling.refs=[...new Set([...(financialModeling.refs||[]),"fsaModeling","fsaModelingPSM"])];
   window.CFA_TEXTBOOK={chapters,sources,formulas,formatEquation};
 })();

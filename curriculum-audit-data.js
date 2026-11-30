@@ -276,9 +276,9 @@ window.CFA_CURRICULUM_AUDIT={
         {
           "key": "fsa-forecast",
           "title": "Mô hình dự báo báo cáo tài chính|Financial statement modeling",
-          "status": "partial",
+          "status": "developed",
           "unit": "forecast",
-          "next": "Đợt 22: sales-based model, bias, inflation, forecast horizon.|Batch 22: sales-based model, bias, inflation, forecast horizon."
+          "next": "Đợt 22: 5 LOS, 22 mục, 35 khái niệm, 15 công thức, 46 câu; kiểm định độc lập còn thiếu.|Batch 22: five outcomes, 22 sections, 35 concepts, 15 formulas, 46 questions; independent validation pending."
         }
       ]
     },
@@ -592,5 +592,5 @@ window.CFA_CURRICULUM_AUDIT={
     "psm": "https://www.cfainstitute.org/programs/cfa-program/candidate-resources/practical-skills-modules",
     "errata": "https://www.cfainstitute.org/programs/candidate-resources/submit-errata"
   },
-  "stage": "batch-21"
+  "stage": "batch-22"
 };

@@ -17382,5 +17382,775 @@ window.CFA_CONCEPT_DEPTH=[
       ]
     ],
     "crossLink": true
+  },
+  {
+    "course": "fsa",
+    "lesson": "forecast",
+    "id": "fsa-sales-based-model",
+    "title": "Sales-based pro forma model · Mô hình dự phóng theo doanh thu|Sales-based pro forma model",
+    "preview": "Dự báo sales bằng drivers rồi liên kết chi phí, vốn lưu động, tài sản, tài trợ và ba báo cáo.|Forecast sales from drivers and link costs, working capital, assets, funding and statements.",
+    "text": "Dự báo sales bằng drivers rồi liên kết chi phí, vốn lưu động, tài sản, tài trợ và ba báo cáo.|Forecast sales from drivers and link costs, working capital, assets, funding and statements.",
+    "example": "Sales600 → AR72 at12%.|Sales600 → AR72 at12%.",
+    "aliases": [
+      "Sales-based pro forma model"
+    ],
+    "related": [
+      "forecast-drivers"
+    ],
+    "refs": [
+      [
+        "Study reference",
+        "https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/introduction-to-financial-statement-modeling"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "fsa",
+    "lesson": "forecast",
+    "id": "fsa-top-down-forecast",
+    "title": "Top-down forecast · Dự báo từ thị trường|Top-down forecast",
+    "preview": "Dùng industry size và share, kiểm capacity và segment.|Use industry size and share, checking capacity and segments.",
+    "text": "Dùng industry size và share, kiểm capacity và segment.|Use industry size and share, checking capacity and segments.",
+    "example": "1100×22%=242.|1100×22%=242.",
+    "aliases": [
+      "Top-down forecast"
+    ],
+    "related": [
+      "forecast-drivers"
+    ],
+    "refs": [
+      [
+        "Study reference",
+        "https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/introduction-to-financial-statement-modeling"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "fsa",
+    "lesson": "forecast",
+    "id": "fsa-bottom-up-forecast",
+    "title": "Bottom-up forecast · Dự báo từ đơn vị kinh doanh|Bottom-up forecast",
+    "preview": "Cộng price×volume theo segment hoặc cohort, loại giao dịch nội bộ.|Aggregate price times volume by segment or cohort, eliminating internal sales.",
+    "text": "Cộng price×volume theo segment hoặc cohort, loại giao dịch nội bộ.|Aggregate price times volume by segment or cohort, eliminating internal sales.",
+    "example": "10.5×55=577.5.|10.5×55=577.5.",
+    "aliases": [
+      "Bottom-up forecast"
+    ],
+    "related": [
+      "forecast-drivers"
+    ],
+    "refs": [
+      [
+        "Study reference",
+        "https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/introduction-to-financial-statement-modeling"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "fsa",
+    "lesson": "forecast",
+    "id": "fsa-price-volume-mix",
+    "title": "Price-volume-mix · Cầu nối giá sản lượng cơ cấu|Price-volume-mix",
+    "preview": "Phân tích thay đổi doanh thu do price, quantity, mix và interaction.|Explain sales changes from price, quantity, mix and interaction.",
+    "text": "Phân tích thay đổi doanh thu do price, quantity, mix và interaction.|Explain sales changes from price, quantity, mix and interaction.",
+    "example": "25+50+2.5=77.5.|25+50+2.5=77.5.",
+    "aliases": [
+      "Price-volume-mix"
+    ],
+    "related": [
+      "forecast-drivers"
+    ],
+    "refs": [
+      [
+        "Study reference",
+        "https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/introduction-to-financial-statement-modeling"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "fsa",
+    "lesson": "forecast",
+    "id": "fsa-organic-growth",
+    "title": "Organic growth · Tăng trưởng hữu cơ|Organic growth",
+    "preview": "Tăng trưởng hoạt động hiện hữu theo định nghĩa công bố, loại M&A và thường FX theo convention.|Growth of existing operations under disclosed definition, excluding M&A and often FX.",
+    "text": "Tăng trưởng hoạt động hiện hữu theo định nghĩa công bố, loại M&A và thường FX theo convention.|Growth of existing operations under disclosed definition, excluding M&A and often FX.",
+    "example": "Check reported versus organic.|Check reported versus organic.",
+    "aliases": [
+      "Organic growth"
+    ],
+    "related": [
+      "forecast-drivers"
+    ],
+    "refs": [
+      [
+        "Study reference",
+        "https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/introduction-to-financial-statement-modeling"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "fsa",
+    "lesson": "forecast",
+    "id": "fsa-forecast-assumptions",
+    "title": "Forecast assumptions · Giả định dự báo|Forecast assumptions",
+    "preview": "Inputs có nguồn, đơn vị, thời kỳ, logic, sensitivity; tách actual và output.|Document inputs, sources, units, period, logic and sensitivity separately from outputs.",
+    "text": "Inputs có nguồn, đơn vị, thời kỳ, logic, sensitivity; tách actual và output.|Document inputs, sources, units, period, logic and sensitivity separately from outputs.",
+    "example": "COGS60% sales.|COGS60% sales.",
+    "aliases": [
+      "Forecast assumptions"
+    ],
+    "related": [
+      "forecast-drivers"
+    ],
+    "refs": [
+      [
+        "Study reference",
+        "https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/introduction-to-financial-statement-modeling"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "fsa",
+    "lesson": "forecast",
+    "id": "fsa-three-statement-model",
+    "title": "Three-statement model · Mô hình ba báo cáo|Three-statement model",
+    "preview": "Income statement, balance sheet và cash flow liên kết bằng schedules và checks.|Linked income, balance sheet and cash flows using schedules and checks.",
+    "text": "Income statement, balance sheet và cash flow liên kết bằng schedules và checks.|Linked income, balance sheet and cash flows using schedules and checks.",
+    "example": "A−L−E=0.|A−L−E=0.",
+    "aliases": [
+      "Three-statement model"
+    ],
+    "related": [
+      "forecast-drivers"
+    ],
+    "refs": [
+      [
+        "Study reference",
+        "https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/introduction-to-financial-statement-modeling"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "fsa",
+    "lesson": "forecast",
+    "id": "fsa-cash-floor",
+    "title": "Minimum cash balance · Mức tiền mặt tối thiểu|Minimum cash balance",
+    "preview": "Mục tiêu liquidity để hoạt động; khác legal minimum, phải dựa business needs.|Liquidity target based on business needs, distinct from legal requirements.",
+    "text": "Mục tiêu liquidity để hoạt động; khác legal minimum, phải dựa business needs.|Liquidity target based on business needs, distinct from legal requirements.",
+    "example": "Min20, pre-cash14.|Min20, pre-cash14.",
+    "aliases": [
+      "Minimum cash balance"
+    ],
+    "related": [
+      "forecast-drivers"
+    ],
+    "refs": [
+      [
+        "Study reference",
+        "https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/introduction-to-financial-statement-modeling"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "fsa",
+    "lesson": "forecast",
+    "id": "fsa-funding-plug",
+    "title": "Funding plug · Khoản tài trợ cân đối|Funding plug",
+    "preview": "Khoản draw/issuance thực sự cần thiết theo policy và capacity, không che lỗi cân đối.|Required financing under policy and capacity, not a device to hide imbalance.",
+    "text": "Khoản draw/issuance thực sự cần thiết theo policy và capacity, không che lỗi cân đối.|Required financing under policy and capacity, not a device to hide imbalance.",
+    "example": "Draw6 fills cash gap.|Draw6 fills cash gap.",
+    "aliases": [
+      "Funding plug"
+    ],
+    "related": [
+      "forecast-drivers"
+    ],
+    "refs": [
+      [
+        "Study reference",
+        "https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/introduction-to-financial-statement-modeling"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "fsa",
+    "lesson": "forecast",
+    "id": "fsa-revolver",
+    "title": "Revolving credit facility · Hạn mức tín dụng quay vòng|Revolving credit facility",
+    "preview": "Hạn mức vay lại theo hợp đồng, có commitment, conditions, fees và headroom.|Reusable borrowing capacity subject to terms, commitments, fees and headroom.",
+    "text": "Hạn mức vay lại theo hợp đồng, có commitment, conditions, fees và headroom.|Reusable borrowing capacity subject to terms, commitments, fees and headroom.",
+    "example": "Headroom30 allows draw6.|Headroom30 allows draw6.",
+    "aliases": [
+      "Revolving credit facility"
+    ],
+    "related": [
+      "forecast-drivers"
+    ],
+    "refs": [
+      [
+        "Study reference",
+        "https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/introduction-to-financial-statement-modeling"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "fsa",
+    "lesson": "forecast",
+    "id": "fsa-funding-shortfall",
+    "title": "Funding shortfall · Thiếu hụt tài trợ|Funding shortfall",
+    "preview": "Phần nhu cầu tiền chưa được đáp ứng sau funding có thể dùng.|Unfunded cash requirement after available financing.",
+    "text": "Phần nhu cầu tiền chưa được đáp ứng sau funding có thể dùng.|Unfunded cash requirement after available financing.",
+    "example": "Min20, cash18 → gap2.|Min20, cash18 → gap2.",
+    "aliases": [
+      "Funding shortfall"
+    ],
+    "related": [
+      "forecast-drivers"
+    ],
+    "refs": [
+      [
+        "Study reference",
+        "https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/introduction-to-financial-statement-modeling"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "fsa",
+    "lesson": "forecast",
+    "id": "fsa-cash-sweep",
+    "title": "Cash sweep · Quét tiền trả nợ|Cash sweep",
+    "preview": "Dùng excess cash theo policy để trả debt, không dùng trùng cho dividend.|Apply excess cash to debt under policy without double-counting distributions.",
+    "text": "Dùng excess cash theo policy để trả debt, không dùng trùng cho dividend.|Apply excess cash to debt under policy without double-counting distributions.",
+    "example": "Excess cash9.52 may be retained.|Excess cash9.52 may be retained.",
+    "aliases": [
+      "Cash sweep"
+    ],
+    "related": [
+      "forecast-drivers"
+    ],
+    "refs": [
+      [
+        "Study reference",
+        "https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/introduction-to-financial-statement-modeling"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "fsa",
+    "lesson": "forecast",
+    "id": "fsa-circularity",
+    "title": "Model circularity · Vòng lặp mô hình|Model circularity",
+    "preview": "Interest ảnh hưởng cash, cash quyết định draw, draw đổi interest nếu average debt; giải rõ timing hoặc algebra/iteration.|Interest affects cash and borrowing, which may feed back into interest; resolve timing or algebra/iteration.",
+    "text": "Interest ảnh hưởng cash, cash quyết định draw, draw đổi interest nếu average debt; giải rõ timing hoặc algebra/iteration.|Interest affects cash and borrowing, which may feed back into interest; resolve timing or algebra/iteration.",
+    "example": "Opening debt convention avoids this loop.|Opening debt convention avoids this loop.",
+    "aliases": [
+      "Model circularity"
+    ],
+    "related": [
+      "forecast-drivers"
+    ],
+    "refs": [
+      [
+        "Study reference",
+        "https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/introduction-to-financial-statement-modeling"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "fsa",
+    "lesson": "forecast",
+    "id": "fsa-forecast-horizon",
+    "title": "Explicit forecast horizon · Giai đoạn dự báo chi tiết|Explicit forecast horizon",
+    "preview": "Số kỳ dự phóng trước khi đạt trạng thái chuẩn hóa và chuyển terminal.|Periods modeled explicitly before normalization and terminal stage.",
+    "text": "Số kỳ dự phóng trước khi đạt trạng thái chuẩn hóa và chuyển terminal.|Periods modeled explicitly before normalization and terminal stage.",
+    "example": "Cyclical firm may require a full cycle.|Cyclical firm may require a full cycle.",
+    "aliases": [
+      "Explicit forecast horizon"
+    ],
+    "related": [
+      "forecast-drivers"
+    ],
+    "refs": [
+      [
+        "Study reference",
+        "https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/introduction-to-financial-statement-modeling"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "fsa",
+    "lesson": "forecast",
+    "id": "fsa-fade-period",
+    "title": "Fade period · Giai đoạn hội tụ|Fade period",
+    "preview": "Growth, margin và ROIC tiến dần về giả định dài hạn có cơ sở.|Growth, margins and ROIC converge to supported long-run assumptions.",
+    "text": "Growth, margin và ROIC tiến dần về giả định dài hạn có cơ sở.|Growth, margins and ROIC converge to supported long-run assumptions.",
+    "example": "High ROIC fades as competition grows.|High ROIC fades as competition grows.",
+    "aliases": [
+      "Fade period"
+    ],
+    "related": [
+      "forecast-drivers"
+    ],
+    "refs": [
+      [
+        "Study reference",
+        "https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/introduction-to-financial-statement-modeling"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "fsa",
+    "lesson": "forecast",
+    "id": "fsa-mid-cycle",
+    "title": "Mid-cycle earnings · Lợi nhuận giữa chu kỳ|Mid-cycle earnings",
+    "preview": "Mức earnings chuẩn hóa qua business cycle, không nhất thiết average cơ học.|Normalized earnings across a business cycle, not necessarily a mechanical average.",
+    "text": "Mức earnings chuẩn hóa qua business cycle, không nhất thiết average cơ học.|Normalized earnings across a business cycle, not necessarily a mechanical average.",
+    "example": "Avoid peak commodity margins forever.|Avoid peak commodity margins forever.",
+    "aliases": [
+      "Mid-cycle earnings"
+    ],
+    "related": [
+      "forecast-drivers"
+    ],
+    "refs": [
+      [
+        "Study reference",
+        "https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/introduction-to-financial-statement-modeling"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "fsa",
+    "lesson": "forecast",
+    "id": "fsa-overconfidence-bias",
+    "title": "Overconfidence bias · Thiên kiến quá tự tin|Overconfidence bias",
+    "preview": "Đánh giá quá cao độ chính xác; kiểm calibration và range.|Overestimate precision; calibrate and widen ranges when justified.",
+    "text": "Đánh giá quá cao độ chính xác; kiểm calibration và range.|Overestimate precision; calibrate and widen ranges when justified.",
+    "example": "Historical errors inform intervals.|Historical errors inform intervals.",
+    "aliases": [
+      "Overconfidence bias"
+    ],
+    "related": [
+      "forecast-drivers"
+    ],
+    "refs": [
+      [
+        "Study reference",
+        "https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/introduction-to-financial-statement-modeling"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "fsa",
+    "lesson": "forecast",
+    "id": "fsa-illusion-of-control",
+    "title": "Illusion of control · Ảo tưởng kiểm soát|Illusion of control",
+    "preview": "Tin model hoặc kỹ năng kiểm soát external uncertainty; stress test.|Belief that skill or model controls external uncertainty; stress-test.",
+    "text": "Tin model hoặc kỹ năng kiểm soát external uncertainty; stress test.|Belief that skill or model controls external uncertainty; stress-test.",
+    "example": "Commodity shock not controllable.|Commodity shock not controllable.",
+    "aliases": [
+      "Illusion of control"
+    ],
+    "related": [
+      "forecast-drivers"
+    ],
+    "refs": [
+      [
+        "Study reference",
+        "https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/introduction-to-financial-statement-modeling"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "fsa",
+    "lesson": "forecast",
+    "id": "fsa-conservatism-bias",
+    "title": "Conservatism bias · Thiên kiến cập nhật chậm|Conservatism bias",
+    "preview": "Underweight evidence mới; dùng review triggers và cập nhật có kỷ luật, khác conservative accounting.|Underweight new evidence; use review triggers and disciplined updating, distinct from accounting conservatism.",
+    "text": "Underweight evidence mới; dùng review triggers và cập nhật có kỷ luật, khác conservative accounting.|Underweight new evidence; use review triggers and disciplined updating, distinct from accounting conservatism.",
+    "example": "Revise after order decline.|Revise after order decline.",
+    "aliases": [
+      "Conservatism bias"
+    ],
+    "related": [
+      "forecast-drivers"
+    ],
+    "refs": [
+      [
+        "Study reference",
+        "https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/introduction-to-financial-statement-modeling"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "fsa",
+    "lesson": "forecast",
+    "id": "fsa-anchoring-bias",
+    "title": "Anchoring bias · Thiên kiến neo|Anchoring bias",
+    "preview": "Bám số tham chiếu ban đầu, điều chỉnh không đủ.|Overweight initial reference values and adjust insufficiently.",
+    "text": "Bám số tham chiếu ban đầu, điều chỉnh không đủ.|Overweight initial reference values and adjust insufficiently.",
+    "example": "Build estimate before consensus.|Build estimate before consensus.",
+    "aliases": [
+      "Anchoring bias"
+    ],
+    "related": [
+      "forecast-drivers"
+    ],
+    "refs": [
+      [
+        "Study reference",
+        "https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/introduction-to-financial-statement-modeling"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "fsa",
+    "lesson": "forecast",
+    "id": "fsa-representativeness-bias",
+    "title": "Representativeness bias · Thiên kiến đại diện|Representativeness bias",
+    "preview": "Suy từ mẫu nhỏ hoặc recent growth, bỏ base rates.|Infer from small or recent samples while neglecting base rates.",
+    "text": "Suy từ mẫu nhỏ hoặc recent growth, bỏ base rates.|Infer from small or recent samples while neglecting base rates.",
+    "example": "Compare long cycles.|Compare long cycles.",
+    "aliases": [
+      "Representativeness bias"
+    ],
+    "related": [
+      "forecast-drivers"
+    ],
+    "refs": [
+      [
+        "Study reference",
+        "https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/introduction-to-financial-statement-modeling"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "fsa",
+    "lesson": "forecast",
+    "id": "fsa-confirmation-bias",
+    "title": "Confirmation bias · Thiên kiến xác nhận|Confirmation bias",
+    "preview": "Ưu tiên evidence ủng hộ; chủ động tìm bằng chứng phản bác.|Prefer confirming evidence; actively seek disconfirming evidence.",
+    "text": "Ưu tiên evidence ủng hộ; chủ động tìm bằng chứng phản bác.|Prefer confirming evidence; actively seek disconfirming evidence.",
+    "example": "Write falsification criteria.|Write falsification criteria.",
+    "aliases": [
+      "Confirmation bias"
+    ],
+    "related": [
+      "forecast-drivers"
+    ],
+    "refs": [
+      [
+        "Study reference",
+        "https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/introduction-to-financial-statement-modeling"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "fsa",
+    "lesson": "forecast",
+    "id": "fsa-availability-bias",
+    "title": "Availability bias · Thiên kiến sẵn có|Availability bias",
+    "preview": "Đánh giá xác suất theo độ dễ nhớ hơn dữ liệu đại diện.|Judge likelihood by salience rather than representative data.",
+    "text": "Đánh giá xác suất theo độ dễ nhớ hơn dữ liệu đại diện.|Judge likelihood by salience rather than representative data.",
+    "example": "Use broad sample after a headline.|Use broad sample after a headline.",
+    "aliases": [
+      "Availability bias"
+    ],
+    "related": [
+      "forecast-drivers"
+    ],
+    "refs": [
+      [
+        "Study reference",
+        "https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/introduction-to-financial-statement-modeling"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "fsa",
+    "lesson": "forecast",
+    "id": "fsa-herding",
+    "title": "Herding · Tâm lý bầy đàn|Herding",
+    "preview": "Theo consensus thay vì independent analysis.|Follow consensus rather than independent analysis.",
+    "text": "Theo consensus thay vì independent analysis.|Follow consensus rather than independent analysis.",
+    "example": "Document independent assumptions.|Document independent assumptions.",
+    "aliases": [
+      "Herding"
+    ],
+    "related": [
+      "forecast-drivers"
+    ],
+    "refs": [
+      [
+        "Study reference",
+        "https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/introduction-to-financial-statement-modeling"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "fsa",
+    "lesson": "forecast",
+    "id": "fsa-porter-five-forces",
+    "title": "Porter's Five Forces · Năm lực cạnh tranh|Porter's Five Forces",
+    "preview": "Rivalry, entrants, substitutes, buyer power, supplier power phân tích cấu trúc ngành.|Rivalry, entry, substitutes, buyers and suppliers analyze industry structure.",
+    "text": "Rivalry, entrants, substitutes, buyer power, supplier power phân tích cấu trúc ngành.|Rivalry, entry, substitutes, buyers and suppliers analyze industry structure.",
+    "example": "Map buyer power to discount and AR.|Map buyer power to discount and AR.",
+    "aliases": [
+      "Porter's Five Forces"
+    ],
+    "related": [
+      "forecast-drivers"
+    ],
+    "refs": [
+      [
+        "Study reference",
+        "https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/introduction-to-financial-statement-modeling"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "fsa",
+    "lesson": "forecast",
+    "id": "fsa-competitive-rivalry",
+    "title": "Competitive rivalry · Cạnh tranh nội bộ ngành|Competitive rivalry",
+    "preview": "Áp lực từ đối thủ hiện hữu ảnh hưởng price, share và marketing costs.|Pressure from existing rivals affects price, share and marketing costs.",
+    "text": "Áp lực từ đối thủ hiện hữu ảnh hưởng price, share và marketing costs.|Pressure from existing rivals affects price, share and marketing costs.",
+    "example": "Price wars compress margins.|Price wars compress margins.",
+    "aliases": [
+      "Competitive rivalry"
+    ],
+    "related": [
+      "forecast-drivers"
+    ],
+    "refs": [
+      [
+        "Study reference",
+        "https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/introduction-to-financial-statement-modeling"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "fsa",
+    "lesson": "forecast",
+    "id": "fsa-entry-barriers",
+    "title": "Barriers to entry · Rào cản gia nhập|Barriers to entry",
+    "preview": "Chi phí hoặc điều kiện hạn chế entrants, như scale, IP, network, regulation.|Costs or conditions constraining entry, such as scale, IP, networks and regulation.",
+    "text": "Chi phí hoặc điều kiện hạn chế entrants, như scale, IP, network, regulation.|Costs or conditions constraining entry, such as scale, IP, networks and regulation.",
+    "example": "Scale raises capital needs.|Scale raises capital needs.",
+    "aliases": [
+      "Barriers to entry"
+    ],
+    "related": [
+      "forecast-drivers"
+    ],
+    "refs": [
+      [
+        "Study reference",
+        "https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/introduction-to-financial-statement-modeling"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "fsa",
+    "lesson": "forecast",
+    "id": "fsa-threat-of-substitutes",
+    "title": "Threat of substitutes · Nguy cơ sản phẩm thay thế|Threat of substitutes",
+    "preview": "Alternative đáp ứng cùng nhu cầu, không nhất thiết cùng industry.|Alternatives serving the same need, not necessarily in the same industry.",
+    "text": "Alternative đáp ứng cùng nhu cầu, không nhất thiết cùng industry.|Alternatives serving the same need, not necessarily in the same industry.",
+    "example": "Video calls substitute travel.|Video calls substitute travel.",
+    "aliases": [
+      "Threat of substitutes"
+    ],
+    "related": [
+      "forecast-drivers"
+    ],
+    "refs": [
+      [
+        "Study reference",
+        "https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/introduction-to-financial-statement-modeling"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "fsa",
+    "lesson": "forecast",
+    "id": "fsa-buyer-power",
+    "title": "Buyer bargaining power · Quyền thương lượng khách hàng|Buyer bargaining power",
+    "preview": "Khả năng ép price, service hoặc credit terms.|Ability to demand prices, service or credit terms.",
+    "text": "Khả năng ép price, service hoặc credit terms.|Ability to demand prices, service or credit terms.",
+    "example": "5% discount reduces revenue30.|5% discount reduces revenue30.",
+    "aliases": [
+      "Buyer bargaining power"
+    ],
+    "related": [
+      "forecast-drivers"
+    ],
+    "refs": [
+      [
+        "Study reference",
+        "https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/introduction-to-financial-statement-modeling"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "fsa",
+    "lesson": "forecast",
+    "id": "fsa-supplier-power",
+    "title": "Supplier bargaining power · Quyền thương lượng nhà cung cấp|Supplier bargaining power",
+    "preview": "Khả năng tăng input prices hoặc thay đổi terms khi alternatives hạn chế.|Ability to raise input prices or change terms when alternatives are limited.",
+    "text": "Khả năng tăng input prices hoặc thay đổi terms khi alternatives hạn chế.|Ability to raise input prices or change terms when alternatives are limited.",
+    "example": "Unit cost6→6.6.|Unit cost6→6.6.",
+    "aliases": [
+      "Supplier bargaining power"
+    ],
+    "related": [
+      "forecast-drivers"
+    ],
+    "refs": [
+      [
+        "Study reference",
+        "https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/introduction-to-financial-statement-modeling"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "fsa",
+    "lesson": "forecast",
+    "id": "fsa-pricing-power",
+    "title": "Pricing power · Quyền định giá|Pricing power",
+    "preview": "Khả năng nâng price mà không mất volume/mix quá mức; cần evidence về elasticity và alternatives.|Ability to raise price without excessive volume or mix loss; inspect elasticity and alternatives.",
+    "text": "Khả năng nâng price mà không mất volume/mix quá mức; cần evidence về elasticity và alternatives.|Ability to raise price without excessive volume or mix loss; inspect elasticity and alternatives.",
+    "example": "Price+4%, cost+10%.|Price+4%, cost+10%.",
+    "aliases": [
+      "Pricing power"
+    ],
+    "related": [
+      "forecast-drivers"
+    ],
+    "refs": [
+      [
+        "Study reference",
+        "https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/introduction-to-financial-statement-modeling"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "fsa",
+    "lesson": "forecast",
+    "id": "fsa-cost-pass-through",
+    "title": "Cost pass-through · Chuyển chi phí vào giá bán|Cost pass-through",
+    "preview": "Tỷ lệ thay đổi price so với unit cost theo convention, khác duy trì margin%.|Price change relative to unit cost change under stated convention, distinct from preserving margin%.",
+    "text": "Tỷ lệ thay đổi price so với unit cost theo convention, khác duy trì margin%.|Price change relative to unit cost change under stated convention, distinct from preserving margin%.",
+    "example": ".4/.6=66.67%.|.4/.6=66.67%.",
+    "aliases": [
+      "Cost pass-through"
+    ],
+    "related": [
+      "forecast-drivers"
+    ],
+    "refs": [
+      [
+        "Study reference",
+        "https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/introduction-to-financial-statement-modeling"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "fsa",
+    "lesson": "forecast",
+    "id": "fsa-real-sales-growth",
+    "title": "Real sales growth · Tăng trưởng doanh thu thực|Real sales growth",
+    "preview": "Nominal growth điều chỉnh relevant output price index; không luôn bằng CPI-adjusted growth.|Nominal growth adjusted for relevant output prices, not necessarily CPI.",
+    "text": "Nominal growth điều chỉnh relevant output price index; không luôn bằng CPI-adjusted growth.|Nominal growth adjusted for relevant output prices, not necessarily CPI.",
+    "example": "1.0815/1.05−1=3%.|1.0815/1.05−1=3%.",
+    "aliases": [
+      "Real sales growth"
+    ],
+    "related": [
+      "forecast-drivers"
+    ],
+    "refs": [
+      [
+        "Study reference",
+        "https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/introduction-to-financial-statement-modeling"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "fsa",
+    "lesson": "forecast",
+    "id": "fsa-replacement-capex",
+    "title": "Replacement CapEx · Chi đầu tư thay thế|Replacement CapEx",
+    "preview": "Chi phí thay asset/năng lực hiện hữu; inflation có thể vượt historical D&A.|Cost of replacing existing assets or capacity; inflation can exceed historical depreciation.",
+    "text": "Chi phí thay asset/năng lực hiện hữu; inflation có thể vượt historical D&A.|Cost of replacing existing assets or capacity; inflation can exceed historical depreciation.",
+    "example": "Replacement costs rise with equipment prices.|Replacement costs rise with equipment prices.",
+    "aliases": [
+      "Replacement CapEx"
+    ],
+    "related": [
+      "forecast-drivers"
+    ],
+    "refs": [
+      [
+        "Study reference",
+        "https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/introduction-to-financial-statement-modeling"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "fsa",
+    "lesson": "forecast",
+    "id": "fsa-stable-reinvestment-rate",
+    "title": "Stable reinvestment rate · Tỷ lệ tái đầu tư ổn định|Stable reinvestment rate",
+    "preview": "Trong steady state, g/incremental ROIC; không áp dụng máy móc khi ROIC âm hoặc g không bền.|In steady state, g/incremental ROIC; not mechanical for negative ROIC or unsustainable growth.",
+    "text": "Trong steady state, g/incremental ROIC; không áp dụng máy móc khi ROIC âm hoặc g không bền.|In steady state, g/incremental ROIC; not mechanical for negative ROIC or unsustainable growth.",
+    "example": "3%/12%=25%.|3%/12%=25%.",
+    "aliases": [
+      "Stable reinvestment rate"
+    ],
+    "related": [
+      "forecast-drivers"
+    ],
+    "refs": [
+      [
+        "Study reference",
+        "https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/introduction-to-financial-statement-modeling"
+      ]
+    ],
+    "crossLink": true
   }
 ];
