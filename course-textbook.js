@@ -7952,5 +7952,457 @@
     "explanation": "80−15+20−35−12=38.|80−15+20−35−12=38."
   }
 ]];incomeTaxes.refs=[...new Set([...(incomeTaxes.refs||[]),...["fsaIncomeTaxes","fsaIAS12","fsaTaxGAAP","fsaTaxUncertainty"]])];
+  // Batch 20: financial reporting quality.
+  Object.assign(sources,{"fsaReportingQuality":["CFA Institute · Financial reporting quality","https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/financial-reporting-quality"],"fsaSECNonGAAP":["SEC · Non-GAAP measures","https://www.sec.gov/rules-regulations/staff-guidance/corporation-finance-interpretations/non-gaap-financial-measures"],"fsaBeneish":["Beneish · Research extension","https://rpc.cfainstitute.org/research/financial-analysts-journal/1999/the-detection-of-earnings-manipulation"]});
+  const reportingQuality=chapters.fsa['cash-quality'];
+  reportingQuality.sections.push(...[
+  {
+    "title": "10.1 — Hai chiều chất lượng|10.1 — Two dimensions of quality",
+    "text": "Financial reporting quality xét thông tin có phản ánh trung thực, hữu ích và đầy đủ không; earnings quality xét kết quả có bền vững, tạo tiền và đủ lợi suất trên vốn không. Một cửa hàng lỗ thật, công bố rõ ràng, có thể có báo cáo tốt nhưng kết quả kém. Một doanh nghiệp có lợi nhuận thật cao vẫn có thể công bố thiếu rủi ro. Kiểm tra riêng earnings, cash flows và balance sheet; không dùng một tỷ số thay cho cả ba.|Financial reporting quality concerns faithful, useful and complete disclosure; earnings quality concerns sustainable performance, cash generation and adequate returns on capital. An honestly reported loss can mean good reporting but weak results. Strong genuine profits can coexist with incomplete risk disclosure. Assess earnings, cash flows and the balance sheet separately."
+  },
+  {
+    "title": "10.2 — Thang đánh giá|10.2 — Quality spectrum",
+    "text": "Đánh giá từ báo cáo trung lập có kết quả bền vững, báo cáo trung lập có kết quả yếu hoặc không bền, báo cáo có thiên lệch trong phạm vi chuẩn, lựa chọn nhằm quản lý lợi nhuận, sai lệch trọng yếu không tuân thủ, đến số liệu bịa đặt. Đây là khung chẩn đoán chứ không phải điểm số pháp lý. Một ước tính sai do thông tin mới không tự chứng minh gian lận; phân biệt error, bias và intentional misstatement.|Move from neutral reporting of durable results through neutral reporting of weak or transitory results, biased choices within standards, earnings management, material departures and fabricated information. This is a diagnostic continuum, not a legal verdict. An estimate revised with new evidence is not itself fraud; distinguish error, bias and intentional misstatement."
+  },
+  {
+    "title": "10.3 — Aggressive và conservative accounting|10.3 — Direction of accounting bias",
+    "text": "Aggressive accounting thường nâng earnings hoặc tài sản hiện tại, giảm nợ hoặc expense; conservative accounting thường ngược lại. Máy giá100, residual0: useful life 5 năm → depreciation20; 10 năm →10; PBT tăng10 nếu không đổi gì khác. Tuổi thọ dài có thể hợp lý nếu có bằng chứng kỹ thuật. Thận trọng không đồng nghĩa cố tình ghi thấp tài sản. So sánh thời điểm reversal, thuế, peers và lý do kinh tế.|Aggressive choices tend to raise current income or assets, lower liabilities or expenses; conservative choices tend in the opposite direction. A machine costing100 with zero residual depreciates20 over five years or10 over ten years; pretax profit differs by10. A longer useful life can be valid if supported. Prudence is not deliberate understatement. Evaluate reversals, taxes, peers and economic evidence."
+  },
+  {
+    "title": "10.4 — Động cơ, cơ hội và áp lực|10.4 — Incentives and opportunity",
+    "text": "Thưởng theo EPS, covenant gần vi phạm, huy động vốn và kỳ vọng thị trường có thể tạo pressure. Kiểm soát nội bộ yếu, ước tính phức tạp, related-party transactions thiếu giám sát tạo opportunity; rationalization có thể giúp giải thích hành vi sai. Fraud triangle không chứng minh một cá nhân phạm tội. So KPI, cash bonus, clawback, debt agreements và quyền phê duyệt.|EPS-linked pay, covenant pressure, fundraising and market expectations may create incentives. Weak controls, complex estimates and unmonitored related parties create opportunities; rationalization may explain misconduct. The fraud triangle is not proof of wrongdoing. Examine compensation, clawbacks, debt terms and approval rights."
+  },
+  {
+    "title": "10.5 — Cơ chế kỷ luật và giới hạn|10.5 — Discipline and limitations",
+    "text": "Chuẩn kế toán tạo quy tắc, regulator thực thi, board và audit committee giám sát, internal control giảm sai sót, external audit cung cấp reasonable assurance, covenant và nhà đầu tư tạo kỷ luật. Audit opinion không bảo đảm không gian lận hoặc doanh nghiệp còn khả năng tồn tại mãi. Collusion, management override, sampling và judgment giới hạn phát hiện. Đọc auditor changes, qualified/adverse/disclaimer và material weakness theo framework.|Standards, regulators, boards, audit committees, internal controls, external audits, covenants and investors constrain reporting. An audit provides reasonable rather than absolute assurance and does not guarantee future viability. Collusion, management override, sampling and judgment limit detection. Examine auditor changes, modified opinions and material weaknesses under the applicable framework."
+  },
+  {
+    "title": "10.6 — Non-GAAP và adjusted earnings|10.6 — Adjusted performance measures",
+    "text": "Non-GAAP measure có thể giúp hiểu hoạt động nhưng phải có định nghĩa và reconciliation phù hợp quy định. NI80 gồm charge thật sự một lần20 sau thuế và gain một lần10 sau thuế: normalized NI=80+20−10=90. Nếu management chỉ cộng charge và giữ gain →100, phân tích thiếu đối xứng. Không loại recurring cash operating expense hoặc stock compensation một cách máy móc; xét dilution. Đối với issuer thuộc SEC, đọc GAAP comparator và reconciliation.|Non-GAAP metrics can aid analysis when properly defined and reconciled. NI80 includes a genuinely one-time after-tax charge20 and gain10: normalized NI=90. Adding only the charge produces100 and asymmetric treatment. Do not automatically remove recurring cash expenses or stock compensation; account for dilution. For SEC registrants, inspect the GAAP comparator and reconciliation."
+  },
+  {
+    "title": "10.7 — Revenue và receivables|10.7 — Revenue and receivables",
+    "text": "So revenue growth với average receivables, aging, cash collections, contract assets, returns và credit terms. Sales100→120 (+20%), closing AR20→36 (+80%); closing AR/sales tăng20%→30%, chỉ báo đơn giản chứ không phải DSO dùng average AR. Channel stuffing, bill-and-hold và premature recognition cần kiểm tra transfer of control và quyền trả lại; tăng AR cũng có thể do mùa vụ hoặc khách hàng lớn mới. Đối chiếu invoice, delivery, subsequent collection.|Compare sales growth with receivables, aging, collections, contract assets, returns and credit terms. Sales100→120 (+20%), closing AR20→36 (+80%); closing AR/sales rises from20% to30%, not average-balance DSO. Investigate transfer of control and return rights for channel stuffing or bill-and-hold; seasonality or new customers may also explain receivables. Check delivery and subsequent collection."
+  },
+  {
+    "title": "10.8 — Expense, capitalization và tài sản|10.8 — Expense recognition and assets",
+    "text": "Chi tiền30 đầu năm, nếu phải expense ngay thì PBT giảm30; nếu đủ điều kiện capitalized với life 3 năm, straight-line và full-year depreciation10 thì PBT chỉ giảm10, asset cuối20. Nếu khoản chi đủ điều kiện phân loại investing thì CFO cao hơn30, CFI thấp hơn30 so với expensing; total cash không đổi, bỏ qua thuế. Không được capitalized nếu không đạt recognition criteria. Kiểm tra development costs, depreciation, impairment, inventory write-down và DTA recoverability.|Cash spending30 at year start reduces PBT30 when expensed; qualifying capitalization over three years with full-year straight-line depreciation10 reduces PBT10 and leaves asset20. If the cash outflow qualifies as investing, CFO is30 higher and CFI30 lower than expensing; total cash is unchanged before tax. Capitalize only when recognition criteria are met. Review development costs, depreciation, impairments, inventory and DTA recoverability."
+  },
+  {
+    "title": "10.9 — Reserves và earnings smoothing|10.9 — Estimates and persistence",
+    "text": "Warranty provision đầu10, chi trả6, expense hợp lý8 → cuối12. Expense ghi4 khiến cuối8, PBT cao hơn4, cash payment không đổi. Xem provision roll-forward và historical claim rates. Cookie jar reserves, big bath và income smoothing là tên mô tả mẫu thiên lệch qua các kỳ; không suy gian lận chỉ từ một khoản impairment lớn. Đối chiếu bằng chứng tại ngày ước tính và các thay đổi sau đó.|Opening warranty provision10, payments6 and supportable expense8 imply closing12. Expense4 instead gives closing8 and PBT4 higher, with cash unchanged. Review roll-forwards and historical claim rates. Cookie jar reserves, big bath and income smoothing describe patterns of bias across periods; a large impairment alone does not prove fraud. Evaluate evidence available at the estimate date and subsequent changes."
+  },
+  {
+    "title": "10.10 — Cash flow quality|10.10 — Operating cash quality",
+    "text": "CFO90 gồm payable tăng bất thường40; capex60. Reported CFO−capex30; normalized CFO50 và CFO−capex−10 nếu loại ảnh hưởng tạm thời và giả định khác giữ nguyên. Khi thực trả khoản40, CFO kỳ sau có thể giảm; tránh trừ hai lần trong forecast. Kiểm supplier finance, factoring, cash restricted và classification theo kỳ/chuẩn; cash từ vay hay bán tài sản khác dòng tiền vận hành. Không kết luận mọi tăng DPO là sai.|CFO90 includes unusual payable growth40; capex60. Reported CFO less capex30; normalized CFO50 and CFO less capex−10 if the temporary effect is removed, all else equal. Settlement may depress subsequent CFO; avoid double-counting reversal in forecasts. Review supplier finance, factoring, restricted cash and classification under the period's framework. Borrowing or asset-sale cash is not operating cash."
+  },
+  {
+    "title": "10.11 — Accrual diagnostics|10.11 — Accrual diagnostics",
+    "text": "Định nghĩa screening đơn giản: total accrual proxy=NI−CFO; cash conversion=CFO/NI nếu NI dương và có ý nghĩa; accrual ratio=(NI−CFO)/average total assets. NI80, CFO50, average assets300: accrual30, ratio10%, conversion62.5%. Đây không phải mọi mô hình accrual: classification, non-operating income, acquisitions và seasonality có thể làm nhiễu. Kiểm tra nhiều kỳ, không dùng tỷ số như chứng cứ độc lập.|Define a simple screen: accrual proxy=NI−CFO; cash conversion=CFO/NI for meaningful positive NI; accrual ratio=(NI−CFO)/average total assets. NI80, CFO50, average assets300 gives accrual30, ratio10%, conversion62.5%. Other accrual models differ. Classification, non-operating income, acquisitions and seasonality can distort this proxy. Examine multiple periods rather than treating it as proof."
+  },
+  {
+    "title": "10.12 — Balance sheet quality|10.12 — Balance-sheet quality",
+    "text": "Xem asset existence, recoverability, measurement và nghĩa vụ chưa phản ánh đủ. Ví dụ reported assets200, liabilities120, equity80; giả định receivable overstatement15, chưa xét thuế: adjusted assets185, equity65, liabilities/equity từ1.5 lên1.846. Đây là sensitivity của analyst, không tự sửa báo cáo pháp định. Kiểm allowance, impairment, goodwill, pension deficit, DTA và related-party balances.|Assess asset existence, recoverability, measurement and completeness of obligations. Reported assets200, liabilities120, equity80; hypothetical receivable overstatement15 ignoring tax implies assets185 and equity65; liabilities/equity rises from1.5 to1.846. This is analyst sensitivity, not a restatement. Review allowances, impairment, goodwill, pension deficits, DTA and related parties."
+  },
+  {
+    "title": "10.13 — Quy trình điều tra của analyst|10.13 — Analyst investigation workflow",
+    "text": "Hiểu business model và industry; lập common-size và trend nhiều kỳ; chọn peer cùng chuẩn; so CFO/NI, AR/sales, inventory/COGS, margin và accrual. Đọc policy changes, notes, auditor, compensation, insider disclosures và regulatory filings. Lập alternative explanations, tìm bằng chứng xác nhận/phản bác; đánh giá materiality rồi điều chỉnh forecast theo scenario. Không gọi doanh nghiệp gian lận chỉ vì red flag.|Understand the business and industry, build multi-period common-size and trend analysis, select comparable peers and examine cash conversion, receivables, inventory, margins and accruals. Review policy changes, notes, auditors, pay, insider disclosures and filings. Develop alternative explanations and corroborating or contrary evidence; assess materiality and model scenarios. A red flag is not a fraud verdict."
+  },
+  {
+    "title": "10.14 — Case tổng hợp: định giá|10.14 — Integrated valuation case",
+    "text": "NI báo cáo100 chứa gain sau thuế15 và charge thật sự một lần5; normalized NI90. Giá cổ phiếu20 và 10 shares → market cap200, reported P/E2, normalized P/E≈2.22. CFO75 chứa temporary working-capital inflow20 → normalized CFO55; capex40 → proxy cash after capex15. Không coi 15 là FCFF nếu chưa xử lý financing cash flow và tax shield. Lập DCF bằng operating drivers, adjusted taxes, reinvestment và reversal nhất quán; tránh trừ cùng khoản hai lần.|Reported NI100 includes after-tax gain15 and genuinely one-time charge5; normalized NI90. Price20 and 10 shares imply market cap200, reported P/E2, normalized P/E≈2.22. CFO75 includes temporary working-capital inflow20; normalized CFO55 less capex40 gives a15 cash proxy. Do not label this FCFF without financing and tax-shield adjustments. Forecast operating drivers, taxes, reinvestment and reversals consistently; avoid double counting."
+  },
+  {
+    "title": "10.15 — Mở rộng Level II: Beneish M-Score|10.15 — Level II extension: Beneish M-Score",
+    "text": "Mô hình 8 biến là screening thống kê, không thuộc 8 LOS Level I một cách riêng biệt. DSRI, GMI, AQI, SGI, DEPI, SGAI, LVGI so sánh hai kỳ; TATA đo accrual trên assets theo định nghĩa mô hình. Điểm cao hơn thường đáng kiểm tra thêm, ngưỡng tùy calibration và chi phí false positive/negative; −2.22 và −1.78 là hai ngưỡng thường gặp. Không thay TATA bằng ratio average assets của mục 10.11; đọc paper và nhất quán phiên bản. Không áp dụng cơ học cho ngân hàng hoặc dữ liệu thiếu.|The eight-variable statistical screen is an extension, not a standalone Level I outcome. DSRI, GMI, AQI, SGI, DEPI, SGAI and LVGI compare two periods; TATA scales accruals by assets as specified by the model. Higher scores generally warrant scrutiny; thresholds depend on calibration and error costs, with −2.22 and −1.78 commonly encountered. Do not substitute the average-asset ratio from 10.11 for model TATA. Check the paper, model version, sector and missing data."
+  }
+]);
+  reportingQuality.practice=[...(reportingQuality.practice||[]),...[
+  {
+    "id": "q2027-fsa10-01",
+    "los": 1,
+    "question": "Báo cáo trung thực về lỗ kéo dài cho thấy?|Faithful reporting of persistent losses indicates?",
+    "options": [
+      "Reporting tốt, results yếu|Good reporting, weak results",
+      "Cả hai tốt|Both high",
+      "Cả hai sai|Both invalid"
+    ],
+    "correct": 0,
+    "explanation": "Hai chiều riêng biệt.|Separate dimensions."
+  },
+  {
+    "id": "q2027-fsa10-02",
+    "los": 1,
+    "question": "NI cao từ bán tài sản một lần phản ánh?|High NI from a one-time asset sale suggests?",
+    "options": [
+      "Lợi nhuận chắc chắn bền|Certainly durable earnings",
+      "Cần kiểm tính lặp lại|Assess recurrence",
+      "Fraud chắc chắn|Certain fraud"
+    ],
+    "correct": 1,
+    "explanation": "Không đồng nhất profit với persistence.|Profit is not persistence."
+  },
+  {
+    "id": "q2027-fsa10-03",
+    "los": 1,
+    "question": "CFO tăng do trả supplier chậm cần xét?|CFO rises from delayed supplier payments; assess?",
+    "options": [
+      "EPS duy nhất|Only EPS",
+      "Giá cổ phiếu duy nhất|Only stock price",
+      "Timing và reversal|Timing and reversal"
+    ],
+    "correct": 2,
+    "explanation": "Dòng tiền có thể không lặp lại.|Cash may not recur."
+  },
+  {
+    "id": "q2027-fsa10-04",
+    "los": 1,
+    "question": "Tài sản khó thu hồi thuộc chiều nào?|Unrecoverable assets relate to which dimension?",
+    "options": [
+      "Balance sheet quality|Balance sheet quality",
+      "Stock volatility|Stock volatility",
+      "Trading volume|Trading volume"
+    ],
+    "correct": 0,
+    "explanation": "Xét khả năng thu hồi.|Assess recoverability."
+  },
+  {
+    "id": "q2027-fsa10-05",
+    "los": 2,
+    "question": "Báo cáo tuân thủ nhưng thiên lệch khác gì số liệu bịa?|Biased compliant report versus fabrication?",
+    "options": [
+      "Giống nhau|Identical",
+      "Khác mức độ và bản chất|Different severity and nature",
+      "Luôn bịa|Always fabricated"
+    ],
+    "correct": 1,
+    "explanation": "Spectrum không đồng nhất các mức.|The spectrum distinguishes levels."
+  },
+  {
+    "id": "q2027-fsa10-06",
+    "los": 2,
+    "question": "Estimate thay đổi vì dữ liệu mới chứng minh fraud?|Estimate revised on new evidence proves fraud?",
+    "options": [
+      "Có|Yes",
+      "Nếu EPS giảm|If EPS falls",
+      "Không|No"
+    ],
+    "correct": 2,
+    "explanation": "Cần phân biệt error, bias, intent.|Distinguish error, bias and intent."
+  },
+  {
+    "id": "q2027-fsa10-07",
+    "los": 2,
+    "question": "Mức chất lượng cao nhất nhấn mạnh?|Highest reporting quality emphasizes?",
+    "options": [
+      "Thông tin trung lập, hữu ích|Neutral useful information",
+      "EPS tăng mọi năm|EPS grows every year",
+      "Không bao giờ lỗ|Never a loss"
+    ],
+    "correct": 0,
+    "explanation": "Chất lượng không phụ thuộc chỉ vào lợi nhuận.|Quality is not just profit."
+  },
+  {
+    "id": "q2027-fsa10-08",
+    "los": 2,
+    "question": "Sai lệch trọng yếu có thể được đánh giá chỉ bằng ROE?|Can material misstatement be evaluated by ROE alone?",
+    "options": [
+      "Có|Yes",
+      "Không|No",
+      "Chỉ với ROE dương|Only if positive"
+    ],
+    "correct": 1,
+    "explanation": "Cần evidence và framework.|Need evidence and framework."
+  },
+  {
+    "id": "q2027-fsa10-09",
+    "los": 3,
+    "question": "Máy100, residual0, life5→10, straight-line. PBT tăng?|Machine100, residual0, life5→10, straight-line. PBT rise?",
+    "options": [
+      "5|5",
+      "20|20",
+      "10|10"
+    ],
+    "correct": 2,
+    "explanation": "20−10=10.|20−10=10."
+  },
+  {
+    "id": "q2027-fsa10-10",
+    "los": 3,
+    "question": "Useful life dài có bằng chứng kỹ thuật là fraud?|Longer supported useful life is fraud?",
+    "options": [
+      "Không tự động|Not automatically",
+      "Luôn|Always",
+      "Chỉ khi profit tăng|Only if profit rises"
+    ],
+    "correct": 0,
+    "explanation": "Xét cơ sở ước tính.|Evaluate estimate basis."
+  },
+  {
+    "id": "q2027-fsa10-11",
+    "los": 3,
+    "question": "Expense cao hơn hiện tại, khác giữ nguyên, thường?|Higher current expense, all else equal, generally?",
+    "options": [
+      "Aggressive|Aggressive",
+      "Conservative direction|Conservative direction",
+      "Không ảnh hưởng PBT|No PBT effect"
+    ],
+    "correct": 1,
+    "explanation": "Expense tăng làm PBT giảm.|Higher expense reduces PBT."
+  },
+  {
+    "id": "q2027-fsa10-12",
+    "los": 3,
+    "question": "Thận trọng có cho cố ý ghi thấp tài sản?|Does prudence permit deliberate understatement?",
+    "options": [
+      "Có|Yes",
+      "Khi có bonus|With a bonus",
+      "Không|No"
+    ],
+    "correct": 2,
+    "explanation": "Neutrality vẫn quan trọng.|Neutrality remains important."
+  },
+  {
+    "id": "q2027-fsa10-13",
+    "los": 4,
+    "question": "Bonus gắn EPS tạo yếu tố nào?|EPS-linked bonus creates which factor?",
+    "options": [
+      "Incentive|Incentive",
+      "Audit opinion|Audit opinion",
+      "Tax base|Tax base"
+    ],
+    "correct": 0,
+    "explanation": "Động cơ không chứng minh fraud.|Incentive is not proof."
+  },
+  {
+    "id": "q2027-fsa10-14",
+    "los": 4,
+    "question": "Control yếu tạo?|Weak controls create?",
+    "options": [
+      "Tax credit|Tax credit",
+      "Opportunity|Opportunity",
+      "Liquidity guarantee|Liquidity guarantee"
+    ],
+    "correct": 1,
+    "explanation": "Cơ hội sai lệch tăng.|Opportunity increases."
+  },
+  {
+    "id": "q2027-fsa10-15",
+    "los": 4,
+    "question": "Fraud triangle chứng minh hành vi phạm tội?|Does the fraud triangle prove wrongdoing?",
+    "options": [
+      "Có|Yes",
+      "Chỉ với công ty lỗ|Only loss-makers",
+      "Không|No"
+    ],
+    "correct": 2,
+    "explanation": "Chỉ là khung đánh giá rủi ro.|Risk framework only."
+  },
+  {
+    "id": "q2027-fsa10-16",
+    "los": 4,
+    "question": "Covenant gần vi phạm cần xem?|Near covenant breach; examine?",
+    "options": [
+      "Debt agreement và headroom|Debt agreement and headroom",
+      "Logo|Logo",
+      "Số lượt xem website|Website visits"
+    ],
+    "correct": 0,
+    "explanation": "Kiểm áp lực hợp đồng.|Assess contractual pressure."
+  },
+  {
+    "id": "q2027-fsa10-17",
+    "los": 5,
+    "question": "External audit cung cấp?|External audit provides?",
+    "options": [
+      "Absolute assurance|Absolute assurance",
+      "Reasonable assurance|Reasonable assurance",
+      "Bảo đảm lợi nhuận|Profit guarantee"
+    ],
+    "correct": 1,
+    "explanation": "Audit có giới hạn.|Audit has limitations."
+  },
+  {
+    "id": "q2027-fsa10-18",
+    "los": 5,
+    "question": "Collusion ảnh hưởng?|Collusion affects?",
+    "options": [
+      "Không ảnh hưởng|No effect",
+      "Tăng bảo đảm tuyệt đối|Raises absolute assurance",
+      "Khả năng phát hiện sai sót|Detection capability"
+    ],
+    "correct": 2,
+    "explanation": "Có thể làm controls thất bại.|Can defeat controls."
+  },
+  {
+    "id": "q2027-fsa10-19",
+    "los": 5,
+    "question": "Audit committee chủ yếu?|Audit committee mainly?",
+    "options": [
+      "Giám sát reporting và audit|Oversees reporting and audit",
+      "Bảo đảm giá cổ phiếu|Guarantees share price",
+      "Đặt tax rate|Sets tax rate"
+    ],
+    "correct": 0,
+    "explanation": "Cơ chế governance.|Governance mechanism."
+  },
+  {
+    "id": "q2027-fsa10-20",
+    "los": 5,
+    "question": "Clean opinion có bảo đảm không fraud?|Does clean opinion guarantee no fraud?",
+    "options": [
+      "Có|Yes",
+      "Không|No",
+      "Nếu NI dương|If NI positive"
+    ],
+    "correct": 1,
+    "explanation": "Reasonable không absolute.|Reasonable is not absolute."
+  },
+  {
+    "id": "q2027-fsa10-21",
+    "los": 6,
+    "question": "NI80, charge20 và gain10 thật sự một lần, sau thuế. Normalized NI?|NI80, genuine one-time after-tax charge20 and gain10. Normalized NI?",
+    "options": [
+      "100|100",
+      "70|70",
+      "90|90"
+    ],
+    "correct": 2,
+    "explanation": "80+20−10=90.|80+20−10=90."
+  },
+  {
+    "id": "q2027-fsa10-22",
+    "los": 6,
+    "question": "Chỉ loại charge và giữ gain là?|Remove charges but retain gains?",
+    "options": [
+      "Điều chỉnh bất đối xứng|Asymmetric adjustment",
+      "Bắt buộc|Mandatory",
+      "CFO reconciliation|CFO reconciliation"
+    ],
+    "correct": 0,
+    "explanation": "Cần đối xứng.|Apply symmetry."
+  },
+  {
+    "id": "q2027-fsa10-23",
+    "los": 6,
+    "question": "Recurring expense bị loại khỏi adjusted earnings?|Recurring expense excluded from adjusted earnings?",
+    "options": [
+      "Luôn tốt|Always useful",
+      "Cần thận trọng|Requires skepticism",
+      "Không cần định nghĩa|No definition needed"
+    ],
+    "correct": 1,
+    "explanation": "Có thể làm méo performance.|May distort performance."
+  },
+  {
+    "id": "q2027-fsa10-24",
+    "los": 6,
+    "question": "SEC registrant công bố non-GAAP cần kiểm?|SEC registrant reports non-GAAP; check?",
+    "options": [
+      "Chỉ ticker|Ticker only",
+      "Chỉ EPS|EPS only",
+      "GAAP comparator và reconciliation|GAAP comparator and reconciliation"
+    ],
+    "correct": 2,
+    "explanation": "Đọc yêu cầu áp dụng.|Review applicable rules."
+  },
+  {
+    "id": "q2027-fsa10-25",
+    "los": 7,
+    "question": "Chi30, đủ capitalized life3, full-year dep10; PBT so với expense ngay?|Spend30, qualifying capitalization life3, full-year dep10; PBT vs immediate expense?",
+    "options": [
+      "Cao hơn20|Higher by20",
+      "Thấp hơn20|Lower by20",
+      "Không đổi|Unchanged"
+    ],
+    "correct": 0,
+    "explanation": "30−10=20.|30−10=20."
+  },
+  {
+    "id": "q2027-fsa10-26",
+    "los": 7,
+    "question": "Warranty đầu10, chi6, expense8. Cuối?|Warranty opening10, paid6, expense8. Closing?",
+    "options": [
+      "8|8",
+      "12|12",
+      "24|24"
+    ],
+    "correct": 1,
+    "explanation": "10−6+8=12.|10−6+8=12."
+  },
+  {
+    "id": "q2027-fsa10-27",
+    "los": 7,
+    "question": "CFO90 gồm temporary payable40. Normalized CFO?|CFO90 includes temporary payables40. Normalized CFO?",
+    "options": [
+      "130|130",
+      "90|90",
+      "50|50"
+    ],
+    "correct": 2,
+    "explanation": "90−40=50.|90−40=50."
+  },
+  {
+    "id": "q2027-fsa10-28",
+    "los": 7,
+    "question": "Capitalization thay vì expense (bỏ qua tax) đổi total cash chi30?|Capitalization vs expense ignoring tax changes total cash spent30?",
+    "options": [
+      "Không|No",
+      "Tăng20|Increases20",
+      "Giảm30|Decreases30"
+    ],
+    "correct": 0,
+    "explanation": "Classification có thể đổi, total cash không đổi.|Classification may differ, total cash does not."
+  },
+  {
+    "id": "q2027-fsa10-29",
+    "los": 8,
+    "question": "NI80, CFO50, average assets300. Accrual ratio theo bài?|NI80, CFO50, avg assets300. Lesson accrual ratio?",
+    "options": [
+      "62.5%|62.5%",
+      "10%|10%",
+      "26.7%|26.7%"
+    ],
+    "correct": 1,
+    "explanation": "(80−50)/300=10%.|(80−50)/300=10%."
+  },
+  {
+    "id": "q2027-fsa10-30",
+    "los": 8,
+    "question": "NI80 CFO50. Cash conversion?|NI80 CFO50. Cash conversion?",
+    "options": [
+      "160%|160%",
+      "37.5%|37.5%",
+      "62.5%|62.5%"
+    ],
+    "correct": 2,
+    "explanation": "50/80=62.5%.|50/80=62.5%."
+  },
+  {
+    "id": "q2027-fsa10-31",
+    "los": 8,
+    "question": "Sales100→120, AR20→36. Kết luận thích hợp?|Sales100→120, AR20→36. Appropriate conclusion?",
+    "options": [
+      "Kiểm aging và collections|Inspect aging and collections",
+      "Fraud chắc chắn|Certain fraud",
+      "Bỏ qua|Ignore"
+    ],
+    "correct": 0,
+    "explanation": "Red flag cần bằng chứng.|Red flag needs corroboration."
+  },
+  {
+    "id": "q2027-fsa10-32",
+    "los": 8,
+    "question": "Beneish score vượt threshold chứng minh fraud?|Beneish score exceeds threshold; proves fraud?",
+    "options": [
+      "Có|Yes",
+      "Không, screening|No, screening",
+      "Chỉ khi CFO dương|Only if CFO positive"
+    ],
+    "correct": 1,
+    "explanation": "Có false positives và negatives.|False positives and negatives exist."
+  }
+]];
+  reportingQuality.refs=[...new Set([...(reportingQuality.refs||[]),"fsaReportingQuality","fsaSECNonGAAP","fsaBeneish"])];
   window.CFA_TEXTBOOK={chapters,sources,formulas,formatEquation};
 })();

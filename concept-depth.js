@@ -16304,5 +16304,445 @@ window.CFA_CONCEPT_DEPTH=[
       ]
     ],
     "crossLink": true
+  },
+  {
+    "course": "fsa",
+    "lesson": "cash-quality",
+    "id": "fsa-earnings-quality",
+    "title": "Earnings quality · Chất lượng lợi nhuận|Earnings quality",
+    "preview": "Mức độ lợi nhuận phản ánh kết quả bền vững, hỗ trợ dòng tiền và lợi suất kinh tế.|Extent to which profit reflects durable performance, cash support and economic returns.",
+    "text": "Mức độ lợi nhuận phản ánh kết quả bền vững, hỗ trợ dòng tiền và lợi suất kinh tế.|Extent to which profit reflects durable performance, cash support and economic returns.",
+    "example": "NI80 từ hoạt động lặp lại khác NI80 nhờ bán đất.|Recurring NI80 differs from NI80 from a land sale.",
+    "aliases": [
+      "Earnings quality"
+    ],
+    "related": [
+      "fsa-reporting-quality"
+    ],
+    "refs": [
+      [
+        "Study reference",
+        "https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/financial-reporting-quality"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "fsa",
+    "lesson": "cash-quality",
+    "id": "fsa-cash-flow-quality",
+    "title": "Cash flow quality · Chất lượng dòng tiền|Cash flow quality",
+    "preview": "Xem nguồn, khả năng lặp lại, timing và classification.|Assess source, recurrence, timing and classification.",
+    "text": "Xem nguồn, khả năng lặp lại, timing và classification.|Assess source, recurrence, timing and classification.",
+    "example": "CFO90 có payable bất thường40.|CFO90 includes unusual payables40.",
+    "aliases": [
+      "Cash flow quality"
+    ],
+    "related": [
+      "fsa-reporting-quality"
+    ],
+    "refs": [
+      [
+        "Study reference",
+        "https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/financial-reporting-quality"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "fsa",
+    "lesson": "cash-quality",
+    "id": "fsa-balance-sheet-quality",
+    "title": "Balance sheet quality · Chất lượng bảng cân đối|Balance sheet quality",
+    "preview": "Tính đầy đủ của nghĩa vụ, tồn tại và khả năng thu hồi tài sản.|Completeness of obligations, existence and recoverability of assets.",
+    "text": "Tính đầy đủ của nghĩa vụ, tồn tại và khả năng thu hồi tài sản.|Completeness of obligations, existence and recoverability of assets.",
+    "example": "AR overstatement15 giảm equity15 trước thuế.|AR overstatement15 reduces equity15 before tax.",
+    "aliases": [
+      "Balance sheet quality"
+    ],
+    "related": [
+      "fsa-reporting-quality"
+    ],
+    "refs": [
+      [
+        "Study reference",
+        "https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/financial-reporting-quality"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "fsa",
+    "lesson": "cash-quality",
+    "id": "fsa-aggressive-accounting",
+    "title": "Aggressive accounting · Kế toán thiên về nâng kết quả|Aggressive accounting",
+    "preview": "Lựa chọn có xu hướng nâng kết quả hiện tại; cần đánh giá cơ sở kinh tế và chuẩn.|Choices tending to raise current performance; evaluate evidence and standards.",
+    "text": "Lựa chọn có xu hướng nâng kết quả hiện tại; cần đánh giá cơ sở kinh tế và chuẩn.|Choices tending to raise current performance; evaluate evidence and standards.",
+    "example": "Useful life dài làm depreciation thấp.|Longer life reduces depreciation.",
+    "aliases": [
+      "Aggressive accounting"
+    ],
+    "related": [
+      "fsa-reporting-quality"
+    ],
+    "refs": [
+      [
+        "Study reference",
+        "https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/financial-reporting-quality"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "fsa",
+    "lesson": "cash-quality",
+    "id": "fsa-conservative-accounting",
+    "title": "Conservative accounting · Kế toán thiên về thận trọng|Conservative accounting",
+    "preview": "Lựa chọn có xu hướng giảm kết quả hiện tại; không đồng nghĩa cố tình ghi thấp.|Choices tending to lower current performance; not deliberate understatement.",
+    "text": "Lựa chọn có xu hướng giảm kết quả hiện tại; không đồng nghĩa cố tình ghi thấp.|Choices tending to lower current performance; not deliberate understatement.",
+    "example": "Useful life ngắn hợp lý làm depreciation cao.|Supportable shorter life raises depreciation.",
+    "aliases": [
+      "Conservative accounting"
+    ],
+    "related": [
+      "fsa-reporting-quality"
+    ],
+    "refs": [
+      [
+        "Study reference",
+        "https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/financial-reporting-quality"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "fsa",
+    "lesson": "cash-quality",
+    "id": "fsa-earnings-management",
+    "title": "Earnings management · Quản lý lợi nhuận|Earnings management",
+    "preview": "Ảnh hưởng kết quả báo cáo thông qua judgment hoặc quyết định thực; không tự đồng nghĩa fraud.|Influencing reported results via judgments or real decisions; not automatically fraud.",
+    "text": "Ảnh hưởng kết quả báo cáo thông qua judgment hoặc quyết định thực; không tự đồng nghĩa fraud.|Influencing reported results via judgments or real decisions; not automatically fraud.",
+    "example": "Xem bằng chứng thay đổi estimates.|Examine evidence for estimate changes.",
+    "aliases": [
+      "Earnings management"
+    ],
+    "related": [
+      "fsa-reporting-quality"
+    ],
+    "refs": [
+      [
+        "Study reference",
+        "https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/financial-reporting-quality"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "fsa",
+    "lesson": "cash-quality",
+    "id": "fsa-fraud-triangle",
+    "title": "Fraud triangle · Tam giác gian lận|Fraud triangle",
+    "preview": "Pressure, opportunity, rationalization; khung rủi ro, không chứng minh tội.|Pressure, opportunity and rationalization; risk framework, not proof.",
+    "text": "Pressure, opportunity, rationalization; khung rủi ro, không chứng minh tội.|Pressure, opportunity and rationalization; risk framework, not proof.",
+    "example": "Covenant pressure và control yếu.|Covenant pressure and weak controls.",
+    "aliases": [
+      "Fraud triangle"
+    ],
+    "related": [
+      "fsa-reporting-quality"
+    ],
+    "refs": [
+      [
+        "Study reference",
+        "https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/financial-reporting-quality"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "fsa",
+    "lesson": "cash-quality",
+    "id": "fsa-management-override",
+    "title": "Management override · Vượt qua kiểm soát|Management override",
+    "preview": "Quản lý có thể bỏ qua controls; giới hạn assurance.|Management bypasses controls; limits assurance.",
+    "text": "Quản lý có thể bỏ qua controls; giới hạn assurance.|Management bypasses controls; limits assurance.",
+    "example": "Review independent approvals.|Review independent approvals.",
+    "aliases": [
+      "Management override"
+    ],
+    "related": [
+      "fsa-reporting-quality"
+    ],
+    "refs": [
+      [
+        "Study reference",
+        "https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/financial-reporting-quality"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "fsa",
+    "lesson": "cash-quality",
+    "id": "fsa-material-weakness",
+    "title": "Material weakness · Điểm yếu trọng yếu|Material weakness",
+    "preview": "Khiếm khuyết internal control với khả năng hợp lý không ngăn/phát hiện sai sót trọng yếu kịp thời (US context).|Control deficiency with reasonable possibility of untimely prevention/detection of material misstatement (US context).",
+    "text": "Khiếm khuyết internal control với khả năng hợp lý không ngăn/phát hiện sai sót trọng yếu kịp thời (US context).|Control deficiency with reasonable possibility of untimely prevention/detection of material misstatement (US context).",
+    "example": "Review control remediation.|Review control remediation.",
+    "aliases": [
+      "Material weakness"
+    ],
+    "related": [
+      "fsa-reporting-quality"
+    ],
+    "refs": [
+      [
+        "Study reference",
+        "https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/financial-reporting-quality"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "fsa",
+    "lesson": "cash-quality",
+    "id": "fsa-normalized-earnings",
+    "title": "Normalized earnings · Lợi nhuận chuẩn hóa|Normalized earnings",
+    "preview": "Ước tính lợi nhuận lặp lại bằng điều chỉnh đối xứng, sau thuế nhất quán.|Estimate recurring profit with symmetric, tax-consistent adjustments.",
+    "text": "Ước tính lợi nhuận lặp lại bằng điều chỉnh đối xứng, sau thuế nhất quán.|Estimate recurring profit with symmetric, tax-consistent adjustments.",
+    "example": "80+20−10=90.|80+20−10=90.",
+    "aliases": [
+      "Normalized earnings"
+    ],
+    "related": [
+      "fsa-reporting-quality"
+    ],
+    "refs": [
+      [
+        "Study reference",
+        "https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/financial-reporting-quality"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "fsa",
+    "lesson": "cash-quality",
+    "id": "fsa-non-gaap-reconciliation",
+    "title": "Non-GAAP reconciliation · Đối chiếu ngoài GAAP|Non-GAAP reconciliation",
+    "preview": "Bridge từ reported comparator đến adjusted measure; xét quy định và định nghĩa.|Bridge reported comparator to adjusted metric; check rules and definitions.",
+    "text": "Bridge từ reported comparator đến adjusted measure; xét quy định và định nghĩa.|Bridge reported comparator to adjusted metric; check rules and definitions.",
+    "example": "NI80 → adjusted90.|NI80 → adjusted90.",
+    "aliases": [
+      "Non-GAAP reconciliation"
+    ],
+    "related": [
+      "fsa-reporting-quality"
+    ],
+    "refs": [
+      [
+        "Study reference",
+        "https://www.sec.gov/rules-regulations/staff-guidance/corporation-finance-interpretations/non-gaap-financial-measures"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "fsa",
+    "lesson": "cash-quality",
+    "id": "fsa-cookie-jar-reserves",
+    "title": "Cookie jar reserves · Dự phòng tạo đệm lợi nhuận|Cookie jar reserves",
+    "preview": "Mẫu dự phòng bị thiên lệch giữa các kỳ; kiểm bằng chứng và reversal.|Pattern of biased reserves across periods; inspect evidence and reversals.",
+    "text": "Mẫu dự phòng bị thiên lệch giữa các kỳ; kiểm bằng chứng và reversal.|Pattern of biased reserves across periods; inspect evidence and reversals.",
+    "example": "Provision roll-forward.|Provision roll-forward.",
+    "aliases": [
+      "Cookie jar reserves"
+    ],
+    "related": [
+      "fsa-reporting-quality"
+    ],
+    "refs": [
+      [
+        "Study reference",
+        "https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/financial-reporting-quality"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "fsa",
+    "lesson": "cash-quality",
+    "id": "fsa-big-bath",
+    "title": "Big bath · Ghi nhận lỗ dồn kỳ|Big bath",
+    "preview": "Mẫu ghi charge quá mức trong kỳ yếu; không suy từ impairment lớn đơn lẻ.|Pattern of excessive charges in a weak period; large impairment alone is insufficient.",
+    "text": "Mẫu ghi charge quá mức trong kỳ yếu; không suy từ impairment lớn đơn lẻ.|Pattern of excessive charges in a weak period; large impairment alone is insufficient.",
+    "example": "Compare assumptions before and after.|Compare assumptions before and after.",
+    "aliases": [
+      "Big bath"
+    ],
+    "related": [
+      "fsa-reporting-quality"
+    ],
+    "refs": [
+      [
+        "Study reference",
+        "https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/financial-reporting-quality"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "fsa",
+    "lesson": "cash-quality",
+    "id": "fsa-income-smoothing",
+    "title": "Income smoothing · Làm phẳng lợi nhuận|Income smoothing",
+    "preview": "Mẫu giảm biến động kết quả qua timing hoặc estimates; đánh giá nguyên nhân thực.|Reducing reported volatility through timing or estimates; assess economic explanations.",
+    "text": "Mẫu giảm biến động kết quả qua timing hoặc estimates; đánh giá nguyên nhân thực.|Reducing reported volatility through timing or estimates; assess economic explanations.",
+    "example": "Review reserves across years.|Review reserves across years.",
+    "aliases": [
+      "Income smoothing"
+    ],
+    "related": [
+      "fsa-reporting-quality"
+    ],
+    "refs": [
+      [
+        "Study reference",
+        "https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/financial-reporting-quality"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "fsa",
+    "lesson": "cash-quality",
+    "id": "fsa-accrual-proxy",
+    "title": "Accrual proxy · Chỉ báo dồn tích|Accrual proxy",
+    "preview": "NI−CFO theo convention giản lược; không đồng nhất với mọi định nghĩa accrual.|NI−CFO under a simplified convention; not every accrual definition.",
+    "text": "NI−CFO theo convention giản lược; không đồng nhất với mọi định nghĩa accrual.|NI−CFO under a simplified convention; not every accrual definition.",
+    "example": "80−50=30.|80−50=30.",
+    "aliases": [
+      "Accrual proxy"
+    ],
+    "related": [
+      "fsa-reporting-quality"
+    ],
+    "refs": [
+      [
+        "Study reference",
+        "https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/financial-reporting-quality"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "fsa",
+    "lesson": "cash-quality",
+    "id": "fsa-accrual-ratio",
+    "title": "Accrual ratio · Tỷ lệ dồn tích|Accrual ratio",
+    "preview": "Trong bài này (NI−CFO)/average total assets; so cùng định nghĩa.|Here (NI−CFO)/average total assets; compare consistent definitions.",
+    "text": "Trong bài này (NI−CFO)/average total assets; so cùng định nghĩa.|Here (NI−CFO)/average total assets; compare consistent definitions.",
+    "example": "30/300=10%.|30/300=10%.",
+    "aliases": [
+      "Accrual ratio"
+    ],
+    "related": [
+      "fsa-reporting-quality"
+    ],
+    "refs": [
+      [
+        "Study reference",
+        "https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/financial-reporting-quality"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "fsa",
+    "lesson": "cash-quality",
+    "id": "fsa-cash-conversion",
+    "title": "Cash conversion ratio · Tỷ lệ chuyển lợi nhuận thành tiền|Cash conversion ratio",
+    "preview": "CFO/NI theo convention bài này khi NI dương có ý nghĩa.|CFO/NI in this lesson for meaningful positive NI.",
+    "text": "CFO/NI theo convention bài này khi NI dương có ý nghĩa.|CFO/NI in this lesson for meaningful positive NI.",
+    "example": "50/80=62.5%.|50/80=62.5%.",
+    "aliases": [
+      "Cash conversion ratio"
+    ],
+    "related": [
+      "fsa-reporting-quality"
+    ],
+    "refs": [
+      [
+        "Study reference",
+        "https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/financial-reporting-quality"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "fsa",
+    "lesson": "cash-quality",
+    "id": "fsa-accounting-red-flag",
+    "title": "Accounting red flag · Dấu hiệu cảnh báo|Accounting red flag",
+    "preview": "Bất thường cần kiểm chứng thêm, không phải kết luận fraud.|An anomaly requiring corroboration, not a fraud conclusion.",
+    "text": "Bất thường cần kiểm chứng thêm, không phải kết luận fraud.|An anomaly requiring corroboration, not a fraud conclusion.",
+    "example": "AR growth vượt sales.|AR growth exceeds sales.",
+    "aliases": [
+      "Accounting red flag"
+    ],
+    "related": [
+      "fsa-reporting-quality"
+    ],
+    "refs": [
+      [
+        "Study reference",
+        "https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/financial-reporting-quality"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "fsa",
+    "lesson": "cash-quality",
+    "id": "fsa-corroboration",
+    "title": "Corroborating evidence · Bằng chứng đối chiếu|Corroborating evidence",
+    "preview": "Nguồn độc lập giúp xác nhận hoặc bác bỏ giả thuyết.|Independent evidence supporting or challenging a hypothesis.",
+    "text": "Nguồn độc lập giúp xác nhận hoặc bác bỏ giả thuyết.|Independent evidence supporting or challenging a hypothesis.",
+    "example": "Subsequent collections.|Subsequent collections.",
+    "aliases": [
+      "Corroborating evidence"
+    ],
+    "related": [
+      "fsa-reporting-quality"
+    ],
+    "refs": [
+      [
+        "Study reference",
+        "https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/financial-reporting-quality"
+      ]
+    ],
+    "crossLink": true
+  },
+  {
+    "course": "fsa",
+    "lesson": "cash-quality",
+    "id": "fsa-beneish-m-score",
+    "title": "Beneish M-Score · Điểm sàng lọc Beneish|Beneish M-Score",
+    "preview": "Mô hình thống kê nhận diện rủi ro, có false positives và false negatives.|Statistical risk screen with false positives and false negatives.",
+    "text": "Mô hình thống kê nhận diện rủi ro, có false positives và false negatives.|Statistical risk screen with false positives and false negatives.",
+    "example": "−1.5 warrants review under a −2.22 threshold.|−1.5 warrants review under a −2.22 threshold.",
+    "aliases": [
+      "Beneish M-Score"
+    ],
+    "related": [
+      "fsa-reporting-quality"
+    ],
+    "refs": [
+      [
+        "Study reference",
+        "https://rpc.cfainstitute.org/research/financial-analysts-journal/1999/the-detection-of-earnings-manipulation"
+      ]
+    ],
+    "crossLink": true
   }
 ];

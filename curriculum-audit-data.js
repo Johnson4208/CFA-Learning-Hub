@@ -262,9 +262,9 @@ window.CFA_CURRICULUM_AUDIT={
         {
           "key": "fsa-reporting-quality",
           "title": "Chất lượng báo cáo tài chính|Financial reporting quality",
-          "status": "partial",
+          "status": "developed",
           "unit": "cash-quality",
-          "next": "Đợt 20: 8 LOS, earnings quality, accounting choices và red flags.|Batch 20: eight outcomes, earnings quality, accounting choices and red flags."
+          "next": "Đợt 20: 8 LOS, 15 mục, 20 khái niệm, 32 câu hỏi; kiểm định độc lập còn thiếu.|Batch 20: eight outcomes, 15 sections, 20 concepts and 32 questions; independent validation pending."
         },
         {
           "key": "fsa-analysis-techniques",
@@ -592,5 +592,5 @@ window.CFA_CURRICULUM_AUDIT={
     "psm": "https://www.cfainstitute.org/programs/cfa-program/candidate-resources/practical-skills-modules",
     "errata": "https://www.cfainstitute.org/programs/candidate-resources/submit-errata"
   },
-  "stage": "batch-19"
+  "stage": "batch-20"
 };
