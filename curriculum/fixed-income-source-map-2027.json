@@ -1,0 +1,361 @@
+{
+  "year": 2027,
+  "level": "I",
+  "checkedOn": "2026-12-01",
+  "scope": "First 7 of 19 Fixed Income modules developed at Batch 56: 17 of 51 outcome paraphrases internally mapped. Remaining 12 modules / 34 outcomes are pending; development does not establish exam readiness or independent academic validation.",
+  "sources": {
+    "outline": {
+      "title": "2027 Level I Topic Outline",
+      "url": "https://www.cfainstitute.org/sites/default/files/2027levelitopicoutline_online.pdf",
+      "sourceType": "official-current-outline",
+      "checkedOn": "2026-12-01",
+      "useNote": "Physical PDF pages 19–22, viewer pageno 18–21; exact titles/order/counts checked."
+    },
+    "errata": {
+      "title": "2027 Level I Curriculum Errata Notice, issue December 2026",
+      "url": "https://www.cfainstitute.org/sites/default/files/2027-cfa-program-level-1-errata-notice.pdf",
+      "sourceType": "official-current-linked-errata",
+      "checkedOn": "2026-12-01",
+      "pages": 47,
+      "useNote": "First-seven corrections on physical PDF pages31–33. Numeric cases independently constructed; one inserted exhibit line not visually inspected and not reproduced."
+    }
+  },
+  "modules": [
+    {
+      "position": 1,
+      "title": "Fixed-Income Instrument Features",
+      "pdfPage": 19,
+      "outcomeCount": 2,
+      "sourceKeys": [
+        "outline",
+        "errata"
+      ],
+      "development": "developed-and-internally-mapped",
+      "lesson": "fi-instrument-features",
+      "legacyOverview": "structures-yields",
+      "background2026": "https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/fixed-income-instrument-features",
+      "backgroundUse": "2026 conceptual background, not proof of 2027 coverage."
+    },
+    {
+      "position": 2,
+      "title": "Fixed-Income Cash Flows and Types",
+      "pdfPage": 19,
+      "outcomeCount": 2,
+      "sourceKeys": [
+        "outline",
+        "errata"
+      ],
+      "development": "developed-and-internally-mapped",
+      "lesson": "fi-cash-flows-types",
+      "legacyOverview": "structures-yields",
+      "background2026": "https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/fixed-income-cash-flows-and-types",
+      "backgroundUse": "2026 conceptual background, not proof of 2027 coverage."
+    },
+    {
+      "position": 3,
+      "title": "Fixed-Income Issuance and Trading",
+      "pdfPage": 19,
+      "outcomeCount": 3,
+      "sourceKeys": [
+        "outline",
+        "errata"
+      ],
+      "development": "developed-and-internally-mapped",
+      "lesson": "fi-issuance-trading",
+      "legacyOverview": "structures-yields",
+      "background2026": "https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/fixed-income-issuance-and-trading",
+      "backgroundUse": "2026 conceptual background, not proof of 2027 coverage."
+    },
+    {
+      "position": 4,
+      "title": "Fixed-Income Markets for Corporate Issuers",
+      "pdfPage": 20,
+      "outcomeCount": 3,
+      "sourceKeys": [
+        "outline",
+        "errata"
+      ],
+      "development": "developed-and-internally-mapped",
+      "lesson": "fi-corporate-markets",
+      "legacyOverview": "structures-yields",
+      "background2026": "https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/fixed-income-markets-for-corporate-issuers",
+      "backgroundUse": "2026 conceptual background, not proof of 2027 coverage."
+    },
+    {
+      "position": 5,
+      "title": "Fixed-Income Markets for Government Issuers",
+      "pdfPage": 20,
+      "outcomeCount": 2,
+      "sourceKeys": [
+        "outline",
+        "errata"
+      ],
+      "development": "developed-and-internally-mapped",
+      "lesson": "fi-government-markets",
+      "legacyOverview": "structures-yields",
+      "background2026": "https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/fixed-income-markets-for-government-issuers",
+      "backgroundUse": "2026 conceptual background, not proof of 2027 coverage."
+    },
+    {
+      "position": 6,
+      "title": "Fixed-Income Bond Valuation: Prices and Yields",
+      "pdfPage": 20,
+      "outcomeCount": 3,
+      "sourceKeys": [
+        "outline",
+        "errata"
+      ],
+      "development": "developed-and-internally-mapped",
+      "lesson": "fi-prices-yields",
+      "legacyOverview": "spot-curve",
+      "background2026": "https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/fixed-income-bond-valuation-prices-and-yields",
+      "backgroundUse": "2026 conceptual background, not proof of 2027 coverage."
+    },
+    {
+      "position": 7,
+      "title": "Yield and Yield Spread Measures for Fixed-Rate Bonds",
+      "pdfPage": 20,
+      "outcomeCount": 2,
+      "sourceKeys": [
+        "outline",
+        "errata"
+      ],
+      "development": "developed-and-internally-mapped",
+      "lesson": "fi-fixed-rate-yields-spreads",
+      "legacyOverview": "spot-curve",
+      "background2026": "https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/yield-and-yield-spread-measures-for-fixed-rate-bonds",
+      "backgroundUse": "2026 conceptual background, not proof of 2027 coverage."
+    },
+    {
+      "position": 8,
+      "title": "Yield and Yield Spread Measures for Floating-Rate Instruments",
+      "pdfPage": 20,
+      "outcomeCount": 2,
+      "sourceKeys": [
+        "outline",
+        "errata"
+      ],
+      "development": "pending-dedicated-module",
+      "lesson": null,
+      "legacyOverview": "spot-curve"
+    },
+    {
+      "position": 9,
+      "title": "The Term Structure of Interest Rates: Spot, Par, and Forward Curves",
+      "pdfPage": 20,
+      "outcomeCount": 3,
+      "sourceKeys": [
+        "outline",
+        "errata"
+      ],
+      "development": "pending-dedicated-module",
+      "lesson": null,
+      "legacyOverview": "spot-curve"
+    },
+    {
+      "position": 10,
+      "title": "Interest Rate Risk and Return",
+      "pdfPage": 20,
+      "outcomeCount": 3,
+      "sourceKeys": [
+        "outline",
+        "errata"
+      ],
+      "development": "pending-dedicated-module",
+      "lesson": null,
+      "legacyOverview": "duration-convexity"
+    },
+    {
+      "position": 11,
+      "title": "Yield-Based Bond Duration Measures and Properties",
+      "pdfPage": 21,
+      "outcomeCount": 2,
+      "sourceKeys": [
+        "outline",
+        "errata"
+      ],
+      "development": "pending-dedicated-module",
+      "lesson": null,
+      "legacyOverview": "duration-convexity"
+    },
+    {
+      "position": 12,
+      "title": "Yield-Based Bond Convexity and Portfolio Properties",
+      "pdfPage": 21,
+      "outcomeCount": 3,
+      "sourceKeys": [
+        "outline",
+        "errata"
+      ],
+      "development": "pending-dedicated-module",
+      "lesson": null,
+      "legacyOverview": "duration-convexity"
+    },
+    {
+      "position": 13,
+      "title": "Curve-Based and Empirical Fixed-Income Risk Measures",
+      "pdfPage": 21,
+      "outcomeCount": 4,
+      "sourceKeys": [
+        "outline",
+        "errata"
+      ],
+      "development": "pending-dedicated-module",
+      "lesson": null,
+      "legacyOverview": "duration-convexity"
+    },
+    {
+      "position": 14,
+      "title": "Credit Risk",
+      "pdfPage": 21,
+      "outcomeCount": 3,
+      "sourceKeys": [
+        "outline",
+        "errata"
+      ],
+      "development": "pending-dedicated-module",
+      "lesson": null,
+      "legacyOverview": "credit"
+    },
+    {
+      "position": 15,
+      "title": "Credit Analysis for Government Issuers",
+      "pdfPage": 21,
+      "outcomeCount": 1,
+      "sourceKeys": [
+        "outline",
+        "errata"
+      ],
+      "development": "pending-dedicated-module",
+      "lesson": null,
+      "legacyOverview": "credit"
+    },
+    {
+      "position": 16,
+      "title": "Credit Analysis for Corporate Issuers",
+      "pdfPage": 21,
+      "outcomeCount": 3,
+      "sourceKeys": [
+        "outline",
+        "errata"
+      ],
+      "development": "pending-dedicated-module",
+      "lesson": null,
+      "legacyOverview": "credit"
+    },
+    {
+      "position": 17,
+      "title": "Fixed-Income Securitization",
+      "pdfPage": 21,
+      "outcomeCount": 2,
+      "sourceKeys": [
+        "outline",
+        "errata"
+      ],
+      "development": "pending-dedicated-module",
+      "lesson": null,
+      "legacyOverview": "structures-yields"
+    },
+    {
+      "position": 18,
+      "title": "Asset-Backed Security (ABS) Instrument and Market Features",
+      "pdfPage": 22,
+      "outcomeCount": 4,
+      "sourceKeys": [
+        "outline",
+        "errata"
+      ],
+      "development": "pending-dedicated-module",
+      "lesson": null,
+      "legacyOverview": "structures-yields"
+    },
+    {
+      "position": 19,
+      "title": "Mortgage-Backed Security (MBS) Instrument and Market Features",
+      "pdfPage": 22,
+      "outcomeCount": 4,
+      "sourceKeys": [
+        "outline",
+        "errata"
+      ],
+      "development": "pending-dedicated-module",
+      "lesson": null,
+      "legacyOverview": "structures-yields"
+    }
+  ],
+  "corrections": [
+    {
+      "key": "coupon-quarterly",
+      "module": 1,
+      "revisionDate": "2026-04-01",
+      "curriculumPage": 4,
+      "noticePdfPage": 31,
+      "correction": "Face100 at6% annual paid quarterly gives1.5 each quarter, total6 yearly."
+    },
+    {
+      "key": "investor-matching",
+      "module": 3,
+      "revisionDate": "2025-12-16",
+      "curriculumPage": 77,
+      "noticePdfPage": 31,
+      "correction": "Illustrative matching: CP/money-market funds; unsecured corporate/insurers; distressed debt/hedge funds. Not exclusive mandates."
+    },
+    {
+      "key": "repo-short-sign",
+      "module": 4,
+      "revisionDate": "2026-07-28",
+      "curriculumPage": 93,
+      "noticePdfPage": 31,
+      "correction": "Short-sale gain need not exceed repo interest; in the stated cash-lender structure interest can offset a short loss. Derive cash-leg signs."
+    },
+    {
+      "key": "matrix-mean",
+      "module": 6,
+      "revisionDate": "2026-06-01",
+      "curriculumPage": 150,
+      "noticePdfPage": 31,
+      "correction": "Mean4.181% and4.196% is4.1885%. PDF extraction garbles replacement; arithmetic independently checked."
+    },
+    {
+      "key": "yield-exhibit-new-line",
+      "module": 7,
+      "revisionDate": "2025-12-16",
+      "curriculumPage": 169,
+      "noticePdfPage": 32,
+      "correction": "Exhibit4 gains a line. Text extraction does not expose the inserted graphic. Do not reproduce exhibit or assert unverified details.",
+      "verificationLimit": "Web screenshot tool returned only an image placeholder without image data; direct PDF download returned403. Structural yield-convention teaching is independently checked, but the exact inserted exhibit line is not inspected."
+    },
+    {
+      "key": "zspread-semiannual",
+      "module": 7,
+      "revisionDate": "2026-06-29",
+      "curriculumPage": 178,
+      "noticePdfPage": 32,
+      "correction": "Semiannual Z formula divides each nominal spot-plus-spread sum by2."
+    },
+    {
+      "key": "spot-nominal-label",
+      "module": 7,
+      "revisionDate": "2026-06-29",
+      "curriculumPage": 179,
+      "noticePdfPage": 32,
+      "correction": "Example9 spot rates are annualized twice the half-year rate; they are not EARs."
+    },
+    {
+      "key": "spot-example-annualization",
+      "module": 7,
+      "revisionDate": "2026-06-29",
+      "curriculumPage": 179,
+      "noticePdfPage": 33,
+      "correction": "Half-year.006357 becomes nominal annual1.2714%; revised later half-year.001865 becomes.373% annual."
+    },
+    {
+      "key": "zspread-example-denominators",
+      "module": 7,
+      "revisionDate": "2026-06-29",
+      "curriculumPage": 179,
+      "noticePdfPage": 33,
+      "correction": "Example9 solution2 likewise uses half-year discount denominators, consistent with corrected nominal-spot labels."
+    }
+  ]
+}

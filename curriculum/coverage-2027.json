@@ -3828,6 +3828,861 @@
         "academic": "pending-independent-review",
         "browser": "see-CURRICULUM-ROADMAP.md"
       }
+    },
+    {
+      "level": "I",
+      "subject": "fixed-income",
+      "module": "Fixed-Income Instrument Features",
+      "lesson": "fixed-income/fi-instrument-features",
+      "source": "https://www.cfainstitute.org/sites/default/files/2027levelitopicoutline_online.pdf",
+      "pdfPage": 19,
+      "errataSource": "https://www.cfainstitute.org/sites/default/files/2027-cfa-program-level-1-errata-notice.pdf",
+      "outcomes": [
+        {
+          "internalId": "internal-2027-I-fi-instrument-features-a",
+          "letter": "a",
+          "summary": "Giải thích các đặc điểm cấu thành một công cụ nợ.|Explain the defining features of a debt instrument.",
+          "source": "https://www.cfainstitute.org/sites/default/files/2027levelitopicoutline_online.pdf",
+          "pdfPage": 19,
+          "sections": [
+            "fi1-claim",
+            "fi1-entity",
+            "fi1-cash",
+            "fi1-dates",
+            "fi1-ranking",
+            "fi1-checklist"
+          ],
+          "concepts": [
+            "fi1-bond",
+            "fi1-par",
+            "fi1-coupon",
+            "fi1-maturity",
+            "fi1-priority"
+          ],
+          "formulas": [
+            "fi1-coupon-cash",
+            "fi1-quote-cash"
+          ],
+          "examples": [
+            "fi1-case-coupon",
+            "fi1-case-security"
+          ],
+          "questions": [
+            "fi1-q01",
+            "fi1-q02",
+            "fi1-q03",
+            "fi1-q04",
+            "fi1-q05",
+            "fi1-q06"
+          ],
+          "status": {
+            "content": "developed",
+            "numerical": "see-regression-evidence; not-independently-validated",
+            "academic": "not-independently-reviewed",
+            "browser": "see-module-checkpoint",
+            "coverage": "internally-mapped"
+          },
+          "lesson": "fixed-income/fi-instrument-features"
+        },
+        {
+          "internalId": "internal-2027-I-fi-instrument-features-b",
+          "letter": "b",
+          "summary": "Đọc indenture và phân biệt covenant yêu cầu hành động với covenant hạn chế hành động.|Read an indenture and distinguish required conduct from restrictions.",
+          "source": "https://www.cfainstitute.org/sites/default/files/2027levelitopicoutline_online.pdf",
+          "pdfPage": 19,
+          "sections": [
+            "fi1-document",
+            "fi1-covenants",
+            "fi1-breach",
+            "fi1-checklist"
+          ],
+          "concepts": [
+            "fi1-indenture",
+            "fi1-trustee",
+            "fi1-affirmative",
+            "fi1-negative",
+            "fi1-test"
+          ],
+          "formulas": [
+            "fi1-leverage",
+            "fi1-headroom"
+          ],
+          "examples": [
+            "fi1-case-test",
+            "fi1-case-security"
+          ],
+          "questions": [
+            "fi1-q07",
+            "fi1-q08",
+            "fi1-q09",
+            "fi1-q10",
+            "fi1-q11",
+            "fi1-q12"
+          ],
+          "status": {
+            "content": "developed",
+            "numerical": "see-regression-evidence; not-independently-validated",
+            "academic": "not-independently-reviewed",
+            "browser": "see-module-checkpoint",
+            "coverage": "internally-mapped"
+          },
+          "lesson": "fixed-income/fi-instrument-features"
+        }
+      ],
+      "validation": {
+        "schema": "see-tests/curriculum-modules.test.cjs",
+        "numerical": "tests/fixed-income-foundations-numerics.test.cjs; sampled question and case recomputations, not independent academic validation",
+        "academic": "pending-independent-review",
+        "browser": "see-CURRICULUM-ROADMAP.md"
+      }
+    },
+    {
+      "level": "I",
+      "subject": "fixed-income",
+      "module": "Fixed-Income Cash Flows and Types",
+      "lesson": "fixed-income/fi-cash-flows-types",
+      "source": "https://www.cfainstitute.org/sites/default/files/2027levelitopicoutline_online.pdf",
+      "pdfPage": 19,
+      "errataSource": "https://www.cfainstitute.org/sites/default/files/2027-cfa-program-level-1-errata-notice.pdf",
+      "outcomes": [
+        {
+          "internalId": "internal-2027-I-fi-cash-flows-types-a",
+          "letter": "a",
+          "summary": "So sánh cấu trúc dòng tiền và quyền phụ thuộc điều kiện của issuer và investor.|Compare cash-flow structures and contingent issuer/investor rights.",
+          "source": "https://www.cfainstitute.org/sites/default/files/2027levelitopicoutline_online.pdf",
+          "pdfPage": 19,
+          "sections": [
+            "fi2-repayment",
+            "fi2-amortization",
+            "fi2-floater",
+            "fi2-other-coupons",
+            "fi2-options",
+            "fi2-option-decision"
+          ],
+          "concepts": [
+            "fi2-bullet",
+            "fi2-amortizing",
+            "fi2-floating",
+            "fi2-inflation",
+            "fi2-call",
+            "fi2-convertible"
+          ],
+          "formulas": [
+            "fi2-annuity",
+            "fi2-principal",
+            "fi2-floating-cash",
+            "fi2-indexed-face",
+            "fi2-conversion"
+          ],
+          "examples": [
+            "fi2-case-amort",
+            "fi2-case-floating"
+          ],
+          "questions": [
+            "fi2-q01",
+            "fi2-q02",
+            "fi2-q03",
+            "fi2-q04",
+            "fi2-q05",
+            "fi2-q06"
+          ],
+          "status": {
+            "content": "developed",
+            "numerical": "see-regression-evidence; not-independently-validated",
+            "academic": "not-independently-reviewed",
+            "browser": "see-module-checkpoint",
+            "coverage": "internally-mapped"
+          },
+          "lesson": "fixed-income/fi-cash-flows-types"
+        },
+        {
+          "internalId": "internal-2027-I-fi-cash-flows-types-b",
+          "letter": "b",
+          "summary": "Giải thích tác động của môi trường pháp lý, quy định và thuế tới phát hành/giao dịch.|Explain how legal, regulatory and tax settings affect issuance and trading.",
+          "source": "https://www.cfainstitute.org/sites/default/files/2027levelitopicoutline_online.pdf",
+          "pdfPage": 19,
+          "sections": [
+            "fi2-markets",
+            "fi2-law",
+            "fi2-tax-section"
+          ],
+          "concepts": [
+            "fi2-eurobond",
+            "fi2-tax"
+          ],
+          "formulas": [
+            "fi2-after-tax",
+            "fi2-tax-equivalent"
+          ],
+          "examples": [
+            "fi2-case-jurisdiction"
+          ],
+          "questions": [
+            "fi2-q07",
+            "fi2-q08",
+            "fi2-q09",
+            "fi2-q10",
+            "fi2-q11",
+            "fi2-q12"
+          ],
+          "status": {
+            "content": "developed",
+            "numerical": "see-regression-evidence; not-independently-validated",
+            "academic": "not-independently-reviewed",
+            "browser": "see-module-checkpoint",
+            "coverage": "internally-mapped"
+          },
+          "lesson": "fixed-income/fi-cash-flows-types"
+        }
+      ],
+      "validation": {
+        "schema": "see-tests/curriculum-modules.test.cjs",
+        "numerical": "tests/fixed-income-foundations-numerics.test.cjs; sampled question and case recomputations, not independent academic validation",
+        "academic": "pending-independent-review",
+        "browser": "see-CURRICULUM-ROADMAP.md"
+      }
+    },
+    {
+      "level": "I",
+      "subject": "fixed-income",
+      "module": "Fixed-Income Issuance and Trading",
+      "lesson": "fixed-income/fi-issuance-trading",
+      "source": "https://www.cfainstitute.org/sites/default/files/2027levelitopicoutline_online.pdf",
+      "pdfPage": 19,
+      "errataSource": "https://www.cfainstitute.org/sites/default/files/2027-cfa-program-level-1-errata-notice.pdf",
+      "outcomes": [
+        {
+          "internalId": "internal-2027-I-fi-issuance-trading-a",
+          "letter": "a",
+          "summary": "Phân đoạn thị trường nợ và giải thích nhu cầu của issuer/investor.|Segment debt markets and explain issuer/investor needs.",
+          "source": "https://www.cfainstitute.org/sites/default/files/2027levelitopicoutline_online.pdf",
+          "pdfPage": 19,
+          "sections": [
+            "fi3-segments",
+            "fi3-participants",
+            "fi3-equity"
+          ],
+          "concepts": [
+            "fi3-segment",
+            "fi3-investors"
+          ],
+          "formulas": [],
+          "examples": [
+            "fi3-case-proceeds"
+          ],
+          "questions": [
+            "fi3-q01",
+            "fi3-q02",
+            "fi3-q03",
+            "fi3-q04",
+            "fi3-q05",
+            "fi3-q06"
+          ],
+          "status": {
+            "content": "developed",
+            "numerical": "see-regression-evidence; not-independently-validated",
+            "academic": "not-independently-reviewed",
+            "browser": "see-module-checkpoint",
+            "coverage": "internally-mapped"
+          },
+          "lesson": "fixed-income/fi-issuance-trading"
+        },
+        {
+          "internalId": "internal-2027-I-fi-issuance-trading-b",
+          "letter": "b",
+          "summary": "Phân loại bond indexes và diễn giải cách cấu thành.|Classify bond indexes and interpret their construction.",
+          "source": "https://www.cfainstitute.org/sites/default/files/2027levelitopicoutline_online.pdf",
+          "pdfPage": 19,
+          "sections": [
+            "fi3-index-types",
+            "fi3-index-weight",
+            "fi3-total-return"
+          ],
+          "concepts": [
+            "fi3-index",
+            "fi3-rebalance"
+          ],
+          "formulas": [
+            "fi3-weight",
+            "fi3-index-return"
+          ],
+          "examples": [
+            "fi3-case-index"
+          ],
+          "questions": [
+            "fi3-q07",
+            "fi3-q08",
+            "fi3-q09",
+            "fi3-q10",
+            "fi3-q11",
+            "fi3-q12"
+          ],
+          "status": {
+            "content": "developed",
+            "numerical": "see-regression-evidence; not-independently-validated",
+            "academic": "not-independently-reviewed",
+            "browser": "see-module-checkpoint",
+            "coverage": "internally-mapped"
+          },
+          "lesson": "fixed-income/fi-issuance-trading"
+        },
+        {
+          "internalId": "internal-2027-I-fi-issuance-trading-c",
+          "letter": "c",
+          "summary": "So sánh phát hành/giao dịch bond với equity và phân biệt primary/secondary.|Compare bond/equity issuance and trading and distinguish primary/secondary markets.",
+          "source": "https://www.cfainstitute.org/sites/default/files/2027levelitopicoutline_online.pdf",
+          "pdfPage": 19,
+          "sections": [
+            "fi3-primary-section",
+            "fi3-secondary-section",
+            "fi3-liquidity",
+            "fi3-equity"
+          ],
+          "concepts": [
+            "fi3-primary",
+            "fi3-secondary",
+            "fi3-spread"
+          ],
+          "formulas": [
+            "fi3-proceeds",
+            "fi3-spread-cash"
+          ],
+          "examples": [
+            "fi3-case-proceeds",
+            "fi3-case-execution"
+          ],
+          "questions": [
+            "fi3-q13",
+            "fi3-q14",
+            "fi3-q15",
+            "fi3-q16",
+            "fi3-q17",
+            "fi3-q18"
+          ],
+          "status": {
+            "content": "developed",
+            "numerical": "see-regression-evidence; not-independently-validated",
+            "academic": "not-independently-reviewed",
+            "browser": "see-module-checkpoint",
+            "coverage": "internally-mapped"
+          },
+          "lesson": "fixed-income/fi-issuance-trading"
+        }
+      ],
+      "validation": {
+        "schema": "see-tests/curriculum-modules.test.cjs",
+        "numerical": "tests/fixed-income-foundations-numerics.test.cjs; sampled question and case recomputations, not independent academic validation",
+        "academic": "pending-independent-review",
+        "browser": "see-CURRICULUM-ROADMAP.md"
+      }
+    },
+    {
+      "level": "I",
+      "subject": "fixed-income",
+      "module": "Fixed-Income Markets for Corporate Issuers",
+      "lesson": "fixed-income/fi-corporate-markets",
+      "source": "https://www.cfainstitute.org/sites/default/files/2027levelitopicoutline_online.pdf",
+      "pdfPage": 20,
+      "errataSource": "https://www.cfainstitute.org/sites/default/files/2027-cfa-program-level-1-errata-notice.pdf",
+      "outcomes": [
+        {
+          "internalId": "internal-2027-I-fi-corporate-markets-a",
+          "letter": "a",
+          "summary": "So sánh tài trợ ngắn hạn của doanh nghiệp và định chế tài chính.|Compare short-term funding of corporations and financial institutions.",
+          "source": "https://www.cfainstitute.org/sites/default/files/2027levelitopicoutline_online.pdf",
+          "pdfPage": 20,
+          "sections": [
+            "fi4-needs",
+            "fi4-cp-section",
+            "fi4-bank-section",
+            "fi4-decision"
+          ],
+          "concepts": [
+            "fi4-cp",
+            "fi4-revolver",
+            "fi4-bank"
+          ],
+          "formulas": [],
+          "examples": [
+            "fi4-case-liquidity"
+          ],
+          "questions": [
+            "fi4-q01",
+            "fi4-q02",
+            "fi4-q03",
+            "fi4-q04",
+            "fi4-q05",
+            "fi4-q06"
+          ],
+          "status": {
+            "content": "developed",
+            "numerical": "see-regression-evidence; not-independently-validated",
+            "academic": "not-independently-reviewed",
+            "browser": "see-module-checkpoint",
+            "coverage": "internally-mapped"
+          },
+          "lesson": "fixed-income/fi-corporate-markets"
+        },
+        {
+          "internalId": "internal-2027-I-fi-corporate-markets-b",
+          "letter": "b",
+          "summary": "Giải thích repo, mục đích sử dụng, lợi ích và rủi ro.|Explain repo mechanics, uses, benefits and risks.",
+          "source": "https://www.cfainstitute.org/sites/default/files/2027levelitopicoutline_online.pdf",
+          "pdfPage": 20,
+          "sections": [
+            "fi4-repo-legs",
+            "fi4-haircuts",
+            "fi4-margin-calls",
+            "fi4-repo-uses",
+            "fi4-short-sign"
+          ],
+          "concepts": [
+            "fi4-repo",
+            "fi4-haircut",
+            "fi4-margin",
+            "fi4-reuse"
+          ],
+          "formulas": [
+            "fi4-cash",
+            "fi4-margin-ratio",
+            "fi4-interest",
+            "fi4-repurchase",
+            "fi4-cash-call",
+            "fi4-short-pnl"
+          ],
+          "examples": [
+            "fi4-case-repo",
+            "fi4-case-short"
+          ],
+          "questions": [
+            "fi4-q07",
+            "fi4-q08",
+            "fi4-q09",
+            "fi4-q10",
+            "fi4-q11",
+            "fi4-q12"
+          ],
+          "status": {
+            "content": "developed",
+            "numerical": "see-regression-evidence; not-independently-validated",
+            "academic": "not-independently-reviewed",
+            "browser": "see-module-checkpoint",
+            "coverage": "internally-mapped"
+          },
+          "lesson": "fixed-income/fi-corporate-markets"
+        },
+        {
+          "internalId": "internal-2027-I-fi-corporate-markets-c",
+          "letter": "c",
+          "summary": "So sánh cách tiếp cận vốn dài hạn của investment-grade và high-yield issuers.|Compare long-term funding approaches of investment-grade and high-yield issuers.",
+          "source": "https://www.cfainstitute.org/sites/default/files/2027levelitopicoutline_online.pdf",
+          "pdfPage": 20,
+          "sections": [
+            "fi4-ig",
+            "fi4-hy",
+            "fi4-decision"
+          ],
+          "concepts": [
+            "fi4-ig-hy"
+          ],
+          "formulas": [],
+          "examples": [
+            "fi4-case-liquidity"
+          ],
+          "questions": [
+            "fi4-q13",
+            "fi4-q14",
+            "fi4-q15",
+            "fi4-q16",
+            "fi4-q17",
+            "fi4-q18"
+          ],
+          "status": {
+            "content": "developed",
+            "numerical": "see-regression-evidence; not-independently-validated",
+            "academic": "not-independently-reviewed",
+            "browser": "see-module-checkpoint",
+            "coverage": "internally-mapped"
+          },
+          "lesson": "fixed-income/fi-corporate-markets"
+        }
+      ],
+      "validation": {
+        "schema": "see-tests/curriculum-modules.test.cjs",
+        "numerical": "tests/fixed-income-foundations-numerics.test.cjs; sampled question and case recomputations, not independent academic validation",
+        "academic": "pending-independent-review",
+        "browser": "see-CURRICULUM-ROADMAP.md"
+      }
+    },
+    {
+      "level": "I",
+      "subject": "fixed-income",
+      "module": "Fixed-Income Markets for Government Issuers",
+      "lesson": "fixed-income/fi-government-markets",
+      "source": "https://www.cfainstitute.org/sites/default/files/2027levelitopicoutline_online.pdf",
+      "pdfPage": 20,
+      "errataSource": "https://www.cfainstitute.org/sites/default/files/2027-cfa-program-level-1-errata-notice.pdf",
+      "outcomes": [
+        {
+          "internalId": "internal-2027-I-fi-government-markets-a",
+          "letter": "a",
+          "summary": "So sánh nguồn vốn và loại claim của sovereign, non-sovereign, quasi-government và supranational issuers.|Compare funding and claims across sovereign, non-sovereign, quasi-government and supranational issuers.",
+          "source": "https://www.cfainstitute.org/sites/default/files/2027levelitopicoutline_online.pdf",
+          "pdfPage": 20,
+          "sections": [
+            "fi5-sovereign-section",
+            "fi5-subnational-section",
+            "fi5-quasi-section",
+            "fi5-supranational-section",
+            "fi5-budget",
+            "fi5-instruments",
+            "fi5-comparison"
+          ],
+          "concepts": [
+            "fi5-sovereign",
+            "fi5-subnational",
+            "fi5-quasi",
+            "fi5-supranational",
+            "fi5-refinance"
+          ],
+          "formulas": [
+            "fi5-funding",
+            "fi5-debt"
+          ],
+          "examples": [
+            "fi5-case-budget",
+            "fi5-case-guarantee"
+          ],
+          "questions": [
+            "fi5-q01",
+            "fi5-q02",
+            "fi5-q03",
+            "fi5-q04",
+            "fi5-q05",
+            "fi5-q06"
+          ],
+          "status": {
+            "content": "developed",
+            "numerical": "see-regression-evidence; not-independently-validated",
+            "academic": "not-independently-reviewed",
+            "browser": "see-module-checkpoint",
+            "coverage": "internally-mapped"
+          },
+          "lesson": "fixed-income/fi-government-markets"
+        },
+        {
+          "internalId": "internal-2027-I-fi-government-markets-b",
+          "letter": "b",
+          "summary": "So sánh phát hành/giao dịch nợ chính phủ với nợ doanh nghiệp.|Compare government and corporate debt issuance and trading.",
+          "source": "https://www.cfainstitute.org/sites/default/files/2027levelitopicoutline_online.pdf",
+          "pdfPage": 20,
+          "sections": [
+            "fi5-auction-section",
+            "fi5-secondary-section",
+            "fi5-comparison"
+          ],
+          "concepts": [
+            "fi5-auction",
+            "fi5-benchmark"
+          ],
+          "formulas": [
+            "fi5-allocation"
+          ],
+          "examples": [
+            "fi5-case-auction"
+          ],
+          "questions": [
+            "fi5-q07",
+            "fi5-q08",
+            "fi5-q09",
+            "fi5-q10",
+            "fi5-q11",
+            "fi5-q12"
+          ],
+          "status": {
+            "content": "developed",
+            "numerical": "see-regression-evidence; not-independently-validated",
+            "academic": "not-independently-reviewed",
+            "browser": "see-module-checkpoint",
+            "coverage": "internally-mapped"
+          },
+          "lesson": "fixed-income/fi-government-markets"
+        }
+      ],
+      "validation": {
+        "schema": "see-tests/curriculum-modules.test.cjs",
+        "numerical": "tests/fixed-income-foundations-numerics.test.cjs; sampled question and case recomputations, not independent academic validation",
+        "academic": "pending-independent-review",
+        "browser": "see-CURRICULUM-ROADMAP.md"
+      }
+    },
+    {
+      "level": "I",
+      "subject": "fixed-income",
+      "module": "Fixed-Income Bond Valuation: Prices and Yields",
+      "lesson": "fixed-income/fi-prices-yields",
+      "source": "https://www.cfainstitute.org/sites/default/files/2027levelitopicoutline_online.pdf",
+      "pdfPage": 20,
+      "errataSource": "https://www.cfainstitute.org/sites/default/files/2027-cfa-program-level-1-errata-notice.pdf",
+      "outcomes": [
+        {
+          "internalId": "internal-2027-I-fi-prices-yields-a",
+          "letter": "a",
+          "summary": "Tính giá từ YTM tại và giữa các ngày coupon theo conventions đã cho.|Calculate price from YTM on and between coupon dates under stated conventions.",
+          "source": "https://www.cfainstitute.org/sites/default/files/2027levelitopicoutline_online.pdf",
+          "pdfPage": 20,
+          "sections": [
+            "fi6-schedule",
+            "fi6-yield-period",
+            "fi6-discount",
+            "fi6-between-section",
+            "fi6-quotes"
+          ],
+          "concepts": [
+            "fi6-pv",
+            "fi6-ytm",
+            "fi6-full",
+            "fi6-clean",
+            "fi6-accrued"
+          ],
+          "formulas": [
+            "fi6-pv-formula",
+            "fi6-zero",
+            "fi6-between",
+            "fi6-ai",
+            "fi6-clean-formula",
+            "fi6-invoice"
+          ],
+          "examples": [
+            "fi6-case-coupondate",
+            "fi6-case-between"
+          ],
+          "questions": [
+            "fi6-q01",
+            "fi6-q02",
+            "fi6-q03",
+            "fi6-q04",
+            "fi6-q05",
+            "fi6-q06"
+          ],
+          "status": {
+            "content": "developed",
+            "numerical": "see-regression-evidence; not-independently-validated",
+            "academic": "not-independently-reviewed",
+            "browser": "see-module-checkpoint",
+            "coverage": "internally-mapped"
+          },
+          "lesson": "fixed-income/fi-prices-yields"
+        },
+        {
+          "internalId": "internal-2027-I-fi-prices-yields-b",
+          "letter": "b",
+          "summary": "Giải thích quan hệ price, coupon, maturity và yield.|Explain relationships among price, coupon, maturity and yield.",
+          "source": "https://www.cfainstitute.org/sites/default/files/2027levelitopicoutline_online.pdf",
+          "pdfPage": 20,
+          "sections": [
+            "fi6-relations",
+            "fi6-maturity"
+          ],
+          "concepts": [
+            "fi6-parity"
+          ],
+          "formulas": [
+            "fi6-pv-formula"
+          ],
+          "examples": [
+            "fi6-case-relations"
+          ],
+          "questions": [
+            "fi6-q07",
+            "fi6-q08",
+            "fi6-q09",
+            "fi6-q10",
+            "fi6-q11",
+            "fi6-q12"
+          ],
+          "status": {
+            "content": "developed",
+            "numerical": "see-regression-evidence; not-independently-validated",
+            "academic": "not-independently-reviewed",
+            "browser": "see-module-checkpoint",
+            "coverage": "internally-mapped"
+          },
+          "lesson": "fixed-income/fi-prices-yields"
+        },
+        {
+          "internalId": "internal-2027-I-fi-prices-yields-c",
+          "letter": "c",
+          "summary": "Ước tính yield/price của bond chưa giao dịch bằng matrix pricing.|Estimate an untraded bond’s yield/price using matrix pricing.",
+          "source": "https://www.cfainstitute.org/sites/default/files/2027levelitopicoutline_online.pdf",
+          "pdfPage": 20,
+          "sections": [
+            "fi6-matrix-section",
+            "fi6-matrix-check"
+          ],
+          "concepts": [
+            "fi6-matrix"
+          ],
+          "formulas": [
+            "fi6-interpolation"
+          ],
+          "examples": [
+            "fi6-case-matrix"
+          ],
+          "questions": [
+            "fi6-q13",
+            "fi6-q14",
+            "fi6-q15",
+            "fi6-q16",
+            "fi6-q17",
+            "fi6-q18"
+          ],
+          "status": {
+            "content": "developed",
+            "numerical": "see-regression-evidence; not-independently-validated",
+            "academic": "not-independently-reviewed",
+            "browser": "see-module-checkpoint",
+            "coverage": "internally-mapped"
+          },
+          "lesson": "fixed-income/fi-prices-yields"
+        }
+      ],
+      "validation": {
+        "schema": "see-tests/curriculum-modules.test.cjs",
+        "numerical": "tests/fixed-income-foundations-numerics.test.cjs; sampled question and case recomputations, not independent academic validation",
+        "academic": "pending-independent-review",
+        "browser": "see-CURRICULUM-ROADMAP.md"
+      }
+    },
+    {
+      "level": "I",
+      "subject": "fixed-income",
+      "module": "Yield and Yield Spread Measures for Fixed-Rate Bonds",
+      "lesson": "fixed-income/fi-fixed-rate-yields-spreads",
+      "source": "https://www.cfainstitute.org/sites/default/files/2027levelitopicoutline_online.pdf",
+      "pdfPage": 20,
+      "errataSource": "https://www.cfainstitute.org/sites/default/files/2027-cfa-program-level-1-errata-notice.pdf",
+      "outcomes": [
+        {
+          "internalId": "internal-2027-I-fi-fixed-rate-yields-spreads-a",
+          "letter": "a",
+          "summary": "Tính và so sánh annual yields với các tần suất compounding khác nhau.|Calculate and compare annual yields across compounding frequencies.",
+          "source": "https://www.cfainstitute.org/sites/default/files/2027levelitopicoutline_online.pdf",
+          "pdfPage": 20,
+          "sections": [
+            "fi7-conventions",
+            "fi7-conversion",
+            "fi7-workflow"
+          ],
+          "concepts": [
+            "fi7-nominal",
+            "fi7-ear"
+          ],
+          "formulas": [
+            "fi7-effective",
+            "fi7-equivalent"
+          ],
+          "examples": [
+            "fi7-case-conversion"
+          ],
+          "questions": [
+            "fi7-q01",
+            "fi7-q02",
+            "fi7-q03",
+            "fi7-q04",
+            "fi7-q05",
+            "fi7-q06"
+          ],
+          "status": {
+            "content": "developed",
+            "numerical": "see-regression-evidence; not-independently-validated",
+            "academic": "not-independently-reviewed",
+            "browser": "see-module-checkpoint",
+            "coverage": "internally-mapped"
+          },
+          "lesson": "fixed-income/fi-fixed-rate-yields-spreads"
+        },
+        {
+          "internalId": "internal-2027-I-fi-fixed-rate-yields-spreads-b",
+          "letter": "b",
+          "summary": "Tính, so sánh và diễn giải yield/yield-spread measures của fixed-rate bonds.|Calculate, compare and interpret fixed-rate bond yield and spread measures.",
+          "source": "https://www.cfainstitute.org/sites/default/files/2027levelitopicoutline_online.pdf",
+          "pdfPage": 20,
+          "sections": [
+            "fi7-street-true",
+            "fi7-simple-daycount",
+            "fi7-current-section",
+            "fi7-call-section",
+            "fi7-worst-section",
+            "fi7-g-i",
+            "fi7-z-section",
+            "fi7-z-solving",
+            "fi7-oas-section",
+            "fi7-components",
+            "fi7-workflow"
+          ],
+          "concepts": [
+            "fi7-current",
+            "fi7-call",
+            "fi7-worst",
+            "fi7-benchmark",
+            "fi7-z",
+            "fi7-oas",
+            "fi7-bp",
+            "fi7-street",
+            "fi7-simple"
+          ],
+          "formulas": [
+            "fi7-cy",
+            "fi7-ytc-one",
+            "fi7-ytw",
+            "fi7-spread",
+            "fi7-z-price",
+            "fi7-simple-formula",
+            "fi7-date-yield",
+            "fi7-simple-basis"
+          ],
+          "examples": [
+            "fi7-case-call",
+            "fi7-case-benchmark",
+            "fi7-case-z",
+            "fi7-case-z-root",
+            "fi7-case-conventions"
+          ],
+          "questions": [
+            "fi7-q07",
+            "fi7-q08",
+            "fi7-q09",
+            "fi7-q10",
+            "fi7-q11",
+            "fi7-q12",
+            "fi7-q13",
+            "fi7-q14",
+            "fi7-q15",
+            "fi7-q16",
+            "fi7-q17",
+            "fi7-q18",
+            "fi7-q19",
+            "fi7-q20",
+            "fi7-q21",
+            "fi7-q22"
+          ],
+          "status": {
+            "content": "developed",
+            "numerical": "see-regression-evidence; not-independently-validated",
+            "academic": "not-independently-reviewed",
+            "browser": "see-module-checkpoint",
+            "coverage": "internally-mapped"
+          },
+          "lesson": "fixed-income/fi-fixed-rate-yields-spreads"
+        }
+      ],
+      "validation": {
+        "schema": "see-tests/curriculum-modules.test.cjs",
+        "numerical": "tests/fixed-income-foundations-numerics.test.cjs; sampled question and case recomputations, not independent academic validation",
+        "academic": "pending-independent-review",
+        "browser": "see-CURRICULUM-ROADMAP.md"
+      }
     }
   ]
 }

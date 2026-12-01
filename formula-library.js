@@ -10,8 +10,9 @@ function buildIndex(cs,book,extra){
  const result=[];
  for(const c of cs)for(const u of c.units){
   const key=c.id+'/'+u.id,over=book?.formulas?.[key],eq=over?.[0]||u.formula;
-  const base={course:c.id,courseTitle:c.title,levels:u.levels||c.levels,unit:u.id,unitTitle:u.title,unitIndex:u.index,lead:u.lead,caseTitle:u.caseTitle,caseFacts:u.caseFacts,caseQuestion:u.caseQuestion,solution:u.solution};
-  if(eq)result.push({...base,id:key,name:extra.meta[key]||u.title,eq,vars:over?.[1]||u.symbols||'',trap:u.examTrap||'',source:'course'});
+  const linked=extra.rows.find(f=>f.c===c.id&&f.u===u.id&&f.eq===eq);
+  const base={dedicatedModule:!!book?.chapters?.[c.id]?.[u.id]?.module,course:c.id,courseTitle:c.title,levels:u.levels||c.levels,unit:u.id,unitTitle:u.title,unitIndex:u.index,lead:u.lead,caseTitle:u.caseTitle,caseFacts:u.caseFacts,caseQuestion:u.caseQuestion,solution:u.solution};
+  if(eq)result.push({...base,id:key,name:extra.meta[key]||u.title,eq,vars:over?.[1]||u.symbols||'',example:linked?.example,trap:linked?.trap||u.examTrap||'',source:'course'});
   for(const f of extra.rows)if(f.c===c.id&&f.u===u.id)result.push({...base,...f,source:'supplement'});
  }
  return result;
@@ -84,7 +85,7 @@ function bindCalc(f,host){
  inputs.forEach(i=>i.oninput=update);update();
 }
 function applicationMarkup(f){
- const a=window.CFA_FORMULA_APPLICATIONS?.[f.id];if(!a)return '';
+ const a=window.CFA_FORMULA_APPLICATIONS?.[f.id];if(!a)return f.example?'<section class="fl-application"><div class="fl-app-head"><h3>'+L('Ví dụ thay số|Worked numerical example')+'</h3><span>'+L('Mô phỏng|Illustrative case')+'</span></div><div class="fl-app-step"><span class="fl-app-number">01</span><div><p>'+L(f.example)+'</p></div></div></section>':'';
  return '<section class="fl-application"><div class="fl-app-head"><div><small>'+L('ỨNG DỤNG THỰC TẾ|PRACTICAL APPLICATION')+'</small><h3>'+L('Từ công thức đến quyết định|From formula to decision')+'</h3></div><span>'+L('Mô phỏng|Illustrative case')+'</span></div><div class="fl-app-step"><span class="fl-app-number">01</span><div><h4>'+L('Bối cảnh & dữ liệu|Business context & inputs')+'</h4><p>'+L(a.scenario)+'</p></div></div><div class="fl-app-step"><span class="fl-app-number">02</span><div><h4>'+L('Thay số & tính kết quả|Substitute & calculate')+'</h4><div class="fl-app-work">'+E(a.work)+'</div></div></div><div class="fl-app-step fl-app-decision"><span class="fl-app-number">03</span><div><h4>'+L('Diễn giải & hành động|Interpret & decide')+'</h4><p>'+L(a.decision)+'</p></div></div></section>';
 }
 function plainFormula(source){
@@ -93,7 +94,7 @@ function plainFormula(source){
 function detail(id,trigger){
  const f=entries().find(e=>e.id===id),dialog=document.getElementById('fl-dialog');if(!f||!dialog)return;
  lastFocus=trigger;
- const isCourse=f.source==='course';
+ const isCourse=f.source==='course'||f.dedicatedModule;
  dialog.innerHTML='<div class="fl-detail"><header><div><small>'+L(f.courseTitle)+' · LEVEL '+E(f.levels.join('/'))+'</small><h2 id="fl-detail-title">'+L(f.name)+'</h2></div><button type="button" class="fl-icon" id="fl-detail-save" aria-label="'+L('Lưu công thức|Save formula')+'" aria-pressed="'+saved().includes(id)+'">'+bookmark(saved().includes(id))+'</button><button type="button" class="fl-icon fl-close" aria-label="'+L('Đóng|Close')+'">×</button></header><div class="fl-detail-body"><div class="fl-equation fl-equation-large">'+eq(f)+'</div><section><h3>'+L('Thành phần và điều kiện|Components & assumptions')+'</h3><p>'+L(f.vars||f.lead)+'</p></section>'+applicationMarkup(f)+calcMarkup(f)+(f.trap?'<section><h3>'+L('Lưu ý & lỗi thường gặp|Cautions & common mistakes')+'</h3><p>'+L(f.trap)+'</p></section>':'')+'<section class="fl-source"><small>'+L(isCourse?'Công thức trong giáo trình|Curriculum formula':'Công thức bổ sung · ví dụ minh họa|Supplementary formula · illustrative example')+'</small><strong>'+L(f.unitTitle)+'</strong></section></div><footer><button type="button" id="fl-copy">'+L('Sao chép|Copy')+'</button><button type="button" id="fl-lesson">'+L('Mở bài học|Open lesson')+' →</button></footer></div>';
  dialog.querySelector('.fl-close').onclick=()=>dialog.close();
  dialog.onclick=e=>{if(e.target===dialog)dialog.close()};

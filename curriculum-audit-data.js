@@ -458,45 +458,136 @@ window.CFA_CURRICULUM_AUDIT={
       "items": [
         {
           "key": "fixed-income-features",
-          "title": "Điều khoản và dòng tiền trái phiếu|Bond terms and cash flows",
-          "status": "partial",
-          "unit": "structures-yields",
-          "next": "Thêm covenants, floating-rate, sinking funds, thuế và issuer types.|Add covenants, floaters, sinking funds, taxes and issuer types."
+          "title": "Đặc điểm và hợp đồng trái phiếu|Fixed-Income Instrument Features",
+          "status": "developed",
+          "unit": "fi-instrument-features",
+          "next": "Đã phát triển và map nội bộ 2 LOS; còn cần luyện thêm và đánh giá độc lập.|Developed and internally mapped 2 LOS; further practice and independent review remain."
+        },
+        {
+          "key": "fixed-income-cash-flows",
+          "title": "Dòng tiền và loại trái phiếu|Fixed-Income Cash Flows and Types",
+          "status": "developed",
+          "unit": "fi-cash-flows-types",
+          "next": "Đã phát triển và map nội bộ 2 LOS; còn cần luyện thêm và đánh giá độc lập.|Developed and internally mapped 2 LOS; further practice and independent review remain."
         },
         {
           "key": "fixed-income-markets",
-          "title": "Thị trường và nguồn tài trợ|Bond markets and financing",
-          "status": "partial",
-          "unit": "structures-yields",
-          "next": "Thêm primary/secondary, repo, money markets và issuer financing.|Expand issuance, repo, money markets and funding."
+          "title": "Phát hành và giao dịch|Fixed-Income Issuance and Trading",
+          "status": "developed",
+          "unit": "fi-issuance-trading",
+          "next": "Đã phát triển và map nội bộ 3 LOS; còn cần luyện thêm và đánh giá độc lập.|Developed and internally mapped 3 LOS; further practice and independent review remain."
+        },
+        {
+          "key": "fixed-income-corporate-markets",
+          "title": "Thị trường nợ doanh nghiệp|Fixed-Income Markets for Corporate Issuers",
+          "status": "developed",
+          "unit": "fi-corporate-markets",
+          "next": "Đã phát triển và map nội bộ 3 LOS; còn cần luyện thêm và đánh giá độc lập.|Developed and internally mapped 3 LOS; further practice and independent review remain."
+        },
+        {
+          "key": "fixed-income-government-markets",
+          "title": "Thị trường nợ chính phủ|Fixed-Income Markets for Government Issuers",
+          "status": "developed",
+          "unit": "fi-government-markets",
+          "next": "Đã phát triển và map nội bộ 2 LOS; còn cần luyện thêm và đánh giá độc lập.|Developed and internally mapped 2 LOS; further practice and independent review remain."
         },
         {
           "key": "fixed-income-valuation",
-          "title": "Giá, yield và đường cong|Pricing, yields and curves",
+          "title": "Định giá: prices và yields|Fixed-Income Bond Valuation: Prices and Yields",
+          "status": "developed",
+          "unit": "fi-prices-yields",
+          "next": "Đã phát triển và map nội bộ 3 LOS; còn cần luyện thêm và đánh giá độc lập.|Developed and internally mapped 3 LOS; further practice and independent review remain."
+        },
+        {
+          "key": "fixed-income-fixed-yields",
+          "title": "Yield/spread fixed-rate|Yield and Yield Spread Measures for Fixed-Rate Bonds",
+          "status": "developed",
+          "unit": "fi-fixed-rate-yields-spreads",
+          "next": "Đã phát triển và map nội bộ 2 LOS; còn cần luyện thêm và đánh giá độc lập.|Developed and internally mapped 2 LOS; further practice and independent review remain."
+        },
+        {
+          "key": "fixed-income-floating-yields",
+          "title": "Yield/spread floating-rate|Yield and Yield Spread Measures for Floating-Rate Instruments",
           "status": "partial",
           "unit": "spot-curve",
-          "next": "Luyện full/clean price, yield conventions, spread và forward curve.|Expand price, yield conventions, spreads and forward curves."
+          "next": "Chưa có module 2027 chuyên biệt; overview cũ chưa đủ xác nhận LOS.|Dedicated 2027 module pending; legacy overview does not establish LOS completion."
+        },
+        {
+          "key": "fixed-income-term-structure",
+          "title": "Spot, par và forward curves|The Term Structure of Interest Rates: Spot, Par, and Forward Curves",
+          "status": "partial",
+          "unit": "spot-curve",
+          "next": "Chưa có module 2027 chuyên biệt; overview cũ chưa đủ xác nhận LOS.|Dedicated 2027 module pending; legacy overview does not establish LOS completion."
         },
         {
           "key": "fixed-income-risk",
-          "title": "Rủi ro lãi suất|Rate risk and sensitivity",
+          "title": "Interest-rate risk và return|Interest Rate Risk and Return",
           "status": "partial",
           "unit": "duration-convexity",
-          "next": "Thêm horizon return, empirical duration và portfolio sensitivities.|Expand horizon return, empirical duration and portfolio sensitivities."
+          "next": "Chưa có module 2027 chuyên biệt; overview cũ chưa đủ xác nhận LOS.|Dedicated 2027 module pending; legacy overview does not establish LOS completion."
+        },
+        {
+          "key": "fixed-income-duration",
+          "title": "Duration theo yield|Yield-Based Bond Duration Measures and Properties",
+          "status": "partial",
+          "unit": "duration-convexity",
+          "next": "Chưa có module 2027 chuyên biệt; overview cũ chưa đủ xác nhận LOS.|Dedicated 2027 module pending; legacy overview does not establish LOS completion."
+        },
+        {
+          "key": "fixed-income-convexity",
+          "title": "Convexity và portfolio properties|Yield-Based Bond Convexity and Portfolio Properties",
+          "status": "partial",
+          "unit": "duration-convexity",
+          "next": "Chưa có module 2027 chuyên biệt; overview cũ chưa đủ xác nhận LOS.|Dedicated 2027 module pending; legacy overview does not establish LOS completion."
+        },
+        {
+          "key": "fixed-income-curve-risk",
+          "title": "Curve-based và empirical risk|Curve-Based and Empirical Fixed-Income Risk Measures",
+          "status": "partial",
+          "unit": "duration-convexity",
+          "next": "Chưa có module 2027 chuyên biệt; overview cũ chưa đủ xác nhận LOS.|Dedicated 2027 module pending; legacy overview does not establish LOS completion."
         },
         {
           "key": "fixed-income-credit",
-          "title": "Phân tích tín dụng|Credit analysis",
+          "title": "Credit risk|Credit Risk",
           "status": "partial",
           "unit": "credit",
-          "next": "Tách sovereign và corporate analysis, recovery và rating migration.|Separate sovereign/corporate analysis, recovery and rating migration."
+          "next": "Chưa có module 2027 chuyên biệt; overview cũ chưa đủ xác nhận LOS.|Dedicated 2027 module pending; legacy overview does not establish LOS completion."
+        },
+        {
+          "key": "fixed-income-government-credit",
+          "title": "Phân tích tín dụng chính phủ|Credit Analysis for Government Issuers",
+          "status": "partial",
+          "unit": "credit",
+          "next": "Chưa có module 2027 chuyên biệt; overview cũ chưa đủ xác nhận LOS.|Dedicated 2027 module pending; legacy overview does not establish LOS completion."
+        },
+        {
+          "key": "fixed-income-corporate-credit",
+          "title": "Phân tích tín dụng doanh nghiệp|Credit Analysis for Corporate Issuers",
+          "status": "partial",
+          "unit": "credit",
+          "next": "Chưa có module 2027 chuyên biệt; overview cũ chưa đủ xác nhận LOS.|Dedicated 2027 module pending; legacy overview does not establish LOS completion."
         },
         {
           "key": "fixed-income-securitization",
-          "title": "Chứng khoán hóa, ABS và MBS|Securitization, ABS and MBS",
+          "title": "Securitization|Fixed-Income Securitization",
           "status": "gap",
           "unit": "structures-yields",
-          "next": "Thêm cash-flow waterfall, tranches, prepayment, RMBS/CMBS.|Develop waterfalls, tranches, prepayment and mortgage securities."
+          "next": "Chưa có module 2027 chuyên biệt; overview cũ chưa đủ xác nhận LOS.|Dedicated 2027 module pending; legacy overview does not establish LOS completion."
+        },
+        {
+          "key": "fixed-income-abs",
+          "title": "ABS features và markets|Asset-Backed Security (ABS) Instrument and Market Features",
+          "status": "gap",
+          "unit": "structures-yields",
+          "next": "Chưa có module 2027 chuyên biệt; overview cũ chưa đủ xác nhận LOS.|Dedicated 2027 module pending; legacy overview does not establish LOS completion."
+        },
+        {
+          "key": "fixed-income-mbs",
+          "title": "MBS features và markets|Mortgage-Backed Security (MBS) Instrument and Market Features",
+          "status": "gap",
+          "unit": "structures-yields",
+          "next": "Chưa có module 2027 chuyên biệt; overview cũ chưa đủ xác nhận LOS.|Dedicated 2027 module pending; legacy overview does not establish LOS completion."
         }
       ]
     },
@@ -656,5 +747,5 @@ window.CFA_CURRICULUM_AUDIT={
     "psm": "https://www.cfainstitute.org/programs/cfa-program/candidate-resources/practical-skills-modules",
     "errata": "https://www.cfainstitute.org/programs/candidate-resources/submit-errata"
   },
-  "stage": "batch-49"
+  "stage": "batch-56"
 };
