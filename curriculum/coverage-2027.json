@@ -3931,7 +3931,7 @@
       ],
       "validation": {
         "schema": "see-tests/curriculum-modules.test.cjs",
-        "numerical": "tests/fixed-income-foundations-numerics.test.cjs + tests/fixed-income-curves-numerics.test.cjs; sampled question and case recomputations, not independent academic validation",
+        "numerical": "tests/fixed-income-foundations-numerics.test.cjs + tests/fixed-income-curves-numerics.test.cjs + tests/fixed-income-duration-numerics.test.cjs; sampled question and case recomputations, not independent academic validation",
         "academic": "pending-independent-review",
         "browser": "see-CURRICULUM-ROADMAP.md"
       }
@@ -4037,7 +4037,7 @@
       ],
       "validation": {
         "schema": "see-tests/curriculum-modules.test.cjs",
-        "numerical": "tests/fixed-income-foundations-numerics.test.cjs + tests/fixed-income-curves-numerics.test.cjs; sampled question and case recomputations, not independent academic validation",
+        "numerical": "tests/fixed-income-foundations-numerics.test.cjs + tests/fixed-income-curves-numerics.test.cjs + tests/fixed-income-duration-numerics.test.cjs; sampled question and case recomputations, not independent academic validation",
         "academic": "pending-independent-review",
         "browser": "see-CURRICULUM-ROADMAP.md"
       }
@@ -4171,7 +4171,7 @@
       ],
       "validation": {
         "schema": "see-tests/curriculum-modules.test.cjs",
-        "numerical": "tests/fixed-income-foundations-numerics.test.cjs + tests/fixed-income-curves-numerics.test.cjs; sampled question and case recomputations, not independent academic validation",
+        "numerical": "tests/fixed-income-foundations-numerics.test.cjs + tests/fixed-income-curves-numerics.test.cjs + tests/fixed-income-duration-numerics.test.cjs; sampled question and case recomputations, not independent academic validation",
         "academic": "pending-independent-review",
         "browser": "see-CURRICULUM-ROADMAP.md"
       }
@@ -4309,7 +4309,7 @@
       ],
       "validation": {
         "schema": "see-tests/curriculum-modules.test.cjs",
-        "numerical": "tests/fixed-income-foundations-numerics.test.cjs + tests/fixed-income-curves-numerics.test.cjs; sampled question and case recomputations, not independent academic validation",
+        "numerical": "tests/fixed-income-foundations-numerics.test.cjs + tests/fixed-income-curves-numerics.test.cjs + tests/fixed-income-duration-numerics.test.cjs; sampled question and case recomputations, not independent academic validation",
         "academic": "pending-independent-review",
         "browser": "see-CURRICULUM-ROADMAP.md"
       }
@@ -4411,7 +4411,7 @@
       ],
       "validation": {
         "schema": "see-tests/curriculum-modules.test.cjs",
-        "numerical": "tests/fixed-income-foundations-numerics.test.cjs + tests/fixed-income-curves-numerics.test.cjs; sampled question and case recomputations, not independent academic validation",
+        "numerical": "tests/fixed-income-foundations-numerics.test.cjs + tests/fixed-income-curves-numerics.test.cjs + tests/fixed-income-duration-numerics.test.cjs; sampled question and case recomputations, not independent academic validation",
         "academic": "pending-independent-review",
         "browser": "see-CURRICULUM-ROADMAP.md"
       }
@@ -4549,7 +4549,7 @@
       ],
       "validation": {
         "schema": "see-tests/curriculum-modules.test.cjs",
-        "numerical": "tests/fixed-income-foundations-numerics.test.cjs + tests/fixed-income-curves-numerics.test.cjs; sampled question and case recomputations, not independent academic validation",
+        "numerical": "tests/fixed-income-foundations-numerics.test.cjs + tests/fixed-income-curves-numerics.test.cjs + tests/fixed-income-duration-numerics.test.cjs; sampled question and case recomputations, not independent academic validation",
         "academic": "pending-independent-review",
         "browser": "see-CURRICULUM-ROADMAP.md"
       }
@@ -4679,7 +4679,7 @@
       ],
       "validation": {
         "schema": "see-tests/curriculum-modules.test.cjs",
-        "numerical": "tests/fixed-income-foundations-numerics.test.cjs + tests/fixed-income-curves-numerics.test.cjs; sampled question and case recomputations, not independent academic validation",
+        "numerical": "tests/fixed-income-foundations-numerics.test.cjs + tests/fixed-income-curves-numerics.test.cjs + tests/fixed-income-duration-numerics.test.cjs; sampled question and case recomputations, not independent academic validation",
         "academic": "pending-independent-review",
         "browser": "see-CURRICULUM-ROADMAP.md"
       }
@@ -4781,7 +4781,7 @@
       ],
       "validation": {
         "schema": "see-tests/curriculum-modules.test.cjs",
-        "numerical": "tests/fixed-income-foundations-numerics.test.cjs + tests/fixed-income-curves-numerics.test.cjs; sampled question and case recomputations, not independent academic validation",
+        "numerical": "tests/fixed-income-foundations-numerics.test.cjs + tests/fixed-income-curves-numerics.test.cjs + tests/fixed-income-duration-numerics.test.cjs; sampled question and case recomputations, not independent academic validation",
         "academic": "pending-independent-review",
         "browser": "see-CURRICULUM-ROADMAP.md"
       }
@@ -4926,7 +4926,250 @@
       ],
       "validation": {
         "schema": "see-tests/curriculum-modules.test.cjs",
-        "numerical": "tests/fixed-income-foundations-numerics.test.cjs + tests/fixed-income-curves-numerics.test.cjs; sampled question and case recomputations, not independent academic validation",
+        "numerical": "tests/fixed-income-foundations-numerics.test.cjs + tests/fixed-income-curves-numerics.test.cjs + tests/fixed-income-duration-numerics.test.cjs; sampled question and case recomputations, not independent academic validation",
+        "academic": "pending-independent-review",
+        "browser": "see-CURRICULUM-ROADMAP.md"
+      }
+    },
+    {
+      "level": "I",
+      "subject": "fixed-income",
+      "module": "Interest Rate Risk and Return",
+      "lesson": "fixed-income/fi-rate-risk-return",
+      "source": "https://www.cfainstitute.org/sites/default/files/2027levelitopicoutline_online.pdf",
+      "pdfPage": 20,
+      "errataSource": "https://www.cfainstitute.org/sites/default/files/2027-cfa-program-level-1-errata-notice.pdf",
+      "outcomes": [
+        {
+          "internalId": "internal-2027-I-fi-rate-risk-return-a",
+          "letter": "a",
+          "summary": "Tính và diễn giải nguồn return của fixed-rate bond.|Calculate and interpret sources of fixed-rate bond returns.",
+          "source": "https://www.cfainstitute.org/sites/default/files/2027levelitopicoutline_online.pdf",
+          "pdfPage": 20,
+          "sections": [
+            "fi10-sources",
+            "fi10-timeline",
+            "fi10-yields",
+            "fi10-price-reinvest"
+          ],
+          "concepts": [
+            "fi10-wealth",
+            "fi10-reinvest",
+            "fi10-sale"
+          ],
+          "formulas": [
+            "fi10-wealth-formula",
+            "fi10-return",
+            "fi10-sale-price"
+          ],
+          "examples": [
+            "fi10-case-short",
+            "fi10-case-long"
+          ],
+          "questions": [
+            "fi10-q01",
+            "fi10-q02",
+            "fi10-q03",
+            "fi10-q04",
+            "fi10-q05",
+            "fi10-q06"
+          ],
+          "status": {
+            "content": "developed",
+            "numerical": "see-regression-evidence; not-independently-validated",
+            "academic": "not-independently-reviewed",
+            "browser": "see-module-checkpoint",
+            "coverage": "internally-mapped"
+          },
+          "lesson": "fixed-income/fi-rate-risk-return"
+        },
+        {
+          "internalId": "internal-2027-I-fi-rate-risk-return-b",
+          "letter": "b",
+          "summary": "Giải thích quan hệ horizon, holding-period return và Macaulay duration.|Explain horizon, holding-period return and Macaulay duration relationships.",
+          "source": "https://www.cfainstitute.org/sites/default/files/2027levelitopicoutline_online.pdf",
+          "pdfPage": 20,
+          "sections": [
+            "fi10-price-reinvest",
+            "fi10-horizon-section",
+            "fi10-maintenance"
+          ],
+          "concepts": [
+            "fi10-horizon",
+            "fi10-immunity"
+          ],
+          "formulas": [
+            "fi10-return"
+          ],
+          "examples": [
+            "fi10-case-short",
+            "fi10-case-long"
+          ],
+          "questions": [
+            "fi10-q07",
+            "fi10-q08",
+            "fi10-q09",
+            "fi10-q10",
+            "fi10-q11",
+            "fi10-q12"
+          ],
+          "status": {
+            "content": "developed",
+            "numerical": "see-regression-evidence; not-independently-validated",
+            "academic": "not-independently-reviewed",
+            "browser": "see-module-checkpoint",
+            "coverage": "internally-mapped"
+          },
+          "lesson": "fixed-income/fi-rate-risk-return"
+        },
+        {
+          "internalId": "internal-2027-I-fi-rate-risk-return-c",
+          "letter": "c",
+          "summary": "Tính và diễn giải Macaulay duration.|Calculate and interpret Macaulay duration.",
+          "source": "https://www.cfainstitute.org/sites/default/files/2027levelitopicoutline_online.pdf",
+          "pdfPage": 20,
+          "sections": [
+            "fi10-mac-section",
+            "fi10-frequencies"
+          ],
+          "concepts": [
+            "fi10-mac",
+            "fi10-weight"
+          ],
+          "formulas": [
+            "fi10-weights",
+            "fi10-duration"
+          ],
+          "examples": [
+            "fi10-case-duration"
+          ],
+          "questions": [
+            "fi10-q13",
+            "fi10-q14",
+            "fi10-q15",
+            "fi10-q16",
+            "fi10-q17",
+            "fi10-q18"
+          ],
+          "status": {
+            "content": "developed",
+            "numerical": "see-regression-evidence; not-independently-validated",
+            "academic": "not-independently-reviewed",
+            "browser": "see-module-checkpoint",
+            "coverage": "internally-mapped"
+          },
+          "lesson": "fixed-income/fi-rate-risk-return"
+        }
+      ],
+      "validation": {
+        "schema": "see-tests/curriculum-modules.test.cjs",
+        "numerical": "tests/fixed-income-foundations-numerics.test.cjs + tests/fixed-income-curves-numerics.test.cjs + tests/fixed-income-duration-numerics.test.cjs; sampled question and case recomputations, not independent academic validation",
+        "academic": "pending-independent-review",
+        "browser": "see-CURRICULUM-ROADMAP.md"
+      }
+    },
+    {
+      "level": "I",
+      "subject": "fixed-income",
+      "module": "Yield-Based Bond Duration Measures and Properties",
+      "lesson": "fixed-income/fi-yield-duration",
+      "source": "https://www.cfainstitute.org/sites/default/files/2027levelitopicoutline_online.pdf",
+      "pdfPage": 21,
+      "errataSource": "https://www.cfainstitute.org/sites/default/files/2027-cfa-program-level-1-errata-notice.pdf",
+      "outcomes": [
+        {
+          "internalId": "internal-2027-I-fi-yield-duration-a",
+          "letter": "a",
+          "summary": "Tính và diễn giải modified duration, money duration và PVBP.|Calculate and interpret modified duration, money duration and PVBP.",
+          "source": "https://www.cfainstitute.org/sites/default/files/2027levelitopicoutline_online.pdf",
+          "pdfPage": 21,
+          "sections": [
+            "fi11-definition",
+            "fi11-linear",
+            "fi11-money-section",
+            "fi11-pvbp-section",
+            "fi11-finite-section",
+            "fi11-use"
+          ],
+          "concepts": [
+            "fi11-mod",
+            "fi11-money",
+            "fi11-pvbp",
+            "fi11-approx"
+          ],
+          "formulas": [
+            "fi11-mod-formula",
+            "fi11-pct",
+            "fi11-money-formula",
+            "fi11-pvbp-formula",
+            "fi11-finite"
+          ],
+          "examples": [
+            "fi11-case-own",
+            "fi11-case-size",
+            "fi11-case-finite"
+          ],
+          "questions": [
+            "fi11-q01",
+            "fi11-q02",
+            "fi11-q03",
+            "fi11-q04",
+            "fi11-q05",
+            "fi11-q06",
+            "fi11-q13"
+          ],
+          "status": {
+            "content": "developed",
+            "numerical": "see-regression-evidence; not-independently-validated",
+            "academic": "not-independently-reviewed",
+            "browser": "see-module-checkpoint",
+            "coverage": "internally-mapped"
+          },
+          "lesson": "fixed-income/fi-yield-duration"
+        },
+        {
+          "internalId": "internal-2027-I-fi-yield-duration-b",
+          "letter": "b",
+          "summary": "Giải thích ảnh hưởng của maturity, coupon và yield tới rate risk.|Explain how maturity, coupon and yield affect rate risk.",
+          "source": "https://www.cfainstitute.org/sites/default/files/2027levelitopicoutline_online.pdf",
+          "pdfPage": 21,
+          "sections": [
+            "fi11-properties",
+            "fi11-maturity",
+            "fi11-use"
+          ],
+          "concepts": [
+            "fi11-coupon",
+            "fi11-maturity",
+            "fi11-yield"
+          ],
+          "formulas": [
+            "fi11-mod-formula"
+          ],
+          "examples": [
+            "fi11-case-exception"
+          ],
+          "questions": [
+            "fi11-q07",
+            "fi11-q08",
+            "fi11-q09",
+            "fi11-q10",
+            "fi11-q11",
+            "fi11-q12"
+          ],
+          "status": {
+            "content": "developed",
+            "numerical": "see-regression-evidence; not-independently-validated",
+            "academic": "not-independently-reviewed",
+            "browser": "see-module-checkpoint",
+            "coverage": "internally-mapped"
+          },
+          "lesson": "fixed-income/fi-yield-duration"
+        }
+      ],
+      "validation": {
+        "schema": "see-tests/curriculum-modules.test.cjs",
+        "numerical": "tests/fixed-income-foundations-numerics.test.cjs + tests/fixed-income-curves-numerics.test.cjs + tests/fixed-income-duration-numerics.test.cjs; sampled question and case recomputations, not independent academic validation",
         "academic": "pending-independent-review",
         "browser": "see-CURRICULUM-ROADMAP.md"
       }

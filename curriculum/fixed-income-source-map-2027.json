@@ -2,7 +2,7 @@
   "year": 2027,
   "level": "I",
   "checkedOn": "2026-12-01",
-  "scope": "First 9 of19 Fixed Income modules developed through Batch58:22 of51 original outcome paraphrases internally mapped. Remaining10 modules/29 outcomes pending. Development is not independent academic validation or exam-readiness certification.",
+  "scope": "First11 of19 Fixed Income modules developed through Batch60:27 of51 original outcomes internally mapped. Remaining8 modules/24 outcomes pending. Not independent academic validation or exam-readiness certification.",
   "sources": {
     "outline": {
       "title": "2027 Level I Topic Outline",
@@ -165,9 +165,11 @@
         "outline",
         "errata"
       ],
-      "development": "pending-dedicated-module",
-      "lesson": null,
-      "legacyOverview": "duration-convexity"
+      "development": "developed-and-internally-mapped",
+      "lesson": "fi-rate-risk-return",
+      "legacyOverview": "duration-convexity",
+      "background2026": "https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/interest-rate-risk-and-return",
+      "backgroundUse": "2026 conceptual background;2027 scope checked separately."
     },
     {
       "position": 11,
@@ -178,9 +180,11 @@
         "outline",
         "errata"
       ],
-      "development": "pending-dedicated-module",
-      "lesson": null,
-      "legacyOverview": "duration-convexity"
+      "development": "developed-and-internally-mapped",
+      "lesson": "fi-yield-duration",
+      "legacyOverview": "duration-convexity",
+      "background2026": "https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/yield-based-bond-duration-measures-and-properties",
+      "backgroundUse": "2026 conceptual background;2027 scope checked separately."
     },
     {
       "position": 12,
@@ -370,6 +374,16 @@
       "key": "forward-accumulation",
       "module": 9,
       "correction": "December errata pp35–36: square the first accumulation, preserve two-period factor in three-year relation; last forward factor1.012587 not1.0012587. Original cases independently recomputed."
+    },
+    {
+      "key": "horizon-sale-and-duration",
+      "module": 10,
+      "correction": "December2026 notice physicalp36: corrected duration option2.8220years; sale-price example uses7.4%, not5.4%. Original scenarios independently computed."
+    },
+    {
+      "key": "annual-duration-conversion",
+      "module": 11,
+      "correction": "December2026 physicalp37: period ModD8.86181/2=annual4.43091;80bp impact magnitude3.54472%, not3.67%. New examples use independent inputs."
     }
   ]
 }

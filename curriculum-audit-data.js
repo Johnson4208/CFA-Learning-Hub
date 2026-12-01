@@ -522,16 +522,16 @@ window.CFA_CURRICULUM_AUDIT={
         {
           "key": "fixed-income-risk",
           "title": "Interest-rate risk và return|Interest Rate Risk and Return",
-          "status": "partial",
-          "unit": "duration-convexity",
-          "next": "Chưa có module 2027 chuyên biệt; overview cũ chưa đủ xác nhận LOS.|Dedicated 2027 module pending; legacy overview does not establish LOS completion."
+          "status": "developed",
+          "unit": "fi-rate-risk-return",
+          "next": "Đã phát triển và map nội bộ; cần luyện tích lũy và kiểm định độc lập.|Developed and internally mapped; cumulative practice and independent validation remain."
         },
         {
           "key": "fixed-income-duration",
           "title": "Duration theo yield|Yield-Based Bond Duration Measures and Properties",
-          "status": "partial",
-          "unit": "duration-convexity",
-          "next": "Chưa có module 2027 chuyên biệt; overview cũ chưa đủ xác nhận LOS.|Dedicated 2027 module pending; legacy overview does not establish LOS completion."
+          "status": "developed",
+          "unit": "fi-yield-duration",
+          "next": "Đã phát triển và map nội bộ; cần luyện tích lũy và kiểm định độc lập.|Developed and internally mapped; cumulative practice and independent validation remain."
         },
         {
           "key": "fixed-income-convexity",
@@ -747,5 +747,5 @@ window.CFA_CURRICULUM_AUDIT={
     "psm": "https://www.cfainstitute.org/programs/cfa-program/candidate-resources/practical-skills-modules",
     "errata": "https://www.cfainstitute.org/programs/candidate-resources/submit-errata"
   },
-  "stage": "batch-58"
+  "stage": "batch-60"
 };
