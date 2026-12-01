@@ -1,0 +1,429 @@
+{
+  "year": 2027,
+  "level": "I",
+  "checkedOn": "2026-12-01",
+  "scope": "Source inventory for all 12 Equity modules; only modules 1–6 are developed at Batch 43. Inventory is not coverage or exam-readiness certification.",
+  "sources": {
+    "outline": {
+      "title": "2027 Level I Topic Outline",
+      "url": "https://www.cfainstitute.org/sites/default/files/2027levelitopicoutline_online.pdf",
+      "sourceType": "official-current-outline",
+      "year": 2027,
+      "level": "I",
+      "checkedOn": "2026-11-30",
+      "useNote": "Equities PDF viewer pages 15–17, zero-based browser pageno 14–16. Module titles/ordering and 37 checkbox LOS verified; this is a reference map, not evidence that the website already meets all LOS."
+    },
+    "errataIndex": {
+      "title": "CFA Program curriculum errata index",
+      "url": "https://www.cfainstitute.org/programs/candidate-resources/submit-errata",
+      "sourceType": "official-current-index",
+      "checkedOn": "2026-11-30",
+      "useNote": "The current Level I link was followed. LES corrections are weekly and downloadable notices monthly."
+    },
+    "errata": {
+      "title": "2027 Level I Curriculum Errata Notice, issue November 2026",
+      "url": "https://www.cfainstitute.org/sites/default/files/2027-cfa-program-level-1-errata-notice.pdf",
+      "sourceType": "official-current-linked-errata",
+      "year": 2027,
+      "level": "I",
+      "checkedOn": "2026-11-30",
+      "useNote": "43-page notice linked from the live errata index on 30 Nov 2026; Equities complete section pages 25–27. Five unique entries across modules 6–8."
+    },
+    "oldErrata": {
+      "title": "2027 Level I Curriculum Errata Notice, issue September 2026",
+      "url": "https://www.cfainstitute.org/sites/default/files/docs/programs/cfa-program/candidate-resources/2027-cfa-program-level-1-notice.pdf",
+      "sourceType": "official-older-notice",
+      "year": 2027,
+      "level": "I",
+      "checkedOn": "2026-11-30",
+      "useNote": "Still accessible but superseded by the current index's November URL; do not describe this older file as latest."
+    },
+    "overview": {
+      "title": "Overview of Equity Securities",
+      "url": "https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/overview-equity-securities",
+      "sourceType": "official-public-refresher",
+      "year": 2026,
+      "level": "I",
+      "checkedOn": "2026-11-30",
+      "useNote": "Related background for 2027 modules 1–2, not the new module titles or a complete 2027 crosswalk. Private securities can have restricted secondary transactions; do not universalize the older summary's simplified private-market statement."
+    },
+    "indexes": {
+      "title": "Security Market Indexes",
+      "url": "https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/security-market-indexes",
+      "sourceType": "official-public-refresher",
+      "year": 2026,
+      "level": "I",
+      "checkedOn": "2026-11-30",
+      "useNote": "Related index background. This older module's full calculation scope should not be imported as 2027 Equities LOS; use the 2027 outline for scope."
+    },
+    "valueTools": {
+      "title": "Equity Valuation: Concepts and Basic Tools",
+      "url": "https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/equity-valuation-concepts-basic-tools",
+      "sourceType": "official-public-refresher",
+      "year": 2026,
+      "level": "I",
+      "checkedOn": "2026-11-30",
+      "useNote": "Related old bundled module, not an exact counterpart to the new 2027 modules 4–8."
+    },
+    "fcff": {
+      "title": "Free Cash Flow Valuation",
+      "url": "https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/free-cash-flow-valuation",
+      "sourceType": "official-public-refresher",
+      "year": 2026,
+      "level": "II",
+      "checkedOn": "2026-11-30",
+      "useNote": "Supplemental technical source, explicitly 2026 Level II, not 2027 Level I official scope."
+    },
+    "multiples": {
+      "title": "Market-Based Valuation: Price and Enterprise Value Multiples",
+      "url": "https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/market-based-valuation-price-enterprise-value-multiples",
+      "sourceType": "official-public-refresher",
+      "year": 2026,
+      "level": "II",
+      "checkedOn": "2026-11-30",
+      "useNote": "Supplemental technical source, explicitly 2026 Level II."
+    },
+    "industry": {
+      "title": "Industry and Competitive Analysis",
+      "url": "https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/industry-and-competitive-analysis",
+      "sourceType": "official-public-refresher",
+      "year": 2026,
+      "level": "I",
+      "checkedOn": "2026-11-30",
+      "useNote": "Same broad subject, but 2026 has five LOS versus four in 2027; company strategy now maps to 2027 module 10."
+    },
+    "company": {
+      "title": "Company Analysis: Past and Present",
+      "url": "https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/company-analysis-past-and-present",
+      "sourceType": "official-public-refresher",
+      "year": 2026,
+      "level": "I",
+      "checkedOn": "2026-11-30",
+      "useNote": "Older title is Past and Present, not the 2027 Past, Present, and Future; partial supporting crosswalk only."
+    },
+    "forecasting": {
+      "title": "Company Analysis: Forecasting",
+      "url": "https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/company-analysis-forecasting",
+      "sourceType": "official-public-refresher",
+      "year": 2026,
+      "level": "I",
+      "checkedOn": "2026-11-30",
+      "useNote": "Related forecast-driver background, not the title or LOS count of 2027 module 8."
+    },
+    "reports": {
+      "title": "Equity Valuation: Applications and Processes",
+      "url": "https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/equity-valuation-applications-and-processes",
+      "sourceType": "official-public-refresher",
+      "year": 2026,
+      "level": "II",
+      "checkedOn": "2026-11-30",
+      "useNote": "Supplemental research-process/report source, explicitly 2026 Level II."
+    },
+    "capm": {
+      "title": "Portfolio Risk and Return: Part II",
+      "url": "https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/portfolio-risk-return-part-2",
+      "sourceType": "official-public-refresher",
+      "year": 2026,
+      "level": "I",
+      "checkedOn": "2026-11-30",
+      "useNote": "2026 Level I Portfolio Management supporting source; not titled 2027 Equities module 12."
+    },
+    "factors": {
+      "title": "Using Multifactor Models",
+      "url": "https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/using-multifactor-models",
+      "sourceType": "official-public-refresher",
+      "year": 2026,
+      "level": "II",
+      "checkedOn": "2026-11-30",
+      "useNote": "2026 Level II Portfolio Management supplemental APT/factor source. Do not label its advanced calculations as required by the 2027 Level I describe LOS."
+    },
+    "oecdShareholders": {
+      "title": "G20/OECD Principles of Corporate Governance 2023, chapter II",
+      "url": "https://www.oecd.org/en/publications/g20-oecd-principles-of-corporate-governance-2023_ed750b30-en/full-report/component-5.html",
+      "sourceType": "primary-policy",
+      "year": 2023,
+      "checkedOn": "2026-11-30",
+      "useNote": "Shareholder economic/voting rights, class treatment, meetings, ownership records and material changes. General principles, not a substitute for an issuer's governing documents and local law."
+    },
+    "oecdVoting": {
+      "title": "G20/OECD Principles of Corporate Governance 2023, chapter III",
+      "url": "https://www.oecd.org/en/publications/g20-oecd-principles-of-corporate-governance-2023_ed750b30-en/full-report/component-6.html",
+      "sourceType": "primary-policy",
+      "year": 2023,
+      "checkedOn": "2026-11-30",
+      "useNote": "Institutional voting/engagement, delegation chain, proxy advisers and conflicts."
+    },
+    "secVenues": {
+      "title": "Market Participants",
+      "url": "https://www.investor.gov/introduction-investing/investing-basics/how-stock-markets-work/market-participants",
+      "sourceType": "primary-regulator",
+      "checkedOn": "2026-11-30",
+      "useNote": "US-specific exchange and ATS regulatory roles; off-exchange trading of a listed stock does not turn that stock into an unlisted security."
+    },
+    "secExecution": {
+      "title": "Executing an Order",
+      "url": "https://www.investor.gov/introduction-investing/investing-basics/how-stock-markets-work/executing-order",
+      "sourceType": "primary-regulator",
+      "checkedOn": "2026-11-30",
+      "useNote": "Routing, market makers, ECNs, internalization, execution price/depth and best-execution considerations; US illustrations."
+    },
+    "finraExDate": {
+      "title": "FINRA Rule 11140",
+      "url": "https://www.finra.org/rules-guidance/rulebooks/finra-rules/11140",
+      "sourceType": "primary-current-rule",
+      "checkedOn": "2026-11-30",
+      "useNote": "Current rule effective 28 May 2024: ordinary distributions below 25%, timely definitive information and a business-day record date normally have ex-date equal to record date. Large distributions, ADRs/foreign shares and late information have separate treatment."
+    },
+    "secReverseSplit": {
+      "title": "Reverse Stock Splits",
+      "url": "https://www.investor.gov/introduction-investing/investing-basics/glossary/reverse-stock-splits",
+      "sourceType": "primary-regulator",
+      "checkedOn": "2026-11-30",
+      "useNote": "Mechanical share consolidation, issuer motives, fractional cash-outs and legal jurisdiction caveats; market price may subsequently move."
+    },
+    "ias33": {
+      "title": "IAS 33 Earnings per Share",
+      "url": "https://www.ifrs.org/issued-standards/list-of-standards/ias-33-earnings-per-share/",
+      "sourceType": "primary-accounting-standard",
+      "checkedOn": "2026-11-30",
+      "useNote": "EPS attributable to ordinary parent shareholders, weighted-average denominators and dilution; do not mix consolidated enterprise flows with parent-only equity claims."
+    },
+    "residualIncome": {
+      "title": "Residual Income Valuation",
+      "url": "https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/residual-income-valuation",
+      "sourceType": "official-public-refresher",
+      "year": 2026,
+      "level": "II",
+      "checkedOn": "2026-11-30",
+      "useNote": "Supplemental residual-income accounting/valuation reference, explicitly 2026 Level II; not an exact 2027 Level I module."
+    }
+  },
+  "modules": [
+    {
+      "position": 1,
+      "title": "Equity Instrument Features",
+      "pdfPage": 15,
+      "sourceKeys": [
+        "outline",
+        "overview"
+      ],
+      "outcomeCount": 2,
+      "development": "developed-and-internally-mapped",
+      "lesson": "equity-instrument-features"
+    },
+    {
+      "position": 2,
+      "title": "Equity Jurisdictions, Classes, and the Voting Process",
+      "pdfPage": 15,
+      "sourceKeys": [
+        "outline",
+        "overview",
+        "oecdShareholders",
+        "oecdVoting"
+      ],
+      "outcomeCount": 2,
+      "development": "developed-and-internally-mapped",
+      "lesson": "equity-jurisdictions-voting"
+    },
+    {
+      "position": 3,
+      "title": "Equity Issuance and Trading",
+      "pdfPage": 15,
+      "sourceKeys": [
+        "outline",
+        "secVenues",
+        "secExecution",
+        "indexes"
+      ],
+      "outcomeCount": 4,
+      "development": "developed-and-internally-mapped",
+      "lesson": "equity-issuance-trading"
+    },
+    {
+      "position": 4,
+      "title": "Sources of Equity Returns",
+      "pdfPage": 16,
+      "sourceKeys": [
+        "outline",
+        "valueTools",
+        "finraExDate",
+        "secReverseSplit",
+        "ias33"
+      ],
+      "outcomeCount": 3,
+      "development": "developed-and-internally-mapped",
+      "lesson": "sources-equity-returns"
+    },
+    {
+      "position": 5,
+      "title": "Introduction to Equity Valuation",
+      "pdfPage": 16,
+      "sourceKeys": [
+        "outline",
+        "valueTools",
+        "multiples"
+      ],
+      "outcomeCount": 3,
+      "development": "developed-and-internally-mapped",
+      "lesson": "intro-equity-valuation"
+    },
+    {
+      "position": 6,
+      "title": "Discounted Cash Flow (DCF) and Growth Models",
+      "pdfPage": 16,
+      "sourceKeys": [
+        "outline",
+        "valueTools",
+        "fcff",
+        "errata",
+        "residualIncome"
+      ],
+      "outcomeCount": 4,
+      "development": "developed-and-internally-mapped",
+      "lesson": "dcf-growth-models"
+    },
+    {
+      "position": 7,
+      "title": "Relative Value Equity Valuation Approaches",
+      "pdfPage": 16,
+      "sourceKeys": [
+        "outline",
+        "multiples",
+        "valueTools",
+        "errata"
+      ],
+      "outcomeCount": 4,
+      "development": "pending-dedicated-module",
+      "lesson": null
+    },
+    {
+      "position": 8,
+      "title": "Financial Statement Forecasting in Equity Valuation",
+      "pdfPage": 16,
+      "sourceKeys": [
+        "outline",
+        "forecasting",
+        "fcff",
+        "valueTools",
+        "errata"
+      ],
+      "outcomeCount": 3,
+      "development": "pending-dedicated-module",
+      "lesson": null
+    },
+    {
+      "position": 9,
+      "title": "Industry and Competitive Analysis",
+      "pdfPage": 17,
+      "sourceKeys": [
+        "outline",
+        "industry"
+      ],
+      "outcomeCount": 4,
+      "development": "pending-dedicated-module",
+      "lesson": null
+    },
+    {
+      "position": 10,
+      "title": "Company Analysis: Past, Present, and Future",
+      "pdfPage": 17,
+      "sourceKeys": [
+        "outline",
+        "company",
+        "industry",
+        "forecasting"
+      ],
+      "outcomeCount": 3,
+      "development": "pending-dedicated-module",
+      "lesson": null
+    },
+    {
+      "position": 11,
+      "title": "Equity Analyst Research Reports",
+      "pdfPage": 17,
+      "sourceKeys": [
+        "outline",
+        "reports",
+        "company",
+        "forecasting"
+      ],
+      "outcomeCount": 3,
+      "development": "pending-dedicated-module",
+      "lesson": null
+    },
+    {
+      "position": 12,
+      "title": "The Capital Asset Pricing Model, Market Model, and Other Factor-Based Equity Models",
+      "pdfPage": 17,
+      "sourceKeys": [
+        "outline",
+        "capm",
+        "factors",
+        "errata"
+      ],
+      "outcomeCount": 2,
+      "development": "pending-dedicated-module",
+      "lesson": null
+    }
+  ],
+  "criticalCorrections": [
+    {
+      "priority": "blocking-if-present",
+      "modules": [
+        6
+      ],
+      "sourceKey": "errata",
+      "point": "Standard FCFE measures available equity cash flow; buybacks/share issuance do not directly enter its calculation and retained available cash does not reduce it."
+    },
+    {
+      "priority": "blocking-if-present",
+      "modules": [
+        7,
+        12
+      ],
+      "sourceKey": "errata",
+      "point": "Beta is rho×sigma_stock/sigma_market, not correlation alone. The October 2026 correction is absent from the old September notice."
+    },
+    {
+      "priority": "blocking-if-present",
+      "modules": [
+        8
+      ],
+      "sourceKey": "errata",
+      "point": "Keep expense-growth Equation 5 and asset-growth Equation 6 separate. Three October 2026 entries fix cross-references on curriculum p 293."
+    },
+    {
+      "priority": "blocking-if-present",
+      "modules": [
+        4
+      ],
+      "sourceKey": "finraExDate",
+      "point": "Do not teach the normal US ex-dividend date as universally one business day before record date. Specify the current T+1 ordinary-distribution conditions and exceptions."
+    },
+    {
+      "priority": "coverage-risk",
+      "modules": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "sourceKey": "outline",
+      "point": "2027 Equities has 12 modules/37 LOS, including dedicated voting, research-reports and factor-model modules. An eight-module 2026 layout is not complete 2027 alignment."
+    }
+  ],
+  "limitations": [
+    "Earlier-year refresher readings support concepts, not the current-year scope.",
+    "Supplementary Level II mechanics are labeled and are not imported as additional Level I LOS.",
+    "Outcome wording is paraphrased; local IDs are not official identifiers.",
+    "No independent academic certification or examination readiness claim."
+  ]
+}

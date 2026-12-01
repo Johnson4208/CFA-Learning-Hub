@@ -10,7 +10,7 @@
       "lesson": "economics/fiscal-policy",
       "source": "https://www.cfainstitute.org/sites/default/files/2027levelitopicoutline_online.pdf",
       "pdfPage": 6,
-      "errataSource": "https://www.cfainstitute.org/sites/default/files/docs/programs/cfa-program/candidate-resources/2027-cfa-program-level-1-notice.pdf",
+      "errataSource": "https://www.cfainstitute.org/sites/default/files/2027-cfa-program-level-1-errata-notice.pdf",
       "outcomes": [
         {
           "internalId": "internal-2027-I-fiscal-policy-a",
@@ -192,7 +192,7 @@
       "lesson": "economics/monetary-policy",
       "source": "https://www.cfainstitute.org/sites/default/files/2027levelitopicoutline_online.pdf",
       "pdfPage": 6,
-      "errataSource": "https://www.cfainstitute.org/sites/default/files/docs/programs/cfa-program/candidate-resources/2027-cfa-program-level-1-notice.pdf",
+      "errataSource": "https://www.cfainstitute.org/sites/default/files/2027-cfa-program-level-1-errata-notice.pdf",
       "outcomes": [
         {
           "internalId": "internal-2027-I-monetary-policy-a",
@@ -370,7 +370,7 @@
       "lesson": "economics/geopolitics",
       "source": "https://www.cfainstitute.org/sites/default/files/2027levelitopicoutline_online.pdf",
       "pdfPage": 6,
-      "errataSource": "https://www.cfainstitute.org/sites/default/files/docs/programs/cfa-program/candidate-resources/2027-cfa-program-level-1-notice.pdf",
+      "errataSource": "https://www.cfainstitute.org/sites/default/files/2027-cfa-program-level-1-errata-notice.pdf",
       "outcomes": [
         {
           "internalId": "internal-2027-I-geopolitics-a",
@@ -599,7 +599,7 @@
       "lesson": "economics/international-trade",
       "source": "https://www.cfainstitute.org/sites/default/files/2027levelitopicoutline_online.pdf",
       "pdfPage": 6,
-      "errataSource": "https://www.cfainstitute.org/sites/default/files/docs/programs/cfa-program/candidate-resources/2027-cfa-program-level-1-notice.pdf",
+      "errataSource": "https://www.cfainstitute.org/sites/default/files/2027-cfa-program-level-1-errata-notice.pdf",
       "outcomes": [
         {
           "internalId": "internal-2027-I-international-trade-a",
@@ -740,7 +740,7 @@
       "lesson": "economics/capital-flows-fx",
       "source": "https://www.cfainstitute.org/sites/default/files/2027levelitopicoutline_online.pdf",
       "pdfPage": 6,
-      "errataSource": "https://www.cfainstitute.org/sites/default/files/docs/programs/cfa-program/candidate-resources/2027-cfa-program-level-1-notice.pdf",
+      "errataSource": "https://www.cfainstitute.org/sites/default/files/2027-cfa-program-level-1-errata-notice.pdf",
       "outcomes": [
         {
           "internalId": "internal-2027-I-capital-flows-fx-a",
@@ -884,7 +884,7 @@
       "lesson": "economics/exchange-rate-calculations",
       "source": "https://www.cfainstitute.org/sites/default/files/2027levelitopicoutline_online.pdf",
       "pdfPage": 7,
-      "errataSource": "https://www.cfainstitute.org/sites/default/files/docs/programs/cfa-program/candidate-resources/2027-cfa-program-level-1-notice.pdf",
+      "errataSource": "https://www.cfainstitute.org/sites/default/files/2027-cfa-program-level-1-errata-notice.pdf",
       "outcomes": [
         {
           "internalId": "internal-2027-I-exchange-rate-calculations-a",
@@ -1005,7 +1005,7 @@
       "lesson": "corporate-finance/organizational-forms",
       "source": "https://www.cfainstitute.org/sites/default/files/2027levelitopicoutline_online.pdf",
       "pdfPage": 9,
-      "errataSource": "https://www.cfainstitute.org/sites/default/files/docs/programs/cfa-program/candidate-resources/2027-cfa-program-level-1-notice.pdf",
+      "errataSource": "https://www.cfainstitute.org/sites/default/files/2027-cfa-program-level-1-errata-notice.pdf",
       "outcomes": [
         {
           "internalId": "internal-2027-I-organizational-forms-a",
@@ -1161,7 +1161,7 @@
       "lesson": "corporate-finance/investors-stakeholders",
       "source": "https://www.cfainstitute.org/sites/default/files/2027levelitopicoutline_online.pdf",
       "pdfPage": 9,
-      "errataSource": "https://www.cfainstitute.org/sites/default/files/docs/programs/cfa-program/candidate-resources/2027-cfa-program-level-1-notice.pdf",
+      "errataSource": "https://www.cfainstitute.org/sites/default/files/2027-cfa-program-level-1-errata-notice.pdf",
       "outcomes": [
         {
           "internalId": "internal-2027-I-investors-stakeholders-a",
@@ -1309,7 +1309,7 @@
       "lesson": "corporate-finance/corporate-governance",
       "source": "https://www.cfainstitute.org/sites/default/files/2027levelitopicoutline_online.pdf",
       "pdfPage": 9,
-      "errataSource": "https://www.cfainstitute.org/sites/default/files/docs/programs/cfa-program/candidate-resources/2027-cfa-program-level-1-notice.pdf",
+      "errataSource": "https://www.cfainstitute.org/sites/default/files/2027-cfa-program-level-1-errata-notice.pdf",
       "outcomes": [
         {
           "internalId": "internal-2027-I-corporate-governance-a",
@@ -1456,7 +1456,7 @@
       "lesson": "corporate-finance/working-capital-liquidity",
       "source": "https://www.cfainstitute.org/sites/default/files/2027levelitopicoutline_online.pdf",
       "pdfPage": 10,
-      "errataSource": "https://www.cfainstitute.org/sites/default/files/docs/programs/cfa-program/candidate-resources/2027-cfa-program-level-1-notice.pdf",
+      "errataSource": "https://www.cfainstitute.org/sites/default/files/2027-cfa-program-level-1-errata-notice.pdf",
       "outcomes": [
         {
           "internalId": "internal-2027-I-working-capital-liquidity-a",
@@ -1613,7 +1613,7 @@
       "lesson": "corporate-finance/capital-investments-allocation",
       "source": "https://www.cfainstitute.org/sites/default/files/2027levelitopicoutline_online.pdf",
       "pdfPage": 10,
-      "errataSource": "https://www.cfainstitute.org/sites/default/files/docs/programs/cfa-program/candidate-resources/2027-cfa-program-level-1-notice.pdf",
+      "errataSource": "https://www.cfainstitute.org/sites/default/files/2027-cfa-program-level-1-errata-notice.pdf",
       "outcomes": [
         {
           "internalId": "internal-2027-I-capital-investments-allocation-a",
@@ -1795,7 +1795,7 @@
       "lesson": "corporate-finance/capital-structure",
       "source": "https://www.cfainstitute.org/sites/default/files/2027levelitopicoutline_online.pdf",
       "pdfPage": 10,
-      "errataSource": "https://www.cfainstitute.org/sites/default/files/docs/programs/cfa-program/candidate-resources/2027-cfa-program-level-1-notice.pdf",
+      "errataSource": "https://www.cfainstitute.org/sites/default/files/2027-cfa-program-level-1-errata-notice.pdf",
       "outcomes": [
         {
           "internalId": "internal-2027-I-capital-structure-a",
@@ -1977,7 +1977,7 @@
       "lesson": "corporate-finance/business-models",
       "source": "https://www.cfainstitute.org/sites/default/files/2027levelitopicoutline_online.pdf",
       "pdfPage": 10,
-      "errataSource": "https://www.cfainstitute.org/sites/default/files/docs/programs/cfa-program/candidate-resources/2027-cfa-program-level-1-notice.pdf",
+      "errataSource": "https://www.cfainstitute.org/sites/default/files/2027-cfa-program-level-1-errata-notice.pdf",
       "outcomes": [
         {
           "internalId": "internal-2027-I-business-models-a",
@@ -2087,6 +2087,832 @@
       "validation": {
         "schema": "see-tests/curriculum-modules.test.cjs",
         "numerical": "tests/corporate-numerics.test.cjs; sampled question and case recomputations, not independent academic validation",
+        "academic": "pending-independent-review",
+        "browser": "see-CURRICULUM-ROADMAP.md"
+      }
+    },
+    {
+      "level": "I",
+      "subject": "equity",
+      "module": "Equity Instrument Features",
+      "lesson": "equity/equity-instrument-features",
+      "source": "https://www.cfainstitute.org/sites/default/files/2027levelitopicoutline_online.pdf",
+      "pdfPage": 15,
+      "errataSource": "https://www.cfainstitute.org/sites/default/files/2027-cfa-program-level-1-errata-notice.pdf",
+      "outcomes": [
+        {
+          "internalId": "internal-2027-I-equity-instrument-features-a",
+          "letter": "a",
+          "summary": "Phân biệt công cụ vốn chủ theo quyền, dòng tiền và điều kiện đi kèm.|Distinguish equity instruments by rights, cash flows and contractual features.",
+          "source": "https://www.cfainstitute.org/sites/default/files/2027levelitopicoutline_online.pdf",
+          "pdfPage": 15,
+          "sections": [
+            "ef-contract",
+            "ef-waterfall",
+            "ef-preference",
+            "ef-contingencies",
+            "ef-wrapper",
+            "ef-checklist"
+          ],
+          "concepts": [
+            "ef-common",
+            "ef-preferred",
+            "ef-residual",
+            "ef-convertible"
+          ],
+          "formulas": [
+            "ef-payoff",
+            "ef-preferred-dividend"
+          ],
+          "examples": [
+            "ef-waterfall-case"
+          ],
+          "questions": [
+            "ef-q01",
+            "ef-q02",
+            "ef-q03",
+            "ef-q04",
+            "ef-q05",
+            "ef-q06"
+          ],
+          "status": {
+            "content": "developed",
+            "numerical": "see-regression-evidence; not-independently-validated",
+            "academic": "not-independently-reviewed",
+            "browser": "see-module-checkpoint",
+            "coverage": "internally-mapped"
+          },
+          "lesson": "equity/equity-instrument-features"
+        },
+        {
+          "internalId": "internal-2027-I-equity-instrument-features-b",
+          "letter": "b",
+          "summary": "Đánh giá khác biệt giữa cổ phần giao dịch công khai và cổ phần tư nhân.|Evaluate differences between publicly traded and private equity.",
+          "source": "https://www.cfainstitute.org/sites/default/files/2027levelitopicoutline_online.pdf",
+          "pdfPage": 15,
+          "sections": [
+            "ef-wrapper",
+            "ef-public-private",
+            "ef-dilution-section",
+            "ef-checklist"
+          ],
+          "concepts": [
+            "ef-private",
+            "ef-listing",
+            "ef-dilution"
+          ],
+          "formulas": [
+            "ef-ownership"
+          ],
+          "examples": [
+            "ef-round-case"
+          ],
+          "questions": [
+            "ef-q07",
+            "ef-q08",
+            "ef-q09",
+            "ef-q10",
+            "ef-q11",
+            "ef-q12"
+          ],
+          "status": {
+            "content": "developed",
+            "numerical": "see-regression-evidence; not-independently-validated",
+            "academic": "not-independently-reviewed",
+            "browser": "see-module-checkpoint",
+            "coverage": "internally-mapped"
+          },
+          "lesson": "equity/equity-instrument-features"
+        }
+      ],
+      "validation": {
+        "schema": "see-tests/curriculum-modules.test.cjs",
+        "numerical": "tests/equity-numerics.test.cjs; sampled question and case recomputations, not independent academic validation",
+        "academic": "pending-independent-review",
+        "browser": "see-CURRICULUM-ROADMAP.md"
+      }
+    },
+    {
+      "level": "I",
+      "subject": "equity",
+      "module": "Equity Jurisdictions, Classes, and the Voting Process",
+      "lesson": "equity/equity-jurisdictions-voting",
+      "source": "https://www.cfainstitute.org/sites/default/files/2027levelitopicoutline_online.pdf",
+      "pdfPage": 15,
+      "errataSource": "https://www.cfainstitute.org/sites/default/files/2027-cfa-program-level-1-errata-notice.pdf",
+      "outcomes": [
+        {
+          "internalId": "internal-2027-I-equity-jurisdictions-voting-a",
+          "letter": "a",
+          "summary": "Phân tích quyền kinh tế và biểu quyết theo lớp cổ phần và khuôn khổ áp dụng.|Analyze economic and voting rights across classes and applicable jurisdictions.",
+          "source": "https://www.cfainstitute.org/sites/default/files/2027levelitopicoutline_online.pdf",
+          "pdfPage": 15,
+          "sections": [
+            "ev-class-section",
+            "ev-jurisdiction-section",
+            "ev-protection",
+            "ev-case-use"
+          ],
+          "concepts": [
+            "ev-class",
+            "ev-dual",
+            "ev-jurisdiction"
+          ],
+          "formulas": [
+            "ev-vote-share"
+          ],
+          "examples": [
+            "ev-vote-case"
+          ],
+          "questions": [
+            "ev-q01",
+            "ev-q02",
+            "ev-q03",
+            "ev-q04",
+            "ev-q05",
+            "ev-q06"
+          ],
+          "status": {
+            "content": "developed",
+            "numerical": "see-regression-evidence; not-independently-validated",
+            "academic": "not-independently-reviewed",
+            "browser": "see-module-checkpoint",
+            "coverage": "internally-mapped"
+          },
+          "lesson": "equity/equity-jurisdictions-voting"
+        },
+        {
+          "internalId": "internal-2027-I-equity-jurisdictions-voting-b",
+          "letter": "b",
+          "summary": "Theo dõi quy trình biểu quyết và trách nhiệm của các bên trong chuỗi ủy quyền.|Trace voting procedures and responsibilities along the proxy chain.",
+          "source": "https://www.cfainstitute.org/sites/default/files/2027levelitopicoutline_online.pdf",
+          "pdfPage": 15,
+          "sections": [
+            "ev-chain",
+            "ev-roles",
+            "ev-workflow",
+            "ev-loan-section",
+            "ev-case-use"
+          ],
+          "concepts": [
+            "ev-proxy",
+            "ev-beneficial",
+            "ev-advisor",
+            "ev-lending"
+          ],
+          "formulas": [
+            "ev-unvoted"
+          ],
+          "examples": [
+            "ev-recall-case"
+          ],
+          "questions": [
+            "ev-q07",
+            "ev-q08",
+            "ev-q09",
+            "ev-q10",
+            "ev-q11",
+            "ev-q12"
+          ],
+          "status": {
+            "content": "developed",
+            "numerical": "see-regression-evidence; not-independently-validated",
+            "academic": "not-independently-reviewed",
+            "browser": "see-module-checkpoint",
+            "coverage": "internally-mapped"
+          },
+          "lesson": "equity/equity-jurisdictions-voting"
+        }
+      ],
+      "validation": {
+        "schema": "see-tests/curriculum-modules.test.cjs",
+        "numerical": "tests/equity-numerics.test.cjs; sampled question and case recomputations, not independent academic validation",
+        "academic": "pending-independent-review",
+        "browser": "see-CURRICULUM-ROADMAP.md"
+      }
+    },
+    {
+      "level": "I",
+      "subject": "equity",
+      "module": "Equity Issuance and Trading",
+      "lesson": "equity/equity-issuance-trading",
+      "source": "https://www.cfainstitute.org/sites/default/files/2027levelitopicoutline_online.pdf",
+      "pdfPage": 15,
+      "errataSource": "https://www.cfainstitute.org/sites/default/files/2027-cfa-program-level-1-errata-notice.pdf",
+      "outcomes": [
+        {
+          "internalId": "internal-2027-I-equity-issuance-trading-a",
+          "letter": "a",
+          "summary": "Giải thích chức năng của phát hành sơ cấp và giao dịch thứ cấp.|Explain primary issuance and secondary market functions.",
+          "source": "https://www.cfainstitute.org/sites/default/files/2027levelitopicoutline_online.pdf",
+          "pdfPage": 15,
+          "sections": [
+            "et-funding",
+            "et-use"
+          ],
+          "concepts": [
+            "et-primary",
+            "et-secondary"
+          ],
+          "formulas": [
+            "et-proceeds"
+          ],
+          "examples": [
+            "et-offer-case"
+          ],
+          "questions": [
+            "et-q01",
+            "et-q02",
+            "et-q03",
+            "et-q04",
+            "et-q05",
+            "et-q06"
+          ],
+          "status": {
+            "content": "developed",
+            "numerical": "see-regression-evidence; not-independently-validated",
+            "academic": "not-independently-reviewed",
+            "browser": "see-module-checkpoint",
+            "coverage": "internally-mapped"
+          },
+          "lesson": "equity/equity-issuance-trading"
+        },
+        {
+          "internalId": "internal-2027-I-equity-issuance-trading-b",
+          "letter": "b",
+          "summary": "So sánh giao dịch trên sở, ngoài sở và qua mạng lưới OTC.|Compare exchange, off-exchange and OTC trading.",
+          "source": "https://www.cfainstitute.org/sites/default/files/2027levelitopicoutline_online.pdf",
+          "pdfPage": 15,
+          "sections": [
+            "et-venue-section",
+            "et-orders",
+            "et-use"
+          ],
+          "concepts": [
+            "et-venue",
+            "et-limit",
+            "et-market"
+          ],
+          "formulas": [
+            "et-spread"
+          ],
+          "examples": [
+            "et-offer-case"
+          ],
+          "questions": [
+            "et-q07",
+            "et-q08",
+            "et-q09",
+            "et-q10",
+            "et-q11",
+            "et-q12"
+          ],
+          "status": {
+            "content": "developed",
+            "numerical": "see-regression-evidence; not-independently-validated",
+            "academic": "not-independently-reviewed",
+            "browser": "see-module-checkpoint",
+            "coverage": "internally-mapped"
+          },
+          "lesson": "equity/equity-issuance-trading"
+        },
+        {
+          "internalId": "internal-2027-I-equity-issuance-trading-c",
+          "letter": "c",
+          "summary": "Đo lường thanh khoản bằng float, ADV và các chỉ báo thực hiện lệnh.|Measure liquidity through float, ADV and execution indicators.",
+          "source": "https://www.cfainstitute.org/sites/default/files/2027levelitopicoutline_online.pdf",
+          "pdfPage": 15,
+          "sections": [
+            "et-orders",
+            "et-float-section",
+            "et-adv-section",
+            "et-use"
+          ],
+          "concepts": [
+            "et-float",
+            "et-adv",
+            "et-impact"
+          ],
+          "formulas": [
+            "et-free-float",
+            "et-adv-formula",
+            "et-days"
+          ],
+          "examples": [
+            "et-liquidate-case"
+          ],
+          "questions": [
+            "et-q13",
+            "et-q14",
+            "et-q15",
+            "et-q16",
+            "et-q17",
+            "et-q18"
+          ],
+          "status": {
+            "content": "developed",
+            "numerical": "see-regression-evidence; not-independently-validated",
+            "academic": "not-independently-reviewed",
+            "browser": "see-module-checkpoint",
+            "coverage": "internally-mapped"
+          },
+          "lesson": "equity/equity-issuance-trading"
+        },
+        {
+          "internalId": "internal-2027-I-equity-issuance-trading-d",
+          "letter": "d",
+          "summary": "Phân biệt cách xây dựng và diễn giải chỉ số cổ phiếu.|Distinguish equity index construction and interpretation.",
+          "source": "https://www.cfainstitute.org/sites/default/files/2027levelitopicoutline_online.pdf",
+          "pdfPage": 15,
+          "sections": [
+            "et-index-section",
+            "et-universe",
+            "et-divisor",
+            "et-use"
+          ],
+          "concepts": [
+            "et-index"
+          ],
+          "formulas": [
+            "et-index-return"
+          ],
+          "examples": [
+            "et-index-case"
+          ],
+          "questions": [
+            "et-q19",
+            "et-q20",
+            "et-q21",
+            "et-q22",
+            "et-q23",
+            "et-q24"
+          ],
+          "status": {
+            "content": "developed",
+            "numerical": "see-regression-evidence; not-independently-validated",
+            "academic": "not-independently-reviewed",
+            "browser": "see-module-checkpoint",
+            "coverage": "internally-mapped"
+          },
+          "lesson": "equity/equity-issuance-trading"
+        }
+      ],
+      "validation": {
+        "schema": "see-tests/curriculum-modules.test.cjs",
+        "numerical": "tests/equity-numerics.test.cjs; sampled question and case recomputations, not independent academic validation",
+        "academic": "pending-independent-review",
+        "browser": "see-CURRICULUM-ROADMAP.md"
+      }
+    },
+    {
+      "level": "I",
+      "subject": "equity",
+      "module": "Sources of Equity Returns",
+      "lesson": "equity/equity-returns",
+      "source": "https://www.cfainstitute.org/sites/default/files/2027levelitopicoutline_online.pdf",
+      "pdfPage": 16,
+      "errataSource": "https://www.cfainstitute.org/sites/default/files/2027-cfa-program-level-1-errata-notice.pdf",
+      "outcomes": [
+        {
+          "internalId": "internal-2027-I-equity-returns-a",
+          "letter": "a",
+          "summary": "Phân tích cổ tức, mua lại và chia tách cổ phần cùng mục đích sử dụng.|Analyze dividends, repurchases and share splits and their uses.",
+          "source": "https://www.cfainstitute.org/sites/default/files/2027levelitopicoutline_online.pdf",
+          "pdfPage": 16,
+          "sections": [
+            "er-cash",
+            "er-buybacks",
+            "er-splits",
+            "er-use"
+          ],
+          "concepts": [
+            "er-dividend",
+            "er-repurchase",
+            "er-split"
+          ],
+          "formulas": [
+            "er-split-count",
+            "er-buyback"
+          ],
+          "examples": [
+            "er-dividend-case",
+            "er-split-case",
+            "er-buyback-case"
+          ],
+          "questions": [
+            "er-q01",
+            "er-q02",
+            "er-q03",
+            "er-q04",
+            "er-q05",
+            "er-q06"
+          ],
+          "status": {
+            "content": "developed",
+            "numerical": "see-regression-evidence; not-independently-validated",
+            "academic": "not-independently-reviewed",
+            "browser": "see-module-checkpoint",
+            "coverage": "internally-mapped"
+          },
+          "lesson": "equity/equity-returns"
+        },
+        {
+          "internalId": "internal-2027-I-equity-returns-b",
+          "letter": "b",
+          "summary": "Theo dõi các mốc xác định quyền và thanh toán cổ tức.|Trace dividend entitlement and payment chronology.",
+          "source": "https://www.cfainstitute.org/sites/default/files/2027levelitopicoutline_online.pdf",
+          "pdfPage": 16,
+          "sections": [
+            "er-dates",
+            "er-current-rule"
+          ],
+          "concepts": [
+            "er-exdate",
+            "er-record"
+          ],
+          "formulas": [],
+          "examples": [
+            "er-dividend-case"
+          ],
+          "questions": [
+            "er-q07",
+            "er-q08",
+            "er-q09",
+            "er-q10",
+            "er-q11",
+            "er-q12"
+          ],
+          "status": {
+            "content": "developed",
+            "numerical": "see-regression-evidence; not-independently-validated",
+            "academic": "not-independently-reviewed",
+            "browser": "see-module-checkpoint",
+            "coverage": "internally-mapped"
+          },
+          "lesson": "equity/equity-returns"
+        },
+        {
+          "internalId": "internal-2027-I-equity-returns-c",
+          "letter": "c",
+          "summary": "Tính và diễn giải lợi suất giá và tổng lợi suất.|Calculate and interpret price and total returns.",
+          "source": "https://www.cfainstitute.org/sites/default/files/2027levelitopicoutline_online.pdf",
+          "pdfPage": 16,
+          "sections": [
+            "er-returns-section",
+            "er-use"
+          ],
+          "concepts": [
+            "er-total",
+            "er-reinvest"
+          ],
+          "formulas": [
+            "er-price",
+            "er-total-return",
+            "er-linked"
+          ],
+          "examples": [
+            "er-split-case",
+            "er-buyback-case"
+          ],
+          "questions": [
+            "er-q13",
+            "er-q14",
+            "er-q15",
+            "er-q16",
+            "er-q17",
+            "er-q18"
+          ],
+          "status": {
+            "content": "developed",
+            "numerical": "see-regression-evidence; not-independently-validated",
+            "academic": "not-independently-reviewed",
+            "browser": "see-module-checkpoint",
+            "coverage": "internally-mapped"
+          },
+          "lesson": "equity/equity-returns"
+        }
+      ],
+      "validation": {
+        "schema": "see-tests/curriculum-modules.test.cjs",
+        "numerical": "tests/equity-numerics.test.cjs; sampled question and case recomputations, not independent academic validation",
+        "academic": "pending-independent-review",
+        "browser": "see-CURRICULUM-ROADMAP.md"
+      }
+    },
+    {
+      "level": "I",
+      "subject": "equity",
+      "module": "Introduction to Equity Valuation",
+      "lesson": "equity/equity-valuation-introduction",
+      "source": "https://www.cfainstitute.org/sites/default/files/2027levelitopicoutline_online.pdf",
+      "pdfPage": 16,
+      "errataSource": "https://www.cfainstitute.org/sites/default/files/2027-cfa-program-level-1-errata-notice.pdf",
+      "outcomes": [
+        {
+          "internalId": "internal-2027-I-equity-valuation-introduction-a",
+          "letter": "a",
+          "summary": "Tách giá giao dịch khỏi ước tính giá trị và đánh giá bất định.|Separate transaction price from estimated value and assess uncertainty.",
+          "source": "https://www.cfainstitute.org/sites/default/files/2027levelitopicoutline_online.pdf",
+          "pdfPage": 16,
+          "sections": [
+            "ei-price-section",
+            "ei-uncertainty",
+            "ei-reconcile"
+          ],
+          "concepts": [
+            "ei-price",
+            "ei-intrinsic",
+            "ei-margin"
+          ],
+          "formulas": [
+            "ei-upside"
+          ],
+          "examples": [
+            "ei-price-case"
+          ],
+          "questions": [
+            "ei-q01",
+            "ei-q02",
+            "ei-q03",
+            "ei-q04",
+            "ei-q05",
+            "ei-q06"
+          ],
+          "status": {
+            "content": "developed",
+            "numerical": "see-regression-evidence; not-independently-validated",
+            "academic": "not-independently-reviewed",
+            "browser": "see-module-checkpoint",
+            "coverage": "internally-mapped"
+          },
+          "lesson": "equity/equity-valuation-introduction"
+        },
+        {
+          "internalId": "internal-2027-I-equity-valuation-introduction-b",
+          "letter": "b",
+          "summary": "Diễn giải vốn chủ sổ sách, vốn hóa và enterprise value.|Interpret book equity, market capitalization and enterprise value.",
+          "source": "https://www.cfainstitute.org/sites/default/files/2027levelitopicoutline_online.pdf",
+          "pdfPage": 16,
+          "sections": [
+            "ei-book-section",
+            "ei-market-cap-section",
+            "ei-ev-section",
+            "ei-reconcile"
+          ],
+          "concepts": [
+            "ei-book",
+            "ei-marketcap",
+            "ei-ev"
+          ],
+          "formulas": [
+            "ei-book-equity",
+            "ei-market-cap",
+            "ei-ev-bridge"
+          ],
+          "examples": [
+            "ei-bridge-case"
+          ],
+          "questions": [
+            "ei-q07",
+            "ei-q08",
+            "ei-q09",
+            "ei-q10",
+            "ei-q11",
+            "ei-q12"
+          ],
+          "status": {
+            "content": "developed",
+            "numerical": "see-regression-evidence; not-independently-validated",
+            "academic": "not-independently-reviewed",
+            "browser": "see-module-checkpoint",
+            "coverage": "internally-mapped"
+          },
+          "lesson": "equity/equity-valuation-introduction"
+        },
+        {
+          "internalId": "internal-2027-I-equity-valuation-introduction-c",
+          "letter": "c",
+          "summary": "Lựa chọn và phản biện các nhóm mô hình định giá.|Select and challenge major valuation model families.",
+          "source": "https://www.cfainstitute.org/sites/default/files/2027levelitopicoutline_online.pdf",
+          "pdfPage": 16,
+          "sections": [
+            "ei-models",
+            "ei-selection",
+            "ei-reconcile"
+          ],
+          "concepts": [
+            "ei-dcf",
+            "ei-relative",
+            "ei-assets"
+          ],
+          "formulas": [
+            "ei-scenario"
+          ],
+          "examples": [
+            "ei-model-case"
+          ],
+          "questions": [
+            "ei-q13",
+            "ei-q14",
+            "ei-q15",
+            "ei-q16",
+            "ei-q17",
+            "ei-q18"
+          ],
+          "status": {
+            "content": "developed",
+            "numerical": "see-regression-evidence; not-independently-validated",
+            "academic": "not-independently-reviewed",
+            "browser": "see-module-checkpoint",
+            "coverage": "internally-mapped"
+          },
+          "lesson": "equity/equity-valuation-introduction"
+        }
+      ],
+      "validation": {
+        "schema": "see-tests/curriculum-modules.test.cjs",
+        "numerical": "tests/equity-numerics.test.cjs; sampled question and case recomputations, not independent academic validation",
+        "academic": "pending-independent-review",
+        "browser": "see-CURRICULUM-ROADMAP.md"
+      }
+    },
+    {
+      "level": "I",
+      "subject": "equity",
+      "module": "Discounted Cash Flow (DCF) and Growth Models",
+      "lesson": "equity/equity-dcf-growth",
+      "source": "https://www.cfainstitute.org/sites/default/files/2027levelitopicoutline_online.pdf",
+      "pdfPage": 16,
+      "errataSource": "https://www.cfainstitute.org/sites/default/files/2027-cfa-program-level-1-errata-notice.pdf",
+      "outcomes": [
+        {
+          "internalId": "internal-2027-I-equity-dcf-growth-a",
+          "letter": "a",
+          "summary": "Xác định dòng tiền và đầu vào cho DDM, FCFE, FCFF và residual income.|Identify cash flows and inputs for DDM, FCFE, FCFF and residual income.",
+          "source": "https://www.cfainstitute.org/sites/default/files/2027levelitopicoutline_online.pdf",
+          "pdfPage": 16,
+          "sections": [
+            "ed-claim",
+            "ed-ddm-section",
+            "ed-fcfe-section",
+            "ed-erratum",
+            "ed-fcff-section",
+            "ed-ri-section"
+          ],
+          "concepts": [
+            "ed-ddm",
+            "ed-fcfe",
+            "ed-fcff",
+            "ed-ri"
+          ],
+          "formulas": [
+            "ed-fcfe-formula",
+            "ed-fcff-formula",
+            "ed-residual",
+            "ed-ri-value"
+          ],
+          "examples": [
+            "ed-fcfe-case",
+            "ed-fcff-case",
+            "ed-ri-case"
+          ],
+          "questions": [
+            "ed-q01",
+            "ed-q02",
+            "ed-q03",
+            "ed-q04",
+            "ed-q05",
+            "ed-q06"
+          ],
+          "status": {
+            "content": "developed",
+            "numerical": "see-regression-evidence; not-independently-validated",
+            "academic": "not-independently-reviewed",
+            "browser": "see-module-checkpoint",
+            "coverage": "internally-mapped"
+          },
+          "lesson": "equity/equity-dcf-growth"
+        },
+        {
+          "internalId": "internal-2027-I-equity-dcf-growth-b",
+          "letter": "b",
+          "summary": "Tính giá trị hiện tại với tăng trưởng ổn định và nhiều giai đoạn.|Calculate present values with constant and multistage growth.",
+          "source": "https://www.cfainstitute.org/sites/default/files/2027levelitopicoutline_online.pdf",
+          "pdfPage": 16,
+          "sections": [
+            "ed-timeline",
+            "ed-stages"
+          ],
+          "concepts": [
+            "ed-terminal",
+            "ed-growth"
+          ],
+          "formulas": [
+            "ed-gordon",
+            "ed-multistage",
+            "ed-terminal-value"
+          ],
+          "examples": [
+            "ed-two-stage-case",
+            "ed-fcff-case"
+          ],
+          "questions": [
+            "ed-q07",
+            "ed-q08",
+            "ed-q09",
+            "ed-q10",
+            "ed-q11",
+            "ed-q12"
+          ],
+          "status": {
+            "content": "developed",
+            "numerical": "see-regression-evidence; not-independently-validated",
+            "academic": "not-independently-reviewed",
+            "browser": "see-module-checkpoint",
+            "coverage": "internally-mapped"
+          },
+          "lesson": "equity/equity-dcf-growth"
+        },
+        {
+          "internalId": "internal-2027-I-equity-dcf-growth-c",
+          "letter": "c",
+          "summary": "Phản biện giả định tăng trưởng và giới hạn của mô hình.|Challenge growth assumptions and model limitations.",
+          "source": "https://www.cfainstitute.org/sites/default/files/2027levelitopicoutline_online.pdf",
+          "pdfPage": 16,
+          "sections": [
+            "ed-reinvest-section",
+            "ed-sensitivity"
+          ],
+          "concepts": [
+            "ed-growth",
+            "ed-reinvestment",
+            "ed-duration"
+          ],
+          "formulas": [
+            "ed-sustainable"
+          ],
+          "examples": [
+            "ed-two-stage-case"
+          ],
+          "questions": [
+            "ed-q13",
+            "ed-q14",
+            "ed-q15",
+            "ed-q16",
+            "ed-q17",
+            "ed-q18"
+          ],
+          "status": {
+            "content": "developed",
+            "numerical": "see-regression-evidence; not-independently-validated",
+            "academic": "not-independently-reviewed",
+            "browser": "see-module-checkpoint",
+            "coverage": "internally-mapped"
+          },
+          "lesson": "equity/equity-dcf-growth"
+        },
+        {
+          "internalId": "internal-2027-I-equity-dcf-growth-d",
+          "letter": "d",
+          "summary": "Định giá ưu đãi không quyền chọn và phân tích tác động điều khoản tùy chọn.|Value plain preferred shares and analyze contingent provisions.",
+          "source": "https://www.cfainstitute.org/sites/default/files/2027levelitopicoutline_online.pdf",
+          "pdfPage": 16,
+          "sections": [
+            "ed-preferred-section",
+            "ed-options"
+          ],
+          "concepts": [
+            "ed-preferred",
+            "ed-call"
+          ],
+          "formulas": [
+            "ed-preferred-value",
+            "ed-finite-pref"
+          ],
+          "examples": [
+            "ed-preferred-case"
+          ],
+          "questions": [
+            "ed-q19",
+            "ed-q20",
+            "ed-q21",
+            "ed-q22",
+            "ed-q23",
+            "ed-q24"
+          ],
+          "status": {
+            "content": "developed",
+            "numerical": "see-regression-evidence; not-independently-validated",
+            "academic": "not-independently-reviewed",
+            "browser": "see-module-checkpoint",
+            "coverage": "internally-mapped"
+          },
+          "lesson": "equity/equity-dcf-growth"
+        }
+      ],
+      "validation": {
+        "schema": "see-tests/curriculum-modules.test.cjs",
+        "numerical": "tests/equity-numerics.test.cjs; sampled question and case recomputations, not independent academic validation",
         "academic": "pending-independent-review",
         "browser": "see-CURRICULUM-ROADMAP.md"
       }

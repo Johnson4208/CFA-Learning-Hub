@@ -3,7 +3,7 @@
   'use strict';
   const modules=[];
   const outline='https://www.cfainstitute.org/sites/default/files/2027levelitopicoutline_online.pdf';
-  const errata='https://www.cfainstitute.org/sites/default/files/docs/programs/cfa-program/candidate-resources/2027-cfa-program-level-1-notice.pdf';
+  const errata='https://www.cfainstitute.org/sites/default/files/2027-cfa-program-level-1-errata-notice.pdf';
   const S=(los,id,title,text)=>({los,id,title,text});
   const merge=(a,b)=>[0,1].map(i=>a.split('|')[i]+' '+b.split('|')[i]).join('|');
   const C=(id,title,preview,text,example,trap,aliases,related=[])=>({id,title,preview,text:merge(text,trap),example,aliases,related});

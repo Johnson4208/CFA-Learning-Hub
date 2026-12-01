@@ -367,52 +367,87 @@ window.CFA_CURRICULUM_AUDIT={
       "items": [
         {
           "key": "equity-rights",
-          "title": "Chứng khoán, quyền sở hữu và biểu quyết|Equity instruments and voting",
-          "status": "partial",
-          "unit": "markets-indexes",
-          "next": "Thêm proxy voting, proxy advisors và khác biệt quyền theo lớp cổ phần.|Add proxy process, advisors and class rights."
+          "title": "Đặc điểm công cụ vốn chủ|Equity Instrument Features",
+          "status": "developed",
+          "unit": "equity-instrument-features",
+          "next": "Đợt 38: 2 mục tiêu được diễn giải và ánh xạ nội bộ; bài giảng, ví dụ và quiz đã phát triển. Kiểm định học thuật độc lập còn thiếu.|Batch 38: 2 paraphrased, internally mapped outcomes with developed teaching, cases and quizzes. Independent academic validation remains pending."
+        },
+        {
+          "key": "equity-jurisdictions",
+          "title": "Quyền theo lớp và biểu quyết|Equity Jurisdictions, Classes, and the Voting Process",
+          "status": "developed",
+          "unit": "equity-jurisdictions-voting",
+          "next": "Đợt 39: 2 mục tiêu được diễn giải và ánh xạ nội bộ; bài giảng, ví dụ và quiz đã phát triển. Kiểm định học thuật độc lập còn thiếu.|Batch 39: 2 paraphrased, internally mapped outcomes with developed teaching, cases and quizzes. Independent academic validation remains pending."
         },
         {
           "key": "equity-trading",
-          "title": "Phát hành, giao dịch và thanh khoản|Issuance, trading and liquidity",
-          "status": "partial",
-          "unit": "markets-indexes",
-          "next": "Tính float, ADV, spread và phân biệt venue.|Calculate float, ADV and spreads; compare venues."
+          "title": "Phát hành và giao dịch|Equity Issuance and Trading",
+          "status": "developed",
+          "unit": "equity-issuance-trading",
+          "next": "Đợt 40: 4 mục tiêu được diễn giải và ánh xạ nội bộ; bài giảng, ví dụ và quiz đã phát triển. Kiểm định học thuật độc lập còn thiếu.|Batch 40: 4 paraphrased, internally mapped outcomes with developed teaching, cases and quizzes. Independent academic validation remains pending."
         },
         {
           "key": "equity-returns",
-          "title": "Nguồn lợi suất cổ phiếu|Sources of equity returns",
-          "status": "partial",
-          "unit": "markets-indexes",
-          "next": "Thêm dividend chronology, splits và buybacks.|Add dividend dates, splits and buybacks."
-        },
-        {
-          "key": "equity-industry",
-          "title": "Phân tích ngành và doanh nghiệp|Industry and business analysis",
-          "status": "partial",
-          "unit": "industry-moat",
-          "next": "Gắn PESTLE và Five Forces với drivers định giá.|Tie external and competitive analysis to valuation drivers."
+          "title": "Nguồn lợi suất|Sources of Equity Returns",
+          "status": "developed",
+          "unit": "equity-returns",
+          "next": "Đợt 41: 3 mục tiêu được diễn giải và ánh xạ nội bộ; bài giảng, ví dụ và quiz đã phát triển. Kiểm định học thuật độc lập còn thiếu.|Batch 41: 3 paraphrased, internally mapped outcomes with developed teaching, cases and quizzes. Independent academic validation remains pending."
         },
         {
           "key": "equity-valuation",
-          "title": "Mô hình định giá và dự báo|Valuation and statement forecasting",
+          "title": "Nhập môn định giá|Introduction to Equity Valuation",
+          "status": "developed",
+          "unit": "equity-valuation-introduction",
+          "next": "Đợt 42: 3 mục tiêu được diễn giải và ánh xạ nội bộ; bài giảng, ví dụ và quiz đã phát triển. Kiểm định học thuật độc lập còn thiếu.|Batch 42: 3 paraphrased, internally mapped outcomes with developed teaching, cases and quizzes. Independent academic validation remains pending."
+        },
+        {
+          "key": "equity-dcf",
+          "title": "DCF và tăng trưởng|Discounted Cash Flow (DCF) and Growth Models",
+          "status": "developed",
+          "unit": "equity-dcf-growth",
+          "next": "Đợt 43: 4 mục tiêu được diễn giải và ánh xạ nội bộ; bài giảng, ví dụ và quiz đã phát triển. Kiểm định học thuật độc lập còn thiếu.|Batch 43: 4 paraphrased, internally mapped outcomes with developed teaching, cases and quizzes. Independent academic validation remains pending."
+        },
+        {
+          "key": "equity-relative",
+          "title": "Định giá tương đối|Relative Value Equity Valuation Approaches",
           "status": "partial",
           "unit": "valuation",
-          "next": "Tăng bài tập dự báo tách drivers, xác suất kịch bản và định giá.|Expand driver forecasts, probability-weighted scenarios and valuation."
+          "next": "Có bài nền tảng cũ; chưa phát triển và ánh xạ bài riêng theo module 2027 này. Đây là phần tiếp theo, không ghi đã hoàn tất.|Legacy foundations exist; the dedicated 2027 module and outcome mapping are pending. This is next scope, not completed coverage."
+        },
+        {
+          "key": "equity-forecast",
+          "title": "Dự báo báo cáo tài chính để định giá|Financial Statement Forecasting in Equity Valuation",
+          "status": "partial",
+          "unit": "forecast-roic",
+          "next": "Có bài nền tảng cũ; chưa phát triển và ánh xạ bài riêng theo module 2027 này. Đây là phần tiếp theo, không ghi đã hoàn tất.|Legacy foundations exist; the dedicated 2027 module and outcome mapping are pending. This is next scope, not completed coverage."
+        },
+        {
+          "key": "equity-industry",
+          "title": "Phân tích ngành và cạnh tranh|Industry and Competitive Analysis",
+          "status": "partial",
+          "unit": "industry-moat",
+          "next": "Có bài nền tảng cũ; chưa phát triển và ánh xạ bài riêng theo module 2027 này. Đây là phần tiếp theo, không ghi đã hoàn tất.|Legacy foundations exist; the dedicated 2027 module and outcome mapping are pending. This is next scope, not completed coverage."
+        },
+        {
+          "key": "equity-company",
+          "title": "Phân tích doanh nghiệp quá khứ, hiện tại, tương lai|Company Analysis: Past, Present, and Future",
+          "status": "partial",
+          "unit": "forecast-roic",
+          "next": "Có bài nền tảng cũ; chưa phát triển và ánh xạ bài riêng theo module 2027 này. Đây là phần tiếp theo, không ghi đã hoàn tất.|Legacy foundations exist; the dedicated 2027 module and outcome mapping are pending. This is next scope, not completed coverage."
         },
         {
           "key": "equity-research",
-          "title": "Báo cáo nghiên cứu|Equity research reports",
+          "title": "Báo cáo nghiên cứu cổ phiếu|Equity Analyst Research Reports",
           "status": "partial",
           "unit": "memo-risk",
-          "next": "Thêm buy-side/sell-side, initiating coverage và short research.|Add report audiences, initiating coverage and short research."
+          "next": "Có bài nền tảng cũ; chưa phát triển và ánh xạ bài riêng theo module 2027 này. Đây là phần tiếp theo, không ghi đã hoàn tất.|Legacy foundations exist; the dedicated 2027 module and outcome mapping are pending. This is next scope, not completed coverage."
         },
         {
           "key": "equity-factors",
-          "title": "Mô hình nhân tố|Equity factor models",
+          "title": "CAPM, market model và mô hình nhân tố|The Capital Asset Pricing Model, Market Model, and Other Factor-Based Equity Models",
           "status": "partial",
           "unit": "forecast-roic",
-          "next": "Thêm market model, APT và ước lượng cost of equity.|Develop market model, APT and cost-of-equity estimates."
+          "next": "Có bài nền tảng cũ; chưa phát triển và ánh xạ bài riêng theo module 2027 này. Đây là phần tiếp theo, không ghi đã hoàn tất.|Legacy foundations exist; the dedicated 2027 module and outcome mapping are pending. This is next scope, not completed coverage."
         }
       ]
     },
@@ -621,5 +656,5 @@ window.CFA_CURRICULUM_AUDIT={
     "psm": "https://www.cfainstitute.org/programs/cfa-program/candidate-resources/practical-skills-modules",
     "errata": "https://www.cfainstitute.org/programs/candidate-resources/submit-errata"
   },
-  "stage": "batch-37"
+  "stage": "batch-43"
 };

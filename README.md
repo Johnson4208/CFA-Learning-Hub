@@ -6,7 +6,7 @@ The project targets the **2027** curriculum. Original lessons, examples and asse
 
 ## Current state and continuation
 
-Read `CURRICULUM-ROADMAP.md` and `curriculum-audit-data.js` before editing. At Batch 24, Quantitative, Ethics and FSA Level I were expanded; Economics had two developed internal groups. Detailed Level II/III development and independent academic validation remain. The latest ledger entry controls the next task.
+Read `CURRICULUM-ROADMAP.md` and `curriculum-audit-data.js` before editing. The latest checkpoint is Batch 43: six dedicated 2027 Level I Equity modules are added after the original five overview units. The remaining six Equity modules are explicitly pending. Economics and Corporate Finance checkpoints precede this release; dedicated Level II/III development and independent academic validation remain. The latest ledger entry controls the next task.
 
 ## Architecture
 
