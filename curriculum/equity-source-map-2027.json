@@ -2,7 +2,7 @@
   "year": 2027,
   "level": "I",
   "checkedOn": "2026-12-01",
-  "scope": "Source inventory for all 12 Equity modules; only modules 1–6 are developed at Batch 43. Inventory is not coverage or exam-readiness certification.",
+  "scope": "Source inventory for 12 developed Equity modules / 37 internally mapped outcome paraphrases at Batch 49. Development is not independent validation or exam-readiness certification.",
   "sources": {
     "outline": {
       "title": "2027 Level I Topic Outline",
@@ -21,13 +21,13 @@
       "useNote": "The current Level I link was followed. LES corrections are weekly and downloadable notices monthly."
     },
     "errata": {
-      "title": "2027 Level I Curriculum Errata Notice, issue November 2026",
+      "title": "2027 Level I Curriculum Errata Notice, issue December 2026",
       "url": "https://www.cfainstitute.org/sites/default/files/2027-cfa-program-level-1-errata-notice.pdf",
       "sourceType": "official-current-linked-errata",
       "year": 2027,
       "level": "I",
       "checkedOn": "2026-11-30",
-      "useNote": "43-page notice linked from the live errata index on 30 Nov 2026; Equities complete section pages 25–27. Five unique entries across modules 6–8."
+      "useNote": "Rechecked 1 December 2026 at publication: same official URL now serves the December 2026 notice, 47 pages. Equity adds 5 November sustainable-FCFF-growth and 23 November next-period FCFF/EV/EBITDA corrections; prior November observations are historical."
     },
     "oldErrata": {
       "title": "2027 Level I Curriculum Errata Notice, issue September 2026",
@@ -252,7 +252,7 @@
       ],
       "outcomeCount": 3,
       "development": "developed-and-internally-mapped",
-      "lesson": "sources-equity-returns"
+      "lesson": "equity-returns"
     },
     {
       "position": 5,
@@ -265,7 +265,7 @@
       ],
       "outcomeCount": 3,
       "development": "developed-and-internally-mapped",
-      "lesson": "intro-equity-valuation"
+      "lesson": "equity-valuation-introduction"
     },
     {
       "position": 6,
@@ -280,7 +280,7 @@
       ],
       "outcomeCount": 4,
       "development": "developed-and-internally-mapped",
-      "lesson": "dcf-growth-models"
+      "lesson": "equity-dcf-growth"
     },
     {
       "position": 7,
@@ -293,8 +293,8 @@
         "errata"
       ],
       "outcomeCount": 4,
-      "development": "pending-dedicated-module",
-      "lesson": null
+      "development": "developed-and-internally-mapped",
+      "lesson": "relative-equity-valuation"
     },
     {
       "position": 8,
@@ -308,8 +308,8 @@
         "errata"
       ],
       "outcomeCount": 3,
-      "development": "pending-dedicated-module",
-      "lesson": null
+      "development": "developed-and-internally-mapped",
+      "lesson": "equity-financial-forecasting"
     },
     {
       "position": 9,
@@ -320,8 +320,8 @@
         "industry"
       ],
       "outcomeCount": 4,
-      "development": "pending-dedicated-module",
-      "lesson": null
+      "development": "developed-and-internally-mapped",
+      "lesson": "equity-industry-analysis"
     },
     {
       "position": 10,
@@ -334,8 +334,8 @@
         "forecasting"
       ],
       "outcomeCount": 3,
-      "development": "pending-dedicated-module",
-      "lesson": null
+      "development": "developed-and-internally-mapped",
+      "lesson": "equity-company-analysis"
     },
     {
       "position": 11,
@@ -348,8 +348,8 @@
         "forecasting"
       ],
       "outcomeCount": 3,
-      "development": "pending-dedicated-module",
-      "lesson": null
+      "development": "developed-and-internally-mapped",
+      "lesson": "equity-research-reports"
     },
     {
       "position": 12,
@@ -362,8 +362,8 @@
         "errata"
       ],
       "outcomeCount": 2,
-      "development": "pending-dedicated-module",
-      "lesson": null
+      "development": "developed-and-internally-mapped",
+      "lesson": "equity-capm-factor-models"
     }
   ],
   "criticalCorrections": [
@@ -418,6 +418,22 @@
       ],
       "sourceKey": "outline",
       "point": "2027 Equities has 12 modules/37 LOS, including dedicated voting, research-reports and factor-model modules. An eight-module 2026 layout is not complete 2027 alignment."
+    },
+    {
+      "priority": "blocking-if-present",
+      "modules": [
+        7
+      ],
+      "sourceKey": "errata",
+      "point": "23 November: current EV uses next-period FCFF; EBITDA, depreciation, tax, capex and operating working capital must use matching next-period inputs. Starting from EBITDA add DA times tax, not full DA again. Forward justified EV/EBITDA uses EBITDA1."
+    },
+    {
+      "priority": "blocking-if-present",
+      "modules": [
+        8
+      ],
+      "sourceKey": "errata",
+      "point": "5 November: sustainable FCFF growth equals (1−FCFF/NOPAT) times NOPAT over lagged operating book capital in the stated stable model; do not repeat the return factor."
     }
   ],
   "limitations": [

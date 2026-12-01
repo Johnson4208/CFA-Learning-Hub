@@ -17,7 +17,7 @@
       "https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/free-cash-flow-valuation"
     ],
     [
-      "CFA · Current 2027 errata, November 2026",
+      "CFA · Current 2027 errata, December 2026",
       "https://www.cfainstitute.org/sites/default/files/2027-cfa-program-level-1-errata-notice.pdf"
     ]
   ],
@@ -105,7 +105,7 @@
       ],
       "id": "ed-erratum",
       "title": "4. Đính chính quan trọng: FCFE không phải mua lại cộng cổ tức|4. Key correction: FCFE is not dividends plus buybacks",
-      "text": "Đính chính cho giáo trình 2027, đề ngày 18/8/2026 và còn trong thông báo tháng 11/2026, xác nhận FCFE là tiền sẵn phân phối. Mua lại và phát hành cổ phần không trực tiếp đi vào công thức FCFE; chúng là quyết định sử dụng hoặc huy động vốn chủ. Giữ lại tiền vẫn sẵn cho cổ đông sau nhu cầu đầu tư và tài trợ không làm FCFE giảm. Ví dụ FCFE 40, cổ tức 10, mua lại 12, phát hành 3: FCFE vẫn 40, còn dòng tiền ròng thực trả cho cổ đông ở các giao dịch này là 19. Không đồng nhất hai thước đo hoặc trừ mua lại hai lần.|The 18 August 2026 correction to the 2027 curriculum, retained in the November 2026 notice, confirms FCFE measures distribution capacity. Share repurchases and share issuance do not directly enter its formula; they use or raise equity funding. Retaining cash still available after investment and financing needs does not reduce FCFE. With FCFE 40, dividends 10, repurchases 12 and issuance 3, FCFE remains 40 while those shareholder transactions distribute net cash of 19. Do not conflate the measures or subtract repurchases twice."
+      "text": "Đính chính cho giáo trình 2027, đề ngày 18/8/2026 và còn trong thông báo tháng 12/2026, xác nhận FCFE là tiền sẵn phân phối. Mua lại và phát hành cổ phần không trực tiếp đi vào công thức FCFE; chúng là quyết định sử dụng hoặc huy động vốn chủ. Giữ lại tiền vẫn sẵn cho cổ đông sau nhu cầu đầu tư và tài trợ không làm FCFE giảm. Ví dụ FCFE 40, cổ tức 10, mua lại 12, phát hành 3: FCFE vẫn 40, còn dòng tiền ròng thực trả cho cổ đông ở các giao dịch này là 19. Không đồng nhất hai thước đo hoặc trừ mua lại hai lần.|The 18 August 2026 correction to the 2027 curriculum, retained in the December 2026 notice, confirms FCFE measures distribution capacity. Share repurchases and share issuance do not directly enter its formula; they use or raise equity funding. Retaining cash still available after investment and financing needs does not reduce FCFE. With FCFE 40, dividends 10, repurchases 12 and issuance 3, FCFE remains 40 while those shareholder transactions distribute net cash of 19. Do not conflate the measures or subtract repurchases twice."
     },
     {
       "los": [

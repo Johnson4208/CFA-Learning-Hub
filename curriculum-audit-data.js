@@ -409,45 +409,45 @@ window.CFA_CURRICULUM_AUDIT={
         },
         {
           "key": "equity-relative",
-          "title": "Định giá tương đối|Relative Value Equity Valuation Approaches",
-          "status": "partial",
-          "unit": "valuation",
-          "next": "Có bài nền tảng cũ; chưa phát triển và ánh xạ bài riêng theo module 2027 này. Đây là phần tiếp theo, không ghi đã hoàn tất.|Legacy foundations exist; the dedicated 2027 module and outcome mapping are pending. This is next scope, not completed coverage."
+          "title": "Định giá tương đối và các bội số|Relative Value Equity Valuation Approaches",
+          "status": "developed",
+          "unit": "relative-equity-valuation",
+          "next": "Đợt 44: 4 mục tiêu diễn giải và ánh xạ nội bộ; bài giảng, tình huống và quiz được phát triển. Còn kiểm định học thuật độc lập và đánh giá tích lũy.|Batch 44: 4 paraphrased, internally mapped outcomes with developed teaching, cases and quizzes. Independent academic review and cumulative assessment remain pending."
         },
         {
           "key": "equity-forecast",
           "title": "Dự báo báo cáo tài chính để định giá|Financial Statement Forecasting in Equity Valuation",
-          "status": "partial",
-          "unit": "forecast-roic",
-          "next": "Có bài nền tảng cũ; chưa phát triển và ánh xạ bài riêng theo module 2027 này. Đây là phần tiếp theo, không ghi đã hoàn tất.|Legacy foundations exist; the dedicated 2027 module and outcome mapping are pending. This is next scope, not completed coverage."
+          "status": "developed",
+          "unit": "equity-financial-forecasting",
+          "next": "Đợt 45: 3 mục tiêu diễn giải và ánh xạ nội bộ; bài giảng, tình huống và quiz được phát triển. Còn kiểm định học thuật độc lập và đánh giá tích lũy.|Batch 45: 3 paraphrased, internally mapped outcomes with developed teaching, cases and quizzes. Independent academic review and cumulative assessment remain pending."
         },
         {
           "key": "equity-industry",
-          "title": "Phân tích ngành và cạnh tranh|Industry and Competitive Analysis",
-          "status": "partial",
-          "unit": "industry-moat",
-          "next": "Có bài nền tảng cũ; chưa phát triển và ánh xạ bài riêng theo module 2027 này. Đây là phần tiếp theo, không ghi đã hoàn tất.|Legacy foundations exist; the dedicated 2027 module and outcome mapping are pending. This is next scope, not completed coverage."
+          "title": "Phân tích ngành và cấu trúc cạnh tranh|Industry and Competitive Analysis",
+          "status": "developed",
+          "unit": "equity-industry-analysis",
+          "next": "Đợt 46: 4 mục tiêu diễn giải và ánh xạ nội bộ; bài giảng, tình huống và quiz được phát triển. Còn kiểm định học thuật độc lập và đánh giá tích lũy.|Batch 46: 4 paraphrased, internally mapped outcomes with developed teaching, cases and quizzes. Independent academic review and cumulative assessment remain pending."
         },
         {
           "key": "equity-company",
-          "title": "Phân tích doanh nghiệp quá khứ, hiện tại, tương lai|Company Analysis: Past, Present, and Future",
-          "status": "partial",
-          "unit": "forecast-roic",
-          "next": "Có bài nền tảng cũ; chưa phát triển và ánh xạ bài riêng theo module 2027 này. Đây là phần tiếp theo, không ghi đã hoàn tất.|Legacy foundations exist; the dedicated 2027 module and outcome mapping are pending. This is next scope, not completed coverage."
+          "title": "Phân tích doanh nghiệp: quá khứ, hiện tại và tương lai|Company Analysis: Past, Present, and Future",
+          "status": "developed",
+          "unit": "equity-company-analysis",
+          "next": "Đợt 47: 3 mục tiêu diễn giải và ánh xạ nội bộ; bài giảng, tình huống và quiz được phát triển. Còn kiểm định học thuật độc lập và đánh giá tích lũy.|Batch 47: 3 paraphrased, internally mapped outcomes with developed teaching, cases and quizzes. Independent academic review and cumulative assessment remain pending."
         },
         {
           "key": "equity-research",
-          "title": "Báo cáo nghiên cứu cổ phiếu|Equity Analyst Research Reports",
-          "status": "partial",
-          "unit": "memo-risk",
-          "next": "Có bài nền tảng cũ; chưa phát triển và ánh xạ bài riêng theo module 2027 này. Đây là phần tiếp theo, không ghi đã hoàn tất.|Legacy foundations exist; the dedicated 2027 module and outcome mapping are pending. This is next scope, not completed coverage."
+          "title": "Báo cáo nghiên cứu cổ phiếu có thể phản biện|Equity Analyst Research Reports",
+          "status": "developed",
+          "unit": "equity-research-reports",
+          "next": "Đợt 48: 3 mục tiêu diễn giải và ánh xạ nội bộ; bài giảng, tình huống và quiz được phát triển. Còn kiểm định học thuật độc lập và đánh giá tích lũy.|Batch 48: 3 paraphrased, internally mapped outcomes with developed teaching, cases and quizzes. Independent academic review and cumulative assessment remain pending."
         },
         {
           "key": "equity-factors",
-          "title": "CAPM, market model và mô hình nhân tố|The Capital Asset Pricing Model, Market Model, and Other Factor-Based Equity Models",
-          "status": "partial",
-          "unit": "forecast-roic",
-          "next": "Có bài nền tảng cũ; chưa phát triển và ánh xạ bài riêng theo module 2027 này. Đây là phần tiếp theo, không ghi đã hoàn tất.|Legacy foundations exist; the dedicated 2027 module and outcome mapping are pending. This is next scope, not completed coverage."
+          "title": "CAPM, market model và các mô hình nhân tố|The Capital Asset Pricing Model, Market Model, and Other Factor-Based Equity Models",
+          "status": "developed",
+          "unit": "equity-capm-factor-models",
+          "next": "Đợt 49: 2 mục tiêu diễn giải và ánh xạ nội bộ; bài giảng, tình huống và quiz được phát triển. Còn kiểm định học thuật độc lập và đánh giá tích lũy.|Batch 49: 2 paraphrased, internally mapped outcomes with developed teaching, cases and quizzes. Independent academic review and cumulative assessment remain pending."
         }
       ]
     },
@@ -656,5 +656,5 @@ window.CFA_CURRICULUM_AUDIT={
     "psm": "https://www.cfainstitute.org/programs/cfa-program/candidate-resources/practical-skills-modules",
     "errata": "https://www.cfainstitute.org/programs/candidate-resources/submit-errata"
   },
-  "stage": "batch-43"
+  "stage": "batch-49"
 };

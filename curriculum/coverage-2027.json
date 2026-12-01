@@ -2187,7 +2187,7 @@
       ],
       "validation": {
         "schema": "see-tests/curriculum-modules.test.cjs",
-        "numerical": "tests/equity-numerics.test.cjs; sampled question and case recomputations, not independent academic validation",
+        "numerical": "tests/equity-numerics.test.cjs + tests/equity-second-numerics.test.cjs; sampled question and case recomputations, not independent academic validation",
         "academic": "pending-independent-review",
         "browser": "see-CURRICULUM-ROADMAP.md"
       }
@@ -2286,7 +2286,7 @@
       ],
       "validation": {
         "schema": "see-tests/curriculum-modules.test.cjs",
-        "numerical": "tests/equity-numerics.test.cjs; sampled question and case recomputations, not independent academic validation",
+        "numerical": "tests/equity-numerics.test.cjs + tests/equity-second-numerics.test.cjs; sampled question and case recomputations, not independent academic validation",
         "academic": "pending-independent-review",
         "browser": "see-CURRICULUM-ROADMAP.md"
       }
@@ -2459,7 +2459,7 @@
       ],
       "validation": {
         "schema": "see-tests/curriculum-modules.test.cjs",
-        "numerical": "tests/equity-numerics.test.cjs; sampled question and case recomputations, not independent academic validation",
+        "numerical": "tests/equity-numerics.test.cjs + tests/equity-second-numerics.test.cjs; sampled question and case recomputations, not independent academic validation",
         "academic": "pending-independent-review",
         "browser": "see-CURRICULUM-ROADMAP.md"
       }
@@ -2594,7 +2594,7 @@
       ],
       "validation": {
         "schema": "see-tests/curriculum-modules.test.cjs",
-        "numerical": "tests/equity-numerics.test.cjs; sampled question and case recomputations, not independent academic validation",
+        "numerical": "tests/equity-numerics.test.cjs + tests/equity-second-numerics.test.cjs; sampled question and case recomputations, not independent academic validation",
         "academic": "pending-independent-review",
         "browser": "see-CURRICULUM-ROADMAP.md"
       }
@@ -2731,7 +2731,7 @@
       ],
       "validation": {
         "schema": "see-tests/curriculum-modules.test.cjs",
-        "numerical": "tests/equity-numerics.test.cjs; sampled question and case recomputations, not independent academic validation",
+        "numerical": "tests/equity-numerics.test.cjs + tests/equity-second-numerics.test.cjs; sampled question and case recomputations, not independent academic validation",
         "academic": "pending-independent-review",
         "browser": "see-CURRICULUM-ROADMAP.md"
       }
@@ -2912,7 +2912,919 @@
       ],
       "validation": {
         "schema": "see-tests/curriculum-modules.test.cjs",
-        "numerical": "tests/equity-numerics.test.cjs; sampled question and case recomputations, not independent academic validation",
+        "numerical": "tests/equity-numerics.test.cjs + tests/equity-second-numerics.test.cjs; sampled question and case recomputations, not independent academic validation",
+        "academic": "pending-independent-review",
+        "browser": "see-CURRICULUM-ROADMAP.md"
+      }
+    },
+    {
+      "level": "I",
+      "subject": "equity",
+      "module": "Relative Value Equity Valuation Approaches",
+      "lesson": "equity/relative-equity-valuation",
+      "source": "https://www.cfainstitute.org/sites/default/files/2027levelitopicoutline_online.pdf",
+      "pdfPage": 16,
+      "errataSource": "https://www.cfainstitute.org/sites/default/files/2027-cfa-program-level-1-errata-notice.pdf",
+      "outcomes": [
+        {
+          "internalId": "internal-2027-I-relative-equity-valuation-a",
+          "letter": "a",
+          "summary": "Phân biệt suy giá trị từ công ty so sánh và từ các yếu tố nền tảng dự báo.|Distinguish valuation using comparables from valuation using forecast fundamentals.",
+          "source": "https://www.cfainstitute.org/sites/default/files/2027levelitopicoutline_online.pdf",
+          "pdfPage": 16,
+          "sections": [
+            "eqrv-process",
+            "eqrv-fundamentals",
+            "eqrv-forward-ev",
+            "eqrv-apply"
+          ],
+          "concepts": [
+            "eqrv-comparable",
+            "eqrv-justified",
+            "eqrv-forward-ev-concept"
+          ],
+          "formulas": [
+            "eqrv-justified-pe",
+            "eqrv-fcff-ebitda",
+            "eqrv-fundamental-ev"
+          ],
+          "examples": [
+            "eqrv-peer-case",
+            "eqrv-december-case"
+          ],
+          "questions": [
+            "eqrv-q01",
+            "eqrv-q02",
+            "eqrv-q03",
+            "eqrv-q04",
+            "eqrv-q05",
+            "eqrv-q06",
+            "eqrv-q25"
+          ],
+          "status": {
+            "content": "developed",
+            "numerical": "see-regression-evidence; not-independently-validated",
+            "academic": "not-independently-reviewed",
+            "browser": "see-module-checkpoint",
+            "coverage": "internally-mapped"
+          },
+          "lesson": "equity/relative-equity-valuation"
+        },
+        {
+          "internalId": "internal-2027-I-relative-equity-valuation-b",
+          "letter": "b",
+          "summary": "Tính bội số theo giá và enterprise value, rồi kiểm tra tính phù hợp.|Compute price and enterprise-value multiples and test their suitability.",
+          "source": "https://www.cfainstitute.org/sites/default/files/2027levelitopicoutline_online.pdf",
+          "pdfPage": 16,
+          "sections": [
+            "eqrv-forward-ev",
+            "eqrv-equity-metrics",
+            "eqrv-enterprise",
+            "eqrv-normalize-section",
+            "eqrv-apply"
+          ],
+          "concepts": [
+            "eqrv-pe",
+            "eqrv-ev",
+            "eqrv-negative",
+            "eqrv-forward-ev-concept"
+          ],
+          "formulas": [
+            "eqrv-pe-formula",
+            "eqrv-pb",
+            "eqrv-ps",
+            "eqrv-ev-ebitda",
+            "eqrv-bridge",
+            "eqrv-fcff-ebitda",
+            "eqrv-fundamental-ev"
+          ],
+          "examples": [
+            "eqrv-peer-case",
+            "eqrv-ev-case",
+            "eqrv-december-case"
+          ],
+          "questions": [
+            "eqrv-q07",
+            "eqrv-q08",
+            "eqrv-q09",
+            "eqrv-q10",
+            "eqrv-q11",
+            "eqrv-q12"
+          ],
+          "status": {
+            "content": "developed",
+            "numerical": "see-regression-evidence; not-independently-validated",
+            "academic": "not-independently-reviewed",
+            "browser": "see-module-checkpoint",
+            "coverage": "internally-mapped"
+          },
+          "lesson": "equity/relative-equity-valuation"
+        },
+        {
+          "internalId": "internal-2027-I-relative-equity-valuation-c",
+          "letter": "c",
+          "summary": "Xây nhóm so sánh theo ngành và động lực lợi suất có bằng chứng.|Build peer groups using industry and evidenced return drivers.",
+          "source": "https://www.cfainstitute.org/sites/default/files/2027levelitopicoutline_online.pdf",
+          "pdfPage": 16,
+          "sections": [
+            "eqrv-peer-section",
+            "eqrv-beta-section",
+            "eqrv-apply"
+          ],
+          "concepts": [
+            "eqrv-peer",
+            "eqrv-beta"
+          ],
+          "formulas": [
+            "eqrv-beta-formula"
+          ],
+          "examples": [
+            "eqrv-ev-case",
+            "eqrv-period-case"
+          ],
+          "questions": [
+            "eqrv-q13",
+            "eqrv-q14",
+            "eqrv-q15",
+            "eqrv-q16",
+            "eqrv-q17",
+            "eqrv-q18"
+          ],
+          "status": {
+            "content": "developed",
+            "numerical": "see-regression-evidence; not-independently-validated",
+            "academic": "not-independently-reviewed",
+            "browser": "see-module-checkpoint",
+            "coverage": "internally-mapped"
+          },
+          "lesson": "equity/relative-equity-valuation"
+        },
+        {
+          "internalId": "internal-2027-I-relative-equity-valuation-d",
+          "letter": "d",
+          "summary": "Khớp kỳ lịch sử, hiện tại và dự báo khi áp dụng bội số.|Match historical, current and forecast periods when applying multiples.",
+          "source": "https://www.cfainstitute.org/sites/default/files/2027levelitopicoutline_online.pdf",
+          "pdfPage": 16,
+          "sections": [
+            "eqrv-forward-ev",
+            "eqrv-normalize-section",
+            "eqrv-period",
+            "eqrv-apply"
+          ],
+          "concepts": [
+            "eqrv-forward",
+            "eqrv-normalize",
+            "eqrv-forward-ev-concept"
+          ],
+          "formulas": [
+            "eqrv-implied-price",
+            "eqrv-normal-earnings",
+            "eqrv-fcff-ebitda",
+            "eqrv-fundamental-ev"
+          ],
+          "examples": [
+            "eqrv-period-case",
+            "eqrv-december-case"
+          ],
+          "questions": [
+            "eqrv-q19",
+            "eqrv-q20",
+            "eqrv-q21",
+            "eqrv-q22",
+            "eqrv-q23",
+            "eqrv-q24",
+            "eqrv-q26"
+          ],
+          "status": {
+            "content": "developed",
+            "numerical": "see-regression-evidence; not-independently-validated",
+            "academic": "not-independently-reviewed",
+            "browser": "see-module-checkpoint",
+            "coverage": "internally-mapped"
+          },
+          "lesson": "equity/relative-equity-valuation"
+        }
+      ],
+      "validation": {
+        "schema": "see-tests/curriculum-modules.test.cjs",
+        "numerical": "tests/equity-numerics.test.cjs + tests/equity-second-numerics.test.cjs; sampled question and case recomputations, not independent academic validation",
+        "academic": "pending-independent-review",
+        "browser": "see-CURRICULUM-ROADMAP.md"
+      }
+    },
+    {
+      "level": "I",
+      "subject": "equity",
+      "module": "Financial Statement Forecasting in Equity Valuation",
+      "lesson": "equity/equity-financial-forecasting",
+      "source": "https://www.cfainstitute.org/sites/default/files/2027levelitopicoutline_online.pdf",
+      "pdfPage": 16,
+      "errataSource": "https://www.cfainstitute.org/sites/default/files/2027-cfa-program-level-1-errata-notice.pdf",
+      "outcomes": [
+        {
+          "internalId": "internal-2027-I-equity-financial-forecasting-a",
+          "letter": "a",
+          "summary": "Xây chuỗi dự báo báo cáo tài chính có dữ kiện, giả định và kiểm soát.|Build a financial-statement forecast with evidence, assumptions and controls.",
+          "source": "https://www.cfainstitute.org/sites/default/files/2027levelitopicoutline_online.pdf",
+          "pdfPage": 16,
+          "sections": [
+            "eqff-purpose",
+            "eqff-revenue",
+            "eqff-costs",
+            "eqff-working-capital",
+            "eqff-roll-section",
+            "eqff-control"
+          ],
+          "concepts": [
+            "eqff-driver",
+            "eqff-roll",
+            "eqff-cash",
+            "eqff-circular"
+          ],
+          "formulas": [
+            "eqff-sales",
+            "eqff-earnings",
+            "eqff-ppe",
+            "eqff-cash-roll"
+          ],
+          "examples": [
+            "eqff-integrated-case",
+            "eqff-demand-case"
+          ],
+          "questions": [
+            "eqff-q01",
+            "eqff-q02",
+            "eqff-q03",
+            "eqff-q04",
+            "eqff-q05",
+            "eqff-q06"
+          ],
+          "status": {
+            "content": "developed",
+            "numerical": "see-regression-evidence; not-independently-validated",
+            "academic": "not-independently-reviewed",
+            "browser": "see-module-checkpoint",
+            "coverage": "internally-mapped"
+          },
+          "lesson": "equity/equity-financial-forecasting"
+        },
+        {
+          "internalId": "internal-2027-I-equity-financial-forecasting-b",
+          "letter": "b",
+          "summary": "Điều chỉnh cấu trúc dự báo theo đặc điểm kinh tế của doanh nghiệp.|Adapt forecast construction to the company’s economics.",
+          "source": "https://www.cfainstitute.org/sites/default/files/2027levelitopicoutline_online.pdf",
+          "pdfPage": 16,
+          "sections": [
+            "eqff-working-capital",
+            "eqff-company-type",
+            "eqff-horizon-section",
+            "eqff-sustainable",
+            "eqff-scenario-section"
+          ],
+          "concepts": [
+            "eqff-horizon",
+            "eqff-intensity",
+            "eqff-bank",
+            "eqff-reinvestment-growth"
+          ],
+          "formulas": [
+            "eqff-nwc",
+            "eqff-asset-growth",
+            "eqff-operating-growth"
+          ],
+          "examples": [
+            "eqff-integrated-case",
+            "eqff-demand-case",
+            "eqff-growth-case"
+          ],
+          "questions": [
+            "eqff-q07",
+            "eqff-q08",
+            "eqff-q09",
+            "eqff-q10",
+            "eqff-q11",
+            "eqff-q12",
+            "eqff-q19"
+          ],
+          "status": {
+            "content": "developed",
+            "numerical": "see-regression-evidence; not-independently-validated",
+            "academic": "not-independently-reviewed",
+            "browser": "see-module-checkpoint",
+            "coverage": "internally-mapped"
+          },
+          "lesson": "equity/equity-financial-forecasting"
+        },
+        {
+          "internalId": "internal-2027-I-equity-financial-forecasting-c",
+          "letter": "c",
+          "summary": "Chuyển kết quả dự báo thành giá trị cổ phần và đánh giá độ nhạy.|Translate forecast outputs into share value and assess sensitivity.",
+          "source": "https://www.cfainstitute.org/sites/default/files/2027levelitopicoutline_online.pdf",
+          "pdfPage": 16,
+          "sections": [
+            "eqff-sustainable",
+            "eqff-value-section",
+            "eqff-scenario-section"
+          ],
+          "concepts": [
+            "eqff-scenario",
+            "eqff-fcfe",
+            "eqff-reinvestment-growth"
+          ],
+          "formulas": [
+            "eqff-fcfe-formula",
+            "eqff-value",
+            "eqff-operating-growth"
+          ],
+          "examples": [
+            "eqff-value-case",
+            "eqff-growth-case"
+          ],
+          "questions": [
+            "eqff-q13",
+            "eqff-q14",
+            "eqff-q15",
+            "eqff-q16",
+            "eqff-q17",
+            "eqff-q18",
+            "eqff-q20"
+          ],
+          "status": {
+            "content": "developed",
+            "numerical": "see-regression-evidence; not-independently-validated",
+            "academic": "not-independently-reviewed",
+            "browser": "see-module-checkpoint",
+            "coverage": "internally-mapped"
+          },
+          "lesson": "equity/equity-financial-forecasting"
+        }
+      ],
+      "validation": {
+        "schema": "see-tests/curriculum-modules.test.cjs",
+        "numerical": "tests/equity-numerics.test.cjs + tests/equity-second-numerics.test.cjs; sampled question and case recomputations, not independent academic validation",
+        "academic": "pending-independent-review",
+        "browser": "see-CURRICULUM-ROADMAP.md"
+      }
+    },
+    {
+      "level": "I",
+      "subject": "equity",
+      "module": "Industry and Competitive Analysis",
+      "lesson": "equity/equity-industry-analysis",
+      "source": "https://www.cfainstitute.org/sites/default/files/2027levelitopicoutline_online.pdf",
+      "pdfPage": 17,
+      "errataSource": "https://www.cfainstitute.org/sites/default/files/2027-cfa-program-level-1-errata-notice.pdf",
+      "outcomes": [
+        {
+          "internalId": "internal-2027-I-equity-industry-analysis-a",
+          "letter": "a",
+          "summary": "Thiết kế quy trình phân tích ngành từ phạm vi tới kết luận có thể kiểm tra.|Structure industry analysis from boundaries to testable conclusions.",
+          "source": "https://www.cfainstitute.org/sites/default/files/2027levelitopicoutline_online.pdf",
+          "pdfPage": 17,
+          "sections": [
+            "eqia-boundary-section",
+            "eqia-workflow-section",
+            "eqia-conclusion"
+          ],
+          "concepts": [
+            "eqia-boundary",
+            "eqia-workflow"
+          ],
+          "formulas": [],
+          "examples": [
+            "eqia-scope-case"
+          ],
+          "questions": [
+            "eqia-q01",
+            "eqia-q02",
+            "eqia-q03",
+            "eqia-q04",
+            "eqia-q05",
+            "eqia-q06"
+          ],
+          "status": {
+            "content": "developed",
+            "numerical": "see-regression-evidence; not-independently-validated",
+            "academic": "not-independently-reviewed",
+            "browser": "see-module-checkpoint",
+            "coverage": "internally-mapped"
+          },
+          "lesson": "equity/equity-industry-analysis"
+        },
+        {
+          "internalId": "internal-2027-I-equity-industry-analysis-b",
+          "letter": "b",
+          "summary": "So sánh phân loại ngành và các cách gom doanh nghiệp theo mục đích.|Compare classifications and purpose-specific company groupings.",
+          "source": "https://www.cfainstitute.org/sites/default/files/2027levelitopicoutline_online.pdf",
+          "pdfPage": 17,
+          "sections": [
+            "eqia-classification",
+            "eqia-segments"
+          ],
+          "concepts": [
+            "eqia-class",
+            "eqia-segment"
+          ],
+          "formulas": [],
+          "examples": [
+            "eqia-scope-case"
+          ],
+          "questions": [
+            "eqia-q07",
+            "eqia-q08",
+            "eqia-q09",
+            "eqia-q10",
+            "eqia-q11",
+            "eqia-q12"
+          ],
+          "status": {
+            "content": "developed",
+            "numerical": "see-regression-evidence; not-independently-validated",
+            "academic": "not-independently-reviewed",
+            "browser": "see-module-checkpoint",
+            "coverage": "internally-mapped"
+          },
+          "lesson": "equity/equity-industry-analysis"
+        },
+        {
+          "internalId": "internal-2027-I-equity-industry-analysis-c",
+          "letter": "c",
+          "summary": "Đo quy mô, tăng trưởng, lợi nhuận và thay đổi thị phần nhất quán.|Measure industry size, growth, profitability and share trends consistently.",
+          "source": "https://www.cfainstitute.org/sites/default/files/2027levelitopicoutline_online.pdf",
+          "pdfPage": 17,
+          "sections": [
+            "eqia-size-growth",
+            "eqia-profitability",
+            "eqia-conclusion"
+          ],
+          "concepts": [
+            "eqia-share",
+            "eqia-growth",
+            "eqia-profit"
+          ],
+          "formulas": [
+            "eqia-share-formula",
+            "eqia-cagr",
+            "eqia-weighted-margin",
+            "eqia-share-growth"
+          ],
+          "examples": [
+            "eqia-survey-case"
+          ],
+          "questions": [
+            "eqia-q13",
+            "eqia-q14",
+            "eqia-q15",
+            "eqia-q16",
+            "eqia-q17",
+            "eqia-q18"
+          ],
+          "status": {
+            "content": "developed",
+            "numerical": "see-regression-evidence; not-independently-validated",
+            "academic": "not-independently-reviewed",
+            "browser": "see-module-checkpoint",
+            "coverage": "internally-mapped"
+          },
+          "lesson": "equity/equity-industry-analysis"
+        },
+        {
+          "internalId": "internal-2027-I-equity-industry-analysis-d",
+          "letter": "d",
+          "summary": "Vận dụng Five Forces và PESTLE để giải thích kết quả kinh tế.|Apply Five Forces and PESTLE to explain economic outcomes.",
+          "source": "https://www.cfainstitute.org/sites/default/files/2027levelitopicoutline_online.pdf",
+          "pdfPage": 17,
+          "sections": [
+            "eqia-five-forces",
+            "eqia-barriers",
+            "eqia-pestle-section",
+            "eqia-conclusion"
+          ],
+          "concepts": [
+            "eqia-forces",
+            "eqia-pestle",
+            "eqia-entry"
+          ],
+          "formulas": [
+            "eqia-pressure"
+          ],
+          "examples": [
+            "eqia-forces-case"
+          ],
+          "questions": [
+            "eqia-q19",
+            "eqia-q20",
+            "eqia-q21",
+            "eqia-q22",
+            "eqia-q23",
+            "eqia-q24"
+          ],
+          "status": {
+            "content": "developed",
+            "numerical": "see-regression-evidence; not-independently-validated",
+            "academic": "not-independently-reviewed",
+            "browser": "see-module-checkpoint",
+            "coverage": "internally-mapped"
+          },
+          "lesson": "equity/equity-industry-analysis"
+        }
+      ],
+      "validation": {
+        "schema": "see-tests/curriculum-modules.test.cjs",
+        "numerical": "tests/equity-numerics.test.cjs + tests/equity-second-numerics.test.cjs; sampled question and case recomputations, not independent academic validation",
+        "academic": "pending-independent-review",
+        "browser": "see-CURRICULUM-ROADMAP.md"
+      }
+    },
+    {
+      "level": "I",
+      "subject": "equity",
+      "module": "Company Analysis: Past, Present, and Future",
+      "lesson": "equity/equity-company-analysis",
+      "source": "https://www.cfainstitute.org/sites/default/files/2027levelitopicoutline_online.pdf",
+      "pdfPage": 17,
+      "errataSource": "https://www.cfainstitute.org/sites/default/files/2027-cfa-program-level-1-errata-notice.pdf",
+      "outcomes": [
+        {
+          "internalId": "internal-2027-I-equity-company-analysis-a",
+          "letter": "a",
+          "summary": "Đánh giá chiến lược cạnh tranh và vị thế qua bằng chứng vận hành.|Evaluate competitive strategy and position using operating evidence.",
+          "source": "https://www.cfainstitute.org/sites/default/files/2027levelitopicoutline_online.pdf",
+          "pdfPage": 17,
+          "sections": [
+            "eqca-model",
+            "eqca-position",
+            "eqca-evidence",
+            "eqca-memo"
+          ],
+          "concepts": [
+            "eqca-strategy",
+            "eqca-moat",
+            "eqca-unit"
+          ],
+          "formulas": [
+            "eqca-contribution"
+          ],
+          "examples": [
+            "eqca-pricing-case",
+            "eqca-capital-case"
+          ],
+          "questions": [
+            "eqca-q01",
+            "eqca-q02",
+            "eqca-q03",
+            "eqca-q04",
+            "eqca-q05",
+            "eqca-q06"
+          ],
+          "status": {
+            "content": "developed",
+            "numerical": "see-regression-evidence; not-independently-validated",
+            "academic": "not-independently-reviewed",
+            "browser": "see-module-checkpoint",
+            "coverage": "internally-mapped"
+          },
+          "lesson": "equity/equity-company-analysis"
+        },
+        {
+          "internalId": "internal-2027-I-equity-company-analysis-b",
+          "letter": "b",
+          "summary": "Phân tích động lực doanh thu, lợi nhuận hoạt động và quyền định giá.|Analyze revenue drivers, operating profitability and pricing power.",
+          "source": "https://www.cfainstitute.org/sites/default/files/2027levelitopicoutline_online.pdf",
+          "pdfPage": 17,
+          "sections": [
+            "eqca-revenue-section",
+            "eqca-pricing-section",
+            "eqca-profit-section",
+            "eqca-memo"
+          ],
+          "concepts": [
+            "eqca-pricing",
+            "eqca-mix",
+            "eqca-recurring"
+          ],
+          "formulas": [
+            "eqca-sales",
+            "eqca-ebit",
+            "eqca-margin"
+          ],
+          "examples": [
+            "eqca-pricing-case"
+          ],
+          "questions": [
+            "eqca-q07",
+            "eqca-q08",
+            "eqca-q09",
+            "eqca-q10",
+            "eqca-q11",
+            "eqca-q12"
+          ],
+          "status": {
+            "content": "developed",
+            "numerical": "see-regression-evidence; not-independently-validated",
+            "academic": "not-independently-reviewed",
+            "browser": "see-module-checkpoint",
+            "coverage": "internally-mapped"
+          },
+          "lesson": "equity/equity-company-analysis"
+        },
+        {
+          "internalId": "internal-2027-I-equity-company-analysis-c",
+          "letter": "c",
+          "summary": "Đánh giá vốn lưu động, đầu tư vốn và tài trợ trong cùng mô hình kinh tế.|Assess working capital, investment and financing within one economic model.",
+          "source": "https://www.cfainstitute.org/sites/default/files/2027levelitopicoutline_online.pdf",
+          "pdfPage": 17,
+          "sections": [
+            "eqca-capital",
+            "eqca-investment",
+            "eqca-financing-section",
+            "eqca-memo"
+          ],
+          "concepts": [
+            "eqca-ccc",
+            "eqca-roic",
+            "eqca-financing"
+          ],
+          "formulas": [
+            "eqca-day-cash",
+            "eqca-roic-formula",
+            "eqca-ep",
+            "eqca-debt-weight"
+          ],
+          "examples": [
+            "eqca-days-case",
+            "eqca-capital-case"
+          ],
+          "questions": [
+            "eqca-q13",
+            "eqca-q14",
+            "eqca-q15",
+            "eqca-q16",
+            "eqca-q17",
+            "eqca-q18"
+          ],
+          "status": {
+            "content": "developed",
+            "numerical": "see-regression-evidence; not-independently-validated",
+            "academic": "not-independently-reviewed",
+            "browser": "see-module-checkpoint",
+            "coverage": "internally-mapped"
+          },
+          "lesson": "equity/equity-company-analysis"
+        }
+      ],
+      "validation": {
+        "schema": "see-tests/curriculum-modules.test.cjs",
+        "numerical": "tests/equity-numerics.test.cjs + tests/equity-second-numerics.test.cjs; sampled question and case recomputations, not independent academic validation",
+        "academic": "pending-independent-review",
+        "browser": "see-CURRICULUM-ROADMAP.md"
+      }
+    },
+    {
+      "level": "I",
+      "subject": "equity",
+      "module": "Equity Analyst Research Reports",
+      "lesson": "equity/equity-research-reports",
+      "source": "https://www.cfainstitute.org/sites/default/files/2027levelitopicoutline_online.pdf",
+      "pdfPage": 17,
+      "errataSource": "https://www.cfainstitute.org/sites/default/files/2027-cfa-program-level-1-errata-notice.pdf",
+      "outcomes": [
+        {
+          "internalId": "internal-2027-I-equity-research-reports-a",
+          "letter": "a",
+          "summary": "Tổ chức báo cáo đầy đủ từ doanh nghiệp tới dự báo, định giá và rủi ro.|Organize a complete report from business through forecasts, valuation and risks.",
+          "source": "https://www.cfainstitute.org/sites/default/files/2027levelitopicoutline_online.pdf",
+          "pdfPage": 17,
+          "sections": [
+            "eqrr-report-section",
+            "eqrr-forecast-section",
+            "eqrr-target-section",
+            "eqrr-risks",
+            "eqrr-review"
+          ],
+          "concepts": [
+            "eqrr-report",
+            "eqrr-thesis",
+            "eqrr-target"
+          ],
+          "formulas": [
+            "eqrr-price-upside",
+            "eqrr-total-return"
+          ],
+          "examples": [
+            "eqrr-complete-case"
+          ],
+          "questions": [
+            "eqrr-q01",
+            "eqrr-q02",
+            "eqrr-q03",
+            "eqrr-q04",
+            "eqrr-q05",
+            "eqrr-q06"
+          ],
+          "status": {
+            "content": "developed",
+            "numerical": "see-regression-evidence; not-independently-validated",
+            "academic": "not-independently-reviewed",
+            "browser": "see-module-checkpoint",
+            "coverage": "internally-mapped"
+          },
+          "lesson": "equity/equity-research-reports"
+        },
+        {
+          "internalId": "internal-2027-I-equity-research-reports-b",
+          "letter": "b",
+          "summary": "Phân biệt mục đích, người đọc và kết luận buy-side/sell-side.|Distinguish buy-side and sell-side purposes, audiences and conclusions.",
+          "source": "https://www.cfainstitute.org/sites/default/files/2027levelitopicoutline_online.pdf",
+          "pdfPage": 17,
+          "sections": [
+            "eqrr-audience",
+            "eqrr-conflicts",
+            "eqrr-conclusions"
+          ],
+          "concepts": [
+            "eqrr-buyside",
+            "eqrr-sellside",
+            "eqrr-conflict"
+          ],
+          "formulas": [],
+          "examples": [
+            "eqrr-mandate-case"
+          ],
+          "questions": [
+            "eqrr-q07",
+            "eqrr-q08",
+            "eqrr-q09",
+            "eqrr-q10",
+            "eqrr-q11",
+            "eqrr-q12"
+          ],
+          "status": {
+            "content": "developed",
+            "numerical": "see-regression-evidence; not-independently-validated",
+            "academic": "not-independently-reviewed",
+            "browser": "see-module-checkpoint",
+            "coverage": "internally-mapped"
+          },
+          "lesson": "equity/equity-research-reports"
+        },
+        {
+          "internalId": "internal-2027-I-equity-research-reports-c",
+          "letter": "c",
+          "summary": "Giải thích chênh giá trị bằng giả định doanh thu, lợi nhuận, đầu tư và tài trợ.|Explain value differences through sales, profitability, investment and financing assumptions.",
+          "source": "https://www.cfainstitute.org/sites/default/files/2027levelitopicoutline_online.pdf",
+          "pdfPage": 17,
+          "sections": [
+            "eqrr-assumptions",
+            "eqrr-financing",
+            "eqrr-review"
+          ],
+          "concepts": [
+            "eqrr-bridge",
+            "eqrr-assumption"
+          ],
+          "formulas": [
+            "eqrr-fcff",
+            "eqrr-value",
+            "eqrr-sensitivity"
+          ],
+          "examples": [
+            "eqrr-difference-case"
+          ],
+          "questions": [
+            "eqrr-q13",
+            "eqrr-q14",
+            "eqrr-q15",
+            "eqrr-q16",
+            "eqrr-q17",
+            "eqrr-q18"
+          ],
+          "status": {
+            "content": "developed",
+            "numerical": "see-regression-evidence; not-independently-validated",
+            "academic": "not-independently-reviewed",
+            "browser": "see-module-checkpoint",
+            "coverage": "internally-mapped"
+          },
+          "lesson": "equity/equity-research-reports"
+        }
+      ],
+      "validation": {
+        "schema": "see-tests/curriculum-modules.test.cjs",
+        "numerical": "tests/equity-numerics.test.cjs + tests/equity-second-numerics.test.cjs; sampled question and case recomputations, not independent academic validation",
+        "academic": "pending-independent-review",
+        "browser": "see-CURRICULUM-ROADMAP.md"
+      }
+    },
+    {
+      "level": "I",
+      "subject": "equity",
+      "module": "The Capital Asset Pricing Model, Market Model, and Other Factor-Based Equity Models",
+      "lesson": "equity/equity-capm-factor-models",
+      "source": "https://www.cfainstitute.org/sites/default/files/2027levelitopicoutline_online.pdf",
+      "pdfPage": 17,
+      "errataSource": "https://www.cfainstitute.org/sites/default/files/2027-cfa-program-level-1-errata-notice.pdf",
+      "outcomes": [
+        {
+          "internalId": "internal-2027-I-equity-capm-factor-models-a",
+          "letter": "a",
+          "summary": "Ước tính và phản biện suất vốn chủ bằng CAPM cùng thông tin market model.|Estimate and challenge equity required returns using CAPM and market-model information.",
+          "source": "https://www.cfainstitute.org/sites/default/files/2027levelitopicoutline_online.pdf",
+          "pdfPage": 17,
+          "sections": [
+            "eqfm-capm-section",
+            "eqfm-assumptions",
+            "eqfm-beta-section",
+            "eqfm-estimation",
+            "eqfm-market-section",
+            "eqfm-alpha-section",
+            "eqfm-interpret"
+          ],
+          "concepts": [
+            "eqfm-capm",
+            "eqfm-beta",
+            "eqfm-systematic",
+            "eqfm-market",
+            "eqfm-alpha",
+            "eqfm-estimate"
+          ],
+          "formulas": [
+            "eqfm-capm-formula",
+            "eqfm-beta-cov",
+            "eqfm-beta-rho",
+            "eqfm-raw",
+            "eqfm-alpha-convert",
+            "eqfm-rsquare"
+          ],
+          "examples": [
+            "eqfm-beta-case",
+            "eqfm-intercept-case"
+          ],
+          "questions": [
+            "eqfm-q01",
+            "eqfm-q02",
+            "eqfm-q03",
+            "eqfm-q04",
+            "eqfm-q05",
+            "eqfm-q06",
+            "eqfm-q07",
+            "eqfm-q08",
+            "eqfm-q09",
+            "eqfm-q10"
+          ],
+          "status": {
+            "content": "developed",
+            "numerical": "see-regression-evidence; not-independently-validated",
+            "academic": "not-independently-reviewed",
+            "browser": "see-module-checkpoint",
+            "coverage": "internally-mapped"
+          },
+          "lesson": "equity/equity-capm-factor-models"
+        },
+        {
+          "internalId": "internal-2027-I-equity-capm-factor-models-b",
+          "letter": "b",
+          "summary": "Giải thích APT và vai trò mô hình đa nhân tố trong phân tích cổ phiếu.|Explain APT and the role of multifactor models in equity analysis.",
+          "source": "https://www.cfainstitute.org/sites/default/files/2027levelitopicoutline_online.pdf",
+          "pdfPage": 17,
+          "sections": [
+            "eqfm-apt-section",
+            "eqfm-factors-section",
+            "eqfm-use"
+          ],
+          "concepts": [
+            "eqfm-apt",
+            "eqfm-premium",
+            "eqfm-factor"
+          ],
+          "formulas": [
+            "eqfm-apt-formula",
+            "eqfm-factor-return"
+          ],
+          "examples": [
+            "eqfm-factors-case"
+          ],
+          "questions": [
+            "eqfm-q11",
+            "eqfm-q12",
+            "eqfm-q13",
+            "eqfm-q14",
+            "eqfm-q15",
+            "eqfm-q16"
+          ],
+          "status": {
+            "content": "developed",
+            "numerical": "see-regression-evidence; not-independently-validated",
+            "academic": "not-independently-reviewed",
+            "browser": "see-module-checkpoint",
+            "coverage": "internally-mapped"
+          },
+          "lesson": "equity/equity-capm-factor-models"
+        }
+      ],
+      "validation": {
+        "schema": "see-tests/curriculum-modules.test.cjs",
+        "numerical": "tests/equity-numerics.test.cjs + tests/equity-second-numerics.test.cjs; sampled question and case recomputations, not independent academic validation",
         "academic": "pending-independent-review",
         "browser": "see-CURRICULUM-ROADMAP.md"
       }
