@@ -18,3 +18,5 @@ for(const m of mods){for(const f of m.formulas){const html=ctx.window.CFA_TEXTBO
 const inv=JSON.parse(read('curriculum/fixed-income-source-map-2027.json'));assert.equal(inv.modules.filter(x=>x.development==='developed-and-internally-mapped').length,9);assert.equal(inv.modules.filter(x=>x.lesson).reduce((s,x)=>s+x.outcomeCount,0),22);assert.equal(inv.modules.filter(x=>!x.lesson).reduce((s,x)=>s+x.outcomeCount,0),29);
 console.log('PASS15 numerical answers; FRN prices, annualization, spot/forward/par replication, bootstrap, negative-rate and multi-year-forward checks;9/19 developed source entries.');
 const downPar=(1-1/1.04**2)/(1/1.05+1/1.04**2),downForward=1.04**2/1.05-1;assert.ok(downPar>.04);assert.ok(downForward<.04);near(downPar/1.05+(1+downPar)/1.04**2,1);
+const bootstrapExample=mods.find(m=>m.id==='fi-term-structure').formulas.find(f=>f.id==='fi9-bootstrap-formula').example;
+assert.ok(bootstrapExample.includes('P 100'));near(Number(bootstrapExample.split('|')[1].match(/D2≈([0-9.]+)/)[1].replace(/\.$/,'')),boot,1e-9);

@@ -257,7 +257,7 @@
       "name": "DF mới từ annual coupon bond|New DF from an annual coupon bond",
       "eq": "D_N=frac(P−C×ΣD_i;F+C)",
       "vars": "Σ i:1..N−1; P: full price; C: coupon tiền mỗi năm; F: redemption face; D_N: unknown terminal DF; earlier DFs known. Settlement ngay sau coupon.|Σ i:1..N−1; P: full price; C: annual coupon cash; F: face redemption; D_N: unknown terminal DF; earlier DFs known; just-after-coupon settlement.",
-      "example": "P 99,961538, C 4, F 100, D1=1/1,03 →D2≈0,923816.|P 99.961538, C 4, F 100, D1=1/1.03 →D2≈0.923816.",
+      "example": "P 100, C 4, F 100, D1=1/1,03 → D2≈0,924197162.|P 100, C 4, F 100, D1=1/1.03 → D2≈0.924197162.",
       "trap": "Cùng input curve và đầy đủ payments.|Use consistent curve inputs and complete payments."
     },
     {
@@ -289,7 +289,7 @@
       ],
       "title": "Khóa hai năm hay roll một năm?|Lock two years or roll one year?",
       "facts": "Spot 1 năm 3%,2 năm 4%,3 năm 5% annual-effective. Ignore costs, same benchmark, có thể lock forward trong model.|Annual-effective spots one year 3%,two 4%,three 5%. Ignore costs, same benchmark, forward lock available in model.",
-      "answer": "f(1,2)≈5,009709%, f(2,3)≈7,028939%. 1,03 nhân 1,050097... bằng 1,04 ²; nhân tiếp 1,070289... bằng 1,05 ³. Discount CF qua các cumulative factors tái tạo price 97,420830. Không lock forward thì roll strategy chưa chắc cùng realized wealth.|f(1,2)≈5.009709%, f(2,3)≈7.028939%. 1.03 times 1.050097... equals 1.04 ²; times 1.070289... equals 1.05 ³. Cumulative-factor discounting reproduces 97.420830. Without locking the forward the rolling strategy need not realize the same wealth."
+      "answer": "f(1,2)≈5,009709%, f(2,3)≈7,028939%. 1,03 nhân 1,050097... bằng 1,04 ²; nhân tiếp 1,070289... bằng 1,05 ³. Discount CF qua các cumulative factors tái tạo price 97,420830. Không lock forward thì roll strategy chưa chắc cùng realized wealth. PV từng receipt: 4/1,03≈3,883495; 4/(1,03×1,050097087...)≈3,698225; 104/(1,03×1,050097087...×1,070289386...)≈89,839110; tổng97,420830. So chiến lược zero-coupon hai năm với roll zero-coupon một năm, không gộp coupon schedules khác nhau.|f(1,2)≈5.009709%, f(2,3)≈7.028939%. 1.03 times 1.050097... equals 1.04 ²; times 1.070289... equals 1.05 ³. Cumulative-factor discounting reproduces 97.420830. Without locking the forward the rolling strategy need not realize the same wealth. Receipt PVs: 4/1.03≈3.883495; 4/(1.03×1.050097087...)≈3.698225; 104/(1.03×1.050097087...×1.070289386...)≈89.839110; total97.420830. Compare a two-year zero-coupon investment with rolling one-year zero-coupon investments, not unmatched coupon schedules."
     },
     {
       "id": "fi9-case-bootstrap",
