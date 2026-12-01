@@ -536,16 +536,16 @@ window.CFA_CURRICULUM_AUDIT={
         {
           "key": "fixed-income-convexity",
           "title": "Convexity và portfolio properties|Yield-Based Bond Convexity and Portfolio Properties",
-          "status": "partial",
-          "unit": "duration-convexity",
-          "next": "Chưa có module 2027 chuyên biệt; overview cũ chưa đủ xác nhận LOS.|Dedicated 2027 module pending; legacy overview does not establish LOS completion."
+          "status": "developed",
+          "unit": "fi-convexity-portfolio",
+          "next": "Đã phát triển và map nội bộ; cần luyện tích lũy và kiểm định độc lập.|Developed and internally mapped;cumulative practice and independent validation remain."
         },
         {
           "key": "fixed-income-curve-risk",
           "title": "Curve-based và empirical risk|Curve-Based and Empirical Fixed-Income Risk Measures",
-          "status": "partial",
-          "unit": "duration-convexity",
-          "next": "Chưa có module 2027 chuyên biệt; overview cũ chưa đủ xác nhận LOS.|Dedicated 2027 module pending; legacy overview does not establish LOS completion."
+          "status": "developed",
+          "unit": "fi-curve-empirical-risk",
+          "next": "Đã phát triển và map nội bộ; cần luyện tích lũy và kiểm định độc lập.|Developed and internally mapped;cumulative practice and independent validation remain."
         },
         {
           "key": "fixed-income-credit",
@@ -747,5 +747,5 @@ window.CFA_CURRICULUM_AUDIT={
     "psm": "https://www.cfainstitute.org/programs/cfa-program/candidate-resources/practical-skills-modules",
     "errata": "https://www.cfainstitute.org/programs/candidate-resources/submit-errata"
   },
-  "stage": "batch-60"
+  "stage": "batch-62"
 };

@@ -3931,7 +3931,7 @@
       ],
       "validation": {
         "schema": "see-tests/curriculum-modules.test.cjs",
-        "numerical": "tests/fixed-income-foundations-numerics.test.cjs + tests/fixed-income-curves-numerics.test.cjs + tests/fixed-income-duration-numerics.test.cjs; sampled question and case recomputations, not independent academic validation",
+        "numerical": "tests/fixed-income-foundations-numerics.test.cjs + tests/fixed-income-curves-numerics.test.cjs + tests/fixed-income-duration-numerics.test.cjs + tests/fixed-income-convexity-numerics.test.cjs; sampled question and case recomputations, not independent academic validation",
         "academic": "pending-independent-review",
         "browser": "see-CURRICULUM-ROADMAP.md"
       }
@@ -4037,7 +4037,7 @@
       ],
       "validation": {
         "schema": "see-tests/curriculum-modules.test.cjs",
-        "numerical": "tests/fixed-income-foundations-numerics.test.cjs + tests/fixed-income-curves-numerics.test.cjs + tests/fixed-income-duration-numerics.test.cjs; sampled question and case recomputations, not independent academic validation",
+        "numerical": "tests/fixed-income-foundations-numerics.test.cjs + tests/fixed-income-curves-numerics.test.cjs + tests/fixed-income-duration-numerics.test.cjs + tests/fixed-income-convexity-numerics.test.cjs; sampled question and case recomputations, not independent academic validation",
         "academic": "pending-independent-review",
         "browser": "see-CURRICULUM-ROADMAP.md"
       }
@@ -4171,7 +4171,7 @@
       ],
       "validation": {
         "schema": "see-tests/curriculum-modules.test.cjs",
-        "numerical": "tests/fixed-income-foundations-numerics.test.cjs + tests/fixed-income-curves-numerics.test.cjs + tests/fixed-income-duration-numerics.test.cjs; sampled question and case recomputations, not independent academic validation",
+        "numerical": "tests/fixed-income-foundations-numerics.test.cjs + tests/fixed-income-curves-numerics.test.cjs + tests/fixed-income-duration-numerics.test.cjs + tests/fixed-income-convexity-numerics.test.cjs; sampled question and case recomputations, not independent academic validation",
         "academic": "pending-independent-review",
         "browser": "see-CURRICULUM-ROADMAP.md"
       }
@@ -4309,7 +4309,7 @@
       ],
       "validation": {
         "schema": "see-tests/curriculum-modules.test.cjs",
-        "numerical": "tests/fixed-income-foundations-numerics.test.cjs + tests/fixed-income-curves-numerics.test.cjs + tests/fixed-income-duration-numerics.test.cjs; sampled question and case recomputations, not independent academic validation",
+        "numerical": "tests/fixed-income-foundations-numerics.test.cjs + tests/fixed-income-curves-numerics.test.cjs + tests/fixed-income-duration-numerics.test.cjs + tests/fixed-income-convexity-numerics.test.cjs; sampled question and case recomputations, not independent academic validation",
         "academic": "pending-independent-review",
         "browser": "see-CURRICULUM-ROADMAP.md"
       }
@@ -4411,7 +4411,7 @@
       ],
       "validation": {
         "schema": "see-tests/curriculum-modules.test.cjs",
-        "numerical": "tests/fixed-income-foundations-numerics.test.cjs + tests/fixed-income-curves-numerics.test.cjs + tests/fixed-income-duration-numerics.test.cjs; sampled question and case recomputations, not independent academic validation",
+        "numerical": "tests/fixed-income-foundations-numerics.test.cjs + tests/fixed-income-curves-numerics.test.cjs + tests/fixed-income-duration-numerics.test.cjs + tests/fixed-income-convexity-numerics.test.cjs; sampled question and case recomputations, not independent academic validation",
         "academic": "pending-independent-review",
         "browser": "see-CURRICULUM-ROADMAP.md"
       }
@@ -4549,7 +4549,7 @@
       ],
       "validation": {
         "schema": "see-tests/curriculum-modules.test.cjs",
-        "numerical": "tests/fixed-income-foundations-numerics.test.cjs + tests/fixed-income-curves-numerics.test.cjs + tests/fixed-income-duration-numerics.test.cjs; sampled question and case recomputations, not independent academic validation",
+        "numerical": "tests/fixed-income-foundations-numerics.test.cjs + tests/fixed-income-curves-numerics.test.cjs + tests/fixed-income-duration-numerics.test.cjs + tests/fixed-income-convexity-numerics.test.cjs; sampled question and case recomputations, not independent academic validation",
         "academic": "pending-independent-review",
         "browser": "see-CURRICULUM-ROADMAP.md"
       }
@@ -4679,7 +4679,7 @@
       ],
       "validation": {
         "schema": "see-tests/curriculum-modules.test.cjs",
-        "numerical": "tests/fixed-income-foundations-numerics.test.cjs + tests/fixed-income-curves-numerics.test.cjs + tests/fixed-income-duration-numerics.test.cjs; sampled question and case recomputations, not independent academic validation",
+        "numerical": "tests/fixed-income-foundations-numerics.test.cjs + tests/fixed-income-curves-numerics.test.cjs + tests/fixed-income-duration-numerics.test.cjs + tests/fixed-income-convexity-numerics.test.cjs; sampled question and case recomputations, not independent academic validation",
         "academic": "pending-independent-review",
         "browser": "see-CURRICULUM-ROADMAP.md"
       }
@@ -4781,7 +4781,7 @@
       ],
       "validation": {
         "schema": "see-tests/curriculum-modules.test.cjs",
-        "numerical": "tests/fixed-income-foundations-numerics.test.cjs + tests/fixed-income-curves-numerics.test.cjs + tests/fixed-income-duration-numerics.test.cjs; sampled question and case recomputations, not independent academic validation",
+        "numerical": "tests/fixed-income-foundations-numerics.test.cjs + tests/fixed-income-curves-numerics.test.cjs + tests/fixed-income-duration-numerics.test.cjs + tests/fixed-income-convexity-numerics.test.cjs; sampled question and case recomputations, not independent academic validation",
         "academic": "pending-independent-review",
         "browser": "see-CURRICULUM-ROADMAP.md"
       }
@@ -4926,7 +4926,7 @@
       ],
       "validation": {
         "schema": "see-tests/curriculum-modules.test.cjs",
-        "numerical": "tests/fixed-income-foundations-numerics.test.cjs + tests/fixed-income-curves-numerics.test.cjs + tests/fixed-income-duration-numerics.test.cjs; sampled question and case recomputations, not independent academic validation",
+        "numerical": "tests/fixed-income-foundations-numerics.test.cjs + tests/fixed-income-curves-numerics.test.cjs + tests/fixed-income-duration-numerics.test.cjs + tests/fixed-income-convexity-numerics.test.cjs; sampled question and case recomputations, not independent academic validation",
         "academic": "pending-independent-review",
         "browser": "see-CURRICULUM-ROADMAP.md"
       }
@@ -5063,7 +5063,7 @@
       ],
       "validation": {
         "schema": "see-tests/curriculum-modules.test.cjs",
-        "numerical": "tests/fixed-income-foundations-numerics.test.cjs + tests/fixed-income-curves-numerics.test.cjs + tests/fixed-income-duration-numerics.test.cjs; sampled question and case recomputations, not independent academic validation",
+        "numerical": "tests/fixed-income-foundations-numerics.test.cjs + tests/fixed-income-curves-numerics.test.cjs + tests/fixed-income-duration-numerics.test.cjs + tests/fixed-income-convexity-numerics.test.cjs; sampled question and case recomputations, not independent academic validation",
         "academic": "pending-independent-review",
         "browser": "see-CURRICULUM-ROADMAP.md"
       }
@@ -5169,7 +5169,317 @@
       ],
       "validation": {
         "schema": "see-tests/curriculum-modules.test.cjs",
-        "numerical": "tests/fixed-income-foundations-numerics.test.cjs + tests/fixed-income-curves-numerics.test.cjs + tests/fixed-income-duration-numerics.test.cjs; sampled question and case recomputations, not independent academic validation",
+        "numerical": "tests/fixed-income-foundations-numerics.test.cjs + tests/fixed-income-curves-numerics.test.cjs + tests/fixed-income-duration-numerics.test.cjs + tests/fixed-income-convexity-numerics.test.cjs; sampled question and case recomputations, not independent academic validation",
+        "academic": "pending-independent-review",
+        "browser": "see-CURRICULUM-ROADMAP.md"
+      }
+    },
+    {
+      "level": "I",
+      "subject": "fixed-income",
+      "module": "Yield-Based Bond Convexity and Portfolio Properties",
+      "lesson": "fixed-income/fi-convexity-portfolio",
+      "source": "https://www.cfainstitute.org/sites/default/files/2027levelitopicoutline_online.pdf",
+      "pdfPage": 21,
+      "errataSource": "https://www.cfainstitute.org/sites/default/files/2027-cfa-program-level-1-errata-notice.pdf",
+      "outcomes": [
+        {
+          "internalId": "internal-2027-I-fi-convexity-portfolio-a",
+          "letter": "a",
+          "summary": "Tính convexity và giải thích convexity adjustment.|Calculate convexity and explain its adjustment.",
+          "source": "https://www.cfainstitute.org/sites/default/files/2027levelitopicoutline_online.pdf",
+          "pdfPage": 21,
+          "sections": [
+            "fi12-curvature",
+            "fi12-calculate",
+            "fi12-bump",
+            "fi12-money-section"
+          ],
+          "concepts": [
+            "fi12-convexity",
+            "fi12-annual",
+            "fi12-finite"
+          ],
+          "formulas": [
+            "fi12-convexity-formula",
+            "fi12-finite-formula",
+            "fi12-money"
+          ],
+          "examples": [
+            "fi12-case-price",
+            "fi12-case-bump"
+          ],
+          "questions": [
+            "fi12-q01",
+            "fi12-q02",
+            "fi12-q03",
+            "fi12-q04",
+            "fi12-q05",
+            "fi12-q06"
+          ],
+          "status": {
+            "content": "developed",
+            "numerical": "see-regression-evidence; not-independently-validated",
+            "academic": "not-independently-reviewed",
+            "browser": "see-module-checkpoint",
+            "coverage": "internally-mapped"
+          },
+          "lesson": "fixed-income/fi-convexity-portfolio"
+        },
+        {
+          "internalId": "internal-2027-I-fi-convexity-portfolio-b",
+          "letter": "b",
+          "summary": "Ước tính percentage price change từ duration và convexity.|Estimate percentage price changes from duration and convexity.",
+          "source": "https://www.cfainstitute.org/sites/default/files/2027levelitopicoutline_online.pdf",
+          "pdfPage": 21,
+          "sections": [
+            "fi12-taylor",
+            "fi12-error-section"
+          ],
+          "concepts": [
+            "fi12-adjustment",
+            "fi12-error"
+          ],
+          "formulas": [
+            "fi12-change"
+          ],
+          "examples": [
+            "fi12-case-price",
+            "fi12-case-portfolio"
+          ],
+          "questions": [
+            "fi12-q07",
+            "fi12-q08",
+            "fi12-q09",
+            "fi12-q10",
+            "fi12-q11",
+            "fi12-q12"
+          ],
+          "status": {
+            "content": "developed",
+            "numerical": "see-regression-evidence; not-independently-validated",
+            "academic": "not-independently-reviewed",
+            "browser": "see-module-checkpoint",
+            "coverage": "internally-mapped"
+          },
+          "lesson": "fixed-income/fi-convexity-portfolio"
+        },
+        {
+          "internalId": "internal-2027-I-fi-convexity-portfolio-c",
+          "letter": "c",
+          "summary": "Tính portfolio duration/convexity và giải thích giới hạn.|Calculate portfolio duration/convexity and explain limitations.",
+          "source": "https://www.cfainstitute.org/sites/default/files/2027levelitopicoutline_online.pdf",
+          "pdfPage": 21,
+          "sections": [
+            "fi12-weights",
+            "fi12-parallel-section",
+            "fi12-convexity-choice"
+          ],
+          "concepts": [
+            "fi12-weight",
+            "fi12-portfolio",
+            "fi12-parallel"
+          ],
+          "formulas": [
+            "fi12-weight-formula",
+            "fi12-portfolio-formula"
+          ],
+          "examples": [
+            "fi12-case-portfolio",
+            "fi12-case-choice"
+          ],
+          "questions": [
+            "fi12-q13",
+            "fi12-q14",
+            "fi12-q15",
+            "fi12-q16",
+            "fi12-q17",
+            "fi12-q18"
+          ],
+          "status": {
+            "content": "developed",
+            "numerical": "see-regression-evidence; not-independently-validated",
+            "academic": "not-independently-reviewed",
+            "browser": "see-module-checkpoint",
+            "coverage": "internally-mapped"
+          },
+          "lesson": "fixed-income/fi-convexity-portfolio"
+        }
+      ],
+      "validation": {
+        "schema": "see-tests/curriculum-modules.test.cjs",
+        "numerical": "tests/fixed-income-foundations-numerics.test.cjs + tests/fixed-income-curves-numerics.test.cjs + tests/fixed-income-duration-numerics.test.cjs + tests/fixed-income-convexity-numerics.test.cjs; sampled question and case recomputations, not independent academic validation",
+        "academic": "pending-independent-review",
+        "browser": "see-CURRICULUM-ROADMAP.md"
+      }
+    },
+    {
+      "level": "I",
+      "subject": "fixed-income",
+      "module": "Curve-Based and Empirical Fixed-Income Risk Measures",
+      "lesson": "fixed-income/fi-curve-empirical-risk",
+      "source": "https://www.cfainstitute.org/sites/default/files/2027levelitopicoutline_online.pdf",
+      "pdfPage": 21,
+      "errataSource": "https://www.cfainstitute.org/sites/default/files/2027-cfa-program-level-1-errata-notice.pdf",
+      "outcomes": [
+        {
+          "internalId": "internal-2027-I-fi-curve-empirical-risk-a",
+          "letter": "a",
+          "summary": "Giải thích effective duration/convexity khi cash flows có embedded options.|Explain effective duration/convexity for embedded-option cash flows.",
+          "source": "https://www.cfainstitute.org/sites/default/files/2027levelitopicoutline_online.pdf",
+          "pdfPage": 21,
+          "sections": [
+            "fi13-risk-variable",
+            "fi13-options",
+            "fi13-bumps"
+          ],
+          "concepts": [
+            "fi13-effective",
+            "fi13-model",
+            "fi13-negative"
+          ],
+          "formulas": [
+            "fi13-effective-d",
+            "fi13-effective-c"
+          ],
+          "examples": [
+            "fi13-case-model"
+          ],
+          "questions": [
+            "fi13-q01",
+            "fi13-q02",
+            "fi13-q03",
+            "fi13-q04",
+            "fi13-q05",
+            "fi13-q06"
+          ],
+          "status": {
+            "content": "developed",
+            "numerical": "see-regression-evidence; not-independently-validated",
+            "academic": "not-independently-reviewed",
+            "browser": "see-module-checkpoint",
+            "coverage": "internally-mapped"
+          },
+          "lesson": "fixed-income/fi-curve-empirical-risk"
+        },
+        {
+          "internalId": "internal-2027-I-fi-curve-empirical-risk-b",
+          "letter": "b",
+          "summary": "Ước tính price change theo benchmark shift từ effective measures.|Estimate price change under a benchmark shift from effective measures.",
+          "source": "https://www.cfainstitute.org/sites/default/files/2027levelitopicoutline_online.pdf",
+          "pdfPage": 21,
+          "sections": [
+            "fi13-change-section",
+            "fi13-large-shock"
+          ],
+          "concepts": [
+            "fi13-scenario",
+            "fi13-negative"
+          ],
+          "formulas": [
+            "fi13-change"
+          ],
+          "examples": [
+            "fi13-case-model"
+          ],
+          "questions": [
+            "fi13-q07",
+            "fi13-q08",
+            "fi13-q09",
+            "fi13-q10",
+            "fi13-q11",
+            "fi13-q12"
+          ],
+          "status": {
+            "content": "developed",
+            "numerical": "see-regression-evidence; not-independently-validated",
+            "academic": "not-independently-reviewed",
+            "browser": "see-module-checkpoint",
+            "coverage": "internally-mapped"
+          },
+          "lesson": "fixed-income/fi-curve-empirical-risk"
+        },
+        {
+          "internalId": "internal-2027-I-fi-curve-empirical-risk-c",
+          "letter": "c",
+          "summary": "Giải thích key rate duration và ứng dụng với curve changes.|Explain key rate duration and its uses for curve changes.",
+          "source": "https://www.cfainstitute.org/sites/default/files/2027levelitopicoutline_online.pdf",
+          "pdfPage": 21,
+          "sections": [
+            "fi13-keyrates",
+            "fi13-sum"
+          ],
+          "concepts": [
+            "fi13-keyrate",
+            "fi13-partition"
+          ],
+          "formulas": [
+            "fi13-krd",
+            "fi13-keychange",
+            "fi13-keyportfolio"
+          ],
+          "examples": [
+            "fi13-case-twist",
+            "fi13-case-portfolio"
+          ],
+          "questions": [
+            "fi13-q13",
+            "fi13-q14",
+            "fi13-q15",
+            "fi13-q16",
+            "fi13-q17",
+            "fi13-q18"
+          ],
+          "status": {
+            "content": "developed",
+            "numerical": "see-regression-evidence; not-independently-validated",
+            "academic": "not-independently-reviewed",
+            "browser": "see-module-checkpoint",
+            "coverage": "internally-mapped"
+          },
+          "lesson": "fixed-income/fi-curve-empirical-risk"
+        },
+        {
+          "internalId": "internal-2027-I-fi-curve-empirical-risk-d",
+          "letter": "d",
+          "summary": "Phân biệt analytical và empirical duration.|Distinguish analytical and empirical duration.",
+          "source": "https://www.cfainstitute.org/sites/default/files/2027levelitopicoutline_online.pdf",
+          "pdfPage": 21,
+          "sections": [
+            "fi13-analytical",
+            "fi13-regression",
+            "fi13-spreads"
+          ],
+          "concepts": [
+            "fi13-empirical",
+            "fi13-confounding",
+            "fi13-analytical"
+          ],
+          "formulas": [],
+          "examples": [
+            "fi13-case-empirical"
+          ],
+          "questions": [
+            "fi13-q19",
+            "fi13-q20",
+            "fi13-q21",
+            "fi13-q22",
+            "fi13-q23",
+            "fi13-q24"
+          ],
+          "status": {
+            "content": "developed",
+            "numerical": "see-regression-evidence; not-independently-validated",
+            "academic": "not-independently-reviewed",
+            "browser": "see-module-checkpoint",
+            "coverage": "internally-mapped"
+          },
+          "lesson": "fixed-income/fi-curve-empirical-risk"
+        }
+      ],
+      "validation": {
+        "schema": "see-tests/curriculum-modules.test.cjs",
+        "numerical": "tests/fixed-income-foundations-numerics.test.cjs + tests/fixed-income-curves-numerics.test.cjs + tests/fixed-income-duration-numerics.test.cjs + tests/fixed-income-convexity-numerics.test.cjs; sampled question and case recomputations, not independent academic validation",
         "academic": "pending-independent-review",
         "browser": "see-CURRICULUM-ROADMAP.md"
       }

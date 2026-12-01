@@ -2,7 +2,7 @@
   "year": 2027,
   "level": "I",
   "checkedOn": "2026-12-01",
-  "scope": "First11 of19 Fixed Income modules developed through Batch60:27 of51 original outcomes internally mapped. Remaining8 modules/24 outcomes pending. Not independent academic validation or exam-readiness certification.",
+  "scope": "First13 of19 Fixed Income modules developed through Batch62:34 of51 original outcomes internally mapped. Remaining6 modules/17 outcomes pending. Not independent academic validation or exam-readiness certification.",
   "sources": {
     "outline": {
       "title": "2027 Level I Topic Outline",
@@ -195,9 +195,11 @@
         "outline",
         "errata"
       ],
-      "development": "pending-dedicated-module",
-      "lesson": null,
-      "legacyOverview": "duration-convexity"
+      "development": "developed-and-internally-mapped",
+      "lesson": "fi-convexity-portfolio",
+      "legacyOverview": "duration-convexity",
+      "background2026": "https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/yield-based-bond-convexity-and-portfolio-properties",
+      "backgroundUse": "2026 conceptual background;2027 outline checked separately. Taylor estimates remain approximations,not exact large-shock repricing."
     },
     {
       "position": 13,
@@ -208,9 +210,11 @@
         "outline",
         "errata"
       ],
-      "development": "pending-dedicated-module",
-      "lesson": null,
-      "legacyOverview": "duration-convexity"
+      "development": "developed-and-internally-mapped",
+      "lesson": "fi-curve-empirical-risk",
+      "legacyOverview": "duration-convexity",
+      "background2026": "https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/curve-based-and-empirical-fixed-income-risk-measures",
+      "backgroundUse": "2026 conceptual background;2027 outline checked separately. Taylor estimates remain approximations,not exact large-shock repricing."
     },
     {
       "position": 14,
@@ -384,6 +388,16 @@
       "key": "annual-duration-conversion",
       "module": 11,
       "correction": "December2026 physicalp37: period ModD8.86181/2=annual4.43091;80bp impact magnitude3.54472%, not3.67%. New examples use independent inputs."
+    },
+    {
+      "key": "convexity-square-and-bump",
+      "module": 12,
+      "correction": "December2026 notice physicalpp37–39:periodic rate denominator squared;annualization m²;practice bump5bp=.0005,not50bp=.005. Original scenarios independently constructed."
+    },
+    {
+      "key": "effective-shock-sign-empirical",
+      "module": 13,
+      "correction": "December2026 physicalpp39–40:benchmark+50bp gives approximately−3.33% with supplied negative-convexity inputs;downward shift duration gain partly offset by negative convexity;empirical estimation uses statistical historical models."
     }
   ]
 }

@@ -1,0 +1,22 @@
+const assert=require('node:assert/strict'),fs=require('node:fs'),path=require('node:path'),vm=require('node:vm'),root=path.resolve(__dirname,'..'),read=f=>fs.readFileSync(path.join(root,f),'utf8'),c={window:{}};vm.createContext(c);
+for(const f of ['course-textbook.js','concept-depth.js','curriculum/registry.js','curriculum/fi-convexity-portfolio.js','curriculum/fi-curve-empirical-risk.js'])vm.runInContext(read(f),c);
+const mods=c.window.CFA_CURRICULUM_MODULES,qs=mods.flatMap(m=>m.questions),near=(a,b,t=1e-8)=>assert.ok(Math.abs(a-b)<t,`${a} != ${b}`),pv=(cf,y,m=1)=>cf.reduce((s,x,i)=>s+x/(1+y/m)**(i+1),0),conv=(cf,y,m=1)=>cf.reduce((s,x,i)=>s+(i+1)*(i+2)*x/(1+y/m)**(i+3),0)/(m*m*pv(cf,y,m));
+const refs=[['fi12-q01',.5*30*.01**2*100,.15],['fi12-q02',17.777551/4,4.44438775],['fi12-q03',(100.5015+99.5015-200)/(.001**2*100),30],['fi12-q05',30*2e6,6e7],['fi12-q06',5/10000,.0005],['fi12-q07',(-5*.01+.5*30*.01**2)*100,-4.85],['fi12-q08',(-5*(-.01)+.5*30*(-.01)**2)*100,5.15],['fi12-q09',-3.6*.01+.5*20.4*.01**2,-.03498],['fi12-q13',.6*2+.4*6,3.6],['fi12-q14',.6*6+.4*42,20.4],['fi12-q15',.5*(20.4-18)*.01**2*1e6,120],['fi13-q05',(100.49-99.49)/(.002*100),5],['fi13-q06',(100.49+99.49-200)/(.001**2*100),-200],['fi13-q07',(-5*.005+.5*(-200)*.005**2)*100,-2.75],['fi13-q08',(-5*(-.005)+.5*(-200)*.005**2)*100,2.25],['fi13-q12',50/10000,.005],['fi13-q15',-(1*(-.002)+3*.002)*100,-.4],['fi13-q16',.6*1+.4*3,1.8],['fi13-q17',-(1.8*(-.002)+2.2*.002)*1e6,-800]];
+for(const[id,result,expected]of refs){near(result,expected);const q=qs.find(x=>x.id===id);assert.ok(q,id);const answer=q.options[q.correct].split('|')[1].replaceAll(',','').replaceAll('−','-');near(Number(answer.match(/[-+]?\d+(?:\.\d+)?/)[0]),expected,1e-5);}assert.equal(qs.filter(x=>x.type==='numerical').length,refs.length);
+// Analytic convexity independently derived from receipt derivatives and annual-frequency scaling.
+const cf=[5,5,105],C=conv(cf,.05),P=pv(cf,.05),D=cf.reduce((s,x,i)=>s+(i+1)*x/1.05**(i+2),0)/P;near(C,10.2056241997933);near(P,100);near(D,2.72324802937048);
+near(conv([3,3,3,103],.06,2),4.4443877545619);near(conv([3,3,3,103],.08,2),4.353937759909,1e-8);
+const h=.0001;near((pv(cf,.05-h)+pv(cf,.05+h)-2*P)/(h*h*P),C,2e-6);
+for(const shock of [.01,-.01,.02]){const linear=P*(1-D*shock),quadratic=P*(1-D*shock+.5*C*shock**2),exact=pv(cf,.05+shock);assert.ok(Math.abs(quadratic-exact)<Math.abs(linear-exact));}
+near(P*(1-D*.01+.5*C*.01**2),97.3277800916285);near(pv(cf,.06),97.3269880505384);
+// Weighted price derivatives and compatible full-value aggregation under a common scalar shock.
+const shock=.01,V=[600000,400000],Ds=[2,6],Cs=[6,42],newValue=V.reduce((s,x,i)=>s+x*(1-Ds[i]*shock+.5*Cs[i]*shock**2),0);near(newValue,965020);near(newValue/1e6-1,-.03498);
+// Model outputs with negative effective curvature; distinct benchmark variable.
+const model=x=>100*(1-5*x+.5*(-200)*x*x),b=.001;near(model(-b),100.49);near(model(b),99.49);near((model(-b)-model(b))/(2*b*100),5);near((model(-b)+model(b)-200)/(b*b*100),-200);
+// Key-rate vector response, portfolio weighting and the conditional parallel-partition check.
+const A=[1,2,3],B=[3,2,1],move=[-.002,0,.002],effect=(v,dy)=>-v.reduce((s,x,i)=>s+x*dy[i],0),K=A.map((x,i)=>.6*x+.4*B[i]);near(effect(A,move),-.004);near(effect(B,move),.004);near(effect(K,move)*1e6,-800);near(effect(A,[.001,.001,.001]),-.006);near(K.reduce((s,x)=>s+x),6);
+// OLS slope on DECIMAL returns vs DECIMAL benchmark changes, not copied coefficients.
+const X=[-.001,0,.001],R=[.004,0,-.004],mean=a=>a.reduce((s,x)=>s+x)/a.length,mx=mean(X),mr=mean(R),slope=X.reduce((s,x,i)=>s+(x-mx)*(R[i]-mr),0)/X.reduce((s,x)=>s+(x-mx)**2,0);near(-slope,4);for(const x of X)near(-6*(x-x/3),-4*x);
+for(const m of mods){for(const f of m.formulas){const html=c.window.CFA_TEXTBOOK.formatEquation(f.eq);assert.ok(html.startsWith('<math '));assert.ok(!html.includes('frac('));assert.ok(!/[\uD800-\uDFFF]/u.test(html));}assert.ok(read('index.html').includes('curriculum/'+m.id+'.js'));}
+const inv=JSON.parse(read('curriculum/fixed-income-source-map-2027.json'));assert.equal(inv.modules.filter(x=>x.lesson).length,13);assert.equal(inv.modules.filter(x=>x.lesson).reduce((s,x)=>s+x.outcomeCount,0),34);assert.equal(inv.modules.filter(x=>!x.lesson).reduce((s,x)=>s+x.outcomeCount,0),17);
+console.log('PASS19 numerical answers; analytic/finite convexity,frequency/half factors,portfolio derivatives,negative effective curvature,KRD twists and empirical OLS units;13/19 source inventory.');
