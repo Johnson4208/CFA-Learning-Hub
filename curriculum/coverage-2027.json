@@ -3931,7 +3931,7 @@
       ],
       "validation": {
         "schema": "see-tests/curriculum-modules.test.cjs",
-        "numerical": "tests/fixed-income-foundations-numerics.test.cjs; sampled question and case recomputations, not independent academic validation",
+        "numerical": "tests/fixed-income-foundations-numerics.test.cjs + tests/fixed-income-curves-numerics.test.cjs; sampled question and case recomputations, not independent academic validation",
         "academic": "pending-independent-review",
         "browser": "see-CURRICULUM-ROADMAP.md"
       }
@@ -4037,7 +4037,7 @@
       ],
       "validation": {
         "schema": "see-tests/curriculum-modules.test.cjs",
-        "numerical": "tests/fixed-income-foundations-numerics.test.cjs; sampled question and case recomputations, not independent academic validation",
+        "numerical": "tests/fixed-income-foundations-numerics.test.cjs + tests/fixed-income-curves-numerics.test.cjs; sampled question and case recomputations, not independent academic validation",
         "academic": "pending-independent-review",
         "browser": "see-CURRICULUM-ROADMAP.md"
       }
@@ -4171,7 +4171,7 @@
       ],
       "validation": {
         "schema": "see-tests/curriculum-modules.test.cjs",
-        "numerical": "tests/fixed-income-foundations-numerics.test.cjs; sampled question and case recomputations, not independent academic validation",
+        "numerical": "tests/fixed-income-foundations-numerics.test.cjs + tests/fixed-income-curves-numerics.test.cjs; sampled question and case recomputations, not independent academic validation",
         "academic": "pending-independent-review",
         "browser": "see-CURRICULUM-ROADMAP.md"
       }
@@ -4309,7 +4309,7 @@
       ],
       "validation": {
         "schema": "see-tests/curriculum-modules.test.cjs",
-        "numerical": "tests/fixed-income-foundations-numerics.test.cjs; sampled question and case recomputations, not independent academic validation",
+        "numerical": "tests/fixed-income-foundations-numerics.test.cjs + tests/fixed-income-curves-numerics.test.cjs; sampled question and case recomputations, not independent academic validation",
         "academic": "pending-independent-review",
         "browser": "see-CURRICULUM-ROADMAP.md"
       }
@@ -4411,7 +4411,7 @@
       ],
       "validation": {
         "schema": "see-tests/curriculum-modules.test.cjs",
-        "numerical": "tests/fixed-income-foundations-numerics.test.cjs; sampled question and case recomputations, not independent academic validation",
+        "numerical": "tests/fixed-income-foundations-numerics.test.cjs + tests/fixed-income-curves-numerics.test.cjs; sampled question and case recomputations, not independent academic validation",
         "academic": "pending-independent-review",
         "browser": "see-CURRICULUM-ROADMAP.md"
       }
@@ -4549,7 +4549,7 @@
       ],
       "validation": {
         "schema": "see-tests/curriculum-modules.test.cjs",
-        "numerical": "tests/fixed-income-foundations-numerics.test.cjs; sampled question and case recomputations, not independent academic validation",
+        "numerical": "tests/fixed-income-foundations-numerics.test.cjs + tests/fixed-income-curves-numerics.test.cjs; sampled question and case recomputations, not independent academic validation",
         "academic": "pending-independent-review",
         "browser": "see-CURRICULUM-ROADMAP.md"
       }
@@ -4679,7 +4679,254 @@
       ],
       "validation": {
         "schema": "see-tests/curriculum-modules.test.cjs",
-        "numerical": "tests/fixed-income-foundations-numerics.test.cjs; sampled question and case recomputations, not independent academic validation",
+        "numerical": "tests/fixed-income-foundations-numerics.test.cjs + tests/fixed-income-curves-numerics.test.cjs; sampled question and case recomputations, not independent academic validation",
+        "academic": "pending-independent-review",
+        "browser": "see-CURRICULUM-ROADMAP.md"
+      }
+    },
+    {
+      "level": "I",
+      "subject": "fixed-income",
+      "module": "Yield and Yield Spread Measures for Floating-Rate Instruments",
+      "lesson": "fixed-income/fi-floating-rate-yields",
+      "source": "https://www.cfainstitute.org/sites/default/files/2027levelitopicoutline_online.pdf",
+      "pdfPage": 20,
+      "errataSource": "https://www.cfainstitute.org/sites/default/files/2027-cfa-program-level-1-errata-notice.pdf",
+      "outcomes": [
+        {
+          "internalId": "internal-2027-I-fi-floating-rate-yields-a",
+          "letter": "a",
+          "summary": "Tính và diễn giải spread của công cụ thả nổi.|Calculate and interpret floating-rate spread measures.",
+          "source": "https://www.cfainstitute.org/sites/default/files/2027levelitopicoutline_online.pdf",
+          "pdfPage": 20,
+          "sections": [
+            "fi8-contract",
+            "fi8-price-section",
+            "fi8-solving",
+            "fi8-risk"
+          ],
+          "concepts": [
+            "fi8-qm",
+            "fi8-dm",
+            "fi8-reset"
+          ],
+          "formulas": [
+            "fi8-coupon",
+            "fi8-price"
+          ],
+          "examples": [
+            "fi8-case-margin",
+            "fi8-case-solve"
+          ],
+          "questions": [
+            "fi8-q01",
+            "fi8-q02",
+            "fi8-q03",
+            "fi8-q04",
+            "fi8-q05",
+            "fi8-q06"
+          ],
+          "status": {
+            "content": "developed",
+            "numerical": "see-regression-evidence; not-independently-validated",
+            "academic": "not-independently-reviewed",
+            "browser": "see-module-checkpoint",
+            "coverage": "internally-mapped"
+          },
+          "lesson": "fixed-income/fi-floating-rate-yields"
+        },
+        {
+          "internalId": "internal-2027-I-fi-floating-rate-yields-b",
+          "letter": "b",
+          "summary": "Tính và diễn giải các quy ước yield trên money-market instruments.|Calculate and interpret money-market yield conventions.",
+          "source": "https://www.cfainstitute.org/sites/default/files/2027levelitopicoutline_online.pdf",
+          "pdfPage": 20,
+          "sections": [
+            "fi8-discount-section",
+            "fi8-addon-section",
+            "fi8-annual",
+            "fi8-workflow"
+          ],
+          "concepts": [
+            "fi8-discount",
+            "fi8-addon",
+            "fi8-hpr"
+          ],
+          "formulas": [
+            "fi8-discount-price",
+            "fi8-addon-price",
+            "fi8-addon-rate",
+            "fi8-ear"
+          ],
+          "examples": [
+            "fi8-case-bill"
+          ],
+          "questions": [
+            "fi8-q07",
+            "fi8-q08",
+            "fi8-q09",
+            "fi8-q10",
+            "fi8-q11",
+            "fi8-q12"
+          ],
+          "status": {
+            "content": "developed",
+            "numerical": "see-regression-evidence; not-independently-validated",
+            "academic": "not-independently-reviewed",
+            "browser": "see-module-checkpoint",
+            "coverage": "internally-mapped"
+          },
+          "lesson": "fixed-income/fi-floating-rate-yields"
+        }
+      ],
+      "validation": {
+        "schema": "see-tests/curriculum-modules.test.cjs",
+        "numerical": "tests/fixed-income-foundations-numerics.test.cjs + tests/fixed-income-curves-numerics.test.cjs; sampled question and case recomputations, not independent academic validation",
+        "academic": "pending-independent-review",
+        "browser": "see-CURRICULUM-ROADMAP.md"
+      }
+    },
+    {
+      "level": "I",
+      "subject": "fixed-income",
+      "module": "The Term Structure of Interest Rates: Spot, Par, and Forward Curves",
+      "lesson": "fixed-income/fi-term-structure",
+      "source": "https://www.cfainstitute.org/sites/default/files/2027levelitopicoutline_online.pdf",
+      "pdfPage": 20,
+      "errataSource": "https://www.cfainstitute.org/sites/default/files/2027-cfa-program-level-1-errata-notice.pdf",
+      "outcomes": [
+        {
+          "internalId": "internal-2027-I-fi-term-structure-a",
+          "letter": "a",
+          "summary": "Định nghĩa spot curve và định giá bond bằng dated spot rates.|Define spot curves and price bonds using dated spot rates.",
+          "source": "https://www.cfainstitute.org/sites/default/files/2027levelitopicoutline_online.pdf",
+          "pdfPage": 20,
+          "sections": [
+            "fi9-timeline",
+            "fi9-dated",
+            "fi9-bootstrap",
+            "fi9-application"
+          ],
+          "concepts": [
+            "fi9-spot",
+            "fi9-df",
+            "fi9-bootstrap"
+          ],
+          "formulas": [
+            "fi9-df-formula",
+            "fi9-price"
+          ],
+          "examples": [
+            "fi9-case-curves",
+            "fi9-case-bootstrap"
+          ],
+          "questions": [
+            "fi9-q01",
+            "fi9-q02",
+            "fi9-q03",
+            "fi9-q04",
+            "fi9-q05",
+            "fi9-q06"
+          ],
+          "status": {
+            "content": "developed",
+            "numerical": "see-regression-evidence; not-independently-validated",
+            "academic": "not-independently-reviewed",
+            "browser": "see-module-checkpoint",
+            "coverage": "internally-mapped"
+          },
+          "lesson": "fixed-income/fi-term-structure"
+        },
+        {
+          "internalId": "internal-2027-I-fi-term-structure-b",
+          "letter": "b",
+          "summary": "Tính par, forward, spot từ forward và bond price qua forward factors.|Calculate par/forward rates, recover spots from forwards and price bonds through forward factors.",
+          "source": "https://www.cfainstitute.org/sites/default/files/2027levelitopicoutline_online.pdf",
+          "pdfPage": 20,
+          "sections": [
+            "fi9-bootstrap",
+            "fi9-par",
+            "fi9-forward",
+            "fi9-rebuild",
+            "fi9-application"
+          ],
+          "concepts": [
+            "fi9-par",
+            "fi9-forward"
+          ],
+          "formulas": [
+            "fi9-par-formula",
+            "fi9-forward-formula",
+            "fi9-spot-forward",
+            "fi9-bootstrap-formula",
+            "fi9-forward-price"
+          ],
+          "examples": [
+            "fi9-case-curves",
+            "fi9-case-forward",
+            "fi9-case-bootstrap"
+          ],
+          "questions": [
+            "fi9-q07",
+            "fi9-q08",
+            "fi9-q09",
+            "fi9-q10",
+            "fi9-q11",
+            "fi9-q12",
+            "fi9-q19"
+          ],
+          "status": {
+            "content": "developed",
+            "numerical": "see-regression-evidence; not-independently-validated",
+            "academic": "not-independently-reviewed",
+            "browser": "see-module-checkpoint",
+            "coverage": "internally-mapped"
+          },
+          "lesson": "fixed-income/fi-term-structure"
+        },
+        {
+          "internalId": "internal-2027-I-fi-term-structure-c",
+          "letter": "c",
+          "summary": "So sánh spot, par và forward curves có cùng conventions.|Compare spot, par and forward curves under consistent conventions.",
+          "source": "https://www.cfainstitute.org/sites/default/files/2027levelitopicoutline_online.pdf",
+          "pdfPage": 20,
+          "sections": [
+            "fi9-shapes",
+            "fi9-forecast",
+            "fi9-application"
+          ],
+          "concepts": [
+            "fi9-shape",
+            "fi9-forward"
+          ],
+          "formulas": [
+            "fi9-forward-formula"
+          ],
+          "examples": [
+            "fi9-case-curves",
+            "fi9-case-forward"
+          ],
+          "questions": [
+            "fi9-q13",
+            "fi9-q14",
+            "fi9-q15",
+            "fi9-q16",
+            "fi9-q17",
+            "fi9-q18"
+          ],
+          "status": {
+            "content": "developed",
+            "numerical": "see-regression-evidence; not-independently-validated",
+            "academic": "not-independently-reviewed",
+            "browser": "see-module-checkpoint",
+            "coverage": "internally-mapped"
+          },
+          "lesson": "fixed-income/fi-term-structure"
+        }
+      ],
+      "validation": {
+        "schema": "see-tests/curriculum-modules.test.cjs",
+        "numerical": "tests/fixed-income-foundations-numerics.test.cjs + tests/fixed-income-curves-numerics.test.cjs; sampled question and case recomputations, not independent academic validation",
         "academic": "pending-independent-review",
         "browser": "see-CURRICULUM-ROADMAP.md"
       }

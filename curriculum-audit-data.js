@@ -508,16 +508,16 @@ window.CFA_CURRICULUM_AUDIT={
         {
           "key": "fixed-income-floating-yields",
           "title": "Yield/spread floating-rate|Yield and Yield Spread Measures for Floating-Rate Instruments",
-          "status": "partial",
-          "unit": "spot-curve",
-          "next": "Chưa có module 2027 chuyên biệt; overview cũ chưa đủ xác nhận LOS.|Dedicated 2027 module pending; legacy overview does not establish LOS completion."
+          "status": "developed",
+          "unit": "fi-floating-rate-yields",
+          "next": "Đã phát triển và map nội bộ; còn cần kiểm định độc lập và luyện tích lũy.|Developed and internally mapped; independent validation and cumulative practice remain."
         },
         {
           "key": "fixed-income-term-structure",
           "title": "Spot, par và forward curves|The Term Structure of Interest Rates: Spot, Par, and Forward Curves",
-          "status": "partial",
-          "unit": "spot-curve",
-          "next": "Chưa có module 2027 chuyên biệt; overview cũ chưa đủ xác nhận LOS.|Dedicated 2027 module pending; legacy overview does not establish LOS completion."
+          "status": "developed",
+          "unit": "fi-term-structure",
+          "next": "Đã phát triển và map nội bộ; còn cần kiểm định độc lập và luyện tích lũy.|Developed and internally mapped; independent validation and cumulative practice remain."
         },
         {
           "key": "fixed-income-risk",
@@ -747,5 +747,5 @@ window.CFA_CURRICULUM_AUDIT={
     "psm": "https://www.cfainstitute.org/programs/cfa-program/candidate-resources/practical-skills-modules",
     "errata": "https://www.cfainstitute.org/programs/candidate-resources/submit-errata"
   },
-  "stage": "batch-56"
+  "stage": "batch-58"
 };

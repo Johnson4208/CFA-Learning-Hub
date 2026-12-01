@@ -2,7 +2,7 @@
   "year": 2027,
   "level": "I",
   "checkedOn": "2026-12-01",
-  "scope": "First 7 of 19 Fixed Income modules developed at Batch 56: 17 of 51 outcome paraphrases internally mapped. Remaining 12 modules / 34 outcomes are pending; development does not establish exam readiness or independent academic validation.",
+  "scope": "First 9 of19 Fixed Income modules developed through Batch58:22 of51 original outcome paraphrases internally mapped. Remaining10 modules/29 outcomes pending. Development is not independent academic validation or exam-readiness certification.",
   "sources": {
     "outline": {
       "title": "2027 Level I Topic Outline",
@@ -135,9 +135,11 @@
         "outline",
         "errata"
       ],
-      "development": "pending-dedicated-module",
-      "lesson": null,
-      "legacyOverview": "spot-curve"
+      "development": "developed-and-internally-mapped",
+      "lesson": "fi-floating-rate-yields",
+      "legacyOverview": "spot-curve",
+      "background2026": "https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/yield-and-yield-spread-measures-for-floating-rate-instruments",
+      "backgroundUse": "Conceptual2026 background;2027 scope separately checked."
     },
     {
       "position": 9,
@@ -148,9 +150,11 @@
         "outline",
         "errata"
       ],
-      "development": "pending-dedicated-module",
-      "lesson": null,
-      "legacyOverview": "spot-curve"
+      "development": "developed-and-internally-mapped",
+      "lesson": "fi-term-structure",
+      "legacyOverview": "spot-curve",
+      "background2026": "https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/the-term-structure-of-interest-rates-spot-par-and-forward-curves",
+      "backgroundUse": "Conceptual2026 background;2027 scope separately checked."
     },
     {
       "position": 10,
@@ -356,6 +360,16 @@
       "curriculumPage": 179,
       "noticePdfPage": 33,
       "correction": "Example9 solution2 likewise uses half-year discount denominators, consistent with corrected nominal-spot labels."
+    },
+    {
+      "key": "floating-decimals-and-basis",
+      "module": 8,
+      "correction": "December errata pp33–35: quoted margin0.025 not0.0025; addon0.0006 not0.0012; align365 addon basis; corrected DM99.7bp. Original cases use independent numbers."
+    },
+    {
+      "key": "forward-accumulation",
+      "module": 9,
+      "correction": "December errata pp35–36: square the first accumulation, preserve two-period factor in three-year relation; last forward factor1.012587 not1.0012587. Original cases independently recomputed."
     }
   ]
 }
