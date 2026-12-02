@@ -550,16 +550,16 @@ window.CFA_CURRICULUM_AUDIT={
         {
           "key": "fixed-income-credit",
           "title": "Credit risk|Credit Risk",
-          "status": "partial",
-          "unit": "credit",
-          "next": "Chưa có module 2027 chuyên biệt; overview cũ chưa đủ xác nhận LOS.|Dedicated 2027 module pending; legacy overview does not establish LOS completion."
+          "status": "developed",
+          "unit": "fi-credit-risk",
+          "next": "Đã phát triển và map nội bộ;tiếp tục luyện và kiểm định độc lập.|Developed and internally mapped;practice and independent validation remain."
         },
         {
           "key": "fixed-income-government-credit",
           "title": "Phân tích tín dụng chính phủ|Credit Analysis for Government Issuers",
-          "status": "partial",
-          "unit": "credit",
-          "next": "Chưa có module 2027 chuyên biệt; overview cũ chưa đủ xác nhận LOS.|Dedicated 2027 module pending; legacy overview does not establish LOS completion."
+          "status": "developed",
+          "unit": "fi-government-credit",
+          "next": "Đã phát triển và map nội bộ;tiếp tục luyện và kiểm định độc lập.|Developed and internally mapped;practice and independent validation remain."
         },
         {
           "key": "fixed-income-corporate-credit",
@@ -747,5 +747,5 @@ window.CFA_CURRICULUM_AUDIT={
     "psm": "https://www.cfainstitute.org/programs/cfa-program/candidate-resources/practical-skills-modules",
     "errata": "https://www.cfainstitute.org/programs/candidate-resources/submit-errata"
   },
-  "stage": "batch-62"
+  "stage": "batch-64"
 };

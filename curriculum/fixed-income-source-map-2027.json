@@ -1,8 +1,8 @@
 {
   "year": 2027,
   "level": "I",
-  "checkedOn": "2026-12-01",
-  "scope": "First13 of19 Fixed Income modules developed through Batch62:34 of51 original outcomes internally mapped. Remaining6 modules/17 outcomes pending. Not independent academic validation or exam-readiness certification.",
+  "checkedOn": "2026-12-02",
+  "scope": "First15 of19 Fixed Income modules developed through Batch64:38 of51 original outcomes internally mapped. Remaining4 modules/13 outcomes pending. Not academic certification or exam-readiness evidence.",
   "sources": {
     "outline": {
       "title": "2027 Level I Topic Outline",
@@ -225,9 +225,11 @@
         "outline",
         "errata"
       ],
-      "development": "pending-dedicated-module",
-      "lesson": null,
-      "legacyOverview": "credit"
+      "development": "developed-and-internally-mapped",
+      "lesson": "fi-credit-risk",
+      "legacyOverview": "credit",
+      "background2026": "https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/credit-risk",
+      "backgroundUse": "Conceptual2026 support;2027 scope checked separately2December2026."
     },
     {
       "position": 15,
@@ -238,9 +240,11 @@
         "outline",
         "errata"
       ],
-      "development": "pending-dedicated-module",
-      "lesson": null,
-      "legacyOverview": "credit"
+      "development": "developed-and-internally-mapped",
+      "lesson": "fi-government-credit",
+      "legacyOverview": "credit",
+      "background2026": "https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/credit-analysis-for-government-issuers",
+      "backgroundUse": "Conceptual2026 support;2027 scope checked separately2December2026."
     },
     {
       "position": 16,
@@ -398,6 +402,16 @@
       "key": "effective-shock-sign-empirical",
       "module": 13,
       "correction": "December2026 physicalpp39–40:benchmark+50bp gives approximately−3.33% with supplied negative-convexity inputs;downward shift duration gain partly offset by negative convexity;empirical estimation uses statistical historical models."
+    },
+    {
+      "key": "credit-bid-ask-consistency",
+      "module": 14,
+      "correction": "December2026 notice physicalp40/curriculump372 has an inconsistent replacement opening pair. Corrected prose and midpoint imply bid122.75/ask125.25/mid124. Do not reproduce the inconsistent pair;new cases use independent99/100 quotes."
+    },
+    {
+      "key": "government-credit-errata-check",
+      "module": 15,
+      "correction": "No module15-specific entry found in current December2026 notice,checked2December. Absence of listed errata is not validation."
     }
   ]
 }
