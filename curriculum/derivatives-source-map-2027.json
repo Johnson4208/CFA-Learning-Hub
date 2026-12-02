@@ -1,8 +1,8 @@
 {
   "year": 2027,
   "level": "I",
-  "checkedOn": "2026-12-02",
-  "scope": "First3 of10 dedicated Level I Derivatives modules developed through Batch71:7 of22 original outcome paraphrases internally mapped. Remaining7 modules/15 outcomes pending. Not independent academic validation or exam readiness.",
+  "checkedOn": "2026-12-03",
+  "scope": "First5 of10 dedicated Level I Derivatives modules developed through Batch73:11 of22 original outcomes internally mapped;remaining5 modules/11 outcomes pending. Not independent academic validation or exam readiness.",
   "sources": {
     "outline": {
       "title": "2027 Level I Topic Outline",
@@ -75,13 +75,15 @@
         "outline",
         "errata"
       ],
-      "development": "pending-dedicated-module",
-      "lesson": null,
+      "development": "developed-and-internally-mapped",
+      "lesson": "derivative-carry-arbitrage",
       "legacyOverview": "payoff-arbitrage",
       "outcomePages": [
         23,
         24
-      ]
+      ],
+      "background2026": "https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/arbitrage-replication-cost-of-carry-in-pricing-derivatives",
+      "backgroundUse": "2026 conceptual support;2027 scope checked separately3December2026."
     },
     {
       "position": 5,
@@ -92,9 +94,11 @@
         "outline",
         "errata"
       ],
-      "development": "pending-dedicated-module",
-      "lesson": null,
-      "legacyOverview": "forwards-futures"
+      "development": "developed-and-internally-mapped",
+      "lesson": "forward-pricing-valuation",
+      "legacyOverview": "forwards-futures",
+      "background2026": "https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/pricing-valuation-forward-contracts-underlying-varying-maturities",
+      "backgroundUse": "2026 conceptual support;2027 scope checked separately3December2026."
     },
     {
       "position": 6,
@@ -181,6 +185,14 @@
       "key": "binomial-reference-pending",
       "module": 10,
       "correction": "December2026 erratap41 changes equation references7 to10. Apply during dedicated binomial development;not yet developed."
+    },
+    {
+      "key": "carry-forward-errata-check",
+      "modules": [
+        4,
+        5
+      ],
+      "correction": "December2026 notice47pages checked3December2026;no module4/5-specific entries found. Numerical cases are original and independently recomputed;explanatory outcomes enriched with quantitative practice. Module4 outcomes spanphysicalp23/24."
     }
   ]
 }

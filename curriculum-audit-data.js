@@ -620,16 +620,16 @@ window.CFA_CURRICULUM_AUDIT={
         {
           "key": "derivatives-module-4",
           "title": "Arbitrage,replication và cost of carry|Arbitrage, Replication, and the Cost of Carry in Pricing Derivatives",
-          "status": "partial",
-          "unit": "payoff-arbitrage",
-          "next": "Có overview nhưng chưa có module2027 chuyên biệt và ánh xạ LOS đầy đủ.|Legacy overview exists;dedicated2027 module and complete LOS mapping remain pending."
+          "status": "developed",
+          "unit": "derivative-carry-arbitrage",
+          "next": "Đã phát triển và map nội bộ;thi thử và kiểm định độc lập còn cần.|Developed and internally mapped;mocks and independent validation remain."
         },
         {
           "key": "derivatives-module-5",
           "title": "Giá và giá trị forward|Pricing and Valuation of Forward Contracts and for an Underlying with Varying Maturities",
-          "status": "partial",
-          "unit": "forwards-futures",
-          "next": "Có overview nhưng chưa có module2027 chuyên biệt và ánh xạ LOS đầy đủ.|Legacy overview exists;dedicated2027 module and complete LOS mapping remain pending."
+          "status": "developed",
+          "unit": "forward-pricing-valuation",
+          "next": "Đã phát triển và map nội bộ;thi thử và kiểm định độc lập còn cần.|Developed and internally mapped;mocks and independent validation remain."
         },
         {
           "key": "derivatives-module-6",
@@ -775,5 +775,5 @@ window.CFA_CURRICULUM_AUDIT={
     "psm": "https://www.cfainstitute.org/programs/cfa-program/candidate-resources/practical-skills-modules",
     "errata": "https://www.cfainstitute.org/programs/candidate-resources/submit-errata"
   },
-  "stage": "batch-71"
+  "stage": "batch-73"
 };

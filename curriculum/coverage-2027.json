@@ -6478,7 +6478,7 @@
       ],
       "validation": {
         "schema": "see-tests/curriculum-modules.test.cjs",
-        "numerical": "tests/derivatives-foundations-numerics.test.cjs; sampled question and case recomputations, not independent academic validation",
+        "numerical": "tests/derivatives-foundations-numerics.test.cjs + tests/derivatives-carry-forward-numerics.test.cjs; sampled question and case recomputations, not independent academic validation",
         "academic": "pending-independent-review",
         "browser": "see-CURRICULUM-ROADMAP.md"
       }
@@ -6666,7 +6666,7 @@
       ],
       "validation": {
         "schema": "see-tests/curriculum-modules.test.cjs",
-        "numerical": "tests/derivatives-foundations-numerics.test.cjs; sampled question and case recomputations, not independent academic validation",
+        "numerical": "tests/derivatives-foundations-numerics.test.cjs + tests/derivatives-carry-forward-numerics.test.cjs; sampled question and case recomputations, not independent academic validation",
         "academic": "pending-independent-review",
         "browser": "see-CURRICULUM-ROADMAP.md"
       }
@@ -6796,7 +6796,275 @@
       ],
       "validation": {
         "schema": "see-tests/curriculum-modules.test.cjs",
-        "numerical": "tests/derivatives-foundations-numerics.test.cjs; sampled question and case recomputations, not independent academic validation",
+        "numerical": "tests/derivatives-foundations-numerics.test.cjs + tests/derivatives-carry-forward-numerics.test.cjs; sampled question and case recomputations, not independent academic validation",
+        "academic": "pending-independent-review",
+        "browser": "see-CURRICULUM-ROADMAP.md"
+      }
+    },
+    {
+      "level": "I",
+      "subject": "derivatives",
+      "module": "Arbitrage, Replication, and the Cost of Carry in Pricing Derivatives",
+      "lesson": "derivatives/derivative-carry-arbitrage",
+      "source": "https://www.cfainstitute.org/sites/default/files/2027levelitopicoutline_online.pdf",
+      "pdfPage": 23,
+      "errataSource": "https://www.cfainstitute.org/sites/default/files/2027-cfa-program-level-1-errata-notice.pdf",
+      "outcomes": [
+        {
+          "internalId": "internal-2027-I-derivative-carry-arbitrage-a",
+          "letter": "a",
+          "summary": "Giải thích cách no-arbitrage và replication liên kết giá phái sinh với danh mục cash-market.|Explain how no-arbitrage and replication link derivatives to cash-market portfolios.",
+          "source": "https://www.cfainstitute.org/sites/default/files/2027levelitopicoutline_online.pdf",
+          "pdfPage": 23,
+          "sections": [
+            "d04-law",
+            "d04-replicate",
+            "d04-clock",
+            "d04-cashcarry",
+            "d04-reverse",
+            "d04-frictions",
+            "d04-checklist"
+          ],
+          "concepts": [
+            "d04-arbitrage",
+            "d04-replication",
+            "d04-law",
+            "d04-df",
+            "d04-cashcarry",
+            "d04-reverse",
+            "d04-funding"
+          ],
+          "formulas": [
+            "d04-fair-df",
+            "d04-fair-effective",
+            "d04-fair-simple",
+            "d04-locked-spread"
+          ],
+          "examples": [
+            "d04-case-law",
+            "d04-case-high",
+            "d04-case-low"
+          ],
+          "questions": [
+            "d04-q01",
+            "d04-q02",
+            "d04-q03",
+            "d04-q04",
+            "d04-q05",
+            "d04-q06",
+            "d04-q07",
+            "d04-q08",
+            "d04-q09",
+            "d04-q10",
+            "d04-q11",
+            "d04-q12"
+          ],
+          "status": {
+            "content": "developed",
+            "numerical": "see-regression-evidence; not-independently-validated",
+            "academic": "not-independently-reviewed",
+            "browser": "see-module-checkpoint",
+            "coverage": "internally-mapped"
+          },
+          "lesson": "derivatives/derivative-carry-arbitrage"
+        },
+        {
+          "internalId": "internal-2027-I-derivative-carry-arbitrage-b",
+          "letter": "b",
+          "summary": "Phân biệt spot, expected future spot và forward price; giải thích chi phí và lợi ích nắm giữ underlying.|Distinguish spot, expected future spot and forward prices, and explain underlying holding costs and benefits.",
+          "source": "https://www.cfainstitute.org/sites/default/files/2027levelitopicoutline_online.pdf",
+          "pdfPage": 24,
+          "sections": [
+            "d04-costs",
+            "d04-yields",
+            "d04-convenience",
+            "d04-forecast",
+            "d04-checklist"
+          ],
+          "concepts": [
+            "d04-carry",
+            "d04-income",
+            "d04-storage",
+            "d04-convenience",
+            "d04-forecast",
+            "d04-contango",
+            "d04-backwardation",
+            "d04-prepaid"
+          ],
+          "formulas": [
+            "d04-cash-carry",
+            "d04-continuous",
+            "d04-convenience-implied"
+          ],
+          "examples": [
+            "d04-case-cost",
+            "d04-case-yield",
+            "d04-case-view"
+          ],
+          "questions": [
+            "d04-q13",
+            "d04-q14",
+            "d04-q15",
+            "d04-q16",
+            "d04-q17",
+            "d04-q18",
+            "d04-q19",
+            "d04-q20",
+            "d04-q21",
+            "d04-q22",
+            "d04-q23",
+            "d04-q24"
+          ],
+          "status": {
+            "content": "developed",
+            "numerical": "see-regression-evidence; not-independently-validated",
+            "academic": "not-independently-reviewed",
+            "browser": "see-module-checkpoint",
+            "coverage": "internally-mapped"
+          },
+          "lesson": "derivatives/derivative-carry-arbitrage"
+        }
+      ],
+      "validation": {
+        "schema": "see-tests/curriculum-modules.test.cjs",
+        "numerical": "tests/derivatives-foundations-numerics.test.cjs + tests/derivatives-carry-forward-numerics.test.cjs; sampled question and case recomputations, not independent academic validation",
+        "academic": "pending-independent-review",
+        "browser": "see-CURRICULUM-ROADMAP.md"
+      }
+    },
+    {
+      "level": "I",
+      "subject": "derivatives",
+      "module": "Pricing and Valuation of Forward Contracts and for an Underlying with Varying Maturities",
+      "lesson": "derivatives/forward-pricing-valuation",
+      "source": "https://www.cfainstitute.org/sites/default/files/2027levelitopicoutline_online.pdf",
+      "pdfPage": 24,
+      "errataSource": "https://www.cfainstitute.org/sites/default/files/2027-cfa-program-level-1-errata-notice.pdf",
+      "outcomes": [
+        {
+          "internalId": "internal-2027-I-forward-pricing-valuation-a",
+          "letter": "a",
+          "summary": "Giải thích forward price và contractvalue tại inception, giữa kỳ và expiry.|Explain forward prices and contract values at inception, during the contract and at expiry.",
+          "source": "https://www.cfainstitute.org/sites/default/files/2027levelitopicoutline_online.pdf",
+          "pdfPage": 24,
+          "sections": [
+            "d05-clock",
+            "d05-offset",
+            "d05-noincome",
+            "d05-carry",
+            "d05-fx",
+            "d05-fx-rep",
+            "d05-limit"
+          ],
+          "concepts": [
+            "d05-old-k",
+            "d05-new-f",
+            "d05-mtm",
+            "d05-remaining",
+            "d05-income",
+            "d05-dirty",
+            "d05-cip",
+            "d05-fx-basis"
+          ],
+          "formulas": [
+            "d05-value-quote",
+            "d05-value-spot",
+            "d05-value-carry",
+            "d05-expiry",
+            "d05-bond-dirty",
+            "d05-fx-fair",
+            "d05-fx-value"
+          ],
+          "examples": [
+            "d05-case-life",
+            "d05-case-half",
+            "d05-case-bond",
+            "d05-case-fx"
+          ],
+          "questions": [
+            "d05-q01",
+            "d05-q02",
+            "d05-q03",
+            "d05-q04",
+            "d05-q05",
+            "d05-q06",
+            "d05-q07",
+            "d05-q08",
+            "d05-q09",
+            "d05-q10",
+            "d05-q11",
+            "d05-q12"
+          ],
+          "status": {
+            "content": "developed",
+            "numerical": "see-regression-evidence; not-independently-validated",
+            "academic": "not-independently-reviewed",
+            "browser": "see-module-checkpoint",
+            "coverage": "internally-mapped"
+          },
+          "lesson": "derivatives/forward-pricing-valuation"
+        },
+        {
+          "internalId": "internal-2027-I-forward-pricing-valuation-b",
+          "letter": "b",
+          "summary": "Suy ra impliedforwardrates từ term structure và giải thích ứng dụng FRAs.|Derive implied forward rates from the term structure and explain FRA uses.",
+          "source": "https://www.cfainstitute.org/sites/default/files/2027levelitopicoutline_online.pdf",
+          "pdfPage": 24,
+          "sections": [
+            "d05-term",
+            "d05-simple",
+            "d05-fra",
+            "d05-settle",
+            "d05-borrow",
+            "d05-limit"
+          ],
+          "concepts": [
+            "d05-term",
+            "d05-implied",
+            "d05-fra",
+            "d05-accrual",
+            "d05-fixing",
+            "d05-advance",
+            "d05-borrowhedge",
+            "d05-curves"
+          ],
+          "formulas": [
+            "d05-simple-forward",
+            "d05-effective-forward",
+            "d05-fra-advance",
+            "d05-fra-end"
+          ],
+          "examples": [
+            "d05-case-rate",
+            "d05-case-fra"
+          ],
+          "questions": [
+            "d05-q13",
+            "d05-q14",
+            "d05-q15",
+            "d05-q16",
+            "d05-q17",
+            "d05-q18",
+            "d05-q19",
+            "d05-q20",
+            "d05-q21",
+            "d05-q22",
+            "d05-q23",
+            "d05-q24"
+          ],
+          "status": {
+            "content": "developed",
+            "numerical": "see-regression-evidence; not-independently-validated",
+            "academic": "not-independently-reviewed",
+            "browser": "see-module-checkpoint",
+            "coverage": "internally-mapped"
+          },
+          "lesson": "derivatives/forward-pricing-valuation"
+        }
+      ],
+      "validation": {
+        "schema": "see-tests/curriculum-modules.test.cjs",
+        "numerical": "tests/derivatives-foundations-numerics.test.cjs + tests/derivatives-carry-forward-numerics.test.cjs; sampled question and case recomputations, not independent academic validation",
         "academic": "pending-independent-review",
         "browser": "see-CURRICULUM-ROADMAP.md"
       }
