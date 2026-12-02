@@ -1051,3 +1051,176 @@
     grid-template-columns:17px 30px minmax(0,1fr) 13px!important;
   }
 }
+
+
+/* Decision Lab proportional hotfix — 2026-12-02 */
+@media (min-width:901px){
+  /* Match the reference more closely: ~55/45 split. */
+  .dl2-game-cinematic .dl2-cinematic-workspace{
+    grid-template-columns:minmax(0,1.16fr) minmax(500px,.94fr)!important;
+  }
+
+  /* The earlier generic >span rule was forcing the choice copy into a 30x30 box. */
+  .dl2-game-cinematic .dl2-choices button>.dl2-choice-copy{
+    display:grid!important;
+    place-items:initial!important;
+    align-items:start!important;
+    justify-items:start!important;
+    width:auto!important;
+    height:auto!important;
+    min-width:0!important;
+    min-height:0!important;
+    border-radius:0!important;
+    background:transparent!important;
+    color:inherit!important;
+    font:inherit!important;
+    text-align:left!important;
+  }
+  .dl2-game-cinematic .dl2-choices button>.dl2-choice-arrow{
+    display:grid!important;
+    place-items:center!important;
+    width:auto!important;
+    height:auto!important;
+    min-width:0!important;
+    min-height:0!important;
+    border-radius:0!important;
+    background:transparent!important;
+    font-size:19px!important;
+  }
+
+  /* Slightly tighter header; the simulation should dominate the viewport. */
+  .dl2-game-cinematic{
+    grid-template-rows:92px minmax(0,1fr) 3px!important;
+  }
+  .dl2-game-cinematic .dl2-session-header{
+    gap:6px!important;
+    padding:8px 24px 10px!important;
+  }
+  .dl2-game-cinematic .dl2-session-header>.dl2-top-actions{
+    right:24px!important;
+    bottom:13px!important;
+  }
+  .dl2-session-icon{width:36px!important;height:36px!important}
+  .dl2-session-heading h1{font-size:23px!important}
+  .dl2-session-heading p{font-size:9.8px!important}
+
+  /* Compact the right panel so the first decision fits without an awkward inner scroll. */
+  .dl2-game-cinematic .dl2-decision{
+    height:calc(100% - 12px)!important;
+    margin:6px 10px 6px -16px!important;
+  }
+  .dl2-game-cinematic .dl2-decision-metrics{
+    padding:13px 18px 10px!important;
+  }
+  .dl2-game-cinematic .dl2-statebar>div.dl2-state-card{
+    min-height:45px!important;
+    padding:7px 8px!important;
+    grid-template-columns:21px minmax(0,1fr)!important;
+    column-gap:6px!important;
+  }
+  .dl2-game-cinematic .dl2-statebar .dl2-metric-copy small{font-size:7.8px!important}
+  .dl2-game-cinematic .dl2-statebar .dl2-metric-copy strong{font-size:13.5px!important}
+  .dl2-game-cinematic .dl2-casekpis{
+    margin-top:9px!important;
+  }
+  .dl2-game-cinematic .dl2-casekpis>div{
+    padding:0 8px!important;
+  }
+  .dl2-game-cinematic .dl2-casekpis small{font-size:6.8px!important}
+  .dl2-game-cinematic .dl2-casekpis strong{font-size:12.5px!important}
+
+  .dl2-game-cinematic .dl2-decision-body{
+    height:calc(100% - 91px)!important;
+    padding:13px 20px 16px!important;
+  }
+  .dl2-game-cinematic .dl2-decision h2{
+    margin:7px 0 6px!important;
+    font-size:clamp(25px,1.9vw,33px)!important;
+  }
+  .dl2-game-cinematic .dl2-context{
+    font-size:10px!important;
+    line-height:1.4!important;
+  }
+  .dl2-game-cinematic .dl2-evidence{
+    gap:6px!important;
+    margin:10px 0!important;
+  }
+  .dl2-game-cinematic .dl2-evidence-card{
+    min-height:64px!important;
+    padding:7px 9px!important;
+    border-radius:9px!important;
+  }
+  .dl2-game-cinematic .dl2-evidence-head{
+    margin-bottom:3px!important;
+  }
+  .dl2-game-cinematic .dl2-evidence-head strong{
+    font-size:9.8px!important;
+  }
+  .dl2-game-cinematic .dl2-evidence-card p{
+    font-size:8.8px!important;
+    line-height:1.28!important;
+  }
+  .dl2-game-cinematic .dl2-evidence-type{
+    display:none!important;
+  }
+  .dl2-game-cinematic .dl2-evidence-head .dl2-verified{
+    min-height:17px!important;
+    padding:2px 6px!important;
+    font-size:6.5px!important;
+  }
+
+  .dl2-game-cinematic .dl2-choices{
+    gap:6px!important;
+  }
+  .dl2-game-cinematic .dl2-choices button{
+    grid-template-columns:16px 29px minmax(0,1fr) 14px!important;
+    gap:8px!important;
+    min-height:54px!important;
+    padding:7px 11px!important;
+    border-radius:10px!important;
+  }
+  .dl2-game-cinematic .dl2-choice-letter{
+    width:29px!important;
+    height:29px!important;
+  }
+  .dl2-game-cinematic .dl2-choice-copy strong{
+    font-size:10.8px!important;
+    line-height:1.2!important;
+    white-space:normal!important;
+    overflow-wrap:normal!important;
+    word-break:normal!important;
+  }
+
+  .dl2-game-cinematic .dl2-scene-copy h1{
+    font-size:clamp(35px,3.45vw,54px)!important;
+  }
+}
+
+/* At ordinary laptop heights keep all three options visible before scrolling. */
+@media (min-width:901px) and (max-height:850px){
+  .dl2-game-cinematic{
+    grid-template-rows:82px minmax(0,1fr) 3px!important;
+  }
+  .dl2-game-cinematic .dl2-session-header{
+    padding:6px 20px 8px!important;
+  }
+  .dl2-game-cinematic .dl2-session-breadcrumb{font-size:8px!important}
+  .dl2-session-icon{width:32px!important;height:32px!important}
+  .dl2-session-heading h1{font-size:21px!important}
+  .dl2-session-heading p{font-size:8.8px!important}
+  .dl2-game-cinematic .dl2-session-header>.dl2-top-actions{
+    right:20px!important;
+    bottom:10px!important;
+  }
+  .dl2-game-cinematic .dl2-decision-metrics{padding:10px 15px 8px!important}
+  .dl2-game-cinematic .dl2-statebar>div.dl2-state-card{min-height:40px!important;padding:6px 7px!important}
+  .dl2-game-cinematic .dl2-casekpis{margin-top:7px!important}
+  .dl2-game-cinematic .dl2-decision-body{height:calc(100% - 79px)!important;padding:10px 17px 12px!important}
+  .dl2-game-cinematic .dl2-decision h2{font-size:27px!important}
+  .dl2-game-cinematic .dl2-context{font-size:9.3px!important;line-height:1.32!important}
+  .dl2-game-cinematic .dl2-evidence{margin:7px 0!important}
+  .dl2-game-cinematic .dl2-evidence-card{min-height:55px!important;padding:6px 8px!important}
+  .dl2-game-cinematic .dl2-evidence-card p{font-size:8px!important}
+  .dl2-game-cinematic .dl2-choices button{min-height:47px!important;padding:6px 9px!important}
+  .dl2-game-cinematic .dl2-choice-copy strong{font-size:10px!important}
+}
