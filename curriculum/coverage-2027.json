@@ -6367,6 +6367,439 @@
         "academic": "pending-independent-review",
         "browser": "see-CURRICULUM-ROADMAP.md"
       }
+    },
+    {
+      "level": "I",
+      "subject": "derivatives",
+      "module": "Derivative Instrument and Derivative Market Features",
+      "lesson": "derivatives/derivative-market-features",
+      "source": "https://www.cfainstitute.org/sites/default/files/2027levelitopicoutline_online.pdf",
+      "pdfPage": 23,
+      "errataSource": "https://www.cfainstitute.org/sites/default/files/2027-cfa-program-level-1-errata-notice.pdf",
+      "outcomes": [
+        {
+          "internalId": "internal-2027-I-derivative-market-features-a",
+          "letter": "a",
+          "summary": "Giải thích derivative, underlying và các điều khoản cơ bản của hợp đồng.|Explain derivatives, underlyings and basic contractual terms.",
+          "source": "https://www.cfainstitute.org/sites/default/files/2027levelitopicoutline_online.pdf",
+          "pdfPage": 23,
+          "sections": [
+            "d01-contract",
+            "d01-terms",
+            "d01-four",
+            "d01-cash",
+            "d01-longshort"
+          ],
+          "concepts": [
+            "d01-underlying",
+            "d01-notional",
+            "d01-multiplier",
+            "d01-value",
+            "d01-settlement"
+          ],
+          "formulas": [
+            "d01-notional",
+            "d01-cash-forward"
+          ],
+          "examples": [
+            "d01-case-contract",
+            "d01-case-cash"
+          ],
+          "questions": [
+            "d01-q01",
+            "d01-q02",
+            "d01-q03",
+            "d01-q04",
+            "d01-q05",
+            "d01-q06",
+            "d01-q07",
+            "d01-q08",
+            "d01-q09"
+          ],
+          "status": {
+            "content": "developed",
+            "numerical": "see-regression-evidence; not-independently-validated",
+            "academic": "not-independently-reviewed",
+            "browser": "see-module-checkpoint",
+            "coverage": "internally-mapped"
+          },
+          "lesson": "derivatives/derivative-market-features"
+        },
+        {
+          "internalId": "internal-2027-I-derivative-market-features-b",
+          "letter": "b",
+          "summary": "So sánh OTC với exchange-traded markets và phân biệt trading với clearing/settlement.|Compare OTC and exchange-traded markets and distinguish trading from clearing/settlement.",
+          "source": "https://www.cfainstitute.org/sites/default/files/2027levelitopicoutline_online.pdf",
+          "pdfPage": 23,
+          "sections": [
+            "d01-venues",
+            "d01-clearing",
+            "d01-margin",
+            "d01-longshort",
+            "d01-risks"
+          ],
+          "concepts": [
+            "d01-otc",
+            "d01-etd",
+            "d01-ccp",
+            "d01-im",
+            "d01-vm",
+            "d01-netting",
+            "d01-funding"
+          ],
+          "formulas": [
+            "d01-variation",
+            "d01-topup"
+          ],
+          "examples": [
+            "d01-case-margin",
+            "d01-case-venue"
+          ],
+          "questions": [
+            "d01-q10",
+            "d01-q11",
+            "d01-q12",
+            "d01-q13",
+            "d01-q14",
+            "d01-q15",
+            "d01-q16",
+            "d01-q17",
+            "d01-q18"
+          ],
+          "status": {
+            "content": "developed",
+            "numerical": "see-regression-evidence; not-independently-validated",
+            "academic": "not-independently-reviewed",
+            "browser": "see-module-checkpoint",
+            "coverage": "internally-mapped"
+          },
+          "lesson": "derivatives/derivative-market-features"
+        }
+      ],
+      "validation": {
+        "schema": "see-tests/curriculum-modules.test.cjs",
+        "numerical": "tests/derivatives-foundations-numerics.test.cjs; sampled question and case recomputations, not independent academic validation",
+        "academic": "pending-independent-review",
+        "browser": "see-CURRICULUM-ROADMAP.md"
+      }
+    },
+    {
+      "level": "I",
+      "subject": "derivatives",
+      "module": "Forward Commitment and Contingent Claim Features and Instruments",
+      "lesson": "derivatives/forward-contingent-instruments",
+      "source": "https://www.cfainstitute.org/sites/default/files/2027levelitopicoutline_online.pdf",
+      "pdfPage": 23,
+      "errataSource": "https://www.cfainstitute.org/sites/default/files/2027-cfa-program-level-1-errata-notice.pdf",
+      "outcomes": [
+        {
+          "internalId": "internal-2027-I-forward-contingent-instruments-a",
+          "letter": "a",
+          "summary": "So sánh forward, futures, swap, call/put và credit derivatives theo nghĩa vụ và settlement.|Compare forwards, futures, swaps, calls/puts and credit derivatives through obligations and settlement.",
+          "source": "https://www.cfainstitute.org/sites/default/files/2027levelitopicoutline_online.pdf",
+          "pdfPage": 23,
+          "sections": [
+            "d02-forward",
+            "d02-futures",
+            "d02-swap",
+            "d02-option",
+            "d02-cds",
+            "d02-compare",
+            "d02-business"
+          ],
+          "concepts": [
+            "d02-forward",
+            "d02-futures",
+            "d02-swap",
+            "d02-call",
+            "d02-put",
+            "d02-writer",
+            "d02-style",
+            "d02-cds",
+            "d02-credit-event",
+            "d02-reference-entity"
+          ],
+          "formulas": [
+            "d02-forward-payoff",
+            "d02-swap-cash",
+            "d02-cds-gross"
+          ],
+          "examples": [
+            "d02-case-instruments",
+            "d02-case-swap",
+            "d02-case-cds",
+            "d02-case-import"
+          ],
+          "questions": [
+            "d02-q01",
+            "d02-q02",
+            "d02-q03",
+            "d02-q04",
+            "d02-q05",
+            "d02-q06",
+            "d02-q07",
+            "d02-q08"
+          ],
+          "status": {
+            "content": "developed",
+            "numerical": "see-regression-evidence; not-independently-validated",
+            "academic": "not-independently-reviewed",
+            "browser": "see-module-checkpoint",
+            "coverage": "internally-mapped"
+          },
+          "lesson": "derivatives/forward-contingent-instruments"
+        },
+        {
+          "internalId": "internal-2027-I-forward-contingent-instruments-b",
+          "letter": "b",
+          "summary": "Tính terminal payoff và profit cho long/short call hoặc put theo premium/timing đã nêu.|Calculate terminal payoffs and profits for long/short calls and puts under stated premium/timing conventions.",
+          "source": "https://www.cfainstitute.org/sites/default/files/2027levelitopicoutline_online.pdf",
+          "pdfPage": 23,
+          "sections": [
+            "d02-call",
+            "d02-put",
+            "d02-timing",
+            "d02-business",
+            "d02-units"
+          ],
+          "concepts": [
+            "d02-call",
+            "d02-put",
+            "d02-writer",
+            "d02-strike",
+            "d02-premium",
+            "d02-payoff",
+            "d02-profit",
+            "d02-moneyness"
+          ],
+          "formulas": [
+            "d02-lc-pay",
+            "d02-sc-pay",
+            "d02-lp-pay",
+            "d02-sp-pay",
+            "d02-lc-profit",
+            "d02-sc-profit",
+            "d02-lp-profit",
+            "d02-sp-profit",
+            "d02-financed-profit"
+          ],
+          "examples": [
+            "d02-case-call",
+            "d02-case-put",
+            "d02-case-finance",
+            "d02-case-import"
+          ],
+          "questions": [
+            "d02-q09",
+            "d02-q10",
+            "d02-q11",
+            "d02-q12",
+            "d02-q13",
+            "d02-q14",
+            "d02-q15",
+            "d02-q16",
+            "d02-q17",
+            "d02-q18",
+            "d02-q19",
+            "d02-q20",
+            "d02-q21",
+            "d02-q22",
+            "d02-q23",
+            "d02-q24"
+          ],
+          "status": {
+            "content": "developed",
+            "numerical": "see-regression-evidence; not-independently-validated",
+            "academic": "not-independently-reviewed",
+            "browser": "see-module-checkpoint",
+            "coverage": "internally-mapped"
+          },
+          "lesson": "derivatives/forward-contingent-instruments"
+        },
+        {
+          "internalId": "internal-2027-I-forward-contingent-instruments-c",
+          "letter": "c",
+          "summary": "Phân biệt firm commitments với contingent claims và cách phân bổ quyền/rủi ro.|Distinguish firm commitments from contingent claims and their rights/risk allocation.",
+          "source": "https://www.cfainstitute.org/sites/default/files/2027levelitopicoutline_online.pdf",
+          "pdfPage": 23,
+          "sections": [
+            "d02-forward",
+            "d02-option",
+            "d02-compare",
+            "d02-business"
+          ],
+          "concepts": [
+            "d02-commitment",
+            "d02-contingent",
+            "d02-forward",
+            "d02-swap",
+            "d02-call",
+            "d02-cds"
+          ],
+          "formulas": [
+            "d02-forward-payoff",
+            "d02-lc-pay"
+          ],
+          "examples": [
+            "d02-case-instruments",
+            "d02-case-swap",
+            "d02-case-cds",
+            "d02-case-import"
+          ],
+          "questions": [
+            "d02-q25",
+            "d02-q26",
+            "d02-q27",
+            "d02-q28",
+            "d02-q29",
+            "d02-q30"
+          ],
+          "status": {
+            "content": "developed",
+            "numerical": "see-regression-evidence; not-independently-validated",
+            "academic": "not-independently-reviewed",
+            "browser": "see-module-checkpoint",
+            "coverage": "internally-mapped"
+          },
+          "lesson": "derivatives/forward-contingent-instruments"
+        }
+      ],
+      "validation": {
+        "schema": "see-tests/curriculum-modules.test.cjs",
+        "numerical": "tests/derivatives-foundations-numerics.test.cjs; sampled question and case recomputations, not independent academic validation",
+        "academic": "pending-independent-review",
+        "browser": "see-CURRICULUM-ROADMAP.md"
+      }
+    },
+    {
+      "level": "I",
+      "subject": "derivatives",
+      "module": "Derivative Benefits, Risks, and Issuer and Investor Uses",
+      "lesson": "derivatives/derivative-benefits-uses",
+      "source": "https://www.cfainstitute.org/sites/default/files/2027levelitopicoutline_online.pdf",
+      "pdfPage": 23,
+      "errataSource": "https://www.cfainstitute.org/sites/default/files/2027-cfa-program-level-1-errata-notice.pdf",
+      "outcomes": [
+        {
+          "internalId": "internal-2027-I-derivative-benefits-uses-a",
+          "letter": "a",
+          "summary": "Phân tích lợi ích và rủi ro của việc dùng phái sinh.|Assess the benefits and risks of derivatives.",
+          "source": "https://www.cfainstitute.org/sites/default/files/2027levelitopicoutline_online.pdf",
+          "pdfPage": 23,
+          "sections": [
+            "d03-purpose",
+            "d03-risks",
+            "d03-fx",
+            "d03-commodity",
+            "d03-credit",
+            "d03-governance"
+          ],
+          "concepts": [
+            "d03-hedge",
+            "d03-speculation",
+            "d03-basis",
+            "d03-wrongway",
+            "d03-liquidity",
+            "d03-accounting",
+            "d03-discovery"
+          ],
+          "formulas": [
+            "d03-commodity-cost",
+            "d03-protective-profit",
+            "d03-covered-profit"
+          ],
+          "examples": [
+            "d03-case-export",
+            "d03-case-basis",
+            "d03-case-options"
+          ],
+          "questions": [
+            "d03-q01",
+            "d03-q02",
+            "d03-q03",
+            "d03-q04",
+            "d03-q05",
+            "d03-q06",
+            "d03-q07",
+            "d03-q08",
+            "d03-q09"
+          ],
+          "status": {
+            "content": "developed",
+            "numerical": "see-regression-evidence; not-independently-validated",
+            "academic": "not-independently-reviewed",
+            "browser": "see-module-checkpoint",
+            "coverage": "internally-mapped"
+          },
+          "lesson": "derivatives/derivative-benefits-uses"
+        },
+        {
+          "internalId": "internal-2027-I-derivative-benefits-uses-b",
+          "letter": "b",
+          "summary": "So sánh ứng dụng của doanh nghiệp phát hành và nhà đầu tư.|Compare corporate-issuer and investment applications.",
+          "source": "https://www.cfainstitute.org/sites/default/files/2027levelitopicoutline_online.pdf",
+          "pdfPage": 23,
+          "sections": [
+            "d03-fx",
+            "d03-commodity",
+            "d03-rates",
+            "d03-investor",
+            "d03-downside",
+            "d03-credit",
+            "d03-governance"
+          ],
+          "concepts": [
+            "d03-hedge",
+            "d03-basis",
+            "d03-overlay",
+            "d03-equitization",
+            "d03-protective",
+            "d03-covered",
+            "d03-mismatch",
+            "d03-total-return-swap"
+          ],
+          "formulas": [
+            "d03-fx-receipts",
+            "d03-commodity-cost",
+            "d03-floating-debt",
+            "d03-equitize",
+            "d03-protective-profit",
+            "d03-covered-profit"
+          ],
+          "examples": [
+            "d03-case-export",
+            "d03-case-basis",
+            "d03-case-debt",
+            "d03-case-overlay",
+            "d03-case-options"
+          ],
+          "questions": [
+            "d03-q10",
+            "d03-q11",
+            "d03-q12",
+            "d03-q13",
+            "d03-q14",
+            "d03-q15",
+            "d03-q16",
+            "d03-q17",
+            "d03-q18"
+          ],
+          "status": {
+            "content": "developed",
+            "numerical": "see-regression-evidence; not-independently-validated",
+            "academic": "not-independently-reviewed",
+            "browser": "see-module-checkpoint",
+            "coverage": "internally-mapped"
+          },
+          "lesson": "derivatives/derivative-benefits-uses"
+        }
+      ],
+      "validation": {
+        "schema": "see-tests/curriculum-modules.test.cjs",
+        "numerical": "tests/derivatives-foundations-numerics.test.cjs; sampled question and case recomputations, not independent academic validation",
+        "academic": "pending-independent-review",
+        "browser": "see-CURRICULUM-ROADMAP.md"
+      }
     }
   ]
 }

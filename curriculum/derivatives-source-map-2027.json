@@ -1,0 +1,186 @@
+{
+  "year": 2027,
+  "level": "I",
+  "checkedOn": "2026-12-02",
+  "scope": "First3 of10 dedicated Level I Derivatives modules developed through Batch71:7 of22 original outcome paraphrases internally mapped. Remaining7 modules/15 outcomes pending. Not independent academic validation or exam readiness.",
+  "sources": {
+    "outline": {
+      "title": "2027 Level I Topic Outline",
+      "url": "https://www.cfainstitute.org/sites/default/files/2027levelitopicoutline_online.pdf",
+      "sourceType": "official-current-outline",
+      "checkedOn": "2026-12-02",
+      "useNote": "PhysicalPDFpages23–24,viewer22–23;exact titles,order and counts checked."
+    },
+    "errata": {
+      "title": "2027 Level I Errata Notice,issue December2026",
+      "url": "https://www.cfainstitute.org/sites/default/files/2027-cfa-program-level-1-errata-notice.pdf",
+      "sourceType": "official-current-linked-errata",
+      "checkedOn": "2026-12-02",
+      "pages": 47,
+      "useNote": "Physicalp41;module9 exhibit captions and module10 equation references. No module1–3 entries found;absence is not validation."
+    }
+  },
+  "modules": [
+    {
+      "position": 1,
+      "title": "Derivative Instrument and Derivative Market Features",
+      "pdfPage": 23,
+      "outcomeCount": 2,
+      "sourceKeys": [
+        "outline",
+        "errata"
+      ],
+      "development": "developed-and-internally-mapped",
+      "lesson": "derivative-market-features",
+      "legacyOverview": "payoff-arbitrage",
+      "background2026": "https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/derivative-instrument-market-features",
+      "backgroundUse": "2026 conceptual support;2027 scope checked separately2December2026."
+    },
+    {
+      "position": 2,
+      "title": "Forward Commitment and Contingent Claim Features and Instruments",
+      "pdfPage": 23,
+      "outcomeCount": 3,
+      "sourceKeys": [
+        "outline",
+        "errata"
+      ],
+      "development": "developed-and-internally-mapped",
+      "lesson": "forward-contingent-instruments",
+      "legacyOverview": "payoff-arbitrage",
+      "background2026": "https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/forward-commitment-contingent-claim-features-instruments",
+      "backgroundUse": "2026 conceptual support;2027 scope checked separately2December2026."
+    },
+    {
+      "position": 3,
+      "title": "Derivative Benefits, Risks, and Issuer and Investor Uses",
+      "pdfPage": 23,
+      "outcomeCount": 2,
+      "sourceKeys": [
+        "outline",
+        "errata"
+      ],
+      "development": "developed-and-internally-mapped",
+      "lesson": "derivative-benefits-uses",
+      "legacyOverview": "hedge-design",
+      "background2026": "https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/derivative-benefits-risks-and-issuer-and-investor-uses",
+      "backgroundUse": "2026 conceptual support;2027 scope checked separately2December2026."
+    },
+    {
+      "position": 4,
+      "title": "Arbitrage, Replication, and the Cost of Carry in Pricing Derivatives",
+      "pdfPage": 23,
+      "outcomeCount": 2,
+      "sourceKeys": [
+        "outline",
+        "errata"
+      ],
+      "development": "pending-dedicated-module",
+      "lesson": null,
+      "legacyOverview": "payoff-arbitrage",
+      "outcomePages": [
+        23,
+        24
+      ]
+    },
+    {
+      "position": 5,
+      "title": "Pricing and Valuation of Forward Contracts and for an Underlying with Varying Maturities",
+      "pdfPage": 24,
+      "outcomeCount": 2,
+      "sourceKeys": [
+        "outline",
+        "errata"
+      ],
+      "development": "pending-dedicated-module",
+      "lesson": null,
+      "legacyOverview": "forwards-futures"
+    },
+    {
+      "position": 6,
+      "title": "Pricing and Valuation of Futures Contracts",
+      "pdfPage": 24,
+      "outcomeCount": 2,
+      "sourceKeys": [
+        "outline",
+        "errata"
+      ],
+      "development": "pending-dedicated-module",
+      "lesson": null,
+      "legacyOverview": "forwards-futures"
+    },
+    {
+      "position": 7,
+      "title": "Pricing and Valuation of Interest Rate and Other Swaps",
+      "pdfPage": 24,
+      "outcomeCount": 2,
+      "sourceKeys": [
+        "outline",
+        "errata"
+      ],
+      "development": "pending-dedicated-module",
+      "lesson": null,
+      "legacyOverview": "swaps"
+    },
+    {
+      "position": 8,
+      "title": "Pricing and Valuation of Options",
+      "pdfPage": 24,
+      "outcomeCount": 3,
+      "sourceKeys": [
+        "outline",
+        "errata"
+      ],
+      "development": "pending-dedicated-module",
+      "lesson": null,
+      "legacyOverview": "options-greeks"
+    },
+    {
+      "position": 9,
+      "title": "Option Replication Using Put–Call Parity",
+      "pdfPage": 24,
+      "outcomeCount": 2,
+      "sourceKeys": [
+        "outline",
+        "errata"
+      ],
+      "development": "pending-dedicated-module",
+      "lesson": null,
+      "legacyOverview": "options-greeks"
+    },
+    {
+      "position": 10,
+      "title": "Valuing a Derivative Using a One-Period Binomial Model",
+      "pdfPage": 24,
+      "outcomeCount": 2,
+      "sourceKeys": [
+        "outline",
+        "errata"
+      ],
+      "development": "pending-dedicated-module",
+      "lesson": null,
+      "legacyOverview": "options-greeks"
+    }
+  ],
+  "corrections": [
+    {
+      "key": "first-three-errata-check",
+      "modules": [
+        1,
+        2,
+        3
+      ],
+      "correction": "No module1–3-specific entries found in December2026 notice47pages,checked2December. All examples are original and independently recomputed."
+    },
+    {
+      "key": "parity-caption-pending",
+      "module": 9,
+      "correction": "December2026 erratap41 swaps exhibit1/3 captions. Apply when dedicated parity module is authored;not yet developed."
+    },
+    {
+      "key": "binomial-reference-pending",
+      "module": 10,
+      "correction": "December2026 erratap41 changes equation references7 to10. Apply during dedicated binomial development;not yet developed."
+    }
+  ]
+}

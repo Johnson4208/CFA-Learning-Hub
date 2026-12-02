@@ -597,46 +597,74 @@ window.CFA_CURRICULUM_AUDIT={
       "weight": "6–9%",
       "items": [
         {
-          "key": "derivatives-instruments",
-          "title": "Hợp đồng và thị trường phái sinh|Contract types and markets",
+          "key": "derivatives-module-1",
+          "title": "Hợp đồng và thị trường phái sinh|Derivative Instrument and Derivative Market Features",
+          "status": "developed",
+          "unit": "derivative-market-features",
+          "next": "Đã phát triển và map nội bộ;thi thử và kiểm định độc lập còn cần.|Developed and internally mapped;mocks and independent validation remain."
+        },
+        {
+          "key": "derivatives-module-2",
+          "title": "Forward commitments và contingent claims|Forward Commitment and Contingent Claim Features and Instruments",
+          "status": "developed",
+          "unit": "forward-contingent-instruments",
+          "next": "Đã phát triển và map nội bộ;thi thử và kiểm định độc lập còn cần.|Developed and internally mapped;mocks and independent validation remain."
+        },
+        {
+          "key": "derivatives-module-3",
+          "title": "Lợi ích,rủi ro và ứng dụng|Derivative Benefits, Risks, and Issuer and Investor Uses",
+          "status": "developed",
+          "unit": "derivative-benefits-uses",
+          "next": "Đã phát triển và map nội bộ;thi thử và kiểm định độc lập còn cần.|Developed and internally mapped;mocks and independent validation remain."
+        },
+        {
+          "key": "derivatives-module-4",
+          "title": "Arbitrage,replication và cost of carry|Arbitrage, Replication, and the Cost of Carry in Pricing Derivatives",
           "status": "partial",
           "unit": "payoff-arbitrage",
-          "next": "Thêm credit derivatives và phân biệt OTC/cleared exposure.|Add credit derivatives and OTC/cleared exposure."
+          "next": "Có overview nhưng chưa có module2027 chuyên biệt và ánh xạ LOS đầy đủ.|Legacy overview exists;dedicated2027 module and complete LOS mapping remain pending."
         },
         {
-          "key": "derivatives-forward",
-          "title": "Forward, futures và carry|Forward, futures and carry",
+          "key": "derivatives-module-5",
+          "title": "Giá và giá trị forward|Pricing and Valuation of Forward Contracts and for an Underlying with Varying Maturities",
           "status": "partial",
           "unit": "forwards-futures",
-          "next": "Luyện định giá giữa kỳ, interest-rate forwards và futures basis.|Practice interim values, rate forwards and futures basis."
+          "next": "Có overview nhưng chưa có module2027 chuyên biệt và ánh xạ LOS đầy đủ.|Legacy overview exists;dedicated2027 module and complete LOS mapping remain pending."
         },
         {
-          "key": "derivatives-swaps",
-          "title": "Hoán đổi|Swap pricing",
+          "key": "derivatives-module-6",
+          "title": "Giá và giá trị futures|Pricing and Valuation of Futures Contracts",
+          "status": "partial",
+          "unit": "forwards-futures",
+          "next": "Có overview nhưng chưa có module2027 chuyên biệt và ánh xạ LOS đầy đủ.|Legacy overview exists;dedicated2027 module and complete LOS mapping remain pending."
+        },
+        {
+          "key": "derivatives-module-7",
+          "title": "Giá và giá trị swap|Pricing and Valuation of Interest Rate and Other Swaps",
           "status": "partial",
           "unit": "swaps",
-          "next": "Mở rộng định giá hai legs và phân biệt price/value.|Expand two-leg valuation and price/value distinctions."
+          "next": "Có overview nhưng chưa có module2027 chuyên biệt và ánh xạ LOS đầy đủ.|Legacy overview exists;dedicated2027 module and complete LOS mapping remain pending."
         },
         {
-          "key": "derivatives-options",
-          "title": "Quyền chọn và parity|Options and parity",
+          "key": "derivatives-module-8",
+          "title": "Định giá option|Pricing and Valuation of Options",
           "status": "partial",
           "unit": "options-greeks",
-          "next": "Thêm put-call forward parity, giá trị thời gian và sensitivities.|Add forward parity, time value and sensitivities."
+          "next": "Có overview nhưng chưa có module2027 chuyên biệt và ánh xạ LOS đầy đủ.|Legacy overview exists;dedicated2027 module and complete LOS mapping remain pending."
         },
         {
-          "key": "derivatives-binomial",
-          "title": "Định giá cây nhị thức|Binomial valuation",
+          "key": "derivatives-module-9",
+          "title": "Put–call parity|Option Replication Using Put–Call Parity",
+          "status": "partial",
+          "unit": "options-greeks",
+          "next": "Có overview nhưng chưa có module2027 chuyên biệt và ánh xạ LOS đầy đủ.|Legacy overview exists;dedicated2027 module and complete LOS mapping remain pending."
+        },
+        {
+          "key": "derivatives-module-10",
+          "title": "Mô hình nhị thức một kỳ|Valuing a Derivative Using a One-Period Binomial Model",
           "status": "gap",
           "unit": "options-greeks",
-          "next": "Xây replication, hedge ratio, risk-neutral pricing và bài tập.|Build replication, hedge ratio and risk-neutral valuation."
-        },
-        {
-          "key": "derivatives-hedges",
-          "title": "Ứng dụng phòng hộ|Hedge applications",
-          "status": "partial",
-          "unit": "hedge-design",
-          "next": "Thêm issuer/investor use cases, chi phí và giới hạn hedge.|Expand issuer/investor cases, costs and hedge limits."
+          "next": "Có overview nhưng chưa có module2027 chuyên biệt và ánh xạ LOS đầy đủ.|Legacy overview exists;dedicated2027 module and complete LOS mapping remain pending."
         }
       ]
     },
@@ -747,5 +775,5 @@ window.CFA_CURRICULUM_AUDIT={
     "psm": "https://www.cfainstitute.org/programs/cfa-program/candidate-resources/practical-skills-modules",
     "errata": "https://www.cfainstitute.org/programs/candidate-resources/submit-errata"
   },
-  "stage": "batch-68"
+  "stage": "batch-71"
 };
