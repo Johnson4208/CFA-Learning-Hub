@@ -155,7 +155,7 @@ function savedProgress(def,run){
 function badgeGrade(g){return '<span class="dl2-grade dl2-grade-'+String(g).toLowerCase()+'">'+esc(g)+'</span>'}
 function renderLibrary(host){
  const store=loadStore(),catalog=C.catalog;
- host.className='dl2-root dl2-active';
+ host.className='dl2-root';
  host.innerHTML='<section class="dl2-library-head"><div><span class="dl2-kicker">DECISION LAB 2.0</span><h2>'+esc(tr('Thư viện tình huống doanh nghiệp|Business Case Library'))+'</h2><p>'+esc(tr('Mỗi case là một vấn đề doanh nghiệp liên tục. Quyết định trước thay đổi dữ liệu và lựa chọn ở các vòng sau.|Each case is one continuous business problem. Earlier decisions change later data and options.'))+'</p></div><div class="dl2-library-stats"><strong>'+catalog.length+'</strong><span>'+esc(tr('case đã thiết kế|designed cases'))+'</span></div></section>'+
  '<div class="dl2-filters" role="group"><button data-filter="All" aria-pressed="true">'+esc(tr('Tất cả|All'))+'</button>'+['Corporate','Liquidity','Credit','Governance','Valuation','Macro','Operations','Markets'].map(x=>'<button data-filter="'+x+'" aria-pressed="false">'+x+'</button>').join('')+'</div><div class="dl2-grid"></div>';
  const grid=host.querySelector('.dl2-grid');
