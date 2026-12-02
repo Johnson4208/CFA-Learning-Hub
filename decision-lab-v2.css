@@ -45,3 +45,80 @@
   .dl2-brief{grid-template-columns:minmax(0,1.45fr) minmax(390px,.55fr);min-height:calc(100dvh - 92px)}
   .dl2-debrief{max-width:none!important;width:100%}
 }
+
+/* Decision Lab active case: pin the experience to the viewport below the global nav */
+@media (min-width:901px){
+  html:has(#view-quiz .dl2-active),
+  body:has(#view-quiz .dl2-active){overflow:hidden!important}
+
+  #view-quiz:has(.dl2-active){
+    position:fixed!important;
+    z-index:40!important;
+    top:64px!important;
+    left:0!important;
+    right:0!important;
+    bottom:0!important;
+    width:100%!important;
+    max-width:none!important;
+    height:auto!important;
+    margin:0!important;
+    padding:0 clamp(10px,1.2vw,22px) 10px!important;
+    overflow:hidden!important;
+    background:#fff!important;
+  }
+
+  #view-quiz:has(.dl2-active)>#quiz-body,
+  #view-quiz:has(.dl2-active) .dl2-root.dl2-active{
+    width:100%!important;
+    max-width:none!important;
+    height:100%!important;
+    min-height:0!important;
+    margin:0!important;
+    overflow:hidden!important;
+  }
+
+  .dl2-active .dl2-brief{
+    width:100%!important;
+    height:100%!important;
+    min-height:0!important;
+    max-height:100%!important;
+    grid-template-columns:minmax(0,1.48fr) minmax(400px,.52fr)!important;
+  }
+
+  .dl2-active .dl2-brief-hero{
+    min-height:0!important;
+    height:100%!important;
+  }
+
+  .dl2-active .dl2-brief-panel{
+    min-height:0!important;
+    height:100%!important;
+    overflow:auto!important;
+    overscroll-behavior:contain;
+    padding:18px 22px!important;
+    gap:10px!important;
+  }
+
+  .dl2-active .dl2-brief-panel .dl2-mission{font-size:14px!important;line-height:1.45!important}
+  .dl2-active .dl2-dossier-grid{gap:7px!important}
+  .dl2-active .dl2-dossier-grid>div{padding:8px 10px!important}
+  .dl2-active .dl2-start-state>div{padding:8px 9px!important}
+  .dl2-active .dl2-knowledge{gap:4px!important}
+  .dl2-active .dl2-brief-actions{margin-top:4px!important}
+
+  .dl2-active .dl2-game{
+    width:100%!important;
+    height:100%!important;
+    min-height:0!important;
+    border-radius:10px!important;
+  }
+
+  .dl2-active .dl2-debrief{
+    width:100%!important;
+    max-width:none!important;
+    height:100%!important;
+    overflow:auto!important;
+    overscroll-behavior:contain;
+    padding:0 clamp(8px,1vw,16px) 18px!important;
+  }
+}
