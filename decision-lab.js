@@ -212,6 +212,66 @@ window.openDecisionLabFromLesson=(c,u)=>{window.CFA_DECISION_LAB.select(c,u);clo
  const engine=build(), esc=s=>String(s??'').replace(/[&<>"']/g,x=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[x]));
  const tr=s=>String(s??'').split('|')[typeof state!=='undefined'&&state.lang==='en'?1:0]??String(s??'').split('|')[0], t=s=>esc(tr(s));
  let mode='legacy',host=null,run=null;
+ const scenePhotos={"funding":{"id":6340648,"author":"Pexels","position":"50% 36%"},"operating":{"id":7651923,"author":"Pexels","position":"50% 35%"},"hearing":{"id":6949479,"author":"Pexels","position":"50% 65%"},"tax":{"id":7658322,"author":"Pexels","position":"50% 46%"},"market":{"id":5831522,"author":"Pexels","position":"50% 42%"},"rates":{"id":5716038,"author":"Pexels","position":"50% 55%"},"credit":{"id":8837557,"author":"Pexels","position":"50% 36%"},"expansion":{"id":7433848,"author":"Pexels","position":"50% 35%"},"press":{"id":6950237,"author":"Pexels","position":"50% 48%"},"crisis":{"id":8123821,"author":"Pexels","position":"50% 35%"}};
+ const sceneCache=new Map();
+ let sceneRenderVersion=0;
+ function loadScene(id){
+  if(!scenePhotos[id])return null;
+  const existing=sceneCache.get(id);
+  if(existing&&!(existing.status==='error'&&Date.now()-existing.failedAt>30000))return existing;
+  const entry={status:'loading',image:null,promise:null,failedAt:0};
+  sceneCache.set(id,entry);
+  const photo=scenePhotos[id];
+  entry.promise=new Promise(resolve=>{
+   let settled=false,attempt=0,active=null,timer=null;
+   function finish(image){
+    if(settled)return;settled=true;clearTimeout(timer);
+    if(active){active.onload=null;active.onerror=null}
+    entry.status=image?'ready':'error';entry.image=image;entry.failedAt=image?0:Date.now();resolve(entry);
+   }
+   function start(){
+    if(settled)return;
+    if(active){active.onload=null;active.onerror=null}
+    clearTimeout(timer);
+    const token=++attempt,img=new Image();active=img;
+    img.alt='';img.className='dl-sim-scene-image';img.setAttribute('aria-hidden','true');img.decoding='async';img.style.objectPosition=photo.position||'center';
+    const valid=()=>!settled&&active===img&&token===attempt;
+    function fail(){if(!valid())return;if(token===1)start();else finish(null)}
+    img.onerror=fail;
+    img.onload=()=>{
+     if(!valid())return;
+     if(!img.naturalWidth){fail();return}
+     if(typeof img.decode!=='function'){finish(img);return}
+     Promise.resolve().then(()=>img.decode()).then(()=>{if(valid())finish(img)},()=>{if(valid())fail()});
+    };
+    timer=setTimeout(fail,6500);
+    const w=token===1?1440:900;
+    img.src='https://images.pexels.com/photos/'+photo.id+'/pexels-photo-'+photo.id+'.jpeg?auto=compress&cs=tinysrgb&w='+w;
+   }
+   start();
+  });
+  return entry;
+ }
+ function preloadScenes(ids){for(const id of new Set(ids))loadScene(id)}
+ function mountSceneImage(body,id,version){
+  const visual=body.querySelector('.dl-sim-visual');if(!visual||!id)return;
+  const status=visual.querySelector('.dl-sim-image-status'),credit=visual.querySelector('.dl-scene-credit');
+  const entry=loadScene(id);
+  function paint(loaded){
+   if(version!==sceneRenderVersion||!visual.isConnected||visual.dataset.place!==id)return;
+   if(loaded?.status==='ready'&&loaded.image){
+    const image=loaded.image;
+    if(image.parentElement!==visual){visual.querySelector('.dl-sim-scene-image')?.remove();visual.prepend(image)}
+    visual.dataset.imageState='ready';if(status)status.hidden=true;if(credit)credit.hidden=false;
+   }else{
+    visual.dataset.imageState='error';if(status){status.hidden=false;status.textContent=tr('Ảnh bối cảnh không tải được|Scene image unavailable')}if(credit)credit.hidden=true;
+   }
+  }
+  if(entry?.status==='ready'||entry?.status==='error')paint(entry);
+  else if(entry)entry.promise.then(paint);
+  else paint(null);
+ }
+
  const money=v=>new Intl.NumberFormat('en-US',{style:'currency',currency:'USD',maximumFractionDigits:0}).format(v*1e6);
  const signedMoney=v=>(v>0?'+':v<0?'−':'')+money(Math.abs(v));
  const impactLabel=k=>({cash:'Thay đổi tiền mặt|Cash change',debt:'Thay đổi nợ|Debt change',mark:'Thay đổi giá trị thị trường (chưa thực hiện)|Mark-to-market change (unrealized)',equity:'Vốn mới|New equity',annualInterest:'Lãi vay mới mỗi năm|New annual interest',taxDue:'Thay đổi thuế còn nợ|Tax outstanding change'}[k]);
@@ -350,26 +410,38 @@ main:has(#view-quiz:not(.hidden) [data-dls-active=true]){width:100%!important;ma
 [data-dls-active=true] .dl-sim-visual{min-height:clamp(220px,44vw,390px)}
 [data-dls-active=true] .dl-sim-main{padding:16px}
 }
+
+/* Single decoded scene image */
+[data-dls-active=true] .dl-sim-visual{isolation:isolate;background-image:none!important;background-color:#27272a}
+[data-dls-active=true] .dl-sim-visual[data-image-state=loading], [data-dls-active=true] .dl-sim-visual[data-image-state=error]{background:radial-gradient(ellipse at 48% 38%,#3f3f46,#18181b 76%)!important}
+[data-dls-active=true] .dl-sim-scene-image{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block;z-index:0;pointer-events:none}
+[data-dls-active=true] .dl-sim-visual:before{z-index:1}
+[data-dls-active=true] .dl-sim-visual>div{z-index:2}
+[data-dls-active=true] .dl-sim-visual .dl-scene-credit{z-index:3}
+[data-dls-active=true] .dl-sim-visual .dl-scene-credit[hidden],[data-dls-active=true] .dl-sim-image-status[hidden]{display:none!important}
+[data-dls-active=true] .dl-sim-image-status{position:absolute;top:48%;left:50%;transform:translate(-50%,-50%);z-index:2;text-align:center;font-size:12px;color:#d4d4d8;background:#18181bbd;padding:8px 12px;border-radius:6px;max-width:80%}
 `;
  function render(animateFrom=null){
  if(!host)return;
+ const sceneVersion=++sceneRenderVersion;
  if(!document.getElementById('dl-simulation-style')){const style=document.createElement('style');style.id='dl-simulation-style';style.textContent=css;document.head.append(style)}
  const playing=mode==='campaign'&&!!run;
  host.innerHTML=(playing?'':'<div class="dl-sim-switch"><button type="button" data-dls-mode="legacy" aria-pressed="'+(mode==='legacy')+'">'+t('Luyện theo bài học|Lesson practice')+'</button><button type="button" data-dls-mode="campaign" aria-pressed="'+(mode==='campaign')+'">'+t('Mô phỏng liên hoàn|Simulation campaigns')+'</button></div>')+'<div data-dls-body'+(playing?' data-dls-active="true"':'')+'></div>';
  host.querySelectorAll('[data-dls-mode]').forEach(b=>b.onclick=()=>{if(mode===b.dataset.dlsMode)return;mode=b.dataset.dlsMode;render()});
  const body=host.querySelector('[data-dls-body]');
  if(mode==='legacy'){old.render(body);return}
- if(!run){body.innerHTML='<div class="dl-hero"><div><span class="dl-kicker">DECISION LAB / SIMULATION ENGINE</span><h2>'+t('Phòng điều hành · Chiến dịch|Executive simulations')+'</h2><p>'+t('Một doanh nghiệp giả định, nhiều quyết định nối tiếp. Tiền mặt, nợ và điểm quản trị được chuyển tiếp. Không thay đổi tiến độ giáo trình.|One fictional company, connected decisions. Cash, debt and governance scores carry forward. Curriculum progress stays unchanged.')+'</p></div></div><div class="dl-sim-cards">'+engine.campaigns.map((c,i)=>'<button class="dl-sim-card" data-dls-campaign="'+esc(c.id)+'"><span class="dl-campaign-thumb" data-place="'+esc(c.start[0])+'" aria-hidden="true"></span><span class="dl-campaign-copy"><span class="dl-kicker">MISSION 0'+(i+1)+' · '+c.start.length+' '+t('vòng|rounds')+'</span><h3>'+t(c.title)+'</h3><p>'+t(c.desc)+'</p><span class="dl-campaign-enter">'+t('Vào chiến dịch →|Enter campaign →')+'</span></span></button>').join('')+'</div><p class="dl-muted" style="margin-top:14px">'+t('Chiến dịch liên học phần, không phải đề thi CFA của một Level cụ thể. Mỗi chiến dịch có ảnh bối cảnh; ảnh minh họa từ Pexels, không phải sự kiện thật.|Cross-topic campaigns, not an exam for a specific CFA level. Scenes use illustrative Pexels photos, not actual events.')+'</p>';body.querySelectorAll('[data-dls-campaign]').forEach(b=>b.onclick=()=>{const c=engine.campaigns.find(x=>x.id===b.dataset.dlsCampaign);run={c,index:0,s:engine.initial(),log:[],answer:null};run.scene=engine.resolve(c.start[0],run.s);render();window.scrollTo(0,0)});return}
+ if(!run){preloadScenes(engine.campaigns.map(c=>c.start[0]));body.innerHTML='<div class="dl-hero"><div><span class="dl-kicker">DECISION LAB / SIMULATION ENGINE</span><h2>'+t('Phòng điều hành · Chiến dịch|Executive simulations')+'</h2><p>'+t('Một doanh nghiệp giả định, nhiều quyết định nối tiếp. Tiền mặt, nợ và điểm quản trị được chuyển tiếp. Không thay đổi tiến độ giáo trình.|One fictional company, connected decisions. Cash, debt and governance scores carry forward. Curriculum progress stays unchanged.')+'</p></div></div><div class="dl-sim-cards">'+engine.campaigns.map((c,i)=>'<button class="dl-sim-card" data-dls-campaign="'+esc(c.id)+'"><span class="dl-campaign-thumb" data-place="'+esc(c.start[0])+'" aria-hidden="true"></span><span class="dl-campaign-copy"><span class="dl-kicker">MISSION 0'+(i+1)+' · '+c.start.length+' '+t('vòng|rounds')+'</span><h3>'+t(c.title)+'</h3><p>'+t(c.desc)+'</p><span class="dl-campaign-enter">'+t('Vào chiến dịch →|Enter campaign →')+'</span></span></button>').join('')+'</div><p class="dl-muted" style="margin-top:14px">'+t('Chiến dịch liên học phần, không phải đề thi CFA của một Level cụ thể. Mỗi chiến dịch có ảnh bối cảnh; ảnh minh họa từ Pexels, không phải sự kiện thật.|Cross-topic campaigns, not an exam for a specific CFA level. Scenes use illustrative Pexels photos, not actual events.')+'</p>';body.querySelectorAll('[data-dls-campaign]').forEach(b=>b.onclick=()=>{const c=engine.campaigns.find(x=>x.id===b.dataset.dlsCampaign);run={c,index:0,s:engine.initial(),log:[],answer:null};run.scene=engine.resolve(c.start[0],run.s);render();window.scrollTo(0,0)});return}
  const r=run,finished=r.index>=r.c.start.length,s=r.s,sc=r.scene;
  const metrics=[['Tiền mặt|Cash',money(s.cash),'cash'],['Tổng nợ|Debt',money(s.debt),'debt'],['Niềm tin (điểm)|Trust (score)',s.trust+'/100','trust'],['Rủi ro (điểm)|Risk (score)',s.risk+'/100','risk']];
  const extras=[t('Vốn mới|New equity')+': '+money(s.equity),t('Lãi năm khoản vay mới|New facility annual interest')+': '+money(s.annualInterest),t('Thuế còn nợ|Tax outstanding')+': '+money(s.taxDue),t('Thay đổi thị giá riêng|Separate mark-to-market')+': '+money(s.mark)].join(' · ');
  const title=finished?'Báo cáo cuối chiến dịch|Campaign debrief':sc.place;
- const scenePhoto={"funding":{"id":6340648,"author":"Pexels"},"operating":{"id":7651923,"author":"Pexels"},"hearing":{"id":6949479,"author":"Pexels"},"tax":{"id":7658322,"author":"Pexels"},"market":{"id":5831522,"author":"Pexels"},"rates":{"id":5716038,"author":"Pexels"},"credit":{"id":8837557,"author":"Pexels"},"expansion":{"id":7433848,"author":"Pexels"},"press":{"id":6950237,"author":"Pexels"},"crisis":{"id":8123821,"author":"Pexels"}}[sc?.id];
+ const scenePhoto=scenePhotos[sc?.id];
  let main='';
  if(finished){const good=r.log.filter(l=>l.o.good).length;main='<span class="dl-kicker">MISSION DEBRIEF</span><h3>'+good+'/'+r.log.length+' '+t('quyết định hợp lý|sound decisions')+'</h3><p>'+t('Kết quả chỉ phản ánh các giả định của trò chơi. Điểm không phải dự báo đỗ CFA; tiền, nợ, thuế và thay đổi thị giá không cộng thành một chỉ số lợi nhuận.|Results reflect game assumptions only. Scores are not CFA pass predictions; cash, debt, tax and mark-to-market are not combined into profit.')+'</p><div class="dl-sim-log">'+r.log.map((l,i)=>'<article><span class="dl-kicker">'+(i+1)+' · '+t(l.sc.place)+'</span><strong>'+t(l.o.label)+'</strong><p>'+t(l.o.reason)+'</p></article>').join('')+'</div><button class="dl-primary" data-dls-restart>'+t('Chọn chiến dịch khác|Choose another campaign')+'</button>'}
  else if(r.answer===null){const shift=r.index%sc.choices.length;const order=sc.choices.map((_,i)=>(i+shift)%sc.choices.length);main='<span class="dl-kicker">'+t('HỒ SƠ QUYẾT ĐỊNH|DECISION BRIEF')+'</span><h3>'+t(sc.title)+'</h3><p>'+t(sc.context)+'</p><div class="dl-sim-options">'+order.map((j,i)=>'<button type="button" data-dls-answer="'+j+'"><span>'+String.fromCharCode(65+i)+'</span><strong>'+t(sc.choices[j].label)+'</strong></button>').join('')+'</div>'}
  else {const o=r.answer;main='<span class="dl-kicker">OUTCOME REPORT</span><h3>'+t(o.good?'Quyết định hợp lý|Sound decision':'Cần xem xét lại|Needs review')+'</h3>'+impactPanel(r)+'<div class="dl-sim-result"><h4>'+t(o.label)+'</h4><p>'+t(o.reason)+'</p><p style="margin-top:8px">'+Object.entries(o.delta).map(([k,v])=>{const names={cash:'Tiền mặt|Cash',debt:'Nợ|Debt',trust:'Niềm tin|Trust',risk:'Rủi ro|Risk',equity:'Vốn mới|New equity',annualInterest:'Lãi năm|Annual interest',taxDue:'Thuế còn nợ|Tax outstanding',mark:'Thị giá riêng|Separate market value'};return t(names[k])+': '+(v>0?'+':'')+(k==='trust'||k==='risk'?v:money(v))}).join(' · ')+'</p></div>'+ (r.index+1<r.c.start.length&&r.c.start[r.index+1]==='branch'?'<p>'+t('Tình huống tiếp theo được chọn theo thanh khoản và rủi ro hiện tại.|The next scene is selected from current liquidity and risk.')+'</p>':'')+'<button class="dl-primary" data-dls-next>'+t(r.index+1===r.c.start.length?'Xem tổng kết|View debrief':'Tiếp tục →|Continue →')+'</button>'}
- body.innerHTML='<div class="dl-sim-stage'+(finished?' dl-sim-debrief':r.answer!==null?' dl-sim-outcome':' dl-sim-question')+'"><div class="dl-sim-scene-wrap"><div class="dl-sim-top"><div><span class="dl-kicker">'+t(r.c.title)+'</span><strong>'+t(finished?'Hoàn thành|Complete':'Vòng|Round')+' '+Math.min(r.index+1,r.c.start.length)+'/'+r.c.start.length+'</strong></div><button type="button" data-dls-exit>'+t('Thoát chiến dịch|Exit campaign')+'</button></div><div class="dl-sim-bar"><i style="width:'+(100*(r.index+(r.answer&&!finished?1:0))/r.c.start.length)+'%"></i></div><div class="dl-sim-visual" data-place="'+esc(finished?'':sc.id)+'"><div><span class="dl-kicker">'+t(finished?'TỔNG KẾT|DEBRIEF':sc.role)+'</span><h2>'+t(title)+'</h2><span class="dl-sim-sub">'+t('Bối cảnh và số liệu giả định|Fictional setting and figures')+'</span></div>'+(!finished&&scenePhoto?'<a class="dl-scene-credit" href="https://www.pexels.com/photo/'+scenePhoto.id+'/" target="_blank" rel="noopener noreferrer" title="'+esc(scenePhoto.author)+' · Pexels">'+t('Ảnh minh họa|Scene photo')+'</a>':'')+'</div></div><div class="dl-sim-metrics">'+metrics.map(([n,v,k])=>'<div><small>'+t(n)+'</small><strong data-dls-counter="'+k+'">'+esc(v)+'</strong></div>').join('')+'</div><div class="dl-sim-extra">'+extras+'</div><div class="dl-sim-main">'+main+'</div></div>';
+ body.innerHTML='<div class="dl-sim-stage'+(finished?' dl-sim-debrief':r.answer!==null?' dl-sim-outcome':' dl-sim-question')+'"><div class="dl-sim-scene-wrap"><div class="dl-sim-top"><div><span class="dl-kicker">'+t(r.c.title)+'</span><strong>'+t(finished?'Hoàn thành|Complete':'Vòng|Round')+' '+Math.min(r.index+1,r.c.start.length)+'/'+r.c.start.length+'</strong></div><button type="button" data-dls-exit>'+t('Thoát chiến dịch|Exit campaign')+'</button></div><div class="dl-sim-bar"><i style="width:'+(100*(r.index+(r.answer&&!finished?1:0))/r.c.start.length)+'%"></i></div><div class="dl-sim-visual" data-place="'+esc(finished?'':sc.id)+'"'+(!finished?' data-image-state="loading"':'')+'><div><span class="dl-kicker">'+t(finished?'TỔNG KẾT|DEBRIEF':sc.role)+'</span><h2>'+t(title)+'</h2><span class="dl-sim-sub">'+t('Bối cảnh và số liệu giả định|Fictional setting and figures')+'</span></div>'+(!finished&&scenePhoto?'<span class="dl-sim-image-status" role="status">'+t('Đang tải ảnh bối cảnh…|Loading scene image…')+'</span><a hidden class="dl-scene-credit" href="https://www.pexels.com/photo/'+scenePhoto.id+'/" target="_blank" rel="noopener noreferrer" title="'+esc(scenePhoto.author)+' · Pexels">'+t('Ảnh minh họa|Scene photo')+'</a>':'')+'</div></div><div class="dl-sim-metrics">'+metrics.map(([n,v,k])=>'<div><small>'+t(n)+'</small><strong data-dls-counter="'+k+'">'+esc(v)+'</strong></div>').join('')+'</div><div class="dl-sim-extra">'+extras+'</div><div class="dl-sim-main">'+main+'</div></div>';
+ if(!finished){mountSceneImage(body,sc.id,sceneVersion);const next=r.c.start[r.index+1];if(next==='branch')preloadScenes(['credit','expansion']);else if(next)preloadScenes([next]);}
  body.querySelector('[data-dls-exit]').onclick=()=>{if(confirm(tr('Thoát chiến dịch hiện tại?|Exit this campaign?'))){run=null;render()}};
  body.querySelectorAll('[data-dls-answer]').forEach(b=>b.onclick=()=>{if(r.answer!==null)return;const o=sc.choices[Number(b.dataset.dlsAnswer)];r.beforeAnswer={...r.s};r.s=engine.apply(r.s,o);r.answer=o;r.log.push({sc,o});render(r.beforeAnswer)});
  body.querySelector('[data-dls-next]')?.addEventListener('click',()=>{r.index++;r.answer=null;r.beforeAnswer=null;if(r.index<r.c.start.length)r.scene=engine.resolve(r.c.start[r.index],r.s);render()});
