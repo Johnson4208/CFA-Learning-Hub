@@ -539,7 +539,9 @@
           const isSuper=Boolean(supers[c])||c==='^',map=isSuper?supers:subs;let value='';
           if(c==='_'||c==='^'){cursor++;if(source[cursor]==='{'){cursor++;const end=source.indexOf('}',cursor);if(end<0)throw Error('Unclosed script group');value=source.slice(cursor,end);cursor=end+1;}else{const m=source.slice(cursor).match(/^[−-]?[A-Za-z0-9]+/);value=m?m[0]:source[cursor++]||'';if(m)cursor+=value.length;}}
           else {while(map[source[cursor]])value+=map[source[cursor++]];}
-          const base=nodes.pop();nodes.push('<m'+(isSuper?'sup':'sub')+'>'+base+atom(value)+'</m'+(isSuper?'sup':'sub')+'>');continue;
+          // Fractional exponents need a real MathML fraction, rather than a literal code label.
+          const script=value.startsWith('frac(')?formatEquation(value).replace(/^<math[^>]*>/,'').replace(/<\/math>$/,''):atom(value);
+          const base=nodes.pop();nodes.push('<m'+(isSuper?'sup':'sub')+'>'+base+script+'</m'+(isSuper?'sup':'sub')+'>');continue;
         }
         if(c==='√'){cursor++;const m=source.slice(cursor).match(/^[A-Za-z0-9]+/);const value=m?m[0]:source[cursor]||'';cursor+=value.length;nodes.push('<msqrt>'+atom(value)+'</msqrt>');continue;}
         const match=source.slice(cursor).match(/^[A-Za-z]+|^[Α-ω]|^\d+(?:\.\d+)?/u);

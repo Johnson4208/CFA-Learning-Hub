@@ -19,5 +19,5 @@ near(principal,5);near(90-principal,85);near(fees+seniorInterest+juniorInterest+
 for(const L of [0,5,10,15,100]){const lj=Math.min(L,10),ls=Math.min(90,Math.max(L-10,0));near(lj+ls,L);near((10-lj)+(90-ls),100-L);}
 near(5/90*100,5.5555555556);
 for(const m of mods){for(const f of m.formulas){const html=c.window.CFA_TEXTBOOK.formatEquation(f.eq);assert.ok(html.startsWith('<math '));assert.ok(!html.includes('frac('));assert.ok(!/[\uD800-\uDFFF]/u.test(html));}assert.ok(read('index.html').includes('curriculum/'+m.id+'.js'));}
-const inv=JSON.parse(read('curriculum/fixed-income-source-map-2027.json'));assert.equal(inv.modules.filter(x=>x.lesson).length,17);assert.equal(inv.modules.filter(x=>x.lesson).reduce((s,x)=>s+x.outcomeCount,0),43);assert.equal(inv.modules.filter(x=>!x.lesson).reduce((s,x)=>s+x.outcomeCount,0),8);
-console.log('PASS11 numerical answers;ratio/cash stress,restricted cash,maturity bridge,asset-conserving deficiency waterfall,sale consideration and separate cash/loss allocations;17/19 inventory.');
+const inv=JSON.parse(read('curriculum/fixed-income-source-map-2027.json'));assert.equal(inv.modules.filter(x=>x.lesson).length,19);assert.equal(inv.modules.filter(x=>x.lesson).reduce((s,x)=>s+x.outcomeCount,0),51);assert.equal(inv.modules.filter(x=>!x.lesson).reduce((s,x)=>s+x.outcomeCount,0),0);
+console.log('PASS11 numerical answers;ratio/cash stress,restricted cash,maturity bridge,asset-conserving deficiency waterfall,sale consideration and separate cash/loss allocations;19/19 inventory.');

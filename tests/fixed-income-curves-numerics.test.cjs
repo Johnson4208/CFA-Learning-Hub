@@ -15,8 +15,8 @@ const boot=(100-4*D[0])/104;near(4*D[0]+104*boot,100);near(boot**(-.5)-1,.040202
 // Constant curves, negative rates and a forward of length two years.
 const Da=1/1.02,Db=1/1.04**3,forward2=(Da/Db)**.5-1;near(1.02*(1+forward2)**2,1.04**3);assert.ok(1/.99>1);near((1/1.04)/(1/1.04**2)-1,.04);
 for(const m of mods){for(const f of m.formulas){const html=ctx.window.CFA_TEXTBOOK.formatEquation(f.eq);assert.ok(html.startsWith('<math '));assert.ok(!html.includes('frac('));assert.ok(!/[\uD800-\uDFFF]/u.test(html));}assert.ok(read('index.html').includes('curriculum/'+m.id+'.js'));}
-const inv=JSON.parse(read('curriculum/fixed-income-source-map-2027.json'));assert.equal(inv.modules.filter(x=>x.development==='developed-and-internally-mapped').length,17);assert.equal(inv.modules.filter(x=>x.lesson).reduce((s,x)=>s+x.outcomeCount,0),43);assert.equal(inv.modules.filter(x=>!x.lesson).reduce((s,x)=>s+x.outcomeCount,0),8);
-console.log('PASS15 numerical answers; FRN prices, annualization, spot/forward/par replication, bootstrap, negative-rate and multi-year-forward checks;17/19 developed source entries.');
+const inv=JSON.parse(read('curriculum/fixed-income-source-map-2027.json'));assert.equal(inv.modules.filter(x=>x.development==='developed-and-internally-mapped').length,19);assert.equal(inv.modules.filter(x=>x.lesson).reduce((s,x)=>s+x.outcomeCount,0),51);assert.equal(inv.modules.filter(x=>!x.lesson).reduce((s,x)=>s+x.outcomeCount,0),0);
+console.log('PASS15 numerical answers; FRN prices, annualization, spot/forward/par replication, bootstrap, negative-rate and multi-year-forward checks;19/19 developed source entries.');
 const downPar=(1-1/1.04**2)/(1/1.05+1/1.04**2),downForward=1.04**2/1.05-1;assert.ok(downPar>.04);assert.ok(downForward<.04);near(downPar/1.05+(1+downPar)/1.04**2,1);
 const bootstrapExample=mods.find(m=>m.id==='fi-term-structure').formulas.find(f=>f.id==='fi9-bootstrap-formula').example;
 assert.ok(bootstrapExample.includes('P 100'));near(Number(bootstrapExample.split('|')[1].match(/D2≈([0-9.]+)/)[1].replace(/\.$/,'')),boot,1e-9);

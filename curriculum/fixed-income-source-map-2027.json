@@ -2,7 +2,7 @@
   "year": 2027,
   "level": "I",
   "checkedOn": "2026-12-02",
-  "scope": "First17 of19 Fixed Income modules developed through Batch66:43 of51 original outcomes internally mapped. Remaining2 modules/8 outcomes pending. Not independent academic validation or exam-readiness certification.",
+  "scope": "All19 of19 Level I Fixed Income modules developed through Batch68:51 of51 original outcome paraphrases internally mapped. Independent academic validation,mocks and exam readiness are not established by these internal counts.",
   "sources": {
     "outline": {
       "title": "2027 Level I Topic Outline",
@@ -285,9 +285,11 @@
         "outline",
         "errata"
       ],
-      "development": "pending-dedicated-module",
-      "lesson": null,
-      "legacyOverview": "structures-yields"
+      "development": "developed-and-internally-mapped",
+      "lesson": "fi-abs-features",
+      "legacyOverview": "structures-yields",
+      "background2026": "https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/asset-backed-security-abs-instrument-and-market-features",
+      "backgroundUse": "Conceptual2026 support;2027 scope checked separately2December2026."
     },
     {
       "position": 19,
@@ -298,9 +300,11 @@
         "outline",
         "errata"
       ],
-      "development": "pending-dedicated-module",
-      "lesson": null,
-      "legacyOverview": "structures-yields"
+      "development": "developed-and-internally-mapped",
+      "lesson": "fi-mbs-features",
+      "legacyOverview": "structures-yields",
+      "background2026": "https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/mortgage-backed-security-mbs-instrument-and-market-features",
+      "backgroundUse": "Conceptual2026 support;2027 scope checked separately2December2026."
     }
   ],
   "corrections": [
@@ -424,6 +428,14 @@
         17
       ],
       "correction": "No FI16/17-specific entries found in current December2026 notice47pages,checked2December. Absence is not validation;original calculations independently tested."
+    },
+    {
+      "key": "abs-and-mbs-errata-check",
+      "modules": [
+        18,
+        19
+      ],
+      "correction": "Current December2026 notice47pages checked2December2026;no FI18/19-specific entries found. Not a validation claim. Original numerical cases independently recomputed;SMM uses post-scheduled balance and PSA uses mortgage age."
     }
   ]
 }

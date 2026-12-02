@@ -578,16 +578,16 @@ window.CFA_CURRICULUM_AUDIT={
         {
           "key": "fixed-income-abs",
           "title": "ABS features và markets|Asset-Backed Security (ABS) Instrument and Market Features",
-          "status": "gap",
-          "unit": "structures-yields",
-          "next": "Chưa có module 2027 chuyên biệt; overview cũ chưa đủ xác nhận LOS.|Dedicated 2027 module pending; legacy overview does not establish LOS completion."
+          "status": "developed",
+          "unit": "fi-abs-features",
+          "next": "Đã phát triển và map nội bộ;thi thử và kiểm định độc lập còn cần.|Developed and internally mapped;mocks and independent validation remain."
         },
         {
           "key": "fixed-income-mbs",
           "title": "MBS features và markets|Mortgage-Backed Security (MBS) Instrument and Market Features",
-          "status": "gap",
-          "unit": "structures-yields",
-          "next": "Chưa có module 2027 chuyên biệt; overview cũ chưa đủ xác nhận LOS.|Dedicated 2027 module pending; legacy overview does not establish LOS completion."
+          "status": "developed",
+          "unit": "fi-mbs-features",
+          "next": "Đã phát triển và map nội bộ;thi thử và kiểm định độc lập còn cần.|Developed and internally mapped;mocks and independent validation remain."
         }
       ]
     },
@@ -747,5 +747,5 @@ window.CFA_CURRICULUM_AUDIT={
     "psm": "https://www.cfainstitute.org/programs/cfa-program/candidate-resources/practical-skills-modules",
     "errata": "https://www.cfainstitute.org/programs/candidate-resources/submit-errata"
   },
-  "stage": "batch-66"
+  "stage": "batch-68"
 };
