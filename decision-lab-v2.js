@@ -49,7 +49,8 @@ function clearRun(id){const s=loadStore();if(s.cases)s.cases[id]=undefined;delet
 function effectsValue(e,ctx){return typeof e==='function'?e(ctx):e||{}}
 function applyEffects(run,effects){for(const [p,v] of Object.entries(effects||{})){add(run.state,p,v)}
  run.state.universal.trust=clamp(run.state.universal.trust);run.state.universal.risk=clamp(run.state.universal.risk);
- for(const p of ['strategic.synergyConfidence','strategic.integrationStability','strategic.dealProbability','governance.disclosureQuality','governance.boardConfidence'])if(get(run.state,p)!=null)set(run.state,p,clamp(Number(get(run.state,p))));
+ for(const p of ['strategic.synergyConfidence','strategic.integrationStability','strategic.dealProbability','governance.disclosureQuality','governance.boardConfidence','financial.covenantHeadroom','strategic.stockoutRisk','strategic.serviceContinuity'])if(get(run.state,p)!=null)set(run.state,p,clamp(Number(get(run.state,p))));
+ for(const p of ['financial.revolverUsed','financial.revolverAvailable','operational.inventory','operational.receivables','operational.payables','operational.inventoryAtRisk'])if(get(run.state,p)!=null)set(run.state,p,Math.max(0,Number(get(run.state,p))));
 }
 function applyHidden(run,roundId){
  const due=run.hiddenQueue.filter(x=>x.trigger===roundId&&!x.applied);
@@ -81,25 +82,32 @@ function fmt(v,type){
  if(type==='money')return money(v);
  if(type==='pct')return Number(v).toFixed(Number(v)%1?1:0)+'%';
  if(type==='score')return Math.round(Number(v))+'/100';
+ if(type==='days')return Math.round(Number(v))+'d';
  return String(v);
 }
 const stateLabels={
  'universal.cash':'Tiền mặt|Cash','universal.debt':'Tổng nợ|Debt','universal.trust':'Niềm tin|Trust','universal.risk':'Rủi ro|Risk',
  'financial.annualInterest':'Lãi vay hằng năm|Annual interest','financial.dilution':'Pha loãng|Dilution','financial.liquidityHeadroom':'Dư địa thanh khoản|Liquidity headroom',
  'strategic.marketShare':'Thị phần|Market share','strategic.synergyConfidence':'Độ tin cậy synergy|Synergy confidence','strategic.integrationStability':'Ổn định tích hợp|Integration stability','strategic.dealProbability':'Xác suất thương vụ|Deal probability','strategic.acquisitionPremium':'Acquisition premium|Acquisition premium',
- 'governance.disclosureQuality':'Chất lượng công bố|Disclosure quality','governance.boardConfidence':'Niềm tin HĐQT|Board confidence'
+ 'governance.disclosureQuality':'Chất lượng công bố|Disclosure quality','governance.boardConfidence':'Niềm tin HĐQT|Board confidence',
+ 'financial.revolverUsed':'Revolver đã dùng|Revolver used','financial.revolverAvailable':'Revolver còn lại|Revolver available','financial.covenantHeadroom':'Covenant headroom|Covenant headroom',
+ 'operational.inventory':'Inventory|Inventory','operational.receivables':'Khoản phải thu|Receivables','operational.payables':'Khoản phải trả|Payables','operational.inventoryAtRisk':'Inventory có rủi ro|Inventory at risk',
+ 'operational.grossMargin':'Gross margin|Gross margin','operational.dio':'DIO|DIO','operational.dso':'DSO|DSO','operational.dpo':'DPO|DPO','operational.ccc':'CCC|CCC',
+ 'strategic.stockoutRisk':'Rủi ro stock-out|Stock-out risk','strategic.salesGrowth':'Tăng trưởng sales|Sales growth','strategic.serviceContinuity':'Khả năng phục vụ|Service continuity'
 };
-const moneyPaths=new Set(['universal.cash','universal.debt','financial.annualInterest','financial.liquidityHeadroom']);
-const pctPaths=new Set(['financial.dilution','strategic.marketShare']);
+const moneyPaths=new Set(['universal.cash','universal.debt','financial.annualInterest','financial.liquidityHeadroom','financial.revolverUsed','financial.revolverAvailable','operational.inventory','operational.receivables','operational.payables','operational.inventoryAtRisk']);
+const pctPaths=new Set(['financial.dilution','strategic.marketShare','operational.grossMargin','strategic.salesGrowth']);
+const dayPaths=new Set(['operational.dio','operational.dso','operational.dpo','operational.ccc']);
 function deltaText(path,before,after){
  const a=Number(get(before,path)||0),b=Number(get(after,path)||0),d=Math.round((b-a)*1000)/1000;if(!d)return '—';
  if(moneyPaths.has(path))return (d>0?'+':'−')+money(Math.abs(d));
  if(pctPaths.has(path))return (d>0?'+':'−')+Math.abs(d).toFixed(Math.abs(d)%1?1:0)+' pp';
+ if(dayPaths.has(path))return (d>0?'+':'−')+Math.round(Math.abs(d))+'d';
  return (d>0?'+':'−')+Math.abs(d);
 }
 function impactRows(item){
  const paths=Object.keys(item.effects||{}).filter(p=>Number(get(item.before,p)||0)!==Number(get(item.after,p)||0));
- return paths.slice(0,8).map(p=>{const a=Number(get(item.before,p)||0),b=Number(get(item.after,p)||0),d=b-a;const format=moneyPaths.has(p)?'money':pctPaths.has(p)?'pct':/(trust|risk|Confidence|Stability|Quality|boardConfidence)/.test(p)?'score':'';return '<div class="dl2-impact-row" data-sign="'+(d>0?'up':'down')+'"><small>'+esc(tr(stateLabels[p]||p))+'</small><strong>'+esc(deltaText(p,item.before,item.after))+'</strong><span>'+esc(fmt(b,format))+'</span></div>'}).join('');
+ return paths.slice(0,8).map(p=>{const a=Number(get(item.before,p)||0),b=Number(get(item.after,p)||0),d=b-a;const format=moneyPaths.has(p)?'money':pctPaths.has(p)?'pct':dayPaths.has(p)?'days':/(trust|risk|Confidence|Stability|Quality|boardConfidence|Headroom|stockoutRisk|serviceContinuity)/.test(p)?'score':'';return '<div class="dl2-impact-row" data-sign="'+(d>0?'up':'down')+'"><small>'+esc(tr(stateLabels[p]||p))+'</small><strong>'+esc(deltaText(p,item.before,item.after))+'</strong><span>'+esc(fmt(b,format))+'</span></div>'}).join('');
 }
 function universalCards(run){
  const rows=[['universal.cash','Tiền mặt|Cash','money'],['universal.debt','Tổng nợ|Debt','money'],['universal.trust','Niềm tin|Trust','score'],['universal.risk','Rủi ro|Risk','score']];
@@ -189,7 +197,7 @@ function renderDebrief(host,def,run){
  const outcome=typeof def.outcome==='function'?def.outcome(ctx(def,run)):null;
  const finals=(def.finalMetrics||[]).map(m=>'<div><small>'+esc(tr(m.label))+'</small><strong>'+esc(fmt(get(run.state,m.path),m.format))+'</strong></div>').join('');
  const labels={financialDiscipline:'Financial Discipline',strategicJudgment:'Strategic Judgment',riskAwareness:'Risk Awareness',evidenceQuality:'Evidence Quality',governanceIntegrity:'Governance & Integrity'};
- host.innerHTML='<section class="dl2-debrief"><div class="dl2-debrief-head"><span class="dl2-kicker">EXECUTIVE DEBRIEF</span><h1>'+esc(tr(def.title))+'</h1><p>'+esc(debriefLabel(run))+'</p>'+(outcome?'<div class="dl2-company-outcome"><span>'+esc(tr('KẾT QUẢ CÔNG TY|COMPANY OUTCOME'))+'</span><h2>'+esc(tr(outcome.label))+'</h2><p>'+esc(tr(outcome.summary))+'</p></div>':'')+'</div><div class="dl2-final-state"><div><small>Cash</small><strong>'+esc(money(run.state.universal.cash))+'</strong></div><div><small>Debt</small><strong>'+esc(money(run.state.universal.debt))+'</strong></div><div><small>Market Share</small><strong>'+esc(fmt(run.state.strategic.marketShare,'pct'))+'</strong></div><div><small>Trust</small><strong>'+esc(fmt(run.state.universal.trust,'score'))+'</strong></div><div><small>Risk</small><strong>'+esc(fmt(run.state.universal.risk,'score'))+'</strong></div></div>'+(finals?'<div class="dl2-final-case-metrics">'+finals+'</div>':'')+'<div class="dl2-debrief-grid"><section><h2>'+esc(tr('Hồ sơ điều hành|Executive Profile'))+'</h2>'+Object.entries(run.judgment).map(([k,v])=>'<div class="dl2-profile-row"><span>'+esc(labels[k]||k)+'</span><div><i style="width:'+v+'%"></i></div><b>'+Math.round(v)+'</b></div>').join('')+'</section><section><h2>'+esc(tr('Dòng quyết định|Decision Timeline'))+'</h2>'+run.history.map(h=>'<article class="dl2-history">'+badgeGrade(h.grade)+'<div><b>R'+h.roundOrder+' · '+esc(h.roundTitle)+'</b><p>'+esc(h.choiceTitle)+'</p></div></article>').join('')+'</section></div><div class="dl2-debrief-actions"><button class="dl2-primary" data-library>'+esc(tr('Về Case Library|Back to Case Library'))+'</button><button class="dl2-secondary" data-replay>'+esc(tr('Chơi lại từ đầu|Replay from beginning'))+'</button></div></section>';
+ host.innerHTML='<section class="dl2-debrief"><div class="dl2-debrief-head"><span class="dl2-kicker">EXECUTIVE DEBRIEF</span><h1>'+esc(tr(def.title))+'</h1><p>'+esc(debriefLabel(run))+'</p>'+(outcome?'<div class="dl2-company-outcome"><span>'+esc(tr('KẾT QUẢ CÔNG TY|COMPANY OUTCOME'))+'</span><h2>'+esc(tr(outcome.label))+'</h2><p>'+esc(tr(outcome.summary))+'</p></div>':'')+'</div><div class="dl2-final-state"><div><small>Cash</small><strong>'+esc(money(run.state.universal.cash))+'</strong></div><div><small>Debt</small><strong>'+esc(money(run.state.universal.debt))+'</strong></div><div><small>Trust</small><strong>'+esc(fmt(run.state.universal.trust,'score'))+'</strong></div><div><small>Risk</small><strong>'+esc(fmt(run.state.universal.risk,'score'))+'</strong></div></div>'+(finals?'<div class="dl2-final-case-metrics">'+finals+'</div>':'')+'<div class="dl2-debrief-grid"><section><h2>'+esc(tr('Hồ sơ điều hành|Executive Profile'))+'</h2>'+Object.entries(run.judgment).map(([k,v])=>'<div class="dl2-profile-row"><span>'+esc(labels[k]||k)+'</span><div><i style="width:'+v+'%"></i></div><b>'+Math.round(v)+'</b></div>').join('')+'</section><section><h2>'+esc(tr('Dòng quyết định|Decision Timeline'))+'</h2>'+run.history.map(h=>'<article class="dl2-history">'+badgeGrade(h.grade)+'<div><b>R'+h.roundOrder+' · '+esc(h.roundTitle)+'</b><p>'+esc(h.choiceTitle)+'</p></div></article>').join('')+'</section></div><div class="dl2-debrief-actions"><button class="dl2-primary" data-library>'+esc(tr('Về Case Library|Back to Case Library'))+'</button><button class="dl2-secondary" data-replay>'+esc(tr('Chơi lại từ đầu|Replay from beginning'))+'</button></div></section>';
  host.querySelector('[data-library]').onclick=()=>renderLibrary(host);
  host.querySelector('[data-replay]').onclick=()=>{clearRun(def.id);startOrResume(host,def,true)};
 }
