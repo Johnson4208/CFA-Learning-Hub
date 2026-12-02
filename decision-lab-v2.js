@@ -73,6 +73,7 @@ function applyEffects(def,run,effects){for(const [p,v] of Object.entries(effects
  for(const p of legacyScore)if(get(run.state,p)!=null)set(run.state,p,clamp(Number(get(run.state,p))));
  const nonNegative=new Set([...(def?.nonNegativePaths||[]),'financial.revolverUsed','financial.revolverAvailable','operational.inventory','operational.receivables','operational.payables','operational.inventoryAtRisk']);
  for(const p of nonNegative)if(get(run.state,p)!=null)set(run.state,p,Math.max(0,Number(get(run.state,p))));
+ for(const p of (def?.clampPercentPaths||[]))if(get(run.state,p)!=null)set(run.state,p,clamp(Number(get(run.state,p))));
 }
 function applyHidden(def,run,roundId){
  const due=run.hiddenQueue.filter(x=>x.trigger===roundId&&!x.applied);
@@ -106,6 +107,7 @@ function fmt(v,type){
  if(type==='score')return Math.round(Number(v))+'/100';
  if(type==='days')return Math.round(Number(v))+'d';
  if(type==='multiple')return Number(v).toFixed(1)+'x';
+ if(type==='years')return Number(v).toFixed(1)+' yrs';
  return String(v);
 }
 const stateLabels={
@@ -131,6 +133,7 @@ function deltaText(def,path,before,after){
  if(f==='pct')return (d>0?'+':'−')+Math.abs(d).toFixed(Math.abs(d)%1?1:0)+' pp';
  if(f==='days')return (d>0?'+':'−')+Math.round(Math.abs(d))+'d';
  if(f==='multiple')return (d>0?'+':'−')+Math.abs(d).toFixed(1)+'x';
+ if(f==='years')return (d>0?'+':'−')+Math.abs(d).toFixed(1)+' yrs';
  return (d>0?'+':'−')+Math.abs(d);
 }
 function impactRows(def,item){
