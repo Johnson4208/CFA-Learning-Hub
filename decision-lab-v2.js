@@ -47,14 +47,36 @@ function persist(run){const s=loadStore();s.cases??={};s.cases[run.caseId]=run;s
 function saved(id){return loadStore().cases?.[id]||null}
 function clearRun(id){const s=loadStore();if(s.cases)s.cases[id]=undefined;delete s.cases?.[id];if(s.activeCase===id)s.activeCase=null;saveStore(s)}
 function effectsValue(e,ctx){return typeof e==='function'?e(ctx):e||{}}
-function applyEffects(run,effects){for(const [p,v] of Object.entries(effects||{})){add(run.state,p,v)}
- run.state.universal.trust=clamp(run.state.universal.trust);run.state.universal.risk=clamp(run.state.universal.risk);
- for(const p of ['strategic.synergyConfidence','strategic.integrationStability','strategic.dealProbability','governance.disclosureQuality','governance.boardConfidence','financial.covenantHeadroom','strategic.stockoutRisk','strategic.serviceContinuity','governance.governanceCredibility','governance.regulatoryPressure','governance.investorConfidence','governance.fundingAccess','governance.collectionQuality'])if(get(run.state,p)!=null)set(run.state,p,clamp(Number(get(run.state,p))));
- for(const p of ['financial.revolverUsed','financial.revolverAvailable','operational.inventory','operational.receivables','operational.payables','operational.inventoryAtRisk'])if(get(run.state,p)!=null)set(run.state,p,Math.max(0,Number(get(run.state,p))));
+function descriptorFor(def,path){
+ const all=[...(def?.kpis||[]),...(def?.finalMetrics||[])];
+ return all.find(m=>m.path===path)||null;
 }
-function applyHidden(run,roundId){
+function metricFormat(def,path){
+ if(path==='universal.cash'||path==='universal.debt')return 'money';
+ if(path==='universal.trust'||path==='universal.risk')return 'score';
+ const d=descriptorFor(def,path);if(d?.format)return d.format;
+ if(moneyPaths.has(path))return 'money';if(pctPaths.has(path))return 'pct';if(dayPaths.has(path))return 'days';
+ if(/(trust|risk|confidence|credibility|quality|stability|headroom|pressure|access|continuity)$/i.test(path.split('.').at(-1)))return 'score';
+ return '';
+}
+function metricLabel(def,path){
+ const d=descriptorFor(def,path);if(d?.label)return d.label;
+ if(stateLabels[path])return stateLabels[path];
+ const raw=path.split('.').at(-1).replace(/([a-z])([A-Z])/g,'$1 $2').replace(/_/g,' ');
+ return raw.charAt(0).toUpperCase()+raw.slice(1);
+}
+function applyEffects(def,run,effects){for(const [p,v] of Object.entries(effects||{})){add(run.state,p,v)}
+ run.state.universal.trust=clamp(run.state.universal.trust);run.state.universal.risk=clamp(run.state.universal.risk);
+ const descriptors=[...(def?.kpis||[]),...(def?.finalMetrics||[])];
+ for(const m of descriptors)if(m?.format==='score'&&get(run.state,m.path)!=null)set(run.state,m.path,clamp(Number(get(run.state,m.path))));
+ const legacyScore=['strategic.synergyConfidence','strategic.integrationStability','strategic.dealProbability','governance.disclosureQuality','governance.boardConfidence','financial.covenantHeadroom','strategic.stockoutRisk','strategic.serviceContinuity','governance.governanceCredibility','governance.regulatoryPressure','governance.investorConfidence','governance.fundingAccess','governance.collectionQuality'];
+ for(const p of legacyScore)if(get(run.state,p)!=null)set(run.state,p,clamp(Number(get(run.state,p))));
+ const nonNegative=new Set([...(def?.nonNegativePaths||[]),'financial.revolverUsed','financial.revolverAvailable','operational.inventory','operational.receivables','operational.payables','operational.inventoryAtRisk']);
+ for(const p of nonNegative)if(get(run.state,p)!=null)set(run.state,p,Math.max(0,Number(get(run.state,p))));
+}
+function applyHidden(def,run,roundId){
  const due=run.hiddenQueue.filter(x=>x.trigger===roundId&&!x.applied);
- for(const h of due){applyEffects(run,h.effects);h.applied=true;run.timeline.push({type:'resurfaced',at:roundId,label:tr(h.note),ts:now()})}
+ for(const h of due){applyEffects(def,run,h.effects);h.applied=true;run.timeline.push({type:'resurfaced',at:roundId,label:tr(h.note),ts:now()})}
  return due;
 }
 function ctx(def,run){return {def,run,state:run.state,flags:run.flags,get:path=>get(run.state,path)}}
@@ -64,7 +86,7 @@ function choiceAvailable(ch,c){return typeof ch.availableIf==='function'?!!ch.av
 function nextOf(round,c){return typeof round.next==='function'?round.next(c):round.next}
 function choose(def,run,round,ch){
  const c=ctx(def,run),before=clone(run.state),grade=gradeOf(ch,c),effects=effectsValue(ch.effects,c);
- applyEffects(run,effects);Object.assign(run.flags,ch.flags||{});
+ applyEffects(def,run,effects);Object.assign(run.flags,ch.flags||{});
  for(const e of ch.unlock||[])if(!run.evidenceUnlocked.includes(e))run.evidenceUnlocked.push(e);
  for(const h of ch.hidden||[])run.hiddenQueue.push({...clone(h),applied:false});
  for(const [k,v] of Object.entries(ch.judgment||{}))run.judgment[k]=clamp((run.judgment[k]??50)+v);
@@ -75,7 +97,7 @@ function advance(def,run){
  if(!run.pending)return;
  const n=run.pending.next;run.pending=null;
  if(!n){run.status='complete';run.completedAt=now();persist(run);return}
- run.currentRound=n;applyHidden(run,n);run.lastPlayedAt=now();persist(run);
+ run.currentRound=n;applyHidden(def,run,n);run.lastPlayedAt=now();persist(run);
 }
 function money(v){return new Intl.NumberFormat('en-US',{style:'currency',currency:'USD',maximumFractionDigits:0}).format(Number(v||0)*1000000)}
 function fmt(v,type){
@@ -83,6 +105,7 @@ function fmt(v,type){
  if(type==='pct')return Number(v).toFixed(Number(v)%1?1:0)+'%';
  if(type==='score')return Math.round(Number(v))+'/100';
  if(type==='days')return Math.round(Number(v))+'d';
+ if(type==='multiple')return Number(v).toFixed(1)+'x';
  return String(v);
 }
 const stateLabels={
@@ -101,16 +124,18 @@ const stateLabels={
 const moneyPaths=new Set(['universal.cash','universal.debt','financial.annualInterest','financial.liquidityHeadroom','financial.revolverUsed','financial.revolverAvailable','operational.inventory','operational.receivables','operational.payables','operational.inventoryAtRisk']);
 const pctPaths=new Set(['financial.dilution','strategic.marketShare','operational.grossMargin','strategic.salesGrowth','operational.revenueGrowth','operational.collectionGrowth']);
 const dayPaths=new Set(['operational.dio','operational.dso','operational.dpo','operational.ccc']);
-function deltaText(path,before,after){
+function deltaText(def,path,before,after){
  const a=Number(get(before,path)||0),b=Number(get(after,path)||0),d=Math.round((b-a)*1000)/1000;if(!d)return '—';
- if(moneyPaths.has(path))return (d>0?'+':'−')+money(Math.abs(d));
- if(pctPaths.has(path))return (d>0?'+':'−')+Math.abs(d).toFixed(Math.abs(d)%1?1:0)+' pp';
- if(dayPaths.has(path))return (d>0?'+':'−')+Math.round(Math.abs(d))+'d';
+ const f=metricFormat(def,path);
+ if(f==='money')return (d>0?'+':'−')+money(Math.abs(d));
+ if(f==='pct')return (d>0?'+':'−')+Math.abs(d).toFixed(Math.abs(d)%1?1:0)+' pp';
+ if(f==='days')return (d>0?'+':'−')+Math.round(Math.abs(d))+'d';
+ if(f==='multiple')return (d>0?'+':'−')+Math.abs(d).toFixed(1)+'x';
  return (d>0?'+':'−')+Math.abs(d);
 }
-function impactRows(item){
+function impactRows(def,item){
  const paths=Object.keys(item.effects||{}).filter(p=>Number(get(item.before,p)||0)!==Number(get(item.after,p)||0));
- return paths.slice(0,8).map(p=>{const a=Number(get(item.before,p)||0),b=Number(get(item.after,p)||0),d=b-a;const format=moneyPaths.has(p)?'money':pctPaths.has(p)?'pct':dayPaths.has(p)?'days':/(trust|risk|Confidence|Stability|Quality|boardConfidence|Headroom|stockoutRisk|serviceContinuity)/.test(p)?'score':'';return '<div class="dl2-impact-row" data-sign="'+(d>0?'up':'down')+'"><small>'+esc(tr(stateLabels[p]||p))+'</small><strong>'+esc(deltaText(p,item.before,item.after))+'</strong><span>'+esc(fmt(b,format))+'</span></div>'}).join('');
+ return paths.slice(0,8).map(p=>{const a=Number(get(item.before,p)||0),b=Number(get(item.after,p)||0),d=b-a,format=metricFormat(def,p);return '<div class="dl2-impact-row" data-sign="'+(d>0?'up':'down')+'"><small>'+esc(tr(metricLabel(def,p)))+'</small><strong>'+esc(deltaText(def,p,item.before,item.after))+'</strong><span>'+esc(fmt(b,format))+'</span></div>'}).join('');
 }
 function universalCards(run){
  const rows=[['universal.cash','Tiền mặt|Cash','money'],['universal.debt','Tổng nợ|Debt','money'],['universal.trust','Niềm tin|Trust','score'],['universal.risk','Rủi ro|Risk','score']];
@@ -154,7 +179,7 @@ function openBrief(host,id){
 }
 function startOrResume(host,def,force=false){
  let run=force?null:saved(def.id);if(!run||run.caseVersion!==def.version||run.status==='complete')run=newRun(def);
- applyHidden(run,run.currentRound);persist(run);renderGame(host,def,run);
+ applyHidden(def,run,run.currentRound);persist(run);renderGame(host,def,run);
 }
 function evidenceHtml(def,run,round){
  const ids=[...(round.evidence||[])].filter(id=>run.evidenceUnlocked.includes(id)||def.startingEvidence.includes(id));
@@ -171,7 +196,7 @@ function renderGame(host,def,run){
  let panel='';
  if(run.pending){
   const h=run.pending.item;
-  panel='<span class="dl2-kicker">OUTCOME</span><div class="dl2-outcome-head">'+badgeGrade(h.grade)+'<h2>'+esc(h.choiceTitle)+'</h2></div><div class="dl2-impact-list">'+impactRows(h)+'</div><div class="dl2-why"><h3>'+esc(tr('Vì sao?|Why?'))+'</h3><p>'+esc(h.reason)+'</p></div><button class="dl2-primary" data-continue>'+esc(run.pending.next?tr('Tiếp tục →|Continue →'):tr('Xem Executive Debrief →|View Executive Debrief →'))+'</button>';
+  panel='<span class="dl2-kicker">OUTCOME</span><div class="dl2-outcome-head">'+badgeGrade(h.grade)+'<h2>'+esc(h.choiceTitle)+'</h2></div><div class="dl2-impact-list">'+impactRows(def,h)+'</div><div class="dl2-why"><h3>'+esc(tr('Vì sao?|Why?'))+'</h3><p>'+esc(h.reason)+'</p></div><button class="dl2-primary" data-continue>'+esc(run.pending.next?tr('Tiếp tục →|Continue →'):tr('Xem Executive Debrief →|View Executive Debrief →'))+'</button>';
  }else{
   panel='<span class="dl2-kicker">DECISION BRIEF</span><h2>'+esc(tr(round.title))+'</h2><p class="dl2-context">'+esc(contextOf(round,c))+'</p>'+evidenceHtml(def,run,round)+'<div class="dl2-choices">'+round.choices.map((ch,i)=>{const ok=choiceAvailable(ch,c);return '<button data-choice="'+esc(ch.id)+'"'+(ok?'':' disabled')+'><span>'+String.fromCharCode(65+i)+'</span><strong>'+esc(tr(ch.title))+'</strong>'+(ok?'':'<small>'+esc(tr('Không khả dụng với state hiện tại|Unavailable in the current state'))+'</small>')+'</button>'}).join('')+'</div>';
  }
