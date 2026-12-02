@@ -49,7 +49,7 @@ function clearRun(id){const s=loadStore();if(s.cases)s.cases[id]=undefined;delet
 function effectsValue(e,ctx){return typeof e==='function'?e(ctx):e||{}}
 function applyEffects(run,effects){for(const [p,v] of Object.entries(effects||{})){add(run.state,p,v)}
  run.state.universal.trust=clamp(run.state.universal.trust);run.state.universal.risk=clamp(run.state.universal.risk);
- for(const p of ['strategic.synergyConfidence','strategic.integrationStability','strategic.dealProbability','governance.disclosureQuality','governance.boardConfidence','financial.covenantHeadroom','strategic.stockoutRisk','strategic.serviceContinuity'])if(get(run.state,p)!=null)set(run.state,p,clamp(Number(get(run.state,p))));
+ for(const p of ['strategic.synergyConfidence','strategic.integrationStability','strategic.dealProbability','governance.disclosureQuality','governance.boardConfidence','financial.covenantHeadroom','strategic.stockoutRisk','strategic.serviceContinuity','governance.governanceCredibility','governance.regulatoryPressure','governance.investorConfidence','governance.fundingAccess','governance.collectionQuality'])if(get(run.state,p)!=null)set(run.state,p,clamp(Number(get(run.state,p))));
  for(const p of ['financial.revolverUsed','financial.revolverAvailable','operational.inventory','operational.receivables','operational.payables','operational.inventoryAtRisk'])if(get(run.state,p)!=null)set(run.state,p,Math.max(0,Number(get(run.state,p))));
 }
 function applyHidden(run,roundId){
@@ -93,10 +93,13 @@ const stateLabels={
  'financial.revolverUsed':'Revolver đã dùng|Revolver used','financial.revolverAvailable':'Revolver còn lại|Revolver available','financial.covenantHeadroom':'Covenant headroom|Covenant headroom',
  'operational.inventory':'Inventory|Inventory','operational.receivables':'Khoản phải thu|Receivables','operational.payables':'Khoản phải trả|Payables','operational.inventoryAtRisk':'Inventory có rủi ro|Inventory at risk',
  'operational.grossMargin':'Gross margin|Gross margin','operational.dio':'DIO|DIO','operational.dso':'DSO|DSO','operational.dpo':'DPO|DPO','operational.ccc':'CCC|CCC',
- 'strategic.stockoutRisk':'Rủi ro stock-out|Stock-out risk','strategic.salesGrowth':'Tăng trưởng sales|Sales growth','strategic.serviceContinuity':'Khả năng phục vụ|Service continuity'
+ 'strategic.stockoutRisk':'Rủi ro stock-out|Stock-out risk','strategic.salesGrowth':'Tăng trưởng sales|Sales growth','strategic.serviceContinuity':'Khả năng phục vụ|Service continuity',
+ 'financial.refinancingSpread':'Refinancing spread|Refinancing spread',
+ 'governance.governanceCredibility':'Governance credibility|Governance credibility','governance.regulatoryPressure':'Áp lực quản lý|Regulatory pressure','governance.investorConfidence':'Niềm tin nhà đầu tư|Investor confidence','governance.fundingAccess':'Khả năng tiếp cận vốn|Funding access','governance.collectionQuality':'Chất lượng thu tiền|Collection quality',
+ 'operational.revenueGrowth':'Tăng trưởng doanh thu|Revenue growth','operational.collectionGrowth':'Tăng trưởng thu tiền|Collection growth'
 };
 const moneyPaths=new Set(['universal.cash','universal.debt','financial.annualInterest','financial.liquidityHeadroom','financial.revolverUsed','financial.revolverAvailable','operational.inventory','operational.receivables','operational.payables','operational.inventoryAtRisk']);
-const pctPaths=new Set(['financial.dilution','strategic.marketShare','operational.grossMargin','strategic.salesGrowth']);
+const pctPaths=new Set(['financial.dilution','strategic.marketShare','operational.grossMargin','strategic.salesGrowth','operational.revenueGrowth','operational.collectionGrowth']);
 const dayPaths=new Set(['operational.dio','operational.dso','operational.dpo','operational.ccc']);
 function deltaText(path,before,after){
  const a=Number(get(before,path)||0),b=Number(get(after,path)||0),d=Math.round((b-a)*1000)/1000;if(!d)return '—';
