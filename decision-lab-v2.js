@@ -241,8 +241,8 @@ function renderDebrief(host,def,run){
  host.querySelector('[data-replay]').onclick=()=>{clearRun(def.id);startOrResume(host,def,true)};
 }
 function render(host){
- if(!host)return;const active=loadStore().activeCase,run=active?saved(active):null,def=run?C.cases[active]:null;
- if(run&&def&&run.status==='in-progress'&&run.caseVersion===def.version)renderGame(host,def,run);else renderLibrary(host);
+ if(!host)return;
+ renderLibrary(host);
 }
 const validation=Object.fromEntries(Object.entries(C.cases).map(([id,d])=>[id,validate(d)]));
 const old=window.CFA_DECISION_LAB||{};
