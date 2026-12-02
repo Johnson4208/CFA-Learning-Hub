@@ -19,3 +19,10 @@
 .dl2-company-outcome{margin-top:16px;max-width:760px;border-left:3px solid #27272a;padding:5px 0 5px 14px}.dl2-company-outcome>span{font:600 9px "JetBrains Mono",monospace;letter-spacing:.08em;color:#71717a}.dl2-company-outcome h2{font-size:20px;margin:4px 0}.dl2-company-outcome p{font-size:12px;line-height:1.55;color:#52525b;margin:0}
 .dl2-final-case-metrics{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;margin:0 0 18px}.dl2-final-case-metrics>div{border:1px solid #dedee2;border-radius:8px;padding:10px}.dl2-final-case-metrics small{display:block;font-size:8px;color:#71717a;text-transform:uppercase}.dl2-final-case-metrics strong{display:block;font-size:14px;margin-top:4px}
 @media(max-width:560px){.dl2-dossier-grid,.dl2-impact-list,.dl2-final-case-metrics{grid-template-columns:repeat(2,minmax(0,1fr))}}
+
+/* V2-C NorthRiver local cinematic assets */
+.dl2-brief-hero:after,.dl2-scene:after{display:none!important}
+.dl2-brief-hero{background-size:cover;background-position:center}
+.dl2-scene{background-color:#18181b}
+.dl2-scene-image{transition:opacity .22s ease;will-change:opacity}
+@media(prefers-reduced-motion:reduce){.dl2-scene-image{transition:none}}

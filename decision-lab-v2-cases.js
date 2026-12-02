@@ -31,7 +31,7 @@ const northRiver={
  visualBible:{
   companyPalette:'walnut-charcoal-warm-white',camera:'cinematic executive realism, 35–50mm, participant POV',lighting:'warm practical light, restrained contrast',wardrobe:'dark tailored business attire, understated',rules:['same recurring executives across scenes','no generated text or logos','UI data stays in HTML overlays']
  },
- assets:{hero:null,environments:{executive:null,diligence:null,board:null,credit:null,integration:null,press:null}},
+ assets:{hero:'assets/decision-lab-v2/northriver/hero.webp',environments:{executive:'assets/decision-lab-v2/northriver/meeting.webp',diligence:'assets/decision-lab-v2/northriver/diligence.webp',board:'assets/decision-lab-v2/northriver/meeting.webp',credit:'assets/decision-lab-v2/northriver/meeting.webp',integration:'assets/decision-lab-v2/northriver/integration.webp',press:'assets/decision-lab-v2/northriver/press.webp'}},
  dossier:{
   situation:B('NorthRiver tăng trưởng chậm lại và đang cân nhắc mua VitaLeaf để mở rộng sang nhóm khách hàng trẻ hơn. Giá mua, synergy, funding và integration đều phải được giải quyết như một chuỗi quyết định duy nhất.','NorthRiver growth has slowed and management is considering acquiring VitaLeaf to reach younger customers. Purchase price, synergy, funding, and integration must be handled as one connected decision chain.'),
   snapshot:[
