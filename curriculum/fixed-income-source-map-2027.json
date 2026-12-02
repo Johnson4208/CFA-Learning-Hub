@@ -2,7 +2,7 @@
   "year": 2027,
   "level": "I",
   "checkedOn": "2026-12-02",
-  "scope": "First15 of19 Fixed Income modules developed through Batch64:38 of51 original outcomes internally mapped. Remaining4 modules/13 outcomes pending. Not academic certification or exam-readiness evidence.",
+  "scope": "First17 of19 Fixed Income modules developed through Batch66:43 of51 original outcomes internally mapped. Remaining2 modules/8 outcomes pending. Not independent academic validation or exam-readiness certification.",
   "sources": {
     "outline": {
       "title": "2027 Level I Topic Outline",
@@ -255,9 +255,11 @@
         "outline",
         "errata"
       ],
-      "development": "pending-dedicated-module",
-      "lesson": null,
-      "legacyOverview": "credit"
+      "development": "developed-and-internally-mapped",
+      "lesson": "fi-corporate-credit",
+      "legacyOverview": "credit",
+      "background2026": "https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/credit-analysis-for-corporate-issuers",
+      "backgroundUse": "Conceptual2026 support;2027 scope checked separately2December2026."
     },
     {
       "position": 17,
@@ -268,9 +270,11 @@
         "outline",
         "errata"
       ],
-      "development": "pending-dedicated-module",
-      "lesson": null,
-      "legacyOverview": "structures-yields"
+      "development": "developed-and-internally-mapped",
+      "lesson": "fi-securitization",
+      "legacyOverview": "structures-yields",
+      "background2026": "https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/fixed-income-securitization",
+      "backgroundUse": "Conceptual2026 support;2027 scope checked separately2December2026."
     },
     {
       "position": 18,
@@ -412,6 +416,14 @@
       "key": "government-credit-errata-check",
       "module": 15,
       "correction": "No module15-specific entry found in current December2026 notice,checked2December. Absence of listed errata is not validation."
+    },
+    {
+      "key": "corporate-and-securitization-errata-check",
+      "modules": [
+        16,
+        17
+      ],
+      "correction": "No FI16/17-specific entries found in current December2026 notice47pages,checked2December. Absence is not validation;original calculations independently tested."
     }
   ]
 }

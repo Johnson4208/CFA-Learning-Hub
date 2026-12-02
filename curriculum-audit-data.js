@@ -564,16 +564,16 @@ window.CFA_CURRICULUM_AUDIT={
         {
           "key": "fixed-income-corporate-credit",
           "title": "Phân tích tín dụng doanh nghiệp|Credit Analysis for Corporate Issuers",
-          "status": "partial",
-          "unit": "credit",
-          "next": "Chưa có module 2027 chuyên biệt; overview cũ chưa đủ xác nhận LOS.|Dedicated 2027 module pending; legacy overview does not establish LOS completion."
+          "status": "developed",
+          "unit": "fi-corporate-credit",
+          "next": "Đã phát triển và map nội bộ;practice và kiểm định độc lập còn cần.|Developed and internally mapped;practice and independent validation remain."
         },
         {
           "key": "fixed-income-securitization",
           "title": "Securitization|Fixed-Income Securitization",
-          "status": "gap",
-          "unit": "structures-yields",
-          "next": "Chưa có module 2027 chuyên biệt; overview cũ chưa đủ xác nhận LOS.|Dedicated 2027 module pending; legacy overview does not establish LOS completion."
+          "status": "developed",
+          "unit": "fi-securitization",
+          "next": "Đã phát triển và map nội bộ;practice và kiểm định độc lập còn cần.|Developed and internally mapped;practice and independent validation remain."
         },
         {
           "key": "fixed-income-abs",
@@ -747,5 +747,5 @@ window.CFA_CURRICULUM_AUDIT={
     "psm": "https://www.cfainstitute.org/programs/cfa-program/candidate-resources/practical-skills-modules",
     "errata": "https://www.cfainstitute.org/programs/candidate-resources/submit-errata"
   },
-  "stage": "batch-64"
+  "stage": "batch-66"
 };

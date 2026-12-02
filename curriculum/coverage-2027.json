@@ -3931,7 +3931,7 @@
       ],
       "validation": {
         "schema": "see-tests/curriculum-modules.test.cjs",
-        "numerical": "tests/fixed-income-foundations-numerics.test.cjs + tests/fixed-income-curves-numerics.test.cjs + tests/fixed-income-duration-numerics.test.cjs + tests/fixed-income-convexity-numerics.test.cjs + tests/fixed-income-credit-numerics.test.cjs; sampled question and case recomputations, not independent academic validation",
+        "numerical": "tests/fixed-income-foundations-numerics.test.cjs + tests/fixed-income-curves-numerics.test.cjs + tests/fixed-income-duration-numerics.test.cjs + tests/fixed-income-convexity-numerics.test.cjs + tests/fixed-income-credit-numerics.test.cjs + tests/fixed-income-corporate-sec-numerics.test.cjs; sampled question and case recomputations, not independent academic validation",
         "academic": "pending-independent-review",
         "browser": "see-CURRICULUM-ROADMAP.md"
       }
@@ -4037,7 +4037,7 @@
       ],
       "validation": {
         "schema": "see-tests/curriculum-modules.test.cjs",
-        "numerical": "tests/fixed-income-foundations-numerics.test.cjs + tests/fixed-income-curves-numerics.test.cjs + tests/fixed-income-duration-numerics.test.cjs + tests/fixed-income-convexity-numerics.test.cjs + tests/fixed-income-credit-numerics.test.cjs; sampled question and case recomputations, not independent academic validation",
+        "numerical": "tests/fixed-income-foundations-numerics.test.cjs + tests/fixed-income-curves-numerics.test.cjs + tests/fixed-income-duration-numerics.test.cjs + tests/fixed-income-convexity-numerics.test.cjs + tests/fixed-income-credit-numerics.test.cjs + tests/fixed-income-corporate-sec-numerics.test.cjs; sampled question and case recomputations, not independent academic validation",
         "academic": "pending-independent-review",
         "browser": "see-CURRICULUM-ROADMAP.md"
       }
@@ -4171,7 +4171,7 @@
       ],
       "validation": {
         "schema": "see-tests/curriculum-modules.test.cjs",
-        "numerical": "tests/fixed-income-foundations-numerics.test.cjs + tests/fixed-income-curves-numerics.test.cjs + tests/fixed-income-duration-numerics.test.cjs + tests/fixed-income-convexity-numerics.test.cjs + tests/fixed-income-credit-numerics.test.cjs; sampled question and case recomputations, not independent academic validation",
+        "numerical": "tests/fixed-income-foundations-numerics.test.cjs + tests/fixed-income-curves-numerics.test.cjs + tests/fixed-income-duration-numerics.test.cjs + tests/fixed-income-convexity-numerics.test.cjs + tests/fixed-income-credit-numerics.test.cjs + tests/fixed-income-corporate-sec-numerics.test.cjs; sampled question and case recomputations, not independent academic validation",
         "academic": "pending-independent-review",
         "browser": "see-CURRICULUM-ROADMAP.md"
       }
@@ -4309,7 +4309,7 @@
       ],
       "validation": {
         "schema": "see-tests/curriculum-modules.test.cjs",
-        "numerical": "tests/fixed-income-foundations-numerics.test.cjs + tests/fixed-income-curves-numerics.test.cjs + tests/fixed-income-duration-numerics.test.cjs + tests/fixed-income-convexity-numerics.test.cjs + tests/fixed-income-credit-numerics.test.cjs; sampled question and case recomputations, not independent academic validation",
+        "numerical": "tests/fixed-income-foundations-numerics.test.cjs + tests/fixed-income-curves-numerics.test.cjs + tests/fixed-income-duration-numerics.test.cjs + tests/fixed-income-convexity-numerics.test.cjs + tests/fixed-income-credit-numerics.test.cjs + tests/fixed-income-corporate-sec-numerics.test.cjs; sampled question and case recomputations, not independent academic validation",
         "academic": "pending-independent-review",
         "browser": "see-CURRICULUM-ROADMAP.md"
       }
@@ -4411,7 +4411,7 @@
       ],
       "validation": {
         "schema": "see-tests/curriculum-modules.test.cjs",
-        "numerical": "tests/fixed-income-foundations-numerics.test.cjs + tests/fixed-income-curves-numerics.test.cjs + tests/fixed-income-duration-numerics.test.cjs + tests/fixed-income-convexity-numerics.test.cjs + tests/fixed-income-credit-numerics.test.cjs; sampled question and case recomputations, not independent academic validation",
+        "numerical": "tests/fixed-income-foundations-numerics.test.cjs + tests/fixed-income-curves-numerics.test.cjs + tests/fixed-income-duration-numerics.test.cjs + tests/fixed-income-convexity-numerics.test.cjs + tests/fixed-income-credit-numerics.test.cjs + tests/fixed-income-corporate-sec-numerics.test.cjs; sampled question and case recomputations, not independent academic validation",
         "academic": "pending-independent-review",
         "browser": "see-CURRICULUM-ROADMAP.md"
       }
@@ -4549,7 +4549,7 @@
       ],
       "validation": {
         "schema": "see-tests/curriculum-modules.test.cjs",
-        "numerical": "tests/fixed-income-foundations-numerics.test.cjs + tests/fixed-income-curves-numerics.test.cjs + tests/fixed-income-duration-numerics.test.cjs + tests/fixed-income-convexity-numerics.test.cjs + tests/fixed-income-credit-numerics.test.cjs; sampled question and case recomputations, not independent academic validation",
+        "numerical": "tests/fixed-income-foundations-numerics.test.cjs + tests/fixed-income-curves-numerics.test.cjs + tests/fixed-income-duration-numerics.test.cjs + tests/fixed-income-convexity-numerics.test.cjs + tests/fixed-income-credit-numerics.test.cjs + tests/fixed-income-corporate-sec-numerics.test.cjs; sampled question and case recomputations, not independent academic validation",
         "academic": "pending-independent-review",
         "browser": "see-CURRICULUM-ROADMAP.md"
       }
@@ -4679,7 +4679,7 @@
       ],
       "validation": {
         "schema": "see-tests/curriculum-modules.test.cjs",
-        "numerical": "tests/fixed-income-foundations-numerics.test.cjs + tests/fixed-income-curves-numerics.test.cjs + tests/fixed-income-duration-numerics.test.cjs + tests/fixed-income-convexity-numerics.test.cjs + tests/fixed-income-credit-numerics.test.cjs; sampled question and case recomputations, not independent academic validation",
+        "numerical": "tests/fixed-income-foundations-numerics.test.cjs + tests/fixed-income-curves-numerics.test.cjs + tests/fixed-income-duration-numerics.test.cjs + tests/fixed-income-convexity-numerics.test.cjs + tests/fixed-income-credit-numerics.test.cjs + tests/fixed-income-corporate-sec-numerics.test.cjs; sampled question and case recomputations, not independent academic validation",
         "academic": "pending-independent-review",
         "browser": "see-CURRICULUM-ROADMAP.md"
       }
@@ -4781,7 +4781,7 @@
       ],
       "validation": {
         "schema": "see-tests/curriculum-modules.test.cjs",
-        "numerical": "tests/fixed-income-foundations-numerics.test.cjs + tests/fixed-income-curves-numerics.test.cjs + tests/fixed-income-duration-numerics.test.cjs + tests/fixed-income-convexity-numerics.test.cjs + tests/fixed-income-credit-numerics.test.cjs; sampled question and case recomputations, not independent academic validation",
+        "numerical": "tests/fixed-income-foundations-numerics.test.cjs + tests/fixed-income-curves-numerics.test.cjs + tests/fixed-income-duration-numerics.test.cjs + tests/fixed-income-convexity-numerics.test.cjs + tests/fixed-income-credit-numerics.test.cjs + tests/fixed-income-corporate-sec-numerics.test.cjs; sampled question and case recomputations, not independent academic validation",
         "academic": "pending-independent-review",
         "browser": "see-CURRICULUM-ROADMAP.md"
       }
@@ -4926,7 +4926,7 @@
       ],
       "validation": {
         "schema": "see-tests/curriculum-modules.test.cjs",
-        "numerical": "tests/fixed-income-foundations-numerics.test.cjs + tests/fixed-income-curves-numerics.test.cjs + tests/fixed-income-duration-numerics.test.cjs + tests/fixed-income-convexity-numerics.test.cjs + tests/fixed-income-credit-numerics.test.cjs; sampled question and case recomputations, not independent academic validation",
+        "numerical": "tests/fixed-income-foundations-numerics.test.cjs + tests/fixed-income-curves-numerics.test.cjs + tests/fixed-income-duration-numerics.test.cjs + tests/fixed-income-convexity-numerics.test.cjs + tests/fixed-income-credit-numerics.test.cjs + tests/fixed-income-corporate-sec-numerics.test.cjs; sampled question and case recomputations, not independent academic validation",
         "academic": "pending-independent-review",
         "browser": "see-CURRICULUM-ROADMAP.md"
       }
@@ -5063,7 +5063,7 @@
       ],
       "validation": {
         "schema": "see-tests/curriculum-modules.test.cjs",
-        "numerical": "tests/fixed-income-foundations-numerics.test.cjs + tests/fixed-income-curves-numerics.test.cjs + tests/fixed-income-duration-numerics.test.cjs + tests/fixed-income-convexity-numerics.test.cjs + tests/fixed-income-credit-numerics.test.cjs; sampled question and case recomputations, not independent academic validation",
+        "numerical": "tests/fixed-income-foundations-numerics.test.cjs + tests/fixed-income-curves-numerics.test.cjs + tests/fixed-income-duration-numerics.test.cjs + tests/fixed-income-convexity-numerics.test.cjs + tests/fixed-income-credit-numerics.test.cjs + tests/fixed-income-corporate-sec-numerics.test.cjs; sampled question and case recomputations, not independent academic validation",
         "academic": "pending-independent-review",
         "browser": "see-CURRICULUM-ROADMAP.md"
       }
@@ -5169,7 +5169,7 @@
       ],
       "validation": {
         "schema": "see-tests/curriculum-modules.test.cjs",
-        "numerical": "tests/fixed-income-foundations-numerics.test.cjs + tests/fixed-income-curves-numerics.test.cjs + tests/fixed-income-duration-numerics.test.cjs + tests/fixed-income-convexity-numerics.test.cjs + tests/fixed-income-credit-numerics.test.cjs; sampled question and case recomputations, not independent academic validation",
+        "numerical": "tests/fixed-income-foundations-numerics.test.cjs + tests/fixed-income-curves-numerics.test.cjs + tests/fixed-income-duration-numerics.test.cjs + tests/fixed-income-convexity-numerics.test.cjs + tests/fixed-income-credit-numerics.test.cjs + tests/fixed-income-corporate-sec-numerics.test.cjs; sampled question and case recomputations, not independent academic validation",
         "academic": "pending-independent-review",
         "browser": "see-CURRICULUM-ROADMAP.md"
       }
@@ -5308,7 +5308,7 @@
       ],
       "validation": {
         "schema": "see-tests/curriculum-modules.test.cjs",
-        "numerical": "tests/fixed-income-foundations-numerics.test.cjs + tests/fixed-income-curves-numerics.test.cjs + tests/fixed-income-duration-numerics.test.cjs + tests/fixed-income-convexity-numerics.test.cjs + tests/fixed-income-credit-numerics.test.cjs; sampled question and case recomputations, not independent academic validation",
+        "numerical": "tests/fixed-income-foundations-numerics.test.cjs + tests/fixed-income-curves-numerics.test.cjs + tests/fixed-income-duration-numerics.test.cjs + tests/fixed-income-convexity-numerics.test.cjs + tests/fixed-income-credit-numerics.test.cjs + tests/fixed-income-corporate-sec-numerics.test.cjs; sampled question and case recomputations, not independent academic validation",
         "academic": "pending-independent-review",
         "browser": "see-CURRICULUM-ROADMAP.md"
       }
@@ -5479,7 +5479,7 @@
       ],
       "validation": {
         "schema": "see-tests/curriculum-modules.test.cjs",
-        "numerical": "tests/fixed-income-foundations-numerics.test.cjs + tests/fixed-income-curves-numerics.test.cjs + tests/fixed-income-duration-numerics.test.cjs + tests/fixed-income-convexity-numerics.test.cjs + tests/fixed-income-credit-numerics.test.cjs; sampled question and case recomputations, not independent academic validation",
+        "numerical": "tests/fixed-income-foundations-numerics.test.cjs + tests/fixed-income-curves-numerics.test.cjs + tests/fixed-income-duration-numerics.test.cjs + tests/fixed-income-convexity-numerics.test.cjs + tests/fixed-income-credit-numerics.test.cjs + tests/fixed-income-corporate-sec-numerics.test.cjs; sampled question and case recomputations, not independent academic validation",
         "academic": "pending-independent-review",
         "browser": "see-CURRICULUM-ROADMAP.md"
       }
@@ -5619,7 +5619,7 @@
       ],
       "validation": {
         "schema": "see-tests/curriculum-modules.test.cjs",
-        "numerical": "tests/fixed-income-foundations-numerics.test.cjs + tests/fixed-income-curves-numerics.test.cjs + tests/fixed-income-duration-numerics.test.cjs + tests/fixed-income-convexity-numerics.test.cjs + tests/fixed-income-credit-numerics.test.cjs; sampled question and case recomputations, not independent academic validation",
+        "numerical": "tests/fixed-income-foundations-numerics.test.cjs + tests/fixed-income-curves-numerics.test.cjs + tests/fixed-income-duration-numerics.test.cjs + tests/fixed-income-convexity-numerics.test.cjs + tests/fixed-income-credit-numerics.test.cjs + tests/fixed-income-corporate-sec-numerics.test.cjs; sampled question and case recomputations, not independent academic validation",
         "academic": "pending-independent-review",
         "browser": "see-CURRICULUM-ROADMAP.md"
       }
@@ -5702,7 +5702,261 @@
       ],
       "validation": {
         "schema": "see-tests/curriculum-modules.test.cjs",
-        "numerical": "tests/fixed-income-foundations-numerics.test.cjs + tests/fixed-income-curves-numerics.test.cjs + tests/fixed-income-duration-numerics.test.cjs + tests/fixed-income-convexity-numerics.test.cjs + tests/fixed-income-credit-numerics.test.cjs; sampled question and case recomputations, not independent academic validation",
+        "numerical": "tests/fixed-income-foundations-numerics.test.cjs + tests/fixed-income-curves-numerics.test.cjs + tests/fixed-income-duration-numerics.test.cjs + tests/fixed-income-convexity-numerics.test.cjs + tests/fixed-income-credit-numerics.test.cjs + tests/fixed-income-corporate-sec-numerics.test.cjs; sampled question and case recomputations, not independent academic validation",
+        "academic": "pending-independent-review",
+        "browser": "see-CURRICULUM-ROADMAP.md"
+      }
+    },
+    {
+      "level": "I",
+      "subject": "fixed-income",
+      "module": "Credit Analysis for Corporate Issuers",
+      "lesson": "fixed-income/fi-corporate-credit",
+      "source": "https://www.cfainstitute.org/sites/default/files/2027levelitopicoutline_online.pdf",
+      "pdfPage": 21,
+      "errataSource": "https://www.cfainstitute.org/sites/default/files/2027-cfa-program-level-1-errata-notice.pdf",
+      "outcomes": [
+        {
+          "internalId": "internal-2027-I-fi-corporate-credit-a",
+          "letter": "a",
+          "summary": "Đánh giá các yếu tố qualitative/quantitative của corporate credit.|Assess qualitative and quantitative corporate-credit factors.",
+          "source": "https://www.cfainstitute.org/sites/default/files/2027levelitopicoutline_online.pdf",
+          "pdfPage": 21,
+          "sections": [
+            "fi16-business-section",
+            "fi16-management",
+            "fi16-cash",
+            "fi16-liquidity-section"
+          ],
+          "concepts": [
+            "fi16-business",
+            "fi16-liquidity",
+            "fi16-adjustments"
+          ],
+          "formulas": [
+            "fi16-fcf"
+          ],
+          "examples": [
+            "fi16-case-ratios",
+            "fi16-case-stress",
+            "fi16-case-maturity"
+          ],
+          "questions": [
+            "fi16-q01",
+            "fi16-q02",
+            "fi16-q03",
+            "fi16-q04",
+            "fi16-q05",
+            "fi16-q06"
+          ],
+          "status": {
+            "content": "developed",
+            "numerical": "see-regression-evidence; not-independently-validated",
+            "academic": "not-independently-reviewed",
+            "browser": "see-module-checkpoint",
+            "coverage": "internally-mapped"
+          },
+          "lesson": "fixed-income/fi-corporate-credit"
+        },
+        {
+          "internalId": "internal-2027-I-fi-corporate-credit-b",
+          "letter": "b",
+          "summary": "Tính và diễn giải các tỷ số phân tích tín dụng.|Calculate and interpret credit-analysis ratios.",
+          "source": "https://www.cfainstitute.org/sites/default/files/2027levelitopicoutline_online.pdf",
+          "pdfPage": 21,
+          "sections": [
+            "fi16-ratios",
+            "fi16-interpret",
+            "fi16-stress"
+          ],
+          "concepts": [
+            "fi16-leverage",
+            "fi16-coverage",
+            "fi16-ffo"
+          ],
+          "formulas": [
+            "fi16-margin",
+            "fi16-leverage-formula",
+            "fi16-net-debt",
+            "fi16-coverage-formula",
+            "fi16-cfo-debt",
+            "fi16-debt-capital"
+          ],
+          "examples": [
+            "fi16-case-ratios",
+            "fi16-case-stress"
+          ],
+          "questions": [
+            "fi16-q07",
+            "fi16-q08",
+            "fi16-q09",
+            "fi16-q10",
+            "fi16-q11",
+            "fi16-q12"
+          ],
+          "status": {
+            "content": "developed",
+            "numerical": "see-regression-evidence; not-independently-validated",
+            "academic": "not-independently-reviewed",
+            "browser": "see-module-checkpoint",
+            "coverage": "internally-mapped"
+          },
+          "lesson": "fixed-income/fi-corporate-credit"
+        },
+        {
+          "internalId": "internal-2027-I-fi-corporate-credit-c",
+          "letter": "c",
+          "summary": "Giải thích seniority,security và priority của claims và ảnh hưởng ratings.|Explain seniority,security,claim priority and rating implications.",
+          "source": "https://www.cfainstitute.org/sites/default/files/2027levelitopicoutline_online.pdf",
+          "pdfPage": 21,
+          "sections": [
+            "fi16-priority",
+            "fi16-structural",
+            "fi16-rating"
+          ],
+          "concepts": [
+            "fi16-security",
+            "fi16-deficiency",
+            "fi16-structural",
+            "fi16-notching"
+          ],
+          "formulas": [
+            "fi16-recovery"
+          ],
+          "examples": [
+            "fi16-case-waterfall"
+          ],
+          "questions": [
+            "fi16-q13",
+            "fi16-q14",
+            "fi16-q15",
+            "fi16-q16",
+            "fi16-q17",
+            "fi16-q18"
+          ],
+          "status": {
+            "content": "developed",
+            "numerical": "see-regression-evidence; not-independently-validated",
+            "academic": "not-independently-reviewed",
+            "browser": "see-module-checkpoint",
+            "coverage": "internally-mapped"
+          },
+          "lesson": "fixed-income/fi-corporate-credit"
+        }
+      ],
+      "validation": {
+        "schema": "see-tests/curriculum-modules.test.cjs",
+        "numerical": "tests/fixed-income-foundations-numerics.test.cjs + tests/fixed-income-curves-numerics.test.cjs + tests/fixed-income-duration-numerics.test.cjs + tests/fixed-income-convexity-numerics.test.cjs + tests/fixed-income-credit-numerics.test.cjs + tests/fixed-income-corporate-sec-numerics.test.cjs; sampled question and case recomputations, not independent academic validation",
+        "academic": "pending-independent-review",
+        "browser": "see-CURRICULUM-ROADMAP.md"
+      }
+    },
+    {
+      "level": "I",
+      "subject": "fixed-income",
+      "module": "Fixed-Income Securitization",
+      "lesson": "fixed-income/fi-securitization",
+      "source": "https://www.cfainstitute.org/sites/default/files/2027levelitopicoutline_online.pdf",
+      "pdfPage": 21,
+      "errataSource": "https://www.cfainstitute.org/sites/default/files/2027-cfa-program-level-1-errata-notice.pdf",
+      "outcomes": [
+        {
+          "internalId": "internal-2027-I-fi-securitization-a",
+          "letter": "a",
+          "summary": "Giải thích benefits và trade-offs cho issuer,investor,economy và markets.|Explain benefits and trade-offs for issuers,investors,economies and markets.",
+          "source": "https://www.cfainstitute.org/sites/default/files/2027levelitopicoutline_online.pdf",
+          "pdfPage": 21,
+          "sections": [
+            "fi17-idea",
+            "fi17-issuer",
+            "fi17-investor",
+            "fi17-accounting-section",
+            "fi17-risk-section"
+          ],
+          "concepts": [
+            "fi17-securitization",
+            "fi17-funding",
+            "fi17-risk",
+            "fi17-accounting"
+          ],
+          "formulas": [
+            "fi17-net-proceeds"
+          ],
+          "examples": [
+            "fi17-case-funding",
+            "fi17-case-loss"
+          ],
+          "questions": [
+            "fi17-q01",
+            "fi17-q02",
+            "fi17-q03",
+            "fi17-q04",
+            "fi17-q05",
+            "fi17-q06"
+          ],
+          "status": {
+            "content": "developed",
+            "numerical": "see-regression-evidence; not-independently-validated",
+            "academic": "not-independently-reviewed",
+            "browser": "see-module-checkpoint",
+            "coverage": "internally-mapped"
+          },
+          "lesson": "fixed-income/fi-securitization"
+        },
+        {
+          "internalId": "internal-2027-I-fi-securitization-b",
+          "letter": "b",
+          "summary": "Mô tả process,parties và roles của securitization.|Describe securitization processes,parties and roles.",
+          "source": "https://www.cfainstitute.org/sites/default/files/2027levelitopicoutline_online.pdf",
+          "pdfPage": 21,
+          "sections": [
+            "fi17-process",
+            "fi17-legal",
+            "fi17-accounting-section",
+            "fi17-service",
+            "fi17-waterfall-section",
+            "fi17-risk-section"
+          ],
+          "concepts": [
+            "fi17-originator",
+            "fi17-spe",
+            "fi17-servicer",
+            "fi17-trustee",
+            "fi17-waterfall",
+            "fi17-loss"
+          ],
+          "formulas": [
+            "fi17-cash-residual",
+            "fi17-junior-loss",
+            "fi17-senior-loss"
+          ],
+          "examples": [
+            "fi17-case-funding",
+            "fi17-case-cash",
+            "fi17-case-loss",
+            "fi17-case-servicing"
+          ],
+          "questions": [
+            "fi17-q07",
+            "fi17-q08",
+            "fi17-q09",
+            "fi17-q10",
+            "fi17-q11",
+            "fi17-q12"
+          ],
+          "status": {
+            "content": "developed",
+            "numerical": "see-regression-evidence; not-independently-validated",
+            "academic": "not-independently-reviewed",
+            "browser": "see-module-checkpoint",
+            "coverage": "internally-mapped"
+          },
+          "lesson": "fixed-income/fi-securitization"
+        }
+      ],
+      "validation": {
+        "schema": "see-tests/curriculum-modules.test.cjs",
+        "numerical": "tests/fixed-income-foundations-numerics.test.cjs + tests/fixed-income-curves-numerics.test.cjs + tests/fixed-income-duration-numerics.test.cjs + tests/fixed-income-convexity-numerics.test.cjs + tests/fixed-income-credit-numerics.test.cjs + tests/fixed-income-corporate-sec-numerics.test.cjs; sampled question and case recomputations, not independent academic validation",
         "academic": "pending-independent-review",
         "browser": "see-CURRICULUM-ROADMAP.md"
       }
