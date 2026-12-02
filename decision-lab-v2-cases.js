@@ -28,6 +28,28 @@ const catalog=meta.map(x=>({id:x[0],company:x[1],industry:x[2],title:x[3],titleI
 const northRiver={
  id:'northriver-vytaleaf',version:1,currency:'USD',moneyScale:1000000,
  company:{name:'NorthRiver Consumer Brands',industry:'FMCG / Consumer Goods',role:'CFO'},
+ visualBible:{
+  companyPalette:'walnut-charcoal-warm-white',camera:'cinematic executive realism, 35–50mm, participant POV',lighting:'warm practical light, restrained contrast',wardrobe:'dark tailored business attire, understated',rules:['same recurring executives across scenes','no generated text or logos','UI data stays in HTML overlays']
+ },
+ assets:{hero:null,environments:{executive:null,diligence:null,board:null,credit:null,integration:null,press:null}},
+ dossier:{
+  situation:B('NorthRiver tăng trưởng chậm lại và đang cân nhắc mua VitaLeaf để mở rộng sang nhóm khách hàng trẻ hơn. Giá mua, synergy, funding và integration đều phải được giải quyết như một chuỗi quyết định duy nhất.','NorthRiver growth has slowed and management is considering acquiring VitaLeaf to reach younger customers. Purchase price, synergy, funding, and integration must be handled as one connected decision chain.'),
+  snapshot:[
+   {label:B('Doanh thu NorthRiver','NorthRiver revenue'),value:'$2.40B'},
+   {label:B('EBITDA','EBITDA'),value:'$360M'},
+   {label:B('Thị phần','Market share'),value:'18%'},
+   {label:B('Doanh thu VitaLeaf','VitaLeaf revenue'),value:'$480M'},
+   {label:B('Tăng trưởng VitaLeaf','VitaLeaf growth'),value:'11%'},
+   {label:B('Standalone EV sơ bộ','Preliminary standalone EV'),value:'$840M–$930M'}
+  ]
+ },
+ characters:[
+  {name:'Emma Reed',role:B('CEO','CEO'),concern:B('Muốn tăng trưởng nhanh trước khi đối thủ tiếp cận VitaLeaf.','Wants to move quickly before another bidder approaches VitaLeaf.')},
+  {name:'Daniel Cho',role:B('Chủ tịch HĐQT','Board Chair'),concern:B('Lo NorthRiver trả quá nhiều cho synergy chưa chắc chắn.','Worries NorthRiver will overpay for uncertain synergy.')},
+  {name:'Maya Patel',role:B('Giám đốc Chiến lược','Head of Strategy'),concern:B('Tin vào strategic fit và muốn giữ tốc độ thương vụ.','Believes in the strategic fit and wants to preserve deal speed.')},
+  {name:'Robert Klein',role:B('Lead Banker','Lead Banker'),concern:B('Theo dõi leverage, coverage và funding headroom.','Tracks leverage, coverage, and funding headroom.')},
+  {name:'Sofia Bennett',role:B('Investor Relations','Investor Relations'),concern:B('Phải giải thích thương vụ mà không overpromise.','Must explain the deal without overpromising.')}
+ ],
  title:B('Thương vụ VitaLeaf','The VitaLeaf Acquisition'),
  mission:B('Giành tăng trưởng chiến lược mà không trả quá nhiều, phá hỏng bảng cân đối hoặc đánh mất kỷ luật quản trị.','Capture strategic growth without overpaying, breaking the balance sheet, or sacrificing governance discipline.'),
  estimatedMinutes:'30–40',
@@ -66,6 +88,24 @@ const northRiver={
  },
  startingEvidence:['nr_revenue','vita_revenue','vita_growth','market_share'],
  judgmentDimensions:['financialDiscipline','strategicJudgment','riskAwareness','evidenceQuality','governanceIntegrity'],
+ finalMetrics:[
+  {path:'strategic.marketShare',label:B('Thị phần','Market share'),format:'pct'},
+  {path:'strategic.synergyConfidence',label:B('Độ tin cậy synergy','Synergy confidence'),format:'score'},
+  {path:'strategic.integrationStability',label:B('Ổn định tích hợp','Integration stability'),format:'score'},
+  {path:'governance.boardConfidence',label:B('Niềm tin HĐQT','Board confidence'),format:'score'}
+ ],
+ outcome:(ctx)=>{
+  const s=ctx.state,f=ctx.flags;
+  if(s.universal.trust>=80&&s.universal.risk<=45&&s.strategic.marketShare>=22&&!f.overpaid)
+   return {label:B('Tăng trưởng có kỷ luật','Disciplined growth'),summary:B('NorthRiver mở rộng vị thế mà vẫn giữ được kỷ luật về giá, funding và execution. Không phải mọi synergy đều hoàn hảo, nhưng công ty còn financial flexibility để điều chỉnh.','NorthRiver expands its position while preserving discipline on price, funding, and execution. Not every synergy is perfect, but the company retains financial flexibility to adapt.')};
+  if(f.overpaid&&s.universal.debt>=1300)
+   return {label:B('Tăng trưởng bị đè bởi premium và leverage','Growth burdened by premium and leverage'),summary:B('Thương vụ tạo quy mô nhưng giá mua cao và debt load làm hurdle tạo giá trị tăng mạnh.','The deal creates scale, but the high purchase price and debt load materially raise the hurdle for value creation.')};
+  if(s.strategic.integrationStability<85)
+   return {label:B('Chiến lược hợp lý, execution yếu','Strategic logic, weak execution'),summary:B('Luận điểm tăng trưởng có cơ sở nhưng integration làm thất thoát một phần giá trị kỳ vọng.','The growth thesis has merit, but integration leaks part of the expected value.')};
+  if(s.strategic.dealProbability<35)
+   return {label:B('Kỷ luật cao nhưng bỏ lỡ cơ hội','Disciplined but opportunity-limited'),summary:B('NorthRiver bảo vệ balance sheet và giá mua, nhưng mức độ thận trọng làm strategic opportunity suy yếu.','NorthRiver protects the balance sheet and purchase discipline, but caution weakens the strategic opportunity.')};
+  return {label:B('Thương vụ có đánh đổi đáng kể','A deal with material trade-offs'),summary:B('Kết quả không thể đánh giá bằng một KPI; giá mua, funding, integration và trust đang kéo theo các hướng khác nhau.','No single KPI settles the result; purchase price, funding, integration, and trust pull in different directions.')};
+ },
  rounds:{
   thesis:{
    order:1,title:B('Luận điểm thâu tóm','Acquisition Thesis'),environment:'executive',
