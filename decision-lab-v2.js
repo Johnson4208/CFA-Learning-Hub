@@ -155,7 +155,7 @@ function savedProgress(def,run){
 function badgeGrade(g){return '<span class="dl2-grade dl2-grade-'+String(g).toLowerCase()+'">'+esc(g)+'</span>'}
 function renderLibrary(host){
  const store=loadStore(),catalog=C.catalog;
- host.className='dl2-root';
+ host.className='dl2-root dl2-active';
  host.innerHTML='<section class="dl2-library-head"><div><span class="dl2-kicker">DECISION LAB 2.0</span><h2>'+esc(tr('Thư viện tình huống doanh nghiệp|Business Case Library'))+'</h2><p>'+esc(tr('Mỗi case là một vấn đề doanh nghiệp liên tục. Quyết định trước thay đổi dữ liệu và lựa chọn ở các vòng sau.|Each case is one continuous business problem. Earlier decisions change later data and options.'))+'</p></div><div class="dl2-library-stats"><strong>'+catalog.length+'</strong><span>'+esc(tr('case đã thiết kế|designed cases'))+'</span></div></section>'+
  '<div class="dl2-filters" role="group"><button data-filter="All" aria-pressed="true">'+esc(tr('Tất cả|All'))+'</button>'+['Corporate','Liquidity','Credit','Governance','Valuation','Macro','Operations','Markets'].map(x=>'<button data-filter="'+x+'" aria-pressed="false">'+x+'</button>').join('')+'</div><div class="dl2-grid"></div>';
  const grid=host.querySelector('.dl2-grid');
@@ -182,7 +182,7 @@ function openBrief(host,id){
  const heroStyle=hero?' style="background-image:linear-gradient(0deg,#18181be8,#18181b22 55%,#18181b66),url(\''+esc(hero)+'\')"':'';
  const dossier=def.dossier||{};
  const snapshot=(dossier.snapshot||[]).map(x=>'<div><small>'+esc(tr(x.label))+'</small><strong>'+esc(x.value)+'</strong></div>').join('');
- host.className='dl2-root';
+ host.className='dl2-root dl2-active';
  host.innerHTML='<section class="dl2-brief"><div class="dl2-brief-hero"'+heroStyle+'><button class="dl2-back" data-back>← '+esc(tr('Case Library|Case Library'))+'</button><div><span class="dl2-kicker">'+esc(def.company.industry)+'</span><h1>'+esc(tr(def.title))+'</h1><p>'+esc(def.company.name)+'</p><strong>'+esc(tr('Vai trò của bạn|Your role'))+': '+esc(def.company.role)+'</strong></div></div><aside class="dl2-brief-panel"><span class="dl2-kicker">MISSION</span><p class="dl2-mission">'+esc(tr(def.mission))+'</p>'+(dossier.situation?'<div class="dl2-dossier-intro"><h3>'+esc(tr('Bối cảnh công ty|Company situation'))+'</h3><p>'+esc(tr(dossier.situation))+'</p></div>':'')+(snapshot?'<div class="dl2-dossier-grid">'+snapshot+'</div>':'')+'<div class="dl2-start-state">'+universalCards({state:def.initialState})+'</div><h3>'+esc(tr('Kiến thức khuyến nghị|Recommended knowledge'))+'</h3>'+renderKnowledge(def)+'<div class="dl2-brief-actions"><button class="dl2-primary" data-start>'+esc(active?tr('Tiếp tục case|Continue case'):done?tr('Xem Executive Debrief|View Executive Debrief'):tr('Bắt đầu case|Start case'))+'</button>'+(run?'<button class="dl2-secondary" data-restart>'+esc(done?tr('Chơi lại từ đầu|Replay from beginning'):tr('Bắt đầu lại|Restart'))+'</button>':'')+'</div><small>'+Object.keys(def.rounds).length+' '+esc(tr('vòng|rounds'))+' · '+esc(def.estimatedMinutes)+' min</small></aside></section>';
  host.querySelector('[data-back]').onclick=()=>renderLibrary(host);
  host.querySelector('[data-start]').onclick=()=>done?renderDebrief(host,def,run):startOrResume(host,def);
@@ -232,7 +232,7 @@ function debriefLabel(run){
  return tr('Quyết định cần thêm kỷ luật bằng chứng|Evidence discipline needs work');
 }
 function renderDebrief(host,def,run){
- host.className='dl2-root';
+ host.className='dl2-root dl2-active';
  const outcome=typeof def.outcome==='function'?def.outcome(ctx(def,run)):null;
  const finals=(def.finalMetrics||[]).map(m=>'<div><small>'+esc(tr(m.label))+'</small><strong>'+esc(fmt(get(run.state,m.path),m.format))+'</strong></div>').join('');
  const labels={financialDiscipline:'Financial Discipline',strategicJudgment:'Strategic Judgment',riskAwareness:'Risk Awareness',evidenceQuality:'Evidence Quality',governanceIntegrity:'Governance & Integrity'};
