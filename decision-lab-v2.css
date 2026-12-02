@@ -34,3 +34,14 @@
 .dl2-case-progress>div b{font:600 9px "JetBrains Mono",monospace;color:#27272a}
 .dl2-case-progress>i{display:block;height:3px;background:#e4e4e7;border-radius:99px;overflow:hidden;margin-top:6px}
 .dl2-case-progress>i>em{display:block;height:100%;background:#27272a;border-radius:99px}
+
+/* Decision Lab immersive width: hide practice-mode switch once V2 is entered */
+#view-quiz:has(.dl2-active){width:100%!important;max-width:none!important}
+#view-quiz:has(.dl2-active)> .quiz-switch{display:none!important}
+#view-quiz:has(.dl2-active)>#quiz-body{width:100%!important;max-width:none!important;margin:0!important}
+@media(min-width:1000px){
+  main:has(#view-quiz .dl2-active){width:100%!important;max-width:none!important;padding-left:clamp(10px,1.25vw,22px)!important;padding-right:clamp(10px,1.25vw,22px)!important}
+  #view-quiz:has(.dl2-active){margin:0!important;padding:0!important}
+  .dl2-brief{grid-template-columns:minmax(0,1.45fr) minmax(390px,.55fr);min-height:calc(100dvh - 92px)}
+  .dl2-debrief{max-width:none!important;width:100%}
+}
