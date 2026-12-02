@@ -153,6 +153,11 @@ function savedProgress(def,run){
  return {order,pct:Math.round(Math.max(0,order-1)/total*100),label:tr('Vòng|Round')+' '+order+' / '+total};
 }
 function badgeGrade(g){return '<span class="dl2-grade dl2-grade-'+String(g).toLowerCase()+'">'+esc(g)+'</span>'}
+function lockViewportTop(){
+ try{window.scrollTo({top:0,left:0,behavior:'instant'})}catch(_){window.scrollTo(0,0)}
+ document.documentElement.scrollTop=0;
+ document.body.scrollTop=0;
+}
 function renderLibrary(host){
  const store=loadStore(),catalog=C.catalog;
  host.className='dl2-root';
@@ -183,6 +188,7 @@ function openBrief(host,id){
  const dossier=def.dossier||{};
  const snapshot=(dossier.snapshot||[]).map(x=>'<div><small>'+esc(tr(x.label))+'</small><strong>'+esc(x.value)+'</strong></div>').join('');
  host.className='dl2-root dl2-active';
+ lockViewportTop();
  host.innerHTML='<section class="dl2-brief"><div class="dl2-brief-hero"'+heroStyle+'><button class="dl2-back" data-back>← '+esc(tr('Case Library|Case Library'))+'</button><div><span class="dl2-kicker">'+esc(def.company.industry)+'</span><h1>'+esc(tr(def.title))+'</h1><p>'+esc(def.company.name)+'</p><strong>'+esc(tr('Vai trò của bạn|Your role'))+': '+esc(def.company.role)+'</strong></div></div><aside class="dl2-brief-panel"><span class="dl2-kicker">MISSION</span><p class="dl2-mission">'+esc(tr(def.mission))+'</p>'+(dossier.situation?'<div class="dl2-dossier-intro"><h3>'+esc(tr('Bối cảnh công ty|Company situation'))+'</h3><p>'+esc(tr(dossier.situation))+'</p></div>':'')+(snapshot?'<div class="dl2-dossier-grid">'+snapshot+'</div>':'')+'<div class="dl2-start-state">'+universalCards({state:def.initialState})+'</div><h3>'+esc(tr('Kiến thức khuyến nghị|Recommended knowledge'))+'</h3>'+renderKnowledge(def)+'<div class="dl2-brief-actions"><button class="dl2-primary" data-start>'+esc(active?tr('Tiếp tục case|Continue case'):done?tr('Xem Executive Debrief|View Executive Debrief'):tr('Bắt đầu case|Start case'))+'</button>'+(run?'<button class="dl2-secondary" data-restart>'+esc(done?tr('Chơi lại từ đầu|Replay from beginning'):tr('Bắt đầu lại|Restart'))+'</button>':'')+'</div><small>'+Object.keys(def.rounds).length+' '+esc(tr('vòng|rounds'))+' · '+esc(def.estimatedMinutes)+' min</small></aside></section>';
  host.querySelector('[data-back]').onclick=()=>renderLibrary(host);
  host.querySelector('[data-start]').onclick=()=>done?renderDebrief(host,def,run):startOrResume(host,def);
@@ -204,6 +210,7 @@ function renderGame(host,def,run){
  const sceneAsset=assetFor(def,round.environment);preloadAsset(nextRoundAsset(def,run));
  const c=ctx(def,run),surfaced=run.timeline.filter(x=>x.type==='resurfaced'&&x.at===run.currentRound).slice(-2);
  host.className='dl2-root dl2-active';
+ lockViewportTop();
  let panel='';
  if(run.pending){
   const h=run.pending.item;
@@ -233,6 +240,7 @@ function debriefLabel(run){
 }
 function renderDebrief(host,def,run){
  host.className='dl2-root dl2-active';
+ lockViewportTop();
  const outcome=typeof def.outcome==='function'?def.outcome(ctx(def,run)):null;
  const finals=(def.finalMetrics||[]).map(m=>'<div><small>'+esc(tr(m.label))+'</small><strong>'+esc(fmt(get(run.state,m.path),m.format))+'</strong></div>').join('');
  const labels={financialDiscipline:'Financial Discipline',strategicJudgment:'Strategic Judgment',riskAwareness:'Risk Awareness',evidenceQuality:'Evidence Quality',governanceIntegrity:'Governance & Integrity'};
