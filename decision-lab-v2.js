@@ -101,6 +101,11 @@ function advance(def,run){
  run.currentRound=n;applyHidden(def,run,n);run.lastPlayedAt=now();persist(run);
 }
 function money(v){return new Intl.NumberFormat('en-US',{style:'currency',currency:'USD',maximumFractionDigits:0}).format(Number(v||0)*1000000)}
+function compactMoney(v){
+ const n=Number(v||0),a=Math.abs(n),sign=n<0?'-':'',d=String.fromCharCode(36);
+ if(a>=1000)return sign+d+(a/1000).toFixed(a%1000?1:0)+'B';
+ return sign+d+a.toFixed(a%1?1:0)+'M';
+}
 function fmt(v,type){
  if(type==='money')return money(v);
  if(type==='pct')return Number(v).toFixed(Number(v)%1?1:0)+'%';
@@ -140,9 +145,12 @@ function impactRows(def,item){
  const paths=Object.keys(item.effects||{}).filter(p=>Number(get(item.before,p)||0)!==Number(get(item.after,p)||0));
  return paths.slice(0,8).map(p=>{const a=Number(get(item.before,p)||0),b=Number(get(item.after,p)||0),d=b-a,format=metricFormat(def,p);return '<div class="dl2-impact-row" data-sign="'+(d>0?'up':'down')+'"><small>'+esc(tr(metricLabel(def,p)))+'</small><strong>'+esc(deltaText(def,p,item.before,item.after))+'</strong><span>'+esc(fmt(b,format))+'</span></div>'}).join('');
 }
-function universalCards(run){
+function universalCards(run,compact=false){
  const rows=[['universal.cash','Tiền mặt|Cash','money'],['universal.debt','Tổng nợ|Debt','money'],['universal.trust','Niềm tin|Trust','score'],['universal.risk','Rủi ro|Risk','score']];
- return rows.map(([p,l,f])=>'<div><small>'+esc(tr(l))+'</small><strong data-dl2-metric="'+esc(p)+'">'+esc(fmt(get(run.state,p),f))+'</strong></div>').join('');
+ return rows.map(([p,l,f])=>{
+  const value=compact&&f==='money'?compactMoney(get(run.state,p)):fmt(get(run.state,p),f);
+  return '<div><small>'+esc(tr(l))+'</small><strong data-dl2-metric="'+esc(p)+'">'+esc(value)+'</strong></div>';
+ }).join('');
 }
 function caseKpis(def,run){return (def.kpis||[]).map(k=>'<div><small>'+esc(tr(k.label))+'</small><strong>'+esc(fmt(get(run.state,k.path),k.format))+'</strong></div>').join('')}
 function statusLabel(s){return s==='pilot'?tr('CHƠI ĐƯỢC|PLAYABLE'):s==='next'?tr('PILOT TIẾP THEO|NEXT PILOT'):tr('ĐÃ THIẾT KẾ|DESIGNED')}
@@ -189,7 +197,7 @@ function openBrief(host,id){
  const snapshot=(dossier.snapshot||[]).map(x=>'<div><small>'+esc(tr(x.label))+'</small><strong>'+esc(x.value)+'</strong></div>').join('');
  host.className='dl2-root dl2-active';
  lockViewportTop();
- host.innerHTML='<section class="dl2-brief"><div class="dl2-brief-hero"'+heroStyle+'><button class="dl2-back" data-back>← '+esc(tr('Case Library|Case Library'))+'</button><div><span class="dl2-kicker">'+esc(def.company.industry)+'</span><h1>'+esc(tr(def.title))+'</h1><p>'+esc(def.company.name)+'</p><strong>'+esc(tr('Vai trò của bạn|Your role'))+': '+esc(def.company.role)+'</strong></div></div><aside class="dl2-brief-panel"><span class="dl2-kicker">MISSION</span><p class="dl2-mission">'+esc(tr(def.mission))+'</p>'+(dossier.situation?'<div class="dl2-dossier-intro"><h3>'+esc(tr('Bối cảnh công ty|Company situation'))+'</h3><p>'+esc(tr(dossier.situation))+'</p></div>':'')+(snapshot?'<div class="dl2-dossier-grid">'+snapshot+'</div>':'')+'<div class="dl2-start-state">'+universalCards({state:def.initialState})+'</div><h3>'+esc(tr('Kiến thức khuyến nghị|Recommended knowledge'))+'</h3>'+renderKnowledge(def)+'<div class="dl2-brief-actions"><button class="dl2-primary" data-start>'+esc(active?tr('Tiếp tục case|Continue case'):done?tr('Xem Executive Debrief|View Executive Debrief'):tr('Bắt đầu case|Start case'))+'</button>'+(run?'<button class="dl2-secondary" data-restart>'+esc(done?tr('Chơi lại từ đầu|Replay from beginning'):tr('Bắt đầu lại|Restart'))+'</button>':'')+'</div><small>'+Object.keys(def.rounds).length+' '+esc(tr('vòng|rounds'))+' · '+esc(def.estimatedMinutes)+' min</small></aside></section>';
+ host.innerHTML='<section class="dl2-brief"><div class="dl2-brief-hero"'+heroStyle+'><button class="dl2-back" data-back>← '+esc(tr('Case Library|Case Library'))+'</button><div><span class="dl2-kicker">'+esc(def.company.industry)+'</span><h1>'+esc(tr(def.title))+'</h1><p>'+esc(def.company.name)+'</p><strong>'+esc(tr('Vai trò của bạn|Your role'))+': '+esc(def.company.role)+'</strong></div></div><aside class="dl2-brief-panel"><span class="dl2-kicker">MISSION</span><p class="dl2-mission">'+esc(tr(def.mission))+'</p>'+(dossier.situation?'<div class="dl2-dossier-intro"><h3>'+esc(tr('Bối cảnh công ty|Company situation'))+'</h3><p>'+esc(tr(dossier.situation))+'</p></div>':'')+(snapshot?'<div class="dl2-dossier-grid">'+snapshot+'</div>':'')+'<div class="dl2-start-state">'+universalCards({state:def.initialState},true)+'</div><h3 class="dl2-knowledge-title">'+esc(tr('Kiến thức khuyến nghị|Recommended knowledge'))+'</h3>'+renderKnowledge(def)+'<div class="dl2-brief-actions"><button class="dl2-primary" data-start>'+esc(active?tr('Tiếp tục case|Continue case'):done?tr('Xem Executive Debrief|View Executive Debrief'):tr('Bắt đầu case|Start case'))+'</button>'+(run?'<button class="dl2-secondary" data-restart>'+esc(done?tr('Chơi lại từ đầu|Replay from beginning'):tr('Bắt đầu lại|Restart'))+'</button>':'')+'</div><small>'+Object.keys(def.rounds).length+' '+esc(tr('vòng|rounds'))+' · '+esc(def.estimatedMinutes)+' min</small></aside></section>';
  host.querySelector('[data-back]').onclick=()=>renderLibrary(host);
  host.querySelector('[data-start]').onclick=()=>done?renderDebrief(host,def,run):startOrResume(host,def);
  host.querySelector('[data-restart]')?.addEventListener('click',()=>{if(confirm(tr('Xóa tiến trình case này và bắt đầu lại?|Delete this case progress and restart?'))){clearRun(id);startOrResume(host,def,true)}});
