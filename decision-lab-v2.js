@@ -1,0 +1,183 @@
+/* Decision Lab 2.0 engine: state-driven continuous business cases. */
+(function(){
+'use strict';
+if(!window.CFA_DECISION_LAB_V2_CASES)return;
+const STORE='cfanotes_decision_lab_v2';
+const C=window.CFA_DECISION_LAB_V2_CASES;
+const esc=v=>String(v??'').replace(/[&<>"']/g,s=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[s]));
+const lang=()=>typeof state!=='undefined'&&state.lang==='en'?'en':'vi';
+const tr=v=>{const p=String(v??'').split('|');return p[lang()==='en'?1:0]??p[0]};
+const clone=o=>JSON.parse(JSON.stringify(o));
+const clamp=(n,a=0,b=100)=>Math.max(a,Math.min(b,n));
+const get=(o,path)=>String(path).split('.').reduce((a,k)=>a==null?undefined:a[k],o);
+const set=(o,path,val)=>{const keys=String(path).split('.');let x=o;for(let i=0;i<keys.length-1;i++)x=x[keys[i]]??={};x[keys.at(-1)]=val};
+const add=(o,path,val)=>{const cur=Number(get(o,path)||0);set(o,path,Math.round((cur+Number(val||0))*1000)/1000)};
+const now=()=>new Date().toISOString();
+function loadStore(){try{return JSON.parse(localStorage.getItem(STORE)||'{"cases":{}}')}catch(e){return {cases:{}}}}
+function saveStore(s){try{localStorage.setItem(STORE,JSON.stringify(s))}catch(e){}}
+function progress(){try{return typeof state!=='undefined'?(state.completedLessons||[]):[]}catch(e){return []}}
+function readiness(def){
+ const done=progress().map(x=>String(x).toLowerCase());
+ const rows=(def.knowledge||[]).map(k=>({k,ok:(k.aliases||[]).some(a=>done.some(d=>d.includes(String(a).toLowerCase())))}));
+ const pct=rows.length?Math.round(rows.filter(x=>x.ok).length/rows.length*100):100;
+ return {pct,rows};
+}
+function validate(def){
+ const errors=[];if(!def||!def.id)errors.push('missing case id');
+ const ids=new Set(Object.keys(def?.rounds||{}));
+ if(!ids.size)errors.push('no rounds');
+ for(const [id,r] of Object.entries(def?.rounds||{})){
+  if(!Array.isArray(r.choices)||!r.choices.length)errors.push(id+': no choices');
+  if(r.next&&typeof r.next==='string'&&!ids.has(r.next))errors.push(id+': invalid next '+r.next);
+  const seen=new Set();for(const ch of r.choices||[]){if(!ch.id||seen.has(ch.id))errors.push(id+': bad choice id');seen.add(ch.id)}
+ }
+ for(const p of ['universal.cash','universal.debt','universal.trust','universal.risk'])if(!Number.isFinite(Number(get(def?.initialState,p))))errors.push('bad initial '+p);
+ return errors;
+}
+function blankJudgment(def){return Object.fromEntries((def.judgmentDimensions||[]).map(k=>[k,50]))}
+function newRun(def){
+ const first=Object.values(def.rounds).sort((a,b)=>a.order-b.order)[0];
+ return {caseId:def.id,caseVersion:def.version,status:'in-progress',currentRound:Object.keys(def.rounds).find(k=>def.rounds[k]===first),state:clone(def.initialState),flags:{},evidenceUnlocked:[...(def.startingEvidence||[])],history:[],timeline:[],hiddenQueue:[],judgment:blankJudgment(def),pending:null,startedAt:now(),lastPlayedAt:now()};
+}
+function persist(run){const s=loadStore();s.cases??={};s.cases[run.caseId]=run;s.activeCase=run.status==='in-progress'?run.caseId:null;saveStore(s)}
+function saved(id){return loadStore().cases?.[id]||null}
+function clearRun(id){const s=loadStore();if(s.cases)s.cases[id]=undefined;delete s.cases?.[id];if(s.activeCase===id)s.activeCase=null;saveStore(s)}
+function effectsValue(e,ctx){return typeof e==='function'?e(ctx):e||{}}
+function applyEffects(run,effects){for(const [p,v] of Object.entries(effects||{})){add(run.state,p,v)}
+ run.state.universal.trust=clamp(run.state.universal.trust);run.state.universal.risk=clamp(run.state.universal.risk);
+ for(const p of ['strategic.synergyConfidence','strategic.integrationStability','strategic.dealProbability','governance.disclosureQuality','governance.boardConfidence'])if(get(run.state,p)!=null)set(run.state,p,clamp(Number(get(run.state,p))));
+}
+function applyHidden(run,roundId){
+ const due=run.hiddenQueue.filter(x=>x.trigger===roundId&&!x.applied);
+ for(const h of due){applyEffects(run,h.effects);h.applied=true;run.timeline.push({type:'resurfaced',at:roundId,label:tr(h.note),ts:now()})}
+ return due;
+}
+function ctx(def,run){return {def,run,state:run.state,flags:run.flags,get:path=>get(run.state,path)}}
+function gradeOf(ch,c){return typeof ch.grade==='function'?ch.grade(c):ch.grade||'UNRESOLVED'}
+function contextOf(round,c){return tr(typeof round.context==='function'?round.context(c):round.context)}
+function choiceAvailable(ch,c){return typeof ch.availableIf==='function'?!!ch.availableIf(c):ch.availableIf!==false}
+function nextOf(round,c){return typeof round.next==='function'?round.next(c):round.next}
+function choose(def,run,round,ch){
+ const c=ctx(def,run),before=clone(run.state),grade=gradeOf(ch,c),effects=effectsValue(ch.effects,c);
+ applyEffects(run,effects);Object.assign(run.flags,ch.flags||{});
+ for(const e of ch.unlock||[])if(!run.evidenceUnlocked.includes(e))run.evidenceUnlocked.push(e);
+ for(const h of ch.hidden||[])run.hiddenQueue.push({...clone(h),applied:false});
+ for(const [k,v] of Object.entries(ch.judgment||{}))run.judgment[k]=clamp((run.judgment[k]??50)+v);
+ const item={roundId:run.currentRound,roundOrder:round.order,roundTitle:tr(round.title),choiceId:ch.id,choiceTitle:tr(ch.title),grade,reason:tr(ch.reason),before,after:clone(run.state),effects,ts:now()};
+ run.history.push(item);run.timeline.push({type:'decision',at:run.currentRound,label:tr(ch.title),grade,ts:item.ts});run.pending={item,next:nextOf(round,ctx(def,run))};run.lastPlayedAt=now();persist(run);return item;
+}
+function advance(def,run){
+ if(!run.pending)return;
+ const n=run.pending.next;run.pending=null;
+ if(!n){run.status='complete';run.completedAt=now();persist(run);return}
+ run.currentRound=n;applyHidden(run,n);run.lastPlayedAt=now();persist(run);
+}
+function money(v){return new Intl.NumberFormat('en-US',{style:'currency',currency:'USD',maximumFractionDigits:0}).format(Number(v||0)*1000000)}
+function fmt(v,type){
+ if(type==='money')return money(v);
+ if(type==='pct')return Number(v).toFixed(Number(v)%1?1:0)+'%';
+ if(type==='score')return Math.round(Number(v))+'/100';
+ return String(v);
+}
+function deltaText(path,before,after){
+ const a=Number(get(before,path)||0),b=Number(get(after,path)||0),d=Math.round((b-a)*1000)/1000;
+ const moneyPaths=['universal.cash','universal.debt','financial.annualInterest','financial.liquidityHeadroom'];
+ const s=(d>0?'+':'')+(moneyPaths.includes(path)?money(d):d);
+ return d===0?'—':s;
+}
+function universalCards(run){
+ const rows=[['universal.cash','Tiền mặt|Cash','money'],['universal.debt','Tổng nợ|Debt','money'],['universal.trust','Niềm tin|Trust','score'],['universal.risk','Rủi ro|Risk','score']];
+ return rows.map(([p,l,f])=>'<div><small>'+esc(tr(l))+'</small><strong data-dl2-metric="'+esc(p)+'">'+esc(fmt(get(run.state,p),f))+'</strong></div>').join('');
+}
+function caseKpis(def,run){return (def.kpis||[]).map(k=>'<div><small>'+esc(tr(k.label))+'</small><strong>'+esc(fmt(get(run.state,k.path),k.format))+'</strong></div>').join('')}
+function statusLabel(s){return s==='pilot'?tr('CHƠI ĐƯỢC|PLAYABLE'):s==='next'?tr('PILOT TIẾP THEO|NEXT PILOT'):tr('ĐÃ THIẾT KẾ|DESIGNED')}
+function badgeGrade(g){return '<span class="dl2-grade dl2-grade-'+String(g).toLowerCase()+'">'+esc(g)+'</span>'}
+function renderLibrary(host){
+ const store=loadStore(),catalog=C.catalog;
+ host.className='dl2-root';
+ host.innerHTML='<section class="dl2-library-head"><div><span class="dl2-kicker">DECISION LAB 2.0</span><h2>'+esc(tr('Thư viện tình huống doanh nghiệp|Business Case Library'))+'</h2><p>'+esc(tr('Mỗi case là một vấn đề doanh nghiệp liên tục. Quyết định trước thay đổi dữ liệu và lựa chọn ở các vòng sau.|Each case is one continuous business problem. Earlier decisions change later data and options.'))+'</p></div><div class="dl2-library-stats"><strong>'+catalog.length+'</strong><span>'+esc(tr('case đã thiết kế|designed cases'))+'</span></div></section>'+
+ '<div class="dl2-filters" role="group"><button data-filter="All" aria-pressed="true">'+esc(tr('Tất cả|All'))+'</button>'+['Corporate','Liquidity','Credit','Governance','Valuation','Macro','Operations','Markets'].map(x=>'<button data-filter="'+x+'" aria-pressed="false">'+x+'</button>').join('')+'</div><div class="dl2-grid"></div>';
+ const grid=host.querySelector('.dl2-grid');
+ function paint(filter='All'){
+  const list=catalog.filter(c=>filter==='All'||c.tags.includes(filter));
+  grid.innerHTML=list.map((c,i)=>{
+   const run=store.cases?.[c.id],def=C.cases[c.id],ready=def?readiness(def):null,play=!!def;
+   return '<article class="dl2-case-card'+(play?' dl2-playable':'')+'"><div class="dl2-card-visual dl2-visual-'+((i%6)+1)+'"><span>CASE '+String(i+1).padStart(2,'0')+'</span><b>'+esc(c.industry)+'</b></div><div class="dl2-card-copy"><div class="dl2-card-meta"><span>'+esc(c.theme)+'</span><span>'+esc(c.difficulty)+'</span></div><h3>'+esc(c.title)+'</h3><p>'+esc(c.company)+'</p><div class="dl2-card-foot"><span>'+c.roundCount+' '+esc(tr('vòng|rounds'))+'</span><span>'+esc(statusLabel(c.status))+'</span></div>'+(ready?'<div class="dl2-ready"><i style="width:'+ready.pct+'%"></i></div><small>'+esc(tr('Sẵn sàng theo tiến độ học|Learning readiness'))+': '+ready.pct+'%</small>':'')+(play?'<button class="dl2-enter" data-case="'+esc(c.id)+'">'+esc(run&&run.status==='in-progress'?tr('Tiếp tục case →|Continue case →'):run&&run.status==='complete'?tr('Chơi lại / xem kết quả →|Replay / view result →'):tr('Mở hồ sơ case →|Open case brief →'))+'</button>':'<button class="dl2-enter" disabled>'+esc(tr('Sẽ triển khai sau pilot|Planned after pilot'))+'</button>')+'</div></article>';
+  }).join('');
+  grid.querySelectorAll('[data-case]').forEach(b=>b.onclick=()=>openBrief(host,b.dataset.case));
+ }
+ paint();
+ host.querySelectorAll('[data-filter]').forEach(b=>b.onclick=()=>{host.querySelectorAll('[data-filter]').forEach(x=>x.setAttribute('aria-pressed','false'));b.setAttribute('aria-pressed','true');paint(b.dataset.filter)});
+}
+function renderKnowledge(def){
+ const r=readiness(def);
+ return '<div class="dl2-knowledge">'+r.rows.map(x=>'<div><span>'+(x.ok?'✓':'○')+'</span><b>'+esc(tr(x.k.label))+'</b></div>').join('')+'</div><div class="dl2-readiness-large"><strong>'+r.pct+'%</strong><span>'+esc(tr('Case readiness theo tiến độ đã đánh dấu|Case readiness from marked learning progress'))+'</span></div>';
+}
+function openBrief(host,id){
+ const def=C.cases[id];if(!def)return;
+ const run=saved(id),active=run&&run.status==='in-progress';
+ host.className='dl2-root';
+ host.innerHTML='<section class="dl2-brief"><div class="dl2-brief-hero"><button class="dl2-back" data-back>← '+esc(tr('Case Library|Case Library'))+'</button><div><span class="dl2-kicker">'+esc(def.company.industry)+'</span><h1>'+esc(tr(def.title))+'</h1><p>'+esc(def.company.name)+'</p><strong>'+esc(tr('Vai trò của bạn|Your role'))+': '+esc(def.company.role)+'</strong></div></div><aside class="dl2-brief-panel"><span class="dl2-kicker">MISSION</span><p class="dl2-mission">'+esc(tr(def.mission))+'</p><div class="dl2-start-state">'+universalCards({state:def.initialState})+'</div><h3>'+esc(tr('Kiến thức khuyến nghị|Recommended knowledge'))+'</h3>'+renderKnowledge(def)+'<div class="dl2-brief-actions"><button class="dl2-primary" data-start>'+esc(active?tr('Tiếp tục case|Continue case'):tr('Bắt đầu case|Start case'))+'</button>'+(run?'<button class="dl2-secondary" data-restart>'+esc(tr('Bắt đầu lại|Restart'))+'</button>':'')+'</div><small>'+Object.keys(def.rounds).length+' '+esc(tr('vòng|rounds'))+' · '+esc(def.estimatedMinutes)+' min</small></aside></section>';
+ host.querySelector('[data-back]').onclick=()=>renderLibrary(host);
+ host.querySelector('[data-start]').onclick=()=>startOrResume(host,def);
+ host.querySelector('[data-restart]')?.addEventListener('click',()=>{if(confirm(tr('Xóa tiến trình case này và bắt đầu lại?|Delete this case progress and restart?'))){clearRun(id);startOrResume(host,def,true)}});
+}
+function startOrResume(host,def,force=false){
+ let run=force?null:saved(def.id);if(!run||run.caseVersion!==def.version||run.status==='complete')run=newRun(def);
+ applyHidden(run,run.currentRound);persist(run);renderGame(host,def,run);
+}
+function evidenceHtml(def,run,round){
+ const ids=[...(round.evidence||[])].filter(id=>run.evidenceUnlocked.includes(id)||def.startingEvidence.includes(id));
+ if(!ids.length)return '';
+ return '<div class="dl2-evidence">'+ids.map(id=>{const e=def.evidence[id];return e?'<div><span>'+esc(e.type)+'</span><p>'+esc(tr(e.label))+'</p></div>':''}).join('')+'</div>';
+}
+function sceneClass(env){return 'dl2-scene dl2-scene-'+String(env||'executive').replace(/[^a-z0-9-]/gi,'')}
+function renderGame(host,def,run){
+ if(run.status==='complete'){renderDebrief(host,def,run);return}
+ const round=def.rounds[run.currentRound];if(!round){renderLibrary(host);return}
+ const c=ctx(def,run),surfaced=run.timeline.filter(x=>x.type==='resurfaced'&&x.at===run.currentRound).slice(-2);
+ host.className='dl2-root dl2-active';
+ let panel='';
+ if(run.pending){
+  const h=run.pending.item;
+  panel='<span class="dl2-kicker">OUTCOME</span><div class="dl2-outcome-head">'+badgeGrade(h.grade)+'<h2>'+esc(h.choiceTitle)+'</h2></div><div class="dl2-impact-grid">'+
+   [['universal.cash','Tiền mặt|Cash'],['universal.debt','Nợ|Debt'],['universal.trust','Niềm tin|Trust'],['universal.risk','Rủi ro|Risk']].map(([p,l])=>'<div><small>'+esc(tr(l))+'</small><strong>'+esc(deltaText(p,h.before,h.after))+'</strong></div>').join('')+
+   '</div><div class="dl2-why"><h3>'+esc(tr('Vì sao?|Why?'))+'</h3><p>'+esc(h.reason)+'</p></div><button class="dl2-primary" data-continue>'+esc(run.pending.next?tr('Tiếp tục →|Continue →'):tr('Xem Executive Debrief →|View Executive Debrief →'))+'</button>';
+ }else{
+  panel='<span class="dl2-kicker">DECISION BRIEF</span><h2>'+esc(tr(round.title))+'</h2><p class="dl2-context">'+esc(contextOf(round,c))+'</p>'+evidenceHtml(def,run,round)+'<div class="dl2-choices">'+round.choices.map((ch,i)=>{const ok=choiceAvailable(ch,c);return '<button data-choice="'+esc(ch.id)+'"'+(ok?'':' disabled')+'><span>'+String.fromCharCode(65+i)+'</span><strong>'+esc(tr(ch.title))+'</strong>'+(ok?'':'<small>'+esc(tr('Không khả dụng với state hiện tại|Unavailable in the current state'))+'</small>')+'</button>'}).join('')+'</div>';
+ }
+ host.innerHTML='<div class="dl2-game"><header class="dl2-game-top"><div><span class="dl2-kicker">'+esc(def.company.name)+'</span><strong>'+esc(tr(round.sceneTitle))+' · '+esc(tr(round.time))+'</strong></div><div class="dl2-top-actions"><button data-file>'+esc(tr('Hồ sơ case|Case File'))+'</button><button data-exit>'+esc(tr('Thoát|Exit'))+'</button></div></header><div class="dl2-statebar">'+universalCards(run)+'</div><div class="dl2-casekpis">'+caseKpis(def,run)+'</div><div class="dl2-workspace"><section class="'+sceneClass(round.environment)+'"><div class="dl2-scene-shade"></div><div class="dl2-scene-copy"><span>'+esc(tr('VÒNG|ROUND'))+' '+round.order+' / '+Object.keys(def.rounds).length+'</span><h1>'+esc(tr(round.sceneTitle))+'</h1><p>'+esc(tr(round.time))+'</p></div>'+(surfaced.length?'<div class="dl2-resurfaced"><b>'+esc(tr('QUYẾT ĐỊNH TRƯỚC QUAY LẠI|EARLIER DECISION RESURFACED'))+'</b><p>'+esc(surfaced.map(x=>x.label).join(' · '))+'</p></div>':'')+'</section><main class="dl2-decision">'+panel+'</main></div><div class="dl2-progress"><i style="width:'+Math.round((round.order-(run.pending?0:1))/Object.keys(def.rounds).length*100)+'%"></i></div></div><aside class="dl2-drawer" hidden></aside>';
+ host.querySelector('[data-exit]').onclick=()=>{host.className='dl2-root';renderLibrary(host)};
+ host.querySelector('[data-file]').onclick=()=>openDrawer(host,def,run);
+ host.querySelectorAll('[data-choice]').forEach(b=>b.onclick=()=>{const ch=round.choices.find(x=>x.id===b.dataset.choice);if(ch&&choiceAvailable(ch,ctx(def,run))){choose(def,run,round,ch);renderGame(host,def,run)}});
+ host.querySelector('[data-continue]')?.addEventListener('click',()=>{advance(def,run);renderGame(host,def,run)});
+}
+function openDrawer(host,def,run){
+ const drawer=host.querySelector('.dl2-drawer');if(!drawer)return;
+ const ev=run.evidenceUnlocked.map(id=>def.evidence[id]).filter(Boolean);
+ drawer.hidden=false;drawer.innerHTML='<div class="dl2-drawer-head"><h2>'+esc(tr('Hồ sơ case|Case File'))+'</h2><button data-close>×</button></div><div class="dl2-drawer-body"><section><span class="dl2-kicker">COMPANY</span><h3>'+esc(def.company.name)+'</h3><p>'+esc(def.company.industry)+' · '+esc(def.company.role)+'</p></section><section><span class="dl2-kicker">TIMELINE</span>'+(run.timeline.length?run.timeline.map(x=>'<article><b>'+esc(x.type==='resurfaced'?tr('Hệ quả cũ xuất hiện|Earlier consequence'):x.grade||tr('Quyết định|Decision'))+'</b><p>'+esc(x.label)+'</p></article>').join(''):'<p>'+esc(tr('Chưa có quyết định.|No decisions yet.'))+'</p>')+'</section><section><span class="dl2-kicker">EVIDENCE</span>'+ev.map(e=>'<article><b>'+esc(e.type)+'</b><p>'+esc(tr(e.label))+'</p></article>').join('')+'</section><section><span class="dl2-kicker">KNOWLEDGE</span>'+renderKnowledge(def)+'</section></div>';
+ drawer.querySelector('[data-close]').onclick=()=>drawer.hidden=true;
+}
+function debriefLabel(run){
+ const j=run.judgment,avg=Object.values(j).reduce((a,b)=>a+b,0)/Math.max(1,Object.keys(j).length);
+ if(avg>=80)return tr('Nhà phân bổ kỷ luật|Disciplined allocator');
+ if(avg>=68)return tr('Nhà điều hành cân bằng|Balanced executive');
+ if(avg>=56)return tr('Nhà điều hành thiên về cơ hội|Opportunity-driven executive');
+ return tr('Quyết định cần thêm kỷ luật bằng chứng|Evidence discipline needs work');
+}
+function renderDebrief(host,def,run){
+ host.className='dl2-root';
+ const labels={financialDiscipline:'Financial Discipline',strategicJudgment:'Strategic Judgment',riskAwareness:'Risk Awareness',evidenceQuality:'Evidence Quality',governanceIntegrity:'Governance & Integrity'};
+ host.innerHTML='<section class="dl2-debrief"><div class="dl2-debrief-head"><span class="dl2-kicker">EXECUTIVE DEBRIEF</span><h1>'+esc(tr(def.title))+'</h1><p>'+esc(debriefLabel(run))+'</p></div><div class="dl2-final-state"><div><small>Cash</small><strong>'+esc(money(run.state.universal.cash))+'</strong></div><div><small>Debt</small><strong>'+esc(money(run.state.universal.debt))+'</strong></div><div><small>Market Share</small><strong>'+esc(fmt(run.state.strategic.marketShare,'pct'))+'</strong></div><div><small>Trust</small><strong>'+esc(fmt(run.state.universal.trust,'score'))+'</strong></div><div><small>Risk</small><strong>'+esc(fmt(run.state.universal.risk,'score'))+'</strong></div></div><div class="dl2-debrief-grid"><section><h2>'+esc(tr('Hồ sơ điều hành|Executive Profile'))+'</h2>'+Object.entries(run.judgment).map(([k,v])=>'<div class="dl2-profile-row"><span>'+esc(labels[k]||k)+'</span><div><i style="width:'+v+'%"></i></div><b>'+Math.round(v)+'</b></div>').join('')+'</section><section><h2>'+esc(tr('Dòng quyết định|Decision Timeline'))+'</h2>'+run.history.map(h=>'<article class="dl2-history">'+badgeGrade(h.grade)+'<div><b>R'+h.roundOrder+' · '+esc(h.roundTitle)+'</b><p>'+esc(h.choiceTitle)+'</p></div></article>').join('')+'</section></div><div class="dl2-debrief-actions"><button class="dl2-primary" data-library>'+esc(tr('Về Case Library|Back to Case Library'))+'</button><button class="dl2-secondary" data-replay>'+esc(tr('Chơi lại từ đầu|Replay from beginning'))+'</button></div></section>';
+ host.querySelector('[data-library]').onclick=()=>renderLibrary(host);
+ host.querySelector('[data-replay]').onclick=()=>{clearRun(def.id);startOrResume(host,def,true)};
+}
+function render(host){
+ if(!host)return;const active=loadStore().activeCase,run=active?saved(active):null,def=run?C.cases[active]:null;
+ if(run&&def&&run.status==='in-progress'&&run.caseVersion===def.version)renderGame(host,def,run);else renderLibrary(host);
+}
+const validation=Object.fromEntries(Object.entries(C.cases).map(([id,d])=>[id,validate(d)]));
+const old=window.CFA_DECISION_LAB||{};
+window.CFA_DECISION_LAB_V2={render,validate:()=>clone(validation),readiness,loadStore,clearRun};
+window.CFA_DECISION_LAB={...old,simulationV2:true,render};
+})();
