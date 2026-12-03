@@ -6478,7 +6478,7 @@
       ],
       "validation": {
         "schema": "see-tests/curriculum-modules.test.cjs",
-        "numerical": "tests/derivatives-foundations-numerics.test.cjs + tests/derivatives-carry-forward-numerics.test.cjs + tests/derivatives-futures-swaps-numerics.test.cjs; sampled question and case recomputations, not independent academic validation",
+        "numerical": "tests/derivatives-foundations-numerics.test.cjs + tests/derivatives-carry-forward-numerics.test.cjs + tests/derivatives-futures-swaps-numerics.test.cjs + tests/derivatives-options-numerics.test.cjs; sampled question and case recomputations, not independent academic validation",
         "academic": "pending-independent-review",
         "browser": "see-CURRICULUM-ROADMAP.md"
       }
@@ -6666,7 +6666,7 @@
       ],
       "validation": {
         "schema": "see-tests/curriculum-modules.test.cjs",
-        "numerical": "tests/derivatives-foundations-numerics.test.cjs + tests/derivatives-carry-forward-numerics.test.cjs + tests/derivatives-futures-swaps-numerics.test.cjs; sampled question and case recomputations, not independent academic validation",
+        "numerical": "tests/derivatives-foundations-numerics.test.cjs + tests/derivatives-carry-forward-numerics.test.cjs + tests/derivatives-futures-swaps-numerics.test.cjs + tests/derivatives-options-numerics.test.cjs; sampled question and case recomputations, not independent academic validation",
         "academic": "pending-independent-review",
         "browser": "see-CURRICULUM-ROADMAP.md"
       }
@@ -6796,7 +6796,7 @@
       ],
       "validation": {
         "schema": "see-tests/curriculum-modules.test.cjs",
-        "numerical": "tests/derivatives-foundations-numerics.test.cjs + tests/derivatives-carry-forward-numerics.test.cjs + tests/derivatives-futures-swaps-numerics.test.cjs; sampled question and case recomputations, not independent academic validation",
+        "numerical": "tests/derivatives-foundations-numerics.test.cjs + tests/derivatives-carry-forward-numerics.test.cjs + tests/derivatives-futures-swaps-numerics.test.cjs + tests/derivatives-options-numerics.test.cjs; sampled question and case recomputations, not independent academic validation",
         "academic": "pending-independent-review",
         "browser": "see-CURRICULUM-ROADMAP.md"
       }
@@ -6927,7 +6927,7 @@
       ],
       "validation": {
         "schema": "see-tests/curriculum-modules.test.cjs",
-        "numerical": "tests/derivatives-foundations-numerics.test.cjs + tests/derivatives-carry-forward-numerics.test.cjs + tests/derivatives-futures-swaps-numerics.test.cjs; sampled question and case recomputations, not independent academic validation",
+        "numerical": "tests/derivatives-foundations-numerics.test.cjs + tests/derivatives-carry-forward-numerics.test.cjs + tests/derivatives-futures-swaps-numerics.test.cjs + tests/derivatives-options-numerics.test.cjs; sampled question and case recomputations, not independent academic validation",
         "academic": "pending-independent-review",
         "browser": "see-CURRICULUM-ROADMAP.md"
       }
@@ -7064,7 +7064,7 @@
       ],
       "validation": {
         "schema": "see-tests/curriculum-modules.test.cjs",
-        "numerical": "tests/derivatives-foundations-numerics.test.cjs + tests/derivatives-carry-forward-numerics.test.cjs + tests/derivatives-futures-swaps-numerics.test.cjs; sampled question and case recomputations, not independent academic validation",
+        "numerical": "tests/derivatives-foundations-numerics.test.cjs + tests/derivatives-carry-forward-numerics.test.cjs + tests/derivatives-futures-swaps-numerics.test.cjs + tests/derivatives-options-numerics.test.cjs; sampled question and case recomputations, not independent academic validation",
         "academic": "pending-independent-review",
         "browser": "see-CURRICULUM-ROADMAP.md"
       }
@@ -7197,7 +7197,7 @@
       ],
       "validation": {
         "schema": "see-tests/curriculum-modules.test.cjs",
-        "numerical": "tests/derivatives-foundations-numerics.test.cjs + tests/derivatives-carry-forward-numerics.test.cjs + tests/derivatives-futures-swaps-numerics.test.cjs; sampled question and case recomputations, not independent academic validation",
+        "numerical": "tests/derivatives-foundations-numerics.test.cjs + tests/derivatives-carry-forward-numerics.test.cjs + tests/derivatives-futures-swaps-numerics.test.cjs + tests/derivatives-options-numerics.test.cjs; sampled question and case recomputations, not independent academic validation",
         "academic": "pending-independent-review",
         "browser": "see-CURRICULUM-ROADMAP.md"
       }
@@ -7342,7 +7342,441 @@
       ],
       "validation": {
         "schema": "see-tests/curriculum-modules.test.cjs",
-        "numerical": "tests/derivatives-foundations-numerics.test.cjs + tests/derivatives-carry-forward-numerics.test.cjs + tests/derivatives-futures-swaps-numerics.test.cjs; sampled question and case recomputations, not independent academic validation",
+        "numerical": "tests/derivatives-foundations-numerics.test.cjs + tests/derivatives-carry-forward-numerics.test.cjs + tests/derivatives-futures-swaps-numerics.test.cjs + tests/derivatives-options-numerics.test.cjs; sampled question and case recomputations, not independent academic validation",
+        "academic": "pending-independent-review",
+        "browser": "see-CURRICULUM-ROADMAP.md"
+      }
+    },
+    {
+      "level": "I",
+      "subject": "derivatives",
+      "module": "Pricing and Valuation of Options",
+      "lesson": "derivatives/option-pricing-valuation",
+      "source": "https://www.cfainstitute.org/sites/default/files/2027levelitopicoutline_online.pdf",
+      "pdfPage": 24,
+      "errataSource": "https://www.cfainstitute.org/sites/default/files/2027-cfa-program-level-1-errata-notice.pdf",
+      "outcomes": [
+        {
+          "internalId": "internal-2027-I-option-pricing-valuation-a",
+          "letter": "a",
+          "summary": "Giải thích moneyness, giá trị thực hiện và phần chênh giữa premium với giá trị thực hiện.|Explain moneyness, exercise value and the difference between premium and exercise value.",
+          "source": "https://www.cfainstitute.org/sites/default/files/2027levelitopicoutline_online.pdf",
+          "pdfPage": 24,
+          "sections": [
+            "d08-rights",
+            "d08-moneyness",
+            "d08-time",
+            "d08-profit",
+            "d08-desk"
+          ],
+          "concepts": [
+            "d08-intrinsic",
+            "d08-moneyness",
+            "d08-timevalue",
+            "d08-style",
+            "d08-premium",
+            "d08-profit"
+          ],
+          "formulas": [
+            "d08-exercise",
+            "d08-residual",
+            "d08-call-profit",
+            "d08-put-profit",
+            "d08-total-premium"
+          ],
+          "examples": [
+            "d08-case-premium",
+            "d08-case-negative",
+            "d08-case-budget"
+          ],
+          "questions": [
+            "d08-q01",
+            "d08-q02",
+            "d08-q03",
+            "d08-q04",
+            "d08-q05",
+            "d08-q06",
+            "d08-q07",
+            "d08-q08"
+          ],
+          "status": {
+            "content": "developed",
+            "numerical": "see-regression-evidence; not-independently-validated",
+            "academic": "not-independently-reviewed",
+            "browser": "see-module-checkpoint",
+            "coverage": "internally-mapped"
+          },
+          "lesson": "derivatives/option-pricing-valuation"
+        },
+        {
+          "internalId": "internal-2027-I-option-pricing-valuation-b",
+          "letter": "b",
+          "summary": "So sánh vai trò của no-arbitrage và replication khi định giá cam kết tuyến tính với quyền chọn.|Compare no-arbitrage and replication for linear commitments and contingent claims.",
+          "source": "https://www.cfainstitute.org/sites/default/files/2027levelitopicoutline_online.pdf",
+          "pdfPage": 24,
+          "sections": [
+            "d08-linear",
+            "d08-bounds",
+            "d08-bound-trade",
+            "d08-desk"
+          ],
+          "concepts": [
+            "d08-bound",
+            "d08-prepaid",
+            "d08-replication",
+            "d08-style"
+          ],
+          "formulas": [
+            "d08-bounds",
+            "d08-prepaid"
+          ],
+          "examples": [
+            "d08-case-negative",
+            "d08-case-bound",
+            "d08-case-income"
+          ],
+          "questions": [
+            "d08-q09",
+            "d08-q10",
+            "d08-q11",
+            "d08-q12",
+            "d08-q13",
+            "d08-q14",
+            "d08-q15",
+            "d08-q16"
+          ],
+          "status": {
+            "content": "developed",
+            "numerical": "see-regression-evidence; not-independently-validated",
+            "academic": "not-independently-reviewed",
+            "browser": "see-module-checkpoint",
+            "coverage": "internally-mapped"
+          },
+          "lesson": "derivatives/option-pricing-valuation"
+        },
+        {
+          "internalId": "internal-2027-I-option-pricing-valuation-c",
+          "letter": "c",
+          "summary": "Giải thích các yếu tố tác động tới option value và điều kiện của từng hướng tác động.|Explain option-value drivers and the conditions behind each directional effect.",
+          "source": "https://www.cfainstitute.org/sites/default/files/2027levelitopicoutline_online.pdf",
+          "pdfPage": 24,
+          "sections": [
+            "d08-spotstrike",
+            "d08-vol",
+            "d08-ratesincome",
+            "d08-tenor",
+            "d08-desk"
+          ],
+          "concepts": [
+            "d08-vol",
+            "d08-carry",
+            "d08-tenor",
+            "d08-profit"
+          ],
+          "formulas": [
+            "d08-breakeven"
+          ],
+          "examples": [
+            "d08-case-income",
+            "d08-case-budget",
+            "d08-case-drivers"
+          ],
+          "questions": [
+            "d08-q17",
+            "d08-q18",
+            "d08-q19",
+            "d08-q20",
+            "d08-q21",
+            "d08-q22",
+            "d08-q23",
+            "d08-q24"
+          ],
+          "status": {
+            "content": "developed",
+            "numerical": "see-regression-evidence; not-independently-validated",
+            "academic": "not-independently-reviewed",
+            "browser": "see-module-checkpoint",
+            "coverage": "internally-mapped"
+          },
+          "lesson": "derivatives/option-pricing-valuation"
+        }
+      ],
+      "validation": {
+        "schema": "see-tests/curriculum-modules.test.cjs",
+        "numerical": "tests/derivatives-foundations-numerics.test.cjs + tests/derivatives-carry-forward-numerics.test.cjs + tests/derivatives-futures-swaps-numerics.test.cjs + tests/derivatives-options-numerics.test.cjs; sampled question and case recomputations, not independent academic validation",
+        "academic": "pending-independent-review",
+        "browser": "see-CURRICULUM-ROADMAP.md"
+      }
+    },
+    {
+      "level": "I",
+      "subject": "derivatives",
+      "module": "Option Replication Using Put–Call Parity",
+      "lesson": "derivatives/option-put-call-parity",
+      "source": "https://www.cfainstitute.org/sites/default/files/2027levelitopicoutline_online.pdf",
+      "pdfPage": 24,
+      "errataSource": "https://www.cfainstitute.org/sites/default/files/2027-cfa-program-level-1-errata-notice.pdf",
+      "outcomes": [
+        {
+          "internalId": "internal-2027-I-option-put-call-parity-a",
+          "letter": "a",
+          "summary": "Giải thích put–call parity European bằng các danh mục sao chép và cash flows khớp từng trạng thái.|Explain European put–call parity using replicating portfolios and statewise cash flows.",
+          "source": "https://www.cfainstitute.org/sites/default/files/2027levelitopicoutline_online.pdf",
+          "pdfPage": 24,
+          "sections": [
+            "d09-match",
+            "d09-portfolios",
+            "d09-solve",
+            "d09-synthetics",
+            "d09-arbitrage",
+            "d09-income",
+            "d09-execution"
+          ],
+          "concepts": [
+            "d09-matched",
+            "d09-protective",
+            "d09-fiduciary",
+            "d09-parity",
+            "d09-syntheticcall",
+            "d09-syntheticput",
+            "d09-spread",
+            "d09-income"
+          ],
+          "formulas": [
+            "d09-spot-parity",
+            "d09-put-price",
+            "d09-call-price",
+            "d09-prepaid-parity",
+            "d09-surplus"
+          ],
+          "examples": [
+            "d09-case-portfolios",
+            "d09-case-arb",
+            "d09-case-dividend",
+            "d09-case-execution"
+          ],
+          "questions": [
+            "d09-q01",
+            "d09-q02",
+            "d09-q03",
+            "d09-q04",
+            "d09-q05",
+            "d09-q06",
+            "d09-q07",
+            "d09-q08",
+            "d09-q09",
+            "d09-q10",
+            "d09-q11",
+            "d09-q12"
+          ],
+          "status": {
+            "content": "developed",
+            "numerical": "see-regression-evidence; not-independently-validated",
+            "academic": "not-independently-reviewed",
+            "browser": "see-module-checkpoint",
+            "coverage": "internally-mapped"
+          },
+          "lesson": "derivatives/option-put-call-parity"
+        },
+        {
+          "internalId": "internal-2027-I-option-put-call-parity-b",
+          "letter": "b",
+          "summary": "Giải thích put–call forward parity và mối liên hệ giữa option premiums với giá trị forward.|Explain put–call forward parity and the link between option premiums and forward value.",
+          "source": "https://www.cfainstitute.org/sites/default/files/2027levelitopicoutline_online.pdf",
+          "pdfPage": 24,
+          "sections": [
+            "d09-forward",
+            "d09-forward-synthetic",
+            "d09-fwd-case",
+            "d09-fx",
+            "d09-execution"
+          ],
+          "concepts": [
+            "d09-forward",
+            "d09-syntheticforward",
+            "d09-forwardmoney",
+            "d09-fx",
+            "d09-spread"
+          ],
+          "formulas": [
+            "d09-synthetic-payoff",
+            "d09-forward-parity",
+            "d09-forward-implied",
+            "d09-fx-parity"
+          ],
+          "examples": [
+            "d09-case-dividend",
+            "d09-case-forward",
+            "d09-case-fx",
+            "d09-case-execution"
+          ],
+          "questions": [
+            "d09-q13",
+            "d09-q14",
+            "d09-q15",
+            "d09-q16",
+            "d09-q17",
+            "d09-q18",
+            "d09-q19",
+            "d09-q20",
+            "d09-q21",
+            "d09-q22",
+            "d09-q23",
+            "d09-q24"
+          ],
+          "status": {
+            "content": "developed",
+            "numerical": "see-regression-evidence; not-independently-validated",
+            "academic": "not-independently-reviewed",
+            "browser": "see-module-checkpoint",
+            "coverage": "internally-mapped"
+          },
+          "lesson": "derivatives/option-put-call-parity"
+        }
+      ],
+      "validation": {
+        "schema": "see-tests/curriculum-modules.test.cjs",
+        "numerical": "tests/derivatives-foundations-numerics.test.cjs + tests/derivatives-carry-forward-numerics.test.cjs + tests/derivatives-futures-swaps-numerics.test.cjs + tests/derivatives-options-numerics.test.cjs; sampled question and case recomputations, not independent academic validation",
+        "academic": "pending-independent-review",
+        "browser": "see-CURRICULUM-ROADMAP.md"
+      }
+    },
+    {
+      "level": "I",
+      "subject": "derivatives",
+      "module": "Valuing a Derivative Using a One-Period Binomial Model",
+      "lesson": "derivatives/derivative-binomial-one-period",
+      "source": "https://www.cfainstitute.org/sites/default/files/2027levelitopicoutline_online.pdf",
+      "pdfPage": 24,
+      "errataSource": "https://www.cfainstitute.org/sites/default/files/2027-cfa-program-level-1-errata-notice.pdf",
+      "outcomes": [
+        {
+          "internalId": "internal-2027-I-derivative-binomial-one-period-a",
+          "letter": "a",
+          "summary": "Giải thích và thực hiện định giá derivative bằng danh mục sao chép trong mô hình binomial một kỳ.|Explain and implement derivative valuation with a replicating portfolio in a one-period binomial market.",
+          "source": "https://www.cfainstitute.org/sites/default/files/2027levelitopicoutline_online.pdf",
+          "pdfPage": 24,
+          "sections": [
+            "d10-market",
+            "d10-noarb",
+            "d10-payoffs",
+            "d10-delta",
+            "d10-bank",
+            "d10-hedge",
+            "d10-time",
+            "d10-income",
+            "d10-limits"
+          ],
+          "concepts": [
+            "d10-states",
+            "d10-growth",
+            "d10-noarb",
+            "d10-delta",
+            "d10-bank",
+            "d10-replica",
+            "d10-hedged",
+            "d10-income",
+            "d10-exercise"
+          ],
+          "formulas": [
+            "d10-growth",
+            "d10-delta",
+            "d10-bank",
+            "d10-value",
+            "d10-known-div",
+            "d10-american"
+          ],
+          "examples": [
+            "d10-case-call",
+            "d10-case-put",
+            "d10-case-invalid",
+            "d10-case-div",
+            "d10-case-exercise"
+          ],
+          "questions": [
+            "d10-q01",
+            "d10-q02",
+            "d10-q03",
+            "d10-q04",
+            "d10-q05",
+            "d10-q06",
+            "d10-q07",
+            "d10-q08",
+            "d10-q09",
+            "d10-q10",
+            "d10-q11",
+            "d10-q12"
+          ],
+          "status": {
+            "content": "developed",
+            "numerical": "see-regression-evidence; not-independently-validated",
+            "academic": "not-independently-reviewed",
+            "browser": "see-module-checkpoint",
+            "coverage": "internally-mapped"
+          },
+          "lesson": "derivatives/derivative-binomial-one-period"
+        },
+        {
+          "internalId": "internal-2027-I-derivative-binomial-one-period-b",
+          "letter": "b",
+          "summary": "Giải thích risk-neutral pricing và phân biệt pricing weights với xác suất thực tế hoặc khẩu vị rủi ro.|Explain risk-neutral pricing and distinguish pricing weights from physical probabilities or investor risk preferences.",
+          "source": "https://www.cfainstitute.org/sites/default/files/2027levelitopicoutline_online.pdf",
+          "pdfPage": 24,
+          "sections": [
+            "d10-noarb",
+            "d10-prob",
+            "d10-physical",
+            "d10-time",
+            "d10-income",
+            "d10-limits"
+          ],
+          "concepts": [
+            "d10-noarb",
+            "d10-rn",
+            "d10-physical",
+            "d10-stateprice",
+            "d10-income"
+          ],
+          "formulas": [
+            "d10-weight",
+            "d10-rn-value",
+            "d10-stateprice",
+            "d10-known-div"
+          ],
+          "examples": [
+            "d10-case-put",
+            "d10-case-belief",
+            "d10-case-invalid",
+            "d10-case-div",
+            "d10-case-exercise"
+          ],
+          "questions": [
+            "d10-q13",
+            "d10-q14",
+            "d10-q15",
+            "d10-q16",
+            "d10-q17",
+            "d10-q18",
+            "d10-q19",
+            "d10-q20",
+            "d10-q21",
+            "d10-q22",
+            "d10-q23",
+            "d10-q24"
+          ],
+          "status": {
+            "content": "developed",
+            "numerical": "see-regression-evidence; not-independently-validated",
+            "academic": "not-independently-reviewed",
+            "browser": "see-module-checkpoint",
+            "coverage": "internally-mapped"
+          },
+          "lesson": "derivatives/derivative-binomial-one-period"
+        }
+      ],
+      "validation": {
+        "schema": "see-tests/curriculum-modules.test.cjs",
+        "numerical": "tests/derivatives-foundations-numerics.test.cjs + tests/derivatives-carry-forward-numerics.test.cjs + tests/derivatives-futures-swaps-numerics.test.cjs + tests/derivatives-options-numerics.test.cjs; sampled question and case recomputations, not independent academic validation",
         "academic": "pending-independent-review",
         "browser": "see-CURRICULUM-ROADMAP.md"
       }

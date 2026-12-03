@@ -648,23 +648,23 @@ window.CFA_CURRICULUM_AUDIT={
         {
           "key": "derivatives-module-8",
           "title": "Định giá option|Pricing and Valuation of Options",
-          "status": "partial",
-          "unit": "options-greeks",
-          "next": "Có overview nhưng chưa có module2027 chuyên biệt và ánh xạ LOS đầy đủ.|Legacy overview exists;dedicated2027 module and complete LOS mapping remain pending."
+          "status": "developed",
+          "unit": "option-pricing-valuation",
+          "next": "Đã phát triển và map nội bộ;thi thử và kiểm định độc lập còn cần.|Developed and internally mapped;mocks and independent validation remain."
         },
         {
           "key": "derivatives-module-9",
           "title": "Put–call parity|Option Replication Using Put–Call Parity",
-          "status": "partial",
-          "unit": "options-greeks",
-          "next": "Có overview nhưng chưa có module2027 chuyên biệt và ánh xạ LOS đầy đủ.|Legacy overview exists;dedicated2027 module and complete LOS mapping remain pending."
+          "status": "developed",
+          "unit": "option-put-call-parity",
+          "next": "Đã phát triển và map nội bộ;thi thử và kiểm định độc lập còn cần.|Developed and internally mapped;mocks and independent validation remain."
         },
         {
           "key": "derivatives-module-10",
           "title": "Mô hình nhị thức một kỳ|Valuing a Derivative Using a One-Period Binomial Model",
-          "status": "gap",
-          "unit": "options-greeks",
-          "next": "Có overview nhưng chưa có module2027 chuyên biệt và ánh xạ LOS đầy đủ.|Legacy overview exists;dedicated2027 module and complete LOS mapping remain pending."
+          "status": "developed",
+          "unit": "derivative-binomial-one-period",
+          "next": "Đã phát triển và map nội bộ;thi thử và kiểm định độc lập còn cần.|Developed and internally mapped;mocks and independent validation remain."
         }
       ]
     },
@@ -775,5 +775,5 @@ window.CFA_CURRICULUM_AUDIT={
     "psm": "https://www.cfainstitute.org/programs/cfa-program/candidate-resources/practical-skills-modules",
     "errata": "https://www.cfainstitute.org/programs/candidate-resources/submit-errata"
   },
-  "stage": "batch-75"
+  "stage": "batch-78"
 };

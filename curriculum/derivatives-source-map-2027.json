@@ -2,7 +2,7 @@
   "year": 2027,
   "level": "I",
   "checkedOn": "2026-12-03",
-  "scope": "First7 of10 dedicated Level I Derivatives modules developed through Batch75:15 of22 original outcomes internally mapped;remaining3 modules/7 outcomes pending. Not independent academic validation or exam readiness.",
+  "scope": "All10 dedicated Level I Derivatives modules developed through Batch78:22 of22 original outcomes internally mapped. Internal development/mapping is not independent academic validation,exam readiness or passing probability.",
   "sources": {
     "outline": {
       "title": "2027 Level I Topic Outline",
@@ -139,9 +139,11 @@
         "outline",
         "errata"
       ],
-      "development": "pending-dedicated-module",
-      "lesson": null,
-      "legacyOverview": "options-greeks"
+      "development": "developed-and-internally-mapped",
+      "lesson": "option-pricing-valuation",
+      "legacyOverview": "options-greeks",
+      "background2026": "https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/pricing-valuation-options",
+      "backgroundUse": "2026 conceptual support;2027 scope and December2026 errata checked separately3December2026."
     },
     {
       "position": 9,
@@ -152,9 +154,11 @@
         "outline",
         "errata"
       ],
-      "development": "pending-dedicated-module",
-      "lesson": null,
-      "legacyOverview": "options-greeks"
+      "development": "developed-and-internally-mapped",
+      "lesson": "option-put-call-parity",
+      "legacyOverview": "options-greeks",
+      "background2026": "https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/option-replication-using-put-call-parity",
+      "backgroundUse": "2026 conceptual support;2027 scope and December2026 errata checked separately3December2026."
     },
     {
       "position": 10,
@@ -165,9 +169,11 @@
         "outline",
         "errata"
       ],
-      "development": "pending-dedicated-module",
-      "lesson": null,
-      "legacyOverview": "options-greeks"
+      "development": "developed-and-internally-mapped",
+      "lesson": "derivative-binomial-one-period",
+      "legacyOverview": "options-greeks",
+      "background2026": "https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/valuing-derivative-one-period-binomial-model",
+      "backgroundUse": "2026 conceptual support;2027 scope and December2026 errata checked separately3December2026."
     }
   ],
   "corrections": [
@@ -181,14 +187,14 @@
       "correction": "No module1–3-specific entries found in December2026 notice47pages,checked2December. All examples are original and independently recomputed."
     },
     {
-      "key": "parity-caption-pending",
+      "key": "parity-caption-applied",
       "module": 9,
-      "correction": "December2026 erratap41 swaps exhibit1/3 captions. Apply when dedicated parity module is authored;not yet developed."
+      "correction": "December2026 errata physicalp41:curriculumpp204–205 captions Exhibit1=Portfolio2 protective put payoff,Exhibit3=two-portfolio comparison. Original lesson consistently labels protective put=stock+put and fiduciary call=call+K cash claim;no copied exhibits or swapped labels."
     },
     {
-      "key": "binomial-reference-pending",
+      "key": "binomial-reference-applied",
       "module": 10,
-      "correction": "December2026 erratap41 changes equation references7 to10. Apply during dedicated binomial development;not yet developed."
+      "correction": "December2026 errata physicalp41:curriculumpp234–235 referencesEquation7 should beEquation10 for risk-neutral probability. Original module uses its own stable formula IDs,d10-weight andd10-rn-value,and verifies gross-step growth rather than annual-rate substitution."
     },
     {
       "key": "carry-forward-errata-check",
@@ -205,6 +211,15 @@
         7
       ],
       "correction": "December2026 notice47pages checked3December2026;no module6/7-specific entries found. Preserve singular Interest Rate in the exact2027 module7 title despite plural Rates on its2026 refresher page. Original examples recomputed;known coupon timing,single-curve assumptions and100-minus-rate direction made explicit."
+    },
+    {
+      "key": "options-parity-binomial-review",
+      "modules": [
+        8,
+        9,
+        10
+      ],
+      "correction": "Checked3December2026 against December2026 notice47pages. No module8 entry. Original content qualifies European residual time value,negative-rate bounds,maturity and modeled holding costs;separates forward current value from standalone expiry payoff;rejects invalid binomial weights instead of clamping. All cases independently recomputed internally,not academic certification."
     }
   ]
 }
