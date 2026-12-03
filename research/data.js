@@ -1933,6 +1933,241 @@ window.CFA_RESEARCH_DATA={
       "cat": "finance",
       "sourceType": "original",
       "decision": ""
+    },
+    {
+      "id": "consumption-capm",
+      "title": "Consumption CAPM|CAPM dựa trên tiêu dùng",
+      "author": "Douglas Breeden; Robert Lucas; Mark Rubinstein",
+      "year": 1979,
+      "nobel": null,
+      "summary": "Assets that pay poorly when consumption is low can require a risk premium because they fail to hedge marginal utility.|Tài sản trả thấp khi tiêu dùng thấp có thể cần phần bù rủi ro vì không phòng hộ lợi ích cận biên.",
+      "mechanism": "For an unconstrained investor with time-separable expected utility and an interior optimum, the stochastic discount factor is the discounted ratio of marginal utilities. Expected excess returns depend negatively on their covariance with that factor. With CRRA utility the factor rises when consumption growth falls; consumption risk rather than market beta alone determines pricing in the benchmark.|Với nhà đầu tư không bị ràng buộc, lợi ích kỳ vọng tách theo thời gian và nghiệm nội, nhân tố chiết khấu ngẫu nhiên là tỷ lệ lợi ích cận biên có chiết khấu. Lợi suất vượt trội kỳ vọng phụ thuộc âm vào hiệp phương sai với nhân tố đó. Với CRRA, nhân tố tăng khi tăng trưởng tiêu dùng giảm; rủi ro tiêu dùng thay vì chỉ beta thị trường quyết định định giá trong chuẩn.",
+      "formula": "1=Eₜ[mₜ₊₁Rₜ₊₁]; m=δ(Cₜ₊₁/Cₜ)^(-γ); E(Rᵢ)−Rf=−Cov(m,Rᵢ)/E(m) (gross returns)",
+      "variables": "Two equally probable states have m=.8 and 1.1, and a gross asset return of 1.5 and .7272727 respectively. E(mR)=1, E(m)=.95, Rf=1/.95≈1.05263, E(R)=1.11364; premium≈6.10 pp. The asset pays less when marginal utility is high. δ denotes subjective discounting and γ risk aversion.|Hai trạng thái cùng xác suất có m=0,8 và 1,1, lợi suất gộp tài sản lần lượt 1,5 và 0,7272727. E(mR)=1, E(m)=0,95, Rf≈1,05263, E(R)=1,11364; phần bù≈6,10 điểm %. Tài sản trả thấp khi lợi ích cận biên cao. δ là chiết khấu chủ quan và γ là ngại rủi ro.",
+      "evidence": "Mehra and Prescott (1985) find US equity and bill average returns difficult to reconcile with restrictions from a standard class of consumption-based equilibrium models. This equity-premium puzzle motivates richer preferences and market structures, rather than disproving every SDF model.|Mehra và Prescott (1985) ghi nhận lợi suất cổ phiếu và tín phiếu Mỹ khó phù hợp ràng buộc của một lớp mô hình cân bằng tiêu dùng chuẩn. Nghịch lý phần bù cổ phiếu thúc đẩy sở thích và cấu trúc thị trường phong phú hơn, không bác bỏ mọi mô hình SDF.",
+      "application": "Consider whether an asset hedges recession-state consumption needs and assess macroeconomic risk alongside conventional beta.|Xét tài sản có phòng hộ nhu cầu tiêu dùng khi suy thoái không và đánh giá rủi ro vĩ mô bên cạnh beta.",
+      "criticism": "Aggregate consumption is imperfectly measured; heterogeneous households, borrowing constraints and nonseparable preferences change the pricing kernel. State prices are model dependent.|Tiêu dùng tổng hợp đo không hoàn hảo; khác biệt hộ, hạn chế vay và sở thích không tách được làm thay đổi nhân tố định giá. Giá trạng thái phụ thuộc mô hình.",
+      "publication": "Breeden (1979), An Intertemporal Asset Pricing Model with Stochastic Consumption and Investment Opportunities",
+      "url": "https://doi.org/10.1016/0304-405X(79)90016-3",
+      "references": [
+        {
+          "title": "Mehra & Prescott (1985), The Equity Premium: A Puzzle",
+          "url": "https://www.sciencedirect.com/science/article/pii/0304393285900613",
+          "type": "Empirical challenge"
+        }
+      ],
+      "related": [
+        "capm",
+        "life-cycle",
+        "permanent-income",
+        "intertemporal-capm"
+      ],
+      "cat": "finance",
+      "sourceType": "original",
+      "decision": ""
+    },
+    {
+      "id": "intertemporal-capm",
+      "title": "Intertemporal CAPM (ICAPM)|CAPM liên thời gian",
+      "author": "Robert C. Merton",
+      "year": 1973,
+      "nobel": null,
+      "summary": "Investors care about future investment opportunities as well as current portfolio returns.|Nhà đầu tư quan tâm cơ hội đầu tư tương lai bên cạnh lợi suất danh mục hiện tại.",
+      "mechanism": "A continuous-time dynamic portfolio problem allows interest rates or other state variables to alter future opportunities. Investors may hold hedging portfolios against adverse changes in these states. In equilibrium, risk premiums can reflect market covariance and covariance with state-variable innovations; the factor prices depend on the model.|Bài toán danh mục động thời gian liên tục cho phép lãi suất hoặc biến trạng thái khác đổi cơ hội tương lai. Nhà đầu tư có thể giữ danh mục phòng hộ thay đổi bất lợi. Trong cân bằng, phần bù phản ánh hiệp phương sai thị trường và đổi mới biến trạng thái; giá nhân tố phụ thuộc mô hình.",
+      "formula": "Illustrative factor representation E(Rᵢ)−Rf=βᵢMλM+Σβᵢkλk",
+      "variables": "Assume market premium=6%, hedging-factor premium=−2%, market loading=1 and hedge loading=.5. Excess return=6−1=5%; with Rf=3%, expected return=8%. These arbitrary factor premiums illustrate the representation, not a calibrated Merton equilibrium.|Giả định phần bù thị trường=6%, nhân tố phòng hộ=−2%, hệ số thị trường=1 và phòng hộ=0,5. Lợi suất vượt trội=5%; Rf=3% cho lợi suất kỳ vọng=8%. Phần bù giả định minh họa biểu diễn, không phải cân bằng Merton hiệu chỉnh.",
+      "evidence": "Fama (1991) reviews intertemporal and consumption-based pricing tests and the joint problem of choosing state variables and expected-return benchmarks. Factor regressions alone do not identify intertemporal hedging demand.|Fama (1991) tổng quan kiểm định định giá liên thời gian và tiêu dùng, cùng vấn đề đồng thời chọn biến trạng thái và chuẩn lợi suất. Hồi quy nhân tố không tự nhận dạng cầu phòng hộ liên thời gian.",
+      "application": "Assess long-horizon exposure to changing rates, labor income and reinvestment opportunities, distinguishing hedging motives from one-period mean–variance optimization.|Đánh giá phơi nhiễm dài hạn với lãi suất, thu nhập lao động và cơ hội tái đầu tư thay đổi; phân biệt động cơ phòng hộ với tối ưu trung bình–phương sai một kỳ.",
+      "criticism": "State-variable selection, estimation noise and incomplete markets limit empirical implementation. Not every multifactor regression is a structural ICAPM.|Chọn biến trạng thái, nhiễu ước lượng và thị trường không đầy đủ giới hạn ứng dụng. Không phải mọi hồi quy đa nhân tố đều là ICAPM cấu trúc.",
+      "publication": "Merton (1973), An Intertemporal Capital Asset Pricing Model",
+      "url": "https://doi.org/10.2307/2978688",
+      "references": [
+        {
+          "title": "Fama (1991), Efficient Capital Markets II",
+          "url": "https://onlinelibrary.wiley.com/doi/10.1111/j.1540-6261.1991.tb04636.x",
+          "type": "Research review"
+        }
+      ],
+      "related": [
+        "capm",
+        "consumption-capm",
+        "apt"
+      ],
+      "cat": "finance",
+      "sourceType": "original",
+      "decision": ""
+    },
+    {
+      "id": "bsm",
+      "title": "Black–Scholes–Merton Option Pricing|Định giá quyền chọn Black–Scholes–Merton",
+      "author": "Fischer Black; Myron Scholes; Robert C. Merton",
+      "year": 1973,
+      "nobel": 1997,
+      "summary": "Dynamic replication and no-arbitrage yield a benchmark for European options under specified diffusion and trading assumptions.|Sao chép động và không arbitrage cho chuẩn quyền chọn châu Âu dưới giả định khuếch tán và giao dịch xác định.",
+      "mechanism": "Assume a lognormal underlying price process with constant volatility, constant continuously compounded risk-free rate, continuous frictionless trading and no arbitrage. A delta-hedged position eliminates local diffusion risk. Under the risk-neutral measure the option is the discounted expected payoff; the real-world expected stock return is not an input. The formulas below allow constant continuous dividend yield q.|Giả định giá cơ sở lognormal với biến động không đổi, lãi phi rủi ro ghép liên tục cố định, giao dịch liên tục không ma sát và không arbitrage. Vị thế phòng hộ delta loại rủi ro khuếch tán cục bộ. Dưới xác suất trung lập rủi ro, quyền chọn là hiện giá khoản chi trả kỳ vọng; lợi suất cổ phiếu thực không phải đầu vào. Công thức cho suất cổ tức liên tục q cố định.",
+      "formula": "C=S e^(−qT)N(d₁)−K e^(−rT)N(d₂); P=C−S e^(−qT)+K e^(−rT); d₁=[ln(S/K)+(r−q+σ²/2)T]/(σ√T); d₂=d₁−σ√T",
+      "variables": "S=100, K=100, T=1 year, r=5%, q=0, σ=20% annualized: d₁=.35, d₂=.15, call≈10.45, put≈5.57. N is the standard normal CDF. Put-call parity C−P≈4.88. European exercise only.|S=100, K=100, T=1 năm, r=5%, q=0, σ=20% theo năm: d₁=0,35, d₂=0,15, call≈10,45, put≈5,57. N là hàm phân phối tích lũy chuẩn. Ngang giá put-call C−P≈4,88. Chỉ thực hiện kiểu châu Âu.",
+      "evidence": "The San Francisco Fed (1998) explains the replication insight behind the 1997 award. Market practice uses implied volatility surfaces because a single constant volatility generally fails to fit all strikes and maturities. The benchmark is not an empirical guarantee of the quoted price.|Fed San Francisco (1998) giải thích ý tưởng sao chép của giải 1997. Thực tế dùng bề mặt biến động hàm ý vì một mức biến động cố định thường không khớp mọi giá thực hiện và kỳ hạn. Chuẩn không bảo đảm giá giao dịch.",
+      "application": "Calculate an illustrative European option value and compare sensitivities to volatility, rates, dividend yield and time; separate model valuation from executable quotes.|Tính giá minh họa quyền chọn châu Âu và so độ nhạy biến động, lãi suất, cổ tức và thời gian; tách định giá mô hình khỏi báo giá thực thi.",
+      "criticism": "Jumps, discrete hedging, liquidity, stochastic volatility and early exercise can invalidate the benchmark. Fischer Black contributed foundational work but died before the 1997 award to Merton and Scholes.|Bước nhảy, phòng hộ rời rạc, thanh khoản, biến động ngẫu nhiên và thực hiện sớm có thể làm chuẩn không phù hợp. Fischer Black có đóng góp nền tảng nhưng qua đời trước giải 1997 trao cho Merton và Scholes.",
+      "publication": "Black & Scholes (1973), The Pricing of Options and Corporate Liabilities",
+      "url": "https://doi.org/10.1086/260062",
+      "references": [
+        {
+          "title": "San Francisco Fed — The 1997 Nobel Prize in Economics",
+          "url": "https://www.frbsf.org/research-and-insights/publications/economic-letter/1998/02/the-1997-nobel-prize-in-economics/",
+          "type": "Official explanatory reference"
+        }
+      ],
+      "related": [
+        "capm",
+        "apt",
+        "intertemporal-capm"
+      ],
+      "cat": "finance",
+      "sourceType": "original",
+      "decision": ""
+    },
+    {
+      "id": "modigliani-miller",
+      "title": "Modigliani–Miller Capital Structure|Lý thuyết cấu trúc vốn Modigliani–Miller",
+      "author": "Franco Modigliani; Merton Miller",
+      "year": 1958,
+      "nobel": 1990,
+      "summary": "Under restrictive frictionless conditions, financing mix alone does not alter firm value; corporate taxes change the benchmark.|Dưới điều kiện không ma sát chặt, chỉ thay cơ cấu tài trợ không đổi giá trị doanh nghiệp; thuế doanh nghiệp đổi chuẩn.",
+      "mechanism": "With identical operating cash flows and risk, no taxes, distress costs or information frictions, investors can reproduce leverage independently. No-arbitrage gives equal firm values and equity becomes riskier with leverage. With corporate tax only and permanent fixed debt whose shield can be fully used and discounted at debt cost, the standard extension adds a tax shield.|Với dòng tiền vận hành và rủi ro giống nhau, không thuế, chi phí kiệt quệ hay ma sát thông tin, nhà đầu tư có thể tái tạo đòn bẩy. Không arbitrage cho giá trị bằng nhau và vốn cổ phần rủi ro hơn khi tăng nợ. Chỉ có thuế doanh nghiệp và nợ cố định vĩnh viễn, lá chắn sử dụng đầy đủ và chiết khấu theo chi phí nợ, mở rộng chuẩn cộng lá chắn thuế.",
+      "formula": "No tax: VL=VU; rE=rU+(rU−rD)D/E. Corporate-tax benchmark: VL=VU+TcD; rE=rU+(rU−rD)(1−Tc)D/E",
+      "variables": "VU=100, D=40, rU=10%, rD=5%. No tax: E=60, rE=13.33%, WACC=10%. With Tc=25% and permanent debt, VL=110, E=70, rE≈12.14%, after-tax WACC≈9.09%. Use market-value weights and consistent assumptions.|VU=100, D=40, rU=10%, rD=5%. Không thuế: E=60, rE=13,33%, WACC=10%. Với Tc=25% và nợ vĩnh viễn, VL=110, E=70, rE≈12,14%, WACC sau thuế≈9,09%. Dùng trọng số giá trị thị trường và giả định nhất quán.",
+      "evidence": "Myers (1984) discusses why taxes alone cannot explain observed capital structure and reviews competing theories. MM is a theoretical benchmark; observed leverage-value correlations need not identify causal effects.|Myers (1984) bàn vì sao chỉ thuế không giải thích cơ cấu vốn quan sát và tổng quan lý thuyết cạnh tranh. MM là chuẩn lý thuyết; tương quan đòn bẩy–giá trị không tự nhận dạng nhân quả.",
+      "application": "Separate operating enterprise value from financing effects and test leverage assumptions when calculating cost of capital or APV.|Tách giá trị hoạt động khỏi tác động tài trợ và kiểm tra giả định đòn bẩy khi tính chi phí vốn hay APV.",
+      "criticism": "Personal taxes, distress, covenants, issuance costs, imperfect information and variable debt change the conclusion. The tax-only result is not an instruction to maximize debt.|Thuế cá nhân, kiệt quệ, điều khoản nợ, chi phí phát hành, thông tin không hoàn hảo và nợ biến đổi làm thay đổi kết luận. Kết quả chỉ thuế không phải chỉ dẫn tối đa hóa nợ.",
+      "publication": "Modigliani & Miller (1958), The Cost of Capital, Corporation Finance and the Theory of Investment",
+      "url": "https://doi.org/10.2307/1809766",
+      "references": [
+        {
+          "title": "Modigliani & Miller (1963), Corporate Income Taxes and the Cost of Capital: A Correction",
+          "url": "https://doi.org/10.2307/1809167",
+          "type": "Original tax extension"
+        },
+        {
+          "title": "Myers (1984), The Capital Structure Puzzle",
+          "url": "https://www.nber.org/papers/w1393",
+          "type": "Research review"
+        }
+      ],
+      "related": [
+        "tradeoff",
+        "pecking-order",
+        "dividend-irrelevance",
+        "capm"
+      ],
+      "cat": "finance",
+      "sourceType": "original",
+      "decision": ""
+    },
+    {
+      "id": "tradeoff",
+      "title": "Static Trade-off Theory|Lý thuyết đánh đổi cấu trúc vốn",
+      "author": "Stewart Myers; earlier tax and distress research",
+      "year": 1984,
+      "nobel": null,
+      "summary": "An interior target debt level may balance incremental tax benefits against incremental expected financial distress costs.|Mức nợ mục tiêu nội có thể cân bằng lợi ích thuế tăng thêm với chi phí kiệt quệ tài chính kỳ vọng tăng thêm.",
+      "mechanism": "Debt can create tax shields but rising fixed obligations raise expected distress costs, including indirect losses of customers, investment and flexibility. At an interior optimum with differentiable concave net benefits, marginal shield equals marginal expected distress cost; agency and other effects can extend the model.|Nợ tạo lá chắn thuế nhưng nghĩa vụ cố định tăng làm chi phí kiệt quệ kỳ vọng tăng, gồm mất khách hàng, đầu tư và linh hoạt. Tại nghiệm nội với lợi ích ròng khả vi lõm, lá chắn cận biên bằng chi phí kiệt quệ cận biên; đại diện và tác động khác mở rộng mô hình.",
+      "formula": "Illustrative VL(D)=VU+TcD−PV(expected distress costs); interior dVL/dD=0",
+      "variables": "VU=100, Tc=.25, illustrative PV distress=.005D², feasible D∈[0,60]. D*=25; value=100+6.25−3.125=103.125. At D=50 value=100. Coefficient .005 is invented for teaching, not a calibrated distress estimate.|VU=100, Tc=0,25, hiện giá kiệt quệ minh họa=0,005D², D khả thi từ 0 đến 60. D*=25; giá trị=103,125. Tại D=50 giá trị=100. Hệ số 0,005 là giả định giảng dạy, không phải ước lượng thực.",
+      "evidence": "Shyam-Sunder and Myers (1999) compare a target-adjustment model with financing-deficit behavior; their sample favors the latter. Chirinko and Singha (2000) question the power of the proposed tests to distinguish theories. Neither establishes a universal optimal debt ratio.|Shyam-Sunder và Myers (1999) so mô hình điều chỉnh mục tiêu với hành vi thâm hụt tài trợ; mẫu của họ nghiêng về mô hình sau. Chirinko và Singha (2000) nghi ngờ khả năng phân biệt của kiểm định. Không nghiên cứu nào xác lập tỷ lệ nợ tối ưu phổ quát.",
+      "application": "Compare alternative financing structures under tax capacity, covenant, liquidity and distress scenarios rather than minimizing WACC mechanically.|So cấu trúc tài trợ theo khả năng dùng thuế, covenant, thanh khoản và kịch bản kiệt quệ thay vì tối thiểu WACC máy móc.",
+      "criticism": "Distress probabilities and indirect costs are hard to estimate; adjustment costs and time-varying targets complicate static tests.|Xác suất kiệt quệ và chi phí gián tiếp khó ước lượng; chi phí điều chỉnh và mục tiêu biến đổi theo thời gian làm kiểm định tĩnh phức tạp.",
+      "publication": "Myers (1984), The Capital Structure Puzzle",
+      "url": "https://www.nber.org/papers/w1393",
+      "references": [
+        {
+          "title": "Shyam-Sunder & Myers — Testing Static Trade-off Against Pecking Order",
+          "url": "https://www.nber.org/papers/w4722",
+          "type": "Empirical study"
+        },
+        {
+          "title": "Chirinko & Singha (2000), critical comment",
+          "url": "https://www.sciencedirect.com/science/article/abs/pii/S0304405X00000787",
+          "type": "Empirical critique"
+        }
+      ],
+      "related": [
+        "modigliani-miller",
+        "pecking-order",
+        "financial-accelerator",
+        "minsky"
+      ],
+      "cat": "finance",
+      "sourceType": "original",
+      "decision": ""
+    },
+    {
+      "id": "pecking-order",
+      "title": "Pecking Order Theory|Lý thuyết trật tự ưu tiên tài trợ",
+      "author": "Stewart Myers; Nicholas Majluf",
+      "year": 1984,
+      "nobel": null,
+      "summary": "Information asymmetry may lead firms to prefer internal financing, then relatively safe debt, then outside equity.|Bất cân xứng thông tin có thể khiến doanh nghiệp ưu tiên vốn nội bộ, sau đó nợ tương đối an toàn, cuối cùng cổ phần bên ngoài.",
+      "mechanism": "Managers may know more about existing asset value than outside investors. Equity issuance can transfer value away from incumbent shareholders when shares are undervalued; under the model, this can cause rejection of positive-NPV projects. Internal cash avoids issuance and debt may be less information-sensitive, subject to debt capacity.|Quản lý có thể biết giá trị tài sản hiện có hơn nhà đầu tư ngoài. Phát hành cổ phiếu khi bị định giá thấp có thể chuyển giá trị khỏi cổ đông cũ; trong mô hình, điều này có thể làm bỏ dự án NPV dương. Tiền nội bộ tránh phát hành và nợ có thể ít nhạy thông tin hơn, tùy khả năng vay.",
+      "formula": "Illustrative financing deficit=investment+payouts+other net cash needs−internal funds",
+      "variables": "Investment=90, payout=10, internal funds=60, no other net needs: deficit=40. If only 25 additional safe debt is feasible, remaining financing need=15. Equity or project adjustment may follow; the hierarchy is conditional, not mandatory.|Đầu tư=90, phân phối=10, vốn nội bộ=60, không nhu cầu khác: thâm hụt=40. Nếu chỉ vay thêm an toàn được 25, nhu cầu còn=15. Có thể phát hành cổ phần hoặc điều chỉnh dự án; thứ tự có điều kiện, không bắt buộc.",
+      "evidence": "Shyam-Sunder and Myers (1999) report strong explanatory power of financing deficits in their sample. Later studies and Chirinko–Singha's critique show that similar observed financing can arise from other mechanisms and tests may not discriminate well.|Shyam-Sunder và Myers (1999) ghi nhận sức giải thích mạnh của thâm hụt tài trợ trong mẫu. Nghiên cứu sau và phản biện Chirinko–Singha cho thấy tài trợ quan sát tương tự có thể do cơ chế khác và kiểm định khó phân biệt.",
+      "application": "Forecast financing deficits, debt headroom and dilution scenarios; distinguish signaling effects from underlying investment NPV.|Dự báo thâm hụt, dư địa nợ và pha loãng; tách tín hiệu khỏi NPV đầu tư cơ bản.",
+      "criticism": "Debt capacity, market timing, taxes and agency can reverse the ranking; a financing hierarchy does not itself identify management's motivation.|Khả năng vay, thời điểm thị trường, thuế và đại diện có thể đảo thứ tự; thứ tự tài trợ không tự nhận dạng động cơ quản lý.",
+      "publication": "Myers & Majluf (1984), Corporate Financing and Investment Decisions When Firms Have Information That Investors Do Not Have",
+      "url": "https://www.nber.org/papers/w1396",
+      "references": [
+        {
+          "title": "Shyam-Sunder & Myers — Testing Static Trade-off Against Pecking Order",
+          "url": "https://www.nber.org/papers/w4722",
+          "type": "Empirical study"
+        },
+        {
+          "title": "Chirinko & Singha (2000), critical comment",
+          "url": "https://www.sciencedirect.com/science/article/abs/pii/S0304405X00000787",
+          "type": "Empirical critique"
+        }
+      ],
+      "related": [
+        "tradeoff",
+        "modigliani-miller",
+        "lemons"
+      ],
+      "cat": "finance",
+      "sourceType": "original",
+      "decision": ""
+    },
+    {
+      "id": "dividend-irrelevance",
+      "title": "Dividend Irrelevance Theory|Lý thuyết cổ tức không ảnh hưởng giá trị",
+      "author": "Merton Miller; Franco Modigliani",
+      "year": 1961,
+      "nobel": 1990,
+      "summary": "With a fixed investment policy and frictionless markets, payout timing alone does not change shareholder wealth.|Với chính sách đầu tư cố định và thị trường không ma sát, chỉ thời điểm phân phối không đổi tài sản cổ đông.",
+      "mechanism": "Absent taxes, trading and issuance costs, information effects and agency conflicts, investors can create homemade dividends by selling shares or reinvest distributions. Higher payouts reduce retained financing or require equivalent new capital when investment is fixed; value does not rise simply because more cash is paid out.|Không thuế, chi phí giao dịch và phát hành, hiệu ứng thông tin và xung đột đại diện, nhà đầu tư có thể tạo cổ tức tự chế bằng bán cổ phần hoặc tái đầu tư phân phối. Chi trả cao giảm tài trợ giữ lại hoặc cần vốn mới tương đương khi đầu tư cố định; giá trị không tăng chỉ vì trả thêm tiền.",
+      "formula": "One-period value P₀=(D₁+P₁)/(1+rE); fixed investment and equivalent financing",
+      "variables": "If share value immediately before a cash payout is 100 and dividend is 5, the frictionless ex-dividend value is 95, holding other news fixed. Wealth after payout=95+5=100. This is an instantaneous benchmark, not a prediction of actual ex-date returns.|Nếu giá cổ phiếu ngay trước trả tiền là 100 và cổ tức 5, giá sau tách quyền không ma sát là 95, giữ tin khác cố định. Tài sản sau chi trả=95+5=100. Đây là chuẩn tức thời, không dự báo lợi suất ngày giao dịch thực.",
+      "evidence": "Miller and Modigliani (1961) derive irrelevance as a benchmark. Myers (1984) notes dividend announcements can carry information; an observed price response to unexpected payout changes does not isolate a pure distribution effect.|Miller và Modigliani (1961) suy ra tính không ảnh hưởng như chuẩn. Myers (1984) ghi nhận công bố cổ tức có thể chứa thông tin; phản ứng giá trước chi trả bất ngờ không tách riêng tác động phân phối thuần.",
+      "application": "Analyze dividend sustainability, cash flows and reinvestment opportunity; do not count the same distribution in both terminal value and cash flow.|Phân tích bền vững cổ tức, dòng tiền và cơ hội tái đầu tư; không tính hai lần cùng khoản phân phối trong giá trị cuối kỳ và dòng tiền.",
+      "criticism": "Taxes, clientele, signaling, agency costs, financing constraints and repurchase alternatives can make real payout choices consequential.|Thuế, nhóm nhà đầu tư, tín hiệu, chi phí đại diện, hạn chế tài trợ và mua lại cổ phiếu có thể khiến quyết định chi trả thực sự quan trọng.",
+      "publication": "Miller & Modigliani (1961), Dividend Policy, Growth, and the Valuation of Shares",
+      "url": "https://doi.org/10.1086/294442",
+      "references": [
+        {
+          "title": "Myers (1984), The Capital Structure Puzzle",
+          "url": "https://www.nber.org/papers/w1393",
+          "type": "Contextual research"
+        }
+      ],
+      "related": [
+        "modigliani-miller",
+        "pecking-order",
+        "emh"
+      ],
+      "cat": "finance",
+      "sourceType": "original",
+      "decision": ""
     }
   ],
   "prizes": [
@@ -2040,6 +2275,13 @@ window.CFA_RESEARCH_DATA={
       "title": "Rational expectations and macroeconomic policy analysis|Kỳ vọng hợp lý và phân tích chính sách vĩ mô",
       "topic": "new-classical",
       "url": "https://www.nobelprize.org/prizes/economic-sciences/1995/summary/"
+    },
+    {
+      "year": 1997,
+      "authors": "Robert C. Merton; Myron S. Scholes",
+      "title": "A new method to determine the value of derivatives|Phương pháp mới xác định giá trị công cụ phái sinh",
+      "topic": "bsm",
+      "url": "https://www.nobelprize.org/prizes/economic-sciences/1997/summary/"
     },
     {
       "year": 2001,
