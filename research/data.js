@@ -4339,6 +4339,222 @@ window.CFA_RESEARCH_DATA={
       ],
       "cat": "growth",
       "decision": ""
+    },
+    {
+      "id": "big-push",
+      "cat": "growth",
+      "title": "Big Push Theory|Lý thuyết cú hích lớn",
+      "author": "Paul Rosenstein-Rodan; Kevin Murphy, Andrei Shleifer & Robert Vishny",
+      "year": 1989,
+      "nobel": null,
+      "summary": "Coordinated investments may overcome demand spillovers and fixed costs that make isolated industrial investments unprofitable.|Đầu tư phối hợp có thể vượt qua ngoại tác cầu và chi phí cố định khiến đầu tư công nghiệp riêng lẻ không có lãi.",
+      "mechanism": "One factory pays wages that create demand for other factories. With increasing returns and complementary demand, both low-investment and high-investment equilibria can exist. Coordination is valuable only if the complementary projects actually generate net surplus.|Một nhà máy trả lương tạo cầu cho các nhà máy khác. Với lợi suất tăng và cầu bổ trợ, có thể tồn tại cân bằng đầu tư thấp và cao. Phối hợp chỉ có giá trị nếu dự án bổ trợ tạo thặng dư ròng.",
+      "formula": "Illustrative profit π_i = m(q₀ + s I_j) − F, I_j ∈ {0,1}",
+      "variables": "With margin m=2, base demand q₀=30, extra demand s=30 and fixed cost F=100, isolated profit is −40, coordinated profit is +20 per factory. This is a two-project illustration, not the original general equilibrium model.|Biên m=2, cầu cơ sở q₀=30, cầu bổ sung s=30 và chi phí cố định F=100: lợi nhuận riêng lẻ −40, phối hợp +20 mỗi nhà máy. Đây là minh họa hai dự án, không phải mô hình cân bằng tổng thể gốc.",
+      "evidence": "Murphy, Shleifer and Vishny formalize coordination failure in industrialization. The model establishes a possibility, not evidence that every industrial subsidy raises welfare.|Murphy, Shleifer và Vishny mô hình hóa thất bại phối hợp trong công nghiệp hóa. Mô hình chứng minh khả năng, không chứng minh mọi trợ cấp công nghiệp tăng phúc lợi.",
+      "application": "Evaluate infrastructure, supplier clusters and synchronized capacity decisions; compare the social benefits with fiscal costs and displacement of existing firms.|Đánh giá hạ tầng, cụm nhà cung cấp và quyết định công suất đồng bộ; so lợi ích xã hội với chi phí ngân sách và thay thế doanh nghiệp hiện hữu.",
+      "criticism": "Governments may choose poor projects; imported inputs, weak local demand and capacity constraints can destroy complementarities. Private coordination or phased experiments may be cheaper.|Chính phủ có thể chọn sai dự án; nhập khẩu đầu vào, cầu nội địa yếu và hạn chế công suất có thể phá tính bổ trợ. Phối hợp tư nhân hoặc thử nghiệm từng bước có thể rẻ hơn.",
+      "publication": "Murphy, Shleifer & Vishny (1989), Industrialization and the Big Push",
+      "url": "https://www.nber.org/papers/w2708",
+      "sourceType": "original",
+      "related": [
+        "lewis",
+        "creative-destruction"
+      ],
+      "references": [
+        {
+          "title": "Journal of Political Economy — published article",
+          "url": "https://www.journals.uchicago.edu/doi/10.1086/261641",
+          "type": "Bibliographic record"
+        }
+      ],
+      "decision": ""
+    },
+    {
+      "id": "poverty-trap",
+      "cat": "growth",
+      "title": "Poverty Traps|Bẫy nghèo",
+      "author": "Development economics literature; Aart Kraay & David McKenzie",
+      "year": 2014,
+      "nobel": null,
+      "summary": "Low resources may perpetuate low future resources through thresholds or self-reinforcing constraints, rather than merely slow growth.|Nguồn lực thấp có thể duy trì nguồn lực tương lai thấp qua ngưỡng hoặc ràng buộc tự củng cố, không chỉ tăng trưởng chậm.",
+      "mechanism": "Credit restrictions, malnutrition or fixed start-up costs may prevent a household from reaching a higher-productivity opportunity. A dynamic trap requires persistent dependence on initial conditions, not simply observing poverty twice.|Hạn chế tín dụng, suy dinh dưỡng hoặc chi phí khởi nghiệp cố định có thể ngăn hộ tiếp cận cơ hội năng suất cao. Bẫy động cần sự phụ thuộc lâu dài vào điều kiện ban đầu, không chỉ quan sát nghèo hai lần.",
+      "formula": "Illustrative wealth map wₜ₊₁ = 0.8wₜ+10 if wₜ<100; 0.8wₜ+40 otherwise",
+      "variables": "Low fixed point is 50 and high fixed point is 200; starting at 90 yields 82, at 110 yields 128. A one-time transfer crossing the threshold may change trajectory in this toy map. No empirical threshold is asserted.|Điểm cố định thấp 50, cao 200; bắt đầu 90 cho 82, bắt đầu 110 cho 128. Chuyển giao một lần vượt ngưỡng có thể đổi quỹ đạo trong mô hình minh họa. Không khẳng định ngưỡng thực nghiệm.",
+      "evidence": "Kraay and McKenzie review multiple proposed trap mechanisms and find that evidence varies by setting; persistent low income can also reflect low returns without multiple equilibria.|Kraay và McKenzie tổng quan nhiều cơ chế bẫy và cho thấy bằng chứng khác nhau theo bối cảnh; thu nhập thấp kéo dài cũng có thể do lợi suất thấp mà không có nhiều cân bằng.",
+      "application": "Test targeted capital, nutrition or credit interventions against a credible counterfactual; measure persistence after support ends.|Kiểm định hỗ trợ vốn, dinh dưỡng hoặc tín dụng có mục tiêu với đối chứng đáng tin cậy; đo tính bền vững sau khi hỗ trợ kết thúc.",
+      "criticism": "Thresholds can be heterogeneous, temporary or absent; selection and regression to the mean can mimic a trap. Transfers need not be cost-effective everywhere.|Ngưỡng có thể khác nhau, tạm thời hoặc không tồn tại; lựa chọn mẫu và hồi quy về trung bình có thể giả dạng bẫy. Chuyển giao không nhất thiết hiệu quả chi phí ở mọi nơi.",
+      "publication": "Kraay & McKenzie (2014), Do Poverty Traps Exist? Assessing the Evidence",
+      "url": "https://doi.org/10.1257/jep.28.3.127",
+      "sourceType": "review",
+      "related": [
+        "big-push",
+        "human-capital",
+        "lewis"
+      ],
+      "references": [],
+      "decision": ""
+    },
+    {
+      "id": "kuznets",
+      "cat": "growth",
+      "title": "Kuznets Curve|Đường cong Kuznets",
+      "author": "Simon Kuznets",
+      "year": 1955,
+      "nobel": 1971,
+      "summary": "The original hypothesis describes an inverted-U relationship between development and income inequality, not an inevitable path.|Giả thuyết gốc mô tả quan hệ chữ U ngược giữa phát triển và bất bình đẳng thu nhập, không phải con đường tất yếu.",
+      "mechanism": "Early structural transformation can widen wage gaps as workers shift from agriculture to industry. Later education, policy, labor-market changes and broader access to assets may reduce inequality. The mechanisms are distinct from the environmental Kuznets hypothesis.|Chuyển dịch cơ cấu ban đầu có thể tăng chênh lệch lương khi lao động rời nông nghiệp sang công nghiệp. Giáo dục, chính sách, thị trường lao động và tiếp cận tài sản rộng hơn về sau có thể giảm bất bình đẳng. Cơ chế khác giả thuyết Kuznets môi trường.",
+      "formula": "Illustrative G(x)=a+bx+cx², c<0; turning point x*=−b/(2c)",
+      "variables": "Let x=ln(income/income₀), a=.30, b=.12, c=−.03. The turning point is x=2 and G=.42; at x=1 or 3, G=.39. This illustrative Gini curve is meaningful only within a plausible income range.|Cho x=ln(thu nhập/thu nhập₀), a=0,30, b=0,12, c=−0,03. Điểm ngoặt x=2 và G=0,42; tại x=1 hoặc 3, G=0,39. Đường Gini minh họa chỉ có nghĩa trong miền thu nhập hợp lý.",
+      "evidence": "Kuznets's historical paper proposed the pattern from limited data. The Nobel award recognized his broader empirical growth research, not a universal curve. Cross-country and within-country paths need not agree.|Bài lịch sử của Kuznets đề xuất mẫu hình từ dữ liệu hạn chế. Nobel ghi nhận nghiên cứu tăng trưởng thực nghiệm rộng hơn, không phải đường cong phổ quát. Quỹ đạo giữa và trong quốc gia không nhất thiết giống nhau.",
+      "application": "Assess distributional outcomes alongside GDP growth; examine sector wages, top-income shares and tax-transfer changes.|Đánh giá phân phối cùng tăng trưởng GDP; xem lương theo ngành, tỷ trọng thu nhập nhóm đầu và thay đổi thuế-chuyển giao.",
+      "criticism": "An inverted U can reflect sample composition or omitted policy factors. Gini measures may hide top-income changes and cannot by themselves identify causality.|Chữ U ngược có thể phản ánh thành phần mẫu hoặc chính sách bỏ sót. Gini có thể che khuất biến động thu nhập nhóm đầu và không tự nhận dạng nhân quả.",
+      "publication": "Kuznets (1955), Economic Growth and Income Inequality",
+      "url": "https://www.jstor.org/stable/i304619",
+      "sourceType": "original",
+      "related": [
+        "lewis",
+        "human-capital"
+      ],
+      "references": [
+        {
+          "title": "Kuznets — Nobel lecture on modern economic growth",
+          "url": "https://www.nobelprize.org/prizes/economic-sciences/1971/kuznets/lecture/",
+          "type": "Primary source"
+        }
+      ],
+      "decision": ""
+    },
+    {
+      "id": "capability-approach",
+      "cat": "growth",
+      "title": "Capability Approach|Cách tiếp cận năng lực thực chất",
+      "author": "Amartya Sen; Martha Nussbaum",
+      "year": 1999,
+      "nobel": 1998,
+      "summary": "Development concerns people's real opportunities to pursue valued ways of living, not income or achieved outcomes alone.|Phát triển quan tâm cơ hội thực chất để con người theo đuổi cách sống có giá trị, không chỉ thu nhập hay kết quả đã đạt.",
+      "mechanism": "Resources are converted into feasible functionings through personal, social and environmental conditions. Capabilities are available choices; functionings are achieved states. Two people with equal income may have very different access to mobility, education or health.|Nguồn lực chuyển thành các trạng thái hoạt động khả thi qua điều kiện cá nhân, xã hội và môi trường. Năng lực là lựa chọn sẵn có; functioning là trạng thái đạt được. Hai người cùng thu nhập có thể khác xa về tiếp cận đi lại, giáo dục hoặc sức khỏe.",
+      "formula": "No universal scalar formula; illustrative accessible options ratio = feasible valued options / assessed options",
+      "variables": "If two households each have 4 assessed transport options and can genuinely use 3 versus 1, illustrative access is 75% versus 25%. This is a local indicator, not Sen's capability index or a complete welfare ranking.|Nếu hai hộ cùng có 4 phương án đi lại được đánh giá và thực sự dùng được 3 so với 1, tiếp cận minh họa 75% so với 25%. Đây là chỉ báo cục bộ, không phải chỉ số năng lực của Sen hay xếp hạng phúc lợi đầy đủ.",
+      "evidence": "The Stanford Encyclopedia explains the distinction between capabilities and functionings and the framework's normative role. Sen's 1998 award covers wider welfare economics contributions.|Stanford Encyclopedia giải thích khác biệt năng lực và functioning cùng vai trò chuẩn tắc. Nobel 1998 của Sen ghi nhận đóng góp rộng hơn cho kinh tế học phúc lợi.",
+      "application": "Evaluate affordability, accessibility and agency alongside income; do not infer equal opportunity from equal spending.|Đánh giá khả năng chi trả, tiếp cận và quyền tự quyết cùng thu nhập; không suy ra cơ hội ngang nhau từ chi tiêu ngang nhau.",
+      "criticism": "Choosing dimensions, weights and measurement thresholds is ethically and empirically difficult; a single composite index may conceal trade-offs.|Chọn chiều đo, trọng số và ngưỡng khó về đạo đức lẫn thực nghiệm; một chỉ số tổng hợp có thể che khuất đánh đổi.",
+      "publication": "Sen (1999), Development as Freedom — scholarly overview",
+      "url": "https://plato.stanford.edu/entries/capability-approach/",
+      "sourceType": "review",
+      "related": [
+        "human-capital",
+        "poverty-trap",
+        "kuznets"
+      ],
+      "references": [],
+      "decision": ""
+    },
+    {
+      "id": "institutions-development",
+      "cat": "growth",
+      "title": "Institutions and Long-Run Development|Thể chế và phát triển dài hạn",
+      "author": "Daron Acemoglu; Simon Johnson; James A. Robinson",
+      "year": 2001,
+      "nobel": 2024,
+      "summary": "Rules and enforcement shape incentives to invest, innovate and share economic opportunities; institutions may be endogenous to political power.|Quy tắc và thực thi định hình động lực đầu tư, đổi mới và chia sẻ cơ hội kinh tế; thể chế có thể nội sinh với quyền lực chính trị.",
+      "mechanism": "Credible property rights and constraints on expropriation can raise expected investment returns. Political institutions influence who sets economic rules; incumbents may resist reforms that threaten their rents. Cross-country correlation alone cannot isolate the institutional effect.|Quyền tài sản đáng tin và giới hạn tịch thu có thể tăng lợi tức đầu tư kỳ vọng. Thể chế chính trị ảnh hưởng ai đặt quy tắc kinh tế; nhóm đương quyền có thể chống cải cách đe dọa địa tô. Tương quan xuyên quốc gia không tự tách tác động thể chế.",
+      "formula": "Illustrative project NPV=−I+(1−p)CF/(1+r), assuming zero recovery on expropriation",
+      "variables": "With I=100, CF=130 and r=.10, p=.05 gives NPV=12.27; p=.25 gives −11.36. This one-period example isolates a hypothetical risk, not a causal estimate of institutional reform.|I=100, CF=130 và r=0,10, p=0,05 cho NPV=12,27; p=0,25 cho −11,36. Ví dụ một kỳ cô lập rủi ro giả định, không phải ước lượng nhân quả cải cách thể chế.",
+      "evidence": "Acemoglu, Johnson and Robinson (2001) use historical colonial variation in an instrumental-variable design. Its interpretation depends on instrument validity, historical measurement and exclusion assumptions; the 2024 award recognizes broader institutions research.|Acemoglu, Johnson và Robinson (2001) dùng biến thiên thuộc địa lịch sử trong thiết kế biến công cụ. Diễn giải phụ thuộc tính hợp lệ, đo lường lịch sử và giả định loại trừ; Nobel 2024 ghi nhận nghiên cứu thể chế rộng hơn.",
+      "application": "Assess contract enforcement, expropriation risk, regulatory predictability and distribution of political influence in long-horizon projects.|Đánh giá thực thi hợp đồng, rủi ro tịch thu, dự đoán quy định và phân bố ảnh hưởng chính trị trong dự án dài hạn.",
+      "criticism": "Institutions are multidimensional; geography, state capacity and human capital may interact with them. Reforming a formal law need not change actual enforcement.|Thể chế đa chiều; địa lý, năng lực nhà nước và vốn nhân lực có thể tương tác. Sửa luật chính thức không nhất thiết thay đổi thực thi.",
+      "publication": "Acemoglu, Johnson & Robinson (2001), The Colonial Origins of Comparative Development",
+      "url": "https://doi.org/10.1257/aer.91.5.1369",
+      "sourceType": "original",
+      "related": [
+        "coase",
+        "commons",
+        "big-push"
+      ],
+      "references": [
+        {
+          "title": "NBER working paper version",
+          "url": "https://www.nber.org/papers/w7771",
+          "type": "Working paper"
+        }
+      ],
+      "decision": ""
+    },
+    {
+      "id": "middle-income-trap",
+      "cat": "growth",
+      "title": "Middle-Income Trap|Bẫy thu nhập trung bình",
+      "author": "World Bank development research",
+      "year": 2024,
+      "nobel": null,
+      "summary": "Growth may decelerate when an investment-led strategy no longer closes the productivity gap with advanced economies.|Tăng trưởng có thể giảm tốc khi chiến lược dựa vào đầu tư không còn thu hẹp khoảng cách năng suất với nền kinh tế tiên tiến.",
+      "mechanism": "Capital accumulation faces diminishing returns; adopting foreign technologies and building local innovation capacity may become more important. The World Bank's 2024 report discusses investment, infusion and innovation as evolving strategies, not a mechanical threshold rule.|Tích lũy vốn có lợi suất giảm dần; tiếp nhận công nghệ nước ngoài và năng lực đổi mới nội địa có thể quan trọng hơn. Báo cáo World Bank 2024 bàn đầu tư, tiếp nhận và đổi mới như chiến lược tiến hóa, không phải quy tắc ngưỡng cơ học.",
+      "formula": "Relative income R=y_home/y_frontier; Rₜ=R₀[(1+g_home)/(1+g_frontier)]ᵗ",
+      "variables": "Starting R=.30, growth per capita 4% at home and 2% at frontier gives R after 10 years ≈.364. If both grow 2%, R stays .30. Use comparable real per-capita income measures.|Bắt đầu R=0,30, tăng trưởng đầu người 4% nội địa và 2% biên công nghệ cho R sau 10 năm ≈0,364. Nếu cả hai tăng 2%, R vẫn 0,30. Dùng thu nhập thực đầu người có thể so sánh.",
+      "evidence": "The World Development Report 2024 examines growth slowdowns and policy transitions using international development experience. Classification and causal identification are distinct from the illustrative catch-up calculation.|World Development Report 2024 xem giảm tốc và chuyển đổi chính sách dựa trên kinh nghiệm quốc tế. Phân loại và nhận dạng nhân quả khác phép tính bắt kịp minh họa.",
+      "application": "Analyze whether a country's firms move from assembly toward higher-value tasks, with skills, competition, technology diffusion and innovation metrics.|Phân tích doanh nghiệp có chuyển từ lắp ráp sang nhiệm vụ giá trị cao hơn không, qua kỹ năng, cạnh tranh, khuếch tán công nghệ và đổi mới.",
+      "criticism": "No universally agreed income cutoff defines a trap; demographic shifts, commodity shocks and global demand can slow growth without structural stagnation.|Không có ngưỡng thu nhập phổ quát xác định bẫy; nhân khẩu, cú sốc hàng hóa và cầu toàn cầu có thể giảm tốc mà không đình trệ cơ cấu.",
+      "publication": "World Bank, World Development Report 2024: The Middle-Income Trap",
+      "url": "https://www.worldbank.org/en/publication/wdr2024",
+      "sourceType": "reference",
+      "related": [
+        "solow",
+        "endogenous-growth",
+        "institutions-development",
+        "human-capital"
+      ],
+      "references": [],
+      "decision": ""
+    },
+    {
+      "id": "resource-curse",
+      "cat": "growth",
+      "title": "Natural Resource Curse|Lời nguyền tài nguyên",
+      "author": "Richard Auty; Jeffrey Sachs & Andrew Warner",
+      "year": 1995,
+      "nobel": null,
+      "summary": "Resource dependence can expose an economy to volatility, rent-seeking and weakened diversification; resource wealth need not reduce prosperity.|Phụ thuộc tài nguyên có thể khiến kinh tế chịu biến động, tìm kiếm địa tô và đa dạng hóa yếu; giàu tài nguyên không nhất thiết làm giảm thịnh vượng.",
+      "mechanism": "Commodity revenues fluctuate and may encourage procyclical spending or competition for rents. Weak accountability can reduce productive investment. Resource dependence differs from physical abundance, and Dutch disease is only one possible channel.|Thu tài nguyên biến động, có thể khuyến khích chi tiêu thuận chu kỳ hoặc tranh địa tô. Trách nhiệm giải trình yếu có thể giảm đầu tư hiệu quả. Phụ thuộc tài nguyên khác trữ lượng vật chất, và bệnh Hà Lan chỉ là một kênh.",
+      "formula": "Illustrative fiscal revenue shock ΔT/T₀ = s_R × ΔR/R₀, holding other revenues fixed",
+      "variables": "If resource receipts are 40% of baseline revenue and fall 30%, total receipts fall 12%. A stabilization fund may smooth spending but does not eliminate underlying exposure.|Nếu thu tài nguyên chiếm 40% thu cơ sở và giảm 30%, tổng thu giảm 12%. Quỹ bình ổn có thể làm mượt chi tiêu nhưng không loại bỏ phơi nhiễm cơ bản.",
+      "evidence": "Sachs and Warner document a negative cross-country relationship between resource-export intensity and subsequent growth in their sample. Later work debates resource measures, institutions and endogeneity; association is not proof of an unavoidable curse.|Sachs và Warner ghi nhận quan hệ âm giữa cường độ xuất khẩu tài nguyên và tăng trưởng sau đó trong mẫu. Nghiên cứu sau tranh luận cách đo, thể chế và nội sinh; liên hệ không chứng minh lời nguyền tất yếu.",
+      "application": "Stress-test sovereign revenue and debt under commodity scenarios; examine fiscal rules, savings funds and non-resource tax bases.|Kiểm tra sức chịu đựng thu ngân sách và nợ theo kịch bản hàng hóa; xem quy tắc tài khóa, quỹ tiết kiệm và cơ sở thuế phi tài nguyên.",
+      "criticism": "Resource exports can reflect poor diversification rather than cause it; strong governance, investment and hedging may change outcomes substantially.|Xuất khẩu tài nguyên có thể phản ánh đa dạng hóa kém thay vì gây ra nó; quản trị tốt, đầu tư và phòng ngừa có thể thay đổi mạnh kết quả.",
+      "publication": "Sachs & Warner (1995), Natural Resource Abundance and Economic Growth",
+      "url": "https://www.nber.org/papers/w5398",
+      "sourceType": "original",
+      "related": [
+        "institutions-development",
+        "middle-income-trap"
+      ],
+      "references": [],
+      "decision": ""
+    },
+    {
+      "id": "dutch-disease",
+      "cat": "growth",
+      "title": "Dutch Disease|Bệnh Hà Lan",
+      "author": "W. Max Corden; J. Peter Neary; Michael Bruno & Jeffrey Sachs",
+      "year": 1982,
+      "nobel": null,
+      "summary": "A booming export sector may raise domestic relative prices and shift resources away from other tradable industries.|Ngành xuất khẩu bùng nổ có thể tăng giá tương đối nội địa và kéo nguồn lực khỏi các ngành hàng hóa giao dịch khác.",
+      "mechanism": "A spending effect raises demand for nontradables; a resource-movement effect draws labor or capital toward the booming sector. Real appreciation can occur through nominal appreciation or higher domestic prices. A shrinking manufacturing sector is not automatically a welfare loss.|Hiệu ứng chi tiêu tăng cầu hàng phi thương mại; hiệu ứng dịch chuyển nguồn lực hút lao động hoặc vốn vào ngành bùng nổ. Lên giá thực có thể qua lên giá danh nghĩa hoặc giá nội địa cao hơn. Công nghiệp chế biến thu hẹp không tự động là tổn thất phúc lợi.",
+      "formula": "q=P_N/P_T; illustrative export margin = foreign-currency revenue × E − domestic costs, E=domestic currency per foreign currency",
+      "variables": "An exporter earns 100 foreign units at E=10 and has domestic costs 800: margin 200. At E=9, unchanged costs and foreign prices yield margin 100, a 50% decline. This is a nominal exchange-rate channel, not the full general equilibrium model.|Nhà xuất khẩu thu 100 ngoại tệ tại E=10, chi phí nội tệ 800: biên 200. E=9, giá ngoại tệ và chi phí không đổi cho biên 100, giảm 50%. Đây là kênh tỷ giá danh nghĩa, không phải mô hình cân bằng tổng thể.",
+      "evidence": "Bruno and Sachs develop a dynamic resource-boom allocation model. The literature distinguishes price and sector reallocation effects from the broader resource curse; measuring productivity and counterfactual growth is essential.|Bruno và Sachs xây mô hình phân bổ động khi tài nguyên bùng nổ. Văn liệu phân biệt hiệu ứng giá và tái phân bổ ngành với lời nguyền tài nguyên rộng hơn; đo năng suất và tăng trưởng phản thực tế là thiết yếu.",
+      "application": "Stress-test non-resource exporters under appreciation and wage inflation; compare imported-input savings with domestic cost exposure.|Kiểm tra nhà xuất khẩu phi tài nguyên khi nội tệ lên giá và lương tăng; so tiết kiệm đầu vào nhập khẩu với phơi nhiễm chi phí nội địa.",
+      "criticism": "Imported inputs, capital mobility, productivity spillovers and sovereign saving can offset effects. Real exchange-rate appreciation alone does not establish a harmful disease.|Đầu vào nhập khẩu, di chuyển vốn, lan tỏa năng suất và tiết kiệm quốc gia có thể bù tác động. Lên giá thực riêng lẻ không chứng minh căn bệnh có hại.",
+      "publication": "Bruno & Sachs (1982), Energy and Resource Allocation: A Dynamic Model of the Dutch Disease",
+      "url": "https://www.nber.org/papers/w0852",
+      "sourceType": "original",
+      "related": [
+        "resource-curse",
+        "lewis",
+        "middle-income-trap"
+      ],
+      "references": [],
+      "decision": ""
     }
   ],
   "prizes": [
@@ -4355,6 +4571,13 @@ window.CFA_RESEARCH_DATA={
       "title": "Development of static and dynamic economic theory|Phát triển lý thuyết kinh tế tĩnh và động",
       "topic": "revealed-preference",
       "url": "https://www.nobelprize.org/prizes/economic-sciences/1970/summary/"
+    },
+    {
+      "year": 1971,
+      "authors": "Simon Kuznets",
+      "title": "Empirically grounded interpretation of economic growth|Diễn giải tăng trưởng kinh tế dựa trên thực nghiệm",
+      "topic": "kuznets",
+      "url": "https://www.nobelprize.org/prizes/economic-sciences/1971/summary/"
     },
     {
       "year": 1972,
@@ -4476,6 +4699,13 @@ window.CFA_RESEARCH_DATA={
       "url": "https://www.nobelprize.org/prizes/economic-sciences/1997/summary/"
     },
     {
+      "year": 1998,
+      "authors": "Amartya Sen",
+      "title": "Contributions to welfare economics|Đóng góp cho kinh tế học phúc lợi",
+      "topic": "capability-approach",
+      "url": "https://www.nobelprize.org/prizes/economic-sciences/1998/summary/"
+    },
+    {
       "year": 1999,
       "authors": "Robert A. Mundell",
       "title": "Monetary and fiscal policy under different exchange rate regimes and optimum currency areas|Chính sách tiền tệ và tài khóa dưới các chế độ tỷ giá và khu vực tiền tệ tối ưu",
@@ -4581,6 +4811,13 @@ window.CFA_RESEARCH_DATA={
       "url": "https://www.nobelprize.org/prizes/economic-sciences/2018/summary/"
     },
     {
+      "year": 2019,
+      "authors": "Abhijit Banerjee; Esther Duflo; Michael Kremer",
+      "title": "Experimental approach to alleviating global poverty|Cách tiếp cận thực nghiệm nhằm giảm nghèo toàn cầu",
+      "topic": null,
+      "url": "https://www.nobelprize.org/prizes/economic-sciences/2019/summary/"
+    },
+    {
       "year": 2020,
       "authors": "Paul R. Milgrom; Robert B. Wilson",
       "title": "Improvements to auction theory and invention of auction formats|Cải tiến lý thuyết đấu giá và phát minh hình thức đấu giá",
@@ -4598,7 +4835,7 @@ window.CFA_RESEARCH_DATA={
       "year": 2024,
       "authors": "Daron Acemoglu; Simon Johnson; James A. Robinson",
       "title": "Institutions and prosperity|Thể chế và thịnh vượng",
-      "topic": null,
+      "topic": "institutions-development",
       "url": "https://www.nobelprize.org/prizes/economic-sciences/2024/summary/"
     },
     {
