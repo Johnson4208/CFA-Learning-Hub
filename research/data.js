@@ -1455,6 +1455,157 @@ window.CFA_RESEARCH_DATA={
         "ad-as"
       ],
       "decision": ""
+    },
+    {
+      "id": "rbc",
+      "cat": "macro",
+      "title": "Real Business Cycle Theory|Lý thuyết chu kỳ kinh doanh thực",
+      "author": "Finn Kydland; Edward Prescott",
+      "year": 1982,
+      "nobel": 2004,
+      "summary": "Real shocks can propagate through optimizing labor, consumption and investment decisions.|Cú sốc thực có thể lan truyền qua quyết định tối ưu lao động, tiêu dùng và đầu tư.",
+      "mechanism": "The baseline assumes competitive markets, flexible prices, intertemporal optimization, capital accumulation and stochastic productivity. Technology changes output and expected returns; labor and investment responses depend on preferences and shock persistence.|Mô hình cơ sở giả định cạnh tranh, giá linh hoạt, tối ưu liên thời gian, tích lũy vốn và năng suất ngẫu nhiên. Công nghệ đổi sản lượng và lợi tức kỳ vọng; phản ứng lao động và đầu tư tùy sở thích và độ dai dẳng cú sốc.",
+      "formula": "Yₜ=AₜKₜ^αLₜ^(1−α); Kₜ₊₁=(1−δ)Kₜ+Iₜ",
+      "variables": "A=1,K=L=100, α=.33 gives Y=100. A increases 2% with inputs fixed: Y=102. δ=.05, I=8 imply next capital=103. Impact accounting, not a solved equilibrium.|A=1,K=L=100, α=0,33 cho Y=100. A tăng 2% giữ đầu vào cố định: Y=102. δ=0,05, I=8 cho vốn kỳ sau=103. Đây là tính tác động, không phải nghiệm cân bằng.",
+      "evidence": "Kydland and Prescott compare simulated cycle moments with observed series. Galí (1999) finds technology innovations associated with lower employment in many countries under his identification assumptions, challenging a simple positive hours response.|Kydland và Prescott so mô men chu kỳ mô phỏng với chuỗi quan sát. Galí (1999) ghi nhận cú sốc công nghệ đi kèm việc làm giảm ở nhiều nước dưới giả định nhận dạng, thách thức phản ứng giờ làm dương đơn giản.",
+      "application": "Stress-test productivity and capital-intensive firms' cyclical cash flows; distinguish demand shocks.|Kiểm tra năng suất và dòng tiền chu kỳ doanh nghiệp thâm dụng vốn; phân biệt cú sốc cầu.",
+      "criticism": "Labor-supply assumptions, shock identification, nominal rigidity and finance matter; not every recession is an efficient response to technology.|Giả định cung lao động, nhận dạng cú sốc, độ cứng danh nghĩa và tài chính quan trọng; không phải mọi suy thoái là phản ứng hiệu quả với công nghệ.",
+      "publication": "Kydland & Prescott (1982), Time to Build and Aggregate Fluctuations",
+      "url": "https://doi.org/10.2307/1913386",
+      "sourceType": "original",
+      "references": [
+        {
+          "title": "Galí — Technology, Employment, and the Business Cycle",
+          "url": "https://www.nber.org/papers/w5721",
+          "type": "Empirical counterpoint"
+        }
+      ],
+      "related": [
+        "solow",
+        "new-classical",
+        "nk-dsge"
+      ],
+      "decision": ""
+    },
+    {
+      "id": "nk-dsge",
+      "cat": "macro",
+      "title": "New Keynesian DSGE|Mô hình DSGE Keynes mới",
+      "author": "Michael Woodford; Jordi Galí; Frank Smets; Rafael Wouters and others",
+      "year": 2007,
+      "nobel": null,
+      "summary": "Dynamic stochastic general equilibrium models link forward-looking choices, market clearing and explicit frictions.|Mô hình cân bằng tổng thể động ngẫu nhiên liên kết lựa chọn hướng tương lai, cân bằng thị trường và ma sát rõ ràng.",
+      "mechanism": "A canonical three-equation model combines intertemporal demand, a forward-looking Phillips curve and a policy rule. Sticky prices allow real monetary effects. Larger estimated models include capital, wage rigidity, adjustment costs and several shocks. Determinacy depends on the full specification.|Mô hình ba phương trình chuẩn kết hợp cầu liên thời gian, Phillips hướng tương lai và quy tắc chính sách. Giá cứng tạo tác động tiền tệ thực. Mô hình lớn thêm vốn, lương cứng, chi phí điều chỉnh và nhiều cú sốc. Tính xác định phụ thuộc đặc tả đầy đủ.",
+      "formula": "xₜ=Eₜxₜ₊₁−(iₜ−Eₜπₜ₊₁−rₜⁿ)/σ; πₜ=βEₜπₜ₊₁+κxₜ+uₜ (consistent deviations)",
+      "variables": "For the demand equation using rate levels, expected next gap=0, i=4%, expected inflation=2%, natural real rate=1%, σ=2: x=−.5 pp. In the inflation-deviation equation with expected next deviation=0, κ=.1 and u=.2 pp, current deviation=.15 pp. Conditional calculation, not a full equilibrium.|Với phương trình cầu dùng mức lãi, khoảng cách kỳ vọng kỳ sau=0, i=4%, lạm phát kỳ vọng=2%, lãi thực tự nhiên=1%, σ=2: x=−0,5 điểm %. Trong phương trình lệch lạm phát với lệch kỳ vọng=0, κ=0,1 và u=0,2 điểm %, lệch hiện tại=0,15 điểm %. Tính có điều kiện, không phải cân bằng đầy đủ.",
+      "evidence": "Smets and Wouters (2007) estimate a US macro model using Bayesian methods to examine business-cycle shocks. Results depend on priors, shock specification and data.|Smets và Wouters (2007) ước lượng mô hình vĩ mô Mỹ bằng Bayes để nghiên cứu cú sốc chu kỳ. Kết quả phụ thuộc tiên nghiệm, đặc tả cú sốc và dữ liệu.",
+      "application": "Build coherent demand, inflation, interest-rate and earnings scenarios with feedback.|Xây dựng kịch bản cầu, lạm phát, lãi suất và lợi nhuận nhất quán có phản hồi.",
+      "criticism": "Linearization, representative agents, shock identification and missing crisis dynamics limit applications; solve expectations and test robustness.|Tuyến tính hóa, tác nhân đại diện, nhận dạng cú sốc và thiếu động lực khủng hoảng hạn chế ứng dụng; cần giải kỳ vọng và kiểm tra độ vững.",
+      "publication": "Smets & Wouters (2007), Shocks and Frictions in US Business Cycles",
+      "url": "https://pubs.aeaweb.org/doi/abs/10.1257/aer.97.3.586",
+      "sourceType": "original",
+      "references": [],
+      "related": [
+        "new-keynesian",
+        "rbc",
+        "taylor-rule",
+        "expectations-phillips"
+      ],
+      "decision": ""
+    },
+    {
+      "id": "ricardian-equivalence",
+      "cat": "macro",
+      "title": "Ricardian Equivalence|Tương đương Ricardo",
+      "author": "David Ricardo; Robert Barro",
+      "year": 1974,
+      "nobel": null,
+      "summary": "Under restrictive assumptions, debt versus tax financing of the same spending path does not change household consumption.|Dưới giả định chặt, tài trợ cùng quỹ đạo chi tiêu bằng nợ thay thuế không đổi tiêu dùng hộ.",
+      "mechanism": "Forward-looking households save debt-financed tax cuts to cover future lump-sum taxes. The benchmark requires aligned horizons or effective intergenerational links, adequate capital markets, unchanged spending and compatible discounting. It does not claim spending never affects demand.|Hộ hướng tương lai tiết kiệm giảm thuế tài trợ nợ để trả thuế trọn gói sau này. Chuẩn cần kỳ hạn phù hợp hoặc liên kết thế hệ hiệu quả, thị trường vốn đầy đủ, chi tiêu không đổi và chiết khấu tương thích. Không khẳng định chi tiêu không bao giờ tác động cầu.",
+      "formula": "ΔT₀=−B; ΔT₁=(1+r)B; PV(Δtaxes)=−B+ΔT₁/(1+r)=0",
+      "variables": "Tax cut=100, one-year debt rate=5%, future tax=105. PV=100. In the benchmark, saving the full 100 covers future tax.|Giảm thuế=100, lãi nợ một năm=5%, thuế sau=105. Hiện giá=100. Trong chuẩn, tiết kiệm đủ 100 bù thuế tương lai.",
+      "evidence": "Johnson, Parker and Souleles investigate US 2001 tax rebates and find spending responses inconsistent with all households saving the entire rebate. The episode is not a clean test of every debt-neutrality assumption.|Johnson, Parker và Souleles nghiên cứu hoàn thuế Mỹ 2001 và ghi nhận phản ứng chi tiêu không phù hợp việc mọi hộ tiết kiệm toàn bộ. Đợt hoàn thuế không kiểm định sạch mọi giả định trung lập nợ.",
+      "application": "Model heterogeneous spending propensities and credit access in fiscal scenarios.|Mô hình hóa xu hướng chi tiêu khác nhau và tiếp cận tín dụng trong kịch bản tài khóa.",
+      "criticism": "Distortionary taxes, finite horizons, uncertainty, borrowing constraints and bond liquidity services may break equivalence.|Thuế méo mó, kỳ hạn hữu hạn, bất định, hạn chế vay và dịch vụ thanh khoản trái phiếu có thể phá vỡ tương đương.",
+      "publication": "Barro (1974), Are Government Bonds Net Wealth?",
+      "url": "https://dash.harvard.edu/entities/publication/73120378-8324-6bd4-e053-0100007fdf3b",
+      "sourceType": "original",
+      "references": [
+        {
+          "title": "Johnson, Parker & Souleles — Household Expenditure and the Income Tax Rebates of 2001",
+          "url": "https://www.nber.org/papers/w10784",
+          "type": "Empirical study"
+        }
+      ],
+      "related": [
+        "permanent-income",
+        "life-cycle",
+        "multiplier",
+        "fiscal-price-level"
+      ],
+      "decision": ""
+    },
+    {
+      "id": "fiscal-price-level",
+      "cat": "macro",
+      "title": "Fiscal Theory of the Price Level|Lý thuyết tài khóa về mức giá",
+      "author": "Eric Leeper; Christopher Sims; Michael Woodford and others",
+      "year": 1991,
+      "nobel": null,
+      "summary": "In certain monetary–fiscal regimes, the real value of nominal government liabilities adjusts to expected discounted fiscal backing.|Trong một số chế độ tiền tệ–tài khóa, giá trị thực nghĩa vụ danh nghĩa chính phủ điều chỉnh theo bảo chứng tài khóa chiết khấu kỳ vọng.",
+      "mechanism": "A simplified valuation condition equates real market value of nominal debt to the expected present value of primary surpluses under suitable no-bubble and discounting assumptions. Under nonadjusting fiscal surpluses and a compatible monetary regime, prices may revalue debt. Other regimes adjust surpluses to validate prices.|Điều kiện định giá giản lược cân bằng giá trị thị trường thực nợ danh nghĩa với hiện giá thặng dư sơ cấp kỳ vọng dưới giả định không bong bóng và chiết khấu thích hợp. Khi thặng dư không điều chỉnh và chế độ tiền tệ tương thích, giá có thể định giá lại nợ. Chế độ khác điều chỉnh thặng dư để phù hợp giá.",
+      "formula": "B/P=PV(expected real primary surpluses), simplified nominal-debt valuation",
+      "variables": "Nominal debt value B=120, surplus PV=100 implies P=1.2. Holding B fixed, PV=80 implies P=1.5, up 25%. Ignore maturity, risk, seigniorage and default.|Nợ danh nghĩa B=120, hiện giá thặng dư=100 cho P=1,2. Giữ B cố định, hiện giá=80 cho P=1,5, tăng 25%. Bỏ qua kỳ hạn, rủi ro, thu nhập phát hành tiền và vỡ nợ.",
+      "evidence": "Leeper and Yun develop the theory across several monetary–fiscal models. Empirical identification needs to separate surplus news from monetary news, discount rates and debt prices; the valuation equation alone is not empirical confirmation.|Leeper và Yun phát triển lý thuyết qua nhiều mô hình tiền tệ–tài khóa. Nhận dạng thực nghiệm cần tách tin thặng dư khỏi tin tiền tệ, lãi chiết khấu và giá nợ; phương trình định giá không tự xác nhận thực nghiệm.",
+      "application": "Stress-test sovereign bonds for fiscal credibility and inflation risk; distinguish primary and total balances.|Kiểm tra độ nhạy trái phiếu chính phủ theo uy tín tài khóa và rủi ro lạm phát; phân biệt cân đối sơ cấp và tổng thể.",
+      "criticism": "Regime-dependent, not a mechanical deficit-inflation law. Debt maturity, risk, default and fiscal adjustment affect transmission.|Phụ thuộc chế độ, không phải quy luật thâm hụt-lạm phát máy móc. Kỳ hạn, rủi ro, vỡ nợ và điều chỉnh tài khóa tác động truyền dẫn.",
+      "publication": "Leeper (1991), Equilibria under Active and Passive Monetary and Fiscal Policies",
+      "url": "https://doi.org/10.1016/0304-3932%2891%2990007-b",
+      "sourceType": "original",
+      "references": [
+        {
+          "title": "Leeper & Yun — Monetary-Fiscal Policy Interactions and the Price Level",
+          "url": "https://www.nber.org/papers/w11646",
+          "type": "Theoretical extension"
+        }
+      ],
+      "related": [
+        "quantity-money",
+        "ricardian-equivalence",
+        "taylor-rule"
+      ],
+      "decision": ""
+    },
+    {
+      "id": "minsky",
+      "cat": "macro",
+      "title": "Minsky Financial Instability Hypothesis|Giả thuyết bất ổn tài chính Minsky",
+      "author": "Hyman P. Minsky",
+      "year": 1992,
+      "nobel": null,
+      "summary": "Extended stability may encourage increasingly fragile financing and amplify later downturns.|Ổn định kéo dài có thể khuyến khích tài trợ ngày càng mong manh và khuếch đại suy giảm sau đó.",
+      "mechanism": "Hedge finance covers scheduled principal and interest from cash receipts; speculative finance covers interest but requires principal refinancing; Ponzi finance cannot cover even interest without new funding or asset sales. These are cash-flow categories, not accusations of fraud. Leverage and confidence can shift financing toward fragility.|Tài trợ phòng hộ đủ gốc và lãi theo lịch từ dòng tiền; tài trợ đầu cơ đủ lãi nhưng cần tái tài trợ gốc; tài trợ Ponzi không đủ cả lãi nếu không vay thêm hoặc bán tài sản. Đây là phân loại dòng tiền, không cáo buộc gian lận. Đòn bẩy và niềm tin có thể chuyển tài trợ sang mong manh.",
+      "formula": "Illustrative DSCR=available cash flow/(interest+scheduled principal); interest coverage=available cash flow/interest",
+      "variables": "Interest=5, principal due=15. Cash flow=25 covers both (DSCR=1.25); cash flow=10 covers interest but not principal (DSCR=.5); cash flow=3 cannot cover interest (coverage=.6). Ignore reserves and asset sales.|Lãi=5, gốc đến hạn=15. Dòng tiền=25 đủ cả hai (DSCR=1,25); dòng tiền=10 đủ lãi nhưng thiếu gốc (DSCR=0,5); dòng tiền=3 thiếu lãi (coverage=0,6). Bỏ qua dự trữ và bán tài sản.",
+      "evidence": "Minsky (1992) provides a theoretical and historical framework; Levy Institute follow-up analyses apply it to crises. Retrospective interpretation is not a validated universal timing model.|Minsky (1992) cung cấp khung lý thuyết và lịch sử; nghiên cứu sau của Levy Institute áp dụng vào khủng hoảng. Diễn giải hồi cứu không phải mô hình định thời phổ quát đã xác nhận.",
+      "application": "Review cash debt service, maturity walls, refinancing and collateral under adverse rates.|Rà soát trả nợ bằng tiền, cụm đáo hạn, tái tài trợ và tài sản bảo đảm khi lãi suất bất lợi.",
+      "criticism": "Classification depends on timing, reserves and financing commitments; stability does not inevitably produce a crisis.|Phân loại phụ thuộc thời điểm, dự trữ và cam kết tài trợ; ổn định không tất yếu tạo khủng hoảng.",
+      "publication": "Minsky (1992), The Financial Instability Hypothesis",
+      "url": "https://www.levyinstitute.org/publications/the-financial-instability-hypothesis/",
+      "sourceType": "original",
+      "references": [
+        {
+          "title": "Levy Institute — Minsky Crisis",
+          "url": "https://www.levyinstitute.org/publications/minsky-crisis/",
+          "type": "Historical interpretation"
+        }
+      ],
+      "related": [
+        "financial-accelerator",
+        "bankrun",
+        "post-keynesian"
+      ],
+      "decision": ""
     }
   ],
   "prizes": [
@@ -1555,6 +1706,13 @@ window.CFA_RESEARCH_DATA={
       "title": "Psychological insights and experimental economics|Tâm lý học và kinh tế thực nghiệm",
       "topic": "prospect",
       "url": "https://www.nobelprize.org/prizes/economic-sciences/2002/summary/"
+    },
+    {
+      "year": 2004,
+      "authors": "Finn E. Kydland; Edward C. Prescott",
+      "title": "Dynamic macroeconomics: time consistency and business-cycle forces|Kinh tế vĩ mô động: nhất quán theo thời gian và động lực chu kỳ",
+      "topic": "rbc",
+      "url": "https://www.nobelprize.org/prizes/economic-sciences/2004/summary/"
     },
     {
       "year": 2006,
