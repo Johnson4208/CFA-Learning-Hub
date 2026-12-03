@@ -217,7 +217,10 @@ window.CFA_RESEARCH_DATA={
       "criticism": "Multiple equilibria, coordination failures and limited rationality complicate prediction.|Nhiều cân bằng, thất bại phối hợp và lý tính giới hạn làm dự đoán phức tạp.",
       "publication": "Equilibrium Points in N-Person Games",
       "url": "https://doi.org/10.1073/pnas.36.1.48",
-      "decision": "The VitaLeaf Acquisition"
+      "decision": "The VitaLeaf Acquisition",
+      "related": [
+        "focal-points"
+      ]
     },
     {
       "id": "comparative",
@@ -3182,7 +3185,8 @@ window.CFA_RESEARCH_DATA={
       "related": [
         "mechanism-design",
         "bayesian-games",
-        "nash-bargaining"
+        "nash-bargaining",
+        "experimental-economics"
       ],
       "cat": "game",
       "decision": ""
@@ -4429,7 +4433,8 @@ window.CFA_RESEARCH_DATA={
         "human-capital",
         "lewis",
         "rct",
-        "consumption-poverty"
+        "consumption-poverty",
+        "cumulative-causation"
       ],
       "references": [],
       "decision": ""
@@ -4685,7 +4690,8 @@ window.CFA_RESEARCH_DATA={
         "institutions-development",
         "property-rights",
         "coase",
-        "path-dependence"
+        "path-dependence",
+        "cliometrics"
       ],
       "references": [
         {
@@ -5533,10 +5539,10 @@ window.CFA_RESEARCH_DATA={
       "year": 1980,
       "nobel": 1980,
       "summary": "Systems of behavioral equations and accounting identities link spending, production, income and policy for conditional forecasts.|Hệ phương trình hành vi và đồng nhất thức kế toán kết nối chi tiêu, sản xuất, thu nhập và chính sách để dự báo có điều kiện.",
-      "mechanism": "A structural model specifies economic relationships, endogenous variables and exogenous inputs. Simultaneous equations may require identification restrictions and appropriate estimators. Large-scale models distinguish estimated behavior from accounting constraints; unlike a reduced-form VAR, their economic restrictions are explicit.|Mô hình cấu trúc xác định quan hệ kinh tế, biến nội sinh và đầu vào ngoại sinh. Phương trình đồng thời có thể cần hạn chế nhận dạng và ước lượng phù hợp. Mô hình quy mô lớn tách hành vi ước lượng khỏi ràng buộc kế toán; khác VAR rút gọn, hạn chế kinh tế được nêu rõ.",
+      "mechanism": "A structural model specifies economic relationships, endogenous variables and exogenous inputs. Simultaneous equations may require identification restrictions and appropriate estimators. Large-scale models distinguish estimated behavior from accounting constraints; unlike a reduced-form VAR, their economic restrictions are explicit. Sargent's structural macroeconometrics emphasizes forward-looking decisions and structural estimation for systematic changes in policy regimes. The Lucas critique motivates checking which parameters remain invariant. Reduced-form VAR forecasts do not automatically answer regime-change counterfactuals.|Mô hình cấu trúc xác định quan hệ kinh tế, biến nội sinh và đầu vào ngoại sinh. Phương trình đồng thời có thể cần hạn chế nhận dạng và ước lượng phù hợp. Mô hình quy mô lớn tách hành vi ước lượng khỏi ràng buộc kế toán; khác VAR rút gọn, hạn chế kinh tế được nêu rõ. Kinh tế lượng vĩ mô cấu trúc của Sargent nhấn mạnh quyết định hướng tương lai và ước lượng cấu trúc cho thay đổi có hệ thống của chế độ chính sách. Phê phán Lucas thúc đẩy kiểm tra tham số bất biến. Dự báo VAR rút gọn không tự trả lời phản thực tế đổi chế độ.",
       "formula": "Toy system C=20+.6Y; Y=C+I+G; I=30",
       "variables": "With G=10, Y=60/.4=150 and C=110. Increasing G to 20 yields Y=175 and C=125. These fixed-price, closed-economy equations are a toy scenario, not Klein's estimated model.|Với G=10, Y=60/0,4=150 và C=110. Tăng G lên 20 cho Y=175 và C=125. Đây là hệ minh họa giá cố định, kinh tế đóng, không phải mô hình ước lượng của Klein.",
-      "evidence": "The Nobel historical survey identifies Klein's contribution to empirical macroeconomic modeling. Forecast performance depends on model, data and regime; the example has no estimated parameters.|Tổng quan Nobel xác định đóng góp Klein về mô hình vĩ mô thực nghiệm. Hiệu quả dự báo phụ thuộc mô hình, dữ liệu và chế độ; ví dụ không có tham số ước lượng.",
+      "evidence": "The Nobel historical survey identifies Klein's contribution to empirical macroeconomic modeling. Forecast performance depends on model, data and regime; the example has no estimated parameters. The 2011 Academy announcement distinguishes Sargent's analysis of permanent policy changes from Sims's analysis of shocks; neither approach guarantees causal identification without assumptions.|Tổng quan Nobel xác định đóng góp Klein về mô hình vĩ mô thực nghiệm. Hiệu quả dự báo phụ thuộc mô hình, dữ liệu và chế độ; ví dụ không có tham số ước lượng. Công bố năm 2011 của Viện Hàn lâm phân biệt phân tích thay đổi chính sách lâu dài của Sargent với phân tích cú sốc của Sims; không cách nào bảo đảm nhận dạng nhân quả nếu thiếu giả định.",
       "application": "Build coherent demand, investment and fiscal scenarios and validate forecasts against actual outcomes; distinguish assumed shocks from estimated causal effects.|Xây kịch bản cầu, đầu tư và tài khóa nhất quán và kiểm chứng dự báo với kết quả; phân biệt cú sốc giả định với tác động nhân quả ước lượng.",
       "criticism": "Simultaneity, omitted channels, forecast errors and policy-regime change can invalidate coefficients; the Lucas critique is particularly relevant.|Đồng thời, kênh bỏ sót, sai số dự báo và đổi chế độ có thể làm hệ số mất giá trị; phê phán Lucas đặc biệt liên quan.",
       "publication": "Nobel Prize — historical survey, empirical macroeconomic models",
@@ -5549,7 +5555,18 @@ window.CFA_RESEARCH_DATA={
         "ols",
         "frisch-tinbergen"
       ],
-      "references": [],
+      "references": [
+        {
+          "title": "Royal Swedish Academy of Sciences — 2011 prize announcement",
+          "url": "https://www.kva.se/en/news/ekonomipriset-2011-2/",
+          "type": "Official award context"
+        },
+        {
+          "title": "NBER — Sargent and Sims",
+          "url": "https://www.nber.org/news/thomas-j-sargent-and-christopher-sims-were-awarded-2011-nobel-prize-their-empirical-research",
+          "type": "Research context"
+        }
+      ],
       "decision": ""
     },
     {
@@ -5713,6 +5730,145 @@ window.CFA_RESEARCH_DATA={
         "ols"
       ],
       "decision": ""
+    },
+    {
+      "id": "cumulative-causation",
+      "cat": "growth",
+      "title": "Circular Cumulative Causation|Nhân quả vòng tròn tích lũy",
+      "author": "Gunnar Myrdal",
+      "year": 1967,
+      "nobel": 1974,
+      "summary": "Social and economic conditions can reinforce one another, amplifying regional advantage or disadvantage.|Điều kiện xã hội và kinh tế có thể củng cố lẫn nhau, khuếch đại lợi thế hoặc bất lợi vùng.",
+      "mechanism": "Investment can improve employment and tax capacity, funding services that attract further investment. Outmigration may reverse the process. Spread effects benefit neighboring regions; backwash effects drain their resources. Unlike a single poverty threshold, this framework stresses interacting institutions and feedback channels.|Đầu tư có thể cải thiện việc làm và thu thuế, tài trợ dịch vụ thu hút đầu tư tiếp. Di cư ra ngoài có thể đảo quá trình. Hiệu ứng lan tỏa giúp vùng lân cận; hiệu ứng hút ngược rút nguồn lực. Khác ngưỡng nghèo đơn lẻ, khung nhấn mạnh thể chế tương tác và vòng phản hồi.",
+      "formula": "Toy feedback: ΔI_(t+1)=aΔS_t; ΔS_(t+1)=bΔI_t; two-period gain=ab",
+      "variables": "With a=.8, b=.5, an investment impulse of 10 yields a service deviation of 5 next period and investment deviation of 4 after two periods. With a=1.5 and b=.8 the two-period gain is 1.2. These are assumed coefficients, not estimates.|Với a=0,8, b=0,5, xung đầu tư 10 tạo lệch dịch vụ 5 kỳ sau và lệch đầu tư 4 sau hai kỳ. Với a=1,5 và b=0,8, hệ số hai kỳ 1,2. Đây là hệ số giả định, không phải ước lượng.",
+      "evidence": "Myrdal's 1967 article examines cumulative causation and biases in growth-stage theories; his Nobel lecture treats development as a social, political and economic system. Neither validates the illustrative coefficients.|Bài 1967 của Myrdal xem nhân quả tích lũy và thiên lệch trong lý thuyết giai đoạn tăng trưởng; bài giảng Nobel xem phát triển như hệ xã hội, chính trị và kinh tế. Không tài liệu nào xác nhận hệ số minh họa.",
+      "application": "Map feedback loops in regional investment, services and migration; use credible variation to evaluate particular channels.|Lập bản đồ vòng phản hồi đầu tư vùng, dịch vụ và di cư; dùng biến thiên đáng tin để đánh giá từng kênh.",
+      "criticism": "Reciprocal causality complicates identification. Reinforcement need not imply explosive growth or inevitable divergence; constraints and spillovers matter.|Nhân quả qua lại làm khó nhận dạng. Củng cố không nhất thiết dẫn tăng trưởng bùng nổ hay phân kỳ tất yếu; ràng buộc và lan tỏa quan trọng.",
+      "publication": "Myrdal (1967), The theories of ‘stages of growth’",
+      "url": "https://www.tandfonline.com/doi/abs/10.1080/03585522.1967.10414350",
+      "sourceType": "reference",
+      "related": [
+        "poverty-trap",
+        "big-push",
+        "economic-geography",
+        "institutions-development"
+      ],
+      "references": [
+        {
+          "title": "Myrdal — Nobel lecture",
+          "url": "https://www.nobelprize.org/prizes/economic-sciences/1974/myrdal/lecture/",
+          "type": "Primary source"
+        },
+        {
+          "title": "Myrdal on Underdevelopment: cumulative causation",
+          "url": "https://www.jstage.jst.go.jp/article/jshet2005/49/1/49_1_121/_article/-char/en",
+          "type": "Historical review"
+        }
+      ],
+      "decision": ""
+    },
+    {
+      "id": "cliometrics",
+      "cat": "methods",
+      "title": "Cliometrics & Social Savings|Kinh tế sử định lượng và tiết kiệm xã hội",
+      "author": "Robert W. Fogel",
+      "year": 1964,
+      "nobel": 1993,
+      "summary": "Economic history combines theory, historical evidence and explicit counterfactuals to study technologies and institutions.|Lịch sử kinh tế kết hợp lý thuyết, bằng chứng lịch sử và phản thực tế rõ để nghiên cứu công nghệ và thể chế.",
+      "mechanism": "Fogel's railroad studies ask what transport would cost using plausible alternatives without railroads. A simple social-saving calculation compares resource costs at fixed quantities; full welfare analysis permits quantities, routes and locations to adjust. The counterfactual requires independent justification.|Nghiên cứu đường sắt của Fogel hỏi vận tải tốn bao nhiêu khi dùng phương án khả dĩ không có đường sắt. Tính tiết kiệm xã hội đơn giản so chi phí nguồn lực tại lượng cố định; phân tích phúc lợi đầy đủ cho lượng, tuyến và vị trí điều chỉnh. Phản thực tế cần lập luận độc lập.",
+      "formula": "Fixed-quantity illustration SS=(c_alternative−c_actual)Q",
+      "variables": "Alternative unit cost 8, actual cost 5, quantity 1000: SS=3000. Relative to national income 100000 in comparable units, this is 3%. Not a measured historical railroad saving or causal GDP growth estimate.|Chi phí đơn vị thay thế 8, thực tế 5, lượng 1000: SS=3000. So thu nhập quốc gia 100000 cùng đơn vị là 3%. Không phải tiết kiệm đường sắt lịch sử đo được hay ước lượng tăng GDP nhân quả.",
+      "evidence": "Fogel's 1962 preliminary study and 1979 discussion of social savings show how counterfactual assumptions become the subject of empirical debate. The 2010 review examines subsequent applications and criticisms.|Nghiên cứu sơ bộ 1962 và thảo luận 1979 của Fogel cho thấy giả định phản thực tế trở thành đối tượng tranh luận thực nghiệm. Tổng quan 2010 xem ứng dụng và phê bình sau đó.",
+      "application": "Compare infrastructure projects against realistic alternatives using resource costs rather than revenues; stress-test substitution and demand.|So dự án hạ tầng với phương án thay thế thực tế dùng chi phí nguồn lực thay doanh thu; kiểm tra độ nhạy thay thế và cầu.",
+      "criticism": "Incomplete historical records and uncertain alternatives constrain inference. Fixed quantities can miss consumer surplus, network effects and distribution.|Hồ sơ lịch sử thiếu và phương án thay thế bất định hạn chế suy luận. Lượng cố định có thể bỏ sót thặng dư tiêu dùng, hiệu ứng mạng và phân phối.",
+      "publication": "Fogel (1962), A Quantitative Approach to the Study of Railroads in American Economic Growth",
+      "url": "https://www.cambridge.org/core/journals/journal-of-economic-history/article/abs/quantitative-approach-to-the-study-of-railroads-in-american-economic-growth-a-report-of-some-preliminary-findings/72344209B9B3F06D69C9AA2BD3B0E1F7",
+      "sourceType": "reference",
+      "related": [
+        "north-institutions",
+        "opportunity-cost",
+        "national-accounts",
+        "input-output"
+      ],
+      "references": [
+        {
+          "title": "Fogel (1979), Notes on the Social Saving Controversy",
+          "url": "https://ideas.repec.org/a/cup/jechis/v39y1979i01p1-54_09.html",
+          "type": "Follow-up research"
+        },
+        {
+          "title": "Social Savings (2010), review",
+          "url": "https://ideas.repec.org/a/bla/jecsur/v24y2010i5p775-800.html",
+          "type": "Review"
+        }
+      ],
+      "decision": ""
+    },
+    {
+      "id": "experimental-economics",
+      "cat": "methods",
+      "title": "Experimental Economics & Market Institutions|Kinh tế học thực nghiệm và thể chế thị trường",
+      "author": "Vernon L. Smith",
+      "year": 1962,
+      "nobel": 2002,
+      "summary": "Controlled experiments investigate how incentives, information and trading institutions affect economic outcomes.|Thử nghiệm có kiểm soát nghiên cứu động lực, thông tin và thể chế giao dịch ảnh hưởng kết quả kinh tế.",
+      "mechanism": "Researchers assign buyer values and seller costs, specify trading rules and reward outcomes. Repeated double-auction rounds can be compared with a competitive benchmark. Unlike a generic RCT, the unit of interest may be an interactive market session; individual observations within a session need not be independent.|Nhà nghiên cứu gán giá trị người mua và chi phí người bán, đặt quy tắc giao dịch và thưởng kết quả. Các vòng đấu giá kép lặp có thể so với chuẩn cạnh tranh. Khác RCT chung, đơn vị quan tâm có thể là phiên thị trường tương tác; quan sát cá nhân trong phiên không nhất thiết độc lập.",
+      "formula": "Trade surplus=(v−p)+(p−c)=v−c",
+      "variables": "Buyer values 100,80; seller costs 40,60. Two trades at price 70 create total surplus 80; first pair gains 30 each, second pair 10 each. Trading only the first pair yields 60, or 75% of feasible surplus.|Giá trị người mua 100;80, chi phí người bán 40;60. Hai giao dịch tại giá 70 tạo tổng thặng dư 80; cặp đầu mỗi bên 30, cặp hai mỗi bên 10. Chỉ giao dịch cặp đầu cho 60, tức 75% thặng dư khả thi.",
+      "evidence": "Smith's Nobel biography discusses comparing trading institutions and testing public-good mechanisms. This supports the experimental research approach, not a claim that all market designs achieve efficiency.|Tiểu sử Nobel của Smith bàn so sánh thể chế giao dịch và kiểm định cơ chế hàng công. Điều này hỗ trợ cách nghiên cứu thực nghiệm, không khẳng định mọi thiết kế thị trường đạt hiệu quả.",
+      "application": "Pilot procurement, auctions and pricing mechanisms; measure efficiency and distribution against predeclared benchmarks.|Thử nghiệm mua sắm, đấu giá và cơ chế giá; đo hiệu quả và phân phối so chuẩn xác định trước.",
+      "criticism": "Lab populations, stakes, learning and session dependence can limit inference and external validity. Field evidence can complement experiments.|Mẫu phòng thí nghiệm, mức thưởng, học hỏi và phụ thuộc phiên có thể hạn chế suy luận và ngoại suy. Bằng chứng thực địa có thể bổ trợ.",
+      "publication": "Vernon L. Smith — Nobel Prize biography",
+      "url": "https://www.nobelprize.org/prizes/economic-sciences/2002/smith/biographical/",
+      "sourceType": "reference",
+      "related": [
+        "rct",
+        "auction-theory",
+        "perfect-competition",
+        "mechanism-design",
+        "public-goods"
+      ],
+      "references": [
+        {
+          "title": "Nobel historical survey — experimental economics",
+          "url": "https://www.nobelprize.org/prizes/themes/the-sveriges-riksbank-prize-in-economic-sciences-in-memory-of-alfred-nobel-1969-2007/",
+          "type": "Official context"
+        }
+      ],
+      "decision": ""
+    },
+    {
+      "id": "focal-points",
+      "cat": "game",
+      "title": "Coordination Games & Focal Points|Trò chơi phối hợp và điểm hội tụ",
+      "author": "Thomas C. Schelling",
+      "year": 1960,
+      "nobel": 2005,
+      "summary": "Shared expectations and salient conventions may coordinate choices when several equilibria exist and communication is limited.|Kỳ vọng chung và quy ước nổi bật có thể phối hợp lựa chọn khi có nhiều cân bằng và giao tiếp hạn chế.",
+      "mechanism": "A focal point is a salient candidate for coordination, not an additional payoff. Culture and shared experience can shift beliefs about others. Credible commitments can change feasible actions but are distinct from focal-point reasoning.|Điểm hội tụ là phương án phối hợp nổi bật, không phải lợi ích bổ sung. Văn hóa và kinh nghiệm chung có thể đổi niềm tin về người khác. Cam kết đáng tin có thể đổi hành động khả thi nhưng khác suy luận điểm hội tụ.",
+      "formula": "Toy payoffs: (A,A)=(4,4); (B,B)=(3,3); mismatch=(0,0)",
+      "variables": "If the other player chooses A with probability p, expected A payoff=4p and B payoff=3(1−p). A is optimal for p≥3/7≈42.86%. At p=.6, payoffs are 2.4 and 1.2. Both coordinated outcomes are pure Nash equilibria; salience does not guarantee selection.|Nếu đối phương chọn A với xác suất p, lợi ích kỳ vọng A=4p và B=3(1−p). A tối ưu khi p≥3/7≈42,86%. Tại p=0,6, lợi ích 2,4 và 1,2. Hai kết quả phối hợp đều là cân bằng Nash thuần; nổi bật không bảo đảm lựa chọn.",
+      "evidence": "Schelling's Richmond Fed interview describes his coordination exercises without communication. Subsequent research discusses the theoretical foundations of focal points. The matrix is illustrative, not experimental data.|Phỏng vấn Richmond Fed của Schelling mô tả bài tập phối hợp không giao tiếp. Nghiên cứu sau bàn nền tảng lý thuyết điểm hội tụ. Ma trận là minh họa, không phải dữ liệu thực nghiệm.",
+      "application": "Evaluate compatibility standards, conventions and platform adoption; establish explicit coordination mechanisms when feasible.|Đánh giá chuẩn tương thích, quy ước và chấp nhận nền tảng; thiết lập cơ chế phối hợp rõ nếu khả thi.",
+      "criticism": "Salience varies by context; heterogeneous beliefs and conflicting interests can defeat coordination. Multiple equilibria need additional selection assumptions.|Tính nổi bật thay đổi theo bối cảnh; niềm tin khác biệt và lợi ích xung đột có thể phá phối hợp. Nhiều cân bằng cần giả định chọn thêm.",
+      "publication": "Richmond Fed — Interview with Thomas Schelling (2005)",
+      "url": "https://www.richmondfed.org/publications/research/econ_focus/2005/spring/full_interview",
+      "sourceType": "reference",
+      "related": [
+        "nash",
+        "repeated-games",
+        "big-push",
+        "path-dependence"
+      ],
+      "references": [
+        {
+          "title": "Finding the key: The riddle of focal points",
+          "url": "https://www.sciencedirect.com/science/article/abs/pii/S016748700600047X",
+          "type": "Follow-up research"
+        }
+      ],
+      "decision": ""
     }
   ],
   "prizes": [
@@ -5784,7 +5940,8 @@ window.CFA_RESEARCH_DATA={
       "relatedTopics": [
         "austrian",
         "institutions-development",
-        "north-institutions"
+        "north-institutions",
+        "cumulative-causation"
       ]
     },
     {
@@ -6008,7 +6165,8 @@ window.CFA_RESEARCH_DATA={
       "relatedTopics": [
         "north-institutions",
         "institutions-development",
-        "path-dependence"
+        "path-dependence",
+        "cliometrics"
       ]
     },
     {
@@ -6116,7 +6274,8 @@ window.CFA_RESEARCH_DATA={
       "relatedTopics": [
         "prospect",
         "framing",
-        "loss-aversion"
+        "loss-aversion",
+        "experimental-economics"
       ]
     },
     {
@@ -6150,7 +6309,8 @@ window.CFA_RESEARCH_DATA={
       "relatedTopics": [
         "repeated-games",
         "nash-bargaining",
-        "prisoners-dilemma"
+        "prisoners-dilemma",
+        "focal-points"
       ]
     },
     {
