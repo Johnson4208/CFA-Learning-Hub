@@ -22,6 +22,14 @@ jobs:
           node-version: '22'
       - name: Data and model regression checks
         run: node research/qa.test.cjs
+      - name: Preserve existing CFA regression suite
+        run: |
+          count=0
+          for test in tests/*.test.cjs; do
+            node "$test"
+            count=$((count+1))
+          done
+          echo "Passed $count existing CFA test files"
       - name: Install test-only browser dependency
         run: npm install --no-save --no-package-lock playwright@1.56.1
       - name: Install Chromium
