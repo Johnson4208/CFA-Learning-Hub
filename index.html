@@ -313,18 +313,21 @@
 <style id="cfa-navigation-fit">
 /* Keep all seven tabs in their own layout area; never overlap search. */
 @media(min-width:1400px){
- body>header .cfa-header-row{width:100%;max-width:1760px;box-sizing:border-box;padding-inline:24px;gap:12px}
+ body>header .cfa-header-row{width:calc(100% - 96px);max-width:1600px;box-sizing:border-box;padding-inline:0;gap:20px}
  body>header .cfa-header-row>div:first-child,body>header .cfa-header-row>div:last-child{flex:0 0 auto;min-width:max-content}
- body>header .cfa-desktop-nav{flex:1 1 auto;min-width:0;justify-content:center;gap:0;overflow-x:auto;overflow-y:hidden;scrollbar-width:none}
+ body>header .cfa-desktop-nav{flex:1 1 auto;min-width:0;justify-content:safe center;gap:14px;overflow-x:auto;overflow-y:hidden;scrollbar-width:none}
  body>header .cfa-desktop-nav::-webkit-scrollbar{display:none}
- body>header .cfa-desktop-nav .top-nav-btn{flex:0 0 auto;padding-inline:10px;white-space:nowrap}
+ body>header .cfa-desktop-nav .top-nav-btn{flex:0 0 auto;padding-inline:12px;white-space:nowrap}
  body>header .cfa-header-search,body>header .cfa-header-search:focus-within{width:160px;flex:0 0 160px;min-width:0;transition:border-color .15s}
  body>header .cfa-header-search input{min-width:0;flex:1 1 auto}
  body>header .cfa-header-search kbd{flex:none}
+ body>header .cfa-header-row>div:first-child{gap:14px}
+ body>header .cfa-header-row>div:last-child{gap:12px}
 }
 @media(min-width:1400px) and (max-width:1599px){
- body>header .cfa-header-row{padding-inline:16px;gap:8px}
- body>header .cfa-desktop-nav .top-nav-btn{padding-inline:7px}
+ body>header .cfa-header-row{width:calc(100% - 48px);gap:14px}
+ body>header .cfa-desktop-nav{gap:8px}
+ body>header .cfa-desktop-nav .top-nav-btn{padding-inline:10px}
  body>header .cfa-header-search,body>header .cfa-header-search:focus-within{width:132px;flex-basis:132px}
  body>header .cfa-header-search kbd{display:none}
 }
