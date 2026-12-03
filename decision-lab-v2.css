@@ -1537,3 +1537,39 @@
  .dl2-game-cinematic .dl2-decision{padding:0!important}
  .dl2-game-cinematic .dl2-scene-copy h1{font-size:clamp(24px,5vw,36px)!important}
 }
+
+/* In-session document review, consistent with the monochrome strategy workspace. */
+.dl2-game-cinematic .dl2-report-entry{display:flex;align-items:center;justify-content:space-between;gap:12px;margin:16px 0;padding:13px 14px;border:1px solid #dedee2;border-radius:9px;background:#fafafa}
+.dl2-report-entry>div{min-width:0;display:grid;gap:4px}
+.dl2-report-entry strong{font:600 13px/1.3 Inter,system-ui,sans-serif;color:#18181b}
+.dl2-report-entry small{font:400 11px/1.45 Inter,system-ui,sans-serif;color:#71717a}
+.dl2-report-entry button{flex:none;border:1px solid #27272a;background:#27272a;color:#fff;padding:9px 12px;border-radius:7px;font:600 11px/1.3 Inter,system-ui,sans-serif;cursor:pointer}
+.dl2-game-cinematic .dl2-choices button:disabled{opacity:.55;cursor:not-allowed}
+.dl2-report-dialog{width:min(920px,94vw);max-width:94vw;height:min(760px,90dvh);max-height:90dvh;padding:0;border:1px solid #d4d4d8;border-radius:13px;background:#fff;color:#18181b;font:400 13px/1.5 Inter,system-ui,sans-serif;box-shadow:0 20px 80px #0003;overflow:hidden}
+.dl2-report-dialog[open]{display:grid;grid-template-rows:auto auto minmax(0,1fr) auto}
+.dl2-report-dialog::backdrop{background:rgba(24,24,27,.55)}
+.dl2-report-head{display:flex;justify-content:space-between;align-items:flex-start;gap:12px;padding:20px 24px 14px;border-bottom:1px solid #e4e4e7}
+.dl2-report-head small{font-size:10px;letter-spacing:.12em;color:#71717a}
+.dl2-report-head h2{font:600 clamp(20px,2.1vw,28px)/1.2 Inter,system-ui,sans-serif;margin:5px 0;color:#18181b}
+.dl2-report-head p{margin:0;color:#71717a;font-size:11px}
+.dl2-report-head button{border:0;background:#f4f4f5;border-radius:7px;width:32px;height:32px;cursor:pointer;font-size:20px;color:#27272a}
+.dl2-report-tabs{display:flex;gap:4px;padding:0 18px;border-bottom:1px solid #e4e4e7;overflow-x:auto}
+.dl2-report-tabs button{white-space:nowrap;background:none;border:0;border-bottom:2px solid transparent;padding:12px 10px;color:#71717a;font:500 12px Inter,system-ui,sans-serif;cursor:pointer}
+.dl2-report-tabs button[aria-pressed=true]{border-bottom-color:#18181b;color:#18181b;font-weight:600}
+.dl2-report-content{min-height:0;overflow:auto;overscroll-behavior:contain;padding:18px 24px;display:block}
+.dl2-report-content h3{font:600 14px/1.4 Inter,system-ui,sans-serif;margin:14px 0 8px;color:#18181b}
+.dl2-report-content p{margin:7px 0 13px;color:#52525b}
+.dl2-report-content section{margin-bottom:19px}
+.dl2-report-table{width:100%;border-collapse:collapse;font-size:12px;table-layout:fixed}
+.dl2-report-table th,.dl2-report-table td{padding:8px 10px;border-bottom:1px solid #e4e4e7;text-align:left;overflow-wrap:anywhere}
+.dl2-report-table th{background:#f4f4f5;color:#71717a;font-weight:500}
+.dl2-report-table th:last-child,.dl2-report-table td:last-child{text-align:right;width:36%;font-variant-numeric:tabular-nums}
+.dl2-report-table td:last-child{font-weight:600}
+.dl2-report-content .dl2-report-note{padding:10px 12px;background:#f5f5f4;border-left:2px solid #a1a1aa;font-size:11px;line-height:1.55}
+.dl2-report-subhead{font-weight:600;border-top:1px solid #d4d4d8;padding-top:14px;margin-top:16px}
+.dl2-report-content article{border-bottom:1px solid #e4e4e7;padding:10px 0}
+.dl2-report-content article small{color:#71717a;text-transform:uppercase;font-size:10px;letter-spacing:.04em}
+.dl2-report-footer{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:13px 24px;border-top:1px solid #e4e4e7;background:#fff}
+.dl2-report-footer span{font-size:11px;color:#71717a}
+.dl2-report-footer button{flex:none;font:600 12px Inter,system-ui,sans-serif;padding:10px 13px;cursor:pointer}
+@media(max-width:600px){.dl2-report-head,.dl2-report-content,.dl2-report-footer{padding:12px}.dl2-report-tabs{padding:0 6px}.dl2-report-footer{flex-wrap:wrap}.dl2-report-footer button{width:100%}.dl2-report-entry{padding:10px;gap:8px}}
