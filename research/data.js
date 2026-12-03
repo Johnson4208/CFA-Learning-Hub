@@ -1393,6 +1393,68 @@ window.CFA_RESEARCH_DATA={
         "expectations-phillips"
       ],
       "decision": ""
+    },
+    {
+      "id": "taylor-rule",
+      "cat": "macro",
+      "title": "Taylor Rule|Quy tắc Taylor",
+      "author": "John B. Taylor",
+      "year": 1993,
+      "nobel": null,
+      "summary": "A benchmark for nominal policy rates responding to inflation and economic slack.|Chuẩn tham chiếu lãi suất chính sách danh nghĩa phản ứng với lạm phát và khoảng cách sản lượng.",
+      "mechanism": "Assume a known neutral real rate and potential output. Raising nominal rates more than inflation increases the contemporaneous real rate, all else equal. The original coefficients are illustrative, not a binding central-bank commitment.|Giả định biết lãi suất thực trung tính và sản lượng tiềm năng. Tăng lãi suất danh nghĩa mạnh hơn lạm phát làm tăng lãi suất thực hiện tại nếu các yếu tố khác không đổi. Hệ số gốc chỉ là chuẩn tham chiếu, không phải cam kết bắt buộc.",
+      "formula": "i = r* + π + 0.5(π−π*) + 0.5x",
+      "variables": "All rates in percentage points; x=100(Y−Y*)/Y*. With r*=2, π=4, π*=2, x=−2, i=6%. If inflation falls to 2 with other inputs unchanged, i=3%.|Mọi tỷ lệ tính theo điểm phần trăm; x=100(Y−Y*)/Y*. Với r*=2, π=4, π*=2, x=−2, i=6%. Nếu lạm phát giảm còn 2 và các biến khác giữ nguyên, i=3%.",
+      "evidence": "Taylor (1993) compares the rule with US policy in 1987–1992 and discusses historical episodes. The Federal Reserve's policy-rule overview notes the historical fit and limitations; fit is not causal evidence of optimality.|Taylor (1993) so quy tắc với chính sách Mỹ 1987–1992 và bàn các giai đoạn lịch sử. Tổng quan Fed ghi nhận độ khớp lịch sử và giới hạn; độ khớp không chứng minh tối ưu nhân quả.",
+      "application": "Use alternative policy-rate scenarios to examine duration, funding costs and valuation; do not equate a rule prescription with an announced rate.|Dùng kịch bản lãi suất để phân tích duration, chi phí vốn và định giá; không đồng nhất mức quy tắc với lãi suất công bố.",
+      "criticism": "Neutral rates and potential output are estimated with error; financial crises and effective lower bounds require additional tools.|Lãi suất trung tính và sản lượng tiềm năng có sai số ước lượng; khủng hoảng tài chính và cận dưới hiệu lực cần công cụ bổ sung.",
+      "publication": "Taylor (1993), Discretion versus Policy Rules in Practice",
+      "url": "https://web.stanford.edu/~johntayl/Papers/Discretion.PDF",
+      "sourceType": "original",
+      "references": [
+        {
+          "title": "Federal Reserve — Policy Rules",
+          "url": "https://www.federalreserve.gov/monetarypolicy/policy-rules-and-how-policymakers-use-them.htm",
+          "type": "Official policy reference"
+        }
+      ],
+      "related": [
+        "new-keynesian",
+        "is-lm",
+        "lucas-critique"
+      ],
+      "decision": ""
+    },
+    {
+      "id": "financial-accelerator",
+      "cat": "macro",
+      "title": "Financial Accelerator|Cơ chế khuếch đại tài chính",
+      "author": "Ben Bernanke; Mark Gertler; Simon Gilchrist",
+      "year": 1998,
+      "nobel": 2022,
+      "summary": "Credit frictions can amplify an initial shock through borrower balance sheets and financing costs.|Ma sát tín dụng có thể khuếch đại cú sốc ban đầu qua bảng cân đối và chi phí tài trợ.",
+      "mechanism": "When collateral or net worth falls, lenders may demand higher external finance premiums because of agency and information costs. Lower investment and output may further weaken net worth. The feedback depends on leverage, contracts and the macroeconomic environment.|Khi tài sản bảo đảm hoặc vốn ròng giảm, bên cho vay có thể yêu cầu phần bù tài trợ ngoài cao hơn vì chi phí đại diện và thông tin. Đầu tư và sản lượng giảm có thể tiếp tục làm yếu vốn ròng. Phản hồi phụ thuộc đòn bẩy, hợp đồng và môi trường vĩ mô.",
+      "formula": "Illustrative balance sheet: N=A−D; leverage=A/N; interest expense=D×(r+spread)",
+      "variables": "Assets A=100, debt D=60, net worth N=40, leverage=2.5. After assets fall to 80, N=20 and leverage=4. If a floating borrowing spread rises from 2% to 5% on all 60 debt, annual interest expense increases by 1.8. This is a simplified illustration, not the original calibrated model.|Tài sản A=100, nợ D=60, vốn ròng N=40, đòn bẩy=2,5. Khi tài sản giảm còn 80, N=20 và đòn bẩy=4. Nếu phần bù lãi vay thả nổi tăng từ 2% lên 5% trên toàn bộ nợ 60, chi phí lãi năm tăng 1,8. Đây là minh họa giản lược, không phải mô hình hiệu chỉnh gốc.",
+      "evidence": "Bernanke, Gertler and Gilchrist (1994) review flight-to-quality predictions and present panel evidence from large and small manufacturing firms. Their 1998 working paper develops a quantitative equilibrium model; calibration is not independent causal identification.|Bernanke, Gertler và Gilchrist (1994) tổng quan dự đoán dịch chuyển tín dụng về chất lượng cao và trình bày dữ liệu bảng doanh nghiệp sản xuất lớn và nhỏ. Working paper 1998 xây dựng mô hình cân bằng định lượng; hiệu chỉnh không phải nhận dạng nhân quả độc lập.",
+      "application": "Stress-test collateral values, refinancing spreads, covenant headroom and interest coverage together rather than independently.|Kiểm tra sức chịu đựng giá trị bảo đảm, chênh lệch tái tài trợ, dư địa điều khoản nợ và khả năng trả lãi đồng thời.",
+      "criticism": "Fixed-rate debt, hedging, equity issuance and policy support may weaken the loop. Correlated credit and output movements do not by themselves establish causality.|Nợ lãi cố định, phòng hộ, phát hành vốn và hỗ trợ chính sách có thể làm yếu vòng phản hồi. Tương quan tín dụng và sản lượng không tự xác lập nhân quả.",
+      "publication": "Bernanke, Gertler & Gilchrist (1998), NBER WP 6455",
+      "url": "https://www.nber.org/papers/w6455",
+      "sourceType": "original",
+      "references": [
+        {
+          "title": "Financial Accelerator and the Flight to Quality (1994)",
+          "url": "https://www.nber.org/papers/w4789",
+          "type": "Empirical paper — abstract reviewed"
+        }
+      ],
+      "related": [
+        "bankrun",
+        "is-lm",
+        "ad-as"
+      ],
+      "decision": ""
     }
   ],
   "prizes": [
