@@ -1,0 +1,71 @@
+name: Economic Research production verification (read only)
+on:
+  push:
+    branches: [feature/economic-research]
+    paths: ['.github/workflows/economic-research-production-check.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  check:
+    if: github.ref == 'refs/heads/feature/economic-research'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 6
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: 88d66ab9eb13713b316fe63db395784d216d3348
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Compare live Pages files to merged release
+        run: |
+          node <<'JS'
+          const fs=require('node:fs'),crypto=require('node:crypto'),assert=require('node:assert/strict');
+          const base='https://johnson4208.github.io/CFA-Learning-Hub/';
+          const digest=b=>crypto.createHash('sha256').update(b).digest('hex');
+          async function main(){
+            const portraits=JSON.parse(fs.readFileSync('research/portraits.json','utf8')).filter(p=>p.status==='local');
+            const paths=['index.html','research/data.js','research/research.js','research/research.css','research/architecture.svg',...portraits.map(p=>p.local)];
+            const results=await Promise.all(paths.map(async path=>{
+              try{
+                const url=new URL(path==='index.html'?'':path,base);url.searchParams.set('release_verify','88d66ab');
+                const r=await fetch(url,{cache:'no-store',signal:AbortSignal.timeout(20000)});
+                const data=Buffer.from(await r.arrayBuffer()),expected=fs.readFileSync(path);
+                return {path,status:r.status,match:r.ok&&digest(data)===digest(expected),sha256:digest(data)};
+              }catch(e){return {path,error:String(e),match:false}}
+            }));
+            console.log(JSON.stringify(results,null,2));
+            assert.ok(results.every(x=>x.match),'Production files unavailable or differ from tested merge');
+            console.log('PASS production release: all '+results.length+' files byte-identical to merged commit 88d66ab');
+          }
+          main().catch(e=>{console.error(e);process.exitCode=1});
+          JS
+      - name: Install browser for live smoke test
+        run: npm install --no-save --no-package-lock playwright@1.56.1 && npx playwright install --with-deps chromium
+      - name: Check public Research route on desktop and mobile
+        run: |
+          node <<'JS'
+          const {chromium}=require('playwright'),assert=require('node:assert/strict');
+          (async()=>{
+            const browser=await chromium.launch({headless:true});
+            try{
+              for(const viewport of [{width:1440,height:900},{width:390,height:844}]){
+                const page=await browser.newPage({viewport});
+                const errors=[];page.on('pageerror',e=>errors.push(e.message));
+                await page.goto('https://johnson4208.github.io/CFA-Learning-Hub/?release_verify=88d66ab#research',{waitUntil:'domcontentloaded',timeout:45000});
+                const research=page.locator('#view-research');
+                await research.locator('.er-hero').waitFor({state:'visible',timeout:30000});
+                assert.match(await research.innerText(),/196/);
+                await research.locator('.er-search').fill('prospect theory');
+                await research.locator('.er-result[data-topic="prospect"]').click();
+                await research.locator('[data-portrait="kahneman"] img').scrollIntoViewIfNeeded();
+                await page.waitForFunction(()=>{const im=document.querySelector('#view-research [data-portrait="kahneman"] img');return im?.complete&&im.naturalWidth>0});
+                assert.deepEqual(errors,[]);
+                console.log('PASS public Research route '+viewport.width+'x'+viewport.height);
+                await page.close();
+              }
+            }finally{await browser.close()}
+          })().catch(e=>{console.error(e);process.exitCode=1});
+          JS
