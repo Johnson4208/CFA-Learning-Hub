@@ -1378,15 +1378,15 @@
     // ==================== NAVIGATION, SEARCH & I18N ====================
 
 let economicResearchLoading;
-function openEconomicResearch(){
+function openEconomicResearch(reset=false){
  const el=document.getElementById('view-research');
  if(!el||el.classList.contains('hidden'))return;
- const render=()=>{if(!el.classList.contains('hidden'))window.CFA_ECONOMIC_RESEARCH.render(el,state.lang)};
+ const render=()=>{if(!el.classList.contains('hidden'))window.CFA_ECONOMIC_RESEARCH.render(el,state.lang,reset)};
  if(window.CFA_ECONOMIC_RESEARCH){render();return}
  if(!economicResearchLoading){
- if(!document.getElementById('economic-research-css')){const css=document.createElement('link');css.id='economic-research-css';css.rel='stylesheet';css.href='research/research.css?v=20261204-scroll4';css.onerror=()=>css.remove();document.head.appendChild(css)}
+ if(!document.getElementById('economic-research-css')){const css=document.createElement('link');css.id='economic-research-css';css.rel='stylesheet';css.href='research/research.css?v=20261204-browse5';css.onerror=()=>css.remove();document.head.appendChild(css)}
  const script=src=>new Promise((resolve,reject)=>{const s=document.createElement('script');s.src=src;s.onload=resolve;s.onerror=()=>{s.remove();reject(new Error(src))};document.head.appendChild(s)});
- economicResearchLoading=script('research/data.js?v=20261204-erqa').then(()=>script('research/research.js?v=20261204-sidebar3')).catch(err=>{economicResearchLoading=null;throw err});
+ economicResearchLoading=script('research/data.js?v=20261204-erqa').then(()=>script('research/research.js?v=20261204-browse5')).catch(err=>{economicResearchLoading=null;throw err});
  }
  el.textContent=state.lang==='vi'?'Đang mở thư viện nghiên cứu…':'Opening research library…';
  economicResearchLoading.then(render).catch(()=>{el.textContent=state.lang==='vi'?'Không tải được nghiên cứu. Hãy mở lại tab.':'Research could not load. Reopen the tab to retry.'});
@@ -1400,6 +1400,7 @@ function openEconomicResearch(){
         quizView.querySelectorAll('dialog[open]').forEach(dialog=>dialog.close());
         quizView.querySelectorAll('.dl2-active').forEach(el=>el.classList.remove('dl2-active'));
       }
+      const enteringResearch=tab==='research'&&document.getElementById('view-research').classList.contains('hidden');
       const allTabs = ['library', 'quiz', 'flashcards', 'notes', 'formulas', 'concepts', 'research'];
       allTabs.forEach(t => {
         document.getElementById(`view-${t}`).classList.add('hidden');
@@ -1436,7 +1437,7 @@ function openEconomicResearch(){
       if (tab === 'notes') renderNotesList();
       if (tab === 'formulas') renderFormulaList();
       if (tab === 'concepts') window.CFA_CONCEPT_LIBRARY?.render();
-      if (tab === 'research') openEconomicResearch();
+      if (tab === 'research') openEconomicResearch(enteringResearch);
     }
 
     function handleGlobalSearch(query) {

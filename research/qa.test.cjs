@@ -16,6 +16,7 @@ function audit(dataSource,jsSource,catalog,index){
  const api=window.CFA_ECONOMIC_RESEARCH,host={innerHTML:"",contains:()=>false};
  const esc=x=>String(x??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
  const local=(s,lang)=>s.split("|")[lang==="vi"?1:0];
+ api.render(host,'en');eq(api.S.id,'','no initial topic');check(host.innerHTML.includes('er-browse')&&!host.innerHTML.includes('data-save='),'initial chooser');api.selectCategory('micro');eq(api.S.id,'','category must not auto-open');api.selectTopic('prospect');check(host.innerHTML.includes('data-save="prospect"'),'explicit topic opens');api.render(host,'vi');eq(api.S.id,'prospect','language preserves article');api.render(host,'en',true);eq(api.S.id,'','reentry resets selection');check(host.innerHTML.includes('er-browse'),'reentry chooser');
  let renderCount=0;
  for(const lang of ["en","vi"]){api.render(host,lang);
   for(const x of D.topics){

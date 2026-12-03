@@ -26,13 +26,17 @@ async function main(){
   assert.equal(await research.locator('.er-search').count(),1);
   assert.equal(await research.locator('.er-filter').count(),0);
   assert.equal(await research.locator('.er-category-list button[data-cat]').count(),13);
+  assert.equal(await research.locator('.er-browse').count(),1);
+  assert.equal(await research.locator('[data-save]').count(),0);
+  assert.equal(await research.locator('.er-browse-grid .er-result').count(),6);
   if(viewport.width>=1200){
     const scrollbars=await research.locator('.er-category-list,.er-results-list,.er-content,.er-side-stack').evaluateAll(els=>els.map(el=>({width:getComputedStyle(el,'::-webkit-scrollbar').width,button:getComputedStyle(el,'::-webkit-scrollbar-button').display,track:getComputedStyle(el,'::-webkit-scrollbar-track').backgroundColor,overflow:getComputedStyle(el).overflowY})));
-    assert.equal(scrollbars.length,4);
+    assert.equal(scrollbars.length,3);
     for(const bar of scrollbars){assert.equal(bar.width,'6px');assert.equal(bar.button,'none');assert.equal(bar.track,'rgba(0, 0, 0, 0)');assert.ok(['auto','scroll'].includes(bar.overflow))}
   }
   const chooseCategory=async id=>{const target=research.locator('.er-category-list [data-cat="'+id+'"]');if(!await target.isVisible())await research.locator('[data-toggle-categories]').click();await target.click()};
   await search.fill('ly thuyet trien vong');
+  assert.equal(await research.locator('[data-save]').count(),0);
   await research.locator('.er-result[data-topic="prospect"]').click();
   const portrait=research.locator('[data-portrait="kahneman"] img');
   await portrait.scrollIntoViewIfNeeded();
@@ -44,6 +48,8 @@ async function main(){
   assert.ok(await page.evaluate(()=>JSON.parse(localStorage.getItem('cfa_research_saved_v1')).includes('prospect')));
   await search.fill('');
   await chooseCategory('saved');
+  assert.equal(await research.locator('[data-save]').count(),0);
+  await research.locator('.er-result[data-topic="prospect"]').click();
   await research.locator('[data-save="prospect"]').click();
   assert.ok(!(await research.locator('[data-save="prospect"]').count()));
   await chooseCategory('all');
@@ -87,10 +93,16 @@ async function main(){
   await search.fill('prospect theory');
   await research.locator('.er-result[data-topic="prospect"]').click();
   assert.equal(await research.locator('[data-quiz]').getAttribute('data-case-target'),'northriver-vytaleaf');
+  await research.locator('[data-back-browse]').click();
+  assert.equal(await research.locator('[data-save]').count(),0);
+  await research.locator('.er-result[data-topic="prospect"]').click();
   await research.locator('[data-quiz]').click();
   await page.locator('#view-quiz .dl2-library-head').waitFor({state:'visible',timeout:20000});
   assert.equal(await page.evaluate(()=>document.activeElement?.dataset?.case),'northriver-vytaleaf','related case should receive focus, not auto-start');
   assert.equal(await page.locator('#view-quiz .dl2-active').count(),0,'must open lobby, not active session');
+  await nav.click();
+  await research.locator('.er-browse').waitFor({state:'visible'});
+  assert.equal(await research.locator('[data-save]').count(),0,'return to Research chooser');
   assert.deepEqual(errors,[],'browser page errors at '+viewport.width);
   console.log('PASS real Chromium '+viewport.width+' × '+viewport.height);
   await page.close();
