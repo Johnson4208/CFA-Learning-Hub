@@ -26,6 +26,11 @@ async function main(){
   assert.equal(await research.locator('.er-search').count(),1);
   assert.equal(await research.locator('.er-filter').count(),0);
   assert.equal(await research.locator('.er-category-list button[data-cat]').count(),13);
+  if(viewport.width>=1200){
+    const scrollbars=await research.locator('.er-category-list,.er-results-list,.er-content,.er-side-stack').evaluateAll(els=>els.map(el=>({width:getComputedStyle(el,'::-webkit-scrollbar').width,button:getComputedStyle(el,'::-webkit-scrollbar-button').display,track:getComputedStyle(el,'::-webkit-scrollbar-track').backgroundColor,overflow:getComputedStyle(el).overflowY})));
+    assert.equal(scrollbars.length,4);
+    for(const bar of scrollbars){assert.equal(bar.width,'6px');assert.equal(bar.button,'none');assert.equal(bar.track,'rgba(0, 0, 0, 0)');assert.ok(['auto','scroll'].includes(bar.overflow))}
+  }
   const chooseCategory=async id=>{const target=research.locator('.er-category-list [data-cat="'+id+'"]');if(!await target.isVisible())await research.locator('[data-toggle-categories]').click();await target.click()};
   await search.fill('ly thuyet trien vong');
   await research.locator('.er-result[data-topic="prospect"]').click();
