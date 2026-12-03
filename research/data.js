@@ -2673,6 +2673,243 @@ window.CFA_RESEARCH_DATA={
       "cat": "behavior",
       "sourceType": "original",
       "decision": ""
+    },
+    {
+      "id": "herd-behavior",
+      "title": "Herd Behavior|Hành vi bầy đàn",
+      "author": "Abhijit Banerjee; later social-learning researchers",
+      "year": 1992,
+      "nobel": null,
+      "summary": "Individuals may imitate others instead of acting solely on private evidence, producing correlated choices.|Cá nhân có thể bắt chước người khác thay vì chỉ dựa bằng chứng riêng, tạo lựa chọn tương quan.",
+      "mechanism": "Sequential choice makes predecessors' actions informative about their private signals. In Banerjee's model, following others may be individually sensible yet suppress information that would improve collective decisions. Reputation, coordination incentives and social pressure can generate distinct forms of herding without identical informational assumptions.|Lựa chọn tuần tự khiến hành động trước chứa thông tin tín hiệu riêng. Trong mô hình Banerjee, làm theo có thể hợp lý với cá nhân nhưng làm mất thông tin hữu ích cho tập thể. Danh tiếng, động lực phối hợp và áp lực xã hội có thể tạo các dạng bầy đàn khác với giả định thông tin khác nhau.",
+      "formula": "Illustrative imitation payoff: U(a)=v(a)+b·s(a), where s is observed share choosing a",
+      "variables": "Private payoff A=8, B=10; observed shares A=.8, B=.2, imitation weight b=5. Scores A=12, B=11, so A wins in this illustrative social-payoff model. This is not Banerjee's original Bayesian model.|Lợi ích riêng A=8, B=10; tỷ lệ quan sát A=0,8, B=0,2, trọng số bắt chước b=5. Điểm A=12, B=11 nên chọn A trong mô hình lợi ích xã hội minh họa. Đây không phải mô hình Bayes gốc Banerjee.",
+      "evidence": "Banerjee (1992) establishes a theoretical informational mechanism. Anderson and Holt (1997) examine sequential public predictions experimentally; results support investigating social learning under controlled signals rather than treating any correlated trade as imitation.|Banerjee (1992) xây cơ chế thông tin lý thuyết. Anderson và Holt (1997) khảo sát dự báo công khai tuần tự trong thí nghiệm; kết quả hỗ trợ nghiên cứu học hỏi xã hội với tín hiệu kiểm soát thay vì coi mọi giao dịch tương quan là bắt chước.",
+      "application": "Separate independent evidence from repeated reports of the same underlying news; examine crowding and correlated exposure in a portfolio.|Tách bằng chứng độc lập khỏi tin lặp cùng nguồn; xem xét tập trung giao dịch và phơi nhiễm tương quan trong danh mục.",
+      "criticism": "Common fundamentals, benchmark mandates and common information can produce correlated behavior without imitation. Social learning can improve decisions when signals are informative.|Yếu tố cơ bản chung, yêu cầu chuẩn và thông tin chung có thể tạo hành vi tương quan không cần bắt chước. Học hỏi xã hội có thể cải thiện quyết định khi tín hiệu hữu ích.",
+      "publication": "Banerjee (1992), A Simple Model of Herd Behavior",
+      "url": "https://doi.org/10.2307/2118364",
+      "references": [
+        {
+          "title": "Anderson & Holt (1997), Information Cascades in the Laboratory",
+          "url": "https://ideas.repec.org/a/aea/aecrev/v87y1997i5p847-62.html",
+          "type": "Experimental study"
+        }
+      ],
+      "related": [
+        "information-cascades",
+        "bounded-rationality",
+        "behavioral-pricing"
+      ],
+      "cat": "behavior",
+      "sourceType": "original",
+      "decision": ""
+    },
+    {
+      "id": "information-cascades",
+      "title": "Information Cascades|Thác thông tin",
+      "author": "Sushil Bikhchandani; David Hirshleifer; Ivo Welch",
+      "year": 1992,
+      "nobel": null,
+      "summary": "A cascade occurs when observed earlier actions make an agent's optimal choice independent of their private signal.|Thác thông tin xảy ra khi hành động trước khiến lựa chọn tối ưu của chủ thể không phụ thuộc tín hiệu riêng.",
+      "mechanism": "In a sequential Bayesian binary-state model, agents see actions rather than raw signals. With symmetric independent signals of accuracy p>0.5, equal priors and symmetric payoffs, two revealed positive signals outweigh one negative signal. Later actions during a cascade reveal no additional private information; counting them as independent signals would double count evidence.|Trong mô hình Bayes hai trạng thái tuần tự, chủ thể thấy hành động chứ không thấy tín hiệu gốc. Với tín hiệu độc lập đối xứng chính xác p>0,5, tiên nghiệm và lợi ích đối xứng, hai tín hiệu dương đã lộ lấn át một tín hiệu âm. Hành động trong thác không tiết lộ thêm tín hiệu riêng; đếm chúng như tín hiệu độc lập là đếm trùng.",
+      "formula": "Posterior odds=prior odds × [p/(1−p)]^(n₊−n₋) for independently observed signals only",
+      "variables": "With prior odds=1 and p=.6, two revealed positive signals imply odds=2.25 and probability=.6923. One private negative signal reduces odds to 1.5, probability=.60, still favoring the positive state. This illustrates the decision of a third agent, not inference from every subsequent action.|Tiên nghiệm odds=1 và p=0,6, hai tín hiệu dương lộ ra cho odds=2,25 và xác suất=0,6923. Một tín hiệu riêng âm giảm odds còn 1,5, xác suất=0,60, vẫn nghiêng trạng thái dương. Đây minh họa quyết định người thứ ba, không suy luận từ mọi hành động sau.",
+      "evidence": "Anderson and Holt (1997) use private draws and sequential public predictions in laboratory experiments and document cascades under the design. Field identification is harder because agents may have shared information or different incentives.|Anderson và Holt (1997) dùng tín hiệu riêng và dự báo công khai tuần tự trong phòng thí nghiệm và ghi nhận thác trong thiết kế. Nhận dạng thực địa khó hơn vì chủ thể có thể chung thông tin hoặc động lực khác.",
+      "application": "Trace market commentary to original evidence and distinguish consensus size from the number of independent signals.|Truy ngược bình luận thị trường đến bằng chứng gốc và phân biệt quy mô đồng thuận với số tín hiệu độc lập.",
+      "criticism": "Public announcements, heterogeneous signal precision, strategic communication and different payoff structures can interrupt or prevent cascades.|Công bố công khai, độ chính xác tín hiệu khác nhau, truyền thông chiến lược và cấu trúc lợi ích khác có thể ngắt hoặc ngăn thác.",
+      "publication": "Bikhchandani, Hirshleifer & Welch (1992), A Theory of Fads, Fashion, Custom, and Cultural Change as Informational Cascades",
+      "url": "https://doi.org/10.1086/261849",
+      "references": [
+        {
+          "title": "Anderson & Holt (1997)",
+          "url": "https://ideas.repec.org/a/aea/aecrev/v87y1997i5p847-62.html",
+          "type": "Experimental study"
+        }
+      ],
+      "related": [
+        "herd-behavior",
+        "rational-expectations",
+        "lemons"
+      ],
+      "cat": "behavior",
+      "sourceType": "original",
+      "decision": ""
+    },
+    {
+      "id": "framing",
+      "title": "Framing Effect|Hiệu ứng đóng khung",
+      "author": "Amos Tversky; Daniel Kahneman",
+      "year": 1981,
+      "nobel": 2002,
+      "summary": "Equivalent outcomes can elicit different preferences when described in different ways.|Kết quả tương đương có thể tạo sở thích khác khi mô tả theo cách khác.",
+      "mechanism": "Description can change which reference point, outcomes and attributes receive attention. A gain frame and loss frame can describe the same distribution of final wealth. Prospect theory can represent certain preference reversals; framing is broader than loss aversion alone.|Mô tả có thể đổi tham chiếu, kết quả và thuộc tính được chú ý. Khung được và mất có thể mô tả cùng phân phối tài sản cuối. Lý thuyết triển vọng biểu diễn một số đảo sở thích; đóng khung rộng hơn ác cảm mất mát.",
+      "formula": "Frame-invariance benchmark: same distribution of final outcomes ⇒ same expected utility under fixed preferences",
+      "variables": "From an initial 100, a certain final wealth of 80 can be described as keeping 80 or losing 20. A gamble ending at 100 with .8 probability and zero with .2 has expected wealth 80. The certain and risky choices are unchanged across the two descriptions, though their subjective appeal may differ.|Từ 100 ban đầu, tài sản cuối chắc chắn 80 có thể mô tả giữ 80 hoặc mất 20. Cược kết thúc 100 với xác suất 0,8 và 0 với 0,2 có tài sản kỳ vọng 80. Hai lựa chọn chắc chắn và rủi ro không đổi qua hai cách mô tả, dù hấp dẫn chủ quan có thể khác.",
+      "evidence": "Tversky and Kahneman (1981) present decision problems where equivalent descriptions shift choice patterns. Their findings motivate testing wording effects rather than assuming that all differently worded choices are economically identical.|Tversky và Kahneman (1981) trình bày bài toán có mô tả tương đương làm đổi mẫu lựa chọn. Kết quả thúc đẩy kiểm định cách diễn đạt thay vì mặc định mọi lựa chọn diễn đạt khác là tương đương kinh tế.",
+      "application": "Present downside and upside outcomes using consistent denominators and absolute frequencies; inspect whether a decision changes under equivalent wording.|Trình bày kết quả xấu và tốt cùng mẫu số và tần suất tuyệt đối; kiểm tra quyết định có đổi khi diễn đạt tương đương không.",
+      "criticism": "Different descriptions may communicate pragmatic information or genuinely different constraints. Effects depend on elicitation, numeracy and context.|Mô tả khác có thể truyền thông tin ngữ dụng hoặc ràng buộc thực sự khác. Hiệu ứng phụ thuộc cách đo, năng lực số và bối cảnh.",
+      "publication": "Tversky & Kahneman (1981), The Framing of Decisions and the Psychology of Choice",
+      "url": "https://doi.org/10.1126/science.7455683",
+      "references": [
+        {
+          "title": "PubMed publication record",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/7455683/",
+          "type": "Bibliographic reference"
+        }
+      ],
+      "related": [
+        "prospect",
+        "loss-aversion",
+        "anchoring"
+      ],
+      "cat": "behavior",
+      "sourceType": "original",
+      "decision": ""
+    },
+    {
+      "id": "hyperbolic-discounting",
+      "title": "Hyperbolic & Quasi-Hyperbolic Discounting|Chiết khấu hyperbol và gần hyperbol",
+      "author": "David Laibson; earlier intertemporal choice research",
+      "year": 1997,
+      "nobel": null,
+      "summary": "Present bias can make preferences over timing change as a future reward approaches the present.|Thiên lệch hiện tại có thể làm sở thích thời điểm đổi khi phần thưởng tương lai tiến gần hiện tại.",
+      "mechanism": "Exponential discounting uses a constant factor δ per period. Hyperbolic discounting uses a declining proportional discount rate; the distinct quasi-hyperbolic β–δ model adds a one-time discount to all future payoffs. With β<1, a plan preferred for tomorrow can be reversed when tomorrow becomes today. Commitment devices may help when their benefits outweigh lost flexibility.|Chiết khấu mũ dùng hệ số δ cố định mỗi kỳ. Chiết khấu hyperbol dùng tỷ lệ chiết khấu tương đối giảm dần; mô hình gần hyperbol β–δ riêng biệt thêm chiết khấu một lần cho mọi khoản tương lai. β<1 có thể khiến kế hoạch ưu tiên ngày mai bị đảo khi thành hôm nay. Cam kết có thể hữu ích nếu lợi ích vượt mất linh hoạt.",
+      "formula": "Quasi-hyperbolic D(0)=1; D(t)=βδᵗ for t≥1; exponential benchmark D(t)=δᵗ",
+      "variables": "β=.7, δ=.95. Today: 100 now versus 120 next period has values 100 and 79.8. One period earlier, both are future: 100 next period=66.5, 120 two periods later=75.81, so the later reward is preferred. This illustrates a preference reversal under fixed parameters.|β=0,7, δ=0,95. Hôm nay: 100 ngay so 120 kỳ sau có giá trị 100 và 79,8. Một kỳ trước, cả hai là tương lai: 100 kỳ sau=66,5, 120 sau hai kỳ=75,81, nên thích khoản muộn. Minh họa đảo sở thích với tham số cố định.",
+      "evidence": "Laibson (1997) models commitment and illiquid assets. Ashraf, Karlan and Yin (2006) study a randomized offer of a commitment savings product in the Philippines. Demand for commitment is consistent with some self-control motives but need not uniquely identify β or δ.|Laibson (1997) mô hình hóa cam kết và tài sản kém thanh khoản. Ashraf, Karlan và Yin (2006) nghiên cứu đề nghị sản phẩm tiết kiệm cam kết ngẫu nhiên tại Philippines. Cầu cam kết phù hợp một số động cơ tự kiểm soát nhưng không nhận dạng duy nhất β hay δ.",
+      "application": "Compare planned savings and actual spending; design transparent commitments with emergency flexibility. Distinguish subjective preference discounting from market discount rates.|So tiết kiệm kế hoạch và chi thực; thiết kế cam kết minh bạch có linh hoạt khẩn cấp. Phân biệt chiết khấu sở thích với lãi chiết khấu thị trường.",
+      "criticism": "Liquidity constraints, uncertainty, trust and transaction costs may explain time choices. β–δ is a stylized preference model, not a direct valuation formula for corporate cash flows.|Hạn chế thanh khoản, bất định, niềm tin và chi phí giao dịch có thể giải thích lựa chọn thời gian. β–δ là mô hình sở thích giản lược, không phải công thức định giá dòng tiền doanh nghiệp.",
+      "publication": "Laibson (1997), Golden Eggs and Hyperbolic Discounting",
+      "url": "https://doi.org/10.1162/003355397555253",
+      "references": [
+        {
+          "title": "Ashraf, Karlan & Yin (2006), Tying Odysseus to the Mast",
+          "url": "https://doi.org/10.1162/qjec.2006.121.2.635",
+          "type": "Randomized field study"
+        }
+      ],
+      "related": [
+        "life-cycle",
+        "mental-accounting",
+        "nudge"
+      ],
+      "cat": "behavior",
+      "sourceType": "original",
+      "decision": ""
+    },
+    {
+      "id": "disposition-effect",
+      "title": "Disposition Effect|Hiệu ứng bán lãi giữ lỗ",
+      "author": "Hersh Shefrin; Meir Statman; Terrance Odean",
+      "year": 1985,
+      "nobel": null,
+      "summary": "Investors may realize gains more readily than losses relative to an acquisition-price reference.|Nhà đầu tư có thể hiện thực hóa lãi dễ hơn lỗ so với tham chiếu giá mua.",
+      "mechanism": "A reference-dependent investor may prefer to realize a gain and delay acknowledging a loss. Taxes, rebalancing, belief revisions and realization utility can also affect sales. Compare realized gains and losses with their respective available opportunities rather than raw sale counts.|Nhà đầu tư phụ thuộc tham chiếu có thể thích hiện thực hóa lãi và trì hoãn thừa nhận lỗ. Thuế, tái cân bằng, cập nhật niềm tin và lợi ích hiện thực hóa cũng tác động bán. So lãi và lỗ hiện thực với cơ hội tương ứng thay vì số lượt bán thô.",
+      "formula": "PGR=realized gains/(realized gains+paper gains); PLR=realized losses/(realized losses+paper losses)",
+      "variables": "In illustrative counts, realized gains=30, paper gains=70, realized losses=10, paper losses=90. PGR=.30, PLR=.10, difference=.20 or 20 pp. Use a consistent definition of opportunities, and exclude zero denominators.|Trong số đếm minh họa, lãi hiện thực=30, lãi chưa hiện thực=70, lỗ hiện thực=10, lỗ chưa hiện thực=90. PGR=0,30, PLR=0,10, chênh=0,20 hay 20 điểm %. Dùng định nghĩa cơ hội nhất quán và loại mẫu số 0.",
+      "evidence": "Odean (1998) analyzes trading records from 10,000 brokerage accounts and finds a tendency toward realizing gains rather than losses. The sample and historical context limit extrapolation; it does not identify one unique psychological explanation.|Odean (1998) phân tích giao dịch từ 10.000 tài khoản môi giới và ghi nhận xu hướng hiện thực hóa lãi hơn lỗ. Mẫu và bối cảnh lịch sử giới hạn ngoại suy; không xác định một giải thích tâm lý duy nhất.",
+      "application": "Review sell decisions against prospective fundamentals, opportunity cost and tax effects rather than purchase price alone.|Rà quyết định bán theo yếu tố cơ bản tương lai, chi phí cơ hội và thuế thay vì chỉ giá mua.",
+      "criticism": "Tax-loss harvesting, rebalancing, beliefs about mean reversion and trading costs can alter the observed pattern. Prospect theory alone does not mechanically imply the disposition effect under every specification.|Thu hoạch lỗ thuế, tái cân bằng, niềm tin hồi quy trung bình và chi phí giao dịch có thể đổi mẫu. Lý thuyết triển vọng không tự suy ra hiệu ứng trong mọi đặc tả.",
+      "publication": "Odean (1998), Are Investors Reluctant to Realize Their Losses?",
+      "url": "https://doi.org/10.1111/0022-1082.00072",
+      "references": [],
+      "related": [
+        "loss-aversion",
+        "mental-accounting",
+        "prospect"
+      ],
+      "cat": "behavior",
+      "sourceType": "original",
+      "decision": ""
+    },
+    {
+      "id": "limits-arbitrage",
+      "title": "Limits to Arbitrage|Giới hạn kinh doanh chênh lệch giá",
+      "author": "Andrei Shleifer; Robert Vishny",
+      "year": 1997,
+      "nobel": null,
+      "summary": "Trading against perceived mispricing can be constrained by risk, financing and the time needed for convergence.|Giao dịch chống sai lệch giá cảm nhận có thể bị hạn chế bởi rủi ro, tài trợ và thời gian hội tụ.",
+      "mechanism": "Professional traders may manage outside capital. If mispricing worsens, mark-to-market losses can cause withdrawals or margin calls precisely when expected convergence gains increase. Fundamental risk, short-sale constraints and imperfect substitutes distinguish risky convergence trades from textbook riskless arbitrage.|Nhà giao dịch chuyên nghiệp có thể quản lý vốn bên ngoài. Nếu sai lệch giá tăng, lỗ theo giá thị trường có thể gây rút vốn hoặc gọi ký quỹ đúng lúc lợi ích hội tụ kỳ vọng tăng. Rủi ro cơ bản, hạn chế bán khống và hàng thay thế không hoàn hảo phân biệt giao dịch hội tụ rủi ro với arbitrage phi rủi ro giáo khoa.",
+      "formula": "Illustrative loss on long position=q(P₀−P₁); remaining equity=qP₁−fixed debt",
+      "variables": "Buy one asset at 90 funded by debt 60 and equity 30. Price falls to 70 while estimated fundamental value stays 100: remaining equity=10 and equity loss=66.67%. With a hypothetical minimum equity/asset ratio of 20%, current ratio 10/70=14.29% breaches it; convergence is not guaranteed.|Mua một tài sản giá 90 bằng nợ 60 và vốn 30. Giá giảm 70 trong khi giá trị cơ bản ước lượng 100: vốn còn=10 và lỗ vốn=66,67%. Với tỷ lệ vốn/tài sản tối thiểu giả định 20%, tỷ lệ 10/70=14,29% vi phạm; không bảo đảm hội tụ.",
+      "evidence": "Shleifer and Vishny (1997) develop a delegated-arbitrage model showing how capital withdrawals can constrain corrective trading. This is a theoretical explanation, not an estimate of the probability of any specific convergence trade succeeding.|Shleifer và Vishny (1997) xây mô hình arbitrage ủy quyền cho thấy rút vốn có thể hạn chế giao dịch điều chỉnh. Đây là giải thích lý thuyết, không ước lượng xác suất thành công của giao dịch hội tụ cụ thể.",
+      "application": "Stress-test time to convergence, funding availability, margin thresholds and uncertainty about fundamental value before interpreting apparent mispricing.|Kiểm tra thời gian hội tụ, vốn sẵn có, ngưỡng ký quỹ và bất định giá trị cơ bản trước khi diễn giải sai lệch giá.",
+      "criticism": "Better-capitalized traders, contract terms and substitutable securities can reduce constraints. Observed price gaps may reflect risk or inaccurate fundamental estimates rather than exploitable mispricing.|Nhà giao dịch vốn mạnh, điều khoản hợp đồng và chứng khoán thay thế có thể giảm giới hạn. Chênh giá quan sát có thể do rủi ro hoặc ước lượng cơ bản sai thay vì sai lệch khai thác được.",
+      "publication": "Shleifer & Vishny (1997), The Limits of Arbitrage",
+      "url": "https://doi.org/10.1111/j.1540-6261.1997.tb03807.x",
+      "references": [
+        {
+          "title": "NBER working paper 5167",
+          "url": "https://www.nber.org/papers/w5167",
+          "type": "Working-paper version"
+        }
+      ],
+      "related": [
+        "behavioral-pricing",
+        "market-funding-liquidity",
+        "emh"
+      ],
+      "cat": "behavior",
+      "sourceType": "original",
+      "decision": ""
+    },
+    {
+      "id": "adaptive-markets",
+      "title": "Adaptive Markets Hypothesis|Giả thuyết thị trường thích nghi",
+      "author": "Andrew W. Lo",
+      "year": 2004,
+      "nobel": null,
+      "summary": "Market efficiency may vary with competition, learning, technology and changing ecological conditions.|Hiệu quả thị trường có thể thay đổi theo cạnh tranh, học hỏi, công nghệ và điều kiện môi trường.",
+      "mechanism": "Strategies compete for limited opportunities; success attracts capital and imitation, which may reduce returns. Shocks and institutional or technological changes can create new opportunities and alter which heuristics work. This evolutionary framework reconciles some efficiency and behavioral observations without requiring a universal equilibrium equation.|Chiến lược cạnh tranh cơ hội hữu hạn; thành công thu hút vốn và bắt chước, có thể giảm lợi suất. Cú sốc và thay đổi thể chế hoặc công nghệ có thể tạo cơ hội mới và đổi quy tắc hiệu quả. Khung tiến hóa dung hòa một số quan sát hiệu quả và hành vi mà không cần phương trình cân bằng phổ quát.",
+      "formula": "Illustrative net alpha=estimated gross alpha−implementation cost; capacity can affect both",
+      "variables": "A strategy has estimated gross alpha 3%, cost .8%, net 2.2%. After crowding, gross alpha drops to 1% and cost rises to 1.2%, net −.2%. These hypothetical regimes illustrate a mechanism, not a calibrated AMH prediction.|Chiến lược có alpha gộp ước lượng 3%, chi phí 0,8%, ròng 2,2%. Sau khi đông người tham gia, alpha gộp giảm còn 1%, chi phí lên 1,2%, ròng −0,2%. Các chế độ giả định minh họa cơ chế, không dự báo AMH hiệu chỉnh.",
+      "evidence": "Lo (2004) proposes an evolutionary framework; Lo and Zhang's 2024 collection includes computational and historical applications. These applications do not establish that every change in return predictability is evolutionary adaptation.|Lo (2004) đề xuất khung tiến hóa; tuyển tập Lo và Zhang 2024 gồm ứng dụng tính toán và lịch sử. Không xác lập rằng mọi thay đổi khả năng dự báo lợi suất là thích nghi tiến hóa.",
+      "application": "Validate models across market regimes, assess capacity and transaction costs, and monitor out-of-sample performance with pre-defined criteria.|Kiểm định mô hình qua chế độ thị trường, đánh giá sức chứa và chi phí, theo dõi ngoài mẫu bằng tiêu chí định trước.",
+      "criticism": "The broad framework can be difficult to falsify unless a specific mechanism and test are stated. Apparent regime shifts can also be sampling noise or overfitting.|Khung rộng khó bác bỏ nếu không nêu cơ chế và kiểm định cụ thể. Đổi chế độ biểu kiến cũng có thể là nhiễu mẫu hoặc quá khớp.",
+      "publication": "Lo (2004), The Adaptive Markets Hypothesis: Market Efficiency from an Evolutionary Perspective",
+      "url": "https://doi.org/10.3905/jpm.2004.442611",
+      "references": [
+        {
+          "title": "Lo & Zhang (2024), The Adaptive Markets Hypothesis",
+          "url": "https://academic.oup.com/book/56096",
+          "type": "Research collection"
+        }
+      ],
+      "related": [
+        "emh",
+        "limits-arbitrage",
+        "behavioral-pricing"
+      ],
+      "cat": "behavior",
+      "sourceType": "original",
+      "decision": ""
+    },
+    {
+      "id": "narrative-economics",
+      "title": "Narrative Economics|Kinh tế học câu chuyện",
+      "author": "Robert J. Shiller",
+      "year": 2017,
+      "nobel": 2013,
+      "summary": "Widely circulating stories may shape economic beliefs and choices, with effects that change as narratives spread or fade.|Câu chuyện lan truyền rộng có thể định hình niềm tin và lựa chọn kinh tế, tác động đổi khi câu chuyện lan hay phai.",
+      "mechanism": "Narratives provide memorable causal explanations and can coordinate attention or expectations. Diffusion can interact with prices, media incentives and observed economic outcomes. Epidemic-style models offer analogies for spread, not proof that narratives behave exactly like biological infections or cause every economic event.|Câu chuyện cung cấp giải thích nhân quả dễ nhớ và có thể phối hợp chú ý hay kỳ vọng. Lan truyền tương tác với giá, động lực truyền thông và kết quả kinh tế. Mô hình kiểu dịch tễ là phép tương tự cho lan truyền, không chứng minh câu chuyện giống lây nhiễm sinh học hay gây mọi sự kiện kinh tế.",
+      "formula": "Illustrative narrative share = relevant mentions / total sampled documents; compare normalized shares over time",
+      "variables": "A fixed sampling method yields 50 relevant mentions in 1,000 documents and later 120 in 2,000. Shares rise from 5% to 6%, a 1 pp or 20% relative increase, not 140%. Counts alone do not identify causal effects on spending or asset prices.|Phương pháp lấy mẫu cố định cho 50 đề cập liên quan trong 1.000 văn bản và sau đó 120 trong 2.000. Tỷ lệ tăng từ 5% lên 6%, tăng 1 điểm % hay 20% tương đối, không phải 140%. Số đếm không tự nhận dạng tác động nhân quả lên chi tiêu hay giá tài sản.",
+      "evidence": "Shiller (2017) uses historical examples and discusses narrative diffusion, including economic downturns and changing public stories. Historical text series are useful descriptive evidence but require identification strategies to separate cause from reaction.|Shiller (2017) dùng ví dụ lịch sử và bàn lan truyền câu chuyện, gồm suy thoái và chuyện công chúng thay đổi. Chuỗi văn bản lịch sử là bằng chứng mô tả hữu ích nhưng cần chiến lược nhận dạng để tách nguyên nhân khỏi phản ứng.",
+      "application": "Track primary evidence separately from narrative prevalence; use normalized text indicators as scenario inputs, not standalone forecasts.|Theo dõi bằng chứng gốc riêng với độ phổ biến câu chuyện; dùng chỉ số văn bản chuẩn hóa làm đầu vào kịch bản, không dự báo độc lập.",
+      "criticism": "Selection bias, changing language, reverse causality and ambiguous classification limit measurement. Popularity is not truth, and correlation with prices does not prove causal influence.|Thiên lệch chọn mẫu, ngôn ngữ thay đổi, nhân quả ngược và phân loại mơ hồ giới hạn đo lường. Phổ biến không phải sự thật, tương quan giá không chứng minh tác động nhân quả.",
+      "publication": "Shiller (2017), Narrative Economics",
+      "url": "https://www.nber.org/papers/w23075",
+      "references": [],
+      "related": [
+        "herd-behavior",
+        "information-cascades",
+        "adaptive-markets",
+        "behavioral-pricing"
+      ],
+      "cat": "behavior",
+      "sourceType": "original",
+      "decision": ""
     }
   ],
   "prizes": [
