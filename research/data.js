@@ -211,12 +211,29 @@ window.CFA_RESEARCH_DATA={
       "mechanism": "If depositors expect others to withdraw, early withdrawal can become individually rational even for a solvent bank. Credible safeguards can alter incentives.|Nếu người gửi kỳ vọng người khác rút tiền, rút sớm có thể hợp lý dù ngân hàng còn khả năng thanh toán. Cơ chế bảo vệ đáng tin cậy thay đổi động cơ.",
       "formula": "Liquidity gap = immediate outflows − immediately available liquidity",
       "variables": "This gap is an illustrative monitoring metric, not the original equilibrium model. Solvency and liquidity are different concepts.|Khoảng thiếu hụt là chỉ số giám sát minh họa, không phải mô hình cân bằng gốc. Khả năng thanh toán và thanh khoản là hai khái niệm khác nhau.",
-      "evidence": "Historical banking crises and bank-run research support the importance of confidence and liquidity transformation.|Các cuộc khủng hoảng ngân hàng và nghiên cứu rút tiền cho thấy tầm quan trọng của niềm tin và chuyển đổi thanh khoản.",
+      "evidence": "Iyer and Puri (2012) use minute-by-minute depositor withdrawal records from a bank run to examine deposit insurance, social networks and bank-customer relationships. They find evidence that stronger banking relationships mitigate withdrawal propensity. The granular data illustrate how run behavior may depend on network exposure and relationship history, not just aggregate balance-sheet liquidity. These relationships are not randomly assigned and the case does not establish a universal withdrawal probability. Distinguish panic-driven coordination, solvency news and funding structure when modeling a specific bank.|Iyer và Puri (2012) dùng dữ liệu rút tiền theo phút từ một đợt rút tiền hàng loạt để xem bảo hiểm tiền gửi, mạng xã hội và quan hệ ngân hàng-khách hàng. Họ tìm thấy bằng chứng quan hệ ngân hàng mạnh hơn làm giảm xu hướng rút. Dữ liệu chi tiết minh họa hành vi rút có thể tùy tiếp xúc mạng và lịch sử quan hệ, không chỉ thanh khoản bảng cân đối tổng hợp. Các quan hệ không được phân bổ ngẫu nhiên và trường hợp này không xác lập xác suất rút phổ quát. Phân biệt phối hợp do hoảng loạn, tin về khả năng thanh toán và cơ cấu tài trợ khi mô hình hóa ngân hàng cụ thể.",
       "application": "Analyze funding concentration and liquidity buffers in Meridian Commercial Bank.|Phân tích tập trung nguồn vốn và dự trữ thanh khoản của Meridian Commercial Bank.",
       "criticism": "The baseline model abstracts from asset-quality uncertainty, regulation and modern wholesale funding.|Mô hình cơ sở giản lược bất định chất lượng tài sản, quy định và nguồn vốn bán buôn.",
       "publication": "Bank Runs, Deposit Insurance, and Liquidity",
       "url": "https://doi.org/10.1086/261155",
-      "decision": "The Confidence Run"
+      "decision": "The Confidence Run",
+      "references": [
+        {
+          "title": "Iyer & Puri (2012), Understanding Bank Runs: The Importance of Depositor-Bank Relationships and Networks",
+          "url": "https://www.aeaweb.org/articles?id=10.1257%2Faer.102.4.1414",
+          "type": "Empirical research / review"
+        },
+        {
+          "title": "NBER working paper version",
+          "url": "https://www.nber.org/papers/w14280",
+          "type": "Empirical research / review"
+        }
+      ],
+      "related": [
+        "financial-intermediation",
+        "focal-points",
+        "market-funding-liquidity"
+      ]
     },
     {
       "id": "coase",
@@ -229,7 +246,7 @@ window.CFA_RESEARCH_DATA={
       "mechanism": "Search, negotiation, monitoring and enforcement are costly. Internal organization may be preferable when market contracting is expensive; hierarchy has costs too.|Tìm kiếm, đàm phán, giám sát và thực thi có chi phí. Tổ chức nội bộ có thể tốt hơn hợp đồng thị trường, nhưng hệ thống cấp bậc cũng tốn kém.",
       "formula": "Make or buy: compare total relevant governance costs",
       "variables": "Include production and coordination costs, asset specificity and contractual hazards; there is no universal scalar formula.|Bao gồm chi phí sản xuất, điều phối, tính chuyên biệt tài sản và rủi ro hợp đồng; không có công thức số duy nhất.",
-      "evidence": "Empirical studies examine vertical integration and contractual arrangements; causality is difficult to isolate.|Nghiên cứu thực nghiệm xem xét tích hợp dọc và hợp đồng; khó tách riêng nhân quả.",
+      "evidence": "Hortaçsu and Syverson (2007) use multi-decade plant data in cement and ready-mixed concrete to evaluate vertical integration, productivity and market foreclosure. Their research finds that large local operations without vertical ownership can exhibit similarly high productivity to integrated operations, making it important to separate scale and logistics from ownership itself. This sector-specific observational comparison does not prove integration always reduces transaction costs. Selection into integration, market geography, transport costs and changes in demand may confound a simple integrated-versus-independent comparison.|Hortaçsu và Syverson (2007) dùng dữ liệu nhà máy nhiều thập kỷ trong ngành xi măng và bê tông trộn sẵn để đánh giá tích hợp dọc, năng suất và hạn chế tiếp cận thị trường. Nghiên cứu cho thấy hoạt động địa phương quy mô lớn không sở hữu tích hợp dọc cũng có thể đạt năng suất tương tự đơn vị tích hợp, nên cần tách quy mô và logistics khỏi bản thân sở hữu. So sánh quan sát riêng ngành không chứng minh tích hợp luôn giảm chi phí giao dịch. Tự lựa chọn tích hợp, địa lý thị trường, vận tải và đổi cầu có thể gây nhiễu.",
       "application": "Evaluate whether integration, outsourcing or long-term contracts create value.|Đánh giá tích hợp, thuê ngoài hay hợp đồng dài hạn tạo giá trị.",
       "criticism": "Measuring transaction costs is difficult and institutions differ.|Khó đo chi phí giao dịch và thể chế khác nhau.",
       "publication": "The Nature of the Firm",
@@ -238,7 +255,21 @@ window.CFA_RESEARCH_DATA={
       "related": [
         "property-rights",
         "coase-theorem",
-        "north-institutions"
+        "north-institutions",
+        "scale",
+        "incomplete-contracts"
+      ],
+      "references": [
+        {
+          "title": "Hortaçsu & Syverson (2007), Cementing Relationships: Vertical Integration, Foreclosure, Productivity, and Prices",
+          "url": "https://www.nber.org/papers/w12894",
+          "type": "Empirical research / review"
+        },
+        {
+          "title": "US Census Bureau research record",
+          "url": "https://www.census.gov/library/working-papers/2006/adrm/ces-wp-06-21.html",
+          "type": "Empirical research / review"
+        }
       ]
     },
     {
@@ -252,7 +283,7 @@ window.CFA_RESEARCH_DATA={
       "mechanism": "Rules adapted to local conditions, monitoring, graduated sanctions and dispute resolution can support cooperation.|Quy tắc thích ứng địa phương, giám sát, chế tài tăng dần và giải quyết tranh chấp hỗ trợ hợp tác.",
       "formula": "No universal closed-form equation|Không có phương trình dạng đóng phổ quát",
       "variables": "Analyze incentives, resource boundaries, rules and monitoring capacity instead of assuming automatic cooperation.|Phân tích động lực, ranh giới tài nguyên, quy tắc và năng lực giám sát thay vì giả định hợp tác tự động.",
-      "evidence": "Field studies of irrigation, fisheries and forests, together with laboratory experiments, inform the framework.|Nghiên cứu thực địa thủy lợi, nghề cá, rừng và thí nghiệm hỗ trợ khung phân tích.",
+      "evidence": "Ostrom, Walker and Gardner (1992) conduct laboratory common-pool resource experiments varying opportunities for communication and participant-imposed sanctions, separately and together. Their design tests whether cooperation can emerge under rules other than external enforcement; findings support the possibility of self-governance in some institutional settings, not a guarantee of success. Distinguish communication, monitoring, sanctions and their costs rather than attributing cooperation to a single rule. External validity depends on resource dynamics, participant heterogeneity, enforcement legitimacy and group history.|Ostrom, Walker và Gardner (1992) thực hiện thí nghiệm tài nguyên chung trong phòng thí nghiệm, thay đổi cơ hội giao tiếp và chế tài do người tham gia áp dụng, riêng lẻ và kết hợp. Thiết kế kiểm tra hợp tác có thể xuất hiện ngoài cưỡng chế bên ngoài hay không; kết quả hỗ trợ khả năng tự quản trong một số bối cảnh thể chế, không bảo đảm thành công. Tách giao tiếp, giám sát, chế tài và chi phí thay vì quy hợp tác cho một quy tắc. Ngoại suy phụ thuộc động lực tài nguyên, khác biệt thành viên, tính chính danh thực thi và lịch sử nhóm.",
       "application": "Design governance mechanisms for shared infrastructure or resources.|Thiết kế cơ chế quản trị hạ tầng hoặc tài nguyên chung.",
       "criticism": "Success depends on context, enforcement and power relations; not all communities self-govern effectively.|Thành công phụ thuộc bối cảnh, thực thi và quyền lực; không phải cộng đồng nào cũng tự quản hiệu quả.",
       "publication": "Beyond Markets and States — Nobel lecture",
@@ -260,7 +291,16 @@ window.CFA_RESEARCH_DATA={
       "decision": "The Capital Allocation Divide",
       "related": [
         "collective-action",
-        "property-rights"
+        "property-rights",
+        "experimental-economics",
+        "repeated-games"
+      ],
+      "references": [
+        {
+          "title": "Ostrom, Walker & Gardner (1992), Covenants with and without a Sword",
+          "url": "https://www.cambridge.org/core/journals/american-political-science-review/article/abs/covenants-with-and-without-a-sword-selfgovernance-is-possible/2191864CCB589D4B3528090CB596C254",
+          "type": "Empirical research / review"
+        }
       ]
     },
     {
@@ -274,14 +314,23 @@ window.CFA_RESEARCH_DATA={
       "mechanism": "Each player chooses a best response to the others' strategies. Equilibrium need not maximize collective welfare.|Mỗi người chọn phản ứng tối ưu với chiến lược của người khác. Cân bằng không nhất thiết tối đa hóa phúc lợi chung.",
       "formula": "uᵢ(sᵢ*,s₋ᵢ*) ≥ uᵢ(sᵢ,s₋ᵢ*) for every feasible sᵢ",
       "variables": "u is payoff; s is a strategy. The condition compares unilateral deviations holding others fixed.|u là lợi ích; s là chiến lược. Điều kiện so sánh thay đổi đơn phương khi giữ nguyên chiến lược người khác.",
-      "evidence": "Strategic experiments test equilibrium predictions and identify behavioral departures.|Thí nghiệm chiến lược kiểm tra dự đoán cân bằng và sai lệch hành vi.",
+      "evidence": "Camerer, Ho and Chong (2004) compare strategic choices in experimental games with a cognitive-hierarchy model in which players differ in depth of reasoning. The model helps explain departures from equilibrium predictions when beliefs about other players are imperfect. This is a descriptive alternative, not a refutation of the mathematical Nash existence theorem. Results depend on game structure, experience, incentives and elicitation of beliefs; a fitted reasoning-depth parameter should not be treated as a universal psychological constant.|Camerer, Ho và Chong (2004) so lựa chọn chiến lược trong các trò chơi thực nghiệm với mô hình phân cấp nhận thức, trong đó người chơi khác nhau về độ sâu suy luận. Mô hình giúp giải thích sai lệch khỏi dự đoán cân bằng khi niềm tin về người khác không hoàn hảo. Đây là phương án mô tả thay thế, không bác bỏ định lý tồn tại Nash. Kết quả phụ thuộc cấu trúc trò chơi, kinh nghiệm, động lực và cách đo niềm tin; tham số độ sâu suy luận đã khớp không phải hằng số tâm lý phổ quát.",
       "application": "Model bidding, competitive pricing and negotiation incentives.|Mô hình hóa đấu giá, cạnh tranh giá và động lực thương lượng.",
       "criticism": "Multiple equilibria, coordination failures and limited rationality complicate prediction.|Nhiều cân bằng, thất bại phối hợp và lý tính giới hạn làm dự đoán phức tạp.",
       "publication": "Equilibrium Points in N-Person Games",
       "url": "https://doi.org/10.1073/pnas.36.1.48",
       "decision": "The VitaLeaf Acquisition",
       "related": [
-        "focal-points"
+        "focal-points",
+        "bounded-rationality",
+        "experimental-economics"
+      ],
+      "references": [
+        {
+          "title": "Camerer, Ho & Chong (2004), A Cognitive Hierarchy Model of Games",
+          "url": "https://doi.org/10.1162/0033553041502225",
+          "type": "Empirical research / review"
+        }
       ]
     },
     {
@@ -362,12 +411,24 @@ window.CFA_RESEARCH_DATA={
       "mechanism": "A change in price moves along a curve; income, costs or expectations can shift a curve. Equilibrium equates planned supply and demand.|Thay đổi giá gây dịch chuyển dọc đường; thu nhập, chi phí hoặc kỳ vọng làm dịch chuyển đường. Cân bằng khi cung và cầu dự kiến bằng nhau.",
       "formula": "Qd(P*) = Qs(P*)",
       "variables": "P* is equilibrium price; Qd and Qs are demand and supply schedules. Existence and uniqueness depend on assumptions.|P* là giá cân bằng; Qd và Qs là hàm cầu và cung. Tồn tại và duy nhất phụ thuộc giả định.",
-      "evidence": "Demand and supply elasticities can be estimated using suitable exogenous variation.|Độ co giãn cung cầu có thể ước lượng bằng biến động ngoại sinh phù hợp.",
+      "evidence": "Berry, Levinsohn and Pakes (1995) develop a structural differentiated-products model for the US automobile market. They estimate demand substitution and supply-side parameters jointly under explicit assumptions about consumer preferences, costs and firm pricing. Observed market prices and quantities are equilibrium outcomes, so fitting quantity on price alone cannot isolate a demand curve. Their framework motivates instruments for endogenous prices and estimation of cross-price responses. Counterfactual predictions remain dependent on market definition, identifying assumptions and the model of competition.|Berry, Levinsohn và Pakes (1995) phát triển mô hình cấu trúc sản phẩm khác biệt cho thị trường ô tô Mỹ. Họ ước lượng thay thế cầu và tham số cung dưới giả định rõ về sở thích, chi phí và định giá. Giá và lượng quan sát là kết quả cân bằng nên hồi quy lượng theo giá đơn thuần không cô lập đường cầu. Khung thúc đẩy biến công cụ cho giá nội sinh và ước lượng phản ứng chéo theo giá. Dự đoán phản thực tế vẫn phụ thuộc định nghĩa thị trường, giả định nhận dạng và mô hình cạnh tranh.",
       "application": "Forecast commodity prices and margin sensitivity to shocks.|Dự báo giá hàng hóa và độ nhạy biên lợi nhuận với cú sốc.",
       "criticism": "Market power, rationing and externalities may invalidate simple competitive predictions.|Quyền lực thị trường, phân phối hạn ngạch và ngoại tác có thể làm dự đoán cạnh tranh đơn giản không phù hợp.",
       "publication": "Principles of Economics",
       "url": "https://www.econlib.org/library/Marshall/marP.html",
-      "decision": "Expansion at the Top of the Cycle"
+      "decision": "Expansion at the Top of the Cycle",
+      "references": [
+        {
+          "title": "Berry, Levinsohn & Pakes, Automobile Prices in Market Equilibrium (working paper 1993; published 1995)",
+          "url": "https://www.nber.org/papers/w4264",
+          "type": "Empirical research / review"
+        }
+      ],
+      "related": [
+        "elasticity",
+        "instrumental-variables",
+        "discrete-choice"
+      ]
     },
     {
       "id": "classical",
@@ -437,13 +498,34 @@ window.CFA_RESEARCH_DATA={
       "mechanism": "Along a demand curve, elasticity may vary. When demand is inelastic, a small price increase can raise revenue, but profit also depends on costs.|Dọc đường cầu, độ co giãn có thể thay đổi. Khi cầu kém co giãn, tăng giá nhỏ có thể tăng doanh thu, nhưng lợi nhuận còn phụ thuộc chi phí.",
       "formula": "ε = (dQ/dP)(P/Q); midpoint ε = (ΔQ/Qavg)/(ΔP/Pavg)",
       "variables": "Price rises from 10 to 12 while quantity falls from 100 to 90: midpoint ε = (−10/95)/(2/11) ≈ −0.579. Revenue rises from 1000 to 1080.|Giá tăng từ 10 lên 12, lượng giảm 100 xuống 90: co giãn trung điểm ≈ −0,579. Doanh thu tăng từ 1000 lên 1080.",
-      "evidence": "Observed price–quantity correlations alone do not identify demand; supply shocks or experiments may help identify causal response.|Tương quan giá–lượng không tự nhận dạng cầu; cú sốc cung hoặc thí nghiệm có thể giúp nhận dạng phản ứng nhân quả.",
+      "evidence": "Coglianese, Davis, Kilian and Stock (2017) revisit gasoline-demand estimation using US gasoline-tax changes. They show that anticipation of tax increases can shift purchases across dates, distorting simple tax-based instrumental-variable estimates. Their adjusted short-run aggregate US estimate is about −0.37, as summarized by the Dallas Fed. Separately, DellaVigna and Gentzkow (2019) find sizable variation in estimated demand elasticities across stores within retail chains. These estimates refer to different markets and horizons; neither justifies applying a single elasticity to every product. Revenue effects also depend on baseline prices, costs and competitive responses.|Coglianese, Davis, Kilian và Stock (2017) xem lại ước lượng cầu xăng bằng thay đổi thuế xăng Mỹ. Họ chỉ ra việc dự đoán tăng thuế có thể chuyển mua hàng giữa các thời điểm, làm sai lệch ước lượng biến công cụ dựa thuế đơn giản. Ước lượng tổng hợp ngắn hạn sau điều chỉnh tại Mỹ khoảng −0,37, theo tổng hợp Dallas Fed. Riêng DellaVigna và Gentzkow (2019) ghi nhận độ co giãn cầu ước lượng khác đáng kể giữa cửa hàng trong cùng chuỗi. Các ước lượng thuộc thị trường và kỳ hạn khác nhau; không biện minh áp một hệ số cho mọi sản phẩm. Tác động doanh thu còn tùy giá nền, chi phí và phản ứng cạnh tranh.",
       "application": "Build price sensitivity scenarios for revenue forecasts and margin estimates.|Xây dựng kịch bản độ nhạy giá cho dự báo doanh thu và biên lợi nhuận.",
       "criticism": "Elasticity differs by horizon, substitutes, product definition and customer segment.|Độ co giãn khác theo thời hạn, sản phẩm thay thế, định nghĩa sản phẩm và phân khúc.",
       "publication": "OpenStax — Elasticity and Pricing",
       "url": "https://openstax.org/books/principles-economics-3e/pages/5-3-elasticity-and-pricing",
       "sourceType": "secondary",
-      "decision": ""
+      "decision": "",
+      "references": [
+        {
+          "title": "Coglianese et al. (2017), Anticipation, Tax Avoidance, and the Price Elasticity of Gasoline Demand",
+          "url": "https://www.nber.org/papers/w20980",
+          "type": "Empirical research / review"
+        },
+        {
+          "title": "Dallas Fed (2020), Gasoline demand and price responsiveness",
+          "url": "https://www.dallasfed.org/research/economics/2020/0616",
+          "type": "Empirical research / review"
+        },
+        {
+          "title": "DellaVigna & Gentzkow (2019), Uniform Pricing in U.S. Retail Chains",
+          "url": "https://doi.org/10.1093/qje/qjz019",
+          "type": "Empirical research / review"
+        }
+      ],
+      "related": [
+        "demand",
+        "instrumental-variables"
+      ]
     },
     {
       "id": "production-cost",
@@ -494,13 +576,24 @@ window.CFA_RESEARCH_DATA={
       "mechanism": "With an interior optimum and increasing marginal cost, marginal revenue equals marginal cost. Short-run production also requires revenue to cover avoidable variable cost.|Với nghiệm nội và chi phí cận biên tăng, doanh thu cận biên bằng chi phí cận biên. Sản xuất ngắn hạn còn cần doanh thu bù chi phí biến đổi tránh được.",
       "formula": "π(Q) = PQ − C(Q); P = MC(Q)",
       "variables": "If P=20 and MC=5+Q, the interior candidate is Q=15. With variable cost 5Q+Q²/2, contribution is 112.5; sunk fixed costs do not determine the short-run shutdown choice.|Nếu P=20 và MC=5+Q, nghiệm nội Q=15. Với biến phí 5Q+Q²/2, số dư đảm phí 112,5; định phí chìm không quyết định đóng cửa ngắn hạn.",
-      "evidence": "Commodity markets can approximate price-taking behavior, but transaction costs and quality differences matter.|Thị trường hàng hóa có thể gần hành vi chấp nhận giá nhưng chi phí giao dịch và chất lượng vẫn quan trọng.",
+      "evidence": "Vernon Smith (1962) conducts controlled market experiments with specified buyer values and seller costs, using multilateral auction trading to examine competitive predictions. Experimental prices and allocations can be compared with the implied supply-demand benchmark without assuming observed real-world prices reveal the curves directly. This is evidence about particular trading institutions and conditions, not proof that real firms are always price takers. Learning across rounds, information, market size and rules affect the comparison.|Vernon Smith (1962) thực hiện thí nghiệm thị trường có kiểm soát với giá trị người mua và chi phí người bán cho trước, dùng giao dịch đấu giá đa phương để xem dự đoán cạnh tranh. Có thể so giá và phân bổ thí nghiệm với chuẩn cung-cầu suy ra mà không giả định giá thực tế quan sát bộc lộ trực tiếp các đường. Đây là bằng chứng về thể chế và điều kiện giao dịch cụ thể, không chứng minh doanh nghiệp thực luôn chấp nhận giá. Học hỏi qua vòng, thông tin, quy mô và quy tắc ảnh hưởng so sánh.",
       "application": "Estimate operating output and shutdown thresholds under commodity price shocks.|Ước lượng sản lượng và ngưỡng dừng hoạt động khi giá hàng hóa biến động.",
       "criticism": "Long-run zero economic profit requires free entry and relevant assumptions; it does not mean zero accounting profit.|Lợi nhuận kinh tế dài hạn bằng không cần gia nhập tự do và giả định phù hợp; không có nghĩa lợi nhuận kế toán bằng không.",
       "publication": "OpenStax — How Perfectly Competitive Firms Make Output Decisions",
       "url": "https://openstax.org/books/principles-microeconomics-3e/pages/8-2-how-perfectly-competitive-firms-make-output-decisions",
       "sourceType": "secondary",
-      "decision": ""
+      "decision": "",
+      "references": [
+        {
+          "title": "Smith (1962), An Experimental Study of Competitive Market Behavior",
+          "url": "https://digitalcommons.chapman.edu/economics_articles/16/",
+          "type": "Empirical research / review"
+        }
+      ],
+      "related": [
+        "experimental-economics",
+        "demand"
+      ]
     },
     {
       "id": "monopoly",
@@ -513,7 +606,7 @@ window.CFA_RESEARCH_DATA={
       "mechanism": "Marginal revenue falls below price for downward-sloping differentiable demand. An interior profit maximum satisfies MR=MC with suitable second-order conditions.|Doanh thu cận biên thấp hơn giá khi cầu khả vi dốc xuống. Cực đại lợi nhuận nội thỏa MR=MC cùng điều kiện bậc hai phù hợp.",
       "formula": "P=a−bQ; MR=a−2bQ; (P−MC)/P=−1/ε",
       "variables": "For P=100−Q and constant MC=20, Q=40, P=60 and markup over price=2/3. Competitive benchmark Q=80 if P=MC; assumptions exclude fixed costs and externalities.|Với P=100−Q và MC=20, Q=40, P=60 và tỷ lệ chênh trên giá=2/3. Chuẩn cạnh tranh Q=80 nếu P=MC; giả định bỏ qua định phí và ngoại tác.",
-      "evidence": "Market power estimation relies on demand, cost and competitive structure evidence rather than concentration alone.|Ước lượng quyền lực thị trường cần bằng chứng cầu, chi phí và cấu trúc cạnh tranh chứ không chỉ độ tập trung.",
+      "evidence": "Berry, Levinsohn and Pakes (1995) estimate a differentiated-products demand and supply model for automobiles, illustrating how estimated substitution patterns and assumed pricing conduct can be used to infer price-cost margins. This method does not directly observe marginal cost and is not a pure single-product monopoly experiment. DellaVigna and Gentzkow (2019) also show that US retailers often maintain nearly uniform prices across locations despite estimated differences in local demand elasticity. Thus a static optimal markup formula can be a benchmark rather than a literal description of every firm's pricing. Identification, multiproduct ownership, cost assumptions and organizational constraints matter.|Berry, Levinsohn và Pakes (1995) ước lượng mô hình cung cầu sản phẩm khác biệt cho ô tô, minh họa cách dùng mẫu thay thế và hành vi định giá giả định để suy biên giá-chi phí. Phương pháp không quan sát trực tiếp chi phí cận biên và không là thí nghiệm độc quyền đơn sản phẩm thuần túy. DellaVigna và Gentzkow (2019) cũng cho thấy nhà bán lẻ Mỹ thường giữ giá gần đồng nhất giữa địa điểm dù độ co giãn cầu địa phương ước lượng khác nhau. Công thức markup tối ưu tĩnh vì vậy là chuẩn so sánh thay vì mô tả đúng mọi doanh nghiệp. Nhận dạng, sở hữu đa sản phẩm, giả định chi phí và ràng buộc tổ chức đều quan trọng.",
       "application": "Analyze pricing power, regulatory risk and sustainable margins when valuing a company.|Phân tích quyền định giá, rủi ro điều tiết và biên lợi nhuận bền vững khi định giá.",
       "criticism": "Potential entry, price discrimination, regulation and multiproduct pricing change the simple benchmark.|Gia nhập tiềm năng, phân biệt giá, điều tiết và định giá nhiều sản phẩm thay đổi chuẩn đơn giản.",
       "publication": "OpenStax — Monopoly: key concepts",
@@ -521,7 +614,21 @@ window.CFA_RESEARCH_DATA={
       "sourceType": "secondary",
       "decision": "",
       "related": [
-        "market-power-regulation"
+        "market-power-regulation",
+        "elasticity",
+        "discrete-choice"
+      ],
+      "references": [
+        {
+          "title": "Berry, Levinsohn & Pakes, Automobile Prices in Market Equilibrium",
+          "url": "https://www.nber.org/papers/w4264",
+          "type": "Empirical research / review"
+        },
+        {
+          "title": "DellaVigna & Gentzkow (2019), Uniform Pricing in U.S. Retail Chains",
+          "url": "https://doi.org/10.1093/qje/qjz019",
+          "type": "Empirical research / review"
+        }
       ]
     },
     {
