@@ -1984,7 +1984,8 @@ window.CFA_RESEARCH_DATA={
         "capm",
         "life-cycle",
         "permanent-income",
-        "intertemporal-capm"
+        "intertemporal-capm",
+        "gmm"
       ],
       "cat": "finance",
       "sourceType": "original",
@@ -4382,7 +4383,8 @@ window.CFA_RESEARCH_DATA={
       "sourceType": "original",
       "related": [
         "lewis",
-        "creative-destruction"
+        "creative-destruction",
+        "input-output"
       ],
       "references": [
         {
@@ -4860,7 +4862,11 @@ window.CFA_RESEARCH_DATA={
       "sourceType": "reference",
       "related": [
         "institutions-development",
-        "human-capital"
+        "human-capital",
+        "heckman-selection",
+        "panel-fixed-effects",
+        "gmm",
+        "discrete-choice"
       ],
       "references": [],
       "decision": ""
@@ -4950,7 +4956,8 @@ window.CFA_RESEARCH_DATA={
         "rct",
         "difference-in-differences",
         "regression-discontinuity",
-        "institutions-development"
+        "institutions-development",
+        "gmm"
       ],
       "references": [
         {
@@ -5192,7 +5199,8 @@ window.CFA_RESEARCH_DATA={
         "consumer-choice",
         "elasticity",
         "human-capital",
-        "gender-earnings-gap"
+        "gender-earnings-gap",
+        "heckman-selection"
       ],
       "references": [],
       "decision": ""
@@ -5244,7 +5252,8 @@ window.CFA_RESEARCH_DATA={
         "labor-supply",
         "labor-discrimination",
         "human-capital",
-        "ols"
+        "ols",
+        "heckman-selection"
       ],
       "references": [],
       "decision": ""
@@ -5326,6 +5335,152 @@ window.CFA_RESEARCH_DATA={
       ],
       "references": [],
       "decision": ""
+    },
+    {
+      "id": "heckman-selection",
+      "cat": "methods",
+      "title": "Sample Selection & Heckman Correction|Sai lệch chọn mẫu và hiệu chỉnh Heckman",
+      "author": "James J. Heckman",
+      "year": 1979,
+      "nobel": 2000,
+      "summary": "Outcome data observed only for selected units can yield biased regression estimates when unobserved selection determinants correlate with outcome errors.|Dữ liệu kết quả chỉ quan sát ở đơn vị được chọn có thể gây chệch hồi quy khi yếu tố chọn mẫu không quan sát tương quan với sai số kết quả.",
+      "mechanism": "In the classical model, selection occurs if z′γ+u>0 and the outcome is x′β+ε. Under joint normality of u and ε with Var(u)=1, the conditional outcome error among selected units is ρσ_ε times the inverse Mills ratio. A first-stage probit estimates selection, then the outcome regression adds the estimated ratio. An exclusion restriction that affects selection but not the outcome directly strengthens identification; distributional assumptions matter.|Trong mô hình cổ điển, mẫu được chọn khi z′γ+u>0 và kết quả là x′β+ε. Với u và ε phân phối chuẩn đồng thời, Var(u)=1, sai số kỳ vọng có điều kiện trong mẫu được chọn bằng ρσ_ε nhân tỷ số Mills nghịch đảo. Bước một probit ước lượng chọn mẫu, bước hai thêm tỷ số ước lượng vào hồi quy kết quả. Biến loại trừ tác động chọn mẫu nhưng không trực tiếp lên kết quả củng cố nhận dạng; giả định phân phối quan trọng.",
+      "formula": "λ(a)=φ(a)/Φ(a); E[Y|x,z,S=1]=x′β+ρσ_ε λ(z′γ)",
+      "variables": "At z′γ=0, φ(0)=.39894 and Φ(0)=.5, so λ≈.79788. If structural mean x′β=50 and ρσ_ε=5, selected mean≈53.99. This is a conditional-mean illustration, not a fitted two-step estimate.|Tại z′γ=0, φ(0)=0,39894 và Φ(0)=0,5 nên λ≈0,79788. Nếu trung bình cấu trúc x′β=50 và ρσ_ε=5, trung bình mẫu được chọn≈53,99. Đây là minh họa kỳ vọng có điều kiện, không phải ước lượng hai bước đã khớp.",
+      "evidence": "Heckman's 1979 paper treats nonrandom selection as a specification problem. The 2000 Nobel recognized his selective-sample methodology separately from McFadden's discrete-choice work.|Bài năm 1979 của Heckman coi chọn mẫu không ngẫu nhiên là vấn đề đặc tả. Nobel 2000 ghi nhận phương pháp mẫu chọn lọc riêng của ông và nghiên cứu lựa chọn rời rạc của McFadden.",
+      "application": "When studying wages observed only for employed workers, distinguish participation and wage equations; justify the exclusion variable, report sensitivity and use inference that accounts for the generated regressor.|Khi nghiên cứu lương chỉ quan sát ở người có việc, tách phương trình tham gia và lương; giải thích biến loại trừ, báo độ nhạy và dùng suy luận có xét biến hồi quy được ước lượng.",
+      "criticism": "Normality, functional form and exclusion may fail; sample selection differs from ordinary treatment confounding and censoring. Correction is not universally valid for missing data.|Giả định chuẩn, dạng hàm và loại trừ có thể sai; chọn mẫu khác nhiễu điều trị thông thường và kiểm duyệt dữ liệu. Hiệu chỉnh không đúng phổ quát cho dữ liệu thiếu.",
+      "publication": "Heckman (1979), Sample Selection Bias as a Specification Error",
+      "url": "https://doi.org/10.2307/1912352",
+      "sourceType": "original",
+      "related": [
+        "ols",
+        "labor-supply",
+        "gender-earnings-gap",
+        "discrete-choice"
+      ],
+      "references": [
+        {
+          "title": "NBER working paper version",
+          "url": "https://www.nber.org/papers/w0172",
+          "type": "Working paper"
+        }
+      ],
+      "decision": ""
+    },
+    {
+      "id": "discrete-choice",
+      "cat": "methods",
+      "title": "Discrete Choice: Logit & Probit|Lựa chọn rời rạc: Logit và Probit",
+      "author": "Daniel McFadden; discrete-choice literature",
+      "year": 1974,
+      "nobel": 2000,
+      "summary": "Discrete-choice models estimate probabilities for categorical decisions rather than treating category labels as continuous outcomes.|Mô hình lựa chọn rời rạc ước lượng xác suất quyết định phân loại thay vì coi nhãn nhóm là kết quả liên tục.",
+      "mechanism": "Random utility combines systematic utility and an unobserved component. Independent type-I extreme-value disturbances yield multinomial logit probabilities; standard binary probit instead uses the normal CDF. Logit coefficients affect log odds, not probabilities linearly. In multinomial logit, odds between two choices are invariant to other available alternatives under IIA.|Tiện ích ngẫu nhiên kết hợp tiện ích hệ thống và thành phần không quan sát. Nhiễu cực trị loại I độc lập cho xác suất logit đa thức; probit nhị phân chuẩn dùng hàm phân phối tích lũy chuẩn. Hệ số logit tác động log odds, không tuyến tính lên xác suất. Trong logit đa thức, odds giữa hai lựa chọn bất biến với lựa chọn khác theo IIA.",
+      "formula": "P_j=exp(V_j)/Σ_k exp(V_k); binary logit p=1/(1+exp(−z)); probit p=Φ(z)",
+      "variables": "For systematic utilities V=(0,ln2,ln3), multinomial probabilities=(1/6,2/6,3/6), approximately 16.67%,33.33%,50%. Binary logit at z=ln3 yields p=.75 and odds=3. These are specified utilities, not estimated demand.|Với tiện ích V=(0,ln2,ln3), xác suất=(1/6,2/6,3/6), xấp xỉ 16,67%;33,33%;50%. Logit nhị phân tại z=ln3 cho p=0,75 và odds=3. Đây là tiện ích cho trước, không phải cầu ước lượng.",
+      "evidence": "McFadden's conditional-logit research develops choice modeling under random utility. The model has applications to transport and consumer behavior; predictive performance must be tested on relevant samples.|Nghiên cứu logit có điều kiện của McFadden phát triển mô hình lựa chọn theo tiện ích ngẫu nhiên. Mô hình có ứng dụng vận tải và tiêu dùng; hiệu quả dự báo phải kiểm tra trên mẫu phù hợp.",
+      "application": "Estimate product or transport choice shares conditional on attributes and prices; validate calibration and test substitution patterns before forecasting counterfactual market shares.|Ước lượng thị phần lựa chọn sản phẩm hoặc vận tải theo thuộc tính và giá; kiểm tra hiệu chỉnh xác suất và mẫu thay thế trước khi dự báo thị phần phản thực tế.",
+      "criticism": "IIA may be implausible for close substitutes; mixed or nested logit can relax restrictions. Endogenous prices, omitted attributes and sample selection complicate causal interpretation.|IIA có thể không hợp lý với hàng thay thế gần; mixed hoặc nested logit có thể nới hạn chế. Giá nội sinh, thuộc tính bỏ sót và chọn mẫu làm diễn giải nhân quả phức tạp.",
+      "publication": "McFadden, Conditional Logit Analysis of Qualitative Choice Behavior",
+      "url": "https://eml.berkeley.edu/~mcfadden/dlmcv10.html",
+      "sourceType": "bibliographic",
+      "related": [
+        "heckman-selection",
+        "consumer-choice",
+        "ols"
+      ],
+      "references": [
+        {
+          "title": "Train — Qualitative Choice Analysis",
+          "url": "https://eml.berkeley.edu/books/choice.html",
+          "type": "Textbook"
+        }
+      ],
+      "decision": ""
+    },
+    {
+      "id": "panel-fixed-effects",
+      "cat": "methods",
+      "title": "Panel Data & Fixed Effects|Dữ liệu bảng và hiệu ứng cố định",
+      "author": "Panel econometrics literature",
+      "year": 2021,
+      "nobel": null,
+      "summary": "Repeated observations permit comparisons within units, controlling for additive time-invariant unobserved heterogeneity.|Quan sát lặp cho phép so sánh trong cùng đơn vị, kiểm soát khác biệt không quan sát bất biến theo thời gian dạng cộng.",
+      "mechanism": "In a linear model with entity intercept α_i, subtract entity means to remove α_i. Time fixed effects can absorb common additive time shocks. Within variation identifies β under appropriate exogeneity assumptions; time-varying confounding remains. Random effects require a stronger orthogonality restriction for the conventional estimator.|Trong mô hình tuyến tính với chặn đơn vị α_i, trừ trung bình đơn vị để loại α_i. Hiệu ứng thời gian có thể hấp thụ cú sốc chung dạng cộng. Biến thiên nội đơn vị nhận dạng β dưới giả định ngoại sinh phù hợp; nhiễu thay đổi theo thời gian vẫn còn. Hiệu ứng ngẫu nhiên thông thường cần hạn chế trực giao mạnh hơn.",
+      "formula": "y_it=α_i+βx_it+u_it; y_it−ȳ_i=β(x_it−x̄_i)+(u_it−ū_i)",
+      "variables": "Firm A: x=(1,3), y=(10,14); firm B: x=(2,4), y=(30,34). Both within changes satisfy Δy=2Δx; within slope=2 despite different baseline levels. Two firms are not enough for credible inference.|Công ty A: x=(1;3), y=(10;14); B: x=(2;4), y=(30;34). Cả hai thay đổi nội đơn vị thỏa Δy=2Δx; hệ số within=2 dù mức nền khác. Hai công ty không đủ suy luận đáng tin.",
+      "evidence": "Panel econometrics textbooks and the plm documentation distinguish within, between and random-effects estimators. Fixed effects are a modeling strategy, not automatic proof of causal identification.|Giáo trình kinh tế lượng bảng và tài liệu plm phân biệt ước lượng within, between và random effects. Hiệu ứng cố định là chiến lược mô hình hóa, không tự chứng minh nhận dạng nhân quả.",
+      "application": "Analyze repeated company or regional outcomes with entity and time effects, check within variation and use appropriate clustered inference.|Phân tích kết quả công ty hoặc vùng lặp lại với hiệu ứng đơn vị và thời gian, kiểm tra biến thiên within và suy luận theo cụm phù hợp.",
+      "criticism": "Time-invariant regressors cannot be separately identified with entity effects; dynamic panels with short T may suffer Nickell bias. Staggered treatments need care with heterogeneous effects.|Biến bất biến theo thời gian không thể nhận dạng riêng cùng hiệu ứng đơn vị; bảng động T ngắn có thể chịu chệch Nickell. Điều trị lệch thời điểm cần thận trọng với tác động không đồng nhất.",
+      "publication": "Baltagi (2021), Econometric Analysis of Panel Data",
+      "url": "https://doi.org/10.1007/978-3-030-53953-5",
+      "sourceType": "reference",
+      "related": [
+        "ols",
+        "difference-in-differences",
+        "gmm"
+      ],
+      "references": [
+        {
+          "title": "CRAN — plm: Linear Models for Panel Data",
+          "url": "https://cran.csail.mit.edu/web/packages/plm/index.html",
+          "type": "Implementation reference"
+        }
+      ],
+      "decision": ""
+    },
+    {
+      "id": "gmm",
+      "cat": "methods",
+      "title": "Generalized Method of Moments (GMM)|Phương pháp moment tổng quát",
+      "author": "Lars Peter Hansen",
+      "year": 1982,
+      "nobel": 2013,
+      "summary": "GMM estimates parameters by choosing values that make sample analogues of theoretically valid population moments as close to zero as possible.|GMM ước lượng tham số bằng cách chọn giá trị làm moment mẫu tương ứng với moment tổng thể hợp lệ gần không nhất.",
+      "mechanism": "For moment restrictions E[g_i(θ₀)]=0, minimize a quadratic form in average sample moments with a positive-definite weighting matrix. Identification requires sufficient independent restrictions and rank conditions. In overidentified models the choice of weighting matters; under regularity conditions an optimal inverse covariance weighting improves asymptotic efficiency. The J test assesses joint moment restrictions, not the validity of each instrument separately.|Với hạn chế moment E[g_i(θ₀)]=0, tối thiểu dạng toàn phương của moment mẫu trung bình bằng ma trận trọng số xác định dương. Nhận dạng cần đủ hạn chế độc lập và điều kiện hạng. Khi thừa nhận dạng, trọng số quan trọng; dưới điều kiện chính quy, trọng số nghịch đảo hiệp phương sai tối ưu cải thiện hiệu quả tiệm cận. Kiểm định J đánh giá chung các hạn chế, không xác nhận riêng từng công cụ.",
+      "formula": "ḡ(θ)=n⁻¹Σg_i(θ); θ̂=argmin ḡ(θ)′Wḡ(θ)",
+      "variables": "Toy moments ḡ₁=θ−2 and ḡ₂=θ−4 with W=diag(1,3). Minimize (θ−2)²+3(θ−4)²: θ̂=3.5 and objective=3. This is a specified quadratic example, not an empirical GMM test statistic.|Moment minh họa ḡ₁=θ−2 và ḡ₂=θ−4 với W=diag(1;3). Tối thiểu (θ−2)²+3(θ−4)²: θ̂=3,5 và mục tiêu=3. Đây là ví dụ bậc hai cho trước, không phải thống kê kiểm định GMM thực nghiệm.",
+      "evidence": "Hansen's 1982 paper establishes large-sample theory for a broad class of moment-based estimators; the 2013 Nobel honored wider empirical asset-pricing contributions of Hansen, Fama and Shiller.|Bài năm 1982 của Hansen xây lý thuyết mẫu lớn cho lớp ước lượng dựa moment rộng; Nobel 2013 ghi nhận đóng góp thực nghiệm định giá tài sản rộng hơn của Hansen, Fama và Shiller.",
+      "application": "Estimate Euler-equation or asset-pricing restrictions; document moment conditions, instrument strength, weighting and robust covariance assumptions.|Ước lượng hạn chế phương trình Euler hoặc định giá tài sản; trình bày điều kiện moment, độ mạnh công cụ, trọng số và giả định hiệp phương sai robust.",
+      "criticism": "Invalid moments, weak identification, too many instruments and small samples can undermine estimates and tests. Overidentification tests may lack power.|Moment không hợp lệ, nhận dạng yếu, quá nhiều công cụ và mẫu nhỏ có thể làm suy yếu ước lượng và kiểm định. Kiểm định thừa nhận dạng có thể có lực kiểm định thấp.",
+      "publication": "Hansen (1982), Large Sample Properties of Generalized Method of Moments Estimators",
+      "url": "https://larspeterhansen.org/lph_research/large-sample-properties-of-generalized-method-of-moments-estimators/",
+      "sourceType": "original",
+      "related": [
+        "instrumental-variables",
+        "panel-fixed-effects",
+        "consumption-capm",
+        "ols"
+      ],
+      "references": [],
+      "decision": ""
+    },
+    {
+      "id": "input-output",
+      "cat": "methods",
+      "title": "Leontief Input–Output Analysis|Phân tích đầu vào–đầu ra Leontief",
+      "author": "Wassily Leontief",
+      "year": 1936,
+      "nobel": 1973,
+      "summary": "Input–output analysis traces how final demand generates direct and indirect gross production requirements across interdependent industries.|Phân tích đầu vào–đầu ra theo dõi cầu cuối cùng tạo nhu cầu sản lượng gộp trực tiếp và gián tiếp giữa các ngành phụ thuộc nhau.",
+      "mechanism": "Let A_ij be input from industry i per unit output of industry j. Gross output x supplies intermediate use Ax and final demand d. With nonnegative technical coefficients and spectral radius below one, (I−A)⁻¹ exists and is nonnegative. Fixed input coefficients ignore substitution and capacity constraints.|A_ij là đầu vào ngành i trên mỗi đơn vị sản lượng ngành j. Sản lượng gộp x đáp ứng sử dụng trung gian Ax và cầu cuối d. Với hệ số không âm và bán kính phổ dưới một, (I−A)⁻¹ tồn tại và không âm. Hệ số đầu vào cố định bỏ qua thay thế và giới hạn công suất.",
+      "formula": "x=Ax+d; x=(I−A)⁻¹d",
+      "variables": "For A=[[.2,.1],[.3,.2]], d=(70,50), determinant of I−A=.61. Output x=(100,100); Ax=(30,50) and x−Ax=(70,50). Gross output 200 is not GDP because intermediate production is included.|Với A=[[0,2;0,1],[0,3;0,2]], d=(70;50), định thức I−A=0,61. Sản lượng x=(100;100); Ax=(30;50) và x−Ax=(70;50). Tổng sản lượng gộp 200 không phải GDP vì gồm sản xuất trung gian.",
+      "evidence": "Leontief's 1973 award recognized development and application of the input–output method. The framework uses empirical interindustry tables, but the two-sector coefficients here are hypothetical.|Nobel 1973 ghi nhận phát triển và ứng dụng phương pháp đầu vào–đầu ra của Leontief. Khung dùng bảng liên ngành thực nghiệm nhưng hệ số hai ngành ở đây giả định.",
+      "application": "Trace supplier requirements after a demand shock; distinguish direct from indirect output, value added and emissions using compatible coefficients.|Theo dõi nhu cầu nhà cung cấp sau cú sốc cầu; phân biệt sản lượng trực tiếp, gián tiếp, giá trị gia tăng và phát thải bằng hệ số tương thích.",
+      "criticism": "Fixed proportions, aggregation, imports and capacity limits restrict interpretation. A demand-driven Leontief model is not a general-equilibrium price or welfare model.|Tỷ lệ cố định, gộp ngành, nhập khẩu và giới hạn công suất hạn chế diễn giải. Mô hình Leontief theo cầu không phải mô hình cân bằng tổng thể về giá hoặc phúc lợi.",
+      "publication": "Leontief — Nobel lecture (1973), Structure of the World Economy",
+      "url": "https://www.nobelprize.org/prizes/economic-sciences/1973/leontief/lecture/",
+      "sourceType": "primary",
+      "related": [
+        "production-cost",
+        "big-push",
+        "general-equilibrium",
+        "resource-curse"
+      ],
+      "references": [],
+      "decision": ""
     }
   ],
   "prizes": [
@@ -5356,6 +5511,13 @@ window.CFA_RESEARCH_DATA={
       "title": "General equilibrium and welfare theory|Cân bằng tổng thể và lý thuyết phúc lợi",
       "topic": "general-equilibrium",
       "url": "https://www.nobelprize.org/prizes/economic-sciences/1972/summary/"
+    },
+    {
+      "year": 1973,
+      "authors": "Wassily Leontief",
+      "title": "Development and application of input-output analysis|Phát triển và ứng dụng phân tích đầu vào–đầu ra",
+      "topic": "input-output",
+      "url": "https://www.nobelprize.org/prizes/economic-sciences/1973/summary/"
     },
     {
       "year": 1974,
@@ -5503,6 +5665,13 @@ window.CFA_RESEARCH_DATA={
       "title": "Monetary and fiscal policy under different exchange rate regimes and optimum currency areas|Chính sách tiền tệ và tài khóa dưới các chế độ tỷ giá và khu vực tiền tệ tối ưu",
       "topic": "mundell-fleming",
       "url": "https://www.nobelprize.org/prizes/economic-sciences/1999/summary/"
+    },
+    {
+      "year": 2000,
+      "authors": "James J. Heckman; Daniel L. McFadden",
+      "title": "Methods for selective samples and discrete choice|Phương pháp phân tích mẫu chọn lọc và lựa chọn rời rạc",
+      "topic": "heckman-selection",
+      "url": "https://www.nobelprize.org/prizes/economic-sciences/2000/summary/"
     },
     {
       "year": 2001,
