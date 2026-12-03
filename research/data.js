@@ -88,7 +88,7 @@ window.CFA_RESEARCH_DATA={
       "application": "Stress-test sales and earnings under weaker aggregate demand.|Kiểm tra doanh thu và lợi nhuận khi tổng cầu suy yếu.",
       "criticism": "Supply constraints, inflation, debt and monetary offsets can reduce or reverse predicted effects.|Giới hạn cung, lạm phát, nợ và phản ứng tiền tệ có thể giảm hoặc đảo ngược tác động.",
       "publication": "The General Theory of Employment, Interest and Money",
-      "url": "https://www.econlib.org/library/Keynes/kynGT.html",
+      "url": "https://link.springer.com/book/10.1007/978-3-319-70344-2",
       "decision": "The Capacity Bet",
       "references": [
         {
@@ -2389,11 +2389,11 @@ window.CFA_RESEARCH_DATA={
       "application": "Separate operating enterprise value from financing effects and test leverage assumptions when calculating cost of capital or APV.|Tách giá trị hoạt động khỏi tác động tài trợ và kiểm tra giả định đòn bẩy khi tính chi phí vốn hay APV.",
       "criticism": "Personal taxes, distress, covenants, issuance costs, imperfect information and variable debt change the conclusion. The tax-only result is not an instruction to maximize debt.|Thuế cá nhân, kiệt quệ, điều khoản nợ, chi phí phát hành, thông tin không hoàn hảo và nợ biến đổi làm thay đổi kết luận. Kết quả chỉ thuế không phải chỉ dẫn tối đa hóa nợ.",
       "publication": "Modigliani & Miller (1958), The Cost of Capital, Corporation Finance and the Theory of Investment",
-      "url": "https://doi.org/10.2307/1809766",
+      "url": "https://www.jstor.org/stable/1809766",
       "references": [
         {
           "title": "Modigliani & Miller (1963), Corporate Income Taxes and the Cost of Capital: A Correction",
-          "url": "https://doi.org/10.2307/1809167",
+          "url": "https://www.jstor.org/stable/1809167",
           "type": "Original tax extension"
         },
         {
@@ -2693,7 +2693,7 @@ window.CFA_RESEARCH_DATA={
       "application": "Model financing availability separately from quoted borrowing costs in corporate liquidity and macro stress scenarios.|Mô hình hóa khả năng tiếp cận vốn riêng với chi phí vay niêm yết trong kịch bản thanh khoản doanh nghiệp và vĩ mô.",
       "criticism": "Collateral, screening, relationship lending, risk-based pricing and competition can mitigate rationing. The mechanism is conditional on information and contract assumptions.|Tài sản bảo đảm, sàng lọc, quan hệ tín dụng, định giá theo rủi ro và cạnh tranh có thể giảm hạn chế. Cơ chế phụ thuộc giả định thông tin và hợp đồng.",
       "publication": "Stiglitz & Weiss (1981), Credit Rationing in Markets with Imperfect Information",
-      "url": "https://doi.org/10.2307/1802787",
+      "url": "https://www.jstor.org/stable/1802787",
       "references": [
         {
           "title": "Stiglitz & Weiss — Macro-Economic Equilibrium and Credit Rationing",
