@@ -24,6 +24,7 @@ async function main(){
  const worker=async()=>{for(;;){const group=queue.shift();if(!group)return;for(const url of group){results.push(await audit(url));await new Promise(r=>setTimeout(r,100));}}};
  await Promise.all(Array.from({length:8},worker));
  results.sort((a,b)=>a.url.localeCompare(b.url));
+ // Publisher restrictions are reported separately from broken destinations.
  const counts=Object.fromEntries([...new Set(results.map(r=>r.state))].sort().map(s=>[s,results.filter(r=>r.state===s).length]));
  fs.writeFileSync('research-source-audit.json',JSON.stringify({checkedAt:new Date().toISOString(),total:results.length,counts,results},null,2));
  console.log(JSON.stringify({total:results.length,counts,possibleMissing:results.filter(r=>r.state==='possible_missing')},null,2));
