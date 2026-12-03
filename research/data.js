@@ -53,14 +53,24 @@ window.CFA_RESEARCH_DATA={
       "mechanism": "Value is usually concave for gains and convex for losses; losses can have greater psychological impact. Decision weights differ from objective probabilities.|Hàm giá trị thường lõm ở vùng lời và lồi ở vùng lỗ; tổn thất có thể tác động mạnh hơn. Trọng số quyết định khác xác suất khách quan.",
       "formula": "v(x) = x^α (x ≥ 0); −λ(−x)^β (x < 0)",
       "variables": "Here x is change from the reference point; α, β control curvature, λ controls loss sensitivity. This power form is a common later parameterization, not the entire 1979 model.|x là thay đổi so với điểm tham chiếu; α, β quyết định độ cong, λ đo độ nhạy với lỗ. Dạng lũy thừa là tham số hóa phổ biến về sau, không phải toàn bộ mô hình 1979.",
-      "evidence": "Experiments on risky choices document framing and certainty effects. A later review examines evidence and applications.|Thí nghiệm lựa chọn rủi ro ghi nhận hiệu ứng khung và sự chắc chắn; nghiên cứu tổng quan về sau đánh giá bằng chứng và ứng dụng.",
+      "evidence": "Ruggeri et al. (2020) revisit the original risky-choice problems in a multinational replication involving 4,098 participants across 19 countries and 13 languages. They adapt currencies and require all participants to answer all items. This design evaluates reproducibility across settings rather than relying on one original student sample; patterns in aggregate choices should not be equated with a single individual's estimated loss-aversion coefficient. Hypothetical-choice tasks, translation, sample composition and stakes may limit generalization to high-stakes financial decisions.|Ruggeri và cộng sự (2020) kiểm tra lại bài toán lựa chọn rủi ro gốc trong nghiên cứu lặp lại đa quốc gia gồm 4.098 người tại 19 quốc gia, 13 ngôn ngữ. Họ điều chỉnh đơn vị tiền tệ và yêu cầu mọi người trả lời mọi mục. Thiết kế đánh giá khả năng tái lập giữa bối cảnh thay vì chỉ dựa một mẫu sinh viên gốc; mẫu hình lựa chọn tổng hợp không đồng nghĩa hệ số ngại lỗ ước lượng của từng người. Câu hỏi giả định, bản dịch, thành phần mẫu và mức tiền cược có thể hạn chế ngoại suy sang quyết định tài chính có giá trị lớn.",
       "application": "Avoid anchoring an acquisition price to a sunk cost; examine the same choices under consistent frames.|Tránh neo giá mua vào chi phí chìm; đánh giá các phương án theo cùng cách trình bày.",
       "criticism": "Reference points and parameters vary; the theory is descriptive, not a universal rule for optimal choices.|Điểm tham chiếu và tham số thay đổi; đây là lý thuyết mô tả, không phải quy tắc tối ưu phổ quát.",
       "publication": "Prospect Theory: An Analysis of Decision under Risk",
       "url": "https://doi.org/10.2307/1914185",
       "decision": "The VitaLeaf Acquisition",
       "related": [
-        "allais-paradox"
+        "allais-paradox",
+        "loss-aversion",
+        "framing",
+        "experimental-economics"
+      ],
+      "references": [
+        {
+          "title": "Ruggeri et al. (2020), Replicating Patterns of Prospect Theory for Decision under Risk",
+          "url": "https://www.nature.com/articles/s41562-020-0886-x",
+          "type": "Empirical research / review"
+        }
       ]
     },
     {
@@ -74,12 +84,33 @@ window.CFA_RESEARCH_DATA={
       "mechanism": "When prices and wages do not adjust immediately, spending changes affect production. Fiscal and monetary policy may stabilize demand, subject to economic conditions.|Khi giá và lương không điều chỉnh ngay, chi tiêu tác động đến sản lượng. Chính sách tài khóa và tiền tệ có thể ổn định cầu tùy điều kiện.",
       "formula": "Y = C + I + G + NX",
       "variables": "This expenditure identity is an accounting relationship, not by itself a causal Keynesian model. A simple fixed-price multiplier is 1/(1−c), with c the marginal propensity to consume.|Đồng nhất thức chi tiêu không tự nó là mô hình nhân quả Keynes. Số nhân giá cố định đơn giản là 1/(1−c), với c là xu hướng tiêu dùng cận biên.",
-      "evidence": "Fiscal multiplier estimates differ by monetary regime, openness and slack.|Ước lượng số nhân thay đổi theo chế độ tiền tệ, độ mở và công suất dư thừa.",
+      "evidence": "Blanchard and Leigh (2013) regress growth forecast errors on planned fiscal consolidation across advanced economies during the crisis. Larger planned consolidation was associated with unexpectedly weak growth, especially early in the crisis; this is consistent with underestimated multipliers, not a randomized policy experiment. Auerbach and Gorodnichenko (2012) use OECD data, state-dependent projections and real-time forecasts to isolate unexpected spending, reporting larger purchase multipliers in recessions. Ramey and Zubairy (2018) use long-run US historical data and a different identification strategy to examine state dependence. Results depend on spending composition, horizon, monetary response and shock identification; do not treat the textbook multiplier as a calibrated policy effect.|Blanchard và Leigh (2013) hồi quy sai số dự báo tăng trưởng theo kế hoạch thắt chặt tài khóa ở các nền kinh tế phát triển trong khủng hoảng. Kế hoạch thắt chặt lớn hơn đi cùng tăng trưởng thấp hơn dự báo, nhất là đầu khủng hoảng; phù hợp với số nhân bị đánh giá thấp, không phải thử nghiệm chính sách ngẫu nhiên. Auerbach và Gorodnichenko (2012) dùng dữ liệu OECD, dự báo phụ thuộc trạng thái và dự báo thời gian thực để tách chi tiêu bất ngờ, ghi nhận số nhân mua sắm công cao hơn trong suy thoái. Ramey và Zubairy (2018) dùng dữ liệu lịch sử dài hạn Mỹ và chiến lược nhận dạng khác để xem phụ thuộc trạng thái. Kết quả tùy cơ cấu chi tiêu, kỳ hạn, phản ứng tiền tệ và nhận dạng cú sốc; không dùng số nhân sách giáo khoa như tác động chính sách đã hiệu chỉnh.",
       "application": "Stress-test sales and earnings under weaker aggregate demand.|Kiểm tra doanh thu và lợi nhuận khi tổng cầu suy yếu.",
       "criticism": "Supply constraints, inflation, debt and monetary offsets can reduce or reverse predicted effects.|Giới hạn cung, lạm phát, nợ và phản ứng tiền tệ có thể giảm hoặc đảo ngược tác động.",
       "publication": "The General Theory of Employment, Interest and Money",
       "url": "https://www.econlib.org/library/Keynes/kynGT.html",
-      "decision": "The Capacity Bet"
+      "decision": "The Capacity Bet",
+      "references": [
+        {
+          "title": "Blanchard & Leigh (2013), Growth Forecast Errors and Fiscal Multipliers",
+          "url": "https://www.imf.org/en/publications/wp/issues/2016/12/31/growth-forecast-errors-and-fiscal-multipliers-40200",
+          "type": "Empirical research / review"
+        },
+        {
+          "title": "Auerbach & Gorodnichenko (2012), Fiscal Multipliers in Recession and Expansion",
+          "url": "https://www.nber.org/papers/w17447",
+          "type": "Empirical research / review"
+        },
+        {
+          "title": "Ramey & Zubairy (2018), Government Spending Multipliers in Good Times and in Bad",
+          "url": "https://www.nber.org/papers/w20719",
+          "type": "Empirical research / review"
+        }
+      ],
+      "related": [
+        "multiplier",
+        "var"
+      ]
     },
     {
       "id": "monetarism",
@@ -92,12 +123,24 @@ window.CFA_RESEARCH_DATA={
       "mechanism": "Money demand and velocity affect the transmission of money supply changes. Long-run monetary expansion need not raise real output permanently.|Cầu tiền và tốc độ lưu thông quyết định truyền dẫn cung tiền. Mở rộng tiền tệ dài hạn không nhất thiết tăng sản lượng thực vĩnh viễn.",
       "formula": "MV = PY",
       "variables": "M is money, V velocity, P price level, Y real output. This identity requires additional behavioral assumptions for causal predictions.|M là lượng tiền, V tốc độ lưu thông, P mức giá, Y sản lượng thực. Cần giả định hành vi để suy luận nhân quả.",
-      "evidence": "Historical monetary research relates monetary disturbances to economic contractions, but identification remains important.|Nghiên cứu lịch sử liên hệ cú sốc tiền tệ với suy giảm; nhận dạng nhân quả vẫn quan trọng.",
+      "evidence": "Romer and Romer (2004) construct a US monetary-policy shock measure using Federal Reserve policy intentions and internal forecasts, seeking to remove the systematic response to expected economic conditions. Their estimated shocks produce substantial output and price responses. This is evidence about monetary-policy transmission, not proof of constant money velocity or a universal money-growth rule. The measure depends on whether available forecasts adequately capture information used by policymakers; unobserved information and regime changes may affect identification.|Romer và Romer (2004) xây thước đo cú sốc chính sách tiền tệ Mỹ từ ý định chính sách và dự báo nội bộ Fed, nhằm loại phản ứng có hệ thống trước điều kiện kinh tế dự kiến. Cú sốc ước lượng tạo phản ứng đáng kể của sản lượng và giá. Đây là bằng chứng về truyền dẫn chính sách tiền tệ, không chứng minh tốc độ lưu thông tiền cố định hay quy tắc tăng cung tiền phổ quát. Thước đo phụ thuộc dự báo có bao quát đủ thông tin nhà hoạch định dùng hay không; thông tin chưa quan sát và đổi chế độ có thể ảnh hưởng nhận dạng.",
       "application": "Analyze inflation expectations, nominal yields and real purchasing power.|Phân tích kỳ vọng lạm phát, lợi suất danh nghĩa và sức mua thực.",
       "criticism": "Velocity is not constant; central banks often target interest rates rather than a monetary aggregate.|Tốc độ lưu thông không cố định; ngân hàng trung ương thường điều hành lãi suất thay vì tổng lượng tiền.",
       "publication": "Friedman — Nobel lecture: Inflation and Unemployment",
       "url": "https://www.nobelprize.org/prizes/economic-sciences/1976/friedman/lecture/",
-      "decision": "The Duration Pressure"
+      "decision": "The Duration Pressure",
+      "references": [
+        {
+          "title": "Romer & Romer (2004), A New Measure of Monetary Shocks: Derivation and Implications",
+          "url": "https://www.nber.org/papers/w9866",
+          "type": "Empirical research / review"
+        }
+      ],
+      "related": [
+        "quantity-money",
+        "var",
+        "lucas-critique"
+      ]
     },
     {
       "id": "solow",
@@ -110,12 +153,23 @@ window.CFA_RESEARCH_DATA={
       "mechanism": "Saving finances investment; population growth and depreciation dilute capital per worker. The economy converges to a conditional steady state.|Tiết kiệm tài trợ đầu tư; tăng dân số và khấu hao làm giảm vốn trên lao động. Nền kinh tế hội tụ về trạng thái dừng có điều kiện.",
       "formula": "dk/dt = s k^α − (n + δ)k; k* = [s/(n+δ)]^(1/(1−α))",
       "variables": "This is a continuous-time representation without technological growth; dk/dt denotes the instantaneous change. s is saving, n population growth, δ depreciation and 0<α<1.|Đây là dạng liên tục không có tăng trưởng công nghệ; dk/dt là tốc độ thay đổi tức thời. s là tiết kiệm, n tăng dân số, δ khấu hao và 0<α<1.",
-      "evidence": "Growth accounting and conditional convergence research extend the framework; measured productivity is a residual, not pure technology.|Hạch toán tăng trưởng và hội tụ có điều kiện mở rộng mô hình; năng suất đo được là phần dư, không chỉ công nghệ.",
+      "evidence": "Mankiw, Romer and Weil (1992) estimate cross-country relationships using a Solow model augmented with human capital. They report conditional convergence consistent with the augmented model once accumulation and population growth are accounted for. Conditional convergence concerns economies with comparable steady-state determinants; it does not imply that every poorer economy catches up to every richer one. Cross-country regression estimates are sensitive to human-capital measurement, omitted institutions and potential endogeneity of saving and investment. A productivity residual is an accounting residual, not a direct measurement of technological innovation.|Mankiw, Romer và Weil (1992) ước lượng quan hệ xuyên quốc gia bằng mô hình Solow mở rộng có vốn con người. Họ ghi nhận hội tụ có điều kiện phù hợp mô hình sau khi xét tích lũy và tăng dân số. Hội tụ có điều kiện nói về nền kinh tế có yếu tố trạng thái dừng tương đương, không ngụ ý mọi nước nghèo bắt kịp mọi nước giàu. Hồi quy xuyên quốc gia nhạy với đo vốn con người, thể chế bỏ sót và nội sinh tiềm tàng của tiết kiệm, đầu tư. Phần dư năng suất là phần dư hạch toán, không đo trực tiếp đổi mới công nghệ.",
       "application": "Distinguish capacity expansion from durable productivity growth.|Phân biệt mở rộng công suất với tăng năng suất bền vững.",
       "criticism": "Saving is exogenous; institutions, innovation and human capital are simplified.|Tiết kiệm ngoại sinh; thể chế, đổi mới và vốn con người được giản lược.",
       "publication": "A Contribution to the Theory of Economic Growth",
       "url": "https://doi.org/10.2307/1884513",
-      "decision": "The Capacity Bet"
+      "decision": "The Capacity Bet",
+      "references": [
+        {
+          "title": "Mankiw, Romer & Weil (1992), A Contribution to the Empirics of Economic Growth",
+          "url": "https://www.nber.org/papers/w3541",
+          "type": "Empirical research / review"
+        }
+      ],
+      "related": [
+        "human-capital",
+        "institutions-development"
+      ]
     },
     {
       "id": "portfolio",
@@ -128,14 +182,22 @@ window.CFA_RESEARCH_DATA={
       "mechanism": "Investors compare feasible portfolios by expected return and variance. Diversification can reduce risk without proportionate loss of return.|Nhà đầu tư so sánh danh mục theo lợi suất kỳ vọng và phương sai. Đa dạng hóa có thể giảm rủi ro mà không giảm lợi suất tương ứng.",
       "formula": "E(Rp)=Σwiμi; Var(Rp)=wᵀΣw",
       "variables": "Weights sum to one; μ is expected return and Σ the covariance matrix. An efficient portfolio is not dominated in mean–variance space.|Tổng trọng số bằng một; μ là lợi suất kỳ vọng và Σ là ma trận hiệp phương sai. Danh mục hiệu quả không bị chi phối trong không gian trung bình–phương sai.",
-      "evidence": "Historical correlations illustrate diversification but are unstable through crises.|Tương quan lịch sử minh họa đa dạng hóa nhưng thay đổi trong khủng hoảng.",
+      "evidence": "Longin and Solnik (2001) use extreme-value methods to investigate dependence between international equity returns in large market moves. Their analysis distinguishes negative and positive extremes and finds stronger dependence in bear markets rather than a symmetric relationship with volatility. Sample correlations conditional on large moves can themselves be misleading, so the method explicitly addresses tail dependence. This motivates stress scenarios with changing correlations instead of a single full-sample covariance matrix. Historical tail estimates remain uncertain, and the result does not imply that all assets become perfectly correlated in downturns.|Longin và Solnik (2001) dùng phương pháp giá trị cực trị nghiên cứu phụ thuộc lợi suất cổ phiếu quốc tế trong biến động lớn. Phân tích tách cực trị âm và dương, ghi nhận phụ thuộc mạnh hơn trong thị trường giảm thay vì quan hệ đối xứng với biến động. Tương quan mẫu có điều kiện theo biến động lớn có thể gây hiểu nhầm nên phương pháp xét rõ phụ thuộc đuôi. Điều này gợi ý kịch bản stress với tương quan thay đổi thay vì một ma trận hiệp phương sai toàn mẫu. Ước lượng đuôi lịch sử vẫn bất định; không ngụ ý mọi tài sản tương quan hoàn hảo khi suy giảm.",
       "application": "Compare concentration risk and diversification benefits in asset allocation.|So sánh rủi ro tập trung và lợi ích đa dạng hóa.",
       "criticism": "Estimation error, tail risk, transaction costs and constraints matter.|Sai số ước lượng, rủi ro đuôi, chi phí giao dịch và ràng buộc rất quan trọng.",
       "publication": "Portfolio Selection",
       "url": "https://doi.org/10.1111/j.1540-6261.1952.tb01525.x",
       "decision": "",
       "related": [
-        "arch-garch"
+        "arch-garch",
+        "efficient-frontier"
+      ],
+      "references": [
+        {
+          "title": "Longin & Solnik (2001), Extreme Correlation of International Equity Markets",
+          "url": "https://doi.org/10.1111/0022-1082.00340",
+          "type": "Empirical research / review"
+        }
       ]
     },
     {
@@ -233,7 +295,7 @@ window.CFA_RESEARCH_DATA={
       "mechanism": "Specialization follows lower relative opportunity cost; feasible terms of trade allow mutual gains in the simple model.|Chuyên môn hóa theo chi phí cơ hội tương đối thấp; tỷ lệ trao đổi phù hợp tạo lợi ích hai bên trong mô hình đơn giản.",
       "formula": "OC(X) = aX / aY",
       "variables": "aX and aY are labor requirements per unit; the ratio is units of Y forgone per X in a two-good Ricardian model.|aX và aY là lao động cần cho mỗi đơn vị; tỷ lệ là số Y hy sinh trên một X trong mô hình hai hàng hóa.",
-      "evidence": "Trade patterns also reflect technology, factor endowments, scale and trade costs.|Dòng thương mại còn phụ thuộc công nghệ, nguồn lực, quy mô và chi phí thương mại.",
+      "evidence": "Costinot and Donaldson (2012) use agricultural productivity information for 17 crops on approximately 1.6 million land parcels in 55 countries. Observing potential productivity across alternative uses, rather than only production already chosen, allows them to compare model-predicted output patterns with actual allocation. The study provides empirical evidence relevant to Ricardian comparative advantage in agriculture. The application is not a randomized trade-policy experiment; transport costs, trade barriers, local demand and model assumptions can also shape observed production. Its sector-specific design does not establish an identical fit in all manufacturing or service markets.|Costinot và Donaldson (2012) dùng thông tin năng suất nông nghiệp của 17 cây trồng trên khoảng 1,6 triệu thửa đất tại 55 quốc gia. Quan sát năng suất tiềm năng ở các cách sử dụng thay thế, thay vì chỉ sản xuất đã chọn, cho phép so sản lượng dự đoán mô hình với phân bổ thực tế. Nghiên cứu cung cấp bằng chứng liên quan lợi thế so sánh Ricardo trong nông nghiệp. Ứng dụng không phải thử nghiệm chính sách thương mại ngẫu nhiên; chi phí vận tải, rào cản thương mại, cầu địa phương và giả định mô hình cũng định hình sản xuất. Thiết kế riêng ngành không xác lập độ khớp tương đương trong mọi ngành chế tạo hay dịch vụ.",
       "application": "Analyze tariff exposure, input sourcing and industry competitiveness.|Phân tích tác động thuế quan, nguồn đầu vào và cạnh tranh ngành.",
       "criticism": "Aggregate gains do not guarantee everyone gains; adjustment and distribution matter.|Lợi ích tổng thể không đảm bảo mọi người được lợi; điều chỉnh và phân phối rất quan trọng.",
       "publication": "On the Principles of Political Economy and Taxation",
@@ -243,7 +305,15 @@ window.CFA_RESEARCH_DATA={
         "absolute-advantage",
         "heckscher-ohlin",
         "new-trade",
-        "gravity"
+        "gravity",
+        "melitz"
+      ],
+      "references": [
+        {
+          "title": "Costinot & Donaldson (2012), Ricardo's Theory of Comparative Advantage: Old Idea, New Evidence",
+          "url": "https://www.nber.org/papers/w17969",
+          "type": "Empirical research / review"
+        }
       ]
     },
     {
@@ -257,12 +327,29 @@ window.CFA_RESEARCH_DATA={
       "mechanism": "Buyers price goods using expected quality. If that price falls below good sellers’ reservation values, the remaining pool deteriorates.|Người mua định giá theo chất lượng kỳ vọng. Nếu giá thấp hơn mức chấp nhận của người bán tốt, chất lượng trung bình của nhóm còn lại suy giảm.",
       "formula": "E[V] = pVgood + (1−p)Vbad",
       "variables": "Illustrative pooling valuation with p the probability of good quality; participation changes p endogenously.|Định giá gộp minh họa với p là xác suất chất lượng tốt; quyết định tham gia làm p thay đổi nội sinh.",
-      "evidence": "Insurance, credit and used-goods markets motivate empirical tests of selection.|Thị trường bảo hiểm, tín dụng và hàng đã dùng là cơ sở kiểm chứng lựa chọn bất lợi.",
+      "evidence": "Einav, Finkelstein and Cullen (2010) analyze employer health-insurance choices at one company. Variation in premiums identifies demand and, with claims-cost data, the change in average cost as different workers select coverage; the shape of the cost curve helps distinguish selection patterns and quantify welfare under model assumptions. This is an application of selection economics, not a direct test of used-car quality. Their framework and the 2011 review emphasize that selection can be adverse or advantageous. Credibility depends on exogenous price variation, comparability of plans and separating selection from behavioral changes after coverage; the magnitude of inefficiency is market-specific.|Einav, Finkelstein và Cullen (2010) phân tích lựa chọn bảo hiểm sức khỏe do chủ lao động cung cấp tại một công ty. Biến thiên phí bảo hiểm nhận dạng cầu và, cùng dữ liệu chi phí bồi thường, sự thay đổi chi phí bình quân khi nhóm lao động chọn bảo hiểm khác nhau; dạng đường chi phí giúp phân biệt kiểu lựa chọn và định lượng phúc lợi theo giả định mô hình. Đây là ứng dụng kinh tế học lựa chọn, không kiểm định trực tiếp chất lượng xe cũ. Khung của họ và tổng quan 2011 nhấn mạnh lựa chọn có thể bất lợi hoặc thuận lợi. Độ tin cậy phụ thuộc biến thiên giá ngoại sinh, khả năng so sánh gói và tách lựa chọn khỏi đổi hành vi sau bảo hiểm; mức kém hiệu quả riêng từng thị trường.",
       "application": "Demand independent evidence, covenants and credible disclosure in due diligence.|Yêu cầu bằng chứng độc lập, cam kết và công bố đáng tin cậy trong thẩm định.",
       "criticism": "Warranties, reputation and screening may mitigate adverse selection.|Bảo hành, danh tiếng và sàng lọc có thể giảm lựa chọn bất lợi.",
       "publication": "The Market for Lemons: Quality Uncertainty and the Market Mechanism",
       "url": "https://doi.org/10.2307/1879431",
-      "decision": "The Credibility Crisis"
+      "decision": "The Credibility Crisis",
+      "references": [
+        {
+          "title": "Einav, Finkelstein & Cullen (2010), Estimating Welfare in Insurance Markets Using Variation in Prices",
+          "url": "https://academic.oup.com/qje/article-abstract/125/3/877/1903679",
+          "type": "Empirical research / review"
+        },
+        {
+          "title": "Einav & Finkelstein (2011), Selection in Insurance Markets: Theory and Empirics in Pictures",
+          "url": "https://www.nber.org/papers/w16723",
+          "type": "Empirical research / review"
+        }
+      ],
+      "related": [
+        "adverse-selection",
+        "moral-hazard",
+        "instrumental-variables"
+      ]
     },
     {
       "id": "demand",
