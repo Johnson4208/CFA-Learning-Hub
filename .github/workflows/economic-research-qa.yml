@@ -1,0 +1,30 @@
+name: Economic Research QA (feature only)
+on:
+  push:
+    branches:
+      - feature/economic-research
+    paths:
+      - 'research/**'
+      - 'index.html'
+      - '.github/workflows/economic-research-qa.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  research-qa:
+    if: github.ref == 'refs/heads/feature/economic-research'
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Data and model regression checks
+        run: node research/qa.test.cjs
+      - name: Install test-only browser dependency
+        run: npm install --no-save --no-package-lock playwright@1.56.1
+      - name: Install Chromium
+        run: npx playwright install --with-deps chromium
+      - name: Desktop and mobile browser smoke tests
+        run: node research/browser-qa.cjs
