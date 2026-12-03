@@ -130,7 +130,10 @@ window.CFA_RESEARCH_DATA={
       "criticism": "Estimation error, tail risk, transaction costs and constraints matter.|Sai số ước lượng, rủi ro đuôi, chi phí giao dịch và ràng buộc rất quan trọng.",
       "publication": "Portfolio Selection",
       "url": "https://doi.org/10.1111/j.1540-6261.1952.tb01525.x",
-      "decision": ""
+      "decision": "",
+      "related": [
+        "arch-garch"
+      ]
     },
     {
       "id": "bankrun",
@@ -1408,7 +1411,8 @@ window.CFA_RESEARCH_DATA={
       "related": [
         "rational-expectations",
         "new-classical",
-        "expectations-phillips"
+        "expectations-phillips",
+        "var"
       ],
       "decision": ""
     },
@@ -3846,7 +3850,8 @@ window.CFA_RESEARCH_DATA={
       "related": [
         "cip",
         "uip",
-        "quantity-money"
+        "quantity-money",
+        "cointegration"
       ],
       "cat": "international",
       "decision": ""
@@ -4402,7 +4407,8 @@ window.CFA_RESEARCH_DATA={
       "related": [
         "big-push",
         "human-capital",
-        "lewis"
+        "lewis",
+        "rct"
       ],
       "references": [],
       "decision": ""
@@ -4485,7 +4491,8 @@ window.CFA_RESEARCH_DATA={
         "big-push",
         "north-institutions",
         "property-rights",
-        "path-dependence"
+        "path-dependence",
+        "instrumental-variables"
       ],
       "references": [
         {
@@ -4827,6 +4834,246 @@ window.CFA_RESEARCH_DATA={
         }
       ],
       "decision": ""
+    },
+    {
+      "id": "ols",
+      "cat": "methods",
+      "title": "Ordinary Least Squares & Identification|Bình phương tối thiểu và nhận dạng",
+      "author": "Econometrics literature",
+      "year": 2007,
+      "nobel": null,
+      "summary": "OLS fits a linear conditional relationship by minimizing squared residuals. A predictive association is not automatically causal.|OLS khớp quan hệ có điều kiện tuyến tính bằng tối thiểu hóa bình phương phần dư. Liên hệ dự báo không tự động là nhân quả.",
+      "mechanism": "For a simple regression with an intercept, the slope is sample covariance divided by sample variance of X. Causal interpretation requires a credible identification strategy; zero conditional mean of the structural error is one sufficient assumption in a correctly specified linear model. Robust standard errors address certain inference issues, not confounding.|Hồi quy đơn có hệ số chặn: hệ số góc là hiệp phương sai mẫu chia phương sai mẫu của X. Diễn giải nhân quả cần chiến lược nhận dạng đáng tin; kỳ vọng có điều kiện bằng không của sai số cấu trúc là một giả định đủ trong mô hình tuyến tính đúng. Sai số chuẩn robust xử lý một số vấn đề suy luận, không loại nhiễu.",
+      "formula": "β̂=Σ(xᵢ−x̄)(yᵢ−ȳ)/Σ(xᵢ−x̄)²; α̂=ȳ−β̂x̄",
+      "variables": "For x=(1,2,3), y=(2,3,7), slope 2.5 and intercept −1; fitted values 1.5,4,6.5. Residual sum of squares=1.5. Three observations do not support a reliable causal conclusion.|Với x=(1,2,3), y=(2,3,7), hệ số góc 2,5 và chặn −1; giá trị khớp 1,5;4;6,5. Tổng bình phương phần dư=1,5. Ba quan sát không đủ kết luận nhân quả đáng tin.",
+      "evidence": "MIT's introductory econometrics course covers regression, inference and policy evaluation. Regression is a statistical tool whose credibility depends on assumptions and design.|Khóa kinh tế lượng MIT gồm hồi quy, suy luận và đánh giá chính sách. Hồi quy là công cụ thống kê có độ tin cậy phụ thuộc giả định và thiết kế.",
+      "application": "Estimate conditional revenue relationships and test out-of-sample forecasting performance; avoid interpreting coefficients as policy effects without identification.|Ước lượng quan hệ doanh thu có điều kiện và kiểm tra dự báo ngoài mẫu; tránh diễn giải hệ số thành tác động chính sách khi chưa nhận dạng.",
+      "criticism": "Omitted variables, simultaneity, measurement error and functional-form misspecification can bias estimates; serial or clustered dependence affects uncertainty.|Biến bỏ sót, đồng thời, sai số đo và sai dạng hàm có thể gây chệch; phụ thuộc chuỗi hoặc cụm ảnh hưởng bất định.",
+      "publication": "MIT OpenCourseWare — Econometrics (2007)",
+      "url": "https://ocw.mit.edu/courses/14-32-econometrics-spring-2007/pages/syllabus/",
+      "sourceType": "reference",
+      "related": [
+        "institutions-development",
+        "human-capital"
+      ],
+      "references": [],
+      "decision": ""
+    },
+    {
+      "id": "rct",
+      "cat": "methods",
+      "title": "Randomized Controlled Trials (RCT)|Thử nghiệm đối chứng ngẫu nhiên",
+      "author": "Abhijit Banerjee; Esther Duflo; Michael Kremer",
+      "year": 2019,
+      "nobel": 2019,
+      "summary": "Random assignment creates comparable groups in expectation, allowing causal evaluation of an intervention under suitable conditions.|Phân bổ ngẫu nhiên tạo các nhóm có thể so sánh theo kỳ vọng, cho phép đánh giá nhân quả can thiệp trong điều kiện phù hợp.",
+      "mechanism": "Randomize assignment before measuring outcomes; compare groups by assigned status to estimate intention-to-treat (ITT). Randomization does not guarantee exact baseline balance in every sample. Noncompliance separates assignment effects from treatment effects; interference, attrition and measurement can compromise validity.|Ngẫu nhiên hóa phân bổ trước đo kết quả; so nhóm theo trạng thái được phân bổ để ước lượng ITT. Ngẫu nhiên hóa không bảo đảm cân bằng ban đầu tuyệt đối trong mọi mẫu. Không tuân thủ tách tác động phân bổ khỏi tác động điều trị; lan tỏa, mất mẫu và đo lường có thể làm giảm giá trị.",
+      "formula": "ITT=Ȳ(Z=1)−Ȳ(Z=0); Z is randomized assignment",
+      "variables": "Assigned treatment mean 78 and control mean 70 yield ITT=8 points. With random assignment, complete follow-up and no interference this estimates an assignment effect; significance requires sampling uncertainty, not only the mean difference.|Trung bình nhóm được phân bổ can thiệp 78 và đối chứng 70 cho ITT=8 điểm. Với phân bổ ngẫu nhiên, theo dõi đầy đủ và không lan tỏa, đây ước lượng tác động phân bổ; ý nghĩa thống kê cần bất định mẫu, không chỉ hiệu trung bình.",
+      "evidence": "The 2019 prize recognized experimental approaches to poverty reduction. World Bank's impact-evaluation guide treats random assignment alongside other designs; experiments answer specific questions, not every policy question.|Nobel 2019 ghi nhận cách tiếp cận thực nghiệm giảm nghèo. Hướng dẫn World Bank trình bày phân bổ ngẫu nhiên cùng thiết kế khác; thử nghiệm trả lời câu hỏi cụ thể, không phải mọi câu hỏi chính sách.",
+      "application": "Evaluate a training program or product A/B test, predefine outcomes, randomization unit, ethics and analysis plan.|Đánh giá chương trình đào tạo hoặc A/B test sản phẩm; xác định trước kết quả, đơn vị ngẫu nhiên, đạo đức và kế hoạch phân tích.",
+      "criticism": "External validity, spillovers, differential attrition, noncompliance, multiple comparisons and ethical constraints matter; scaling may change equilibrium effects.|Giá trị ngoại suy, lan tỏa, mất mẫu khác biệt, không tuân thủ, nhiều kiểm định và đạo đức đều quan trọng; mở rộng có thể đổi tác động cân bằng.",
+      "publication": "World Bank — Impact Evaluation in Practice, chapter 4",
+      "url": "https://www.worldbank.org/en/programs/sief-trust-fund/publication/impact-evaluation-in-practice",
+      "sourceType": "reference",
+      "related": [
+        "poverty-trap",
+        "instrumental-variables",
+        "ols"
+      ],
+      "references": [
+        {
+          "title": "Nobel 2019 — Banerjee biography",
+          "url": "https://www.nobelprize.org/prizes/economic-sciences/2019/banerjee/biographical/",
+          "type": "Historical context"
+        }
+      ],
+      "decision": ""
+    },
+    {
+      "id": "difference-in-differences",
+      "cat": "methods",
+      "title": "Difference-in-Differences (DiD)|Sai biệt kép",
+      "author": "Applied econometrics; David Card & Alan Krueger",
+      "year": 1994,
+      "nobel": 2021,
+      "summary": "DiD compares changes in treated and comparison groups to remove time-invariant group differences and common time shocks.|DiD so thay đổi nhóm can thiệp và đối chứng để loại khác biệt nhóm bất biến theo thời gian và cú sốc thời gian chung.",
+      "mechanism": "In the canonical two-group two-period design, parallel untreated outcome trends, no anticipation and suitable comparison composition identify an average treatment effect on the treated under standard conditions. Parallel trends concerns counterfactual changes, not equal initial levels. With staggered adoption and heterogeneous effects, naive two-way fixed effects can be misleading.|Trong thiết kế hai nhóm hai kỳ, xu hướng kết quả không can thiệp song song, không dự đoán trước và thành phần đối chứng phù hợp nhận dạng tác động trung bình trên nhóm được can thiệp dưới điều kiện chuẩn. Xu hướng song song nói về thay đổi phản thực tế, không phải mức ban đầu bằng nhau. Áp dụng lệch thời điểm và tác động không đồng nhất có thể làm TWFE ngây thơ sai lệch.",
+      "formula": "DiD=(Ȳ_T,post−Ȳ_T,pre)−(Ȳ_C,post−Ȳ_C,pre)",
+      "variables": "Treatment 100→120, control 80→90: DiD=(120−100)−(90−80)=10 outcome units. Counterfactual treated post is 110 if parallel trends holds; a 10-unit effect is not automatically a 10% effect.|Can thiệp 100→120, đối chứng 80→90: DiD=(120−100)−(90−80)=10 đơn vị. Phản thực tế nhóm can thiệp sau là 110 nếu xu hướng song song đúng; 10 đơn vị không tự động là 10%.",
+      "evidence": "Card and Krueger compare fast-food employment changes around a New Jersey wage policy with neighboring Pennsylvania. Their study illustrates quasi-experimental comparisons, not a universal employment response.|Card và Krueger so thay đổi việc làm thức ăn nhanh quanh chính sách lương New Jersey với Pennsylvania lân cận. Nghiên cứu minh họa so sánh bán thực nghiệm, không phải phản ứng việc làm phổ quát.",
+      "application": "Evaluate regulatory changes across jurisdictions, inspect pre-trends and confounding shocks; use design-appropriate inference and modern cohort-specific estimators where necessary.|Đánh giá thay đổi quy định giữa vùng, xem xu hướng trước và cú sốc nhiễu; dùng suy luận phù hợp thiết kế và ước lượng riêng theo nhóm thời điểm nếu cần.",
+      "criticism": "Pre-trend similarity cannot prove future counterfactual trends; concurrent policies, spillovers, composition changes and few clusters can undermine inference.|Xu hướng trước giống nhau không chứng minh xu hướng phản thực tế sau; chính sách đồng thời, lan tỏa, đổi thành phần và ít cụm có thể làm suy luận yếu.",
+      "publication": "Card & Krueger — Minimum Wages and Employment, working paper (1993) / published study (1994)",
+      "url": "https://www.nber.org/papers/w4509",
+      "sourceType": "original",
+      "related": [
+        "ols",
+        "rct",
+        "instrumental-variables"
+      ],
+      "references": [
+        {
+          "title": "World Bank — Impact Evaluation, chapter 7",
+          "url": "https://www.worldbank.org/en/programs/sief-trust-fund/publication/impact-evaluation-in-practice",
+          "type": "Reference"
+        }
+      ],
+      "decision": ""
+    },
+    {
+      "id": "instrumental-variables",
+      "cat": "methods",
+      "title": "Instrumental Variables & LATE|Biến công cụ và tác động điều trị cục bộ",
+      "author": "Joshua Angrist; Guido Imbens; Donald Rubin",
+      "year": 1996,
+      "nobel": 2021,
+      "summary": "An instrument shifts treatment independently of relevant unobservables and can identify a causal effect under explicit assumptions.|Biến công cụ làm thay đổi điều trị độc lập với yếu tố không quan sát liên quan và có thể nhận dạng tác động nhân quả theo giả định rõ.",
+      "mechanism": "A relevant instrument changes treatment uptake; independence and exclusion require as-if random assignment and no direct outcome channel outside treatment. For binary instrument and treatment, monotonicity plus standard consistency/no-interference conditions yield LATE for compliers. This need not equal the population ATE. Weak first stages make estimates unstable.|Công cụ liên quan làm đổi tỷ lệ nhận điều trị; độc lập và loại trừ yêu cầu phân bổ như ngẫu nhiên và không tác động trực tiếp lên kết quả ngoài điều trị. Với công cụ và điều trị nhị phân, đơn điệu cùng điều kiện nhất quán/không lan tỏa chuẩn cho LATE của người tuân thủ. Không nhất thiết bằng ATE dân số. Bước đầu yếu làm ước lượng bất ổn.",
+      "formula": "Wald IV=[E(Y|Z=1)−E(Y|Z=0)]/[E(D|Z=1)−E(D|Z=0)]",
+      "variables": "Outcome means 72 vs 68; uptake .70 vs .30. Wald=4/.40=10 units for compliers if assumptions hold. A zero denominator makes the ratio undefined.|Trung bình kết quả 72 so 68; tỷ lệ nhận 0,70 so 0,30. Wald=4/0,40=10 đơn vị cho người tuân thủ nếu giả định đúng. Mẫu số bằng không làm tỷ số không xác định.",
+      "evidence": "Angrist, Imbens and Rubin formalize how IV can identify the complier effect; the 2021 Nobel recognizes natural-experiment labor research and methodological contributions to causal inference.|Angrist, Imbens và Rubin chính thức hóa cách IV nhận dạng tác động người tuân thủ; Nobel 2021 ghi nhận nghiên cứu lao động qua thực nghiệm tự nhiên và đóng góp phương pháp suy luận nhân quả.",
+      "application": "Use a credible randomized encouragement or institutional eligibility variation; document the first stage and defend exclusion rather than choosing an instrument solely for correlation.|Dùng khuyến khích ngẫu nhiên đáng tin hoặc biến thiên điều kiện thể chế; trình bày bước đầu và bảo vệ loại trừ thay vì chọn công cụ chỉ vì tương quan.",
+      "criticism": "Exclusion is often not directly testable; weak instruments, defiers and heterogeneous effects complicate estimation and extrapolation.|Loại trừ thường không kiểm định trực tiếp được; công cụ yếu, người làm ngược và tác động không đồng nhất làm ước lượng và ngoại suy phức tạp.",
+      "publication": "Angrist, Imbens & Rubin (1996), Identification of Causal Effects Using Instrumental Variables; working paper (1993)",
+      "url": "https://www.nber.org/papers/t0136",
+      "sourceType": "original",
+      "related": [
+        "ols",
+        "rct",
+        "difference-in-differences",
+        "regression-discontinuity",
+        "institutions-development"
+      ],
+      "references": [
+        {
+          "title": "Angrist & Krueger (2001), Instrumental Variables and the Search for Identification",
+          "url": "https://www.nber.org/papers/w8456",
+          "type": "Review"
+        }
+      ],
+      "decision": ""
+    },
+    {
+      "id": "regression-discontinuity",
+      "cat": "methods",
+      "title": "Regression Discontinuity Design (RDD)|Thiết kế hồi quy gián đoạn",
+      "author": "Donald Thistlethwaite; Donald Campbell; applied econometrics literature",
+      "year": 1960,
+      "nobel": null,
+      "summary": "An eligibility threshold can create locally comparable units just above and below a cutoff.|Ngưỡng đủ điều kiện có thể tạo đơn vị so sánh cục bộ ngay trên và dưới điểm cắt.",
+      "mechanism": "In sharp RDD, treatment assignment jumps deterministically at a running-variable cutoff. If potential outcome conditional means are continuous there and no other discontinuity changes outcomes, the observed jump identifies a local causal effect. Fuzzy RDD uses the outcome jump divided by the treatment-probability jump under additional IV assumptions.|RDD sắc: phân bổ điều trị nhảy tất định tại ngưỡng biến chạy. Nếu kỳ vọng kết quả tiềm năng có điều kiện liên tục tại đó và không có gián đoạn khác đổi kết quả, bước nhảy quan sát nhận dạng tác động nhân quả cục bộ. RDD mờ chia bước nhảy kết quả cho bước nhảy xác suất điều trị dưới giả định IV bổ sung.",
+      "formula": "Sharp RDD τ=limₓ↓c E(Y|X=x)−limₓ↑c E(Y|X=x)",
+      "variables": "Fitted limits just above cutoff=82 and below=76: jump=6 units. If treatment uptake instead jumps from .2 to .8, fuzzy Wald ratio=6/.6=10 under its assumptions. These are fitted limits, not arbitrary group averages.|Giới hạn khớp ngay trên ngưỡng=82 và dưới=76: nhảy=6 đơn vị. Nếu tỷ lệ nhận thay vào đó nhảy từ 0,2 lên 0,8, tỷ số Wald mờ=6/0,6=10 dưới giả định tương ứng. Đây là giới hạn khớp, không phải trung bình nhóm tùy ý.",
+      "evidence": "World Bank's guide covers threshold-based designs as a separate identification strategy. Practical credibility depends on institutional knowledge and diagnostics, not just an apparent jump.|Hướng dẫn World Bank trình bày thiết kế ngưỡng như chiến lược nhận dạng riêng. Độ tin cậy thực tế phụ thuộc hiểu thể chế và chẩn đoán, không chỉ bước nhảy nhìn thấy.",
+      "application": "Assess scholarship, tax or subsidy thresholds using local fits, bandwidth sensitivity and predetermined covariate checks.|Đánh giá ngưỡng học bổng, thuế hoặc trợ cấp bằng khớp cục bộ, độ nhạy băng thông và kiểm tra biến định trước.",
+      "criticism": "Manipulation, other policies at the same cutoff, sparse observations and inappropriate bandwidth or polynomial choices threaten inference; estimates are local.|Thao túng, chính sách khác cùng ngưỡng, ít quan sát và chọn băng thông hoặc đa thức không phù hợp đe dọa suy luận; ước lượng mang tính cục bộ.",
+      "publication": "World Bank — Impact Evaluation in Practice, chapter 6",
+      "url": "https://www.worldbank.org/en/programs/sief-trust-fund/publication/impact-evaluation-in-practice",
+      "sourceType": "reference",
+      "related": [
+        "instrumental-variables",
+        "rct",
+        "ols"
+      ],
+      "references": [],
+      "decision": ""
+    },
+    {
+      "id": "var",
+      "cat": "methods",
+      "title": "Vector Autoregression (VAR)|Tự hồi quy vector",
+      "author": "Christopher A. Sims",
+      "year": 1980,
+      "nobel": 2011,
+      "summary": "VAR models joint dynamics of several time series using their own and each other's lagged values.|VAR mô hình hóa động lực chung nhiều chuỗi thời gian bằng giá trị trễ của chính chúng và của nhau.",
+      "mechanism": "A reduced-form VAR relates each variable to the lagged vector and correlated innovations. Forecasting uses estimated dynamics; causal impulse responses need identification of structural shocks, such as defensible timing or sign restrictions. Stability, lag order and stationarity/cointegration treatment matter.|VAR dạng rút gọn liên hệ mỗi biến với vector trễ và đổi mới tương quan. Dự báo dùng động lực ước lượng; phản ứng xung nhân quả cần nhận dạng cú sốc cấu trúc, như hạn chế thời điểm hoặc dấu có cơ sở. Ổn định, bậc trễ và xử lý tính dừng/đồng liên kết quan trọng.",
+      "formula": "yₜ=c+A₁yₜ₋₁+…+Aₚyₜ₋ₚ+uₜ",
+      "variables": "Toy VAR(1), c=0, A=[[.5,.2],[.1,.4]], previous y=(2,1) gives next conditional mean (1.2,.6). Iterating once more gives (.72,.36). These are forecasts with zero expected innovations, not identified structural impulse responses.|VAR(1) minh họa c=0, A=[[0,5;0,2],[0,1;0,4]], y trước=(2;1) cho kỳ vọng kỳ sau (1,2;0,6). Lặp tiếp cho (0,72;0,36). Đây là dự báo với kỳ vọng đổi mới bằng không, không phải phản ứng xung cấu trúc đã nhận dạng.",
+      "evidence": "Sims's VAR work is part of the 2011 Nobel award for empirical macroeconomic cause-and-effect research. The prize also recognized Sargent's distinct contributions; a VAR alone does not solve policy-regime identification.|VAR của Sims thuộc Nobel 2011 về nghiên cứu thực nghiệm nhân quả vĩ mô. Giải cũng ghi nhận đóng góp riêng của Sargent; VAR riêng lẻ không giải quyết nhận dạng chế độ chính sách.",
+      "application": "Forecast joint movements of output, inflation and rates; report uncertainty, lag sensitivity, and identification assumptions for shock scenarios.|Dự báo chuyển động chung sản lượng, lạm phát, lãi suất; báo bất định, độ nhạy bậc trễ và giả định nhận dạng kịch bản cú sốc.",
+      "criticism": "Parameter instability, overfitting, nonstationarity and ordering-dependent structural identification can produce misleading inference. Lucas critique matters when policy rules change.|Tham số bất ổn, quá khớp, không dừng và nhận dạng cấu trúc phụ thuộc thứ tự có thể gây suy luận sai. Phê phán Lucas quan trọng khi quy tắc chính sách đổi.",
+      "publication": "Sims (1980), Macroeconomics and Reality",
+      "url": "https://doi.org/10.2307/1912017",
+      "sourceType": "original",
+      "related": [
+        "ols",
+        "lucas-critique",
+        "macro-stabilization",
+        "cointegration"
+      ],
+      "references": [
+        {
+          "title": "MIT — Economics course catalog, time-series methods",
+          "url": "https://catalog.mit.edu/subjects/14/",
+          "type": "Reference"
+        }
+      ],
+      "decision": ""
+    },
+    {
+      "id": "cointegration",
+      "cat": "methods",
+      "title": "Cointegration & Error Correction|Đồng liên kết và hiệu chỉnh sai số",
+      "author": "Robert Engle; Clive Granger",
+      "year": 1987,
+      "nobel": 2003,
+      "summary": "Nonstationary series may share a stationary linear combination, indicating a stable long-run statistical relationship.|Chuỗi không dừng có thể có tổ hợp tuyến tính dừng, chỉ quan hệ thống kê dài hạn ổn định.",
+      "mechanism": "For I(1) variables, cointegration means a nonzero vector makes the combination I(0). An error-correction model links short-run changes to deviations from long-run equilibrium. Cointegration is not proof of a structural causal relationship; estimate and test with methods appropriate to integration order.|Với biến I(1), đồng liên kết nghĩa vector khác không làm tổ hợp I(0). Mô hình hiệu chỉnh sai số liên hệ thay đổi ngắn hạn với lệch cân bằng dài hạn. Đồng liên kết không chứng minh quan hệ nhân quả cấu trúc; ước lượng và kiểm định phù hợp bậc tích hợp.",
+      "formula": "Δyₜ=α(yₜ₋₁−βxₜ₋₁)+γΔxₜ+εₜ",
+      "variables": "Let y previous=110, x previous=100, β=1, α=−.2, γ=.5, Δx=4 and innovation zero. Δy=−2+2=0. With x unchanged, deviation 10 induces adjustment −2. This is a specified illustration, not a cointegration test.|Cho y trước=110, x trước=100, β=1, α=−0,2, γ=0,5, Δx=4 và đổi mới bằng không. Δy=−2+2=0. Khi x không đổi, lệch 10 tạo điều chỉnh −2. Đây là minh họa cho trước, không phải kiểm định đồng liên kết.",
+      "evidence": "Engle and Granger (1987) formalize cointegration and error correction; the 2003 prize recognized Granger's analysis of common trends and Engle's distinct research on time-varying volatility.|Engle và Granger (1987) chính thức hóa đồng liên kết và hiệu chỉnh sai số; Nobel 2003 ghi nhận Granger phân tích xu hướng chung và nghiên cứu riêng của Engle về biến động thay đổi theo thời gian.",
+      "application": "Investigate long-run relationships between economic fundamentals and prices; distinguish short-run movements from estimated equilibrium deviations.|Nghiên cứu quan hệ dài hạn giữa yếu tố cơ bản và giá; phân biệt chuyển động ngắn hạn với lệch cân bằng ước lượng.",
+      "criticism": "Spurious regression, structural breaks, wrong integration order and unstable adjustment parameters can invalidate interpretation; cointegration does not ensure profitable trading.|Hồi quy giả, đứt gãy cấu trúc, sai bậc tích hợp và tham số điều chỉnh bất ổn có thể làm diễn giải sai; đồng liên kết không bảo đảm giao dịch có lãi.",
+      "publication": "Engle & Granger (1987), Co-Integration and Error Correction: Representation, Estimation, and Testing",
+      "url": "https://doi.org/10.2307/1913236",
+      "sourceType": "original",
+      "related": [
+        "var",
+        "ols",
+        "ppp",
+        "arch-garch"
+      ],
+      "references": [
+        {
+          "title": "Nobel — historical survey 1969–2007",
+          "url": "https://www.nobelprize.org/prizes/themes/the-sveriges-riksbank-prize-in-economic-sciences-in-memory-of-alfred-nobel-1969-2007/",
+          "type": "Reference"
+        }
+      ],
+      "decision": ""
+    },
+    {
+      "id": "arch-garch",
+      "cat": "methods",
+      "title": "ARCH & GARCH Volatility|Biến động ARCH và GARCH",
+      "author": "Robert Engle; Tim Bollerslev",
+      "year": 1986,
+      "nobel": 2003,
+      "summary": "Conditional return variance may change over time and respond to recent shocks, producing volatility clustering.|Phương sai lợi suất có điều kiện có thể đổi theo thời gian và phản ứng cú sốc gần đây, tạo cụm biến động.",
+      "mechanism": "ARCH links conditional variance to lagged squared residuals; GARCH also includes lagged conditional variance. For standard GARCH(1,1), ω>0, α,β≥0 and α+β<1 ensure a finite unconditional variance under standard innovation assumptions. Conditional variance is not the same as realized volatility or expected return.|ARCH liên hệ phương sai có điều kiện với bình phương phần dư trễ; GARCH thêm phương sai có điều kiện trễ. Với GARCH(1,1) chuẩn, ω>0, α,β≥0 và α+β<1 bảo đảm phương sai vô điều kiện hữu hạn dưới giả định đổi mới chuẩn. Phương sai có điều kiện khác biến động thực hiện hoặc lợi suất kỳ vọng.",
+      "formula": "hₜ=ω+αεₜ₋₁²+βhₜ₋₁; long-run variance=ω/(1−α−β)",
+      "variables": "Daily decimal units: ω=.000002, α=.10, β=.85, ε previous=.03, h previous=.0001. h next=.000177; daily conditional SD≈1.33%. Long-run variance=.00004, SD≈.632%. No annualization is implied.|Đơn vị thập phân ngày: ω=0,000002, α=0,10, β=0,85, ε trước=0,03, h trước=0,0001. h sau=0,000177; độ lệch chuẩn có điều kiện ngày≈1,33%. Phương sai dài hạn=0,00004, độ lệch chuẩn≈0,632%. Không ngụ ý quy đổi năm.",
+      "evidence": "Engle's ARCH contribution was recognized in the 2003 award. Bollerslev generalized the recursion; empirical forecasting performance depends on data frequency, specification and loss criterion.|Đóng góp ARCH của Engle được Nobel 2003 ghi nhận. Bollerslev tổng quát hóa truy hồi; hiệu quả dự báo thực nghiệm phụ thuộc tần suất dữ liệu, đặc tả và tiêu chí tổn thất.",
+      "application": "Forecast changing risk for scenario analysis; compare against simple realized-volatility or historical benchmarks using out-of-sample evaluation.|Dự báo rủi ro thay đổi cho phân tích kịch bản; so với chuẩn biến động thực hiện hoặc lịch sử đơn giản bằng đánh giá ngoài mẫu.",
+      "criticism": "Symmetric GARCH ignores asymmetric shock effects; heavy tails, structural breaks and extreme events can make variance-based risk estimates inadequate.|GARCH đối xứng bỏ qua tác động cú sốc bất đối xứng; đuôi dày, đứt gãy và sự kiện cực đoan có thể làm ước lượng rủi ro dựa phương sai không đủ.",
+      "publication": "Bollerslev (1986), Generalized Autoregressive Conditional Heteroskedasticity",
+      "url": "https://doi.org/10.1016/0304-4076(86)90063-1",
+      "sourceType": "original",
+      "related": [
+        "var",
+        "cointegration",
+        "portfolio",
+        "market-funding-liquidity"
+      ],
+      "references": [
+        {
+          "title": "Engle (1982), Autoregressive Conditional Heteroscedasticity",
+          "url": "https://doi.org/10.2307/1912773",
+          "type": "Original paper"
+        }
+      ],
+      "decision": ""
     }
   ],
   "prizes": [
@@ -5013,6 +5260,13 @@ window.CFA_RESEARCH_DATA={
       "url": "https://www.nobelprize.org/prizes/economic-sciences/2002/summary/"
     },
     {
+      "year": 2003,
+      "authors": "Robert F. Engle III; Clive W. J. Granger",
+      "title": "Time-varying volatility and common trends in economic time series|Biến động thay đổi theo thời gian và xu hướng chung trong chuỗi kinh tế",
+      "topic": "cointegration",
+      "url": "https://www.nobelprize.org/prizes/economic-sciences/2003/summary/"
+    },
+    {
       "year": 2004,
       "authors": "Finn E. Kydland; Edward C. Prescott",
       "title": "Dynamic macroeconomics: time consistency and business-cycle forces|Kinh tế vĩ mô động: nhất quán theo thời gian và động lực chu kỳ",
@@ -5058,7 +5312,7 @@ window.CFA_RESEARCH_DATA={
       "year": 2011,
       "authors": "Thomas J. Sargent; Christopher A. Sims",
       "title": "Empirical cause and effect in macroeconomics|Nghiên cứu thực nghiệm nhân quả kinh tế vĩ mô",
-      "topic": null,
+      "topic": "var",
       "url": "https://www.nobelprize.org/prizes/economic-sciences/2011/summary/"
     },
     {
@@ -5100,7 +5354,7 @@ window.CFA_RESEARCH_DATA={
       "year": 2019,
       "authors": "Abhijit Banerjee; Esther Duflo; Michael Kremer",
       "title": "Experimental approach to alleviating global poverty|Cách tiếp cận thực nghiệm nhằm giảm nghèo toàn cầu",
-      "topic": null,
+      "topic": "rct",
       "url": "https://www.nobelprize.org/prizes/economic-sciences/2019/summary/"
     },
     {
@@ -5109,6 +5363,13 @@ window.CFA_RESEARCH_DATA={
       "title": "Improvements to auction theory and invention of auction formats|Cải tiến lý thuyết đấu giá và phát minh hình thức đấu giá",
       "topic": "auction-theory",
       "url": "https://www.nobelprize.org/prizes/economic-sciences/2020/summary/"
+    },
+    {
+      "year": 2021,
+      "authors": "David Card; Joshua D. Angrist; Guido W. Imbens",
+      "title": "Empirical labor economics and causal inference methodology|Kinh tế lao động thực nghiệm và phương pháp suy luận nhân quả",
+      "topic": "instrumental-variables",
+      "url": "https://www.nobelprize.org/prizes/economic-sciences/2021/summary/"
     },
     {
       "year": 2022,
