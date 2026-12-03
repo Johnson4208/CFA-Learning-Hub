@@ -22,7 +22,11 @@ async function main(){
   const research=page.locator('#view-research');
   await research.locator('.er-hero').waitFor({state:'visible',timeout:30000});
   assert.equal(await research.locator('h1').textContent(),'Economic Research');
-  const search=research.locator('.er-search');
+  const search=research.locator('.er-sidebar .er-search');
+  assert.equal(await research.locator('.er-search').count(),1);
+  assert.equal(await research.locator('.er-filter').count(),0);
+  assert.equal(await research.locator('.er-category-list button[data-cat]').count(),13);
+  const chooseCategory=async id=>{const target=research.locator('.er-category-list [data-cat="'+id+'"]');if(!await target.isVisible())await research.locator('[data-toggle-categories]').click();await target.click()};
   await search.fill('ly thuyet trien vong');
   await research.locator('.er-result[data-topic="prospect"]').click();
   const portrait=research.locator('[data-portrait="kahneman"] img');
@@ -34,10 +38,10 @@ async function main(){
   await research.locator('[data-save="prospect"]').click();
   assert.ok(await page.evaluate(()=>JSON.parse(localStorage.getItem('cfa_research_saved_v1')).includes('prospect')));
   await search.fill('');
-  await research.locator('.er-chip[data-cat="saved"]').click();
+  await chooseCategory('saved');
   await research.locator('[data-save="prospect"]').click();
   assert.ok(!(await research.locator('[data-save="prospect"]').count()));
-  await research.locator('.er-chip[data-cat="all"]').click();
+  await chooseCategory('all');
   await search.fill('monopoly');
   await research.locator('.er-result[data-topic="monopoly"]').click();
   if(viewport.width>=1200)assert.equal(await research.locator('.er-content').evaluate(el=>el.scrollTop),0,'selected topic starts at top');
@@ -51,7 +55,7 @@ async function main(){
   await research.locator('h1').waitFor();
   assert.match(await research.locator('h1').textContent(),/Nghiên cứu kinh tế/);
   await search.fill('');
-  await research.locator('.er-chip[data-cat="nobel"]').click();
+  await chooseCategory('nobel');
   assert.match(await research.innerText(),/2026/);
   const year=research.locator('[data-prize-year]');
   await year.selectOption('2022');assert.equal(await research.locator('.er-award').count(),1);
@@ -74,7 +78,7 @@ async function main(){
   assert.equal(await research.locator('select[data-compare="compareA"]').inputValue(),'solow');
   const overflow=await research.evaluate(el=>Math.max(0,el.scrollWidth-el.clientWidth));
   assert.ok(overflow<=2,'Research horizontal overflow '+overflow+' at '+viewport.width);
-  await research.locator('.er-chip[data-cat="all"]').click();
+  await chooseCategory('all');
   await search.fill('prospect theory');
   await research.locator('.er-result[data-topic="prospect"]').click();
   assert.equal(await research.locator('[data-quiz]').getAttribute('data-case-target'),'northriver-vytaleaf');
