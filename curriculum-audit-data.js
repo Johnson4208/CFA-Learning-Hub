@@ -674,46 +674,53 @@ window.CFA_CURRICULUM_AUDIT={
       "weight": "6–9%",
       "items": [
         {
-          "key": "alternatives-vehicles",
-          "title": "Cấu trúc quỹ, phí và lợi suất|Fund structures, fees and returns",
-          "status": "partial",
-          "unit": "features-fees",
-          "next": "Thêm direct/co-investment, waterfall và gross/net calculations.|Expand direct/co-investment, waterfalls and fee calculations."
+          "key": "alternatives-module-1",
+          "title": "Đặc điểm, phương pháp và cấu trúc|Alternative Investment Features, Methods, and Structures",
+          "status": "developed",
+          "unit": "alternative-features-structures",
+          "next": "Đã phát triển và map nội bộ;thi thử và kiểm định độc lập còn cần.|Developed and internally mapped;mocks and independent validation remain."
         },
         {
-          "key": "alternatives-private",
-          "title": "Private equity và private debt|Private equity and debt",
+          "key": "alternatives-module-2",
+          "title": "Đo performance và lợi nhuận|Alternative Investment Performance and Returns",
+          "status": "developed",
+          "unit": "alternative-performance-returns",
+          "next": "Đã phát triển và map nội bộ;thi thử và kiểm định độc lập còn cần.|Developed and internally mapped;mocks and independent validation remain."
+        },
+        {
+          "key": "alternatives-module-3",
+          "title": "Private equity và private debt|Investments in Private Capital: Equity and Debt",
           "status": "partial",
           "unit": "private-capital",
-          "next": "Thêm đặc điểm, financing, diversification và risk.|Expand characteristics, financing, diversification and risk."
+          "next": "Chờ bài riêng theo module 2027;overview hiện có chưa thay thế coverage chi tiết.|Pending dedicated2027 module;the existing overview does not replace detailed coverage."
         },
         {
-          "key": "alternatives-property",
-          "title": "Bất động sản và hạ tầng|Property and infrastructure",
+          "key": "alternatives-module-4",
+          "title": "Bất động sản và hạ tầng|Real Estate and Infrastructure",
           "status": "partial",
           "unit": "real-assets",
-          "next": "Đào sâu investment vehicles, cash flow và risk drivers.|Expand vehicles, cash flows and risks."
+          "next": "Chờ bài riêng theo module 2027;overview hiện có chưa thay thế coverage chi tiết.|Pending dedicated2027 module;the existing overview does not replace detailed coverage."
         },
         {
-          "key": "alternatives-natural",
-          "title": "Tài nguyên tự nhiên|Natural resources",
+          "key": "alternatives-module-5",
+          "title": "Tài nguyên tự nhiên|Natural Resources",
           "status": "partial",
           "unit": "hedge-commodities",
-          "next": "Thêm raw land, timberland và farmland.|Add land, timber and agricultural assets."
+          "next": "Chờ bài riêng theo module 2027;overview hiện có chưa thay thế coverage chi tiết.|Pending dedicated2027 module;the existing overview does not replace detailed coverage."
         },
         {
-          "key": "alternatives-hedge",
-          "title": "Chiến lược hedge fund|Hedge fund strategies",
+          "key": "alternatives-module-6",
+          "title": "Hedge funds|Hedge Funds",
           "status": "partial",
           "unit": "hedge-commodities",
-          "next": "Thêm strategy taxonomy, vehicles và leverage/liquidity risk.|Expand strategies, vehicles and leverage/liquidity risk."
+          "next": "Chờ bài riêng theo module 2027;overview hiện có chưa thay thế coverage chi tiết.|Pending dedicated2027 module;the existing overview does not replace detailed coverage."
         },
         {
-          "key": "alternatives-digital",
-          "title": "Tài sản số|Digital assets",
+          "key": "alternatives-module-7",
+          "title": "Giới thiệu tài sản số|Introduction to Digital Assets",
           "status": "gap",
           "unit": "valuation-risk",
-          "next": "Thêm DLT, custody, vehicles, nguồn lợi suất và rủi ro.|Develop DLT, custody, vehicles, return drivers and risks."
+          "next": "Chờ bài riêng theo module 2027;overview hiện có chưa thay thế coverage chi tiết.|Pending dedicated2027 module;the existing overview does not replace detailed coverage."
         }
       ]
     },
@@ -775,5 +782,5 @@ window.CFA_CURRICULUM_AUDIT={
     "psm": "https://www.cfainstitute.org/programs/cfa-program/candidate-resources/practical-skills-modules",
     "errata": "https://www.cfainstitute.org/programs/candidate-resources/submit-errata"
   },
-  "stage": "batch-78"
+  "stage": "batch-80"
 };

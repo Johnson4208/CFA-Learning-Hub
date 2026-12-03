@@ -1,0 +1,148 @@
+{
+  "year": 2027,
+  "level": "I",
+  "checkedOn": "2026-12-03",
+  "scope": "First2 of7 dedicated Level I Alternative Investments modules developed through Batch80:5 of22 original outcomes internally mapped;remaining5 modules/17 outcomes pending. Not independent academic validation or exam readiness.",
+  "sources": {
+    "outline": {
+      "title": "2027 Level I Topic Outline",
+      "url": "https://www.cfainstitute.org/sites/default/files/2027levelitopicoutline_online.pdf",
+      "sourceType": "official-current-outline",
+      "checkedOn": "2026-12-03",
+      "useNote": "PhysicalPDFpp25–26,viewer24–25;7 exact module titles/counts/order checked. Module4 outcomes span25/26."
+    },
+    "errata": {
+      "title": "2027 Level I Errata Notice,December2026",
+      "url": "https://www.cfainstitute.org/sites/default/files/2027-cfa-program-level-1-errata-notice.pdf",
+      "sourceType": "official-current-linked-errata",
+      "checkedOn": "2026-12-03",
+      "pages": 47,
+      "useNote": "Physicalpp42–44:module2 fee-order/HWM correction,module6 coefficient-of-variation interpretation,module7 futures-based crypto ETF wording. No module1 entry found;absence is not validation."
+    }
+  },
+  "modules": [
+    {
+      "position": 1,
+      "title": "Alternative Investment Features, Methods, and Structures",
+      "pdfPage": 25,
+      "outcomeCount": 3,
+      "sourceKeys": [
+        "outline",
+        "errata"
+      ],
+      "development": "developed-and-internally-mapped",
+      "lesson": "alternative-features-structures",
+      "legacyOverview": "features-fees",
+      "background2026": "https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/alternative-investment-features-methods-and-structures",
+      "backgroundUse": "2026 conceptual support;2027 scope checked separately3December2026."
+    },
+    {
+      "position": 2,
+      "title": "Alternative Investment Performance and Returns",
+      "pdfPage": 25,
+      "outcomeCount": 2,
+      "sourceKeys": [
+        "outline",
+        "errata"
+      ],
+      "development": "developed-and-internally-mapped",
+      "lesson": "alternative-performance-returns",
+      "legacyOverview": "valuation-risk",
+      "background2026": "https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/alternative-investment-performance-and-returns",
+      "backgroundUse": "2026 conceptual support;2027 scope checked separately3December2026."
+    },
+    {
+      "position": 3,
+      "title": "Investments in Private Capital: Equity and Debt",
+      "pdfPage": 25,
+      "outcomeCount": 3,
+      "sourceKeys": [
+        "outline",
+        "errata"
+      ],
+      "development": "pending-dedicated-module",
+      "lesson": null,
+      "legacyOverview": "private-capital"
+    },
+    {
+      "position": 4,
+      "title": "Real Estate and Infrastructure",
+      "pdfPage": 25,
+      "outcomeCount": 4,
+      "sourceKeys": [
+        "outline",
+        "errata"
+      ],
+      "development": "pending-dedicated-module",
+      "lesson": null,
+      "legacyOverview": "real-assets",
+      "outcomePages": [
+        25,
+        25,
+        26,
+        26
+      ]
+    },
+    {
+      "position": 5,
+      "title": "Natural Resources",
+      "pdfPage": 26,
+      "outcomeCount": 3,
+      "sourceKeys": [
+        "outline",
+        "errata"
+      ],
+      "development": "pending-dedicated-module",
+      "lesson": null,
+      "legacyOverview": "hedge-commodities"
+    },
+    {
+      "position": 6,
+      "title": "Hedge Funds",
+      "pdfPage": 26,
+      "outcomeCount": 3,
+      "sourceKeys": [
+        "outline",
+        "errata"
+      ],
+      "development": "pending-dedicated-module",
+      "lesson": null,
+      "legacyOverview": "hedge-commodities"
+    },
+    {
+      "position": 7,
+      "title": "Introduction to Digital Assets",
+      "pdfPage": 26,
+      "outcomeCount": 4,
+      "sourceKeys": [
+        "outline",
+        "errata"
+      ],
+      "development": "pending-dedicated-module",
+      "lesson": null,
+      "legacyOverview": "valuation-risk"
+    }
+  ],
+  "corrections": [
+    {
+      "key": "features-errata-check",
+      "module": 1,
+      "correction": "No module1-specific entry in December2026 notice47pages,checked3December2026. Ownership coverage includes partnership,LLC andtrust roles with jurisdiction-specific qualifications."
+    },
+    {
+      "key": "fee-order-hwm-applied",
+      "module": 2,
+      "correction": "Physicalerratapp42–43,curriculumQ7p60/solutionp63:remove contradictory independent-fee sentence. Opening583.1 andgross642 USDmillions,MF12.84,postMF629.16,thresholdmax(610,583.1×1.04)=610,IF3.832,final625.328,net7.2419825073%. Do notcompoundHWM byhurdle orretain oldIF1.52/7.64%. Original teaching cases use different inputs;these figures are source-verification anchors."
+    },
+    {
+      "key": "hedge-cv-pending",
+      "module": 6,
+      "correction": "December2026 physicalp43/curriculump171:lower coefficient of variation means lower risk for the same positive mean,not higherCV=higher risk-adjusted return. Apply during dedicated module development;not yet developed."
+    },
+    {
+      "key": "digital-etf-pending",
+      "module": 7,
+      "correction": "December2026 physicalp44/curriculump182:specify futures-based cryptocurrency ETF for exposure via cryptocurrency futures,not every cryptoETF. Apply during dedicated module development;not yet developed."
+    }
+  ]
+}

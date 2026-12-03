@@ -7780,6 +7780,333 @@
         "academic": "pending-independent-review",
         "browser": "see-CURRICULUM-ROADMAP.md"
       }
+    },
+    {
+      "level": "I",
+      "subject": "alternatives",
+      "module": "Alternative Investment Features, Methods, and Structures",
+      "lesson": "alternatives/alternative-features-structures",
+      "source": "https://www.cfainstitute.org/sites/default/files/2027levelitopicoutline_online.pdf",
+      "pdfPage": 25,
+      "errataSource": "https://www.cfainstitute.org/sites/default/files/2027-cfa-program-level-1-errata-notice.pdf",
+      "outcomes": [
+        {
+          "internalId": "internal-2027-I-alternative-features-structures-a",
+          "letter": "a",
+          "summary": "Giải thích các nhóm đầu tư thay thế và đặc điểm kinh tế, thanh khoản, định giá và rủi ro của chúng.|Explain alternative-investment categories and their economic, liquidity, valuation and risk characteristics.",
+          "source": "https://www.cfainstitute.org/sites/default/files/2027levelitopicoutline_online.pdf",
+          "pdfPage": 25,
+          "sections": [
+            "alt1-map",
+            "alt1-drivers",
+            "alt1-liquidity",
+            "alt1-value"
+          ],
+          "concepts": [
+            "alt1-category",
+            "alt1-liquidity",
+            "alt1-stale",
+            "alt1-wrapper",
+            "alt1-gate"
+          ],
+          "formulas": [
+            "alt1-gap",
+            "alt1-gate"
+          ],
+          "examples": [
+            "alt1-case-map",
+            "alt1-case-cash"
+          ],
+          "questions": [
+            "alt1-q01",
+            "alt1-q02",
+            "alt1-q03",
+            "alt1-q04",
+            "alt1-q05",
+            "alt1-q06",
+            "alt1-q07",
+            "alt1-q08"
+          ],
+          "status": {
+            "content": "developed",
+            "numerical": "see-regression-evidence; not-independently-validated",
+            "academic": "not-independently-reviewed",
+            "browser": "see-module-checkpoint",
+            "coverage": "internally-mapped"
+          },
+          "lesson": "alternatives/alternative-features-structures"
+        },
+        {
+          "internalId": "internal-2027-I-alternative-features-structures-b",
+          "letter": "b",
+          "summary": "So sánh đầu tư trực tiếp, đồng đầu tư và đầu tư qua quỹ theo kiểm soát, chi phí, nguồn lực và rủi ro.|Compare direct investment, co-investment and funds by control, costs, resources and risks.",
+          "source": "https://www.cfainstitute.org/sites/default/files/2027levelitopicoutline_online.pdf",
+          "pdfPage": 25,
+          "sections": [
+            "alt1-direct",
+            "alt1-coinvest",
+            "alt1-fund",
+            "alt1-compare"
+          ],
+          "concepts": [
+            "alt1-direct",
+            "alt1-co",
+            "alt1-fund",
+            "alt1-fof",
+            "alt1-wrapper"
+          ],
+          "formulas": [
+            "alt1-concentration",
+            "alt1-layer"
+          ],
+          "examples": [
+            "alt1-case-co",
+            "alt1-case-layers"
+          ],
+          "questions": [
+            "alt1-q09",
+            "alt1-q10",
+            "alt1-q11",
+            "alt1-q12",
+            "alt1-q13",
+            "alt1-q14",
+            "alt1-q15",
+            "alt1-q16"
+          ],
+          "status": {
+            "content": "developed",
+            "numerical": "see-regression-evidence; not-independently-validated",
+            "academic": "not-independently-reviewed",
+            "browser": "see-module-checkpoint",
+            "coverage": "internally-mapped"
+          },
+          "lesson": "alternatives/alternative-features-structures"
+        },
+        {
+          "internalId": "internal-2027-I-alternative-features-structures-c",
+          "letter": "c",
+          "summary": "Giải thích quyền sở hữu, vai trò các bên và cơ chế trả phí, chia lợi nhuận trong cấu trúc đầu tư thay thế.|Explain ownership, participant roles and fee/profit-sharing mechanisms in alternative structures.",
+          "source": "https://www.cfainstitute.org/sites/default/files/2027levelitopicoutline_online.pdf",
+          "pdfPage": 25,
+          "sections": [
+            "alt1-compare",
+            "alt1-parties",
+            "alt1-other-forms",
+            "alt1-capital",
+            "alt1-pay",
+            "alt1-governance"
+          ],
+          "concepts": [
+            "alt1-lp",
+            "alt1-gp",
+            "alt1-commit",
+            "alt1-paid",
+            "alt1-nav",
+            "alt1-fee",
+            "alt1-waterfall",
+            "alt1-governance",
+            "alt1-llc",
+            "alt1-trust"
+          ],
+          "formulas": [
+            "alt1-unfunded",
+            "alt1-gap",
+            "alt1-layer"
+          ],
+          "examples": [
+            "alt1-case-cash",
+            "alt1-case-layers",
+            "alt1-case-lp",
+            "alt1-case-govern"
+          ],
+          "questions": [
+            "alt1-q17",
+            "alt1-q18",
+            "alt1-q19",
+            "alt1-q20",
+            "alt1-q21",
+            "alt1-q22",
+            "alt1-q23",
+            "alt1-q24"
+          ],
+          "status": {
+            "content": "developed",
+            "numerical": "see-regression-evidence; not-independently-validated",
+            "academic": "not-independently-reviewed",
+            "browser": "see-module-checkpoint",
+            "coverage": "internally-mapped"
+          },
+          "lesson": "alternatives/alternative-features-structures"
+        }
+      ],
+      "validation": {
+        "schema": "see-tests/curriculum-modules.test.cjs",
+        "numerical": "tests/alternatives-foundations-numerics.test.cjs; sampled question and case recomputations, not independent academic validation",
+        "academic": "pending-independent-review",
+        "browser": "see-CURRICULUM-ROADMAP.md"
+      }
+    },
+    {
+      "level": "I",
+      "subject": "alternatives",
+      "module": "Alternative Investment Performance and Returns",
+      "lesson": "alternatives/alternative-performance-returns",
+      "source": "https://www.cfainstitute.org/sites/default/files/2027levelitopicoutline_online.pdf",
+      "pdfPage": 25,
+      "errataSource": "https://www.cfainstitute.org/sites/default/files/2027-cfa-program-level-1-errata-notice.pdf",
+      "outcomes": [
+        {
+          "internalId": "internal-2027-I-alternative-performance-returns-a",
+          "letter": "a",
+          "summary": "Đánh giá kết quả đầu tư thay thế theo thời điểm dòng tiền, định giá, chuẩn so sánh và sai lệch dữ liệu.|Appraise alternative-investment performance using cash-flow timing, valuation, benchmarks and relevant data biases.",
+          "source": "https://www.cfainstitute.org/sites/default/files/2027levelitopicoutline_online.pdf",
+          "pdfPage": 25,
+          "sections": [
+            "alt2-ledger",
+            "alt2-measures",
+            "alt2-irr",
+            "alt2-multiples",
+            "alt2-lines",
+            "alt2-bias",
+            "alt2-leverage",
+            "alt2-committee"
+          ],
+          "concepts": [
+            "alt2-basis",
+            "alt2-hpr",
+            "alt2-twr",
+            "alt2-irr",
+            "alt2-dpi",
+            "alt2-rvpi",
+            "alt2-tvpi",
+            "alt2-moic",
+            "alt2-line",
+            "alt2-bias"
+          ],
+          "formulas": [
+            "alt2-hpr",
+            "alt2-twr",
+            "alt2-irr",
+            "alt2-dpi",
+            "alt2-rvpi",
+            "alt2-tvpi",
+            "alt2-moic",
+            "alt2-single-irr"
+          ],
+          "examples": [
+            "alt2-case-multiples",
+            "alt2-case-irr",
+            "alt2-case-line"
+          ],
+          "questions": [
+            "alt2-q01",
+            "alt2-q02",
+            "alt2-q03",
+            "alt2-q04",
+            "alt2-q05",
+            "alt2-q06",
+            "alt2-q07",
+            "alt2-q08",
+            "alt2-q09",
+            "alt2-q10",
+            "alt2-q11",
+            "alt2-q12"
+          ],
+          "status": {
+            "content": "developed",
+            "numerical": "see-regression-evidence; not-independently-validated",
+            "academic": "not-independently-reviewed",
+            "browser": "see-module-checkpoint",
+            "coverage": "internally-mapped"
+          },
+          "lesson": "alternatives/alternative-performance-returns"
+        },
+        {
+          "internalId": "internal-2027-I-alternative-performance-returns-b",
+          "letter": "b",
+          "summary": "Tính và giải thích lợi nhuận gộp/ròng, các lớp phí và phân chia tiền thu theo giả định được nêu rõ.|Calculate and interpret gross/net returns, fee layers and proceeds allocation under explicit assumptions.",
+          "source": "https://www.cfainstitute.org/sites/default/files/2027levelitopicoutline_online.pdf",
+          "pdfPage": 25,
+          "sections": [
+            "alt2-fee-ledger",
+            "alt2-order",
+            "alt2-hurdle",
+            "alt2-hwm",
+            "alt2-combined",
+            "alt2-catchup",
+            "alt2-waterfall",
+            "alt2-leverage",
+            "alt2-committee"
+          ],
+          "concepts": [
+            "alt2-mf",
+            "alt2-order",
+            "alt2-hard",
+            "alt2-soft",
+            "alt2-hwm",
+            "alt2-catchup",
+            "alt2-crystallize",
+            "alt2-waterfall",
+            "alt2-clawback",
+            "alt2-leverage"
+          ],
+          "formulas": [
+            "alt2-management",
+            "alt2-independent",
+            "alt2-postmanagement",
+            "alt2-hard-hwm",
+            "alt2-soft",
+            "alt2-hwm-update",
+            "alt2-catchup",
+            "alt2-net-nav",
+            "alt2-net-return",
+            "alt2-equity-return",
+            "alt2-single-irr"
+          ],
+          "examples": [
+            "alt2-case-order",
+            "alt2-case-hurdle",
+            "alt2-case-hwm",
+            "alt2-case-catchup",
+            "alt2-case-line",
+            "alt2-case-clawback"
+          ],
+          "questions": [
+            "alt2-q13",
+            "alt2-q14",
+            "alt2-q15",
+            "alt2-q16",
+            "alt2-q17",
+            "alt2-q18",
+            "alt2-q19",
+            "alt2-q20",
+            "alt2-q21",
+            "alt2-q22",
+            "alt2-q23",
+            "alt2-q24",
+            "alt2-q25",
+            "alt2-q26",
+            "alt2-q27",
+            "alt2-q28",
+            "alt2-q29",
+            "alt2-q30"
+          ],
+          "status": {
+            "content": "developed",
+            "numerical": "see-regression-evidence; not-independently-validated",
+            "academic": "not-independently-reviewed",
+            "browser": "see-module-checkpoint",
+            "coverage": "internally-mapped"
+          },
+          "lesson": "alternatives/alternative-performance-returns"
+        }
+      ],
+      "validation": {
+        "schema": "see-tests/curriculum-modules.test.cjs",
+        "numerical": "tests/alternatives-foundations-numerics.test.cjs; sampled question and case recomputations, not independent academic validation",
+        "academic": "pending-independent-review",
+        "browser": "see-CURRICULUM-ROADMAP.md"
+      }
     }
   ]
 }
