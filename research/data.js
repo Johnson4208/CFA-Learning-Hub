@@ -1606,6 +1606,107 @@ window.CFA_RESEARCH_DATA={
         "post-keynesian"
       ],
       "decision": ""
+    },
+    {
+      "id": "debt-deflation",
+      "title": "Debt-Deflation Theory|Lý thuyết giảm phát nợ",
+      "author": "Irving Fisher",
+      "year": 1933,
+      "nobel": null,
+      "summary": "Falling prices may raise real nominal-debt burdens and amplify deleveraging.|Giá giảm có thể tăng gánh nợ danh nghĩa tính theo giá trị thực và khuếch đại giảm đòn bẩy.",
+      "mechanism": "In an indebted economy, distress sales and credit contraction can reduce spending and prices. Falling general prices increase the purchasing-power burden of remaining nominal debts, weakening borrowers further. Asset-price losses and general deflation are distinct channels.|Trong nền kinh tế mắc nợ, bán tháo và co tín dụng có thể giảm chi tiêu và giá. Mức giá chung giảm làm tăng gánh nợ danh nghĩa còn lại theo sức mua, khiến người vay yếu thêm. Mất giá tài sản và giảm phát chung là hai kênh khác nhau.",
+      "formula": "Real debt=D/P; real debt growth=(1+gD)/(1+π)−1",
+      "variables": "Nominal debt falls from 100 to 95, price index from 1 to .9. Real debt rises to 105.56, or 5.56%, despite repayment. This is a partial calculation, not the entire feedback model.|Nợ danh nghĩa giảm từ 100 xuống 95, chỉ số giá từ 1 xuống 0,9. Nợ thực tăng lên 105,56, tức 5,56%, dù đã trả nợ. Đây là phép tính riêng phần, không phải toàn bộ mô hình phản hồi.",
+      "evidence": "Fisher (1933) develops the mechanism using Depression-era observations. Federal Reserve History describes deflation and debt distress; Bernanke (1995) compares Depression experiences internationally. Historical association does not isolate every causal channel.|Fisher (1933) xây cơ chế từ quan sát Đại suy thoái. Federal Reserve History mô tả giảm phát và khó khăn nợ; Bernanke (1995) so sánh suy thoái giữa các nước. Liên hệ lịch sử không tách mọi kênh nhân quả.",
+      "application": "Stress-test nominal debt against falling nominal revenue, asset impairment, collateral haircuts and refinancing constraints.|Kiểm tra nợ danh nghĩa khi doanh thu danh nghĩa giảm, tài sản suy giảm, tài sản bảo đảm bị chiết khấu và tái tài trợ khó khăn.",
+      "criticism": "Debt indexation, maturity structure, liquid reserves, policy and creditor behavior can alter feedback; deflation need not always cause debt crisis.|Chỉ số hóa nợ, kỳ hạn, dự trữ thanh khoản, chính sách và hành vi chủ nợ có thể đổi phản hồi; giảm phát không luôn gây khủng hoảng nợ.",
+      "publication": "Fisher (1933), The Debt-Deflation Theory of Great Depressions",
+      "url": "https://fraser.stlouisfed.org/title/debt-deflation-theory-great-depressions-3596/fulltext",
+      "references": [
+        {
+          "title": "Federal Reserve History — The Great Depression",
+          "url": "https://www.federalreservehistory.org/essays/great-depression",
+          "type": "Historical evidence"
+        },
+        {
+          "title": "Bernanke (1995), The Macroeconomics of the Great Depression: A Comparative Approach",
+          "url": "https://fraser.stlouisfed.org/title/journal-money-credit-banking-1169/macroeconomics-great-depression-a-comparative-approach-2399/fulltext",
+          "type": "Comparative research"
+        }
+      ],
+      "related": [
+        "minsky",
+        "financial-accelerator",
+        "bankrun"
+      ],
+      "cat": "macro",
+      "sourceType": "original",
+      "decision": ""
+    },
+    {
+      "id": "secular-stagnation",
+      "title": "Secular Stagnation|Đình trệ kinh tế dài hạn",
+      "author": "Alvin Hansen; Lawrence Summers; Gauti Eggertsson and others",
+      "year": 1938,
+      "nobel": null,
+      "summary": "Persistently weak demand can coexist with low or negative equilibrium real interest rates in some models.|Cầu yếu kéo dài có thể đi cùng lãi suất thực cân bằng thấp hoặc âm trong một số mô hình.",
+      "mechanism": "Demographics, desired saving and investment opportunities can shift the saving-investment balance. If the natural real rate falls below the real rate achievable at the effective nominal lower bound, demand can remain below potential. Distinguish demand stagnation from supply-side weak productivity growth.|Nhân khẩu học, tiết kiệm mong muốn và cơ hội đầu tư có thể dịch cân đối tiết kiệm-đầu tư. Nếu lãi thực tự nhiên thấp hơn mức đạt được tại cận dưới danh nghĩa hiệu lực, cầu có thể dưới tiềm năng. Phân biệt đình trệ cầu với tăng năng suất yếu phía cung.",
+      "formula": "Approximate real rate r≈i−πᵉ; demand shortfall possible if attainable r>r*",
+      "variables": "i=0%, expected inflation=1%, attainable real rate≈−1%. If r*=−3%, real-rate gap=+2 pp. This is conditional; the natural rate is unobservable.|i=0%, lạm phát kỳ vọng=1%, lãi thực đạt được≈−1%. Nếu r*=−3%, khoảng cách lãi thực=+2 điểm %. Đây là minh họa có điều kiện; lãi tự nhiên không quan sát trực tiếp.",
+      "evidence": "Eggertsson, Mehrotra and Robbins (2019) quantify an overlapping-generations model of persistently low natural rates and a binding lower bound. Model-based estimates are not direct observations or universal empirical confirmation.|Eggertsson, Mehrotra và Robbins (2019) định lượng mô hình thế hệ chồng lấn với lãi tự nhiên thấp kéo dài và cận dưới ràng buộc. Ước lượng dựa mô hình không phải quan sát trực tiếp hay xác nhận phổ quát.",
+      "application": "Compare terminal growth, discount-rate sensitivity and pension obligations under persistent demand weakness; low rates alone do not ensure high equity value.|So tăng trưởng cuối kỳ, độ nhạy chiết khấu và nghĩa vụ hưu trí khi cầu yếu kéo dài; chỉ lãi thấp không bảo đảm giá trị cổ phiếu cao.",
+      "criticism": "Natural-rate estimates depend on models. Demographic changes, policy, productivity and supply constraints can alter outcomes; low growth alone is insufficient evidence.|Ước lượng lãi tự nhiên phụ thuộc mô hình. Nhân khẩu, chính sách, năng suất và giới hạn cung có thể đổi kết quả; chỉ tăng trưởng thấp chưa đủ bằng chứng.",
+      "publication": "Eggertsson, Mehrotra & Robbins (2019), A Model of Secular Stagnation",
+      "url": "https://pubs.aeaweb.org/doi/10.1257/mac.20170367",
+      "references": [
+        {
+          "title": "NBER working paper 23093",
+          "url": "https://www.nber.org/papers/w23093",
+          "type": "Working-paper version"
+        }
+      ],
+      "related": [
+        "life-cycle",
+        "nk-dsge",
+        "taylor-rule",
+        "ad-as"
+      ],
+      "cat": "macro",
+      "sourceType": "original",
+      "decision": ""
+    },
+    {
+      "id": "macro-stabilization",
+      "title": "Macroeconomic Stabilization & Time Consistency|Ổn định vĩ mô và nhất quán theo thời gian",
+      "author": "Keynes; Kydland; Prescott and later researchers",
+      "year": 1977,
+      "nobel": 2004,
+      "summary": "Stabilization policy aims to limit fluctuations in output and inflation while accounting for expectations and credibility.|Chính sách ổn định nhằm hạn chế biến động sản lượng và lạm phát đồng thời xét kỳ vọng và uy tín.",
+      "mechanism": "Automatic stabilizers and discretionary fiscal policy influence demand; monetary policy affects financing and expectations. A policymaker may have an incentive to abandon an announced plan after private choices are set. Anticipating this can undermine the planned outcome. Credible state-contingent rules can address some time-inconsistency problems.|Ổn định tự động và tài khóa tùy nghi tác động cầu; tiền tệ ảnh hưởng tài trợ và kỳ vọng. Nhà hoạch định có động lực bỏ kế hoạch đã công bố sau khi quyết định tư nhân cố định. Dự đoán điều này có thể làm kết quả kế hoạch không đạt. Quy tắc đáng tin phụ thuộc trạng thái có thể xử lý một số vấn đề không nhất quán.",
+      "formula": "Illustrative policy loss L=(π−π*)²+λx², λ≥0",
+      "variables": "Target=2%, λ=.5. Scenario A: inflation=3%, output gap=−1%, L=1.5. B: inflation=2.5%, gap=−2%, L=2.25. A has lower loss for these weights only; feasibility and dynamics require a full model.|Mục tiêu=2%, λ=0,5. Kịch bản A: lạm phát=3%, khoảng cách sản lượng=−1%, L=1,5. B: lạm phát=2,5%, khoảng cách=−2%, L=2,25. A có tổn thất thấp hơn chỉ theo trọng số này; tính khả thi và động lực cần mô hình đầy đủ.",
+      "evidence": "Kydland and Prescott (1977) show theoretically why discretion may fail to implement an announced optimal plan. A Federal Reserve speech in 2025 discusses the history of policy credibility; it is context, not a controlled empirical test of every regime.|Kydland và Prescott (1977) chỉ ra lý thuyết vì sao tùy nghi có thể không thực thi kế hoạch tối ưu công bố. Bài phát biểu Fed 2025 bàn lịch sử uy tín chính sách; đây là bối cảnh, không phải kiểm định có đối chứng mọi chế độ.",
+      "application": "Build coherent scenarios for rates, spreads and cyclical earnings; distinguish policy-rule benchmarks from binding promises.|Xây kịch bản nhất quán cho lãi suất, spread và lợi nhuận chu kỳ; tách chuẩn quy tắc khỏi cam kết bắt buộc.",
+      "criticism": "Policy lags, data revisions, supply shocks, fiscal space and financial stability constrain stabilization; quadratic losses omit other welfare concerns.|Độ trễ, chỉnh sửa dữ liệu, cú sốc cung, dư địa tài khóa và ổn định tài chính hạn chế ổn định; tổn thất bậc hai bỏ qua các vấn đề phúc lợi khác.",
+      "publication": "Kydland & Prescott (1977), Rules Rather than Discretion",
+      "url": "https://doi.org/10.1086/260580",
+      "references": [
+        {
+          "title": "Federal Reserve — Monetary policy research (2025)",
+          "url": "https://www.federalreserve.gov/newsevents/speech/waller20250509a.htm",
+          "type": "Policy context"
+        }
+      ],
+      "related": [
+        "rbc",
+        "taylor-rule",
+        "lucas-critique",
+        "multiplier",
+        "nk-dsge"
+      ],
+      "cat": "macro",
+      "sourceType": "original",
+      "decision": ""
     }
   ],
   "prizes": [
@@ -1631,11 +1732,25 @@ window.CFA_RESEARCH_DATA={
       "url": "https://www.nobelprize.org/prizes/economic-sciences/1972/summary/"
     },
     {
+      "year": 1974,
+      "authors": "Gunnar Myrdal; Friedrich August von Hayek",
+      "title": "Money, economic fluctuations and economic, social and institutional interdependence|Tiền tệ, biến động kinh tế và phụ thuộc kinh tế–xã hội–thể chế",
+      "topic": "austrian",
+      "url": "https://www.nobelprize.org/prizes/economic-sciences/1974/summary/"
+    },
+    {
       "year": 1976,
       "authors": "Milton Friedman",
       "title": "Consumption, monetary history and stabilization|Tiêu dùng, lịch sử tiền tệ và ổn định",
       "topic": "monetarism",
       "url": "https://www.nobelprize.org/prizes/economic-sciences/1976/summary/"
+    },
+    {
+      "year": 1978,
+      "authors": "Herbert A. Simon",
+      "title": "Decision-making within economic organizations|Ra quyết định trong tổ chức kinh tế",
+      "topic": null,
+      "url": "https://www.nobelprize.org/prizes/economic-sciences/1978/summary/"
     },
     {
       "year": 1981,
@@ -1657,6 +1772,13 @@ window.CFA_RESEARCH_DATA={
       "title": "Saving and financial markets|Tiết kiệm và thị trường tài chính",
       "topic": "life-cycle",
       "url": "https://www.nobelprize.org/prizes/economic-sciences/1985/summary/"
+    },
+    {
+      "year": 1986,
+      "authors": "James M. Buchanan Jr.",
+      "title": "Contractual and constitutional foundations of economic and political decision-making|Nền tảng hợp đồng và hiến định của quyết định kinh tế và chính trị",
+      "topic": null,
+      "url": "https://www.nobelprize.org/prizes/economic-sciences/1986/summary/"
     },
     {
       "year": 1987,
