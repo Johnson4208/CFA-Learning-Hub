@@ -52,6 +52,7 @@ async function main(){
   await search.fill('');
   await research.locator('.er-chip[data-cat="nobel"]').click();
   assert.match(await research.innerText(),/2026/);
+  for(const id of ['sen','stiglitz']){const im=research.locator('[data-portrait="'+id+'"] img');await im.scrollIntoViewIfNeeded();await page.waitForFunction(id=>{const im=document.querySelector('#view-research [data-portrait="'+id+'"] img');return im?.complete&&im.naturalWidth>0},id);assert.ok(await research.locator('[data-portrait="'+id+'"] a[href*="creativecommons.org"]').count());}
   await research.locator('[data-mode="compare"]').click();
   assert.equal(await research.locator('select[data-compare]').count(),2);
   await research.locator('select[data-compare="compareA"]').selectOption('solow');

@@ -7158,7 +7158,8 @@ window.CFA_RESEARCH_DATA={
       "local": "research/portraits/sen.jpg",
       "changes": "Resized and re-encoded for web; no new crop",
       "checked": "2026-12-04",
-      "status": "pending"
+      "status": "local",
+      "sha256": "eb9fa4babc7da02faa33849909ea3f26a7a343d20491931a66dedebcbb36dd97"
     },
     {
       "id": "ostrom",
@@ -7192,7 +7193,8 @@ window.CFA_RESEARCH_DATA={
       "local": "research/portraits/stiglitz.jpg",
       "changes": "Resized and re-encoded for web; no new crop",
       "checked": "2026-12-04",
-      "status": "pending"
+      "status": "local",
+      "sha256": "bb3731409b9c4cf98bcbcf0a36aa870dbf193641b84e9e3dbda54e45afc944e7"
     }
   ],
   "sourceAudit": {
