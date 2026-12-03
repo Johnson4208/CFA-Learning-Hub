@@ -58,7 +58,10 @@ window.CFA_RESEARCH_DATA={
       "criticism": "Reference points and parameters vary; the theory is descriptive, not a universal rule for optimal choices.|Điểm tham chiếu và tham số thay đổi; đây là lý thuyết mô tả, không phải quy tắc tối ưu phổ quát.",
       "publication": "Prospect Theory: An Analysis of Decision under Risk",
       "url": "https://doi.org/10.2307/1914185",
-      "decision": "The VitaLeaf Acquisition"
+      "decision": "The VitaLeaf Acquisition",
+      "related": [
+        "allais-paradox"
+      ]
     },
     {
       "id": "keynes",
@@ -426,7 +429,10 @@ window.CFA_RESEARCH_DATA={
       "publication": "OpenStax — Monopoly: key concepts",
       "url": "https://openstax.org/books/principles-economics-3e/pages/9-key-concepts-and-summary",
       "sourceType": "secondary",
-      "decision": ""
+      "decision": "",
+      "related": [
+        "market-power-regulation"
+      ]
     },
     {
       "id": "austrian",
@@ -1528,7 +1534,13 @@ window.CFA_RESEARCH_DATA={
       "publication": "Smets & Wouters (2007), Shocks and Frictions in US Business Cycles",
       "url": "https://pubs.aeaweb.org/doi/abs/10.1257/aer.97.3.586",
       "sourceType": "original",
-      "references": [],
+      "references": [
+        {
+          "title": "Royal Swedish Academy of Sciences — 2026 prize announcement (12 October)",
+          "url": "https://www.kva.se/en/news/the-prize-in-economic-sciences-2026/",
+          "type": "Official award context"
+        }
+      ],
       "related": [
         "new-keynesian",
         "rbc",
@@ -4416,7 +4428,8 @@ window.CFA_RESEARCH_DATA={
         "big-push",
         "human-capital",
         "lewis",
-        "rct"
+        "rct",
+        "consumption-poverty"
       ],
       "references": [],
       "decision": ""
@@ -4866,7 +4879,8 @@ window.CFA_RESEARCH_DATA={
         "heckman-selection",
         "panel-fixed-effects",
         "gmm",
-        "discrete-choice"
+        "discrete-choice",
+        "probability-econometrics"
       ],
       "references": [],
       "decision": ""
@@ -5014,7 +5028,8 @@ window.CFA_RESEARCH_DATA={
         "ols",
         "lucas-critique",
         "macro-stabilization",
-        "cointegration"
+        "cointegration",
+        "structural-macro"
       ],
       "references": [
         {
@@ -5477,7 +5492,189 @@ window.CFA_RESEARCH_DATA={
         "production-cost",
         "big-push",
         "general-equilibrium",
-        "resource-curse"
+        "resource-curse",
+        "linear-programming",
+        "national-accounts"
+      ],
+      "references": [],
+      "decision": ""
+    },
+    {
+      "id": "linear-programming",
+      "cat": "methods",
+      "title": "Linear Programming & Shadow Prices|Quy hoạch tuyến tính và giá bóng",
+      "author": "Leonid Kantorovich; Tjalling Koopmans",
+      "year": 1939,
+      "nobel": 1975,
+      "summary": "Allocate scarce resources across activities to maximize an objective under explicit constraints.|Phân bổ nguồn lực khan hiếm giữa các hoạt động để tối đa hóa mục tiêu dưới ràng buộc rõ.",
+      "mechanism": "The primal chooses activity levels; the dual values scarce constraints. Under strong duality for a feasible bounded linear program, optimal primal and dual values coincide. A shadow price measures the local marginal value of relaxing a constraint within its sensitivity range, not necessarily a market price.|Bài toán gốc chọn mức hoạt động; đối ngẫu định giá ràng buộc khan hiếm. Với bài toán khả thi có tối ưu hữu hạn, đối ngẫu mạnh cho giá trị tối ưu bằng nhau. Giá bóng đo giá trị cận biên nới ràng buộc trong miền độ nhạy, không nhất thiết là giá thị trường.",
+      "formula": "max 3x+2y; x+y≤4, x≤2, x,y≥0",
+      "variables": "Optimal x=2,y=2, objective=10. Increasing total capacity from 4 to 5 raises objective to 12, holding the other bound fixed; local shadow price=2. Raising x bound to 3 at original capacity raises objective to 11; local shadow price=1.|Tối ưu x=2,y=2, mục tiêu=10. Tăng tổng công suất từ 4 lên 5 cho mục tiêu 12, giữ giới hạn kia; giá bóng cục bộ=2. Tăng giới hạn x lên 3 tại công suất gốc cho mục tiêu 11; giá bóng cục bộ=1.",
+      "evidence": "The official historical survey describes the 1975 award for optimal resource allocation. The toy program illustrates dual valuation, not a historical empirical estimate.|Tổng quan chính thức mô tả Nobel 1975 về phân bổ nguồn lực tối ưu. Bài toán minh họa định giá đối ngẫu, không phải ước lượng lịch sử.",
+      "application": "Optimize product mix, capital budgeting under divisible activities, or capacity allocation; test sensitivity to resource costs.|Tối ưu cơ cấu sản phẩm, ngân sách vốn với hoạt động chia được hoặc phân bổ công suất; kiểm tra độ nhạy chi phí nguồn lực.",
+      "criticism": "Indivisibilities, nonlinear payoffs, uncertainty and changing constraints may require integer, nonlinear or stochastic optimization.|Tính không chia được, lợi ích phi tuyến, bất định và ràng buộc thay đổi có thể cần tối ưu nguyên, phi tuyến hoặc ngẫu nhiên.",
+      "publication": "Nobel Prize — historical survey, optimum allocation",
+      "url": "https://www.nobelprize.org/prizes/themes/the-sveriges-riksbank-prize-in-economic-sciences-in-memory-of-alfred-nobel-1969-2007/",
+      "sourceType": "reference",
+      "related": [
+        "input-output",
+        "opportunity-cost",
+        "general-equilibrium"
+      ],
+      "references": [],
+      "decision": ""
+    },
+    {
+      "id": "structural-macro",
+      "cat": "macro",
+      "title": "Structural Macroeconometric Models|Mô hình kinh tế lượng vĩ mô cấu trúc",
+      "author": "Lawrence R. Klein; macroeconometric literature",
+      "year": 1980,
+      "nobel": 1980,
+      "summary": "Systems of behavioral equations and accounting identities link spending, production, income and policy for conditional forecasts.|Hệ phương trình hành vi và đồng nhất thức kế toán kết nối chi tiêu, sản xuất, thu nhập và chính sách để dự báo có điều kiện.",
+      "mechanism": "A structural model specifies economic relationships, endogenous variables and exogenous inputs. Simultaneous equations may require identification restrictions and appropriate estimators. Large-scale models distinguish estimated behavior from accounting constraints; unlike a reduced-form VAR, their economic restrictions are explicit.|Mô hình cấu trúc xác định quan hệ kinh tế, biến nội sinh và đầu vào ngoại sinh. Phương trình đồng thời có thể cần hạn chế nhận dạng và ước lượng phù hợp. Mô hình quy mô lớn tách hành vi ước lượng khỏi ràng buộc kế toán; khác VAR rút gọn, hạn chế kinh tế được nêu rõ.",
+      "formula": "Toy system C=20+.6Y; Y=C+I+G; I=30",
+      "variables": "With G=10, Y=60/.4=150 and C=110. Increasing G to 20 yields Y=175 and C=125. These fixed-price, closed-economy equations are a toy scenario, not Klein's estimated model.|Với G=10, Y=60/0,4=150 và C=110. Tăng G lên 20 cho Y=175 và C=125. Đây là hệ minh họa giá cố định, kinh tế đóng, không phải mô hình ước lượng của Klein.",
+      "evidence": "The Nobel historical survey identifies Klein's contribution to empirical macroeconomic modeling. Forecast performance depends on model, data and regime; the example has no estimated parameters.|Tổng quan Nobel xác định đóng góp Klein về mô hình vĩ mô thực nghiệm. Hiệu quả dự báo phụ thuộc mô hình, dữ liệu và chế độ; ví dụ không có tham số ước lượng.",
+      "application": "Build coherent demand, investment and fiscal scenarios and validate forecasts against actual outcomes; distinguish assumed shocks from estimated causal effects.|Xây kịch bản cầu, đầu tư và tài khóa nhất quán và kiểm chứng dự báo với kết quả; phân biệt cú sốc giả định với tác động nhân quả ước lượng.",
+      "criticism": "Simultaneity, omitted channels, forecast errors and policy-regime change can invalidate coefficients; the Lucas critique is particularly relevant.|Đồng thời, kênh bỏ sót, sai số dự báo và đổi chế độ có thể làm hệ số mất giá trị; phê phán Lucas đặc biệt liên quan.",
+      "publication": "Nobel Prize — historical survey, empirical macroeconomic models",
+      "url": "https://www.nobelprize.org/prizes/themes/the-sveriges-riksbank-prize-in-economic-sciences-in-memory-of-alfred-nobel-1969-2007/",
+      "sourceType": "reference",
+      "related": [
+        "var",
+        "multiplier",
+        "lucas-critique",
+        "ols"
+      ],
+      "references": [],
+      "decision": ""
+    },
+    {
+      "id": "national-accounts",
+      "cat": "macro",
+      "title": "National Accounts & GDP Measurement|Tài khoản quốc gia và đo lường GDP",
+      "author": "Richard Stone; national accounting literature",
+      "year": 1984,
+      "nobel": 1984,
+      "summary": "National accounts organize production, income and expenditure consistently across sectors and periods.|Tài khoản quốc gia tổ chức sản xuất, thu nhập và chi tiêu nhất quán giữa ngành và kỳ.",
+      "mechanism": "GDP measures domestic production of final goods and services, or sum of gross value added plus taxes less subsidies on products. Expenditure counts consumption, investment, government final expenditure and net exports; transfers alone are not final purchases. Gross differs from net after consumption of fixed capital.|GDP đo sản xuất nội địa hàng hóa dịch vụ cuối cùng, hoặc tổng giá trị gia tăng gộp cộng thuế trừ trợ cấp sản phẩm. Chi tiêu gồm tiêu dùng, đầu tư, chi cuối cùng chính phủ và xuất khẩu ròng; chuyển giao đơn thuần không là mua cuối cùng. Gộp khác ròng sau tiêu hao vốn cố định.",
+      "formula": "GDP=C+I+G+X−M; GVA=output−intermediate consumption",
+      "variables": "A producer sells intermediate goods worth 40; another uses them to produce final goods worth 100. With no other inputs or product taxes, GVA=40+(100−40)=100, not gross sales 140. If fixed capital consumption=10, net domestic product=90.|Nhà sản xuất bán hàng trung gian 40; nhà khác dùng để tạo hàng cuối 100. Không đầu vào khác hoặc thuế sản phẩm, GVA=40+(100−40)=100, không phải doanh số gộp 140. Nếu tiêu hao vốn cố định=10, sản phẩm nội địa ròng=90.",
+      "evidence": "The Nobel historical survey credits Stone's work integrating macroeconomic accounting and models. Reconciliation of accounts is a measurement framework, not causal proof.|Tổng quan Nobel ghi nhận Stone kết hợp kế toán vĩ mô và mô hình. Đối chiếu tài khoản là khung đo lường, không chứng minh nhân quả.",
+      "application": "Interpret GDP releases, sector value added, real versus nominal growth and income flows; avoid double-counting intermediate sales.|Diễn giải GDP, giá trị gia tăng ngành, tăng trưởng thực và danh nghĩa, dòng thu nhập; tránh đếm hai lần bán trung gian.",
+      "criticism": "GDP is not comprehensive welfare: unpaid work, distribution, environmental depletion and measurement error matter. Statistical discrepancies and revisions occur.|GDP không là phúc lợi toàn diện: lao động không lương, phân phối, suy giảm môi trường và sai số đo quan trọng. Có chênh lệch thống kê và điều chỉnh.",
+      "publication": "Nobel Prize — historical survey, Stone and national accounts",
+      "url": "https://www.nobelprize.org/prizes/themes/the-sveriges-riksbank-prize-in-economic-sciences-in-memory-of-alfred-nobel-1969-2007/",
+      "sourceType": "reference",
+      "related": [
+        "input-output",
+        "keynes",
+        "kuznets",
+        "capability-approach"
+      ],
+      "references": [],
+      "decision": ""
+    },
+    {
+      "id": "allais-paradox",
+      "cat": "behavior",
+      "title": "Allais Paradox & Expected Utility|Nghịch lý Allais và tiện ích kỳ vọng",
+      "author": "Maurice Allais",
+      "year": 1953,
+      "nobel": 1988,
+      "summary": "Some observed risky choices violate the independence axiom of expected utility, motivating alternatives.|Một số lựa chọn rủi ro quan sát vi phạm tiên đề độc lập của tiện ích kỳ vọng, thúc đẩy mô hình thay thế.",
+      "mechanism": "Expected utility is linear in probabilities of fixed outcomes. If a common outcome component is removed from two lotteries, independence preserves their preference ranking. The Allais pattern reverses that ranking when a certainty component is present in one comparison. His 1988 award covered wider market and resource-use theory, not solely this paradox.|Tiện ích kỳ vọng tuyến tính theo xác suất kết quả cố định. Khi bỏ thành phần kết quả chung từ hai xổ số, độc lập giữ thứ tự ưa thích. Mẫu Allais đảo thứ tự khi có thành phần chắc chắn trong một so sánh. Nobel 1988 ghi nhận lý thuyết thị trường và sử dụng nguồn lực rộng hơn, không chỉ nghịch lý.",
+      "formula": "EU(A)−EU(B)=EU(C)−EU(D) for the paired lotteries below",
+      "variables": "A: sure 1; B: .89 of 1,.10 of 5,.01 of 0. C: .11 of 1,.89 of 0; D: .10 of 5,.90 of 0. In both comparisons the utility difference equals .11u(1)−.10u(5)−.01u(0). Choosing A over B and D over C contradicts independence for strict preferences.|A: chắc chắn 1; B: 0,89 nhận 1;0,10 nhận 5;0,01 nhận 0. C: 0,11 nhận 1;0,89 nhận 0; D: 0,10 nhận 5;0,90 nhận 0. Cả hai hiệu tiện ích bằng 0,11u(1)−0,10u(5)−0,01u(0). Chọn A hơn B và D hơn C mâu thuẫn độc lập với ưu tiên nghiêm ngặt.",
+      "evidence": "Kahneman's Nobel biography discusses Allais among the challenges to utility theory that motivated judgment and decision research. The example is a theoretical consistency test, not a reported experimental frequency.|Tiểu sử Nobel Kahneman bàn Allais trong các thách thức lý thuyết tiện ích thúc đẩy nghiên cứu phán đoán và quyết định. Ví dụ là kiểm tra nhất quán lý thuyết, không phải tần suất thực nghiệm.",
+      "application": "Test whether risk preference elicitation changes with certainty and framing; compare expected-utility predictions with descriptive alternatives.|Kiểm tra cách đo sở thích rủi ro có thay đổi theo chắc chắn và khung hay không; so dự đoán tiện ích kỳ vọng với mô hình mô tả khác.",
+      "criticism": "A single choice pattern does not identify probability weighting, reference dependence or individual parameters. Noise and misunderstanding can affect experimental results.|Một mẫu lựa chọn không nhận dạng trọng số xác suất, phụ thuộc tham chiếu hoặc tham số cá nhân. Nhiễu và hiểu sai có thể ảnh hưởng thực nghiệm.",
+      "publication": "Kahneman — Nobel biographical discussion of Allais and decision research",
+      "url": "https://www.nobelprize.org/prizes/economic-sciences/2002/kahneman/biographical/",
+      "sourceType": "reference",
+      "related": [
+        "prospect",
+        "framing",
+        "consumer-choice"
+      ],
+      "references": [],
+      "decision": ""
+    },
+    {
+      "id": "probability-econometrics",
+      "cat": "methods",
+      "title": "Probability Foundations of Econometrics|Nền tảng xác suất của kinh tế lượng",
+      "author": "Trygve Haavelmo",
+      "year": 1944,
+      "nobel": 1989,
+      "summary": "Economic observations can be treated as outcomes of stochastic processes, enabling formal statistical inference about economic models.|Quan sát kinh tế có thể được coi là kết quả quá trình ngẫu nhiên, cho phép suy luận thống kê chính thức về mô hình.",
+      "mechanism": "A probabilistic model specifies a joint distribution or conditional distributions for observables. Simultaneous structural equations require restrictions to distinguish causal parameters from observational associations. A likelihood describes data conditional on parameters; it is not automatically a probability distribution over parameters.|Mô hình xác suất xác định phân phối chung hoặc có điều kiện cho biến quan sát. Phương trình cấu trúc đồng thời cần hạn chế để phân biệt tham số nhân quả với liên hệ quan sát. Hàm hợp lý mô tả dữ liệu theo tham số, không tự là phân phối xác suất của tham số.",
+      "formula": "Toy likelihood L(p)=p^k(1−p)^(n−k) for a fixed independent Bernoulli sequence",
+      "variables": "With k=3 successes in n=4, L(.75)=.10546875 and L(.5)=.0625; maximum likelihood p̂=.75. These assume independent identical trials; four outcomes do not establish an economic causal model.|Với k=3 thành công trong n=4, L(0,75)=0,10546875 và L(0,5)=0,0625; cực đại hợp lý p̂=0,75. Giả định thử độc lập cùng phân phối; bốn kết quả không xác lập mô hình nhân quả kinh tế.",
+      "evidence": "The 1989 prize recognized Haavelmo's probability-based foundations of econometrics and simultaneous-equation analysis. The likelihood example is a pedagogical illustration, not Haavelmo's original empirical application.|Nobel 1989 ghi nhận nền tảng xác suất kinh tế lượng và phân tích phương trình đồng thời của Haavelmo. Ví dụ hợp lý là minh họa giáo dục, không phải ứng dụng thực nghiệm gốc.",
+      "application": "Separate a data-generating process, parameter identification and uncertainty estimation when evaluating economic regressions.|Tách quá trình sinh dữ liệu, nhận dạng tham số và ước lượng bất định khi đánh giá hồi quy kinh tế.",
+      "criticism": "Misspecified distributions, dependence and unidentified structural parameters can make inference unreliable even with large samples.|Sai đặc tả phân phối, phụ thuộc và tham số cấu trúc không nhận dạng có thể làm suy luận không đáng tin ngay cả với mẫu lớn.",
+      "publication": "Nobel Prize — historical survey, probability approach to econometrics",
+      "url": "https://www.nobelprize.org/prizes/themes/the-sveriges-riksbank-prize-in-economic-sciences-in-memory-of-alfred-nobel-1969-2007/",
+      "sourceType": "reference",
+      "related": [
+        "ols",
+        "instrumental-variables",
+        "gmm",
+        "structural-macro"
+      ],
+      "references": [],
+      "decision": ""
+    },
+    {
+      "id": "market-power-regulation",
+      "cat": "micro",
+      "title": "Market Power & Incentive Regulation|Quyền lực thị trường và điều tiết khuyến khích",
+      "author": "Jean Tirole; Jean-Jacques Laffont",
+      "year": 2014,
+      "nobel": 2014,
+      "summary": "Regulation of powerful firms must account for market structure, information asymmetry and incentive responses.|Điều tiết doanh nghiệp có quyền lực phải xét cấu trúc thị trường, thông tin bất cân xứng và phản ứng động lực.",
+      "mechanism": "Cost reimbursement weakens cost-reduction incentives when the firm retains little of the savings. Fixed-price or price-cap arrangements can strengthen incentives but may create rents, quality problems or financial risk. Optimal design depends on private costs, monitoring and sector-specific competition; this differs from regulatory capture.|Hoàn trả chi phí làm yếu động lực giảm chi phí khi doanh nghiệp giữ ít khoản tiết kiệm. Giá cố định hoặc trần giá có thể tăng động lực nhưng tạo địa tô, vấn đề chất lượng hoặc rủi ro tài chính. Thiết kế tối ưu phụ thuộc chi phí riêng, giám sát và cạnh tranh ngành; khác chi phối cơ quan quản lý.",
+      "formula": "Toy profit π=R−C−e, where e is a real cost of cost-reduction effort",
+      "variables": "Under fixed revenue R=120, initial cost C=100, profit=20. Effort costing 5 reduces C to 85, profit=30; gain=10. Under full reimbursement of C plus a fixed fee of 20, if effort cost is not reimbursed, profit falls to 15. Contracts are illustrative, not general regulatory solutions.|Với doanh thu cố định R=120, chi phí đầu C=100, lợi nhuận=20. Nỗ lực tốn 5 giảm C xuống 85, lợi nhuận=30; tăng 10. Nếu hoàn trả toàn bộ C cộng phí cố định 20, không hoàn trả nỗ lực, lợi nhuận giảm còn 15. Hợp đồng minh họa, không phải giải pháp điều tiết phổ quát.",
+      "evidence": "The 2014 Nobel recognized Tirole's work on market power and regulation, emphasizing how policy must be tailored to particular industries.|Nobel 2014 ghi nhận Tirole về quyền lực thị trường và điều tiết, nhấn mạnh chính sách phải phù hợp từng ngành.",
+      "application": "Compare regulated utility price caps, cost-plus reimbursement and quality commitments; assess investment incentives and customer welfare together.|So trần giá tiện ích, hoàn trả chi phí cộng phí và cam kết chất lượng; đánh giá động lực đầu tư cùng phúc lợi khách hàng.",
+      "criticism": "Unknown costs, incomplete contracts, dynamic investment and measurement of service quality complicate incentive regulation; stronger incentives can shift risk.|Chi phí không biết, hợp đồng không hoàn chỉnh, đầu tư động và đo chất lượng làm điều tiết phức tạp; động lực mạnh hơn có thể chuyển rủi ro.",
+      "publication": "Nobel Prize — 2014 prize announcement",
+      "url": "https://www.nobelprize.org/prizes/economic-sciences/2014/press-release/",
+      "sourceType": "reference",
+      "related": [
+        "monopoly",
+        "regulatory-capture",
+        "principal-agent",
+        "incentive-compatibility"
+      ],
+      "references": [],
+      "decision": ""
+    },
+    {
+      "id": "consumption-poverty",
+      "cat": "growth",
+      "title": "Consumption, Poverty & Welfare Measurement|Đo lường tiêu dùng, nghèo đói và phúc lợi",
+      "author": "Angus Deaton",
+      "year": 2015,
+      "nobel": 2015,
+      "summary": "Household consumption data can reveal living standards and poverty patterns that aggregate income statistics conceal.|Dữ liệu tiêu dùng hộ có thể phản ánh mức sống và nghèo đói bị thống kê thu nhập tổng hợp che khuất.",
+      "mechanism": "Consumption surveys require comparable prices, household composition and measurement periods. A poverty headcount measures incidence; a normalized poverty gap captures depth relative to the poverty line. Neither is a complete measure of welfare, and consumption and income poverty can differ.|Khảo sát tiêu dùng cần giá, thành phần hộ và kỳ đo có thể so sánh. Tỷ lệ nghèo đo mức phổ biến; khoảng cách nghèo chuẩn hóa đo độ sâu so chuẩn nghèo. Cả hai không là thước đo phúc lợi đầy đủ, và nghèo tiêu dùng có thể khác nghèo thu nhập.",
+      "formula": "H=q/n; PG=(1/n)Σ max(0,(z−c_i)/z), for poverty line z>0",
+      "variables": "For comparable individual consumption (60,90,110,140) and line z=100, H=2/4=.5; PG=(.4+.1+0+0)/4=.125. The mean shortfall among poor individuals is .25 of the line, distinct from population PG.|Với tiêu dùng cá nhân so sánh được (60;90;110;140) và chuẩn z=100, H=2/4=0,5; PG=(0,4+0,1+0+0)/4=0,125. Thiếu hụt trung bình trong nhóm nghèo là 0,25 chuẩn, khác PG toàn dân.",
+      "evidence": "The 2015 award recognized Deaton's research on consumption, poverty and welfare. His biographical account describes the importance of careful measurement and economic modeling.|Nobel 2015 ghi nhận nghiên cứu Deaton về tiêu dùng, nghèo và phúc lợi. Tiểu sử mô tả tầm quan trọng đo lường thận trọng và mô hình hóa kinh tế.",
+      "application": "Evaluate household affordability and poverty policy with distributional measures rather than national averages alone.|Đánh giá khả năng chi trả hộ và chính sách giảm nghèo với thước đo phân phối thay vì chỉ trung bình quốc gia.",
+      "criticism": "Survey nonresponse, recall errors, price differences, household equivalence scales and missing nonmarket services affect comparisons. A poverty line entails normative choices.|Không phản hồi, sai số nhớ lại, khác giá, thang tương đương hộ và dịch vụ phi thị trường thiếu ảnh hưởng so sánh. Chuẩn nghèo chứa lựa chọn chuẩn tắc.",
+      "publication": "Deaton — Nobel Prize biographical account",
+      "url": "https://www.nobelprize.org/prizes/economic-sciences/2015/deaton/biographical/",
+      "sourceType": "reference",
+      "related": [
+        "poverty-trap",
+        "capability-approach",
+        "consumer-choice",
+        "rct"
       ],
       "references": [],
       "decision": ""
@@ -5527,6 +5724,13 @@ window.CFA_RESEARCH_DATA={
       "url": "https://www.nobelprize.org/prizes/economic-sciences/1974/summary/"
     },
     {
+      "year": 1975,
+      "authors": "Leonid V. Kantorovich; Tjalling C. Koopmans",
+      "title": "Optimal allocation of resources|Phân bổ nguồn lực tối ưu",
+      "topic": "linear-programming",
+      "url": "https://www.nobelprize.org/prizes/economic-sciences/1975/summary/"
+    },
+    {
       "year": 1976,
       "authors": "Milton Friedman",
       "title": "Consumption, monetary history and stabilization|Tiêu dùng, lịch sử tiền tệ và ổn định",
@@ -5555,6 +5759,13 @@ window.CFA_RESEARCH_DATA={
       "url": "https://www.nobelprize.org/prizes/economic-sciences/1979/summary/"
     },
     {
+      "year": 1980,
+      "authors": "Lawrence R. Klein",
+      "title": "Econometric models of economic fluctuations and policies|Mô hình kinh tế lượng về biến động và chính sách kinh tế",
+      "topic": "structural-macro",
+      "url": "https://www.nobelprize.org/prizes/economic-sciences/1980/summary/"
+    },
+    {
       "year": 1981,
       "authors": "James Tobin",
       "title": "Financial markets and economic activity|Thị trường tài chính và hoạt động kinh tế",
@@ -5576,6 +5787,13 @@ window.CFA_RESEARCH_DATA={
       "url": "https://www.nobelprize.org/prizes/economic-sciences/1983/summary/"
     },
     {
+      "year": 1984,
+      "authors": "Richard Stone",
+      "title": "Development of national accounting systems|Phát triển hệ thống tài khoản quốc gia",
+      "topic": "national-accounts",
+      "url": "https://www.nobelprize.org/prizes/economic-sciences/1984/summary/"
+    },
+    {
       "year": 1985,
       "authors": "Franco Modigliani",
       "title": "Saving and financial markets|Tiết kiệm và thị trường tài chính",
@@ -5595,6 +5813,20 @@ window.CFA_RESEARCH_DATA={
       "title": "Economic growth theory|Lý thuyết tăng trưởng",
       "topic": "solow",
       "url": "https://www.nobelprize.org/prizes/economic-sciences/1987/summary/"
+    },
+    {
+      "year": 1988,
+      "authors": "Maurice Allais",
+      "title": "Theory of markets and efficient resource use|Lý thuyết thị trường và sử dụng nguồn lực hiệu quả",
+      "topic": "allais-paradox",
+      "url": "https://www.nobelprize.org/prizes/economic-sciences/1988/summary/"
+    },
+    {
+      "year": 1989,
+      "authors": "Trygve Haavelmo",
+      "title": "Probability foundations of econometrics and simultaneous economic structures|Nền tảng xác suất kinh tế lượng và cấu trúc kinh tế đồng thời",
+      "topic": "probability-econometrics",
+      "url": "https://www.nobelprize.org/prizes/economic-sciences/1989/summary/"
     },
     {
       "year": 1990,
@@ -5765,6 +5997,20 @@ window.CFA_RESEARCH_DATA={
       "url": "https://www.nobelprize.org/prizes/economic-sciences/2013/summary/"
     },
     {
+      "year": 2014,
+      "authors": "Jean Tirole",
+      "title": "Market power and regulation|Quyền lực thị trường và điều tiết",
+      "topic": "market-power-regulation",
+      "url": "https://www.nobelprize.org/prizes/economic-sciences/2014/summary/"
+    },
+    {
+      "year": 2015,
+      "authors": "Angus Deaton",
+      "title": "Consumption, poverty and welfare|Tiêu dùng, nghèo đói và phúc lợi",
+      "topic": "consumption-poverty",
+      "url": "https://www.nobelprize.org/prizes/economic-sciences/2015/summary/"
+    },
+    {
       "year": 2016,
       "authors": "Oliver Hart; Bengt Holmström",
       "title": "Contributions to contract theory|Đóng góp vào lý thuyết hợp đồng",
@@ -5833,6 +6079,13 @@ window.CFA_RESEARCH_DATA={
       "title": "Innovation-driven growth|Tăng trưởng dựa trên đổi mới",
       "topic": "schumpeterian",
       "url": "https://www.nobelprize.org/prizes/economic-sciences/2025/summary/"
+    },
+    {
+      "year": 2026,
+      "authors": "Robert E. Hall; Michael Woodford",
+      "title": "Microeconomic foundations of macroeconomic stabilisation|Nền tảng vi mô của ổn định kinh tế vĩ mô",
+      "topic": "nk-dsge",
+      "url": "https://www.kva.se/en/news/the-prize-in-economic-sciences-2026/"
     }
   ]
 };
