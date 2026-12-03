@@ -559,15 +559,211 @@ window.CFA_RESEARCH_DATA={
         }
       ],
       "decision": ""
+    },
+    {
+      "id": "neoclassical",
+      "cat": "schools",
+      "title": "Neoclassical Economics|Kinh tế học tân cổ điển",
+      "author": "W. S. Jevons; Léon Walras; Alfred Marshall",
+      "year": 1871,
+      "nobel": null,
+      "summary": "Marginal choices, constrained optimization and equilibrium form a broad analytical tradition.|Lựa chọn cận biên, tối ưu hóa có ràng buộc và cân bằng tạo thành một truyền thống phân tích rộng.",
+      "mechanism": "Consumers compare marginal benefits with prices and firms compare marginal revenue with marginal cost. The marginal revolution shifted attention toward incremental valuation; modern neoclassical models differ in assumptions about information, competition and time.|Người tiêu dùng so sánh lợi ích cận biên với giá; doanh nghiệp so sánh doanh thu cận biên với chi phí cận biên. Cách mạng cận biên chuyển trọng tâm sang giá trị tăng thêm; các mô hình hiện đại khác nhau về thông tin, cạnh tranh và thời gian.",
+      "formula": "Interior optimum: MB = MC (in common units)",
+      "variables": "Illustration: benefit B(q)=20q−q² and cost C(q)=4q; q≥0. Net benefit is 16q−q², maximized at q=8 with value 64. The negative second derivative confirms a maximum.|Minh họa: lợi ích B(q)=20q−q², chi phí C(q)=4q; q≥0. Lợi ích ròng 16q−q² đạt cực đại tại q=8, giá trị 64. Đạo hàm bậc hai âm xác nhận cực đại.",
+      "evidence": "Jevons (1871) gives a historical theoretical foundation, not a modern causal test. Yale's equilibrium lecture illustrates how a specified model yields prices and allocations; predictive validity requires separate data.|Jevons (1871) đặt nền tảng lý thuyết lịch sử, không phải kiểm định nhân quả hiện đại. Bài giảng Yale minh họa cách mô hình xác định giá và phân bổ; dự báo cần dữ liệu riêng.",
+      "application": "Use incremental cash flows and marginal opportunity costs for capital allocation, not average historical costs.|Dùng dòng tiền tăng thêm và chi phí cơ hội cận biên để phân bổ vốn, không dùng chi phí lịch sử bình quân.",
+      "criticism": "Optimization need not describe actual behavior under bounded rationality. Market power, missing markets and institutions may materially alter conclusions.|Tối ưu hóa không nhất thiết mô tả hành vi thực dưới lý tính giới hạn. Quyền lực thị trường, thị trường thiếu và thể chế có thể đổi kết luận.",
+      "publication": "The Theory of Political Economy (1871)",
+      "url": "https://www.econlib.org/library/YPDBooks/Jevons/jvnPE.html",
+      "sourceType": "original",
+      "references": [
+        {
+          "title": "Yale — Computing Equilibrium",
+          "url": "https://oyc.yale.edu/economics/econ-251/lecture-3",
+          "type": "Teaching reference"
+        }
+      ],
+      "decision": ""
+    },
+    {
+      "id": "marxian",
+      "cat": "schools",
+      "title": "Marxian Economics|Kinh tế học Marx",
+      "author": "Karl Marx",
+      "year": 1867,
+      "nobel": null,
+      "summary": "Marxian analysis examines capitalist production, social relations, accumulation and distribution of surplus.|Phân tích Marx nghiên cứu sản xuất tư bản chủ nghĩa, quan hệ xã hội, tích lũy và phân phối thặng dư.",
+      "mechanism": "In Marx's value framework, constant capital transfers existing value; variable capital purchases labor-power; surplus value arises from labor beyond the value attributed to labor-power. Accumulation reinvests surplus and changes production relations. This is a particular theoretical account, not a definition of modern accounting earnings.|Trong khung giá trị của Marx, tư bản bất biến chuyển giá trị sẵn có; tư bản khả biến mua sức lao động; giá trị thặng dư phát sinh từ lao động vượt giá trị quy cho sức lao động. Tích lũy tái đầu tư thặng dư và thay đổi quan hệ sản xuất. Đây là lý giải riêng, không phải định nghĩa lợi nhuận kế toán hiện đại.",
+      "formula": "Marxian value accounting: W = c + v + s; surplus-value rate = s/v",
+      "variables": "If c=60, v=20, s=20 in consistent value units, W=100, s/v=100%. The surplus share s/W is 20%, not the same rate. Neither is automatically EBITDA margin or ROIC.|Nếu c=60, v=20, s=20 cùng đơn vị giá trị, W=100, s/v=100%. Tỷ trọng s/W=20%, khác tỷ suất thặng dư. Không tự động bằng biên EBITDA hay ROIC.",
+      "evidence": "Capital volume I discusses historical factory conditions and accumulation. These historical observations do not independently establish every claim of the labor theory of value.|Tư bản quyển I bàn điều kiện nhà máy và tích lũy lịch sử. Quan sát lịch sử không tự chứng minh mọi mệnh đề của lý thuyết giá trị lao động.",
+      "application": "Compare labor bargaining power, automation and distributional effects with alternative models when assessing long-term operating risks.|So sánh quyền thương lượng lao động, tự động hóa và phân phối với mô hình khác khi đánh giá rủi ro vận hành dài hạn.",
+      "criticism": "The relationship between labor values and market prices is contested. Marginalist, institutional and other approaches provide competing explanations of value and income distribution.|Quan hệ giữa giá trị lao động và giá thị trường còn tranh luận. Trường phái cận biên, thể chế và các cách tiếp cận khác đưa ra lý giải cạnh tranh về giá trị và phân phối thu nhập.",
+      "publication": "Capital, Volume I (1867)",
+      "url": "https://www.marxists.org/archive/marx/works/1867-c1/",
+      "sourceType": "original",
+      "references": [],
+      "decision": ""
+    },
+    {
+      "id": "general-equilibrium",
+      "cat": "micro",
+      "title": "General Equilibrium Theory|Lý thuyết cân bằng tổng thể",
+      "author": "Léon Walras; Kenneth Arrow; Gérard Debreu; John Hicks",
+      "year": 1954,
+      "nobel": 1972,
+      "summary": "A general equilibrium reconciles optimizing choices and market clearing across interconnected markets.|Cân bằng tổng thể dung hòa lựa chọn tối ưu và cân bằng cung cầu trên các thị trường liên kết.",
+      "mechanism": "At a competitive equilibrium, agents take prices as given, optimize subject to budgets or technologies, and aggregate net demands clear markets. Arrow–Debreu existence results depend on conditions such as continuity, convexity and feasibility; existence does not imply uniqueness or stability.|Trong cân bằng cạnh tranh, chủ thể chấp nhận giá, tối ưu theo ngân sách hoặc công nghệ, và tổng cầu ròng cân bằng thị trường. Kết quả tồn tại Arrow–Debreu phụ thuộc điều kiện liên tục, lồi và khả thi; tồn tại không hàm ý duy nhất hoặc ổn định.",
+      "formula": "z(p)=Σᵢ[xᵢ(p)−ωᵢ]=0 in pure exchange; p·z(p)=0 under exhausted budgets",
+      "variables": "Two consumers have U=√(xy), endowments (8,2) and (2,8). Normalize py=1. At px=1 each income=10; each demands (5,5), so aggregate demand=(10,10)=aggregate endowment. Both budgets balance.|Hai người có U=√(xy), nguồn lực ban đầu (8,2) và (2,8). Chuẩn hóa py=1. Tại px=1, thu nhập mỗi người=10; cầu mỗi người=(5,5), tổng cầu=(10,10)=tổng nguồn lực. Cả hai ngân sách cân bằng.",
+      "evidence": "The Yale lecture gives computational teaching examples, not field estimates. Empirical general equilibrium applications require calibration or estimation and sensitivity checks.|Bài giảng Yale cho ví dụ tính toán giảng dạy, không phải ước lượng thực địa. Ứng dụng thực nghiệm cần hiệu chỉnh hoặc ước lượng và kiểm tra độ nhạy.",
+      "application": "Analyze how an energy shock changes costs, household purchasing power, wages and demand across multiple industries rather than one market alone.|Phân tích cú sốc năng lượng tác động chi phí, sức mua, lương và cầu nhiều ngành thay vì một thị trường riêng.",
+      "criticism": "Complete markets and price-taking may be unrealistic; aggregate outcomes can be indeterminate or unstable. Distributional outcomes depend on endowments.|Thị trường đầy đủ và chấp nhận giá có thể phi thực tế; kết quả tổng hợp có thể bất định hoặc bất ổn. Phân phối phụ thuộc nguồn lực ban đầu.",
+      "publication": "Yale — Computing Equilibrium",
+      "url": "https://oyc.yale.edu/economics/econ-251/lecture-3",
+      "sourceType": "secondary",
+      "references": [
+        {
+          "title": "Nobel historical survey — 1972 and 1983 awards",
+          "url": "https://www.nobelprize.org/prizes/themes/the-sveriges-riksbank-prize-in-economic-sciences-in-memory-of-alfred-nobel-1969-2007/",
+          "type": "Official award background"
+        }
+      ],
+      "decision": ""
+    },
+    {
+      "id": "welfare",
+      "cat": "micro",
+      "title": "Welfare Economics|Kinh tế học phúc lợi",
+      "author": "Arthur Pigou; Kenneth Arrow; John Hicks; others",
+      "year": 1920,
+      "nobel": 1972,
+      "summary": "Welfare economics evaluates allocations and policy changes using explicit efficiency and distributional criteria.|Kinh tế học phúc lợi đánh giá phân bổ và thay đổi chính sách theo tiêu chí hiệu quả và phân phối minh bạch.",
+      "mechanism": "The first welfare theorem relates competitive equilibria to Pareto efficiency under appropriate conditions, including local nonsatiation and absence of relevant market failures. The second uses stronger convexity and redistribution conditions. Total surplus is a narrower money-metric benchmark, often appropriate with quasilinear preferences.|Định lý phúc lợi thứ nhất liên hệ cân bằng cạnh tranh với hiệu quả Pareto dưới điều kiện phù hợp, gồm không bão hòa cục bộ và không có thất bại thị trường liên quan. Định lý thứ hai cần điều kiện lồi và tái phân phối mạnh hơn. Tổng thặng dư là chuẩn tiền tệ hẹp hơn, thường phù hợp với sở thích tựa tuyến tính.",
+      "formula": "Total surplus = CS + PS (when applicable); DWL = surplus lost relative to efficient benchmark",
+      "variables": "Demand P=100−Q, constant MC=20: competitive Q=80, surplus=3200. At monopoly Q=40, total surplus=2400; DWL=800. These calculations ignore externalities and fixed costs.|Cầu P=100−Q, MC=20: cạnh tranh Q=80, thặng dư=3200. Độc quyền Q=40, tổng thặng dư=2400; tổn thất vô ích=800. Bỏ qua ngoại tác và định phí.",
+      "evidence": "Borenstein, Bushnell and Wolak (2002) estimate that market power explained 59% of the increase in California wholesale electricity spending between summers 1999 and 2000; this is a decomposition of payments, not a direct estimate of deadweight loss.|Borenstein, Bushnell và Wolak (2002) ước tính quyền lực thị trường giải thích 59% mức tăng chi điện bán buôn California giữa hai mùa hè 1999 và 2000; đây là phân rã khoản thanh toán, không phải ước lượng trực tiếp tổn thất vô ích.",
+      "application": "Assess regulatory exposure, subsidy trade-offs and who benefits from a policy; distinguish shareholder value from social welfare.|Đánh giá rủi ro điều tiết, đánh đổi trợ cấp và ai hưởng lợi; phân biệt giá trị cổ đông với phúc lợi xã hội.",
+      "criticism": "Efficiency is not fairness. Welfare weights, distribution, externalities, public goods and uncertainty can change policy rankings.|Hiệu quả không phải công bằng. Trọng số phúc lợi, phân phối, ngoại tác, hàng hóa công và bất định có thể đổi thứ hạng chính sách.",
+      "publication": "OpenStax — Demand, Supply, and Efficiency",
+      "url": "https://openstax.org/books/principles-microeconomics-2e/pages/3-key-concepts-and-summary",
+      "sourceType": "secondary",
+      "references": [
+        {
+          "title": "Borenstein, Bushnell & Wolak (2002)",
+          "url": "https://pubs.aeaweb.org/doi/10.1257/000282802762024557",
+          "type": "Empirical study"
+        },
+        {
+          "title": "Nobel historical survey",
+          "url": "https://www.nobelprize.org/prizes/themes/the-sveriges-riksbank-prize-in-economic-sciences-in-memory-of-alfred-nobel-1969-2007/",
+          "type": "Official award background"
+        }
+      ],
+      "decision": ""
+    },
+    {
+      "id": "pareto",
+      "cat": "micro",
+      "title": "Pareto Efficiency|Hiệu quả Pareto",
+      "author": "Vilfredo Pareto; later welfare economics",
+      "year": 1906,
+      "nobel": null,
+      "summary": "An allocation is Pareto efficient if no feasible change makes someone better off without making anyone worse off.|Phân bổ hiệu quả Pareto nếu không có thay đổi khả thi khiến ít nhất một người tốt hơn mà không khiến ai xấu đi.",
+      "mechanism": "Efficiency is relative to the feasible set and preferences. A Pareto improvement is a dominance comparison, not a claim about fairness or total money income. An efficient outcome may be highly unequal.|Hiệu quả phụ thuộc tập khả thi và sở thích. Cải thiện Pareto là so sánh chi phối, không phải khẳng định công bằng hoặc tổng thu nhập tiền. Kết quả hiệu quả có thể rất bất bình đẳng.",
+      "formula": "No feasible y with Uᵢ(y)≥Uᵢ(x) for every i and strict > for at least one i",
+      "variables": "If feasible utility pairs are (2,2), (3,2), (4,0), (0,4), then (3,2) dominates (2,2). The other three are efficient within this discrete set. Utility levels are illustrative and not interpersonal monetary comparisons.|Nếu các cặp lợi ích khả thi là (2,2), (3,2), (4,0), (0,4), thì (3,2) chi phối (2,2). Ba cặp còn lại hiệu quả trong tập rời rạc này. Mức lợi ích minh họa, không so sánh tiền giữa cá nhân.",
+      "evidence": "Pareto efficiency is a formal criterion rather than a falsifiable prediction by itself. Evaluating actual policies requires evidence about preferences and feasible alternatives.|Hiệu quả Pareto là tiêu chí hình thức, không tự nó là dự đoán có thể bác bỏ. Đánh giá chính sách thực cần bằng chứng về sở thích và phương án khả thi.",
+      "application": "In negotiations, identify agreements that improve at least one party without harming the other before discussing distribution of gains.|Trong đàm phán, xác định thỏa thuận giúp ít nhất một bên tốt hơn mà không hại bên kia, trước khi bàn phân chia lợi ích.",
+      "criticism": "Many efficient outcomes can coexist; most real reforms have winners and losers. Potential compensation is not the same as actual compensation.|Có nhiều kết quả hiệu quả; đa số cải cách thực có người được và mất. Bồi thường tiềm năng không phải bồi thường thực.",
+      "publication": "Yale — Utilities, Endowments, and Equilibrium",
+      "url": "https://oyc.yale.edu/economics/econ-251/lecture-2",
+      "sourceType": "secondary",
+      "references": [
+        {
+          "title": "OpenStax — efficiency and surplus",
+          "url": "https://openstax.org/books/principles-microeconomics-2e/pages/3-key-concepts-and-summary",
+          "type": "Teaching reference"
+        }
+      ],
+      "decision": ""
+    },
+    {
+      "id": "bertrand",
+      "cat": "micro",
+      "title": "Bertrand Competition|Cạnh tranh Bertrand",
+      "author": "Joseph Bertrand",
+      "year": 1883,
+      "nobel": null,
+      "summary": "Firms compete by setting prices rather than quantities.|Doanh nghiệp cạnh tranh bằng giá thay vì sản lượng.",
+      "mechanism": "With two identical constant-cost firms, homogeneous products, adequate capacity, simultaneous continuous prices and buyers choosing the cheaper seller, prices above marginal cost invite profitable undercutting. Under the standard positive-demand assumptions, both pricing at marginal cost is an equilibrium.|Với hai doanh nghiệp chi phí cận biên cố định giống nhau, sản phẩm đồng nhất, đủ công suất, đặt giá liên tục đồng thời và người mua chọn bên rẻ, giá trên chi phí cận biên tạo động lực hạ giá. Với giả định cầu dương chuẩn, cả hai đặt giá bằng chi phí cận biên là cân bằng.",
+      "formula": "p₁*=p₂*=c; πᵢ=(pᵢ−c)qᵢ",
+      "variables": "If demand Q=100−P and c=20, equilibrium price=20 and total output=80; each receives 40 under equal tie splitting, with zero operating profit before fixed costs. At common price 40, each earns 600, but undercutting to 39 captures 61 units and earns 1159.|Nếu cầu Q=100−P và c=20, giá cân bằng=20, tổng lượng=80; mỗi bên bán 40 nếu chia đều khi bằng giá, lợi nhuận hoạt động trước định phí bằng 0. Cùng giá 40 mỗi bên lời 600, nhưng hạ xuống 39 lấy 61 đơn vị và lời 1159.",
+      "evidence": "Yale lecture 7 derives price competition. The California electricity study finds substantial departures from competitive pricing in high-demand periods, illustrating why capacity and institutional assumptions matter; it does not establish Bertrand behavior.|Bài giảng Yale 7 suy ra cạnh tranh giá. Nghiên cứu điện California ghi nhận giá lệch đáng kể khỏi chuẩn cạnh tranh khi cầu cao, cho thấy tầm quan trọng của công suất và thể chế; không xác lập hành vi Bertrand.",
+      "application": "Model margin compression in commodity-like products and test how differentiation protects pricing power.|Mô hình hóa co hẹp biên lợi nhuận ở sản phẩm đồng nhất và kiểm tra khác biệt hóa bảo vệ quyền định giá thế nào.",
+      "criticism": "Capacity limits, differentiated products, search costs, repeated interaction and asymmetric costs can support different prices.|Giới hạn công suất, khác biệt sản phẩm, chi phí tìm kiếm, tương tác lặp và chi phí bất đối xứng có thể dẫn đến giá khác.",
+      "publication": "Yale Game Theory — Lecture 7",
+      "url": "https://oyc.yale.edu/economics/econ-159/lecture-7",
+      "sourceType": "secondary",
+      "references": [
+        {
+          "title": "Borenstein, Bushnell & Wolak (2002)",
+          "url": "https://pubs.aeaweb.org/doi/10.1257/000282802762024557",
+          "type": "Empirical context"
+        }
+      ],
+      "decision": ""
+    },
+    {
+      "id": "stackelberg",
+      "cat": "micro",
+      "title": "Stackelberg Competition|Cạnh tranh Stackelberg",
+      "author": "Heinrich von Stackelberg",
+      "year": 1934,
+      "nobel": null,
+      "summary": "A quantity leader commits first and a follower chooses output after observing that commitment.|Bên dẫn đầu cam kết sản lượng trước, bên theo sau chọn lượng sau khi quan sát cam kết.",
+      "mechanism": "Assume homogeneous goods, P=a−b(qL+qF), identical constant marginal cost c, credible observable commitment and a>c, b>0. Solve the follower's best response, then substitute it into the leader's objective using backward induction.|Giả định hàng đồng nhất, P=a−b(qL+qF), chi phí cận biên c giống nhau, cam kết đáng tin và quan sát được, a>c, b>0. Giải phản ứng tối ưu bên theo sau rồi thế vào mục tiêu bên dẫn đầu bằng quy nạp ngược.",
+      "formula": "qF(qL)=max(0,(a−c−bqL)/(2b)); qL*=(a−c)/(2b); qF*=(a−c)/(4b)",
+      "variables": "a=100,b=1,c=20: leader=40, follower=20, price=40, profits=800 and 400 before fixed costs. Compare Cournot: each produces 26.67 and earns about 711.11. Leader gains here because commitment changes the follower response.|a=100,b=1,c=20: dẫn đầu=40, theo sau=20, giá=40, lợi nhuận=800 và 400 trước định phí. So Cournot: mỗi bên sản xuất 26,67 và lời khoảng 711,11. Bên dẫn đầu hưởng lợi do cam kết đổi phản ứng đối thủ.",
+      "evidence": "Yale lecture 14 derives the first-mover result and discusses commitment. This is a theoretical benchmark; empirical first-mover advantages vary and cannot be inferred from these numbers alone.|Bài giảng Yale 14 suy ra kết quả dẫn đầu và thảo luận cam kết. Đây là chuẩn lý thuyết; lợi thế dẫn đầu thực nghiệm thay đổi và không suy ra chỉ từ các con số này.",
+      "application": "Assess irreversible capacity investment and competitor reaction in strategic capital budgeting.|Đánh giá đầu tư công suất khó đảo ngược và phản ứng đối thủ trong lập ngân sách vốn chiến lược.",
+      "criticism": "Moving first is not universally beneficial; observability, credibility, uncertainty, capacity constraints and price competition matter.|Đi trước không luôn có lợi; khả năng quan sát, độ tin cậy, bất định, giới hạn công suất và cạnh tranh giá đều quan trọng.",
+      "publication": "Yale Game Theory — Lecture 14",
+      "url": "https://oyc.yale.edu/economics/econ-159/lecture-14",
+      "sourceType": "secondary",
+      "references": [],
+      "decision": "The Capacity Bet"
     }
   ],
   "prizes": [
+    {
+      "year": 1970,
+      "authors": "Paul A. Samuelson",
+      "title": "Development of static and dynamic economic theory|Phát triển lý thuyết kinh tế tĩnh và động",
+      "topic": "revealed-preference",
+      "url": "https://www.nobelprize.org/prizes/economic-sciences/1970/summary/"
+    },
+    {
+      "year": 1972,
+      "authors": "Kenneth J. Arrow; John R. Hicks",
+      "title": "General equilibrium and welfare theory|Cân bằng tổng thể và lý thuyết phúc lợi",
+      "topic": "general-equilibrium",
+      "url": "https://www.nobelprize.org/prizes/economic-sciences/1972/summary/"
+    },
     {
       "year": 1976,
       "authors": "Milton Friedman",
       "title": "Consumption, monetary history and stabilization|Tiêu dùng, lịch sử tiền tệ và ổn định",
       "topic": "monetarism",
       "url": "https://www.nobelprize.org/prizes/economic-sciences/1976/summary/"
+    },
+    {
+      "year": 1983,
+      "authors": "Gérard Debreu",
+      "title": "Rigorous formulation of general equilibrium|Xây dựng chặt chẽ lý thuyết cân bằng tổng thể",
+      "topic": "general-equilibrium",
+      "url": "https://www.nobelprize.org/prizes/economic-sciences/1983/summary/"
     },
     {
       "year": 1987,
