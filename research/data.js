@@ -52,7 +52,7 @@ window.CFA_RESEARCH_DATA={
       "summary": "People evaluate uncertain outcomes relative to a reference point, not simply final wealth.|Con người đánh giá kết quả bất định so với điểm tham chiếu, không chỉ dựa vào tài sản cuối kỳ.",
       "mechanism": "Value is usually concave for gains and convex for losses; losses can have greater psychological impact. Decision weights differ from objective probabilities.|Hàm giá trị thường lõm ở vùng lời và lồi ở vùng lỗ; tổn thất có thể tác động mạnh hơn. Trọng số quyết định khác xác suất khách quan.",
       "formula": "v(x) = x^α (x ≥ 0); −λ(−x)^β (x < 0)",
-      "variables": "Here x is change from the reference point; α, β control curvature, λ controls loss sensitivity. This power form is a common later parameterization, not the entire 1979 model.|x là thay đổi so với điểm tham chiếu; α, β quyết định độ cong, λ đo độ nhạy với lỗ. Dạng lũy thừa là tham số hóa phổ biến về sau, không phải toàn bộ mô hình 1979.",
+      "variables": "Here x is change from the reference point; α, β control curvature, λ controls loss sensitivity. This power form is a common later parameterization, not the entire 1979 model. For α=β=.65 and λ=2.25, gain/loss 100 yield values +19.95/−44.89 in arbitrary value units. The value curve alone does not specify decision weights.|x là thay đổi so với điểm tham chiếu; α, β quyết định độ cong, λ đo độ nhạy với lỗ. Dạng lũy thừa là tham số hóa phổ biến về sau, không phải toàn bộ mô hình 1979. Với α=β=0,65 và λ=2,25, lời/lỗ 100 cho giá trị +19,95/−44,89 theo đơn vị quy ước. Riêng đường giá trị không xác định trọng số quyết định.",
       "evidence": "Ruggeri et al. (2020) revisit the original risky-choice problems in a multinational replication involving 4,098 participants across 19 countries and 13 languages. They adapt currencies and require all participants to answer all items. This design evaluates reproducibility across settings rather than relying on one original student sample; patterns in aggregate choices should not be equated with a single individual's estimated loss-aversion coefficient. Hypothetical-choice tasks, translation, sample composition and stakes may limit generalization to high-stakes financial decisions.|Ruggeri và cộng sự (2020) kiểm tra lại bài toán lựa chọn rủi ro gốc trong nghiên cứu lặp lại đa quốc gia gồm 4.098 người tại 19 quốc gia, 13 ngôn ngữ. Họ điều chỉnh đơn vị tiền tệ và yêu cầu mọi người trả lời mọi mục. Thiết kế đánh giá khả năng tái lập giữa bối cảnh thay vì chỉ dựa một mẫu sinh viên gốc; mẫu hình lựa chọn tổng hợp không đồng nghĩa hệ số ngại lỗ ước lượng của từng người. Câu hỏi giả định, bản dịch, thành phần mẫu và mức tiền cược có thể hạn chế ngoại suy sang quyết định tài chính có giá trị lớn.",
       "application": "Avoid anchoring an acquisition price to a sunk cost; examine the same choices under consistent frames.|Tránh neo giá mua vào chi phí chìm; đánh giá các phương án theo cùng cách trình bày.",
       "criticism": "Reference points and parameters vary; the theory is descriptive, not a universal rule for optimal choices.|Điểm tham chiếu và tham số thay đổi; đây là lý thuyết mô tả, không phải quy tắc tối ưu phổ quát.",
@@ -83,7 +83,7 @@ window.CFA_RESEARCH_DATA={
       "summary": "Insufficient aggregate demand can sustain unemployment in the short run.|Tổng cầu thiếu hụt có thể khiến thất nghiệp kéo dài trong ngắn hạn.",
       "mechanism": "When prices and wages do not adjust immediately, spending changes affect production. Fiscal and monetary policy may stabilize demand, subject to economic conditions.|Khi giá và lương không điều chỉnh ngay, chi tiêu tác động đến sản lượng. Chính sách tài khóa và tiền tệ có thể ổn định cầu tùy điều kiện.",
       "formula": "Y = C + I + G + NX",
-      "variables": "This expenditure identity is an accounting relationship, not by itself a causal Keynesian model. A simple fixed-price multiplier is 1/(1−c), with c the marginal propensity to consume.|Đồng nhất thức chi tiêu không tự nó là mô hình nhân quả Keynes. Số nhân giá cố định đơn giản là 1/(1−c), với c là xu hướng tiêu dùng cận biên.",
+      "variables": "This expenditure identity is an accounting relationship, not by itself a causal Keynesian model. A simple fixed-price multiplier is 1/(1−c), with c the marginal propensity to consume. With MPC .75, fixed prices, lump-sum taxes and fixed private investment in a closed economy, extra public purchases 20 raise model income by 80. Not an empirical multiplier estimate.|Đồng nhất thức chi tiêu không tự nó là mô hình nhân quả Keynes. Số nhân giá cố định đơn giản là 1/(1−c), với c là xu hướng tiêu dùng cận biên. Với MPC 0,75, giá cố định, thuế gộp, đầu tư tư nhân cố định trong nền kinh tế đóng, mua sắm công tăng 20 làm thu nhập mô hình tăng 80. Không phải ước lượng thực nghiệm.",
       "evidence": "Blanchard and Leigh (2013) regress growth forecast errors on planned fiscal consolidation across advanced economies during the crisis. Larger planned consolidation was associated with unexpectedly weak growth, especially early in the crisis; this is consistent with underestimated multipliers, not a randomized policy experiment. Auerbach and Gorodnichenko (2012) use OECD data, state-dependent projections and real-time forecasts to isolate unexpected spending, reporting larger purchase multipliers in recessions. Ramey and Zubairy (2018) use long-run US historical data and a different identification strategy to examine state dependence. Results depend on spending composition, horizon, monetary response and shock identification; do not treat the textbook multiplier as a calibrated policy effect.|Blanchard và Leigh (2013) hồi quy sai số dự báo tăng trưởng theo kế hoạch thắt chặt tài khóa ở các nền kinh tế phát triển trong khủng hoảng. Kế hoạch thắt chặt lớn hơn đi cùng tăng trưởng thấp hơn dự báo, nhất là đầu khủng hoảng; phù hợp với số nhân bị đánh giá thấp, không phải thử nghiệm chính sách ngẫu nhiên. Auerbach và Gorodnichenko (2012) dùng dữ liệu OECD, dự báo phụ thuộc trạng thái và dự báo thời gian thực để tách chi tiêu bất ngờ, ghi nhận số nhân mua sắm công cao hơn trong suy thoái. Ramey và Zubairy (2018) dùng dữ liệu lịch sử dài hạn Mỹ và chiến lược nhận dạng khác để xem phụ thuộc trạng thái. Kết quả tùy cơ cấu chi tiêu, kỳ hạn, phản ứng tiền tệ và nhận dạng cú sốc; không dùng số nhân sách giáo khoa như tác động chính sách đã hiệu chỉnh.",
       "application": "Stress-test sales and earnings under weaker aggregate demand.|Kiểm tra doanh thu và lợi nhuận khi tổng cầu suy yếu.",
       "criticism": "Supply constraints, inflation, debt and monetary offsets can reduce or reverse predicted effects.|Giới hạn cung, lạm phát, nợ và phản ứng tiền tệ có thể giảm hoặc đảo ngược tác động.",
@@ -152,7 +152,7 @@ window.CFA_RESEARCH_DATA={
       "summary": "Capital accumulation faces diminishing returns; sustained per-worker growth depends on technological progress in the standard model.|Tích lũy vốn có lợi suất giảm dần; tăng trưởng dài hạn trên lao động phụ thuộc tiến bộ công nghệ trong mô hình chuẩn.",
       "mechanism": "Saving finances investment; population growth and depreciation dilute capital per worker. The economy converges to a conditional steady state.|Tiết kiệm tài trợ đầu tư; tăng dân số và khấu hao làm giảm vốn trên lao động. Nền kinh tế hội tụ về trạng thái dừng có điều kiện.",
       "formula": "dk/dt = s k^α − (n + δ)k; k* = [s/(n+δ)]^(1/(1−α))",
-      "variables": "This is a continuous-time representation without technological growth; dk/dt denotes the instantaneous change. s is saving, n population growth, δ depreciation and 0<α<1.|Đây là dạng liên tục không có tăng trưởng công nghệ; dk/dt là tốc độ thay đổi tức thời. s là tiết kiệm, n tăng dân số, δ khấu hao và 0<α<1.",
+      "variables": "This is a continuous-time representation without technological growth; dk/dt denotes the instantaneous change. s is saving, n population growth, δ depreciation and 0<α<1. With s=.25, n=.02, δ=.05 and α=.33, k*≈6.69, y*≈1.87; s·y=(n+δ)k. Higher saving raises the steady-state level, not permanent per-worker growth without technological progress.|Đây là dạng liên tục không có tăng trưởng công nghệ; dk/dt là tốc độ thay đổi tức thời. s là tiết kiệm, n tăng dân số, δ khấu hao và 0<α<1. Với s=0,25, n=0,02, δ=0,05 và α=0,33, k*≈6,69, y*≈1,87; s·y=(n+δ)k. Tiết kiệm cao nâng mức cân bằng, không tạo tăng trưởng mỗi lao động vĩnh viễn nếu không tiến bộ công nghệ.",
       "evidence": "Mankiw, Romer and Weil (1992) estimate cross-country relationships using a Solow model augmented with human capital. They report conditional convergence consistent with the augmented model once accumulation and population growth are accounted for. Conditional convergence concerns economies with comparable steady-state determinants; it does not imply that every poorer economy catches up to every richer one. Cross-country regression estimates are sensitive to human-capital measurement, omitted institutions and potential endogeneity of saving and investment. A productivity residual is an accounting residual, not a direct measurement of technological innovation.|Mankiw, Romer và Weil (1992) ước lượng quan hệ xuyên quốc gia bằng mô hình Solow mở rộng có vốn con người. Họ ghi nhận hội tụ có điều kiện phù hợp mô hình sau khi xét tích lũy và tăng dân số. Hội tụ có điều kiện nói về nền kinh tế có yếu tố trạng thái dừng tương đương, không ngụ ý mọi nước nghèo bắt kịp mọi nước giàu. Hồi quy xuyên quốc gia nhạy với đo vốn con người, thể chế bỏ sót và nội sinh tiềm tàng của tiết kiệm, đầu tư. Phần dư năng suất là phần dư hạch toán, không đo trực tiếp đổi mới công nghệ.",
       "application": "Distinguish capacity expansion from durable productivity growth.|Phân biệt mở rộng công suất với tăng năng suất bền vững.",
       "criticism": "Saving is exogenous; institutions, innovation and human capital are simplified.|Tiết kiệm ngoại sinh; thể chế, đổi mới và vốn con người được giản lược.",
@@ -245,7 +245,7 @@ window.CFA_RESEARCH_DATA={
       "summary": "Firms and markets are alternative ways of coordinating transactions.|Doanh nghiệp và thị trường là các phương thức thay thế để điều phối giao dịch.",
       "mechanism": "Search, negotiation, monitoring and enforcement are costly. Internal organization may be preferable when market contracting is expensive; hierarchy has costs too.|Tìm kiếm, đàm phán, giám sát và thực thi có chi phí. Tổ chức nội bộ có thể tốt hơn hợp đồng thị trường, nhưng hệ thống cấp bậc cũng tốn kém.",
       "formula": "Make or buy: compare total relevant governance costs",
-      "variables": "Include production and coordination costs, asset specificity and contractual hazards; there is no universal scalar formula.|Bao gồm chi phí sản xuất, điều phối, tính chuyên biệt tài sản và rủi ro hợp đồng; không có công thức số duy nhất.",
+      "variables": "Include production and coordination costs, asset specificity and contractual hazards; there is no universal scalar formula. For equal quantity and quality, outsourcing costs 80 plus 15 for contracting and monitoring; internal production costs 85 plus 6 for coordination. Relevant totals 95 vs 91 favor internal production by 4. Sunk costs do not vary with the decision.|Bao gồm chi phí sản xuất, điều phối, tính chuyên biệt tài sản và rủi ro hợp đồng; không có công thức số duy nhất. Cùng số lượng và chất lượng, thuê ngoài tốn 80 cộng 15 cho hợp đồng và giám sát; tự sản xuất tốn 85 cộng 6 điều phối. Tổng chi phí phù hợp 95 so với 91, tự sản xuất lợi 4. Chi phí đã chìm không đổi theo quyết định.",
       "evidence": "Hortaçsu and Syverson (2007) use multi-decade plant data in cement and ready-mixed concrete to evaluate vertical integration, productivity and market foreclosure. Their research finds that large local operations without vertical ownership can exhibit similarly high productivity to integrated operations, making it important to separate scale and logistics from ownership itself. This sector-specific observational comparison does not prove integration always reduces transaction costs. Selection into integration, market geography, transport costs and changes in demand may confound a simple integrated-versus-independent comparison.|Hortaçsu và Syverson (2007) dùng dữ liệu nhà máy nhiều thập kỷ trong ngành xi măng và bê tông trộn sẵn để đánh giá tích hợp dọc, năng suất và hạn chế tiếp cận thị trường. Nghiên cứu cho thấy hoạt động địa phương quy mô lớn không sở hữu tích hợp dọc cũng có thể đạt năng suất tương tự đơn vị tích hợp, nên cần tách quy mô và logistics khỏi bản thân sở hữu. So sánh quan sát riêng ngành không chứng minh tích hợp luôn giảm chi phí giao dịch. Tự lựa chọn tích hợp, địa lý thị trường, vận tải và đổi cầu có thể gây nhiễu.",
       "application": "Evaluate whether integration, outsourcing or long-term contracts create value.|Đánh giá tích hợp, thuê ngoài hay hợp đồng dài hạn tạo giá trị.",
       "criticism": "Measuring transaction costs is difficult and institutions differ.|Khó đo chi phí giao dịch và thể chế khác nhau.",
@@ -282,7 +282,7 @@ window.CFA_RESEARCH_DATA={
       "summary": "Communities can govern common-pool resources through durable institutions under suitable conditions.|Cộng đồng có thể quản trị tài nguyên chung bằng thể chế bền vững trong điều kiện phù hợp.",
       "mechanism": "Rules adapted to local conditions, monitoring, graduated sanctions and dispute resolution can support cooperation.|Quy tắc thích ứng địa phương, giám sát, chế tài tăng dần và giải quyết tranh chấp hỗ trợ hợp tác.",
       "formula": "No universal closed-form equation|Không có phương trình dạng đóng phổ quát",
-      "variables": "Analyze incentives, resource boundaries, rules and monitoring capacity instead of assuming automatic cooperation.|Phân tích động lực, ranh giới tài nguyên, quy tắc và năng lực giám sát thay vì giả định hợp tác tự động.",
+      "variables": "Analyze incentives, resource boundaries, rules and monitoring capacity instead of assuming automatic cooperation. Illustrative resource stock: opening 100, regeneration 15, aggregate extraction 25, closing 90. Extraction 15 preserves this period's stock if regeneration is unchanged; sustainability requires stock dynamics and enforceable rules.|Phân tích động lực, ranh giới tài nguyên, quy tắc và năng lực giám sát thay vì giả định hợp tác tự động. Tồn tài nguyên giả định: đầu kỳ 100, tái sinh 15, khai thác 25, cuối kỳ 90. Khai thác 15 bảo toàn tồn kỳ này nếu tái sinh không đổi; bền vững cần động học tồn lượng và quy tắc thực thi.",
       "evidence": "Ostrom, Walker and Gardner (1992) conduct laboratory common-pool resource experiments varying opportunities for communication and participant-imposed sanctions, separately and together. Their design tests whether cooperation can emerge under rules other than external enforcement; findings support the possibility of self-governance in some institutional settings, not a guarantee of success. Distinguish communication, monitoring, sanctions and their costs rather than attributing cooperation to a single rule. External validity depends on resource dynamics, participant heterogeneity, enforcement legitimacy and group history.|Ostrom, Walker và Gardner (1992) thực hiện thí nghiệm tài nguyên chung trong phòng thí nghiệm, thay đổi cơ hội giao tiếp và chế tài do người tham gia áp dụng, riêng lẻ và kết hợp. Thiết kế kiểm tra hợp tác có thể xuất hiện ngoài cưỡng chế bên ngoài hay không; kết quả hỗ trợ khả năng tự quản trong một số bối cảnh thể chế, không bảo đảm thành công. Tách giao tiếp, giám sát, chế tài và chi phí thay vì quy hợp tác cho một quy tắc. Ngoại suy phụ thuộc động lực tài nguyên, khác biệt thành viên, tính chính danh thực thi và lịch sử nhóm.",
       "application": "Design governance mechanisms for shared infrastructure or resources.|Thiết kế cơ chế quản trị hạ tầng hoặc tài nguyên chung.",
       "criticism": "Success depends on context, enforcement and power relations; not all communities self-govern effectively.|Thành công phụ thuộc bối cảnh, thực thi và quyền lực; không phải cộng đồng nào cũng tự quản hiệu quả.",
@@ -313,7 +313,7 @@ window.CFA_RESEARCH_DATA={
       "summary": "A strategy profile is a Nash equilibrium if no player benefits from a unilateral deviation.|Một tổ hợp chiến lược là cân bằng Nash nếu không người chơi nào có lợi khi đơn phương đổi chiến lược.",
       "mechanism": "Each player chooses a best response to the others' strategies. Equilibrium need not maximize collective welfare.|Mỗi người chọn phản ứng tối ưu với chiến lược của người khác. Cân bằng không nhất thiết tối đa hóa phúc lợi chung.",
       "formula": "uᵢ(sᵢ*,s₋ᵢ*) ≥ uᵢ(sᵢ,s₋ᵢ*) for every feasible sᵢ",
-      "variables": "u is payoff; s is a strategy. The condition compares unilateral deviations holding others fixed.|u là lợi ích; s là chiến lược. Điều kiện so sánh thay đổi đơn phương khi giữ nguyên chiến lược người khác.",
+      "variables": "u is payoff; s is a strategy. The condition compares unilateral deviations holding others fixed. In a two-player game, mutual cooperation pays (3,3), unilateral defection pays (5,0) to defector and cooperator, mutual defection pays (1,1). Neither player gains by leaving mutual defection alone, so it is Nash; mutual cooperation is better for both but not Nash.|u là lợi ích; s là chiến lược. Điều kiện so sánh thay đổi đơn phương khi giữ nguyên chiến lược người khác. Trò chơi hai người: cùng hợp tác nhận (3,3), phản bội đơn phương nhận (5,0) cho người phản bội và hợp tác, cùng phản bội nhận (1,1). Không ai được lợi khi đơn phương rời cùng phản bội nên đây là cân bằng Nash; cùng hợp tác tốt hơn cho cả hai nhưng không phải Nash.",
       "evidence": "Camerer, Ho and Chong (2004) compare strategic choices in experimental games with a cognitive-hierarchy model in which players differ in depth of reasoning. The model helps explain departures from equilibrium predictions when beliefs about other players are imperfect. This is a descriptive alternative, not a refutation of the mathematical Nash existence theorem. Results depend on game structure, experience, incentives and elicitation of beliefs; a fitted reasoning-depth parameter should not be treated as a universal psychological constant.|Camerer, Ho và Chong (2004) so lựa chọn chiến lược trong các trò chơi thực nghiệm với mô hình phân cấp nhận thức, trong đó người chơi khác nhau về độ sâu suy luận. Mô hình giúp giải thích sai lệch khỏi dự đoán cân bằng khi niềm tin về người khác không hoàn hảo. Đây là phương án mô tả thay thế, không bác bỏ định lý tồn tại Nash. Kết quả phụ thuộc cấu trúc trò chơi, kinh nghiệm, động lực và cách đo niềm tin; tham số độ sâu suy luận đã khớp không phải hằng số tâm lý phổ quát.",
       "application": "Model bidding, competitive pricing and negotiation incentives.|Mô hình hóa đấu giá, cạnh tranh giá và động lực thương lượng.",
       "criticism": "Multiple equilibria, coordination failures and limited rationality complicate prediction.|Nhiều cân bằng, thất bại phối hợp và lý tính giới hạn làm dự đoán phức tạp.",
@@ -375,7 +375,7 @@ window.CFA_RESEARCH_DATA={
       "summary": "Asymmetric information about quality can drive high-quality sellers out of a market.|Bất cân xứng thông tin về chất lượng có thể đẩy người bán chất lượng cao khỏi thị trường.",
       "mechanism": "Buyers price goods using expected quality. If that price falls below good sellers’ reservation values, the remaining pool deteriorates.|Người mua định giá theo chất lượng kỳ vọng. Nếu giá thấp hơn mức chấp nhận của người bán tốt, chất lượng trung bình của nhóm còn lại suy giảm.",
       "formula": "E[V] = pVgood + (1−p)Vbad",
-      "variables": "Illustrative pooling valuation with p the probability of good quality; participation changes p endogenously.|Định giá gộp minh họa với p là xác suất chất lượng tốt; quyết định tham gia làm p thay đổi nội sinh.",
+      "variables": "Illustrative pooling valuation with p the probability of good quality; participation changes p endogenously. High-quality value 140, low-quality value 60 and high-quality share .5 imply pooling value 100. If high-quality sellers require 120, they may exit; with only low quality the value falls to 60. Full equilibrium requires jointly solving beliefs and participation.|Định giá gộp minh họa với p là xác suất chất lượng tốt; quyết định tham gia làm p thay đổi nội sinh. Giá trị tốt 140, kém 60 và tỷ trọng tốt 0,5 cho giá trị gộp 100. Nếu người bán hàng tốt yêu cầu 120, họ có thể rời thị trường; chỉ còn hàng kém thì giá trị là 60. Cân bằng đầy đủ cần giải đồng thời niềm tin và tham gia.",
       "evidence": "Einav, Finkelstein and Cullen (2010) analyze employer health-insurance choices at one company. Variation in premiums identifies demand and, with claims-cost data, the change in average cost as different workers select coverage; the shape of the cost curve helps distinguish selection patterns and quantify welfare under model assumptions. This is an application of selection economics, not a direct test of used-car quality. Their framework and the 2011 review emphasize that selection can be adverse or advantageous. Credibility depends on exogenous price variation, comparability of plans and separating selection from behavioral changes after coverage; the magnitude of inefficiency is market-specific.|Einav, Finkelstein và Cullen (2010) phân tích lựa chọn bảo hiểm sức khỏe do chủ lao động cung cấp tại một công ty. Biến thiên phí bảo hiểm nhận dạng cầu và, cùng dữ liệu chi phí bồi thường, sự thay đổi chi phí bình quân khi nhóm lao động chọn bảo hiểm khác nhau; dạng đường chi phí giúp phân biệt kiểu lựa chọn và định lượng phúc lợi theo giả định mô hình. Đây là ứng dụng kinh tế học lựa chọn, không kiểm định trực tiếp chất lượng xe cũ. Khung của họ và tổng quan 2011 nhấn mạnh lựa chọn có thể bất lợi hoặc thuận lợi. Độ tin cậy phụ thuộc biến thiên giá ngoại sinh, khả năng so sánh gói và tách lựa chọn khỏi đổi hành vi sau bảo hiểm; mức kém hiệu quả riêng từng thị trường.",
       "application": "Demand independent evidence, covenants and credible disclosure in due diligence.|Yêu cầu bằng chứng độc lập, cam kết và công bố đáng tin cậy trong thẩm định.",
       "criticism": "Warranties, reputation and screening may mitigate adverse selection.|Bảo hành, danh tiếng và sàng lọc có thể giảm lựa chọn bất lợi.",
@@ -577,7 +577,7 @@ window.CFA_RESEARCH_DATA={
       "publication": "OpenStax — Production, Costs and Industry Structure",
       "url": "https://openstax.org/books/principles-economics-3e/pages/7-key-concepts-and-summary",
       "sourceType": "secondary",
-      "decision": "",
+      "decision": "The Capital Allocation Divide",
       "references": [
         {
           "title": "Syverson (2011), What Determines Productivity?",
@@ -606,7 +606,7 @@ window.CFA_RESEARCH_DATA={
       "publication": "OpenStax — Production, Costs and Industry Structure",
       "url": "https://openstax.org/books/principles-economics-3e/pages/7-key-concepts-and-summary",
       "sourceType": "secondary",
-      "decision": "",
+      "decision": "The Capital Allocation Divide",
       "references": [
         {
           "title": "Syverson (2011), What Determines Productivity?",
@@ -1096,7 +1096,7 @@ window.CFA_RESEARCH_DATA={
           "type": "Teaching reference"
         }
       ],
-      "decision": ""
+      "decision": "The Capital Allocation Divide"
     },
     {
       "id": "pigou",
@@ -1330,7 +1330,7 @@ window.CFA_RESEARCH_DATA={
         "production-cost",
         "scale"
       ],
-      "decision": ""
+      "decision": "The Capital Allocation Divide"
     },
     {
       "id": "multiplier",
@@ -1361,7 +1361,7 @@ window.CFA_RESEARCH_DATA={
         "is-lm",
         "ad-as"
       ],
-      "decision": ""
+      "decision": "The Capacity Bet"
     },
     {
       "id": "is-lm",
@@ -1393,7 +1393,7 @@ window.CFA_RESEARCH_DATA={
         "ad-as",
         "monetarism"
       ],
-      "decision": ""
+      "decision": "The Capacity Bet"
     },
     {
       "id": "ad-as",
@@ -1425,7 +1425,7 @@ window.CFA_RESEARCH_DATA={
         "phillips",
         "new-keynesian"
       ],
-      "decision": ""
+      "decision": "The Capacity Bet"
     },
     {
       "id": "phillips",
@@ -1456,7 +1456,7 @@ window.CFA_RESEARCH_DATA={
         "ad-as",
         "new-keynesian"
       ],
-      "decision": ""
+      "decision": "The Capacity Bet"
     },
     {
       "id": "expectations-phillips",
@@ -1493,7 +1493,7 @@ window.CFA_RESEARCH_DATA={
         "new-keynesian",
         "monetarism"
       ],
-      "decision": ""
+      "decision": "The Capacity Bet"
     },
     {
       "id": "say-law",
@@ -1555,7 +1555,7 @@ window.CFA_RESEARCH_DATA={
         "liquidity-preference",
         "ad-as"
       ],
-      "decision": ""
+      "decision": "The Duration Pressure"
     },
     {
       "id": "liquidity-preference",
@@ -1587,7 +1587,7 @@ window.CFA_RESEARCH_DATA={
         "quantity-money",
         "bankrun"
       ],
-      "decision": ""
+      "decision": "The Duration Pressure"
     },
     {
       "id": "permanent-income",
@@ -1752,7 +1752,7 @@ window.CFA_RESEARCH_DATA={
         "is-lm",
         "lucas-critique"
       ],
-      "decision": ""
+      "decision": "The Capacity Bet"
     },
     {
       "id": "financial-accelerator",
@@ -1783,7 +1783,7 @@ window.CFA_RESEARCH_DATA={
         "is-lm",
         "ad-as"
       ],
-      "decision": ""
+      "decision": "The Confidence Run"
     },
     {
       "id": "rbc",
@@ -1814,7 +1814,7 @@ window.CFA_RESEARCH_DATA={
         "new-classical",
         "nk-dsge"
       ],
-      "decision": ""
+      "decision": "The Capacity Bet"
     },
     {
       "id": "nk-dsge",
@@ -1846,7 +1846,7 @@ window.CFA_RESEARCH_DATA={
         "taylor-rule",
         "expectations-phillips"
       ],
-      "decision": ""
+      "decision": "The Capacity Bet"
     },
     {
       "id": "ricardian-equivalence",
@@ -1940,7 +1940,7 @@ window.CFA_RESEARCH_DATA={
         "bankrun",
         "post-keynesian"
       ],
-      "decision": ""
+      "decision": "The Confidence Run"
     },
     {
       "id": "debt-deflation",
@@ -1976,7 +1976,7 @@ window.CFA_RESEARCH_DATA={
       ],
       "cat": "macro",
       "sourceType": "original",
-      "decision": ""
+      "decision": "The Confidence Run"
     },
     {
       "id": "secular-stagnation",
@@ -2013,7 +2013,7 @@ window.CFA_RESEARCH_DATA={
       ],
       "cat": "macro",
       "sourceType": "original",
-      "decision": ""
+      "decision": "The Capacity Bet"
     },
     {
       "id": "macro-stabilization",
@@ -2046,7 +2046,7 @@ window.CFA_RESEARCH_DATA={
       ],
       "cat": "macro",
       "sourceType": "original",
-      "decision": ""
+      "decision": "The Capacity Bet"
     },
     {
       "id": "efficient-frontier",
@@ -2077,7 +2077,7 @@ window.CFA_RESEARCH_DATA={
       ],
       "cat": "finance",
       "sourceType": "original",
-      "decision": ""
+      "decision": "The Duration Pressure"
     },
     {
       "id": "capm",
@@ -2111,7 +2111,7 @@ window.CFA_RESEARCH_DATA={
       ],
       "cat": "finance",
       "sourceType": "original",
-      "decision": ""
+      "decision": "The Duration Pressure"
     },
     {
       "id": "cml",
@@ -2410,7 +2410,7 @@ window.CFA_RESEARCH_DATA={
       ],
       "cat": "finance",
       "sourceType": "original",
-      "decision": ""
+      "decision": "The Capital Allocation Divide"
     },
     {
       "id": "tradeoff",
@@ -2483,7 +2483,7 @@ window.CFA_RESEARCH_DATA={
       ],
       "cat": "finance",
       "sourceType": "original",
-      "decision": ""
+      "decision": "The Capital Allocation Divide"
     },
     {
       "id": "dividend-irrelevance",
@@ -2514,7 +2514,7 @@ window.CFA_RESEARCH_DATA={
       ],
       "cat": "finance",
       "sourceType": "original",
-      "decision": ""
+      "decision": "The Capital Allocation Divide"
     },
     {
       "id": "agency",
@@ -2577,7 +2577,7 @@ window.CFA_RESEARCH_DATA={
       ],
       "cat": "finance",
       "sourceType": "original",
-      "decision": ""
+      "decision": "The Capital Allocation Divide"
     },
     {
       "id": "microstructure",
@@ -2677,7 +2677,7 @@ window.CFA_RESEARCH_DATA={
       ],
       "cat": "finance",
       "sourceType": "original",
-      "decision": ""
+      "decision": "The Confidence Run"
     },
     {
       "id": "credit-rationing",
@@ -2709,7 +2709,7 @@ window.CFA_RESEARCH_DATA={
       ],
       "cat": "finance",
       "sourceType": "original",
-      "decision": ""
+      "decision": "The Confidence Run"
     },
     {
       "id": "behavioral-pricing",
@@ -2777,7 +2777,7 @@ window.CFA_RESEARCH_DATA={
         "intertemporal-capm"
       ],
       "cat": "finance",
-      "decision": ""
+      "decision": "The Duration Pressure"
     },
     {
       "id": "market-funding-liquidity",
@@ -2841,7 +2841,7 @@ window.CFA_RESEARCH_DATA={
       ],
       "cat": "behavior",
       "sourceType": "original",
-      "decision": ""
+      "decision": "The VitaLeaf Acquisition"
     },
     {
       "id": "loss-aversion",
@@ -2871,7 +2871,7 @@ window.CFA_RESEARCH_DATA={
       ],
       "cat": "behavior",
       "sourceType": "original",
-      "decision": ""
+      "decision": "The VitaLeaf Acquisition"
     },
     {
       "id": "mental-accounting",
@@ -2933,7 +2933,7 @@ window.CFA_RESEARCH_DATA={
       ],
       "cat": "behavior",
       "sourceType": "original",
-      "decision": ""
+      "decision": "The VitaLeaf Acquisition"
     },
     {
       "id": "nudge",
@@ -3001,7 +3001,7 @@ window.CFA_RESEARCH_DATA={
       ],
       "cat": "behavior",
       "sourceType": "original",
-      "decision": ""
+      "decision": "The VitaLeaf Acquisition"
     },
     {
       "id": "overconfidence",
@@ -3032,7 +3032,7 @@ window.CFA_RESEARCH_DATA={
       ],
       "cat": "behavior",
       "sourceType": "original",
-      "decision": ""
+      "decision": "The VitaLeaf Acquisition"
     },
     {
       "id": "herd-behavior",
@@ -3125,7 +3125,7 @@ window.CFA_RESEARCH_DATA={
       ],
       "cat": "behavior",
       "sourceType": "original",
-      "decision": ""
+      "decision": "The VitaLeaf Acquisition"
     },
     {
       "id": "hyperbolic-discounting",
@@ -3629,7 +3629,7 @@ window.CFA_RESEARCH_DATA={
       ],
       "cat": "game",
       "sourceType": "secondary",
-      "decision": ""
+      "decision": "The Credibility Crisis"
     },
     {
       "id": "signaling",
@@ -3661,7 +3661,7 @@ window.CFA_RESEARCH_DATA={
       ],
       "cat": "game",
       "sourceType": "original",
-      "decision": ""
+      "decision": "The Credibility Crisis"
     },
     {
       "id": "screening",
@@ -3698,7 +3698,7 @@ window.CFA_RESEARCH_DATA={
       ],
       "cat": "game",
       "sourceType": "original",
-      "decision": ""
+      "decision": "The Credibility Crisis"
     },
     {
       "id": "moral-hazard",
@@ -3730,7 +3730,7 @@ window.CFA_RESEARCH_DATA={
       ],
       "cat": "game",
       "sourceType": "original",
-      "decision": ""
+      "decision": "The VitaLeaf Acquisition"
     },
     {
       "id": "adverse-selection",
@@ -3767,7 +3767,7 @@ window.CFA_RESEARCH_DATA={
       ],
       "cat": "game",
       "sourceType": "original",
-      "decision": ""
+      "decision": "The Confidence Run"
     },
     {
       "id": "principal-agent",
@@ -3799,7 +3799,7 @@ window.CFA_RESEARCH_DATA={
       ],
       "cat": "game",
       "sourceType": "original",
-      "decision": ""
+      "decision": "The VitaLeaf Acquisition"
     },
     {
       "id": "contract-theory",
@@ -3931,7 +3931,7 @@ window.CFA_RESEARCH_DATA={
         "opportunity-cost"
       ],
       "cat": "international",
-      "decision": ""
+      "decision": "The Currency Squeeze"
     },
     {
       "id": "heckscher-ohlin",
@@ -4176,7 +4176,7 @@ window.CFA_RESEARCH_DATA={
         "comparative"
       ],
       "cat": "international",
-      "decision": ""
+      "decision": "The Currency Squeeze"
     },
     {
       "id": "ppp",
@@ -4208,7 +4208,7 @@ window.CFA_RESEARCH_DATA={
         "cointegration"
       ],
       "cat": "international",
-      "decision": ""
+      "decision": "The Currency Squeeze"
     },
     {
       "id": "cip",
@@ -4239,7 +4239,7 @@ window.CFA_RESEARCH_DATA={
         "market-funding-liquidity"
       ],
       "cat": "international",
-      "decision": ""
+      "decision": "The Currency Squeeze"
     },
     {
       "id": "uip",
@@ -4271,7 +4271,7 @@ window.CFA_RESEARCH_DATA={
         "consumption-capm"
       ],
       "cat": "international",
-      "decision": ""
+      "decision": "The Currency Squeeze"
     },
     {
       "id": "mundell-fleming",
@@ -4303,7 +4303,7 @@ window.CFA_RESEARCH_DATA={
         "currency-crisis"
       ],
       "cat": "international",
-      "decision": ""
+      "decision": "The Currency Squeeze"
     },
     {
       "id": "trilemma",
@@ -4335,7 +4335,7 @@ window.CFA_RESEARCH_DATA={
         "optimal-currency-area"
       ],
       "cat": "international",
-      "decision": ""
+      "decision": "The Currency Squeeze"
     },
     {
       "id": "optimal-currency-area",
@@ -4402,7 +4402,7 @@ window.CFA_RESEARCH_DATA={
         "mundell-fleming"
       ],
       "cat": "international",
-      "decision": ""
+      "decision": "The Currency Squeeze"
     },
     {
       "id": "marshall-lerner",
@@ -4433,7 +4433,7 @@ window.CFA_RESEARCH_DATA={
         "mundell-fleming"
       ],
       "cat": "international",
-      "decision": ""
+      "decision": "The Currency Squeeze"
     },
     {
       "id": "currency-crisis",
@@ -4471,7 +4471,7 @@ window.CFA_RESEARCH_DATA={
         "market-funding-liquidity"
       ],
       "cat": "international",
-      "decision": ""
+      "decision": "The Currency Squeeze"
     },
     {
       "id": "malthus",
@@ -4538,7 +4538,7 @@ window.CFA_RESEARCH_DATA={
         "ramsey"
       ],
       "cat": "growth",
-      "decision": ""
+      "decision": "Expansion at the Top of the Cycle"
     },
     {
       "id": "ramsey",
@@ -4603,7 +4603,7 @@ window.CFA_RESEARCH_DATA={
         "aghion-howitt"
       ],
       "cat": "growth",
-      "decision": ""
+      "decision": "Expansion at the Top of the Cycle"
     },
     {
       "id": "human-capital",
@@ -4668,7 +4668,7 @@ window.CFA_RESEARCH_DATA={
         "melitz"
       ],
       "cat": "growth",
-      "decision": ""
+      "decision": "Expansion at the Top of the Cycle"
     },
     {
       "id": "aghion-howitt",
@@ -4954,7 +4954,7 @@ window.CFA_RESEARCH_DATA={
           "type": "Research review"
         }
       ],
-      "decision": ""
+      "decision": "Expansion at the Top of the Cycle"
     },
     {
       "id": "dutch-disease",
@@ -4985,7 +4985,7 @@ window.CFA_RESEARCH_DATA={
           "type": "Theoretical research"
         }
       ],
-      "decision": ""
+      "decision": "The Currency Squeeze"
     },
     {
       "id": "property-rights",
@@ -5082,7 +5082,7 @@ window.CFA_RESEARCH_DATA={
           "type": "Primary source"
         }
       ],
-      "decision": ""
+      "decision": "The Credibility Crisis"
     },
     {
       "id": "collective-action",
@@ -5210,7 +5210,7 @@ window.CFA_RESEARCH_DATA={
           "type": "Review"
         }
       ],
-      "decision": ""
+      "decision": "The Credibility Crisis"
     },
     {
       "id": "path-dependence",
@@ -6022,7 +6022,7 @@ window.CFA_RESEARCH_DATA={
           "type": "Research context"
         }
       ],
-      "decision": ""
+      "decision": "The Capacity Bet"
     },
     {
       "id": "national-accounts",
