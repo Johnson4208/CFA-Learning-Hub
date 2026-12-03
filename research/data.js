@@ -4089,6 +4089,256 @@ window.CFA_RESEARCH_DATA={
       ],
       "cat": "international",
       "decision": ""
+    },
+    {
+      "id": "malthus",
+      "title": "Malthusian Population Theory|Lý thuyết dân số Malthus",
+      "author": "Thomas Robert Malthus",
+      "year": 1798,
+      "nobel": null,
+      "summary": "In a land-constrained agrarian economy, higher income can induce population growth that erodes gains in output per person.|Trong nền kinh tế nông nghiệp giới hạn đất, thu nhập cao hơn có thể thúc đẩy dân số tăng, làm xói mòn tăng sản lượng đầu người.",
+      "mechanism": "With fixed land and diminishing labor productivity, population growth can push income per person toward a subsistence benchmark. If fertility or survival rises with income, a productivity shock may temporarily raise income, then support a larger population. Modern demographic transitions can reverse this mechanism.|Với đất cố định và năng suất lao động cận biên giảm, tăng dân số có thể đẩy thu nhập đầu người về chuẩn sinh tồn. Nếu sinh sản hoặc sống sót tăng theo thu nhập, cú sốc năng suất có thể tạm tăng thu nhập rồi nuôi dân số lớn hơn. Chuyển đổi nhân khẩu hiện đại có thể đảo cơ chế.",
+      "formula": "Illustration Y=A L^α T^(1−α); y=Y/L=A(T/L)^(1−α), 0<α<1",
+      "variables": "With T=100, L=100, A=1, α=.5, y=1. A rises to 1.2 and L stays fixed: y=1.2. If population later rises to 144, y returns to 1. This is a conditional stationary-income illustration, not a population forecast.|Với T=100,L=100,A=1,α=0,5, y=1. A tăng 1,2, L cố định: y=1,2. Nếu dân số sau tăng 144, y trở về 1. Đây là minh họa thu nhập dừng có điều kiện, không dự báo dân số.",
+      "evidence": "Ashraf and Galor (2011) compare preindustrial societies and find land productivity and technological advancement associated with higher population density rather than statistically significant higher per-capita income in their historical sample. Historical data and identification assumptions limit inference.|Ashraf và Galor (2011) so các xã hội tiền công nghiệp, thấy năng suất đất và tiến bộ công nghệ liên hệ mật độ dân số cao hơn thay vì thu nhập đầu người cao hơn có ý nghĩa thống kê trong mẫu lịch sử. Dữ liệu và giả định nhận dạng giới hạn suy luận.",
+      "application": "Distinguish total market size from per-capita purchasing power and examine resource constraints in long-horizon scenarios.|Tách quy mô thị trường tổng khỏi sức mua đầu người, xét ràng buộc tài nguyên trong kịch bản dài hạn.",
+      "criticism": "Technological progress, contraception, education, demographic transition and trade can break the feedback. Subsistence is not a universal fixed income level.|Công nghệ, tránh thai, giáo dục, chuyển đổi nhân khẩu và thương mại có thể phá phản hồi. Sinh tồn không phải mức thu nhập cố định phổ quát.",
+      "publication": "Malthus (1798), An Essay on the Principle of Population",
+      "url": "https://www.econlib.org/library/Malthus/malPop.html?to_print=true",
+      "sourceType": "original",
+      "references": [
+        {
+          "title": "Ashraf & Galor (2011), Dynamics and Stagnation in the Malthusian Epoch",
+          "url": "https://www.nber.org/papers/w17037",
+          "type": "Historical empirical study"
+        }
+      ],
+      "related": [
+        "classical",
+        "solow",
+        "human-capital"
+      ],
+      "cat": "growth",
+      "decision": ""
+    },
+    {
+      "id": "harrod-domar",
+      "title": "Harrod–Domar Growth Model|Mô hình tăng trưởng Harrod–Domar",
+      "author": "Roy Harrod; Evsey Domar",
+      "year": 1939,
+      "nobel": null,
+      "summary": "A fixed capital-output relationship links investment requirements to output growth in a stylized planning model.|Quan hệ vốn–sản lượng cố định nối nhu cầu đầu tư với tăng trưởng trong mô hình kế hoạch giản lược.",
+      "mechanism": "Harrod distinguishes warranted growth from natural growth and studies instability; Domar examines investment's demand and capacity effects. The common planning simplification assumes fixed capital-output ratio v, savings share s and full utilization. With gross saving and proportional depreciation, net capital accumulation determines potential growth. It is not a universal causal law of aid or investment.|Harrod phân biệt tăng trưởng bảo đảm với tự nhiên và xét bất ổn; Domar xét tác động cầu và công suất của đầu tư. Giản lược kế hoạch chung giả định tỷ lệ vốn–sản lượng v cố định, tiết kiệm s và sử dụng hết công suất. Với tiết kiệm gộp và khấu hao tỷ lệ, tích lũy ròng quyết định tăng trưởng tiềm năng. Không phải quy luật nhân quả phổ quát của viện trợ hay đầu tư.",
+      "formula": "With K=vY and dK/dt=sY−δK: g=s/v−δ; target s=v(g+δ)",
+      "variables": "s=.24,v=3,δ=.04 gives g=.04 (4%). Target growth 6% requires s=3×(.06+.04)=.30, under the same assumptions. This ignores endogenous technology, utilization and factor substitution.|s=0,24,v=3,δ=0,04 cho g=0,04 (4%). Mục tiêu 6% cần s=3×(0,06+0,04)=0,30 theo cùng giả định. Bỏ qua công nghệ nội sinh, công suất và thay thế nhân tố.",
+      "evidence": "Easterly (1999) critically examines the financing-gap approach used by international financial institutions. The assumed relationship between aid, investment and growth is not a reliable mechanical planning rule. Solow's Nobel lecture explains his response to fixed-coefficient growth models.|Easterly (1999) phản biện cách tiếp cận khoảng thiếu vốn của các định chế tài chính quốc tế. Quan hệ giả định viện trợ, đầu tư và tăng trưởng không phải quy tắc kế hoạch cơ học đáng tin. Bài Nobel Solow giải thích phản ứng với mô hình hệ số cố định.",
+      "application": "Use capital-intensity and replacement-investment scenarios to estimate capacity needs, with sensitivity to efficiency and utilization.|Dùng kịch bản thâm dụng vốn và đầu tư thay thế để ước lượng công suất cần, kiểm tra độ nhạy hiệu quả và sử dụng.",
+      "criticism": "Fixed v is restrictive; savings do not automatically become productive investment. Demand, institutions, capital quality and technology matter.|v cố định là giả định chặt; tiết kiệm không tự thành đầu tư năng suất. Cầu, thể chế, chất lượng vốn và công nghệ quan trọng.",
+      "publication": "Harrod 1939 — historical research review",
+      "url": "https://doi.org/10.1111/ecoj.12224",
+      "sourceType": "secondary",
+      "references": [
+        {
+          "title": "Easterly (1999), The Ghost of Financing Gap",
+          "url": "https://www.sciencedirect.com/science/article/pii/S0304387899000474",
+          "type": "Empirical critique"
+        },
+        {
+          "title": "Solow — Nobel lecture",
+          "url": "https://www.nobelprize.org/prizes/economic-sciences/1987/solow/lecture/",
+          "type": "Theoretical context"
+        }
+      ],
+      "related": [
+        "solow",
+        "multiplier",
+        "ramsey"
+      ],
+      "cat": "growth",
+      "decision": ""
+    },
+    {
+      "id": "ramsey",
+      "title": "Ramsey–Cass–Koopmans Growth Model|Mô hình tăng trưởng Ramsey–Cass–Koopmans",
+      "author": "Frank Ramsey; David Cass; Tjalling Koopmans",
+      "year": 1965,
+      "nobel": null,
+      "summary": "Optimal growth makes saving an endogenous choice balancing current consumption against future consumption.|Tăng trưởng tối ưu coi tiết kiệm là lựa chọn nội sinh cân bằng tiêu dùng hiện tại và tương lai.",
+      "mechanism": "In a continuous-time representative-household benchmark with CRRA utility, perfect foresight and no population or technology growth, maximize discounted lifetime utility subject to capital accumulation. The consumption Euler equation links growth to net return relative to impatience. A transversality condition and feasibility select the optimal path; the Euler equation alone does not solve it.|Trong chuẩn hộ đại diện thời gian liên tục, lợi ích CRRA, dự báo hoàn hảo và không tăng dân số/công nghệ, tối đa lợi ích đời chiết khấu dưới tích lũy vốn. Phương trình Euler nối tăng tiêu dùng với lợi tức ròng so với mức thiếu kiên nhẫn. Điều kiện ngang và khả thi chọn quỹ đạo tối ưu; chỉ Euler không giải toàn bộ.",
+      "formula": "dk/dt=f(k)−c−δk; (dc/dt)/c=[f′(k)−δ−ρ]/θ",
+      "variables": "If marginal product=.12, depreciation=.04, time preference ρ=.03 and curvature θ=2, instantaneous consumption growth=(.12−.04−.03)/2=.025, or 2.5% per year. At a stationary interior point f′(k)=δ+ρ=.07. This is a local condition, not the full transition.|Nếu sản phẩm cận biên=0,12, khấu hao=0,04, ρ=0,03 và độ cong θ=2, tăng tiêu dùng tức thời=(0,12−0,04−0,03)/2=0,025, hay 2,5%/năm. Tại điểm dừng nội f′(k)=δ+ρ=0,07. Đây là điều kiện cục bộ, không toàn bộ chuyển tiếp.",
+      "evidence": "Carroll's Johns Hopkins notes derive the optimal-growth Euler condition. This is a theoretical teaching benchmark; measuring preferences and identifying the aggregate consumption response require empirical evidence separate from the derivation.|Ghi chú Johns Hopkins của Carroll suy ra Euler tăng trưởng tối ưu. Đây là chuẩn giảng dạy lý thuyết; đo sở thích và nhận dạng phản ứng tiêu dùng tổng hợp cần bằng chứng riêng với suy luận.",
+      "application": "Compare reinvestment and consumption paths, distinguishing social or household optimization from corporate capital-budgeting rules.|So quỹ đạo tái đầu tư và tiêu dùng, tách tối ưu xã hội/hộ khỏi quy tắc ngân sách vốn doanh nghiệp.",
+      "criticism": "Representative agents, perfect foresight and complete markets omit heterogeneity, borrowing constraints and shocks. Parameter calibration affects results.|Tác nhân đại diện, dự báo hoàn hảo và thị trường đầy đủ bỏ khác biệt, hạn chế vay và cú sốc. Hiệu chỉnh tham số ảnh hưởng kết quả.",
+      "publication": "Carroll — Ramsey/Cass–Koopmans Model lecture notes",
+      "url": "https://www.econ2.jhu.edu/people/ccarroll/Public/LectureNotes/Growth/RamseyCassKoopmans/",
+      "sourceType": "secondary",
+      "references": [],
+      "related": [
+        "solow",
+        "harrod-domar",
+        "consumption-capm",
+        "life-cycle"
+      ],
+      "cat": "growth",
+      "decision": ""
+    },
+    {
+      "id": "endogenous-growth",
+      "title": "Endogenous Growth & Knowledge Accumulation|Tăng trưởng nội sinh và tích lũy tri thức",
+      "author": "Paul Romer; Robert Lucas",
+      "year": 1990,
+      "nobel": 2018,
+      "summary": "Knowledge creation, human capital and innovation incentives can make long-run growth depend on economic decisions.|Tạo tri thức, vốn nhân lực và động lực đổi mới có thể khiến tăng trưởng dài hạn phụ thuộc quyết định kinh tế.",
+      "mechanism": "Romer's model treats ideas as nonrival and partly excludable; R&D decisions respond to expected profits, while knowledge can benefit multiple producers. A simple AK benchmark separately assumes constant aggregate returns to reproducible capital. AK is not Romer's full variety-expansion model.|Mô hình Romer coi ý tưởng không cạnh tranh sử dụng và loại trừ một phần; R&D phản ứng lợi nhuận kỳ vọng, tri thức có thể có lợi nhiều nhà sản xuất. Chuẩn AK đơn giản giả định lợi suất tổng không đổi với vốn tái tạo. AK không phải mô hình mở rộng chủng loại đầy đủ Romer.",
+      "formula": "Illustrative AK model Y=AK; dK/dt=sAK−δK; g=sA−δ",
+      "variables": "A=.4 per year, s=.25, δ=.05 gives g=.05 (5%) per year. Raising s to .30 increases benchmark g to 7%. This is the aggregate AK special case; a richer R&D model requires distinct knowledge production and market structure.|A=0,4/năm,s=0,25,δ=0,05 cho g=0,05 (5%)/năm. Tăng s=0,30 làm g chuẩn lên 7%. Đây là trường hợp AK tổng hợp; mô hình R&D phong phú cần sản xuất tri thức và cấu trúc thị trường riêng.",
+      "evidence": "Romer (1990) develops a theoretical account of intentional technology creation. Aghion et al. (2005) study competition and innovation, showing that incentives can depend on market structure. Neither result implies every R&D expense creates a predictable growth increment.|Romer (1990) xây giải thích lý thuyết tạo công nghệ có chủ đích. Aghion và cộng sự (2005) nghiên cứu cạnh tranh và đổi mới, cho thấy động lực có thể tùy cấu trúc thị trường. Không hàm ý mọi chi R&D tạo mức tăng trưởng dự đoán được.",
+      "application": "Assess innovation budgets, spillovers, intellectual-property economics and sustainable productivity scenarios; avoid treating all R&D as successful investment.|Đánh giá ngân sách đổi mới, lan tỏa, kinh tế sở hữu trí tuệ và kịch bản năng suất bền vững; tránh coi mọi R&D thành công.",
+      "criticism": "Scale effects, research productivity, knowledge measurement, institutions and diffusion are contested; constant-return AK assumptions are restrictive.|Hiệu ứng quy mô, năng suất nghiên cứu, đo tri thức, thể chế và khuếch tán còn tranh luận; giả định AK lợi suất không đổi chặt.",
+      "publication": "Romer (1990), Endogenous Technological Change",
+      "url": "https://www.nber.org/papers/w3210",
+      "sourceType": "original",
+      "references": [
+        {
+          "title": "Aghion et al. (2005), Competition and Innovation",
+          "url": "https://www.nber.org/papers/w9269",
+          "type": "Empirical research"
+        }
+      ],
+      "related": [
+        "solow",
+        "human-capital",
+        "creative-destruction",
+        "aghion-howitt"
+      ],
+      "cat": "growth",
+      "decision": ""
+    },
+    {
+      "id": "human-capital",
+      "title": "Human Capital Theory|Lý thuyết vốn nhân lực",
+      "author": "Theodore Schultz; Gary Becker",
+      "year": 1961,
+      "nobel": 1979,
+      "summary": "Education, training and health can build productive capabilities, generating future private and social returns.|Giáo dục, đào tạo và sức khỏe có thể xây năng lực sản xuất, tạo lợi tức tư nhân và xã hội tương lai.",
+      "mechanism": "Human-capital investment involves direct expenses and forgone earnings. It can raise future productivity, wages or health-related work capacity. Separate general skills usable across employers from firm-specific skills. The return depends on skill demand, quality, opportunity cost and who captures the benefits.|Đầu tư vốn nhân lực gồm chi phí trực tiếp và thu nhập bỏ lỡ. Có thể nâng năng suất, lương hoặc khả năng lao động nhờ sức khỏe. Tách kỹ năng chung dùng qua hãng và kỹ năng đặc thù hãng. Lợi tức phụ thuộc cầu kỹ năng, chất lượng, chi phí cơ hội và ai nhận lợi ích.",
+      "formula": "NPV=−C₀+Σ ΔCFₜ/(1+r)^t",
+      "variables": "Training costs 100 today, including forgone income. Incremental net income=50 in each of three years, discount rate 5%: NPV≈36.16. Benefits and costs are hypothetical, with no terminal benefit assumed.|Đào tạo tốn 100 hôm nay gồm thu nhập bỏ lỡ. Thu nhập ròng tăng thêm=50 mỗi năm trong ba năm, lãi chiết khấu 5%: NPV≈36,16. Lợi ích và chi phí giả định, không tính lợi ích sau kỳ cuối.",
+      "evidence": "Psacharopoulos and Patrinos (2018) synthesize 1,120 estimates across 139 countries and report average private schooling returns around 9%. Estimates differ by context and method; selection and signaling complicate causal interpretation.|Psacharopoulos và Patrinos (2018) tổng hợp 1.120 ước lượng ở 139 nước và báo lợi tức tư nhân bình quân đi học khoảng 9%. Ước lượng khác theo bối cảnh và phương pháp; chọn lọc và tín hiệu làm phức tạp nhân quả.",
+      "application": "Evaluate training expenditure, retention, employee productivity and skill shortages. Human capital is an economic concept, not an automatic balance-sheet asset.|Đánh giá chi đào tạo, giữ nhân viên, năng suất và thiếu kỹ năng. Vốn nhân lực là khái niệm kinh tế, không tự là tài sản bảng cân đối.",
+      "criticism": "Ability, family background, credential signaling, labor-market discrimination and externalities complicate wage-based returns. Not all education has the same payoff.|Năng lực, gia đình, tín hiệu chứng chỉ, phân biệt thị trường lao động và ngoại tác làm phức tạp lợi tức theo lương. Không mọi giáo dục có cùng lợi ích.",
+      "publication": "Schultz (1979), Nobel lecture on development and human capital",
+      "url": "https://www.nobelprize.org/prizes/economic-sciences/1979/schultz/lecture/",
+      "sourceType": "original",
+      "references": [
+        {
+          "title": "Psacharopoulos & Patrinos (2018), Returns to Investment in Education",
+          "url": "https://www.tandfonline.com/doi/full/10.1080/09645292.2018.1484426",
+          "type": "Research review"
+        }
+      ],
+      "related": [
+        "signaling",
+        "endogenous-growth",
+        "opportunity-cost"
+      ],
+      "cat": "growth",
+      "decision": ""
+    },
+    {
+      "id": "creative-destruction",
+      "title": "Creative Destruction|Phá hủy sáng tạo",
+      "author": "Joseph Schumpeter",
+      "year": 1942,
+      "nobel": null,
+      "summary": "Innovation creates new products, methods and businesses while displacing existing technologies and economic rents.|Đổi mới tạo sản phẩm, phương pháp và doanh nghiệp mới đồng thời thay thế công nghệ và địa tô kinh tế hiện có.",
+      "mechanism": "Distinguish the historical Schumpeterian perspective from the formal Aghion–Howitt model. New techniques can lower cost or improve quality and shift demand away from incumbents. Entry and exit reallocate resources, potentially raising aggregate productivity even while specific firms and workers lose. Temporary innovation rents can motivate research but may also discourage entry.|Tách quan điểm lịch sử Schumpeter khỏi mô hình hình thức Aghion–Howitt. Kỹ thuật mới có thể giảm chi phí hoặc tăng chất lượng và chuyển cầu khỏi hãng cũ. Gia nhập và rời ngành tái phân bổ nguồn lực, có thể tăng năng suất tổng dù hãng và lao động cụ thể chịu thiệt. Địa tô đổi mới tạm thời tạo động lực nghiên cứu nhưng cũng có thể cản gia nhập.",
+      "formula": "Aggregate labor productivity = Σ employment shareᵢ × output per workerᵢ",
+      "variables": "Incumbent productivity=10 and entrant=20; entrant employment share rises from .2 to .5, holding each productivity fixed. Aggregate productivity rises from 12 to 15 (+25%) solely by reallocation. Transition costs and distribution are omitted.|Năng suất hãng cũ=10, hãng mới=20; tỷ trọng lao động hãng mới tăng 0,2 lên 0,5, giữ năng suất từng hãng. Năng suất tổng tăng 12 lên 15 (+25%) chỉ do tái phân bổ. Bỏ chi phí chuyển tiếp và phân phối.",
+      "evidence": "Aghion, Akcigit and Howitt (2015) review firm dynamics and competition implications of Schumpeterian growth research. Aghion et al. (2005) examine an inverted-U relationship between competition and innovation; it is not a universal policy threshold.|Aghion, Akcigit và Howitt (2015) tổng quan động lực hãng và hàm ý cạnh tranh của tăng trưởng Schumpeter. Aghion và cộng sự (2005) xét quan hệ chữ U ngược giữa cạnh tranh và đổi mới; không phải ngưỡng chính sách phổ quát.",
+      "application": "Analyze disruption risk, changing industry margins, intangible investment and incumbent reinvention in long-run business scenarios.|Phân tích rủi ro thay thế, biên ngành đổi, đầu tư vô hình và tái tạo hãng cũ trong kịch bản dài hạn.",
+      "criticism": "Replacement need not raise welfare when externalities, unemployment costs or market power dominate. Innovation and productivity measures are imperfect.|Thay thế không nhất thiết tăng phúc lợi khi ngoại tác, chi phí thất nghiệp hay quyền lực thị trường lấn át. Đo đổi mới và năng suất không hoàn hảo.",
+      "publication": "Aghion, Akcigit & Howitt (2015), The Schumpeterian Growth Paradigm",
+      "url": "https://www.annualreviews.org/content/journals/10.1146/annurev-economics-080614-115412",
+      "sourceType": "secondary",
+      "references": [
+        {
+          "title": "Aghion et al. (2005), Competition and Innovation",
+          "url": "https://www.nber.org/papers/w9269",
+          "type": "Empirical research"
+        }
+      ],
+      "related": [
+        "schumpeterian",
+        "aghion-howitt",
+        "endogenous-growth",
+        "melitz"
+      ],
+      "cat": "growth",
+      "decision": ""
+    },
+    {
+      "id": "aghion-howitt",
+      "title": "Aghion–Howitt Innovation Model|Mô hình đổi mới Aghion–Howitt",
+      "author": "Philippe Aghion; Peter Howitt",
+      "year": 1992,
+      "nobel": 2025,
+      "summary": "Quality-improving innovations arrive stochastically and replace previous leading technologies; research incentives determine growth in equilibrium.|Đổi mới tăng chất lượng đến ngẫu nhiên và thay công nghệ dẫn đầu trước; động lực nghiên cứu quyết định tăng trưởng cân bằng.",
+      "mechanism": "In a simplified quality ladder, innovations arrive as a Poisson process with rate λ, increasing productivity by factor γ>1. The full model determines research effort and innovation arrival endogenously from expected rents and displacement risk. Unlike a constant AK technology, growth arises through discrete innovation steps.|Trong thang chất lượng giản lược, đổi mới đến theo Poisson tốc độ λ, tăng năng suất theo hệ số γ>1. Mô hình đầy đủ xác định nỗ lực nghiên cứu và tốc độ đổi mới nội sinh theo địa tô kỳ vọng và rủi ro thay thế. Khác công nghệ AK không đổi, tăng trưởng qua bước đổi mới rời rạc.",
+      "formula": "E[Δ ln A]/Δt=λ ln γ; expected level growth rate (instantaneous)=λ(γ−1)",
+      "variables": "λ=.3 per year, γ=1.2 gives expected log growth .3 ln(1.2)=.05470 (5.47%/year); expected level grows at continuous rate .06 (6%). The probability of at least one innovation in one year is 1−e^(−.3)≈25.92%. λ is fixed only in this illustration.|λ=0,3/năm, γ=1,2 cho tăng log kỳ vọng 0,3 ln(1,2)=0,05470 (5,47%/năm); mức kỳ vọng tăng theo tốc độ liên tục 0,06 (6%). Xác suất ít nhất một đổi mới trong năm=1−e^(−0,3)≈25,92%. λ chỉ cố định trong minh họa.",
+      "evidence": "Aghion and Howitt (1992) establish the theoretical quality-ladder mechanism. Their model allows laissez-faire growth above or below the social optimum, depending on opposing externalities. Competition and innovation research tests related predictions but does not identify this illustrative λ.|Aghion và Howitt (1992) xây cơ chế thang chất lượng lý thuyết. Mô hình cho tăng trưởng thị trường tự do cao hoặc thấp hơn tối ưu xã hội tùy ngoại tác đối nghịch. Nghiên cứu cạnh tranh và đổi mới kiểm định dự đoán liên quan nhưng không nhận dạng λ minh họa.",
+      "application": "Build scenarios for R&D arrival risk, technology obsolescence and competitive rent duration; distinguish expected log growth from expected productivity levels.|Xây kịch bản rủi ro đổi mới R&D, lỗi thời công nghệ và thời gian địa tô cạnh tranh; phân biệt tăng log kỳ vọng với mức năng suất kỳ vọng.",
+      "criticism": "Constant jump sizes and Poisson arrivals simplify reality; research uncertainty, diffusion, patent rules and business-stealing effects complicate estimation and welfare.|Bước nhảy cố định và đến Poisson giản lược thực tế; bất định nghiên cứu, khuếch tán, luật sáng chế và chiếm thị phần làm phức tạp ước lượng, phúc lợi.",
+      "publication": "Aghion & Howitt (1992), A Model of Growth Through Creative Destruction",
+      "url": "https://www.nber.org/papers/w3223",
+      "sourceType": "original",
+      "references": [
+        {
+          "title": "Harvard repository — published paper record",
+          "url": "https://dash.harvard.edu/entities/publication/73120378-cb4d-6bd4-e053-0100007fdf3b",
+          "type": "Bibliographic record"
+        }
+      ],
+      "related": [
+        "creative-destruction",
+        "schumpeterian",
+        "endogenous-growth"
+      ],
+      "cat": "growth",
+      "decision": ""
+    },
+    {
+      "id": "lewis",
+      "title": "Lewis Dual-Sector Model|Mô hình hai khu vực Lewis",
+      "author": "W. Arthur Lewis",
+      "year": 1954,
+      "nobel": 1979,
+      "summary": "Development can transfer labor from a low-productivity traditional sector to a capital-accumulating modern sector.|Phát triển có thể chuyển lao động từ khu vực truyền thống năng suất thấp sang khu vực hiện đại tích lũy vốn.",
+      "mechanism": "The traditional sector supplies labor at a relatively stable wage while surplus labor is available. Modern-sector profits may be reinvested, expanding employment and production. At the Lewis turning point, surplus labor is exhausted and further labor demand raises wages. Marginal productivity, wages and average productivity are distinct.|Khu vực truyền thống cung lao động với lương tương đối ổn định khi còn lao động dư. Lợi nhuận hiện đại có thể tái đầu tư, mở rộng việc làm và sản xuất. Tại điểm ngoặt Lewis, lao động dư cạn và cầu thêm làm lương tăng. Năng suất cận biên, lương và năng suất bình quân là khác nhau.",
+      "formula": "Illustrative aggregate output change ΔY=ΔL(MP_modern−MP_traditional), holding marginal products fixed",
+      "variables": "Ten workers move; each adds 8 output in modern sector and reduces traditional output by 2. Net output gain=10×(8−2)=60, ignoring transition costs and capital requirements. This is a local reallocation calculation, not a solved Lewis equilibrium.|Mười lao động chuyển; mỗi người thêm 8 sản lượng hiện đại và giảm 2 truyền thống. Sản lượng ròng tăng=10×(8−2)=60, bỏ chi phí chuyển và nhu cầu vốn. Đây là tính tái phân bổ cục bộ, không nghiệm cân bằng Lewis.",
+      "evidence": "The UN retrospective describes the traditional-to-modern transfer as Lewis's key contribution. The model's historical relevance motivates testing sector productivity, migration and wage trends; the article is historical context rather than an identified estimate of a turning point.|Bài hồi cứu Liên Hợp Quốc mô tả chuyển truyền thống sang hiện đại là đóng góp chính của Lewis. Tính liên quan lịch sử thúc đẩy kiểm định năng suất ngành, di cư và lương; bài là bối cảnh lịch sử chứ không ước lượng nhận dạng điểm ngoặt.",
+      "application": "Assess labor-intensive manufacturing, urbanization, wage pressure and capital needs across development stages.|Đánh giá sản xuất thâm dụng lao động, đô thị hóa, áp lực lương và nhu cầu vốn qua giai đoạn phát triển.",
+      "criticism": "Informal urban jobs, skill mismatch, migration costs, agricultural productivity and capital-intensive automation complicate the two-sector mechanism.|Việc đô thị phi chính thức, lệch kỹ năng, chi phí di cư, năng suất nông nghiệp và tự động hóa thâm dụng vốn làm phức tạp cơ chế hai khu vực.",
+      "publication": "Lewis (1954), Economic Development with Unlimited Supplies of Labour",
+      "url": "https://doi.org/10.1111/j.1467-9957.1954.tb00021.x",
+      "sourceType": "original",
+      "references": [
+        {
+          "title": "United Nations — W. Arthur Lewis: Pioneer of Development Economics",
+          "url": "https://www.un.org/en/chronicle/article/w-arthur-lewis-pioneer-development-economics",
+          "type": "Historical context"
+        }
+      ],
+      "related": [
+        "human-capital",
+        "malthus",
+        "solow"
+      ],
+      "cat": "growth",
+      "decision": ""
     }
   ],
   "prizes": [
@@ -4140,6 +4390,13 @@ window.CFA_RESEARCH_DATA={
       "title": "Decision-making within economic organizations|Ra quyết định trong tổ chức kinh tế",
       "topic": "bounded-rationality",
       "url": "https://www.nobelprize.org/prizes/economic-sciences/1978/summary/"
+    },
+    {
+      "year": 1979,
+      "authors": "Theodore W. Schultz; Sir Arthur Lewis",
+      "title": "Economic development with particular attention to developing countries|Phát triển kinh tế, đặc biệt các nước đang phát triển",
+      "topic": "lewis",
+      "url": "https://www.nobelprize.org/prizes/economic-sciences/1979/summary/"
     },
     {
       "year": 1981,
@@ -4315,6 +4572,13 @@ window.CFA_RESEARCH_DATA={
       "title": "Contributions to behavioural economics|Đóng góp vào kinh tế học hành vi",
       "topic": "mental-accounting",
       "url": "https://www.nobelprize.org/prizes/economic-sciences/2017/summary/"
+    },
+    {
+      "year": 2018,
+      "authors": "William D. Nordhaus; Paul M. Romer",
+      "title": "Climate change and technological innovation in long-run macroeconomic analysis|Biến đổi khí hậu và đổi mới công nghệ trong phân tích vĩ mô dài hạn",
+      "topic": "endogenous-growth",
+      "url": "https://www.nobelprize.org/prizes/economic-sciences/2018/summary/"
     },
     {
       "year": 2020,
