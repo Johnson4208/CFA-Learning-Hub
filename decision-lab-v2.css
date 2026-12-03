@@ -1224,3 +1224,66 @@
   .dl2-game-cinematic .dl2-choices button{min-height:47px!important;padding:6px 9px!important}
   .dl2-game-cinematic .dl2-choice-copy strong{font-size:10px!important}
 }
+
+/* 2026-12-03 — Decision Lab: native-ratio scene photography, no oversized crops. */
+.dl2-game-cinematic .dl2-scene{
+ display:grid!important;
+ grid-template-rows:auto minmax(0,1fr) auto auto!important;
+ align-items:stretch!important;
+ gap:0!important;
+ min-width:0!important;
+ color:#f4f4f5!important;
+ background:linear-gradient(150deg,#20252b,#15181c 72%)!important;
+}
+.dl2-game-cinematic .dl2-scene-brand{
+ position:relative!important;inset:auto!important;z-index:2!important;
+ padding:clamp(16px,1.7vw,30px) clamp(16px,2.1vw,36px) 14px!important;
+ display:grid!important;gap:5px!important;
+ color:#fff!important;text-shadow:none!important;
+}
+.dl2-game-cinematic .dl2-scene-brand strong{font-size:clamp(15px,1.25vw,22px)!important;line-height:1.2!important}
+.dl2-game-cinematic .dl2-scene-brand span{color:#aeb8c3!important;font:600 9px/1.4 "JetBrains Mono",monospace!important;letter-spacing:.1em!important;text-transform:uppercase!important}
+.dl2-game-cinematic .dl2-scene-media{
+ position:relative;display:grid;place-items:center;min-width:0;min-height:0;
+ margin:0 clamp(12px,1.3vw,22px);overflow:hidden;border-radius:10px;
+ background:#10151a;border:1px solid rgba(255,255,255,.09);
+}
+.dl2-game-cinematic .dl2-scene-image{
+ position:absolute!important;inset:0!important;width:100%!important;height:100%!important;
+ object-fit:scale-down!important;object-position:center!important;
+ filter:none!important;transform:none!important;image-rendering:auto!important;
+ opacity:1!important;transition:none!important;
+}
+.dl2-game-cinematic .dl2-scene-copy{
+ position:relative!important;inset:auto!important;z-index:2!important;max-width:none!important;
+ padding:clamp(14px,1.7vw,26px) clamp(16px,2.1vw,36px) clamp(18px,2vw,30px)!important;
+}
+.dl2-game-cinematic .dl2-scene-copy>span{
+ display:inline-block!important;color:#dce3e9!important;
+ font:600 10px/1.2 "JetBrains Mono",monospace!important;
+ letter-spacing:.08em!important;border-bottom:1px solid #9ca8b5!important;padding-bottom:6px!important;
+}
+.dl2-game-cinematic .dl2-scene-copy h1{
+ color:#fff!important;font:500 clamp(26px,2.65vw,45px)/1.08 Georgia,"Times New Roman",serif!important;
+ margin:8px 0 5px!important;max-width:none!important;overflow-wrap:anywhere;
+}
+.dl2-game-cinematic .dl2-scene-copy p{color:#bcc5ce!important;font-size:11px!important;margin:0!important}
+.dl2-game-cinematic .dl2-resurfaced{
+ position:relative!important;inset:auto!important;max-width:none!important;
+ margin:0 clamp(12px,1.3vw,22px) 12px!important;
+ backdrop-filter:none!important;background:#262e36!important;border-color:#3b4652!important;
+}
+@media(min-width:901px){
+ .dl2-game-cinematic .dl2-cinematic-workspace{gap:10px!important;padding:0 10px 0 0!important;box-sizing:border-box!important}
+ .dl2-game-cinematic .dl2-decision{margin:6px 0 6px 0!important;min-width:0!important}
+}
+@media(min-width:901px) and (max-height:760px){
+ .dl2-game-cinematic .dl2-scene-brand{padding-top:14px!important;padding-bottom:9px!important}
+ .dl2-game-cinematic .dl2-scene-copy{padding-top:12px!important;padding-bottom:15px!important}
+ .dl2-game-cinematic .dl2-scene-copy h1{font-size:clamp(24px,2.35vw,36px)!important}
+}
+@media(max-width:900px){
+ .dl2-game-cinematic .dl2-scene{height:auto!important;min-height:0!important;grid-template-rows:auto auto auto auto!important}
+ .dl2-game-cinematic .dl2-scene-media{aspect-ratio:16/9;min-height:0!important}
+ .dl2-game-cinematic .dl2-scene-copy h1{font-size:clamp(24px,5vw,36px)!important}
+}

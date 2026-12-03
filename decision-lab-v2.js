@@ -14,7 +14,25 @@ const set=(o,path,val)=>{const keys=String(path).split('.');let x=o;for(let i=0;
 const add=(o,path,val)=>{const cur=Number(get(o,path)||0);set(o,path,Math.round((cur+Number(val||0))*1000)/1000)};
 const now=()=>new Date().toISOString();
 const assetCache=new Map();
-function assetFor(def,key){return def?.assets?.environments?.[key]||null}
+function assetFor(def,key){return def?.assets?.environments?.[key]||def?.assets?.hero||null}
+// Keep selected cover art as the scene fallback, and avoid enlarging low-resolution legacy scenes.
+function refineSceneImage(host,def,src){
+ const img=host.querySelector('.dl2-scene-image'),hero=def?.assets?.hero;
+ if(!img||!hero||hero===src)return;
+ let tried=false;
+ const fallback=()=>{if(!tried&&img.isConnected){tried=true;img.src=hero}};
+ const check=()=>{
+  if(tried||!img.isConnected)return;
+  if(!img.naturalWidth){fallback();return}
+  if(img.naturalWidth>=800&&img.naturalHeight>=450)return;
+  const w=img.naturalWidth,h=img.naturalHeight,probe=new Image();
+  probe.onload=()=>{if(img.isConnected&&!tried&&probe.naturalWidth>=w&&probe.naturalHeight>=h&&probe.naturalWidth*probe.naturalHeight>w*h){fallback()}};
+  probe.src=hero;
+ };
+ img.addEventListener('load',check);
+ img.addEventListener('error',fallback,{once:true});
+ if(img.complete)check();
+}
 function preloadAsset(src){if(!src)return Promise.resolve(null);if(assetCache.has(src))return assetCache.get(src);const p=new Promise(resolve=>{const i=new Image();i.decoding='async';i.onload=()=>Promise.resolve(i.decode?.()).catch(()=>{}).finally(()=>resolve(src));i.onerror=()=>resolve(null);i.src=src});assetCache.set(src,p);return p}
 function nextRoundAsset(def,run){const r=def.rounds[run.currentRound],n=r?nextOf(r,ctx(def,run)):null;return typeof n==='string'&&def.rounds[n]?assetFor(def,def.rounds[n].environment):null}
 function loadStore(){try{return JSON.parse(localStorage.getItem(STORE)||'{"cases":{}}')}catch(e){return {cases:{}}}}
@@ -236,7 +254,8 @@ function renderGame(host,def,run){
   panel='<span class="dl2-kicker">DECISION '+String(round.order).padStart(2,'0')+'</span><h2>'+esc(tr(round.title))+'</h2><p class="dl2-context">'+esc(contextOf(round,c))+'</p>'+evidenceHtml(def,run,round)+'<div class="dl2-choices">'+round.choices.map((ch,i)=>{const ok=choiceAvailable(ch,c);return '<button data-choice="'+esc(ch.id)+'"'+(ok?'':' disabled')+'><span class="dl2-choice-radio" aria-hidden="true"></span><span class="dl2-choice-letter">'+String.fromCharCode(65+i)+'</span><span class="dl2-choice-copy"><strong>'+esc(tr(ch.title))+'</strong>'+(ok?'':'<small>'+esc(tr('Không khả dụng với state hiện tại|Unavailable in the current state'))+'</small>')+'</span><span class="dl2-choice-arrow" aria-hidden="true">›</span></button>'}).join('')+'</div>';
  }
  const total=Object.keys(def.rounds).length;
- host.innerHTML='<div class="dl2-game dl2-game-cinematic"><header class="dl2-session-header"><div class="dl2-session-breadcrumb"><span>⌂</span><span>'+esc(tr('Luyện tập|Practice Quiz'))+'</span><b>›</b><strong>Decision Lab</strong></div><div class="dl2-session-title"><span class="dl2-session-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="m12 3 8 4.5v9L12 21l-8-4.5v-9L12 3Z"></path><path d="m4 7.5 8 4.5 8-4.5M12 12v9"></path></svg></span><div class="dl2-session-heading"><h1>Decision Lab</h1><p>'+esc(tr('Mô phỏng kinh doanh nhiều vòng để áp dụng các khái niệm CFA vào quyết định thực tế.|A multi-round business simulation to apply CFA concepts in real-world decisions.'))+'</p></div></div><div class="dl2-top-actions"><button data-file>'+esc(tr('Hồ sơ case|Case File'))+'</button><button data-exit>'+esc(tr('Thoát|Exit'))+'</button></div></header><div class="dl2-workspace dl2-cinematic-workspace"><section class="'+sceneClass(round.environment)+'">'+(sceneAsset?'<img class="dl2-scene-image" src="'+esc(sceneAsset)+'" alt="" aria-hidden="true">':'')+'<div class="dl2-scene-shade"></div><div class="dl2-scene-brand"><strong>'+esc(def.company.name)+'</strong><span>'+esc(def.company.industry)+'</span></div><div class="dl2-scene-copy"><span>'+esc(tr('VÒNG|ROUND'))+' '+round.order+' / '+total+'</span><h1>'+esc(tr(round.sceneTitle))+'</h1><p>'+esc(tr(round.time))+' · '+esc(def.company.role)+'</p></div>'+(surfaced.length?'<div class="dl2-resurfaced"><b>'+esc(tr('QUYẾT ĐỊNH TRƯỚC QUAY LẠI|EARLIER DECISION RESURFACED'))+'</b><p>'+esc(surfaced.map(x=>x.label).join(' · '))+'</p></div>':'')+'</section><main class="dl2-decision"><div class="dl2-decision-metrics"><div class="dl2-statebar">'+universalCards(run,true)+'</div><div class="dl2-casekpis">'+caseKpis(def,run)+'</div></div><div class="dl2-decision-body">'+panel+'</div></main></div><div class="dl2-progress"><i style="width:'+Math.round((round.order-(run.pending?0:1))/total*100)+'%"></i></div></div><aside class="dl2-drawer" hidden></aside>';
+ host.innerHTML='<div class="dl2-game dl2-game-cinematic"><header class="dl2-session-header"><div class="dl2-session-breadcrumb"><span>⌂</span><span>'+esc(tr('Luyện tập|Practice Quiz'))+'</span><b>›</b><strong>Decision Lab</strong></div><div class="dl2-session-title"><span class="dl2-session-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="m12 3 8 4.5v9L12 21l-8-4.5v-9L12 3Z"></path><path d="m4 7.5 8 4.5 8-4.5M12 12v9"></path></svg></span><div class="dl2-session-heading"><h1>Decision Lab</h1><p>'+esc(tr('Mô phỏng kinh doanh nhiều vòng để áp dụng các khái niệm CFA vào quyết định thực tế.|A multi-round business simulation to apply CFA concepts in real-world decisions.'))+'</p></div></div><div class="dl2-top-actions"><button data-file>'+esc(tr('Hồ sơ case|Case File'))+'</button><button data-exit>'+esc(tr('Thoát|Exit'))+'</button></div></header><div class="dl2-workspace dl2-cinematic-workspace"><section class="'+sceneClass(round.environment)+'"><div class="dl2-scene-brand"><strong>'+esc(def.company.name)+'</strong><span>'+esc(def.company.industry)+'</span></div><div class="dl2-scene-media">'+(sceneAsset?'<img class="dl2-scene-image" src="'+esc(sceneAsset)+'" alt="" aria-hidden="true" decoding="async" fetchpriority="high">':'')+'</div><div class="dl2-scene-copy"><span>'+esc(tr('VÒNG|ROUND'))+' '+round.order+' / '+total+'</span><h1>'+esc(tr(round.sceneTitle))+'</h1><p>'+esc(tr(round.time))+' · '+esc(def.company.role)+'</p></div>'+(surfaced.length?'<div class="dl2-resurfaced"><b>'+esc(tr('QUYẾT ĐỊNH TRƯỚC QUAY LẠI|EARLIER DECISION RESURFACED'))+'</b><p>'+esc(surfaced.map(x=>x.label).join(' · '))+'</p></div>':'')+'</section><main class="dl2-decision"><div class="dl2-decision-metrics"><div class="dl2-statebar">'+universalCards(run,true)+'</div><div class="dl2-casekpis">'+caseKpis(def,run)+'</div></div><div class="dl2-decision-body">'+panel+'</div></main></div><div class="dl2-progress"><i style="width:'+Math.round((round.order-(run.pending?0:1))/total*100)+'%"></i></div></div><aside class="dl2-drawer" hidden></aside>';
+ refineSceneImage(host,def,sceneAsset);
  host.querySelector('[data-exit]').onclick=()=>{host.className='dl2-root';renderLibrary(host)};
  host.querySelector('[data-file]').onclick=()=>openDrawer(host,def,run);
  host.querySelectorAll('[data-choice]').forEach(b=>b.onclick=()=>{const ch=round.choices.find(x=>x.id===b.dataset.choice);if(ch&&choiceAvailable(ch,ctx(def,run))){choose(def,run,round,ch);renderGame(host,def,run)}});
