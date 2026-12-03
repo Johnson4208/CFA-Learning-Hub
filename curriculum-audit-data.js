@@ -732,16 +732,16 @@ window.CFA_CURRICULUM_AUDIT={
         {
           "key": "portfolio-risk",
           "title": "Rủi ro, lợi suất và utility|Risk, return and utility",
-          "status": "partial",
-          "unit": "risk-return",
-          "next": "Thêm efficient frontier, GMV và optimal allocation.|Develop efficient frontier, GMV and optimal allocation."
+          "status": "developed",
+          "unit": "portfolio-risk-return-part-1",
+          "next": "Đã phát triển Part I: thống kê, covariance, utility, CAL và GMV; chờ kiểm định học thuật độc lập.|Part I developed: moments, covariance, utility, CAL and GMV; independent academic review pending."
         },
         {
           "key": "portfolio-capm",
           "title": "CAPM và đánh giá hiệu quả|CAPM and appraisal",
-          "status": "partial",
-          "unit": "capm",
-          "next": "Thêm CAL/CML, Treynor, M² và Jensen alpha.|Expand capital allocation lines and performance measures."
+          "status": "developed",
+          "unit": "portfolio-risk-return-part-2",
+          "next": "Đã phát triển Part II: CAL/CML/SML, beta, CAPM và appraisal; chờ kiểm định học thuật độc lập.|Part II developed: CAL/CML/SML, beta, CAPM and appraisal; independent academic review pending."
         },
         {
           "key": "portfolio-investors",
@@ -782,5 +782,5 @@ window.CFA_CURRICULUM_AUDIT={
     "psm": "https://www.cfainstitute.org/programs/cfa-program/candidate-resources/practical-skills-modules",
     "errata": "https://www.cfainstitute.org/programs/candidate-resources/submit-errata"
   },
-  "stage": "batch-85"
+  "stage": "batch-87"
 };
