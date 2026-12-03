@@ -166,7 +166,12 @@ window.CFA_RESEARCH_DATA={
       "criticism": "Measuring transaction costs is difficult and institutions differ.|Khó đo chi phí giao dịch và thể chế khác nhau.",
       "publication": "The Nature of the Firm",
       "url": "https://doi.org/10.1111/j.1468-0335.1937.tb00002.x",
-      "decision": "The VitaLeaf Acquisition"
+      "decision": "The VitaLeaf Acquisition",
+      "related": [
+        "property-rights",
+        "coase-theorem",
+        "north-institutions"
+      ]
     },
     {
       "id": "commons",
@@ -184,7 +189,11 @@ window.CFA_RESEARCH_DATA={
       "criticism": "Success depends on context, enforcement and power relations; not all communities self-govern effectively.|Thành công phụ thuộc bối cảnh, thực thi và quyền lực; không phải cộng đồng nào cũng tự quản hiệu quả.",
       "publication": "Beyond Markets and States — Nobel lecture",
       "url": "https://www.nobelprize.org/prizes/economic-sciences/2009/ostrom/lecture/",
-      "decision": "The Capital Allocation Divide"
+      "decision": "The Capital Allocation Divide",
+      "related": [
+        "collective-action",
+        "property-rights"
+      ]
     },
     {
       "id": "nash",
@@ -805,7 +814,10 @@ window.CFA_RESEARCH_DATA={
           "type": "Empirical study — abstract"
         }
       ],
-      "decision": ""
+      "decision": "",
+      "related": [
+        "coase-theorem"
+      ]
     },
     {
       "id": "contestable",
@@ -4470,7 +4482,10 @@ window.CFA_RESEARCH_DATA={
       "related": [
         "coase",
         "commons",
-        "big-push"
+        "big-push",
+        "north-institutions",
+        "property-rights",
+        "path-dependence"
       ],
       "references": [
         {
@@ -4526,7 +4541,8 @@ window.CFA_RESEARCH_DATA={
       "sourceType": "original",
       "related": [
         "institutions-development",
-        "middle-income-trap"
+        "middle-income-trap",
+        "rent-seeking"
       ],
       "references": [],
       "decision": ""
@@ -4554,6 +4570,262 @@ window.CFA_RESEARCH_DATA={
         "middle-income-trap"
       ],
       "references": [],
+      "decision": ""
+    },
+    {
+      "id": "property-rights",
+      "cat": "institutions",
+      "title": "Property Rights Theory|Lý thuyết quyền tài sản",
+      "author": "Harold Demsetz; Armen Alchian",
+      "year": 1967,
+      "nobel": null,
+      "summary": "Rights over use, exclusion, income and transfer shape incentives and resource allocation.|Quyền sử dụng, loại trừ, hưởng thu nhập và chuyển nhượng định hình động lực và phân bổ nguồn lực.",
+      "mechanism": "A right is an enforceable claim, not necessarily physical possession. Demsetz emphasizes gains from internalizing external effects relative to the cost of defining and enforcing rights; private, communal and public regimes may each work under different conditions.|Quyền là yêu sách có thể thực thi, không nhất thiết là chiếm hữu vật chất. Demsetz nhấn mạnh lợi ích nội hóa ngoại tác so với chi phí xác lập và thực thi quyền; chế độ tư nhân, cộng đồng và công cộng phù hợp những điều kiện khác nhau.",
+      "formula": "Illustrative net gain = avoided external damage − governance cost",
+      "variables": "Avoided damage 120 and enforcement cost 45 yield net gain 75; if enforcement costs 150, net gain is −30. Include distributional effects and opportunity costs in a full assessment.|Thiệt hại tránh được 120 và chi phí thực thi 45 cho lợi ích ròng 75; nếu chi phí 150, lợi ích ròng −30. Đánh giá đầy đủ cần xét phân phối và chi phí cơ hội.",
+      "evidence": "Demsetz (1967) offers a theory of changing rights; the historical examples motivate the mechanism but do not constitute a general causal test. His 2002 follow-up contrasts collective and private ownership.|Demsetz (1967) đề xuất lý thuyết biến đổi quyền; ví dụ lịch sử minh họa cơ chế chứ không kiểm định nhân quả tổng quát. Bài năm 2002 so sánh sở hữu tập thể và tư nhân.",
+      "application": "Distinguish legal title, control, licensing, residual cash-flow rights and enforceability when evaluating an asset or joint venture.|Phân biệt giấy tờ sở hữu, quyền kiểm soát, cấp phép, quyền dòng tiền còn lại và khả năng thực thi khi đánh giá tài sản hoặc liên doanh.",
+      "criticism": "Creating exclusive rights can impose exclusion and monitoring costs; unequal bargaining power and customary claims complicate reform.|Tạo quyền độc quyền có thể gây chi phí loại trừ và giám sát; quyền lực thương lượng không đều và quyền tập quán làm cải cách phức tạp.",
+      "publication": "Demsetz (1967), Toward a Theory of Property Rights",
+      "url": "https://www.jstor.org/stable/1821637",
+      "sourceType": "original",
+      "related": [
+        "coase",
+        "commons",
+        "institutions-development",
+        "incomplete-contracts"
+      ],
+      "references": [
+        {
+          "title": "Demsetz (2002), Property Rights II",
+          "url": "https://doi.org/10.1086/342028",
+          "type": "Follow-up research"
+        }
+      ],
+      "decision": ""
+    },
+    {
+      "id": "coase-theorem",
+      "cat": "institutions",
+      "title": "Coase Theorem & Bargaining|Định lý Coase và thương lượng",
+      "author": "Ronald Coase",
+      "year": 1960,
+      "nobel": 1991,
+      "summary": "Under restrictive conditions, parties can bargain toward efficient allocation despite external effects; initial entitlements still affect distribution.|Trong điều kiện chặt chẽ, các bên có thể thương lượng đạt phân bổ hiệu quả dù có ngoại tác; quyền ban đầu vẫn ảnh hưởng phân phối.",
+      "mechanism": "If rights are clear and transferable, information is adequate, bargaining and enforcement are costless, mutually beneficial trades can internalize externalities. Allocation invariance requires additional assumptions, including absence of relevant wealth effects. Coase's central practical concern is comparing institutions with positive transaction costs.|Nếu quyền rõ và chuyển nhượng được, thông tin đủ, thương lượng và thực thi không tốn phí, giao dịch cùng có lợi có thể nội hóa ngoại tác. Tính bất biến phân bổ cần thêm giả định, gồm không có hiệu ứng tài sản đáng kể. Mối quan tâm thực tiễn của Coase là so sánh thể chế khi chi phí giao dịch dương.",
+      "formula": "Potential surplus from abatement = damage avoided − abatement cost",
+      "variables": "Damage 100, abatement cost 60: efficient abatement creates surplus 40. If polluter holds the right to emit, a payment between 60 and 100 can induce abatement. Bargaining cost 50 can eliminate the gains.|Thiệt hại 100, chi phí giảm thải 60: giảm thải hiệu quả tạo thặng dư 40. Nếu bên gây ô nhiễm có quyền phát thải, khoản trả từ 60 đến 100 có thể thúc đẩy giảm thải. Chi phí thương lượng 50 có thể triệt tiêu lợi ích.",
+      "evidence": "Coase (1960) analyzes reciprocal external harms and institutional alternatives. This hypothetical bargaining interval is a benchmark, not a measured field result.|Coase (1960) phân tích tác hại ngoại tác có tính qua lại và lựa chọn thể chế. Khoảng thương lượng giả định là chuẩn so sánh, không phải kết quả thực địa.",
+      "application": "Compare liability, contracts, Pigouvian taxes and regulation for a dispute; include administrative and bargaining costs.|So sánh trách nhiệm pháp lý, hợp đồng, thuế Pigou và quy định trong tranh chấp; tính chi phí hành chính và thương lượng.",
+      "criticism": "Many affected parties, strategic holdouts, asymmetric information and wealth effects can invalidate the benchmark. Efficiency is not equivalent to fairness.|Nhiều bên bị ảnh hưởng, giữ quyền chiến lược, thông tin bất cân xứng và hiệu ứng tài sản có thể làm chuẩn không còn đúng. Hiệu quả không đồng nghĩa công bằng.",
+      "publication": "Coase (1960), The Problem of Social Cost",
+      "url": "https://doi.org/10.1086/466560",
+      "sourceType": "original",
+      "related": [
+        "coase",
+        "property-rights",
+        "pigou",
+        "nash-bargaining"
+      ],
+      "references": [
+        {
+          "title": "University of Chicago repository",
+          "url": "https://chicagounbound.uchicago.edu/journal_articles/3178/",
+          "type": "Primary source"
+        }
+      ],
+      "decision": ""
+    },
+    {
+      "id": "north-institutions",
+      "cat": "institutions",
+      "title": "North's Institutional Change|Biến đổi thể chế theo North",
+      "author": "Douglass C. North",
+      "year": 1990,
+      "nobel": 1993,
+      "summary": "Formal rules, informal norms and enforcement jointly influence incentives and evolve through historical processes.|Quy tắc chính thức, chuẩn mực phi chính thức và thực thi cùng ảnh hưởng động lực và tiến hóa qua lịch sử.",
+      "mechanism": "Institutions are rules of the game; organizations are actors operating within and attempting to change them. Learning, beliefs, bargaining power and complementary institutions may produce gradual or discontinuous change. This framework concerns the evolution of rules, distinct from identifying their causal effect on GDP.|Thể chế là luật chơi; tổ chức là chủ thể hoạt động và tìm cách thay đổi chúng. Học hỏi, niềm tin, quyền thương lượng và thể chế bổ trợ có thể tạo thay đổi dần hoặc đột biến. Khung này nói về tiến hóa quy tắc, khác nhận dạng tác động nhân quả lên GDP.",
+      "formula": "Illustrative expected contract loss = p(non-enforcement) × loss given failure",
+      "variables": "For exposure 200, failure probability .15 and loss given failure 80, expected loss is 12; at .05 it is 4. Exposure alone is not loss; the example isolates one enforcement channel.|Với phơi nhiễm 200, xác suất không thực thi 0,15 và tổn thất khi thất bại 80, tổn thất kỳ vọng 12; tại 0,05 là 4. Phơi nhiễm không đồng nghĩa tổn thất; ví dụ cô lập một kênh thực thi.",
+      "evidence": "North's 1990 book and 1993 Nobel lecture develop a historical institutional framework. Historical comparison requires explicit counterfactuals and careful interpretation rather than assuming all formal reforms improve performance.|Sách 1990 và bài giảng Nobel 1993 của North xây dựng khung thể chế lịch sử. So sánh lịch sử cần phản thực tế rõ và diễn giải thận trọng thay vì giả định mọi cải cách luật đều cải thiện kết quả.",
+      "application": "Analyze actual enforcement, informal business norms and organizational responses to reforms before forecasting investment effects.|Phân tích thực thi thực tế, chuẩn mực kinh doanh phi chính thức và phản ứng tổ chức trước khi dự báo tác động đầu tư.",
+      "criticism": "Broad concepts can be difficult to operationalize; institutional persistence is not proof of inefficiency, and causality can run both ways.|Khái niệm rộng khó đo; thể chế tồn tại lâu không chứng minh kém hiệu quả và nhân quả có thể hai chiều.",
+      "publication": "North (1990), Institutions, Institutional Change and Economic Performance",
+      "url": "https://www.cambridge.org/core/books/institutions-institutional-change-and-economic-performance/AAE1E27DF8996E24C5DD07EB79BBA7EE/listing",
+      "sourceType": "original",
+      "related": [
+        "institutions-development",
+        "property-rights",
+        "coase",
+        "path-dependence"
+      ],
+      "references": [
+        {
+          "title": "North — Nobel lecture (1993)",
+          "url": "https://www.nobelprize.org/prizes/economic-sciences/1993/north/lecture/",
+          "type": "Primary source"
+        }
+      ],
+      "decision": ""
+    },
+    {
+      "id": "collective-action",
+      "cat": "institutions",
+      "title": "Collective Action Theory|Lý thuyết hành động tập thể",
+      "author": "Mancur Olson",
+      "year": 1965,
+      "nobel": null,
+      "summary": "Shared interests do not guarantee that individuals contribute to collective goals.|Lợi ích chung không bảo đảm cá nhân đóng góp cho mục tiêu tập thể.",
+      "mechanism": "When benefits are non-excludable, an individual may free-ride on others. Selective incentives, repeated interactions, monitoring and group structure can make contributions individually rational. Group size alone does not determine success.|Khi lợi ích không thể loại trừ, cá nhân có thể hưởng lợi từ đóng góp người khác. Khuyến khích chọn lọc, tương tác lặp lại, giám sát và cấu trúc nhóm có thể làm đóng góp hợp lý với cá nhân. Quy mô nhóm riêng lẻ không quyết định thành công.",
+      "formula": "Illustrative private gain from contribution = b/n + s − c",
+      "variables": "A contribution creates total benefit 60 shared equally by 10 members and costs the contributor 10. Private gain is −4, social net gain 50. A selective reward s=5 raises private gain to +1; financing that reward must also be assessed.|Một đóng góp tạo tổng lợi ích 60 chia đều 10 thành viên, chi phí người đóng góp 10. Lợi ích riêng −4, lợi ích xã hội ròng 50. Thưởng chọn lọc s=5 nâng lợi ích riêng lên +1; cần đánh giá cả nguồn tài trợ thưởng.",
+      "evidence": "Olson's book studies organizational incentives. A 2015 retrospective examines how group size, composition and institutional design affect the predictions, rather than treating them as universal laws.|Sách Olson nghiên cứu động lực tổ chức. Bài hồi cứu 2015 xem quy mô, thành phần nhóm và thiết kế thể chế ảnh hưởng dự đoán thế nào, không coi chúng là quy luật phổ quát.",
+      "application": "Design trade associations, joint research funds or shared infrastructure with contribution rules and monitoring.|Thiết kế hiệp hội ngành, quỹ nghiên cứu chung hoặc hạ tầng dùng chung với quy tắc đóng góp và giám sát.",
+      "criticism": "Social norms, altruism, heterogeneity and repeated cooperation can change behavior; coercive or selective incentives may create other costs.|Chuẩn mực, vị tha, khác biệt thành viên và hợp tác lặp lại có thể đổi hành vi; cưỡng chế hoặc thưởng chọn lọc có thể tạo chi phí khác.",
+      "publication": "Olson (1965), The Logic of Collective Action",
+      "url": "https://www.jstor.org/stable/j.ctvjsf3ts",
+      "sourceType": "original",
+      "related": [
+        "public-goods",
+        "commons",
+        "repeated-games",
+        "public-choice"
+      ],
+      "references": [
+        {
+          "title": "Collective action: fifty years later (2015)",
+          "url": "https://doi.org/10.1007/s11127-015-0252-0",
+          "type": "Review"
+        }
+      ],
+      "decision": ""
+    },
+    {
+      "id": "public-choice",
+      "cat": "institutions",
+      "title": "Public Choice & Constitutional Economics|Lựa chọn công và kinh tế học hiến định",
+      "author": "James M. Buchanan; Gordon Tullock",
+      "year": 1962,
+      "nobel": 1986,
+      "summary": "Economic reasoning can analyze the incentives and decision rules of political institutions rather than assuming a perfectly benevolent planner.|Lập luận kinh tế có thể phân tích động lực và quy tắc quyết định của thể chế chính trị thay vì giả định nhà hoạch định hoàn toàn nhân từ.",
+      "mechanism": "Voters, officials and organized interests face information, time and incentive constraints. Constitutional choice compares decision rules before particular policies are selected. Broader consent may reduce external costs imposed on minorities while increasing decision costs.|Cử tri, quan chức và nhóm lợi ích đối mặt ràng buộc thông tin, thời gian và động lực. Lựa chọn hiến định so sánh quy tắc trước khi chọn chính sách cụ thể. Đồng thuận rộng có thể giảm chi phí áp lên thiểu số nhưng tăng chi phí ra quyết định.",
+      "formula": "Illustrative total cost C(k)=external decision cost E(k)+agreement cost D(k)",
+      "variables": "At majority rule E=30 and D=10, total 40; at supermajority E=15 and D=18, total 33; at unanimity E=0 and D=50, total 50. The middle rule minimizes this toy objective, not necessarily real constitutional welfare.|Đa số E=30, D=10, tổng 40; siêu đa số E=15, D=18, tổng 33; nhất trí E=0, D=50, tổng 50. Quy tắc giữa tối thiểu hóa mục tiêu minh họa, không nhất thiết phúc lợi hiến định thực tế.",
+      "evidence": "Buchanan and Tullock (1962) develop the constitutional trade-off theoretically. The 1986 award recognizes Buchanan's broader research on economic and political decision-making.|Buchanan và Tullock (1962) phát triển đánh đổi hiến định về lý thuyết. Nobel 1986 ghi nhận nghiên cứu rộng hơn của Buchanan về quyết định kinh tế và chính trị.",
+      "application": "Evaluate shareholder voting, public procurement and committee approval rules with attention to minority rights, information and delay.|Đánh giá biểu quyết cổ đông, mua sắm công và quy tắc phê duyệt ủy ban, lưu ý quyền thiểu số, thông tin và trì hoãn.",
+      "criticism": "Political actors can pursue public service as well as private interests. Rights, legitimacy and distribution cannot always be reduced to one cost measure.|Chủ thể chính trị có thể theo đuổi phục vụ công lẫn lợi ích riêng. Quyền, tính chính danh và phân phối không luôn quy về một thước đo chi phí.",
+      "publication": "Buchanan & Tullock (1962), The Calculus of Consent",
+      "url": "https://www.econlib.org/library/Buchanan/buchCv3.html?chapter_num=16",
+      "sourceType": "original",
+      "related": [
+        "collective-action",
+        "mechanism-design",
+        "rent-seeking",
+        "regulatory-capture"
+      ],
+      "references": [
+        {
+          "title": "Liberty Fund edition",
+          "url": "https://about.libertyfund.org/books/the-calculus-of-consent/",
+          "type": "Publisher record"
+        }
+      ],
+      "decision": ""
+    },
+    {
+      "id": "rent-seeking",
+      "cat": "institutions",
+      "title": "Rent-Seeking|Tìm kiếm địa tô kinh tế",
+      "author": "Gordon Tullock; Anne O. Krueger",
+      "year": 1967,
+      "nobel": null,
+      "summary": "Resources may be spent competing for transfers or protected privileges rather than creating additional output.|Nguồn lực có thể bị dùng để tranh giành chuyển giao hoặc đặc quyền bảo hộ thay vì tạo sản lượng bổ sung.",
+      "mechanism": "Political or administrative privilege can create rents. Contestants spend time and resources seeking them; social costs include real resources wasted and distortion from the resulting privilege. A transfer itself is not automatically a social resource loss, and economic rent is not identical to rent-seeking.|Đặc quyền chính trị hoặc hành chính có thể tạo địa tô. Người tranh giành tốn thời gian và nguồn lực; chi phí xã hội gồm nguồn lực thực lãng phí và méo mó do đặc quyền. Chuyển giao tự nó không tự động là tổn thất nguồn lực xã hội, và địa tô kinh tế khác hành vi tìm kiếm địa tô.",
+      "formula": "Illustrative welfare loss = allocative deadweight loss + real unproductive contest expenditures",
+      "variables": "A privilege transfers 100, causes deadweight loss 20 and induces 35 in real unproductive expenditures. Under these assumptions loss is 55, not 155. Do not double-count expenses already included in deadweight loss.|Đặc quyền chuyển 100, gây tổn thất vô ích 20 và chi tiêu nguồn lực thực không sản xuất 35. Theo giả định, tổn thất 55, không phải 155. Không đếm hai lần chi phí đã nằm trong tổn thất vô ích.",
+      "evidence": "Tullock (1967) analyzes costs beyond conventional monopoly triangles; Krueger (1974) names and develops rent-seeking in a trade-policy context. Empirical magnitudes depend on the contest and measurement method.|Tullock (1967) phân tích chi phí ngoài tam giác độc quyền truyền thống; Krueger (1974) đặt tên và phát triển tìm kiếm địa tô trong chính sách thương mại. Độ lớn thực nghiệm phụ thuộc cuộc tranh giành và cách đo.",
+      "application": "Separate competitive innovation, legitimate advocacy and privilege-dependent profits when evaluating political or regulatory risk.|Phân biệt đổi mới cạnh tranh, vận động chính sách hợp pháp và lợi nhuận phụ thuộc đặc quyền khi đánh giá rủi ro chính trị hoặc quy định.",
+      "criticism": "Some lobbying conveys useful information; expenditures need not all be waste. Transfers may matter for distribution even when not aggregate resource costs.|Một số vận động cung cấp thông tin hữu ích; không phải mọi chi tiêu đều lãng phí. Chuyển giao có thể quan trọng về phân phối dù không là chi phí nguồn lực tổng.",
+      "publication": "Tullock (1967), The Welfare Costs of Tariffs, Monopolies, and Theft",
+      "url": "https://doi.org/10.1111/j.1465-7295.1967.tb01923.x",
+      "sourceType": "original",
+      "related": [
+        "public-choice",
+        "monopoly",
+        "regulatory-capture",
+        "resource-curse"
+      ],
+      "references": [
+        {
+          "title": "Cambridge — rent-seeking literature overview",
+          "url": "https://www.cambridge.org/core/books/abs/perspectives-on-public-choice/rent-seeking/1A89F9D608D0AB0605BC57130C0085DB",
+          "type": "Review"
+        }
+      ],
+      "decision": ""
+    },
+    {
+      "id": "regulatory-capture",
+      "cat": "institutions",
+      "title": "Regulatory Capture|Chi phối cơ quan quản lý",
+      "author": "George J. Stigler; Ernesto Dal Bó",
+      "year": 1971,
+      "nobel": 1982,
+      "summary": "Regulatory decisions may systematically favor regulated or organized interests over the stated public objective.|Quyết định quản lý có thể thiên lệch có hệ thống về lợi ích bên bị quản lý hoặc nhóm có tổ chức hơn mục tiêu công đã công bố.",
+      "mechanism": "Information asymmetry, dependence on industry expertise, career incentives and political pressure can shape decisions. Capture is a possible failure of regulation, not proof that any industry-favorable outcome is captured; legitimate public-interest explanations must be tested.|Thông tin bất cân xứng, phụ thuộc chuyên môn ngành, động lực nghề nghiệp và áp lực chính trị có thể định hình quyết định. Chi phối là thất bại có thể xảy ra, không chứng minh mọi kết quả có lợi cho ngành đều bị chi phối; cần kiểm định giải thích lợi ích công hợp lý.",
+      "formula": "Illustrative expected enforcement penalty = detection probability × penalty conditional on detection",
+      "variables": "A penalty of 100 with detection probability .4 yields expected penalty 40; with .1 it yields 10. This hypothetical change could weaken deterrence but does not establish capture or include risk aversion.|Mức phạt 100 với xác suất phát hiện 0,4 cho phạt kỳ vọng 40; tại 0,1 là 10. Thay đổi giả định này có thể giảm răn đe nhưng không chứng minh chi phối và không xét ngại rủi ro.",
+      "evidence": "Stigler (1971) models demand and supply of regulation; Dal Bó (2006) reviews information, revolving doors and selection of regulators. Identification remains challenging; revolving-door correlations alone do not establish capture.|Stigler (1971) mô hình hóa cầu và cung quy định; Dal Bó (2006) tổng quan thông tin, luân chuyển nhân sự và chọn cơ quan quản lý. Nhận dạng còn khó; tương quan luân chuyển riêng lẻ không chứng minh chi phối.",
+      "application": "Assess independence, consultation transparency, conflict-of-interest safeguards and enforcement outcomes in regulated industries.|Đánh giá độc lập, minh bạch tham vấn, bảo vệ khỏi xung đột lợi ích và kết quả thực thi trong ngành điều tiết.",
+      "criticism": "Industry information may improve legitimate regulation; political pressure can come from multiple groups. Counterfactual public-interest outcomes are difficult to measure.|Thông tin ngành có thể cải thiện quy định hợp lý; áp lực chính trị có thể đến từ nhiều nhóm. Kết quả lợi ích công phản thực tế khó đo.",
+      "publication": "Stigler (1971), The Theory of Economic Regulation",
+      "url": "https://ideas.repec.org/a/rje/bellje/v2y1971ispringp3-21.html",
+      "sourceType": "original",
+      "related": [
+        "public-choice",
+        "rent-seeking",
+        "asymmetric-information",
+        "principal-agent"
+      ],
+      "references": [
+        {
+          "title": "Dal Bó (2006), Regulatory Capture: A Review",
+          "url": "https://doi.org/10.1093/oxrep/grj013",
+          "type": "Review"
+        }
+      ],
+      "decision": ""
+    },
+    {
+      "id": "path-dependence",
+      "cat": "institutions",
+      "title": "Path Dependence & Lock-In|Phụ thuộc đường dẫn và khóa chặt",
+      "author": "Paul A. David; W. Brian Arthur",
+      "year": 1989,
+      "nobel": null,
+      "summary": "Historical choices may shape later feasible options and payoffs through increasing returns, complementarities and switching costs.|Lựa chọn lịch sử có thể định hình phương án và lợi ích về sau qua lợi suất tăng, bổ trợ và chi phí chuyển đổi.",
+      "mechanism": "Early adoption can generate skills, infrastructure and network benefits that reinforce an incumbent standard. Path dependence involves history affecting outcomes, not merely persistence; lock-in need not imply that the original choice was inferior or that reversal is impossible.|Chấp nhận sớm có thể tạo kỹ năng, hạ tầng và lợi ích mạng lưới củng cố chuẩn hiện hữu. Phụ thuộc đường dẫn là lịch sử ảnh hưởng kết quả, không chỉ tồn tại lâu; khóa chặt không nhất thiết nghĩa lựa chọn gốc kém hoặc không thể đảo ngược.",
+      "formula": "Illustrative migration NPV = Σ Bₜ/(1+r)ᵗ − switching cost",
+      "variables": "Annual net savings 30 for three years, r=.10, switching cost 80 give NPV ≈−5.39; cost 60 gives +14.61. A superior operating technology need not justify migration at today's cost.|Tiết kiệm ròng 30/năm trong ba năm, r=0,10, chi phí chuyển 80 cho NPV ≈−5,39; chi phí 60 cho +14,61. Công nghệ vận hành tốt hơn không nhất thiết đáng chuyển với chi phí hiện tại.",
+      "evidence": "Arthur (1989) models competing technologies whose returns rise with adoption. David's historical QWERTY example motivates debate about historical contingencies; it should not be treated as conclusive proof of inefficient lock-in.|Arthur (1989) mô hình hóa công nghệ cạnh tranh có lợi tức tăng theo mức chấp nhận. Ví dụ lịch sử QWERTY của David gợi tranh luận về ngẫu nhiên lịch sử; không nên coi là bằng chứng kết luận khóa chặt kém hiệu quả.",
+      "application": "Evaluate platform migrations, interoperability and coordination costs; separate sunk expenditures from future incremental costs.|Đánh giá chuyển nền tảng, tương tác tương thích và chi phí phối hợp; tách chi phí chìm khỏi chi phí tăng thêm tương lai.",
+      "criticism": "Network effects can support useful standardization; new technologies, compatibility and coordinated adoption may break lock-in. Identifying historical alternatives is difficult.|Hiệu ứng mạng có thể hỗ trợ tiêu chuẩn hóa hữu ích; công nghệ mới, tương thích và chấp nhận đồng bộ có thể phá khóa chặt. Nhận dạng lựa chọn lịch sử thay thế khó.",
+      "publication": "Arthur (1989), Competing Technologies, Increasing Returns, and Lock-In by Historical Events",
+      "url": "https://doi.org/10.2307/2234208",
+      "sourceType": "original",
+      "related": [
+        "north-institutions",
+        "big-push",
+        "creative-destruction",
+        "coase"
+      ],
+      "references": [
+        {
+          "title": "Path dependence in an evolving system (2023)",
+          "url": "https://doi.org/10.1007/s11698-023-00266-z",
+          "type": "Review"
+        }
+      ],
       "decision": ""
     }
   ],
@@ -4629,6 +4901,13 @@ window.CFA_RESEARCH_DATA={
       "url": "https://www.nobelprize.org/prizes/economic-sciences/1981/summary/"
     },
     {
+      "year": 1982,
+      "authors": "George J. Stigler",
+      "title": "Industrial structure, market functioning, and public regulation|Cấu trúc ngành, vận hành thị trường và điều tiết công",
+      "topic": "regulatory-capture",
+      "url": "https://www.nobelprize.org/prizes/economic-sciences/1982/summary/"
+    },
+    {
       "year": 1983,
       "authors": "Gérard Debreu",
       "title": "Rigorous formulation of general equilibrium|Xây dựng chặt chẽ lý thuyết cân bằng tổng thể",
@@ -4646,7 +4925,7 @@ window.CFA_RESEARCH_DATA={
       "year": 1986,
       "authors": "James M. Buchanan Jr.",
       "title": "Contractual and constitutional foundations of economic and political decision-making|Nền tảng hợp đồng và hiến định của quyết định kinh tế và chính trị",
-      "topic": null,
+      "topic": "public-choice",
       "url": "https://www.nobelprize.org/prizes/economic-sciences/1986/summary/"
     },
     {
@@ -4669,6 +4948,13 @@ window.CFA_RESEARCH_DATA={
       "title": "Transaction costs and property rights|Chi phí giao dịch và quyền sở hữu",
       "topic": "coase",
       "url": "https://www.nobelprize.org/prizes/economic-sciences/1991/summary/"
+    },
+    {
+      "year": 1993,
+      "authors": "Robert W. Fogel; Douglass C. North",
+      "title": "Economic history using economic theory and quantitative methods|Lịch sử kinh tế sử dụng lý thuyết và phương pháp định lượng",
+      "topic": "north-institutions",
+      "url": "https://www.nobelprize.org/prizes/economic-sciences/1993/summary/"
     },
     {
       "year": 1994,
