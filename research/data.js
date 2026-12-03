@@ -441,13 +441,23 @@ window.CFA_RESEARCH_DATA={
       "mechanism": "Division of labor increases productivity as markets expand. Competitive adjustment and distribution among wages, profits and rent are major themes; classical authors disagree about value and demand.|Phân công lao động tăng năng suất khi thị trường mở rộng. Điều chỉnh cạnh tranh và phân phối giữa lương, lợi nhuận và địa tô là chủ đề lớn; các tác giả không thống nhất về giá trị và cầu.",
       "formula": "Labor productivity = output / labor hours",
       "variables": "An illustrative productivity measure, not a unified classical model. If 10 workers each produce 8 units before specialization and 12 after, output rises from 80 to 120 for unchanged labor hours.|Chỉ số năng suất minh họa, không phải mô hình chung. Nếu 10 lao động mỗi người sản xuất 8 rồi 12 đơn vị sau chuyên môn hóa, sản lượng tăng từ 80 lên 120 khi giờ lao động không đổi.",
-      "evidence": "Smith's pin factory illustrates division of labor rather than a controlled causal study.|Ví dụ xưởng ghim của Smith minh họa phân công lao động, không phải nghiên cứu nhân quả có đối chứng.",
+      "evidence": "Chaney and Ossa (2013) formalize Smith's argument that a larger market can support greater specialization through a production chain. This is a modern theoretical extension of division of labor, not a causal estimate of the effect of the pin factory. Productivity effects depend on coordination costs and market access.|Chaney và Ossa (2013) mô hình hóa lập luận của Smith rằng thị trường lớn hơn có thể hỗ trợ chuyên môn hóa qua chuỗi sản xuất. Đây là mở rộng lý thuyết hiện đại, không phải ước lượng nhân quả của xưởng ghim. Tác động năng suất phụ thuộc chi phí phối hợp và tiếp cận thị trường.",
       "application": "Evaluate whether a firm's expansion opens opportunities for specialization and productivity improvements.|Đánh giá mở rộng doanh nghiệp có tạo cơ hội chuyên môn hóa và tăng năng suất không.",
       "criticism": "Market power, externalities and labor adjustment can limit benefits. Do not treat every classical author as advocating identical policies.|Quyền lực thị trường, ngoại tác và điều chỉnh lao động có thể hạn chế lợi ích; không đồng nhất chính sách của mọi tác giả.",
       "publication": "The Wealth of Nations",
       "url": "https://www.econlib.org/library/Smith/smWN.html",
       "sourceType": "original",
-      "decision": ""
+      "decision": "",
+      "references": [
+        {
+          "title": "Chaney & Ossa, Market Size, Division of Labor, and Firm Productivity",
+          "url": "https://www.nber.org/papers/w18243",
+          "type": "Theoretical research"
+        }
+      ],
+      "related": [
+        "scale"
+      ]
     },
     {
       "id": "mercantilism",
@@ -460,13 +470,29 @@ window.CFA_RESEARCH_DATA={
       "mechanism": "Export promotion, import restrictions and colonial trade privileges were intended to strengthen the state and improve external balances. Practices varied across countries and periods.|Khuyến khích xuất khẩu, hạn chế nhập khẩu và đặc quyền thương mại thuộc địa nhằm tăng sức mạnh nhà nước và cải thiện cán cân đối ngoại. Chính sách khác nhau theo nước và thời kỳ.",
       "formula": "Trade balance = exports − imports",
       "variables": "A country exporting 120 and importing 100 has a surplus of 20 in the same units; this does not measure welfare, wealth or the entire balance of payments.|Xuất khẩu 120 và nhập khẩu 100 tạo thặng dư 20 cùng đơn vị; đây không phải thước đo phúc lợi, của cải hoặc toàn bộ cán cân thanh toán.",
-      "evidence": "Historical tariff and monopoly policies document the doctrines' influence; policy outcomes depended on institutions and conflicts.|Thuế quan và độc quyền lịch sử cho thấy ảnh hưởng của tư tưởng; kết quả phụ thuộc thể chế và xung đột.",
+      "evidence": "Irwin (1991) interprets seventeenth-century Anglo-Dutch competition in East India trade through strategic trade theory. The possibility of shifting monopoly rents under imperfect competition helps explain some historical policies, but it is not a general argument that protection raises national welfare. Retaliation, consumer costs and institutional context matter.|Irwin (1991) diễn giải cạnh tranh Anh–Hà Lan trong thương mại Đông Ấn thế kỷ XVII bằng lý thuyết thương mại chiến lược. Khả năng chuyển địa tô độc quyền trong cạnh tranh không hoàn hảo giúp giải thích một số chính sách lịch sử, nhưng không chứng minh bảo hộ làm tăng phúc lợi quốc gia nói chung. Trả đũa, chi phí người tiêu dùng và thể chế đều quan trọng.",
       "application": "Assess protectionist policy effects on input costs and export demand without equating trade surplus with prosperity.|Đánh giá bảo hộ ảnh hưởng chi phí đầu vào và cầu xuất khẩu mà không đồng nhất thặng dư với thịnh vượng.",
       "criticism": "Retaliation, consumer costs and opportunity costs can offset gains; modern strategic trade policy is not identical to historical mercantilism.|Trả đũa, chi phí tiêu dùng và cơ hội có thể triệt tiêu lợi ích; chính sách thương mại chiến lược hiện đại không đồng nhất trọng thương.",
       "publication": "Pre-1800 Economic Thought, Including Mercantilism — reading guide",
       "url": "https://www.econlib.org/library/Topics/mercantilism.html",
       "sourceType": "secondary",
-      "decision": ""
+      "decision": "",
+      "references": [
+        {
+          "title": "Irwin, Mercantilism as Strategic Trade Policy",
+          "url": "https://www.journals.uchicago.edu/doi/abs/10.1086/261801",
+          "type": "Historical economic analysis"
+        },
+        {
+          "title": "Federal Reserve working paper record",
+          "url": "https://www.federalreserve.gov/econres/ifdp/mercantilism-as-strategic-trade-policy-the-anglo-dutch-rivalry-for-the-east-india-trade.htm",
+          "type": "Working paper"
+        }
+      ],
+      "related": [
+        "new-trade",
+        "rent-seeking"
+      ]
     },
     {
       "id": "physiocracy",
@@ -538,13 +564,23 @@ window.CFA_RESEARCH_DATA={
       "mechanism": "In the short run some inputs are fixed; marginal product may decline as variable inputs expand. The long run allows input mix and capacity adjustment.|Ngắn hạn có đầu vào cố định; sản phẩm cận biên có thể giảm khi đầu vào biến đổi tăng. Dài hạn cho phép điều chỉnh phối hợp đầu vào và công suất.",
       "formula": "TC = FC + VC; AC = TC/Q; MC = dTC/dQ",
       "variables": "At Q=100, fixed cost 500 and variable cost 800 give AC=13. If one extra unit costs 9, incremental cost is 9, not 13.|Tại Q=100, định phí 500 và biến phí 800 cho AC=13. Nếu thêm một đơn vị tốn 9, chi phí tăng thêm là 9, không phải 13.",
-      "evidence": "Cost estimates require separating capacity, output mix and input-price effects; accounting costs may omit opportunity costs.|Ước lượng chi phí cần tách công suất, cơ cấu sản lượng và giá đầu vào; chi phí kế toán có thể bỏ sót chi phí cơ hội.",
+      "evidence": "Syverson (2011) reviews persistent differences in measured productivity across producers and distinguishes internal production practices from external operating conditions. A cost comparison must account for input prices, capacity utilization and output composition; revenue productivity may reflect prices as well as physical efficiency. The review does not supply a universal cost function for individual firms.|Syverson (2011) tổng quan khác biệt năng suất đo được giữa nhà sản xuất và phân biệt thực hành nội bộ với điều kiện bên ngoài. So chi phí cần xét giá đầu vào, sử dụng công suất và cơ cấu đầu ra; năng suất theo doanh thu có thể phản ánh giá lẫn hiệu quả vật chất. Tổng quan không cung cấp hàm chi phí phổ quát cho từng doanh nghiệp.",
       "application": "Use contribution margins and incremental costs when comparing utilization and investment scenarios.|Dùng số dư đảm phí và chi phí tăng thêm khi so sánh công suất sử dụng và kịch bản đầu tư.",
       "criticism": "Joint production, uncertainty, learning and adjustment costs complicate simple cost curves.|Sản xuất liên hợp, bất định, học hỏi và chi phí điều chỉnh làm phức tạp đường chi phí.",
       "publication": "OpenStax — Production, Costs and Industry Structure",
       "url": "https://openstax.org/books/principles-economics-3e/pages/7-key-concepts-and-summary",
       "sourceType": "secondary",
-      "decision": ""
+      "decision": "",
+      "references": [
+        {
+          "title": "Syverson (2011), What Determines Productivity?",
+          "url": "https://www.nber.org/papers/w15712",
+          "type": "Research review"
+        }
+      ],
+      "related": [
+        "scale"
+      ]
     },
     {
       "id": "scale",
@@ -557,13 +593,29 @@ window.CFA_RESEARCH_DATA={
       "mechanism": "Indivisible capital, specialization and shared infrastructure can lower unit costs. Coordination complexity can eventually raise costs.|Vốn không chia nhỏ, chuyên môn hóa và hạ tầng chung có thể giảm chi phí đơn vị. Phức tạp điều phối cuối cùng có thể tăng chi phí.",
       "formula": "LRAC(Q) = min cost(Q)/Q",
       "variables": "If minimum long-run total cost rises from 1000 at Q=100 to 1700 at Q=200, average cost falls from 10 to 8.5. This is distinct from short-run operating leverage.|Nếu chi phí dài hạn tối thiểu tăng 1000 tại Q=100 lên 1700 tại Q=200, chi phí bình quân giảm 10 xuống 8,5. Khác đòn bẩy hoạt động ngắn hạn.",
-      "evidence": "Industry cost curves and plant-size comparisons can reveal scale effects, conditional on technology and product mix.|Đường chi phí ngành và so sánh quy mô nhà máy có thể cho thấy hiệu ứng quy mô với điều kiện công nghệ và cơ cấu sản phẩm.",
+      "evidence": "Syverson (2011) reviews variation in productivity across firms, including internal and external determinants. Greater firm size and greater measured productivity do not by themselves identify economies of scale: a productive firm may expand, and output mix or input prices may differ. Chaney and Ossa model how market size supports task specialization; that mechanism is distinct from simply assuming a declining average cost curve.|Syverson (2011) tổng quan khác biệt năng suất doanh nghiệp, gồm yếu tố nội bộ và bên ngoài. Quy mô lớn và năng suất đo được cao không tự nhận dạng lợi thế quy mô: doanh nghiệp năng suất cao có thể mở rộng, và cơ cấu sản phẩm hay giá đầu vào có thể khác. Chaney và Ossa mô hình hóa thị trường lớn hỗ trợ chuyên môn hóa; cơ chế đó khác giả định đơn giản chi phí bình quân giảm.",
       "application": "Assess minimum efficient scale and risks of building capacity ahead of demand.|Đánh giá quy mô hiệu quả tối thiểu và rủi ro mở công suất trước nhu cầu.",
       "criticism": "Economies of scale differ from economies of scope, learning effects and network effects; lower costs need not ensure market power.|Lợi thế quy mô khác lợi thế phạm vi, học hỏi và hiệu ứng mạng; chi phí thấp không đảm bảo quyền lực thị trường.",
       "publication": "OpenStax — Production, Costs and Industry Structure",
       "url": "https://openstax.org/books/principles-economics-3e/pages/7-key-concepts-and-summary",
       "sourceType": "secondary",
-      "decision": ""
+      "decision": "",
+      "references": [
+        {
+          "title": "Syverson (2011), What Determines Productivity?",
+          "url": "https://pubs.aeaweb.org/doi/10.1257/jel.49.2.326",
+          "type": "Research review"
+        },
+        {
+          "title": "Chaney & Ossa, Market Size, Division of Labor, and Firm Productivity",
+          "url": "https://www.nber.org/papers/w18243",
+          "type": "Theoretical research"
+        }
+      ],
+      "related": [
+        "production-cost",
+        "classical"
+      ]
     },
     {
       "id": "perfect-competition",
@@ -746,14 +798,24 @@ window.CFA_RESEARCH_DATA={
       "mechanism": "Assume homogeneous products, linear inverse demand P=a−b(q1+q2), equal constant marginal costs c and unconstrained capacity. Each firm's output is a best response to its rival.|Giả định sản phẩm đồng nhất, cầu ngược tuyến tính P=a−b(q1+q2), chi phí cận biên c giống nhau và không giới hạn công suất. Sản lượng mỗi bên phản ứng tối ưu với đối thủ.",
       "formula": "qi=max(0,(a−c−bqj)/(2b)); symmetric qi*=(a−c)/(3b), a>c",
       "variables": "a=100,b=1,c=20: each produces 80/3≈26.67; total=53.33, price≈46.67; each profit before fixed costs≈711.11. Monopoly output=40.|a=100,b=1,c=20: mỗi bên sản xuất 80/3≈26,67; tổng=53,33, giá≈46,67; lợi nhuận trước định phí≈711,11 mỗi bên. Độc quyền có sản lượng=40.",
-      "evidence": "OpenStax describes strategic interdependence in oligopoly; the numeric equilibrium is theoretical, not an empirical estimate. Identifying real conduct needs data on demand and costs.|OpenStax mô tả phụ thuộc chiến lược trong độc quyền nhóm; cân bằng số là lý thuyết, không phải ước lượng thực nghiệm. Nhận dạng hành vi cần dữ liệu cầu và chi phí.",
+      "evidence": "Huck, Normann and Oechssler (2004) vary the number of participants in controlled symmetric linear Cournot markets. This permits comparison with predicted noncooperative quantities under common experimental conditions. Their study examines how the number of competitors relates to collusive behavior; it does not establish a universal real-world concentration threshold. Information, communication and cost asymmetries can change outcomes.|Huck, Normann và Oechssler (2004) thay đổi số người tham gia trong thị trường Cournot tuyến tính đối xứng có kiểm soát. Nhờ vậy so được sản lượng với dự đoán không hợp tác trong điều kiện thí nghiệm chung. Nghiên cứu xem số đối thủ liên hệ với hành vi thông đồng ra sao; không xác lập ngưỡng tập trung phổ quát ngoài thực tế. Thông tin, giao tiếp và bất đối xứng chi phí có thể đổi kết quả.",
       "application": "Stress-test capacity expansion when competitors also add production.|Kiểm tra kịch bản mở rộng công suất khi đối thủ cũng tăng sản lượng.",
       "criticism": "Price competition, differentiation, repeated interaction and capacity constraints can change equilibrium.|Cạnh tranh giá, khác biệt sản phẩm, tương tác lặp và hạn chế công suất có thể đổi cân bằng.",
       "publication": "OpenStax — Oligopoly (context)",
       "url": "https://openstax.org/books/principles-microeconomics-3e/pages/10-2-oligopoly",
       "sourceType": "secondary",
-      "references": [],
-      "decision": ""
+      "references": [
+        {
+          "title": "Huck, Normann & Oechssler (2004), Two are few and four are many",
+          "url": "https://www.sciencedirect.com/science/article/pii/S0167268103001380",
+          "type": "Experimental research"
+        }
+      ],
+      "decision": "",
+      "related": [
+        "stackelberg",
+        "experimental-economics"
+      ]
     },
     {
       "id": "public-goods",
@@ -947,14 +1009,29 @@ window.CFA_RESEARCH_DATA={
       "mechanism": "Assume homogeneous goods, P=a−b(qL+qF), identical constant marginal cost c, credible observable commitment and a>c, b>0. Solve the follower's best response, then substitute it into the leader's objective using backward induction.|Giả định hàng đồng nhất, P=a−b(qL+qF), chi phí cận biên c giống nhau, cam kết đáng tin và quan sát được, a>c, b>0. Giải phản ứng tối ưu bên theo sau rồi thế vào mục tiêu bên dẫn đầu bằng quy nạp ngược.",
       "formula": "qF(qL)=max(0,(a−c−bqL)/(2b)); qL*=(a−c)/(2b); qF*=(a−c)/(4b)",
       "variables": "a=100,b=1,c=20: leader=40, follower=20, price=40, profits=800 and 400 before fixed costs. Compare Cournot: each produces 26.67 and earns about 711.11. Leader gains here because commitment changes the follower response.|a=100,b=1,c=20: dẫn đầu=40, theo sau=20, giá=40, lợi nhuận=800 và 400 trước định phí. So Cournot: mỗi bên sản xuất 26,67 và lời khoảng 711,11. Bên dẫn đầu hưởng lợi do cam kết đổi phản ứng đối thủ.",
-      "evidence": "Yale lecture 14 derives the first-mover result and discusses commitment. This is a theoretical benchmark; empirical first-mover advantages vary and cannot be inferred from these numbers alone.|Bài giảng Yale 14 suy ra kết quả dẫn đầu và thảo luận cam kết. Đây là chuẩn lý thuyết; lợi thế dẫn đầu thực nghiệm thay đổi và không suy ra chỉ từ các con số này.",
+      "evidence": "Huck, Müller and Normann (2001) experimentally compare sequential and simultaneous quantity choices in duopoly markets. Their separate endogenous-timing experiment finds Stackelberg equilibria uncommon when firms choose when to commit, with simultaneous-choice outcomes occurring frequently. An imposed sequence of moves and an endogenous commitment game are different designs; a first mover is not automatically advantaged in every industry.|Huck, Müller và Normann (2001) so sánh thực nghiệm chọn sản lượng tuần tự và đồng thời trong thị trường hai doanh nghiệp. Thí nghiệm thời điểm nội sinh riêng cho thấy cân bằng Stackelberg hiếm khi doanh nghiệp tự chọn lúc cam kết, còn kết quả chọn đồng thời xuất hiện thường xuyên. Trình tự áp đặt và trò chơi cam kết nội sinh là hai thiết kế khác nhau; đi trước không tự động có lợi ở mọi ngành.",
       "application": "Assess irreversible capacity investment and competitor reaction in strategic capital budgeting.|Đánh giá đầu tư công suất khó đảo ngược và phản ứng đối thủ trong lập ngân sách vốn chiến lược.",
       "criticism": "Moving first is not universally beneficial; observability, credibility, uncertainty, capacity constraints and price competition matter.|Đi trước không luôn có lợi; khả năng quan sát, độ tin cậy, bất định, giới hạn công suất và cạnh tranh giá đều quan trọng.",
       "publication": "Yale Game Theory — Lecture 14",
       "url": "https://oyc.yale.edu/economics/econ-159/lecture-14",
       "sourceType": "secondary",
-      "references": [],
-      "decision": "The Capacity Bet"
+      "references": [
+        {
+          "title": "Huck, Müller & Normann (2001), Stackelberg Beats Cournot",
+          "url": "https://doi.org/10.1111/1468-0297.00658",
+          "type": "Experimental research"
+        },
+        {
+          "title": "To Commit or Not to Commit: Endogenous Timing in Experimental Duopoly Markets",
+          "url": "https://www.sciencedirect.com/science/article/pii/S0899825601908899",
+          "type": "Experimental research"
+        }
+      ],
+      "decision": "The Capacity Bet",
+      "related": [
+        "cournot",
+        "subgame-perfect"
+      ]
     },
     {
       "id": "marginal-utility",
@@ -1951,12 +2028,18 @@ window.CFA_RESEARCH_DATA={
       "mechanism": "Minimize variance for a target expected return subject to full investment and any trading constraints; retain the undominated portfolios. Correlation and covariance determine diversification, not just asset count. Distinguish the risky-asset frontier from a capital allocation line that includes a risk-free asset.|Tối thiểu phương sai cho lợi suất kỳ vọng mục tiêu với ràng buộc đầu tư đủ vốn và giao dịch; giữ các danh mục không bị chi phối. Tương quan và hiệp phương sai quyết định đa dạng hóa, không chỉ số tài sản. Phân biệt biên tài sản rủi ro với đường phân bổ vốn có tài sản phi rủi ro.",
       "formula": "min wᵀΣw subject to wᵀμ=μ*, 1ᵀw=1; additional constraints as needed",
       "variables": "Two risky assets have means 6% and 10%, volatilities 10% and 20%, correlation 0. At 50/50 weights, expected return=8%, volatility=√(.25×.01+.25×.04)=11.18%. Minimum-variance weights are 80% and 20%, giving return 6.8% and volatility 8.94%. These are hypothetical estimates, not forecasts.|Hai tài sản có lợi suất 6% và 10%, biến động 10% và 20%, tương quan 0. Trọng số 50/50 cho lợi suất 8%, biến động 11,18%. Trọng số phương sai tối thiểu 80% và 20%, lợi suất 6,8%, biến động 8,94%. Đây là giả định minh họa, không phải dự báo.",
-      "evidence": "Markowitz's 1952 paper develops the theoretical efficient-set criterion. Applying the frontier empirically requires estimating expected returns and covariances and testing portfolios out of sample; the optimum is conditional on those estimates.|Bài Markowitz 1952 xây tiêu chí tập hiệu quả lý thuyết. Ứng dụng thực nghiệm cần ước lượng lợi suất, hiệp phương sai và kiểm định ngoài mẫu; nghiệm tối ưu phụ thuộc các ước lượng.",
+      "evidence": "DeMiguel, Garlappi and Uppal (2009) compare 14 portfolio approaches across seven datasets with an equal-weight benchmark outside the estimation sample. No tested method consistently exceeds the benchmark across the studied risk-adjusted performance and turnover measures. This illustrates the cost of estimation error, not a refutation of Markowitz optimization with known inputs or a universal investment rule. Evaluation must account for trading costs, constraints and sample dependence.|DeMiguel, Garlappi và Uppal (2009) so 14 phương pháp danh mục trên bảy bộ dữ liệu với chuẩn tỷ trọng đều ngoài mẫu ước lượng. Không phương pháp thử nào liên tục vượt chuẩn theo các thước đo hiệu quả điều chỉnh rủi ro và vòng quay được nghiên cứu. Điều này minh họa chi phí sai số ước lượng, không bác bỏ tối ưu Markowitz với đầu vào đã biết hay xác lập quy tắc đầu tư phổ quát. Đánh giá cần xét phí giao dịch, ràng buộc và phụ thuộc mẫu.",
       "application": "Compare feasible portfolio allocations, concentration and risk budgets under identical constraints.|So sánh phân bổ danh mục khả thi, tập trung và ngân sách rủi ro dưới cùng ràng buộc.",
       "criticism": "Estimation error, unstable correlations, non-normal tails, costs and constraints can make optimized weights fragile.|Sai số ước lượng, tương quan bất ổn, rủi ro đuôi, chi phí và ràng buộc có thể làm trọng số tối ưu mong manh.",
       "publication": "Markowitz (1952), Portfolio Selection",
       "url": "https://doi.org/10.1111/j.1540-6261.1952.tb01525.x",
-      "references": [],
+      "references": [
+        {
+          "title": "DeMiguel, Garlappi & Uppal (2009), Optimal Versus Naive Diversification",
+          "url": "https://doi.org/10.1093/rfs/hhm075",
+          "type": "Out-of-sample research"
+        }
+      ],
       "related": [
         "portfolio",
         "cml",
@@ -2862,16 +2945,24 @@ window.CFA_RESEARCH_DATA={
       "mechanism": "Anchoring can operate through insufficient adjustment, selective accessibility or conversational inference. A relevant anchor can also be legitimate information; identifying bias requires comparison against an appropriate information benchmark. Randomly varying anchors helps isolate their effects.|Neo có thể hoạt động qua điều chỉnh thiếu, khả năng tiếp cận thông tin có chọn lọc hoặc suy luận hội thoại. Neo liên quan cũng có thể là thông tin hợp lệ; nhận dạng thiên lệch cần chuẩn thông tin phù hợp. Thay đổi neo ngẫu nhiên giúp tách tác động.",
       "formula": "Illustrative adjustment J=A+w(B−A), 0≤w≤1",
       "variables": "Initial anchor A=150, independent benchmark B=100, adjustment w=.6. Judgment J=120, still 20 above benchmark. With A=50 and same w, J=80. The linear rule is a teaching device, not a universal psychological law.|Neo A=150, chuẩn độc lập B=100, điều chỉnh w=0,6. Phán đoán J=120, vẫn cao hơn chuẩn 20. Với A=50 cùng w, J=80. Quy tắc tuyến tính là công cụ giảng dạy, không phải quy luật tâm lý phổ quát.",
-      "evidence": "Tversky and Kahneman (1974) describe adjustment from starting values in numerical judgment tasks. Such experiments support investigating anchor effects, but their magnitude and persistence depend on the task and information available.|Tversky và Kahneman (1974) mô tả điều chỉnh từ giá trị khởi đầu trong phán đoán số. Thí nghiệm hỗ trợ nghiên cứu hiệu ứng neo, nhưng độ lớn và độ bền tùy nhiệm vụ và thông tin.",
+      "evidence": "A 2021 meta-analysis of willingness-to-pay and willingness-to-accept experiments reviews anchoring in valuation tasks, including weaker results in later studies than early demonstrations. Anchor relevance and experimental design affect the interpretation. An arbitrary initial price may influence a valuation, but the magnitude should not be assumed constant across tasks, stakes or informed participants.|Tổng phân tích năm 2021 về thí nghiệm mức sẵn lòng trả và chấp nhận xem xét neo trong định giá, gồm kết quả yếu hơn ở nghiên cứu sau so với minh họa ban đầu. Mức liên quan của neo và thiết kế thí nghiệm ảnh hưởng diễn giải. Giá ban đầu tùy ý có thể ảnh hưởng định giá nhưng không giả định độ lớn cố định giữa nhiệm vụ, tiền cược hay người có thông tin.",
       "application": "Build independent valuation scenarios before reviewing prior target prices or management guidance; document justified changes in assumptions.|Xây kịch bản định giá độc lập trước khi xem giá mục tiêu cũ hay hướng dẫn quản lý; ghi thay đổi giả định có căn cứ.",
       "criticism": "An anchor may convey useful information. Expertise and incentives can change effects; not all persistence in forecasts is anchoring.|Neo có thể chứa thông tin hữu ích. Chuyên môn và động lực có thể đổi hiệu ứng; không phải mọi dự báo bền bỉ đều do neo.",
       "publication": "Tversky & Kahneman (1974), Judgment under Uncertainty: Heuristics and Biases",
       "url": "https://doi.org/10.1126/science.185.4157.1124",
-      "references": [],
+      "references": [
+        {
+          "title": "Anchoring in Economics: A Meta-Analysis of Studies on Willingness-To-Pay and Willingness-To-Accept (2021)",
+          "url": "https://www.sciencedirect.com/science/article/pii/S2214804320306728",
+          "type": "Meta-analysis"
+        }
+      ],
       "related": [
         "bounded-rationality",
         "behavioral-pricing",
-        "loss-aversion"
+        "loss-aversion",
+        "framing",
+        "experimental-economics"
       ],
       "cat": "behavior",
       "sourceType": "original",
@@ -3042,12 +3133,18 @@ window.CFA_RESEARCH_DATA={
       "mechanism": "A reference-dependent investor may prefer to realize a gain and delay acknowledging a loss. Taxes, rebalancing, belief revisions and realization utility can also affect sales. Compare realized gains and losses with their respective available opportunities rather than raw sale counts.|Nhà đầu tư phụ thuộc tham chiếu có thể thích hiện thực hóa lãi và trì hoãn thừa nhận lỗ. Thuế, tái cân bằng, cập nhật niềm tin và lợi ích hiện thực hóa cũng tác động bán. So lãi và lỗ hiện thực với cơ hội tương ứng thay vì số lượt bán thô.",
       "formula": "PGR=realized gains/(realized gains+paper gains); PLR=realized losses/(realized losses+paper losses)",
       "variables": "In illustrative counts, realized gains=30, paper gains=70, realized losses=10, paper losses=90. PGR=.30, PLR=.10, difference=.20 or 20 pp. Use a consistent definition of opportunities, and exclude zero denominators.|Trong số đếm minh họa, lãi hiện thực=30, lãi chưa hiện thực=70, lỗ hiện thực=10, lỗ chưa hiện thực=90. PGR=0,30, PLR=0,10, chênh=0,20 hay 20 điểm %. Dùng định nghĩa cơ hội nhất quán và loại mẫu số 0.",
-      "evidence": "Odean (1998) analyzes trading records from 10,000 brokerage accounts and finds a tendency toward realizing gains rather than losses. The sample and historical context limit extrapolation; it does not identify one unique psychological explanation.|Odean (1998) phân tích giao dịch từ 10.000 tài khoản môi giới và ghi nhận xu hướng hiện thực hóa lãi hơn lỗ. Mẫu và bối cảnh lịch sử giới hạn ngoại suy; không xác định một giải thích tâm lý duy nhất.",
+      "evidence": "Odean (1998) analyzes 10,000 brokerage accounts to compare realized gains and losses relative to opportunities to realize them. The result documents a selling asymmetry in that sample. Grinblatt and Keloharju (2001) study trading using Finnish investor records, considering gains and losses alongside other trading determinants. Neither observational design uniquely identifies loss aversion as the cause; taxes, portfolio rebalancing and expectations may also influence sales.|Odean (1998) phân tích 10.000 tài khoản môi giới để so lãi và lỗ đã hiện thực hóa tương đối với cơ hội hiện thực hóa. Kết quả ghi nhận bất đối xứng bán trong mẫu. Grinblatt và Keloharju (2001) nghiên cứu giao dịch bằng hồ sơ nhà đầu tư Phần Lan, xét lãi lỗ cùng yếu tố giao dịch khác. Không thiết kế quan sát nào nhận dạng duy nhất ngại lỗ là nguyên nhân; thuế, tái cân bằng và kỳ vọng cũng ảnh hưởng bán.",
       "application": "Review sell decisions against prospective fundamentals, opportunity cost and tax effects rather than purchase price alone.|Rà quyết định bán theo yếu tố cơ bản tương lai, chi phí cơ hội và thuế thay vì chỉ giá mua.",
       "criticism": "Tax-loss harvesting, rebalancing, beliefs about mean reversion and trading costs can alter the observed pattern. Prospect theory alone does not mechanically imply the disposition effect under every specification.|Thu hoạch lỗ thuế, tái cân bằng, niềm tin hồi quy trung bình và chi phí giao dịch có thể đổi mẫu. Lý thuyết triển vọng không tự suy ra hiệu ứng trong mọi đặc tả.",
       "publication": "Odean (1998), Are Investors Reluctant to Realize Their Losses?",
       "url": "https://doi.org/10.1111/0022-1082.00072",
-      "references": [],
+      "references": [
+        {
+          "title": "Grinblatt & Keloharju (2001), What Makes Investors Trade?",
+          "url": "https://doi.org/10.1111/0022-1082.00338",
+          "type": "Empirical research"
+        }
+      ],
       "related": [
         "loss-aversion",
         "mental-accounting",
@@ -3129,17 +3226,25 @@ window.CFA_RESEARCH_DATA={
       "mechanism": "Narratives provide memorable causal explanations and can coordinate attention or expectations. Diffusion can interact with prices, media incentives and observed economic outcomes. Epidemic-style models offer analogies for spread, not proof that narratives behave exactly like biological infections or cause every economic event.|Câu chuyện cung cấp giải thích nhân quả dễ nhớ và có thể phối hợp chú ý hay kỳ vọng. Lan truyền tương tác với giá, động lực truyền thông và kết quả kinh tế. Mô hình kiểu dịch tễ là phép tương tự cho lan truyền, không chứng minh câu chuyện giống lây nhiễm sinh học hay gây mọi sự kiện kinh tế.",
       "formula": "Illustrative narrative share = relevant mentions / total sampled documents; compare normalized shares over time",
       "variables": "A fixed sampling method yields 50 relevant mentions in 1,000 documents and later 120 in 2,000. Shares rise from 5% to 6%, a 1 pp or 20% relative increase, not 140%. Counts alone do not identify causal effects on spending or asset prices.|Phương pháp lấy mẫu cố định cho 50 đề cập liên quan trong 1.000 văn bản và sau đó 120 trong 2.000. Tỷ lệ tăng từ 5% lên 6%, tăng 1 điểm % hay 20% tương đối, không phải 140%. Số đếm không tự nhận dạng tác động nhân quả lên chi tiêu hay giá tài sản.",
-      "evidence": "Shiller (2017) uses historical examples and discusses narrative diffusion, including economic downturns and changing public stories. Historical text series are useful descriptive evidence but require identification strategies to separate cause from reaction.|Shiller (2017) dùng ví dụ lịch sử và bàn lan truyền câu chuyện, gồm suy thoái và chuyện công chúng thay đổi. Chuỗi văn bản lịch sử là bằng chứng mô tả hữu ích nhưng cần chiến lược nhận dạng để tách nguyên nhân khỏi phản ứng.",
+      "evidence": "Andre, Haaland, Roth, Wiederholt and Wohlfart (2026) survey over 10,000 US households and 100 academic experts about macroeconomic narratives during elevated inflation, using open-ended responses represented as directed acyclic graphs. This provides a systematic method for comparing stories and beliefs. A narrative graph is a representation of reported explanations, not proof that every stated causal link is true; model-based aggregate implications require additional assumptions.|Andre, Haaland, Roth, Wiederholt và Wohlfart (2026) khảo sát hơn 10.000 hộ Mỹ và 100 chuyên gia về câu chuyện vĩ mô trong giai đoạn lạm phát cao, biểu diễn câu trả lời mở bằng đồ thị có hướng không chu trình. Đây là phương pháp so sánh câu chuyện và niềm tin có hệ thống. Đồ thị câu chuyện biểu diễn giải thích được báo cáo, không chứng minh mỗi liên hệ nhân quả là đúng; hệ quả tổng hợp theo mô hình cần giả định thêm.",
       "application": "Track primary evidence separately from narrative prevalence; use normalized text indicators as scenario inputs, not standalone forecasts.|Theo dõi bằng chứng gốc riêng với độ phổ biến câu chuyện; dùng chỉ số văn bản chuẩn hóa làm đầu vào kịch bản, không dự báo độc lập.",
       "criticism": "Selection bias, changing language, reverse causality and ambiguous classification limit measurement. Popularity is not truth, and correlation with prices does not prove causal influence.|Thiên lệch chọn mẫu, ngôn ngữ thay đổi, nhân quả ngược và phân loại mơ hồ giới hạn đo lường. Phổ biến không phải sự thật, tương quan giá không chứng minh tác động nhân quả.",
       "publication": "Shiller (2017), Narrative Economics",
       "url": "https://www.nber.org/papers/w23075",
-      "references": [],
+      "references": [
+        {
+          "title": "Andre et al. (2026), Narratives about the Macroeconomy",
+          "url": "https://academic.oup.com/restud/advance-article/doi/10.1093/restud/rdag014/8489219",
+          "type": "Survey and model research"
+        }
+      ],
       "related": [
         "herd-behavior",
         "information-cascades",
         "adaptive-markets",
-        "behavioral-pricing"
+        "behavioral-pricing",
+        "rational-expectations",
+        "framing"
       ],
       "cat": "behavior",
       "sourceType": "original",
@@ -4616,7 +4721,7 @@ window.CFA_RESEARCH_DATA={
       "mechanism": "Credit restrictions, malnutrition or fixed start-up costs may prevent a household from reaching a higher-productivity opportunity. A dynamic trap requires persistent dependence on initial conditions, not simply observing poverty twice.|Hạn chế tín dụng, suy dinh dưỡng hoặc chi phí khởi nghiệp cố định có thể ngăn hộ tiếp cận cơ hội năng suất cao. Bẫy động cần sự phụ thuộc lâu dài vào điều kiện ban đầu, không chỉ quan sát nghèo hai lần.",
       "formula": "Illustrative wealth map wₜ₊₁ = 0.8wₜ+10 if wₜ<100; 0.8wₜ+40 otherwise",
       "variables": "Low fixed point is 50 and high fixed point is 200; starting at 90 yields 82, at 110 yields 128. A one-time transfer crossing the threshold may change trajectory in this toy map. No empirical threshold is asserted.|Điểm cố định thấp 50, cao 200; bắt đầu 90 cho 82, bắt đầu 110 cho 128. Chuyển giao một lần vượt ngưỡng có thể đổi quỹ đạo trong mô hình minh họa. Không khẳng định ngưỡng thực nghiệm.",
-      "evidence": "Kraay and McKenzie review multiple proposed trap mechanisms and find that evidence varies by setting; persistent low income can also reflect low returns without multiple equilibria.|Kraay và McKenzie tổng quan nhiều cơ chế bẫy và cho thấy bằng chứng khác nhau theo bối cảnh; thu nhập thấp kéo dài cũng có thể do lợi suất thấp mà không có nhiều cân bằng.",
+      "evidence": "Kraay and McKenzie review heterogeneous evidence for poverty-trap mechanisms. Balboni et al. (2022) study a randomized asset transfer in rural Bangladesh and follow 6,000 initially very poor households over 11 years. They report evidence consistent with an initial asset threshold separating accumulation and occupational trajectories. The result supports a trap mechanism in this setting, not a universal threshold across countries or households; the threshold interpretation also depends on model and measurement choices.|Kraay và McKenzie tổng quan bằng chứng khác nhau về cơ chế bẫy nghèo. Balboni và cộng sự (2022) nghiên cứu chuyển giao tài sản ngẫu nhiên ở nông thôn Bangladesh và theo dõi 6.000 hộ ban đầu rất nghèo trong 11 năm. Họ ghi nhận bằng chứng phù hợp ngưỡng tài sản ban đầu phân tách quỹ đạo tích lũy và nghề nghiệp. Kết quả hỗ trợ cơ chế bẫy trong bối cảnh này, không phải ngưỡng phổ quát giữa quốc gia hay hộ; diễn giải ngưỡng còn tùy mô hình và đo lường.",
       "application": "Test targeted capital, nutrition or credit interventions against a credible counterfactual; measure persistence after support ends.|Kiểm định hỗ trợ vốn, dinh dưỡng hoặc tín dụng có mục tiêu với đối chứng đáng tin cậy; đo tính bền vững sau khi hỗ trợ kết thúc.",
       "criticism": "Thresholds can be heterogeneous, temporary or absent; selection and regression to the mean can mimic a trap. Transfers need not be cost-effective everywhere.|Ngưỡng có thể khác nhau, tạm thời hoặc không tồn tại; lựa chọn mẫu và hồi quy về trung bình có thể giả dạng bẫy. Chuyển giao không nhất thiết hiệu quả chi phí ở mọi nơi.",
       "publication": "Kraay & McKenzie (2014), Do Poverty Traps Exist? Assessing the Evidence",
@@ -4630,7 +4735,13 @@ window.CFA_RESEARCH_DATA={
         "consumption-poverty",
         "cumulative-causation"
       ],
-      "references": [],
+      "references": [
+        {
+          "title": "Balboni et al. (2022), Why Do People Stay Poor?",
+          "url": "https://www.nber.org/papers/w29340",
+          "type": "Randomized transfer and longitudinal research"
+        }
+      ],
       "decision": ""
     },
     {
@@ -5193,7 +5304,7 @@ window.CFA_RESEARCH_DATA={
       "mechanism": "In sharp RDD, treatment assignment jumps deterministically at a running-variable cutoff. If potential outcome conditional means are continuous there and no other discontinuity changes outcomes, the observed jump identifies a local causal effect. Fuzzy RDD uses the outcome jump divided by the treatment-probability jump under additional IV assumptions.|RDD sắc: phân bổ điều trị nhảy tất định tại ngưỡng biến chạy. Nếu kỳ vọng kết quả tiềm năng có điều kiện liên tục tại đó và không có gián đoạn khác đổi kết quả, bước nhảy quan sát nhận dạng tác động nhân quả cục bộ. RDD mờ chia bước nhảy kết quả cho bước nhảy xác suất điều trị dưới giả định IV bổ sung.",
       "formula": "Sharp RDD τ=limₓ↓c E(Y|X=x)−limₓ↑c E(Y|X=x)",
       "variables": "Fitted limits just above cutoff=82 and below=76: jump=6 units. If treatment uptake instead jumps from .2 to .8, fuzzy Wald ratio=6/.6=10 under its assumptions. These are fitted limits, not arbitrary group averages.|Giới hạn khớp ngay trên ngưỡng=82 và dưới=76: nhảy=6 đơn vị. Nếu tỷ lệ nhận thay vào đó nhảy từ 0,2 lên 0,8, tỷ số Wald mờ=6/0,6=10 dưới giả định tương ứng. Đây là giới hạn khớp, không phải trung bình nhóm tùy ý.",
-      "evidence": "World Bank's guide covers threshold-based designs as a separate identification strategy. Practical credibility depends on institutional knowledge and diagnostics, not just an apparent jump.|Hướng dẫn World Bank trình bày thiết kế ngưỡng như chiến lược nhận dạng riêng. Độ tin cậy thực tế phụ thuộc hiểu thể chế và chẩn đoán, không chỉ bước nhảy nhìn thấy.",
+      "evidence": "Lee and Lemieux (2010) review the theoretical basis, validity conditions and estimation choices of regression discontinuity. Their guide explains how behavior around eligibility cutoffs may undermine comparisons, and why bandwidth and functional-form choices matter. It is a methods review, not a numerical treatment effect; a credible application must defend continuity and examine potential sorting and simultaneous policy changes.|Lee và Lemieux (2010) tổng quan cơ sở lý thuyết, điều kiện hợp lệ và lựa chọn ước lượng hồi quy gián đoạn. Hướng dẫn giải thích hành vi quanh ngưỡng có thể làm suy yếu so sánh và vì sao băng thông, dạng hàm quan trọng. Đây là tổng quan phương pháp, không phải tác động điều trị định lượng; ứng dụng đáng tin cần bảo vệ tính liên tục, xem khả năng sắp xếp và thay đổi chính sách đồng thời.",
       "application": "Assess scholarship, tax or subsidy thresholds using local fits, bandwidth sensitivity and predetermined covariate checks.|Đánh giá ngưỡng học bổng, thuế hoặc trợ cấp bằng khớp cục bộ, độ nhạy băng thông và kiểm tra biến định trước.",
       "criticism": "Manipulation, other policies at the same cutoff, sparse observations and inappropriate bandwidth or polynomial choices threaten inference; estimates are local.|Thao túng, chính sách khác cùng ngưỡng, ít quan sát và chọn băng thông hoặc đa thức không phù hợp đe dọa suy luận; ước lượng mang tính cục bộ.",
       "publication": "World Bank — Impact Evaluation in Practice, chapter 6",
@@ -5204,7 +5315,13 @@ window.CFA_RESEARCH_DATA={
         "rct",
         "ols"
       ],
-      "references": [],
+      "references": [
+        {
+          "title": "Lee & Lemieux (2010), Regression Discontinuity Designs in Economics",
+          "url": "https://www.nber.org/papers/w14723",
+          "type": "Methods review"
+        }
+      ],
       "decision": ""
     },
     {
@@ -5405,7 +5522,7 @@ window.CFA_RESEARCH_DATA={
       "mechanism": "A higher net wage raises the opportunity cost of leisure, encouraging work through substitution; if leisure is normal, higher purchasing power can encourage leisure through the income effect. Participation is an extensive margin; hours conditional on working are an intensive margin.|Lương ròng cao hơn tăng chi phí cơ hội nghỉ ngơi, khuyến khích làm việc qua thay thế; nếu nghỉ ngơi là hàng hóa thông thường, sức mua cao hơn có thể khuyến khích nghỉ qua hiệu ứng thu nhập. Tham gia là biên mở rộng; số giờ khi làm là biên chuyên sâu.",
       "formula": "C=w(T−ℓ)+Y₀; interior optimum MRS(ℓ,C)=w",
       "variables": "With T=16 discretionary hours, Y₀=40 and w=15, working 8 hours gives consumption budget 160; working 6 gives 130. At w=20, working 6 gives 160. These are feasible budgets, not optimal choices without preferences.|Với T=16 giờ tùy ý, Y₀=40 và w=15, làm 8 giờ cho ngân sách 160; làm 6 giờ cho 130. Tại w=20, làm 6 giờ cho 160. Đây là ngân sách khả thi, không phải lựa chọn tối ưu nếu chưa biết sở thích.",
-      "evidence": "OpenStax illustrates the competing income and substitution effects in labor-leisure choice. Elasticities differ across populations and between participation and hours.|OpenStax minh họa hai hiệu ứng đối nghịch trong lựa chọn lao động-nghỉ ngơi. Độ co giãn khác giữa dân số và giữa tham gia với số giờ.",
+      "evidence": "Chetty (2012) synthesizes labor-supply evidence allowing for optimization frictions and reports pooled compensated (Hicksian) elasticities of 0.33 for hours conditional on employment and 0.25 for participation after accounting for frictions. These are study-specific synthesis estimates, not uncompensated or Frisch elasticities, and cannot be applied mechanically to a particular workforce. Responses vary with institutions, adjustment costs and the population studied.|Chetty (2012) tổng hợp bằng chứng cung lao động có xét ma sát tối ưu và báo độ co giãn bù đắp (Hicksian) gộp 0,33 cho số giờ khi có việc và 0,25 cho tham gia sau khi xét ma sát. Đây là ước lượng tổng hợp riêng nghiên cứu, không phải độ co giãn không bù đắp hay Frisch, và không áp máy móc cho lực lượng lao động cụ thể. Phản ứng thay đổi theo thể chế, chi phí điều chỉnh và dân số.",
       "application": "Assess net wages, childcare costs, benefits withdrawal, scheduling flexibility and labor participation when forecasting staffing.|Đánh giá lương ròng, chi phí chăm trẻ, giảm trợ cấp, linh hoạt lịch và tham gia lao động khi dự báo nhân sự.",
       "criticism": "Unpaid caregiving is not simply leisure; fixed work schedules, household bargaining, taxes and constraints can make the smooth interior solution unrealistic.|Chăm sóc không lương không chỉ là nghỉ ngơi; lịch cố định, thương lượng hộ, thuế và ràng buộc có thể làm nghiệm nội trơn không thực tế.",
       "publication": "OpenStax — Indifference Curves, labor-leisure choice",
@@ -5416,9 +5533,16 @@ window.CFA_RESEARCH_DATA={
         "elasticity",
         "human-capital",
         "gender-earnings-gap",
-        "heckman-selection"
+        "heckman-selection",
+        "labor-monopsony"
       ],
-      "references": [],
+      "references": [
+        {
+          "title": "Chetty (2012), Bounds on Elasticities With Optimization Frictions",
+          "url": "https://doi.org/10.3982/ECTA9043",
+          "type": "Research synthesis"
+        }
+      ],
       "decision": ""
     },
     {
