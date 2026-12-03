@@ -2168,6 +2168,298 @@ window.CFA_RESEARCH_DATA={
       "cat": "finance",
       "sourceType": "original",
       "decision": ""
+    },
+    {
+      "id": "agency",
+      "title": "Agency Theory in Corporate Finance|Lý thuyết đại diện trong tài chính doanh nghiệp",
+      "author": "Michael Jensen; William Meckling",
+      "year": 1976,
+      "nobel": null,
+      "summary": "Delegating decisions can create conflicts between managers, shareholders and creditors when their objectives differ.|Ủy quyền quyết định có thể gây xung đột giữa quản lý, cổ đông và chủ nợ khi mục tiêu khác nhau.",
+      "mechanism": "With costly monitoring and imperfect contracts, managers may consume private benefits or avoid valuable risky projects; shareholders may also shift risk to creditors. Monitoring, bonding and incentive design reduce some conflicts but consume resources. Agency cost includes remaining value losses, not only explicit expenses.|Khi giám sát tốn kém và hợp đồng không hoàn hảo, quản lý có thể hưởng lợi riêng hoặc tránh dự án rủi ro có giá trị; cổ đông cũng có thể chuyển rủi ro sang chủ nợ. Giám sát, cam kết và thiết kế động lực giảm xung đột nhưng tốn nguồn lực. Chi phí đại diện gồm tổn thất giá trị còn lại, không chỉ chi phí trực tiếp.",
+      "formula": "Agency cost = monitoring expenditure + bonding expenditure + residual loss (consistent present values)",
+      "variables": "A governance arrangement costs 3 in monitoring, 2 in bonding and leaves a residual value loss of 4. Total agency cost=9. An alternative raises monitoring to 5 but reduces residual loss to 1, holding bonding fixed: total=8, an improvement of 1.|Một cơ chế quản trị tốn 3 giám sát, 2 cam kết và tổn thất giá trị còn lại 4. Tổng chi phí=9. Phương án khác tăng giám sát lên 5, giảm tổn thất còn 1, giữ cam kết: tổng=8, cải thiện 1.",
+      "evidence": "Ang, Cole and Lin (2000) compare agency-cost proxies across ownership and management structures using a sole owner-manager benchmark. Proxy choice and ownership endogeneity limit causal interpretation.|Ang, Cole và Lin (2000) so sánh đại diện chi phí đại diện giữa cấu trúc sở hữu và quản lý với chuẩn chủ sở hữu duy nhất kiêm quản lý. Lựa chọn biến đại diện và tính nội sinh sở hữu giới hạn diễn giải nhân quả.",
+      "application": "Analyze incentive pay, related-party transactions, debt covenants and governance quality when valuing firms; distinguish cash expenses from opportunity losses.|Phân tích lương thưởng, giao dịch bên liên quan, điều khoản nợ và chất lượng quản trị khi định giá; phân biệt chi tiền với tổn thất cơ hội.",
+      "criticism": "Agency costs are not directly observable in full; stewardship, reputation and heterogeneous objectives may alter predictions. Contract theory is broader than the Jensen–Meckling formulation.|Không quan sát đầy đủ chi phí đại diện; tinh thần quản lý có trách nhiệm, danh tiếng và mục tiêu khác nhau có thể đổi dự đoán. Lý thuyết hợp đồng rộng hơn khung Jensen–Meckling.",
+      "publication": "Jensen & Meckling (1976), Theory of the Firm: Managerial Behavior, Agency Costs and Ownership Structure",
+      "url": "https://doi.org/10.1016/0304-405X%2876%2990026-X",
+      "references": [
+        {
+          "title": "Ang, Cole & Lin (2000), Agency Costs and Ownership Structure",
+          "url": "https://onlinelibrary.wiley.com/doi/10.1111/0022-1082.00201",
+          "type": "Empirical study"
+        }
+      ],
+      "related": [
+        "firm-theory",
+        "coase",
+        "tradeoff",
+        "pecking-order"
+      ],
+      "cat": "finance",
+      "sourceType": "original",
+      "decision": ""
+    },
+    {
+      "id": "tobin-q",
+      "title": "Tobin’s q Theory of Investment|Lý thuyết đầu tư q của Tobin",
+      "author": "James Tobin; Fumio Hayashi",
+      "year": 1969,
+      "nobel": 1981,
+      "summary": "The ratio of an additional unit of installed capital's shadow value to its acquisition cost can guide investment under adjustment-cost assumptions.|Tỷ số giá trị bóng của một đơn vị vốn lắp đặt tăng thêm so với chi phí mua có thể định hướng đầu tư dưới giả định chi phí điều chỉnh.",
+      "mechanism": "Marginal q governs investment incentives in canonical models: a unit of installed capital worth more than its purchase cost creates an incentive to invest, with adjustment costs moderating the response. Average Q uses market valuation relative to replacement cost. Their equality requires restrictive conditions, such as those in Hayashi's competitive constant-returns benchmark.|q cận biên chi phối động lực đầu tư trong mô hình chuẩn: đơn vị vốn lắp đặt có giá trị cao hơn chi phí mua tạo động lực đầu tư, chi phí điều chỉnh làm dịu phản ứng. Q bình quân dùng định giá thị trường so với chi phí thay thế. Hai đại lượng bằng nhau cần điều kiện chặt như chuẩn cạnh tranh lợi suất không đổi theo quy mô của Hayashi.",
+      "formula": "Average Q≈market value of operating assets/replacement cost; marginal q=shadow value of incremental capital/unit acquisition cost",
+      "variables": "Operating assets valued at 150 against replacement cost 120 give average Q=1.25. If an additional capital unit is worth 110 and costs 100 before adjustment costs, marginal q=1.10. A market Q above one does not itself prove every proposed project has positive NPV.|Tài sản hoạt động định giá 150, chi phí thay thế 120 cho Q bình quân=1,25. Đơn vị vốn tăng thêm đáng giá 110, chi phí 100 trước chi phí điều chỉnh cho q cận biên=1,10. Q thị trường trên một không tự chứng minh mọi dự án có NPV dương.",
+      "evidence": "A Federal Reserve staff study, Valuation, Investment and the Pure Profit Share (2004), finds its estimated monopoly-rent component explains only a small share of Q fluctuations and minimally changes the investment relationship. Average Q can be a noisy proxy.|Nghiên cứu Fed Valuation, Investment and the Pure Profit Share (2004) cho thấy thành phần địa tô độc quyền ước lượng chỉ giải thích phần nhỏ dao động Q và thay đổi ít quan hệ đầu tư. Q bình quân có thể là biến đại diện nhiễu.",
+      "application": "Compare valuation to replacement-cost estimates and analyze capex incentives while controlling for intangible assets, monopoly rents and adjustment costs.|So định giá với chi phí thay thế ước lượng và phân tích động lực capex, xét tài sản vô hình, địa tô độc quyền và chi phí điều chỉnh.",
+      "criticism": "Replacement cost and marginal shadow values are hard to observe. Market power, taxes, financing constraints and gestation lags weaken the average-Q interpretation.|Chi phí thay thế và giá trị bóng cận biên khó quan sát. Quyền lực thị trường, thuế, hạn chế tài trợ và độ trễ xây dựng làm yếu diễn giải Q bình quân.",
+      "publication": "Hayashi (1982), Tobin's Marginal q and Average q: A Neoclassical Interpretation",
+      "url": "https://doi.org/10.2307/1912538",
+      "references": [
+        {
+          "title": "Federal Reserve — Valuation, Investment and the Pure Profit Share",
+          "url": "https://www.federalreserve.gov/econres/feds/valuation-investment-and-the-pure-profit-share.htm",
+          "type": "Empirical study"
+        }
+      ],
+      "related": [
+        "firm-theory",
+        "efficient-frontier",
+        "modigliani-miller"
+      ],
+      "cat": "finance",
+      "sourceType": "original",
+      "decision": ""
+    },
+    {
+      "id": "microstructure",
+      "title": "Market Microstructure|Cấu trúc vi mô thị trường tài chính",
+      "author": "Lawrence Glosten; Paul Milgrom; Albert Kyle and others",
+      "year": 1985,
+      "nobel": null,
+      "summary": "Trading rules, information and dealer or order-book mechanisms determine how transactions become prices.|Quy tắc giao dịch, thông tin và cơ chế nhà tạo lập hoặc sổ lệnh xác định giao dịch chuyển thành giá thế nào.",
+      "mechanism": "In the Glosten–Milgrom benchmark, a competitive risk-neutral dealer conditions quotes on order direction because informed traders may know fundamental value better. Buy orders raise conditional expected value and sell orders lower it. Real spreads can also compensate inventory risk, operating costs and limited competition.|Trong chuẩn Glosten–Milgrom, nhà tạo lập cạnh tranh trung lập rủi ro đặt giá theo hướng lệnh vì người giao dịch có thông tin có thể biết giá trị cơ bản tốt hơn. Lệnh mua tăng giá trị kỳ vọng có điều kiện, lệnh bán giảm nó. Spread thực còn bù rủi ro tồn kho, chi phí hoạt động và cạnh tranh hạn chế.",
+      "formula": "Midquote=(ask+bid)/2; relative quoted spread=(ask−bid)/midquote; effective spread=2×|trade price−prevailing midpoint|",
+      "variables": "Bid=99, ask=101, midpoint=100, quoted spread=2 or 2%. A buy executed at 100.5 has effective spread=1 or 1% of the midpoint. Execution at the quote is not guaranteed for large quantities.|Bid=99, ask=101, điểm giữa=100, spread niêm yết=2 hay 2%. Lệnh mua thực hiện tại 100,5 có spread hiệu lực=1 hay 1% điểm giữa. Không bảo đảm thực hiện theo báo giá cho khối lượng lớn.",
+      "evidence": "Glosten and Milgrom (1985) derive implications of adverse selection for quotes and transaction-price behavior. Their model predicts a spread even without inventory costs; identifying its components requires trade and quote data, not just a daily close.|Glosten và Milgrom (1985) suy ra tác động lựa chọn bất lợi đến báo giá và giá giao dịch. Mô hình dự đoán spread dù không có chi phí tồn kho; nhận dạng thành phần cần dữ liệu lệnh và báo giá, không chỉ giá đóng cửa.",
+      "application": "Assess execution costs, order size, market depth and implementation shortfall when evaluating realized portfolio performance.|Đánh giá chi phí thực hiện, cỡ lệnh, độ sâu và chênh lệch thực hiện khi đánh giá hiệu quả danh mục thực.",
+      "criticism": "Venue fragmentation, latency, auctions, hidden orders and inventory risk complicate stylized dealer models. Spread alone does not measure all liquidity costs.|Phân mảnh sàn, độ trễ, đấu giá, lệnh ẩn và rủi ro tồn kho làm phức tạp mô hình nhà tạo lập. Spread không đo hết chi phí thanh khoản.",
+      "publication": "Glosten & Milgrom (1985), Bid, Ask and Transaction Prices in a Specialist Market with Heterogeneously Informed Traders",
+      "url": "https://www.sciencedirect.com/science/article/pii/0304405X85900443",
+      "references": [
+        {
+          "title": "Columbia Business School — publication record",
+          "url": "https://business.columbia.edu/faculty/research/bid-ask-and-transaction-prices-specialist-market-heterogeneously-informed-traders",
+          "type": "Bibliographic reference"
+        }
+      ],
+      "related": [
+        "lemons",
+        "emh",
+        "market-funding-liquidity"
+      ],
+      "cat": "finance",
+      "sourceType": "original",
+      "decision": ""
+    },
+    {
+      "id": "merton-credit",
+      "title": "Merton Structural Credit Risk Model|Mô hình rủi ro tín dụng cấu trúc Merton",
+      "author": "Robert C. Merton",
+      "year": 1974,
+      "nobel": null,
+      "summary": "Equity resembles a call option on firm assets when a single zero-coupon debt obligation matures and shareholders have limited liability.|Vốn cổ phần giống quyền chọn mua trên tài sản doanh nghiệp khi một khoản nợ zero-coupon đáo hạn và cổ đông có trách nhiệm hữu hạn.",
+      "mechanism": "In the stylized model, asset value follows a lognormal diffusion. At maturity, creditors receive min(VT,F) and shareholders max(VT−F,0). Default occurs at maturity if assets are below promised debt face value. Under the pricing measure, default probability uses the risk-free drift; physical probability requires an estimated physical drift. Market equity and volatility may be used to infer unobservable asset value and volatility.|Trong mô hình giản lược, giá trị tài sản tuân khuếch tán lognormal. Khi đáo hạn, chủ nợ nhận min(VT,F), cổ đông nhận max(VT−F,0). Vỡ nợ tại đáo hạn nếu tài sản thấp hơn mệnh giá nợ. Xác suất theo thước đo định giá dùng độ trôi phi rủi ro; xác suất thực cần ước lượng độ trôi thực. Vốn cổ phần và biến động thị trường có thể dùng suy ra tài sản và biến động tài sản không quan sát được.",
+      "formula": "E=VN(d₁)−Fe^(−rT)N(d₂); risky debt=V−E; Q(default)=N(−d₂); d₂=[ln(V/F)+(r−σV²/2)T]/(σV√T)",
+      "variables": "V=100,F=80,T=1,r=5%,σV=20%, no payouts: d₂≈1.2657, risk-neutral default probability≈10.28%. If assets at maturity are 60, debt receives 60 and equity zero; if 120, debt receives 80 and equity 40. These are not estimated real default probabilities.|V=100,F=80,T=1,r=5%,σV=20%, không phân phối: d₂≈1,2657, xác suất vỡ nợ trung lập rủi ro≈10,28%. Nếu tài sản đáo hạn 60, nợ nhận 60, cổ phần 0; nếu 120, nợ nhận 80, cổ phần 40. Đây không phải xác suất thực ước lượng.",
+      "evidence": "Bharath and Shumway (2008) evaluate default forecasts and compare Merton distance-to-default with simpler specifications. The study motivates checking incremental predictive performance rather than assuming structural complexity improves forecasts.|Bharath và Shumway (2008) đánh giá dự báo vỡ nợ và so khoảng cách vỡ nợ Merton với đặc tả đơn giản hơn. Nghiên cứu thúc đẩy kiểm tra giá trị dự báo tăng thêm thay vì mặc định độ phức tạp cải thiện dự báo.",
+      "application": "Use asset coverage, debt maturity and volatility scenarios to analyze credit sensitivity; distinguish physical default estimates from pricing probabilities.|Dùng kịch bản bảo đảm tài sản, kỳ hạn nợ và biến động để phân tích độ nhạy tín dụng; phân biệt xác suất vỡ nợ thực và định giá.",
+      "criticism": "Real firms have multiple debt classes, early default, payouts, covenant triggers, jumps and uncertain asset volatility. Recovery and default dynamics may differ sharply from the benchmark.|Doanh nghiệp có nhiều lớp nợ, vỡ nợ sớm, phân phối, điều khoản kích hoạt, bước nhảy và biến động tài sản bất định. Thu hồi và động lực vỡ nợ có thể khác chuẩn.",
+      "publication": "Merton (1974), On the Pricing of Corporate Debt: The Risk Structure of Interest Rates",
+      "url": "https://onlinelibrary.wiley.com/doi/10.1111/j.1540-6261.1974.tb03058.x",
+      "references": [
+        {
+          "title": "Bharath & Shumway (2008), Forecasting Default with the Merton Distance to Default Model",
+          "url": "https://doi.org/10.1093/rfs/hhn044",
+          "type": "Empirical study"
+        }
+      ],
+      "related": [
+        "bsm",
+        "financial-accelerator",
+        "minsky",
+        "tradeoff"
+      ],
+      "cat": "finance",
+      "sourceType": "original",
+      "decision": ""
+    },
+    {
+      "id": "financial-intermediation",
+      "title": "Financial Intermediation & Delegated Monitoring|Trung gian tài chính và giám sát ủy quyền",
+      "author": "Douglas Diamond",
+      "year": 1984,
+      "nobel": 2022,
+      "summary": "Intermediaries may lower information and contracting costs by monitoring borrowers on behalf of dispersed savers.|Trung gian có thể giảm chi phí thông tin và hợp đồng bằng giám sát người vay thay cho người tiết kiệm phân tán.",
+      "mechanism": "Direct lenders can duplicate costly monitoring. A delegated monitor pools loans and can exploit diversification to reduce the incentive cost of making its own promises credible. Intermediation may also provide maturity and liquidity transformation, which are separate mechanisms from delegated monitoring.|Người cho vay trực tiếp có thể lặp giám sát tốn kém. Bên giám sát ủy quyền gộp khoản vay và tận dụng đa dạng hóa để giảm chi phí động lực nhằm bảo đảm cam kết của mình đáng tin. Trung gian còn có thể chuyển đổi kỳ hạn và thanh khoản, là cơ chế riêng với giám sát ủy quyền.",
+      "formula": "Illustration: net cost saving = duplicated direct monitoring cost − delegated monitoring and delegation costs",
+      "variables": "Ten lenders would each spend 2 monitoring the same borrower, total 20. A bank monitors for 2 and incurs delegation costs of 5, total 7. Savings=13 under these hypothetical costs; the example is not Diamond's full diversification model.|Mười người cho vay mỗi người tốn 2 giám sát cùng người vay, tổng 20. Ngân hàng giám sát tốn 2 và chi phí ủy quyền 5, tổng 7. Tiết kiệm=13 theo giả định; không phải mô hình đa dạng hóa đầy đủ của Diamond.",
+      "evidence": "Diamond (1984) formally explains why delegation can reduce monitoring costs. The RBA's 1992 research discussion situates this mechanism in resource allocation. Quantifying savings requires evidence on loan monitoring and incentive costs; the theory is not a measured universal cost reduction.|Diamond (1984) giải thích hình thức vì sao ủy quyền giảm chi phí giám sát. Thảo luận nghiên cứu RBA 1992 đặt cơ chế trong phân bổ nguồn lực. Định lượng tiết kiệm cần dữ liệu giám sát và chi phí động lực; lý thuyết không phải mức giảm phổ quát đo được.",
+      "application": "Examine bank underwriting, portfolio diversification, monitoring capacity and funding structure separately from headline interest margins.|Xem thẩm định tín dụng, đa dạng hóa danh mục, năng lực giám sát và cấu trúc vốn ngân hàng riêng với biên lãi công bố.",
+      "criticism": "Correlated defaults, conflicts within the intermediary, market power and costly supervision can erode benefits. Delegation does not eliminate runs or credit risk.|Vỡ nợ tương quan, xung đột nội bộ, quyền lực thị trường và giám sát tốn kém có thể xói mòn lợi ích. Ủy quyền không loại bỏ rút tiền hàng loạt hay rủi ro tín dụng.",
+      "publication": "Diamond (1984), Financial Intermediation and Delegated Monitoring",
+      "url": "https://academic.oup.com/restud/article-abstract/51/3/393/1545858",
+      "references": [
+        {
+          "title": "Reserve Bank of Australia — Financial system, knowledge and growth",
+          "url": "https://www.rba.gov.au/publications/rdp/1992/9213/role-of-the-financial-system-in-knowledge-accumulation-and-growth.html",
+          "type": "Research context"
+        }
+      ],
+      "related": [
+        "bankrun",
+        "agency",
+        "credit-rationing",
+        "coase"
+      ],
+      "cat": "finance",
+      "sourceType": "original",
+      "decision": ""
+    },
+    {
+      "id": "credit-rationing",
+      "title": "Credit Rationing|Hạn chế cấp tín dụng",
+      "author": "Joseph Stiglitz; Andrew Weiss",
+      "year": 1981,
+      "nobel": 2001,
+      "summary": "In imperfect-information credit markets, raising loan rates need not clear excess demand because borrower composition or behavior may change.|Trong thị trường tín dụng thông tin không hoàn hảo, tăng lãi vay không nhất thiết xóa dư cầu vì thành phần hoặc hành vi người vay có thể đổi.",
+      "mechanism": "Higher contractual rates can deter safer borrowers or encourage riskier projects, reducing expected lender return despite higher promised interest. A bank may prefer a rate below the market-clearing rate and deny some observationally similar applicants. Distinguish equilibrium rationing from regulation or temporary funding shortages.|Lãi hợp đồng cao có thể làm người vay an toàn rời đi hoặc khuyến khích dự án rủi ro hơn, giảm lợi tức kỳ vọng chủ nợ dù lãi cam kết cao. Ngân hàng có thể chọn lãi dưới mức cân bằng cung cầu và từ chối một số người vay quan sát tương tự. Phân biệt hạn chế cân bằng với quy định hay thiếu vốn tạm thời.",
+      "formula": "Illustrative expected gross repayment=p×(1+i)L+(1−p)×recovery",
+      "variables": "For L=100 and zero recovery, at i=10% with repayment probability .95, expected repayment=104.5. At i=20% and probability .80, expected repayment=96. Higher quoted interest reduces expected repayment in this example; probabilities are assumed, not estimated.|Với L=100, thu hồi 0, i=10% và xác suất trả .95 cho kỳ vọng trả=104,5. i=20% và xác suất .80 cho kỳ vọng=96. Lãi niêm yết cao giảm kỳ vọng trả trong ví dụ; xác suất giả định, không ước lượng.",
+      "evidence": "Stiglitz and Weiss (1981) provide an equilibrium mechanism; their later macroeconomic work explores policy transmission under rationing. Identifying empirical rationing requires data on applications, denials, borrower risk and credit terms; observed low loan growth alone is insufficient.|Stiglitz và Weiss (1981) cung cấp cơ chế cân bằng; nghiên cứu vĩ mô về sau xét truyền dẫn chính sách khi hạn chế tín dụng. Nhận dạng thực nghiệm cần dữ liệu hồ sơ, từ chối, rủi ro và điều kiện vay; tăng trưởng tín dụng thấp không đủ.",
+      "application": "Model financing availability separately from quoted borrowing costs in corporate liquidity and macro stress scenarios.|Mô hình hóa khả năng tiếp cận vốn riêng với chi phí vay niêm yết trong kịch bản thanh khoản doanh nghiệp và vĩ mô.",
+      "criticism": "Collateral, screening, relationship lending, risk-based pricing and competition can mitigate rationing. The mechanism is conditional on information and contract assumptions.|Tài sản bảo đảm, sàng lọc, quan hệ tín dụng, định giá theo rủi ro và cạnh tranh có thể giảm hạn chế. Cơ chế phụ thuộc giả định thông tin và hợp đồng.",
+      "publication": "Stiglitz & Weiss (1981), Credit Rationing in Markets with Imperfect Information",
+      "url": "https://doi.org/10.2307/1802787",
+      "references": [
+        {
+          "title": "Stiglitz & Weiss — Macro-Economic Equilibrium and Credit Rationing",
+          "url": "https://www.nber.org/papers/w2164",
+          "type": "Theoretical extension"
+        }
+      ],
+      "related": [
+        "lemons",
+        "financial-intermediation",
+        "financial-accelerator",
+        "agency"
+      ],
+      "cat": "finance",
+      "sourceType": "original",
+      "decision": ""
+    },
+    {
+      "id": "behavioral-pricing",
+      "title": "Behavioral Asset Pricing|Định giá tài sản theo hành vi",
+      "author": "Robert Shiller; Nicholas Barberis; Andrei Shleifer; Robert Vishny and others",
+      "year": 1998,
+      "nobel": null,
+      "summary": "Belief distortions, preferences and limits on corrective trading can affect prices and expected returns.|Sai lệch niềm tin, sở thích và giới hạn giao dịch điều chỉnh có thể tác động giá và lợi suất kỳ vọng.",
+      "mechanism": "Some models use extrapolation or conservatism in belief updating to generate overreaction and underreaction; others introduce reference-dependent preferences. Arbitrageurs face financing, timing and fundamental risk, so mispricing need not disappear immediately. Different mechanisms generate distinct predictions and are not one universal pricing equation.|Một số mô hình dùng ngoại suy hoặc bảo thủ khi cập nhật niềm tin để tạo phản ứng quá mức hay thiếu; mô hình khác đưa sở thích phụ thuộc tham chiếu. Người arbitrage đối mặt rủi ro tài trợ, thời điểm và cơ bản nên sai lệch giá không nhất thiết biến mất ngay. Các cơ chế tạo dự đoán riêng, không phải một phương trình phổ quát.",
+      "formula": "Illustrative valuation gap=(market price−model fundamental value)/model fundamental value",
+      "variables": "Price=120 and independently estimated fundamental value=100 imply a 20% premium relative to estimated value. If price falls to 100, realized price return is −16.67%, not −20%. Fundamental value is uncertain and the gap does not imply a riskless trade.|Giá=120 và giá trị cơ bản ước lượng riêng=100 cho phần vượt 20% so giá trị ước lượng. Nếu giá giảm về 100, lợi suất giá thực=−16,67%, không phải −20%. Giá trị cơ bản bất định và chênh lệch không hàm ý giao dịch phi rủi ro.",
+      "evidence": "Barberis, Shleifer and Vishny (1998) construct a belief model consistent with selected return patterns. Shiller (2003) reviews the evolution of behavioral finance; interpretation of anomalies remains joint with risk models and testing design.|Barberis, Shleifer và Vishny (1998) xây mô hình niềm tin phù hợp một số mẫu lợi suất. Shiller (2003) tổng quan phát triển tài chính hành vi; diễn giải bất thường vẫn gắn với mô hình rủi ro và thiết kế kiểm định.",
+      "application": "Compare valuation ranges and sentiment scenarios, account for financing and short-sale constraints, and test return patterns out of sample.|So khoảng định giá và kịch bản tâm lý, xét hạn chế tài trợ và bán khống, kiểm định mẫu lợi suất ngoài mẫu.",
+      "criticism": "Flexible behavioral explanations can overfit. Changing risk premiums, data mining and transaction costs may explain or eliminate apparent anomalies.|Giải thích hành vi linh hoạt có thể quá khớp. Phần bù rủi ro thay đổi, khai thác dữ liệu và chi phí giao dịch có thể giải thích hoặc xóa bất thường biểu kiến.",
+      "publication": "Barberis, Shleifer & Vishny (1998), A Model of Investor Sentiment",
+      "url": "https://www.nber.org/papers/w5926",
+      "references": [
+        {
+          "title": "Shiller (2003), From Efficient Markets Theory to Behavioral Finance",
+          "url": "https://www.aeaweb.org/articles?id=10.1257%2F089533003321164967",
+          "type": "Research review"
+        },
+        {
+          "title": "Shleifer & Vishny (1997), The Limits of Arbitrage",
+          "url": "https://www.nber.org/papers/w5167",
+          "type": "Theoretical mechanism"
+        }
+      ],
+      "related": [
+        "prospect",
+        "emh",
+        "fama-french",
+        "market-funding-liquidity"
+      ],
+      "cat": "finance",
+      "sourceType": "original",
+      "decision": ""
+    },
+    {
+      "id": "term-structure",
+      "title": "Term Structure of Interest Rates|Cấu trúc kỳ hạn lãi suất",
+      "author": "John Hicks; later term-structure researchers",
+      "year": 1939,
+      "nobel": null,
+      "summary": "Yields across maturities reflect expected future rates and compensation for bearing term risk, along with other market effects.|Lợi suất theo kỳ hạn phản ánh kỳ vọng lãi suất tương lai và bù đắp rủi ro kỳ hạn, cùng các tác động thị trường khác.",
+      "mechanism": "Under no arbitrage, zero-coupon spot rates imply forward rates through consistent compounding. The pure expectations hypothesis imposes further restrictions linking forwards to expected future short rates; term premiums and convexity can create differences. Preferred-habitat and segmented-market models introduce maturity-specific demand and supply.|Dưới không arbitrage, lãi giao ngay zero-coupon suy ra lãi kỳ hạn qua ghép lãi nhất quán. Giả thuyết kỳ vọng thuần áp thêm ràng buộc liên hệ kỳ hạn với lãi ngắn tương lai kỳ vọng; phần bù kỳ hạn và độ lồi có thể tạo khác biệt. Mô hình kỳ hạn ưa thích và phân đoạn thêm cung cầu theo kỳ hạn.",
+      "formula": "Annual compounding: (1+z₂)²=(1+z₁)(1+f₁,₂); approximate yield decomposition yₙ≈average expected short rate+term premium",
+      "variables": "One-year spot=3%, two-year spot=4%: one-year forward starting in one year=(1.04²/1.03)−1≈5.0097%. It is a no-arbitrage implied rate under the curve assumptions, not a certain forecast. A 10-year yield of 4% with estimated expected-rate component 3.2% has estimated premium .8 pp.|Spot một năm=3%, hai năm=4%: forward một năm bắt đầu sau một năm=(1,04²/1,03)−1≈5,0097%. Đây là lãi suy ra theo không arbitrage và giả định đường cong, không phải dự báo chắc chắn. Lợi suất 10 năm 4% với thành phần kỳ vọng 3,2% cho phần bù ước lượng 0,8 điểm %.",
+      "evidence": "The New York Fed publishes ACM model-based Treasury term premium estimates. They are latent estimates derived from a statistical model, not directly observed premiums; different models can disagree.|Fed New York công bố ước lượng phần bù kỳ hạn Kho bạc theo mô hình ACM. Đây là ước lượng biến ẩn từ mô hình thống kê, không phải phần bù quan sát trực tiếp; các mô hình có thể bất đồng.",
+      "application": "Build discount curves using consistent zero rates, compare forward-rate and expected-rate scenarios, and attribute bond risks to duration and curve shifts.|Xây đường chiết khấu dùng zero rate nhất quán, so kịch bản lãi kỳ hạn và kỳ vọng, phân rã rủi ro trái phiếu theo duration và dịch đường cong.",
+      "criticism": "Forward rates include risk compensation and curve-estimation uncertainty. Coupon yields are not zero rates; credit and liquidity differences complicate comparisons.|Lãi kỳ hạn gồm bù rủi ro và bất định ước lượng đường cong. Lợi suất coupon không phải zero rate; khác biệt tín dụng và thanh khoản làm so sánh khó.",
+      "publication": "Adrian, Crump & Moench — Treasury term premium model (NY Fed data and methodology)",
+      "url": "https://www.newyorkfed.org/research/data-indicators/term-premia-tabs",
+      "sourceType": "secondary",
+      "references": [
+        {
+          "title": "New York Fed — Treasury Term Premia: 1961–Present",
+          "url": "https://libertystreeteconomics.newyorkfed.org/2014/05/treasury-term-premia-1961-present/",
+          "type": "Model-based empirical estimates"
+        }
+      ],
+      "related": [
+        "taylor-rule",
+        "liquidity-preference",
+        "intertemporal-capm"
+      ],
+      "cat": "finance",
+      "decision": ""
+    },
+    {
+      "id": "market-funding-liquidity",
+      "title": "Market Liquidity & Funding Liquidity|Thanh khoản thị trường và thanh khoản tài trợ",
+      "author": "Markus Brunnermeier; Lasse Heje Pedersen",
+      "year": 2009,
+      "nobel": null,
+      "summary": "The ability to trade assets without large price impact and the ability to finance positions may reinforce or weaken each other.|Khả năng giao dịch tài sản không gây tác động giá lớn và khả năng tài trợ vị thế có thể củng cố hoặc làm yếu nhau.",
+      "mechanism": "A funding shock may force leveraged traders to reduce positions. Lower market liquidity can increase price impact and collateral haircuts, tightening funding further and causing a spiral. The model allows margins and volatility to be endogenous; market liquidity differs from solvency and available cash.|Cú sốc tài trợ có thể buộc nhà giao dịch đòn bẩy giảm vị thế. Thanh khoản thị trường giảm có thể tăng tác động giá và chiết khấu tài sản bảo đảm, siết tài trợ thêm và tạo vòng xoáy. Mô hình cho phép ký quỹ và biến động nội sinh; thanh khoản thị trường khác khả năng thanh toán và tiền sẵn có.",
+      "formula": "Illustrative secured funding=(1−haircut)×collateral market value; equity required=haircut×value",
+      "variables": "Collateral value=100 and haircut=10% permit funding of 90. If haircut increases to 25% at unchanged collateral price, funding falls to 75, requiring 15 additional cash to retain the position if the old funding must be replaced. At price 80 and haircut 25%, funding falls to 60.|Tài sản bảo đảm=100, haircut=10% cho tài trợ 90. Haircut tăng 25% khi giá không đổi làm tài trợ còn 75, cần thêm 15 tiền để giữ vị thế nếu phải thay khoản vốn cũ. Khi giá còn 80 và haircut 25%, tài trợ còn 60.",
+      "evidence": "Brunnermeier and Pedersen (2009) develop theoretical feedback between market and funding liquidity. Subsequent studies such as Overcoming Limits of Arbitrage investigate constrained trading and market responses; a specific empirical spiral requires observed margin and execution data.|Brunnermeier và Pedersen (2009) xây phản hồi lý thuyết giữa thanh khoản thị trường và tài trợ. Nghiên cứu sau như Overcoming Limits of Arbitrage khảo sát giao dịch bị ràng buộc và phản ứng thị trường; xác định vòng xoáy thực cần dữ liệu ký quỹ và thực hiện.",
+      "application": "Stress-test collateral values, haircut changes, margin calls, liquidation horizons and available committed funding together.|Kiểm tra đồng thời giá trị bảo đảm, đổi haircut, gọi ký quỹ, thời gian thanh lý và vốn cam kết sẵn có.",
+      "criticism": "Policy backstops, unleveraged investors, contract design and asset heterogeneity can interrupt feedback; the numerical example is not a calibrated crisis model.|Hỗ trợ chính sách, nhà đầu tư không đòn bẩy, thiết kế hợp đồng và khác biệt tài sản có thể cắt phản hồi; ví dụ số không phải mô hình khủng hoảng hiệu chỉnh.",
+      "publication": "Brunnermeier & Pedersen (2009), Market Liquidity and Funding Liquidity",
+      "url": "https://www.nber.org/papers/w12939",
+      "references": [
+        {
+          "title": "Overcoming Limits of Arbitrage: Theory and Evidence",
+          "url": "https://www.sciencedirect.com/science/article/pii/S0304405X13002493",
+          "type": "Follow-up research"
+        }
+      ],
+      "related": [
+        "microstructure",
+        "bankrun",
+        "financial-accelerator",
+        "minsky",
+        "debt-deflation",
+        "behavioral-pricing"
+      ],
+      "cat": "finance",
+      "sourceType": "original",
+      "decision": ""
     }
   ],
   "prizes": [
@@ -2217,7 +2509,7 @@ window.CFA_RESEARCH_DATA={
       "year": 1981,
       "authors": "James Tobin",
       "title": "Financial markets and economic activity|Thị trường tài chính và hoạt động kinh tế",
-      "topic": null,
+      "topic": "tobin-q",
       "url": "https://www.nobelprize.org/prizes/economic-sciences/1981/summary/"
     },
     {
@@ -2331,6 +2623,13 @@ window.CFA_RESEARCH_DATA={
       "title": "Empirical analysis of asset prices|Phân tích thực nghiệm giá tài sản",
       "topic": "emh",
       "url": "https://www.nobelprize.org/prizes/economic-sciences/2013/summary/"
+    },
+    {
+      "year": 2016,
+      "authors": "Oliver Hart; Bengt Holmström",
+      "title": "Contributions to contract theory|Đóng góp vào lý thuyết hợp đồng",
+      "topic": "agency",
+      "url": "https://www.nobelprize.org/prizes/economic-sciences/2016/summary/"
     },
     {
       "year": 2022,
