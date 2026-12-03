@@ -12,7 +12,7 @@
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
   <link href="deep-course.css?v=20261128-course-map-scan1" rel="stylesheet">
   <link href="decision-lab.css?v=20261129-numerics2" rel="stylesheet">
-  <link href="decision-lab-v2.css?v=20261203-brief-width1" rel="stylesheet">
+  <link href="decision-lab-v2.css?v=20261203-navigation-fix1" rel="stylesheet">
   <link href="note-pen.css?v=20261128-dismiss-discard1" rel="stylesheet">
   <link href="concept-library.css?v=20261129-inline1" rel="stylesheet">
   <link href="formula-library.css?v=20261128-applications1" rel="stylesheet">
@@ -1341,6 +1341,13 @@
 
     // ==================== NAVIGATION, SEARCH & I18N ====================
     function switchTab(tab) {
+      // Release the Decision Lab viewport when leaving Quiz; saved case progress remains untouched.
+      const quizView=document.getElementById('view-quiz');
+      const leavingActiveCase=tab!=='quiz'&&quizView&&!quizView.classList.contains('hidden')&&!!quizView.querySelector('.dl2-active');
+      if(leavingActiveCase){
+        quizView.querySelectorAll('dialog[open]').forEach(dialog=>dialog.close());
+        quizView.querySelectorAll('.dl2-active').forEach(el=>el.classList.remove('dl2-active'));
+      }
       const allTabs = ['library', 'quiz', 'flashcards', 'notes', 'formulas', 'concepts'];
       allTabs.forEach(t => {
         document.getElementById(`view-${t}`).classList.add('hidden');
@@ -1358,6 +1365,7 @@
       });
 
       document.getElementById(`view-${tab}`).classList.remove('hidden');
+      if(leavingActiveCase)window.scrollTo({top:0,left:0,behavior:'instant'});
       const activeBtn = document.getElementById(`tab-btn-${tab}`);
       if (activeBtn) {
         activeBtn.classList.add('font-medium', 'text-ink-primary');
