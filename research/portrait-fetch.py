@@ -1,7 +1,9 @@
-import base64, hashlib, io, json, pathlib, urllib.request, urllib.parse
+import base64, hashlib, io, json, pathlib, urllib.request, urllib.parse, time
 from PIL import Image, ImageOps
 manifest=json.loads(pathlib.Path("research/portraits.json").read_text())
 for p in manifest:
+    if p.get('status') == 'local': continue
+    time.sleep(3)
     try:
         name=p["file"].replace(" ","_")
         digest=hashlib.md5(name.encode()).hexdigest()

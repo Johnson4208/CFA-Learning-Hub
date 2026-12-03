@@ -7056,5 +7056,152 @@ window.CFA_RESEARCH_DATA={
         "taylor-rule"
       ]
     }
-  ]
+  ],
+  "portraits": [
+    {
+      "id": "adam-smith",
+      "name": "Adam Smith",
+      "file": "AdamSmith.jpg",
+      "credit": "After James Tassie (1787); later engraving, artist uncertain",
+      "license": "Public domain / PDM",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "aliases": [
+        "Adam Smith"
+      ],
+      "source": "https://commons.wikimedia.org/wiki/File:AdamSmith.jpg",
+      "local": "research/portraits/adam-smith.jpg",
+      "changes": "Resized and re-encoded for web; no new crop",
+      "checked": "2026-12-04",
+      "status": "local",
+      "sha256": "833a893e53eb4ea6223c62fe276b5ff2aada455caa156c0c092629b26bfd219a"
+    },
+    {
+      "id": "keynes",
+      "name": "John Maynard Keynes",
+      "file": "John Maynard Keynes.jpg",
+      "credit": "IMF; existing Commons crop",
+      "license": "Public domain (IMF release)",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "aliases": [
+        "John Maynard Keynes"
+      ],
+      "source": "https://commons.wikimedia.org/wiki/File:John_Maynard_Keynes.jpg",
+      "local": "research/portraits/keynes.jpg",
+      "changes": "Resized and re-encoded for web; no new crop",
+      "checked": "2026-12-04",
+      "status": "local",
+      "sha256": "877bbcd9bce0b5610d6378fae7f43db2025c39e9910c2744157cb0b411f0878a"
+    },
+    {
+      "id": "friedman",
+      "name": "Milton Friedman",
+      "file": "Portrait of Milton Friedman.jpg",
+      "credit": "The Friedman Foundation for Educational Choice",
+      "license": "CC0 1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "aliases": [
+        "Milton Friedman"
+      ],
+      "source": "https://commons.wikimedia.org/wiki/File:Portrait_of_Milton_Friedman.jpg",
+      "local": "research/portraits/friedman.jpg",
+      "changes": "Resized and re-encoded for web; no new crop",
+      "checked": "2026-12-04",
+      "status": "local",
+      "sha256": "272961acd142522f1eba0787dc2155f97ef1b6e4f61ecf513fad7c40b8793dc8"
+    },
+    {
+      "id": "kahneman",
+      "name": "Daniel Kahneman",
+      "file": "Daniel Kahneman close-up (cropped).jpg",
+      "credit": "nrkbeta.no; existing Commons crop by JB Hoang Tam 2",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+      "aliases": [
+        "Daniel Kahneman"
+      ],
+      "source": "https://commons.wikimedia.org/wiki/File:Daniel_Kahneman_close-up_(cropped).jpg",
+      "local": "research/portraits/kahneman.jpg",
+      "changes": "Resized and re-encoded for web; no new crop",
+      "checked": "2026-12-04",
+      "status": "local",
+      "sha256": "15f74bbabc0f1a49e32a44ea81ab1aacdbce618306058614e069e57c44a1c837"
+    },
+    {
+      "id": "samuelson",
+      "name": "Paul A. Samuelson",
+      "file": "Paul Samuelson.jpg",
+      "credit": "Innovation & Business Architectures, Inc.; JPG derivative by Bender235",
+      "license": "CC BY 1.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/1.0/",
+      "aliases": [
+        "Paul Samuelson",
+        "Paul A. Samuelson"
+      ],
+      "source": "https://commons.wikimedia.org/wiki/File:Paul_Samuelson.jpg",
+      "local": "research/portraits/samuelson.jpg",
+      "changes": "Resized and re-encoded for web; no new crop",
+      "checked": "2026-12-04",
+      "status": "local",
+      "sha256": "c9b8c524ff2bc162473351a8f7f89c2d8b7fa5a7a61de44a59c499eba7926760"
+    },
+    {
+      "id": "sen",
+      "name": "Amartya Sen",
+      "file": "Amartya Sen NIH.jpg",
+      "credit": "NIH (per source caption)",
+      "license": "Public domain (US government work)",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "aliases": [
+        "Amartya Sen"
+      ],
+      "source": "https://commons.wikimedia.org/wiki/File:Amartya_Sen_NIH.jpg",
+      "local": "research/portraits/sen.jpg",
+      "changes": "Resized and re-encoded for web; no new crop",
+      "checked": "2026-12-04",
+      "status": "pending"
+    },
+    {
+      "id": "ostrom",
+      "name": "Elinor Ostrom",
+      "file": "Elinor Ostrom close-up (cropped).jpg",
+      "credit": "© Holger Motzkau 2010, Wikipedia/Wikimedia Commons; existing Commons crop",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "aliases": [
+        "Elinor Ostrom"
+      ],
+      "source": "https://commons.wikimedia.org/wiki/File:Elinor_Ostrom_close-up_(cropped).jpg",
+      "local": "research/portraits/ostrom.jpg",
+      "changes": "Resized and re-encoded for web; no new crop",
+      "checked": "2026-12-04",
+      "status": "local",
+      "sha256": "686ed7150b5015cb1039472df6446a297f81047c77f05d4e92e856519edb9b38"
+    },
+    {
+      "id": "stiglitz",
+      "name": "Joseph E. Stiglitz",
+      "file": "Joseph E. Stiglitz - cropped.jpg",
+      "credit": "Government of Thailand; crop/filter by Lawrencekhoo",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+      "aliases": [
+        "Joseph Stiglitz",
+        "Joseph E. Stiglitz"
+      ],
+      "source": "https://commons.wikimedia.org/wiki/File:Joseph_E._Stiglitz_-_cropped.jpg",
+      "local": "research/portraits/stiglitz.jpg",
+      "changes": "Resized and re-encoded for web; no new crop",
+      "checked": "2026-12-04",
+      "status": "pending"
+    }
+  ],
+  "sourceAudit": {
+    "date": "2026-12-04",
+    "total": 432,
+    "reachable": 310,
+    "restricted": 121,
+    "network": 1,
+    "notFound": 0,
+    "report": "https://github.com/Johnson4208/CFA-Learning-Hub/actions/runs/47150220880/artifacts/15749030214"
+  }
 };

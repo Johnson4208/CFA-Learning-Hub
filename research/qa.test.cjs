@@ -39,3 +39,11 @@ function audit(dataSource,jsSource,catalog,index){
  return {assertions,renderCount,boundarySamples:samples,topics:ids.size,awards:years.size,awardTopicLinks:links,references:refs,uniqueSourceURLs:sources.size,models:Object.keys(api.macroSpecs).length+2,mappedTopics:mapped};
 }
 const paths=['research/data.js','research/research.js','decision-lab-v2-cases.js','index.html'];console.log(JSON.stringify(audit(...paths.map(p=>fs.readFileSync(p,'utf8'))),null,2));
+
+const assert=require('node:assert/strict'),crypto=require('node:crypto');
+const portraitData=JSON.parse(fs.readFileSync('research/data.js','utf8').trim().replace(/^window\.CFA_RESEARCH_DATA=/,'').replace(/;$/,''));
+const portraitManifest=JSON.parse(fs.readFileSync('research/portraits.json','utf8'));
+assert.deepEqual(portraitData.portraits,portraitManifest);
+assert.equal(new Set(portraitManifest.map(p=>p.id)).size,portraitManifest.length);
+for(const p of portraitManifest){assert.ok(p.credit&&p.license&&p.licenseUrl&&p.source&&p.aliases.length);assert.ok(p.source.startsWith('https://commons.wikimedia.org/wiki/File:'));if(p.status==='local'){const bytes=fs.readFileSync(p.local);assert.equal(crypto.createHash('sha256').update(bytes).digest('hex'),p.sha256);assert.equal(bytes[0],255);assert.equal(bytes[1],216)}else{assert.equal(p.status,'pending');assert.ok(!fs.existsSync(p.local))}}
+console.log('PASS '+portraitManifest.filter(p=>p.status==='local').length+' licensed local portrait files and manifest hashes');

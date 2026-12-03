@@ -25,6 +25,12 @@ async function main(){
   const search=research.locator('.er-search');
   await search.fill('ly thuyet trien vong');
   await research.locator('.er-result[data-topic="prospect"]').click();
+  const portrait=research.locator('[data-portrait="kahneman"] img');
+  await portrait.scrollIntoViewIfNeeded();
+  await page.waitForFunction(()=>{const im=document.querySelector('#view-research [data-portrait="kahneman"] img');return im?.complete&&im.naturalWidth>0});
+  assert.equal(await portrait.getAttribute('src'),'research/portraits/kahneman.jpg');
+  assert.equal(await portrait.getAttribute('alt'),'Daniel Kahneman');
+  assert.ok(await research.locator('[data-portrait="kahneman"] a[href*="creativecommons.org"]').count());
   await research.locator('[data-save="prospect"]').click();
   assert.ok(await page.evaluate(()=>JSON.parse(localStorage.getItem('cfa_research_saved_v1')).includes('prospect')));
   await search.fill('');

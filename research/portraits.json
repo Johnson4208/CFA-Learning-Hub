@@ -12,7 +12,9 @@
     "source": "https://commons.wikimedia.org/wiki/File:AdamSmith.jpg",
     "local": "research/portraits/adam-smith.jpg",
     "changes": "Resized and re-encoded for web; no new crop",
-    "checked": "2026-12-04"
+    "checked": "2026-12-04",
+    "status": "local",
+    "sha256": "833a893e53eb4ea6223c62fe276b5ff2aada455caa156c0c092629b26bfd219a"
   },
   {
     "id": "keynes",
@@ -27,7 +29,9 @@
     "source": "https://commons.wikimedia.org/wiki/File:John_Maynard_Keynes.jpg",
     "local": "research/portraits/keynes.jpg",
     "changes": "Resized and re-encoded for web; no new crop",
-    "checked": "2026-12-04"
+    "checked": "2026-12-04",
+    "status": "local",
+    "sha256": "877bbcd9bce0b5610d6378fae7f43db2025c39e9910c2744157cb0b411f0878a"
   },
   {
     "id": "friedman",
@@ -42,7 +46,9 @@
     "source": "https://commons.wikimedia.org/wiki/File:Portrait_of_Milton_Friedman.jpg",
     "local": "research/portraits/friedman.jpg",
     "changes": "Resized and re-encoded for web; no new crop",
-    "checked": "2026-12-04"
+    "checked": "2026-12-04",
+    "status": "local",
+    "sha256": "272961acd142522f1eba0787dc2155f97ef1b6e4f61ecf513fad7c40b8793dc8"
   },
   {
     "id": "kahneman",
@@ -57,7 +63,9 @@
     "source": "https://commons.wikimedia.org/wiki/File:Daniel_Kahneman_close-up_(cropped).jpg",
     "local": "research/portraits/kahneman.jpg",
     "changes": "Resized and re-encoded for web; no new crop",
-    "checked": "2026-12-04"
+    "checked": "2026-12-04",
+    "status": "local",
+    "sha256": "15f74bbabc0f1a49e32a44ea81ab1aacdbce618306058614e069e57c44a1c837"
   },
   {
     "id": "samuelson",
@@ -73,7 +81,9 @@
     "source": "https://commons.wikimedia.org/wiki/File:Paul_Samuelson.jpg",
     "local": "research/portraits/samuelson.jpg",
     "changes": "Resized and re-encoded for web; no new crop",
-    "checked": "2026-12-04"
+    "checked": "2026-12-04",
+    "status": "local",
+    "sha256": "c9b8c524ff2bc162473351a8f7f89c2d8b7fa5a7a61de44a59c499eba7926760"
   },
   {
     "id": "sen",
@@ -88,7 +98,8 @@
     "source": "https://commons.wikimedia.org/wiki/File:Amartya_Sen_NIH.jpg",
     "local": "research/portraits/sen.jpg",
     "changes": "Resized and re-encoded for web; no new crop",
-    "checked": "2026-12-04"
+    "checked": "2026-12-04",
+    "status": "pending"
   },
   {
     "id": "ostrom",
@@ -103,7 +114,9 @@
     "source": "https://commons.wikimedia.org/wiki/File:Elinor_Ostrom_close-up_(cropped).jpg",
     "local": "research/portraits/ostrom.jpg",
     "changes": "Resized and re-encoded for web; no new crop",
-    "checked": "2026-12-04"
+    "checked": "2026-12-04",
+    "status": "local",
+    "sha256": "686ed7150b5015cb1039472df6446a297f81047c77f05d4e92e856519edb9b38"
   },
   {
     "id": "stiglitz",
@@ -119,6 +132,7 @@
     "source": "https://commons.wikimedia.org/wiki/File:Joseph_E._Stiglitz_-_cropped.jpg",
     "local": "research/portraits/stiglitz.jpg",
     "changes": "Resized and re-encoded for web; no new crop",
-    "checked": "2026-12-04"
+    "checked": "2026-12-04",
+    "status": "pending"
   }
 ]
