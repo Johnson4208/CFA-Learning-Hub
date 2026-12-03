@@ -1,0 +1,21 @@
+const assert=require('node:assert/strict'),fs=require('node:fs'),vm=require('node:vm');
+const c={window:{}};vm.createContext(c);const load=p=>vm.runInContext(fs.readFileSync(p,'utf8'),c);
+load('course-textbook.js');const ch=c.window.CFA_TEXTBOOK.chapters.equity.valuation;
+const old={sections:JSON.stringify(ch.sections),cases:JSON.stringify(ch.workedExamples||[]),practice:JSON.stringify(ch.practice||[]),keys:Object.keys(c.window.CFA_TEXTBOOK.chapters.equity)};
+load('equity-fcfe-funding-update.js');const d=c.window.CFA_FCFE_FUNDING_UPDATE.data;
+assert.equal(d.sections.length,2);assert.equal(d.cases.length,2);assert.equal(d.questions.length,7);
+assert.equal(JSON.stringify(ch.sections.slice(0,-2)),old.sections);
+assert.equal(JSON.stringify(ch.workedExamples.slice(0,-2)),old.cases);
+assert.equal(JSON.stringify(ch.practice.slice(0,-7)),old.practice);
+assert.deepEqual(Object.keys(c.window.CFA_TEXTBOOK.chapters.equity),old.keys);
+const once=JSON.stringify(ch);load('equity-fcfe-funding-update.js');assert.equal(JSON.stringify(ch),once);
+const fcfe=(cfo,capex,raised,repaid)=>cfo-capex+raised-repaid;
+const pos=fcfe(90,55,12,7),netPayout=14+9-4,end=18+pos-netPayout;
+const neg=fcfe(42,58,8,14),preIssue=25+neg,funding=Math.max(0,12-preIssue);
+const expected=[pos,netPayout,end,neg,funding,Math.round(10000*10/(10+funding/5))/100];
+for(const [i,q] of d.questions.entries()){assert.equal(q.options.length,3);assert.equal(new Set(q.options).size,3);for(const t of [q.question,q.explanation,...q.options])assert.equal(t.split('|').length,2);if(i<6)assert.equal(Number(q.options[q.correct].split('|')[1].replace('−','-').replace('%','')),expected[i]);}
+for(const x of d.sections)for(const k of ['title','text'])assert.equal(x[k].split('|').length,2);
+for(const x of d.cases)for(const k of ['title','facts','answer'])assert.equal(x[k].split('|').length,2);
+assert.equal(end-20,19);assert.equal(preIssue+funding,12);assert.equal(fcfe(42,58,8,14),neg);assert.equal(d.questions[6].correct,1);
+const index=fs.readFileSync('index.html','utf8');assert.ok(index.includes('equity-fcfe-funding-update.js'));assert.ok(index.indexOf('equity-fcfe-funding-update.js')<index.indexOf('src="deep-course.js'));
+console.log('PASS FCFE funding bridge, six numerical answers, bilingual content, preservation and idempotence.');
