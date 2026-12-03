@@ -2,7 +2,7 @@
   "year": 2027,
   "level": "I",
   "checkedOn": "2026-12-03",
-  "scope": "First 2 of 6 dedicated Portfolio Construction modules developed through Batch87; 16 of 40 original outcome paraphrases internally mapped. Internal mapping is not independent academic validation, full-course exam readiness or Level II/III completion. Five legacy overview lessons remain for continuity.",
+  "scope": "First 4 of 6 dedicated Portfolio Construction modules developed through Batch89; 30 of 40 original outcome paraphrases internally mapped. Internal mapping is not independent academic validation, full-course exam readiness or Level II/III completion. Five legacy overview lessons remain for continuity.",
   "sources": {
     "outline": {
       "title": "2027 Level I Topic Outline",
@@ -17,7 +17,7 @@
       "sourceType": "official-current-linked-errata",
       "checkedOn": "2026-12-03",
       "pages": 47,
-      "useNote": "Physical p45: Part I covariance cross product corrected; Planning example return >=5%, volatility <=10%; Risk Management example local Treasury volatility 4%, FX 9%, FTSE 13.2%. Pending lessons must incorporate their corrections. No Part II entry found; absence is not validation."
+      "useNote": "Physical p45: Part I covariance cross product and Planning thresholds applied to original teaching; Planning uses return >=5%, volatility <=10%. Pending Risk Management records local Treasury4%, FX9%, FTSE13.2%. No Overview or Part II entry found; absence is not validation."
     }
   },
   "modules": [
@@ -80,8 +80,19 @@
         "outline",
         "errata"
       ],
-      "development": "pending-dedicated-development",
-      "legacyOverview": "ips"
+      "development": "developed-and-internally-mapped",
+      "legacyOverview": "ips",
+      "lesson": "portfolio-management-overview",
+      "outcomePages": [
+        28,
+        28,
+        28,
+        28,
+        28,
+        28
+      ],
+      "background2026": "https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/portfolio-management-overview",
+      "backgroundUse": "2026 conceptual background; 2027 scope and December errata checked separately. Original numerical examples are enrichment for descriptive outcomes."
     },
     {
       "position": 4,
@@ -92,8 +103,21 @@
         "outline",
         "errata"
       ],
-      "development": "pending-dedicated-development",
-      "legacyOverview": "ips"
+      "development": "developed-and-internally-mapped",
+      "legacyOverview": "ips",
+      "lesson": "portfolio-planning-construction",
+      "outcomePages": [
+        28,
+        28,
+        28,
+        28,
+        28,
+        28,
+        28,
+        28
+      ],
+      "background2026": "https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/basics-of-portfolio-planning-and-construction",
+      "backgroundUse": "2026 conceptual background; 2027 scope and December errata checked separately. Original numerical examples are enrichment for descriptive outcomes."
     },
     {
       "position": 5,
@@ -133,7 +157,7 @@
       "modulePosition": 4,
       "sourcePage": 45,
       "correction": "Planning example target return at least 5%, volatility no more than 10%; supersedes 6% and 12%.",
-      "development": "recorded-for-pending-authorship"
+      "development": "applied-to-original-illustration; inclusive >=5% return and <=10% volatility boundaries tested; no official exercise reproduced"
     },
     {
       "modulePosition": 6,

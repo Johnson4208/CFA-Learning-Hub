@@ -9284,7 +9284,7 @@
       ],
       "validation": {
         "schema": "see-tests/curriculum-modules.test.cjs",
-        "numerical": "tests/portfolio-risk-foundations-numerics.test.cjs; sampled question and case recomputations, not independent academic validation",
+        "numerical": "tests/portfolio-risk-foundations-numerics.test.cjs + tests/portfolio-planning-numerics.test.cjs; sampled question and case recomputations, not independent academic validation",
         "academic": "pending-independent-review",
         "browser": "see-CURRICULUM-ROADMAP.md"
       }
@@ -9635,7 +9635,564 @@
       ],
       "validation": {
         "schema": "see-tests/curriculum-modules.test.cjs",
-        "numerical": "tests/portfolio-risk-foundations-numerics.test.cjs; sampled question and case recomputations, not independent academic validation",
+        "numerical": "tests/portfolio-risk-foundations-numerics.test.cjs + tests/portfolio-planning-numerics.test.cjs; sampled question and case recomputations, not independent academic validation",
+        "academic": "pending-independent-review",
+        "browser": "see-CURRICULUM-ROADMAP.md"
+      }
+    },
+    {
+      "level": "I",
+      "subject": "portfolio",
+      "module": "Portfolio Management: An Overview",
+      "lesson": "portfolio/portfolio-management-overview",
+      "source": "https://www.cfainstitute.org/sites/default/files/2027levelitopicoutline_online.pdf",
+      "pdfPage": 28,
+      "errataSource": "https://www.cfainstitute.org/sites/default/files/2027-cfa-program-level-1-errata-notice.pdf",
+      "outcomes": [
+        {
+          "internalId": "internal-2027-I-portfolio-management-overview-a",
+          "letter": "a",
+          "summary": "Giải thích cách xét tổng thể danh mục thay vì đánh giá từng khoản đầu tư riêng lẻ.|Explain investing at the total-portfolio level rather than judging holdings in isolation.",
+          "source": "https://www.cfainstitute.org/sites/default/files/2027levelitopicoutline_online.pdf",
+          "pdfPage": 28,
+          "sections": [
+            "ov-whole",
+            "ov-diversify"
+          ],
+          "concepts": [
+            "ov-approach-c",
+            "ov-lookthrough-c",
+            "ov-human-c"
+          ],
+          "formulas": [],
+          "examples": [
+            "ov-case-household"
+          ],
+          "questions": [
+            "ov-q01",
+            "ov-q02",
+            "ov-q03",
+            "ov-q04"
+          ],
+          "status": {
+            "content": "developed",
+            "numerical": "see-regression-evidence; not-independently-validated",
+            "academic": "not-independently-reviewed",
+            "browser": "see-module-checkpoint",
+            "coverage": "internally-mapped"
+          },
+          "lesson": "portfolio/portfolio-management-overview"
+        },
+        {
+          "internalId": "internal-2027-I-portfolio-management-overview-b",
+          "letter": "b",
+          "summary": "Mô tả chu trình lập kế hoạch, triển khai, giám sát và đánh giá danh mục.|Describe the cycle of planning, implementation, monitoring and evaluation.",
+          "source": "https://www.cfainstitute.org/sites/default/files/2027levelitopicoutline_online.pdf",
+          "pdfPage": 28,
+          "sections": [
+            "ov-plan",
+            "ov-cycle"
+          ],
+          "concepts": [
+            "ov-process-c",
+            "ov-owner-c"
+          ],
+          "formulas": [
+            "ov-aum-f"
+          ],
+          "examples": [
+            "ov-case-workflow"
+          ],
+          "questions": [
+            "ov-q05",
+            "ov-q06",
+            "ov-q07",
+            "ov-q08"
+          ],
+          "status": {
+            "content": "developed",
+            "numerical": "see-regression-evidence; not-independently-validated",
+            "academic": "not-independently-reviewed",
+            "browser": "see-module-checkpoint",
+            "coverage": "internally-mapped"
+          },
+          "lesson": "portfolio/portfolio-management-overview"
+        },
+        {
+          "internalId": "internal-2027-I-portfolio-management-overview-c",
+          "letter": "c",
+          "summary": "Phân biệt nhu cầu và giới hạn của cá nhân cùng các nhóm nhà đầu tư tổ chức.|Distinguish the needs and constraints of individuals and institutional investor groups.",
+          "source": "https://www.cfainstitute.org/sites/default/files/2027levelitopicoutline_online.pdf",
+          "pdfPage": 28,
+          "sections": [
+            "ov-individual",
+            "ov-liability",
+            "ov-institutions"
+          ],
+          "concepts": [
+            "ov-human-c",
+            "ov-alm-c",
+            "ov-endowment-c",
+            "ov-sovereign-c"
+          ],
+          "formulas": [],
+          "examples": [
+            "ov-case-household",
+            "ov-case-db",
+            "ov-case-funding"
+          ],
+          "questions": [
+            "ov-q09",
+            "ov-q10",
+            "ov-q11",
+            "ov-q12"
+          ],
+          "status": {
+            "content": "developed",
+            "numerical": "see-regression-evidence; not-independently-validated",
+            "academic": "not-independently-reviewed",
+            "browser": "see-module-checkpoint",
+            "coverage": "internally-mapped"
+          },
+          "lesson": "portfolio/portfolio-management-overview"
+        },
+        {
+          "internalId": "internal-2027-I-portfolio-management-overview-d",
+          "letter": "d",
+          "summary": "So sánh cơ chế, nghĩa vụ và bên gánh rủi ro của quỹ hưu trí DB và DC.|Compare benefit mechanisms, obligations and risk allocation in DB and DC retirement plans.",
+          "source": "https://www.cfainstitute.org/sites/default/files/2027levelitopicoutline_online.pdf",
+          "pdfPage": 28,
+          "sections": [
+            "ov-db",
+            "ov-dc",
+            "ov-funding"
+          ],
+          "concepts": [
+            "ov-db-c",
+            "ov-dc-c",
+            "ov-funded-c",
+            "ov-alm-c"
+          ],
+          "formulas": [
+            "ov-benefit-f",
+            "ov-dc-f",
+            "ov-funded-f",
+            "ov-surplus-f"
+          ],
+          "examples": [
+            "ov-case-db",
+            "ov-case-dc",
+            "ov-case-funding"
+          ],
+          "questions": [
+            "ov-q13",
+            "ov-q14",
+            "ov-q15",
+            "ov-q16"
+          ],
+          "status": {
+            "content": "developed",
+            "numerical": "see-regression-evidence; not-independently-validated",
+            "academic": "not-independently-reviewed",
+            "browser": "see-module-checkpoint",
+            "coverage": "internally-mapped"
+          },
+          "lesson": "portfolio/portfolio-management-overview"
+        },
+        {
+          "internalId": "internal-2027-I-portfolio-management-overview-e",
+          "letter": "e",
+          "summary": "Mô tả vai trò, mô hình kinh doanh và các thay đổi của ngành quản lý tài sản.|Describe asset-management roles, business models and industry developments.",
+          "source": "https://www.cfainstitute.org/sites/default/files/2027levelitopicoutline_online.pdf",
+          "pdfPage": 28,
+          "sections": [
+            "ov-industry",
+            "ov-strategy"
+          ],
+          "concepts": [
+            "ov-owner-c",
+            "ov-manager-c",
+            "ov-custody-c",
+            "ov-activepassive-c"
+          ],
+          "formulas": [
+            "ov-aum-f",
+            "ov-net-f"
+          ],
+          "examples": [
+            "ov-case-workflow",
+            "ov-case-fees"
+          ],
+          "questions": [
+            "ov-q17",
+            "ov-q18",
+            "ov-q19",
+            "ov-q20"
+          ],
+          "status": {
+            "content": "developed",
+            "numerical": "see-regression-evidence; not-independently-validated",
+            "academic": "not-independently-reviewed",
+            "browser": "see-module-checkpoint",
+            "coverage": "internally-mapped"
+          },
+          "lesson": "portfolio/portfolio-management-overview"
+        },
+        {
+          "internalId": "internal-2027-I-portfolio-management-overview-f",
+          "letter": "f",
+          "summary": "So sánh quỹ tương hỗ với ETF, quỹ đóng và các hình thức đầu tư gộp khác.|Compare mutual funds with ETFs, closed-end funds and other pooled structures.",
+          "source": "https://www.cfainstitute.org/sites/default/files/2027levelitopicoutline_online.pdf",
+          "pdfPage": 28,
+          "sections": [
+            "ov-vehicles",
+            "ov-select"
+          ],
+          "concepts": [
+            "ov-nav-c",
+            "ov-etf-c",
+            "ov-cef-c",
+            "ov-sma-c"
+          ],
+          "formulas": [
+            "ov-nav-f",
+            "ov-premium-f"
+          ],
+          "examples": [
+            "ov-case-etf",
+            "ov-case-cef"
+          ],
+          "questions": [
+            "ov-q21",
+            "ov-q22",
+            "ov-q23",
+            "ov-q24"
+          ],
+          "status": {
+            "content": "developed",
+            "numerical": "see-regression-evidence; not-independently-validated",
+            "academic": "not-independently-reviewed",
+            "browser": "see-module-checkpoint",
+            "coverage": "internally-mapped"
+          },
+          "lesson": "portfolio/portfolio-management-overview"
+        }
+      ],
+      "validation": {
+        "schema": "see-tests/curriculum-modules.test.cjs",
+        "numerical": "tests/portfolio-risk-foundations-numerics.test.cjs + tests/portfolio-planning-numerics.test.cjs; sampled question and case recomputations, not independent academic validation",
+        "academic": "pending-independent-review",
+        "browser": "see-CURRICULUM-ROADMAP.md"
+      }
+    },
+    {
+      "level": "I",
+      "subject": "portfolio",
+      "module": "Basics of Portfolio Planning and Construction",
+      "lesson": "portfolio/portfolio-planning-construction",
+      "source": "https://www.cfainstitute.org/sites/default/files/2027levelitopicoutline_online.pdf",
+      "pdfPage": 28,
+      "errataSource": "https://www.cfainstitute.org/sites/default/files/2027-cfa-program-level-1-errata-notice.pdf",
+      "outcomes": [
+        {
+          "internalId": "internal-2027-I-portfolio-planning-construction-a",
+          "letter": "a",
+          "summary": "Giải thích vì sao cần IPS thành văn và khi nào phải xem xét lại.|Explain why a written IPS is needed and when it should be reviewed.",
+          "source": "https://www.cfainstitute.org/sites/default/files/2027levelitopicoutline_online.pdf",
+          "pdfPage": 28,
+          "sections": [
+            "ip-purpose",
+            "ip-memo"
+          ],
+          "concepts": [
+            "ip-ips-c",
+            "ip-mandate-c"
+          ],
+          "formulas": [],
+          "examples": [
+            "ip-case-policy"
+          ],
+          "questions": [
+            "ip-q01",
+            "ip-q02",
+            "ip-q03",
+            "ip-q04"
+          ],
+          "status": {
+            "content": "developed",
+            "numerical": "see-regression-evidence; not-independently-validated",
+            "academic": "not-independently-reviewed",
+            "browser": "see-module-checkpoint",
+            "coverage": "internally-mapped"
+          },
+          "lesson": "portfolio/portfolio-planning-construction"
+        },
+        {
+          "internalId": "internal-2027-I-portfolio-planning-construction-b",
+          "letter": "b",
+          "summary": "Mô tả các phần chính của IPS và trách nhiệm thực hiện.|Describe the main IPS components and implementation responsibilities.",
+          "source": "https://www.cfainstitute.org/sites/default/files/2027levelitopicoutline_online.pdf",
+          "pdfPage": 28,
+          "sections": [
+            "ip-components",
+            "ip-memo"
+          ],
+          "concepts": [
+            "ip-ips-c",
+            "ip-mandate-c"
+          ],
+          "formulas": [],
+          "examples": [
+            "ip-case-policy"
+          ],
+          "questions": [
+            "ip-q05",
+            "ip-q06",
+            "ip-q07",
+            "ip-q08"
+          ],
+          "status": {
+            "content": "developed",
+            "numerical": "see-regression-evidence; not-independently-validated",
+            "academic": "not-independently-reviewed",
+            "browser": "see-module-checkpoint",
+            "coverage": "internally-mapped"
+          },
+          "lesson": "portfolio/portfolio-planning-construction"
+        },
+        {
+          "internalId": "internal-2027-I-portfolio-planning-construction-c",
+          "letter": "c",
+          "summary": "Xây dựng mục tiêu lợi nhuận và rủi ro phù hợp tình hình khách hàng.|Develop return and risk objectives consistent with client circumstances.",
+          "source": "https://www.cfainstitute.org/sites/default/files/2027levelitopicoutline_online.pdf",
+          "pdfPage": 28,
+          "sections": [
+            "ip-return",
+            "ip-risk",
+            "ip-memo"
+          ],
+          "concepts": [
+            "ip-required-c",
+            "ip-expected-c",
+            "ip-real-c",
+            "ip-absolute-c",
+            "ip-relative-c"
+          ],
+          "formulas": [
+            "ip-required-f",
+            "ip-real-f",
+            "ip-prefee-f",
+            "ip-tracking-f"
+          ],
+          "examples": [
+            "ip-case-target",
+            "ip-case-risk"
+          ],
+          "questions": [
+            "ip-q09",
+            "ip-q10",
+            "ip-q11",
+            "ip-q12"
+          ],
+          "status": {
+            "content": "developed",
+            "numerical": "see-regression-evidence; not-independently-validated",
+            "academic": "not-independently-reviewed",
+            "browser": "see-module-checkpoint",
+            "coverage": "internally-mapped"
+          },
+          "lesson": "portfolio/portfolio-planning-construction"
+        },
+        {
+          "internalId": "internal-2027-I-portfolio-planning-construction-d",
+          "letter": "d",
+          "summary": "Phân biệt mong muốn chịu rủi ro với năng lực tài chính chịu tổn thất.|Distinguish willingness to take risk from financial capacity to absorb loss.",
+          "source": "https://www.cfainstitute.org/sites/default/files/2027levelitopicoutline_online.pdf",
+          "pdfPage": 28,
+          "sections": [
+            "ip-capacity",
+            "ip-memo"
+          ],
+          "concepts": [
+            "ip-willing-c",
+            "ip-capacity-c"
+          ],
+          "formulas": [
+            "ip-loss-f"
+          ],
+          "examples": [
+            "ip-case-risk"
+          ],
+          "questions": [
+            "ip-q13",
+            "ip-q14",
+            "ip-q15",
+            "ip-q16"
+          ],
+          "status": {
+            "content": "developed",
+            "numerical": "see-regression-evidence; not-independently-validated",
+            "academic": "not-independently-reviewed",
+            "browser": "see-module-checkpoint",
+            "coverage": "internally-mapped"
+          },
+          "lesson": "portfolio/portfolio-planning-construction"
+        },
+        {
+          "internalId": "internal-2027-I-portfolio-planning-construction-e",
+          "letter": "e",
+          "summary": "Phân tích các giới hạn thanh khoản, thời gian, thuế, pháp lý và hoàn cảnh riêng.|Analyze liquidity, horizon, tax, legal and regulatory constraints and unique circumstances.",
+          "source": "https://www.cfainstitute.org/sites/default/files/2027levelitopicoutline_online.pdf",
+          "pdfPage": 28,
+          "sections": [
+            "ip-liquidity",
+            "ip-horizon",
+            "ip-taxlaw",
+            "ip-memo"
+          ],
+          "concepts": [
+            "ip-liquidity-c",
+            "ip-horizon-c",
+            "ip-tax-c"
+          ],
+          "formulas": [
+            "ip-cash-f",
+            "ip-tax-f"
+          ],
+          "examples": [
+            "ip-case-cash",
+            "ip-case-tax"
+          ],
+          "questions": [
+            "ip-q17",
+            "ip-q18",
+            "ip-q19",
+            "ip-q20"
+          ],
+          "status": {
+            "content": "developed",
+            "numerical": "see-regression-evidence; not-independently-validated",
+            "academic": "not-independently-reviewed",
+            "browser": "see-module-checkpoint",
+            "coverage": "internally-mapped"
+          },
+          "lesson": "portfolio/portfolio-planning-construction"
+        },
+        {
+          "internalId": "internal-2027-I-portfolio-planning-construction-f",
+          "letter": "f",
+          "summary": "Giải thích cách xác định nhóm tài sản dùng trong phân bổ.|Explain how asset classes are specified for allocation.",
+          "source": "https://www.cfainstitute.org/sites/default/files/2027levelitopicoutline_online.pdf",
+          "pdfPage": 28,
+          "sections": [
+            "ip-classes",
+            "ip-memo"
+          ],
+          "concepts": [
+            "ip-class-c"
+          ],
+          "formulas": [],
+          "examples": [
+            "ip-case-class",
+            "ip-case-build"
+          ],
+          "questions": [
+            "ip-q21",
+            "ip-q22",
+            "ip-q23",
+            "ip-q24"
+          ],
+          "status": {
+            "content": "developed",
+            "numerical": "see-regression-evidence; not-independently-validated",
+            "academic": "not-independently-reviewed",
+            "browser": "see-module-checkpoint",
+            "coverage": "internally-mapped"
+          },
+          "lesson": "portfolio/portfolio-planning-construction"
+        },
+        {
+          "internalId": "internal-2027-I-portfolio-planning-construction-g",
+          "letter": "g",
+          "summary": "Nối IPS, kỳ vọng thị trường, phân bổ chiến lược và nguyên tắc xây dựng danh mục.|Connect the IPS, market expectations, strategic allocation and portfolio-construction principles.",
+          "source": "https://www.cfainstitute.org/sites/default/files/2027levelitopicoutline_online.pdf",
+          "pdfPage": 28,
+          "sections": [
+            "ip-allocation",
+            "ip-rebalance",
+            "ip-memo"
+          ],
+          "concepts": [
+            "ip-saa-c",
+            "ip-taa-c",
+            "ip-rebalance-c"
+          ],
+          "formulas": [
+            "ip-return-f",
+            "ip-vol-f",
+            "ip-rebalance-f",
+            "ip-contribution-f"
+          ],
+          "examples": [
+            "ip-case-build"
+          ],
+          "questions": [
+            "ip-q25",
+            "ip-q26",
+            "ip-q27",
+            "ip-q28"
+          ],
+          "status": {
+            "content": "developed",
+            "numerical": "see-regression-evidence; not-independently-validated",
+            "academic": "not-independently-reviewed",
+            "browser": "see-module-checkpoint",
+            "coverage": "internally-mapped"
+          },
+          "lesson": "portfolio/portfolio-planning-construction"
+        },
+        {
+          "internalId": "internal-2027-I-portfolio-planning-construction-h",
+          "letter": "h",
+          "summary": "Phân biệt các cách đưa ESG vào kế hoạch, lựa chọn và giám sát đầu tư.|Distinguish approaches to integrating ESG into planning, selection and oversight.",
+          "source": "https://www.cfainstitute.org/sites/default/files/2027levelitopicoutline_online.pdf",
+          "pdfPage": 28,
+          "sections": [
+            "ip-esg",
+            "ip-steward",
+            "ip-memo"
+          ],
+          "concepts": [
+            "ip-esg-integration-c",
+            "ip-screen-c",
+            "ip-steward-c",
+            "ip-impact-c"
+          ],
+          "formulas": [
+            "ip-waci-f"
+          ],
+          "examples": [
+            "ip-case-esg"
+          ],
+          "questions": [
+            "ip-q29",
+            "ip-q30",
+            "ip-q31",
+            "ip-q32"
+          ],
+          "status": {
+            "content": "developed",
+            "numerical": "see-regression-evidence; not-independently-validated",
+            "academic": "not-independently-reviewed",
+            "browser": "see-module-checkpoint",
+            "coverage": "internally-mapped"
+          },
+          "lesson": "portfolio/portfolio-planning-construction"
+        }
+      ],
+      "validation": {
+        "schema": "see-tests/curriculum-modules.test.cjs",
+        "numerical": "tests/portfolio-risk-foundations-numerics.test.cjs + tests/portfolio-planning-numerics.test.cjs; sampled question and case recomputations, not independent academic validation",
         "academic": "pending-independent-review",
         "browser": "see-CURRICULUM-ROADMAP.md"
       }
