@@ -634,16 +634,16 @@ window.CFA_CURRICULUM_AUDIT={
         {
           "key": "derivatives-module-6",
           "title": "Giá và giá trị futures|Pricing and Valuation of Futures Contracts",
-          "status": "partial",
-          "unit": "forwards-futures",
-          "next": "Có overview nhưng chưa có module2027 chuyên biệt và ánh xạ LOS đầy đủ.|Legacy overview exists;dedicated2027 module and complete LOS mapping remain pending."
+          "status": "developed",
+          "unit": "futures-pricing-valuation",
+          "next": "Đã phát triển và map nội bộ;thi thử và kiểm định độc lập còn cần.|Developed and internally mapped;mocks and independent validation remain."
         },
         {
           "key": "derivatives-module-7",
           "title": "Giá và giá trị swap|Pricing and Valuation of Interest Rate and Other Swaps",
-          "status": "partial",
-          "unit": "swaps",
-          "next": "Có overview nhưng chưa có module2027 chuyên biệt và ánh xạ LOS đầy đủ.|Legacy overview exists;dedicated2027 module and complete LOS mapping remain pending."
+          "status": "developed",
+          "unit": "swap-pricing-valuation",
+          "next": "Đã phát triển và map nội bộ;thi thử và kiểm định độc lập còn cần.|Developed and internally mapped;mocks and independent validation remain."
         },
         {
           "key": "derivatives-module-8",
@@ -775,5 +775,5 @@ window.CFA_CURRICULUM_AUDIT={
     "psm": "https://www.cfainstitute.org/programs/cfa-program/candidate-resources/practical-skills-modules",
     "errata": "https://www.cfainstitute.org/programs/candidate-resources/submit-errata"
   },
-  "stage": "batch-73"
+  "stage": "batch-75"
 };

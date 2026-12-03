@@ -2,22 +2,22 @@
   "year": 2027,
   "level": "I",
   "checkedOn": "2026-12-03",
-  "scope": "First5 of10 dedicated Level I Derivatives modules developed through Batch73:11 of22 original outcomes internally mapped;remaining5 modules/11 outcomes pending. Not independent academic validation or exam readiness.",
+  "scope": "First7 of10 dedicated Level I Derivatives modules developed through Batch75:15 of22 original outcomes internally mapped;remaining3 modules/7 outcomes pending. Not independent academic validation or exam readiness.",
   "sources": {
     "outline": {
       "title": "2027 Level I Topic Outline",
       "url": "https://www.cfainstitute.org/sites/default/files/2027levelitopicoutline_online.pdf",
       "sourceType": "official-current-outline",
-      "checkedOn": "2026-12-02",
+      "checkedOn": "2026-12-03",
       "useNote": "PhysicalPDFpages23–24,viewer22–23;exact titles,order and counts checked."
     },
     "errata": {
       "title": "2027 Level I Errata Notice,issue December2026",
       "url": "https://www.cfainstitute.org/sites/default/files/2027-cfa-program-level-1-errata-notice.pdf",
       "sourceType": "official-current-linked-errata",
-      "checkedOn": "2026-12-02",
+      "checkedOn": "2026-12-03",
       "pages": 47,
-      "useNote": "Physicalp41;module9 exhibit captions and module10 equation references. No module1–3 entries found;absence is not validation."
+      "useNote": "Physicalp41:module9 exhibit captions and module10 equation references. No module1–7-specific entries found;absence is not validation."
     }
   },
   "modules": [
@@ -109,9 +109,11 @@
         "outline",
         "errata"
       ],
-      "development": "pending-dedicated-module",
-      "lesson": null,
-      "legacyOverview": "forwards-futures"
+      "development": "developed-and-internally-mapped",
+      "lesson": "futures-pricing-valuation",
+      "legacyOverview": "forwards-futures",
+      "background2026": "https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/pricing-valuation-futures-contracts",
+      "backgroundUse": "2026 conceptual support;2027 scope and December2026 errata checked separately3December2026."
     },
     {
       "position": 7,
@@ -122,9 +124,11 @@
         "outline",
         "errata"
       ],
-      "development": "pending-dedicated-module",
-      "lesson": null,
-      "legacyOverview": "swaps"
+      "development": "developed-and-internally-mapped",
+      "lesson": "swap-pricing-valuation",
+      "legacyOverview": "swaps",
+      "background2026": "https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/pricing-valuation-interest-rate-swaps",
+      "backgroundUse": "2026 conceptual support;2027 scope and December2026 errata checked separately3December2026."
     },
     {
       "position": 8,
@@ -193,6 +197,14 @@
         5
       ],
       "correction": "December2026 notice47pages checked3December2026;no module4/5-specific entries found. Numerical cases are original and independently recomputed;explanatory outcomes enriched with quantitative practice. Module4 outcomes spanphysicalp23/24."
+    },
+    {
+      "key": "futures-swaps-errata-check",
+      "modules": [
+        6,
+        7
+      ],
+      "correction": "December2026 notice47pages checked3December2026;no module6/7-specific entries found. Preserve singular Interest Rate in the exact2027 module7 title despite plural Rates on its2026 refresher page. Original examples recomputed;known coupon timing,single-curve assumptions and100-minus-rate direction made explicit."
     }
   ]
 }

@@ -6478,7 +6478,7 @@
       ],
       "validation": {
         "schema": "see-tests/curriculum-modules.test.cjs",
-        "numerical": "tests/derivatives-foundations-numerics.test.cjs + tests/derivatives-carry-forward-numerics.test.cjs; sampled question and case recomputations, not independent academic validation",
+        "numerical": "tests/derivatives-foundations-numerics.test.cjs + tests/derivatives-carry-forward-numerics.test.cjs + tests/derivatives-futures-swaps-numerics.test.cjs; sampled question and case recomputations, not independent academic validation",
         "academic": "pending-independent-review",
         "browser": "see-CURRICULUM-ROADMAP.md"
       }
@@ -6666,7 +6666,7 @@
       ],
       "validation": {
         "schema": "see-tests/curriculum-modules.test.cjs",
-        "numerical": "tests/derivatives-foundations-numerics.test.cjs + tests/derivatives-carry-forward-numerics.test.cjs; sampled question and case recomputations, not independent academic validation",
+        "numerical": "tests/derivatives-foundations-numerics.test.cjs + tests/derivatives-carry-forward-numerics.test.cjs + tests/derivatives-futures-swaps-numerics.test.cjs; sampled question and case recomputations, not independent academic validation",
         "academic": "pending-independent-review",
         "browser": "see-CURRICULUM-ROADMAP.md"
       }
@@ -6796,7 +6796,7 @@
       ],
       "validation": {
         "schema": "see-tests/curriculum-modules.test.cjs",
-        "numerical": "tests/derivatives-foundations-numerics.test.cjs + tests/derivatives-carry-forward-numerics.test.cjs; sampled question and case recomputations, not independent academic validation",
+        "numerical": "tests/derivatives-foundations-numerics.test.cjs + tests/derivatives-carry-forward-numerics.test.cjs + tests/derivatives-futures-swaps-numerics.test.cjs; sampled question and case recomputations, not independent academic validation",
         "academic": "pending-independent-review",
         "browser": "see-CURRICULUM-ROADMAP.md"
       }
@@ -6927,7 +6927,7 @@
       ],
       "validation": {
         "schema": "see-tests/curriculum-modules.test.cjs",
-        "numerical": "tests/derivatives-foundations-numerics.test.cjs + tests/derivatives-carry-forward-numerics.test.cjs; sampled question and case recomputations, not independent academic validation",
+        "numerical": "tests/derivatives-foundations-numerics.test.cjs + tests/derivatives-carry-forward-numerics.test.cjs + tests/derivatives-futures-swaps-numerics.test.cjs; sampled question and case recomputations, not independent academic validation",
         "academic": "pending-independent-review",
         "browser": "see-CURRICULUM-ROADMAP.md"
       }
@@ -7064,7 +7064,285 @@
       ],
       "validation": {
         "schema": "see-tests/curriculum-modules.test.cjs",
-        "numerical": "tests/derivatives-foundations-numerics.test.cjs + tests/derivatives-carry-forward-numerics.test.cjs; sampled question and case recomputations, not independent academic validation",
+        "numerical": "tests/derivatives-foundations-numerics.test.cjs + tests/derivatives-carry-forward-numerics.test.cjs + tests/derivatives-futures-swaps-numerics.test.cjs; sampled question and case recomputations, not independent academic validation",
+        "academic": "pending-independent-review",
+        "browser": "see-CURRICULUM-ROADMAP.md"
+      }
+    },
+    {
+      "level": "I",
+      "subject": "derivatives",
+      "module": "Pricing and Valuation of Futures Contracts",
+      "lesson": "derivatives/futures-pricing-valuation",
+      "source": "https://www.cfainstitute.org/sites/default/files/2027levelitopicoutline_online.pdf",
+      "pdfPage": 24,
+      "errataSource": "https://www.cfainstitute.org/sites/default/files/2027-cfa-program-level-1-errata-notice.pdf",
+      "outcomes": [
+        {
+          "internalId": "internal-2027-I-futures-pricing-valuation-a",
+          "letter": "a",
+          "summary": "So sánh giá niêm yết và giá trị của forward với futures qua vòng đời hợp đồng.|Compare forward and futures quoted prices and contract values through their life cycles.",
+          "source": "https://www.cfainstitute.org/sites/default/files/2027levelitopicoutline_online.pdf",
+          "pdfPage": 24,
+          "sections": [
+            "d06-three",
+            "d06-multiplier",
+            "d06-ledger",
+            "d06-margin",
+            "d06-forward",
+            "d06-carry",
+            "d06-stir",
+            "d06-treasury"
+          ],
+          "concepts": [
+            "d06-quote",
+            "d06-reset",
+            "d06-variation",
+            "d06-multiplier",
+            "d06-maintenance",
+            "d06-liquidity"
+          ],
+          "formulas": [
+            "d06-vm",
+            "d06-sum",
+            "d06-tick",
+            "d06-cash-profit"
+          ],
+          "examples": [
+            "d06-case-ledger",
+            "d06-case-call",
+            "d06-case-compare",
+            "d06-case-stir"
+          ],
+          "questions": [
+            "d06-q01",
+            "d06-q02",
+            "d06-q03",
+            "d06-q04",
+            "d06-q05",
+            "d06-q06",
+            "d06-q07",
+            "d06-q08",
+            "d06-q09",
+            "d06-q10",
+            "d06-q11",
+            "d06-q12"
+          ],
+          "status": {
+            "content": "developed",
+            "numerical": "see-regression-evidence; not-independently-validated",
+            "academic": "not-independently-reviewed",
+            "browser": "see-module-checkpoint",
+            "coverage": "internally-mapped"
+          },
+          "lesson": "derivatives/futures-pricing-valuation"
+        },
+        {
+          "internalId": "internal-2027-I-futures-pricing-valuation-b",
+          "letter": "b",
+          "summary": "Giải thích ảnh hưởng của thời điểm thanh toán, lãi suất và quy ước báo giá tới chênh lệch forward–futures.|Explain how settlement timing, interest rates and quotation conventions affect forward–futures differences.",
+          "source": "https://www.cfainstitute.org/sites/default/files/2027levelitopicoutline_online.pdf",
+          "pdfPage": 24,
+          "sections": [
+            "d06-carry",
+            "d06-correlation",
+            "d06-reinvest",
+            "d06-stir",
+            "d06-convexity",
+            "d06-treasury"
+          ],
+          "concepts": [
+            "d06-nominal",
+            "d06-correlation",
+            "d06-stir",
+            "d06-convexity",
+            "d06-basis",
+            "d06-spec"
+          ],
+          "formulas": [
+            "d06-wealth",
+            "d06-stir-quote",
+            "d06-rate-pnl",
+            "d06-loan-bp"
+          ],
+          "examples": [
+            "d06-case-compare",
+            "d06-case-timing",
+            "d06-case-stir",
+            "d06-case-adjust"
+          ],
+          "questions": [
+            "d06-q13",
+            "d06-q14",
+            "d06-q15",
+            "d06-q16",
+            "d06-q17",
+            "d06-q18",
+            "d06-q19",
+            "d06-q20",
+            "d06-q21",
+            "d06-q22",
+            "d06-q23",
+            "d06-q24"
+          ],
+          "status": {
+            "content": "developed",
+            "numerical": "see-regression-evidence; not-independently-validated",
+            "academic": "not-independently-reviewed",
+            "browser": "see-module-checkpoint",
+            "coverage": "internally-mapped"
+          },
+          "lesson": "derivatives/futures-pricing-valuation"
+        }
+      ],
+      "validation": {
+        "schema": "see-tests/curriculum-modules.test.cjs",
+        "numerical": "tests/derivatives-foundations-numerics.test.cjs + tests/derivatives-carry-forward-numerics.test.cjs + tests/derivatives-futures-swaps-numerics.test.cjs; sampled question and case recomputations, not independent academic validation",
+        "academic": "pending-independent-review",
+        "browser": "see-CURRICULUM-ROADMAP.md"
+      }
+    },
+    {
+      "level": "I",
+      "subject": "derivatives",
+      "module": "Pricing and Valuation of Interest Rate and Other Swaps",
+      "lesson": "derivatives/swap-pricing-valuation",
+      "source": "https://www.cfainstitute.org/sites/default/files/2027levelitopicoutline_online.pdf",
+      "pdfPage": 24,
+      "errataSource": "https://www.cfainstitute.org/sites/default/files/2027-cfa-program-level-1-errata-notice.pdf",
+      "outcomes": [
+        {
+          "internalId": "internal-2027-I-swap-pricing-valuation-a",
+          "letter": "a",
+          "summary": "Giải thích swap giống và khác một chuỗi forward commitments như thế nào.|Explain how swaps resemble and differ from a strip of forward commitments.",
+          "source": "https://www.cfainstitute.org/sites/default/files/2027levelitopicoutline_online.pdf",
+          "pdfPage": 24,
+          "sections": [
+            "d07-contract",
+            "d07-strip",
+            "d07-annuity",
+            "d07-date",
+            "d07-borrow",
+            "d07-commodity",
+            "d07-currency",
+            "d07-equity"
+          ],
+          "concepts": [
+            "d07-payer",
+            "d07-strip",
+            "d07-spread",
+            "d07-commodity",
+            "d07-currency",
+            "d07-equity"
+          ],
+          "formulas": [
+            "d07-net",
+            "d07-forward",
+            "d07-commodity-par",
+            "d07-currency-value",
+            "d07-equity-net"
+          ],
+          "examples": [
+            "d07-case-strip",
+            "d07-case-hedge",
+            "d07-case-commodity",
+            "d07-case-other"
+          ],
+          "questions": [
+            "d07-q01",
+            "d07-q02",
+            "d07-q03",
+            "d07-q04",
+            "d07-q05",
+            "d07-q06",
+            "d07-q07",
+            "d07-q08",
+            "d07-q09",
+            "d07-q10",
+            "d07-q11",
+            "d07-q12"
+          ],
+          "status": {
+            "content": "developed",
+            "numerical": "see-regression-evidence; not-independently-validated",
+            "academic": "not-independently-reviewed",
+            "browser": "see-module-checkpoint",
+            "coverage": "internally-mapped"
+          },
+          "lesson": "derivatives/swap-pricing-valuation"
+        },
+        {
+          "internalId": "internal-2027-I-swap-pricing-valuation-b",
+          "letter": "b",
+          "summary": "Phân biệt mức giá hoặc lãi suất cố định của swap với giá trị hiện tại của hợp đồng.|Distinguish a swap’s fixed price or rate from its current contract value.",
+          "source": "https://www.cfainstitute.org/sites/default/files/2027levelitopicoutline_online.pdf",
+          "pdfPage": 24,
+          "sections": [
+            "d07-annuity",
+            "d07-par",
+            "d07-start",
+            "d07-old",
+            "d07-between",
+            "d07-date",
+            "d07-commodity",
+            "d07-currency",
+            "d07-equity"
+          ],
+          "concepts": [
+            "d07-annuity",
+            "d07-par",
+            "d07-weighted",
+            "d07-start",
+            "d07-old",
+            "d07-known",
+            "d07-payment",
+            "d07-curve"
+          ],
+          "formulas": [
+            "d07-annuity",
+            "d07-par",
+            "d07-value",
+            "d07-replacement",
+            "d07-known-pv",
+            "d07-prepost",
+            "d07-commodity-par",
+            "d07-commodity-value",
+            "d07-currency-value"
+          ],
+          "examples": [
+            "d07-case-strip",
+            "d07-case-old",
+            "d07-case-known",
+            "d07-case-commodity",
+            "d07-case-other"
+          ],
+          "questions": [
+            "d07-q13",
+            "d07-q14",
+            "d07-q15",
+            "d07-q16",
+            "d07-q17",
+            "d07-q18",
+            "d07-q19",
+            "d07-q20",
+            "d07-q21",
+            "d07-q22",
+            "d07-q23",
+            "d07-q24"
+          ],
+          "status": {
+            "content": "developed",
+            "numerical": "see-regression-evidence; not-independently-validated",
+            "academic": "not-independently-reviewed",
+            "browser": "see-module-checkpoint",
+            "coverage": "internally-mapped"
+          },
+          "lesson": "derivatives/swap-pricing-valuation"
+        }
+      ],
+      "validation": {
+        "schema": "see-tests/curriculum-modules.test.cjs",
+        "numerical": "tests/derivatives-foundations-numerics.test.cjs + tests/derivatives-carry-forward-numerics.test.cjs + tests/derivatives-futures-swaps-numerics.test.cjs; sampled question and case recomputations, not independent academic validation",
         "academic": "pending-independent-review",
         "browser": "see-CURRICULUM-ROADMAP.md"
       }
