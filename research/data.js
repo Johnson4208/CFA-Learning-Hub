@@ -734,6 +734,207 @@ window.CFA_RESEARCH_DATA={
       "sourceType": "secondary",
       "references": [],
       "decision": "The Capacity Bet"
+    },
+    {
+      "id": "marginal-utility",
+      "cat": "micro",
+      "title": "Marginal Utility|Lợi ích cận biên",
+      "author": "Jevons; Menger; Walras",
+      "year": 1871,
+      "nobel": null,
+      "summary": "Marginal utility measures the incremental change in a chosen representation of utility from additional consumption.|Lợi ích cận biên đo thay đổi tăng thêm trong một biểu diễn lợi ích khi tiêu dùng thêm.",
+      "mechanism": "For a differentiable utility representation, partial derivatives describe local trade-offs. Diminishing marginal utility holds for some representations and preferences; unlike the marginal rate of substitution, its magnitude is not invariant under arbitrary increasing transformations. At a smooth interior optimum with positive prices, marginal utility per unit of spending is equal across goods.|Với biểu diễn lợi ích khả vi, đạo hàm riêng mô tả đánh đổi cục bộ. Lợi ích cận biên giảm dần đúng với một số biểu diễn và sở thích; khác tỷ lệ thay thế cận biên, độ lớn của nó không bất biến dưới mọi phép biến đổi tăng. Ở nghiệm nội trơn với giá dương, lợi ích cận biên trên một đơn vị chi tiêu bằng nhau giữa các hàng hóa.",
+      "formula": "MUx = ∂U/∂x; interior optimum MUx/px = MUy/py",
+      "variables": "With U=ln(x)+ln(y), x=4,y=2, px=2,py=4 and I=16, MUx/px=1/8 and MUy/py=1/8. Strict concavity ensures the interior solution is optimal.|Với U=ln(x)+ln(y), x=4,y=2, px=2,py=4 và I=16, MUx/px=1/8 và MUy/py=1/8. Tính lõm nghiêm ngặt đảm bảo nghiệm nội tối ưu.",
+      "evidence": "OpenStax presents the marginal-utility-per-dollar rule as a teaching model. Utility is latent; observed choices and demand responses, not self-reported utility units alone, are needed for empirical testing.|OpenStax trình bày quy tắc lợi ích cận biên trên mỗi đơn vị tiền như mô hình giảng dạy. Lợi ích là biến ẩn; kiểm định cần lựa chọn quan sát được và phản ứng cầu, không chỉ đơn vị lợi ích tự khai báo.",
+      "application": "Analyze saturation in product demand, marginal value of additional features and spending allocation.|Phân tích bão hòa nhu cầu, giá trị tăng thêm của tính năng và phân bổ chi tiêu.",
+      "criticism": "Indivisibilities, behavioral effects and budget uncertainty complicate marginal reasoning; ordinal utility levels cannot generally be compared across people.|Tính không chia nhỏ, hành vi và bất định ngân sách làm phân tích cận biên phức tạp; mức lợi ích thứ tự không thường so sánh được giữa người.",
+      "publication": "OpenStax — Consumer Choices",
+      "url": "https://openstax.org/books/principles-microeconomics-3e/pages/6-key-concepts-and-summary",
+      "sourceType": "secondary",
+      "references": [],
+      "decision": ""
+    },
+    {
+      "id": "opportunity-cost",
+      "cat": "micro",
+      "title": "Opportunity Cost|Chi phí cơ hội",
+      "author": "Friedrich von Wieser; later economic theory",
+      "year": 1889,
+      "nobel": null,
+      "summary": "The opportunity cost of a choice is the value of the best feasible alternative forgone.|Chi phí cơ hội của lựa chọn là giá trị phương án khả thi tốt nhất bị từ bỏ.",
+      "mechanism": "Resource scarcity makes alternatives mutually exclusive at the margin. Financial analysis must measure incremental benefits and costs on a consistent time and risk basis; a sunk cost is not a forgone future alternative.|Khan hiếm nguồn lực khiến các phương án loại trừ nhau ở cận biên. Phân tích tài chính cần đo lợi ích và chi phí tăng thêm trên cùng cơ sở thời gian và rủi ro; chi phí chìm không phải phương án tương lai bị từ bỏ.",
+      "formula": "Economic profit = revenue − explicit costs − implicit opportunity costs",
+      "variables": "Owner's revenue=150, explicit costs=100, foregone comparable wage=30; economic profit=20, accounting profit=50 before other adjustments. If an asset can be rented for 8 instead of used, forgone rent is relevant even without cash payment.|Doanh thu chủ doanh nghiệp=150, chi phí hiện=100, lương thay thế=30; lợi nhuận kinh tế=20, kế toán=50 trước điều chỉnh khác. Tài sản có thể cho thuê 8 thay vì sử dụng thì tiền thuê bỏ lỡ là chi phí liên quan dù không chi tiền.",
+      "evidence": "OpenStax uses budget constraints to illustrate forgone alternatives. Opportunity costs in practice are estimated using counterfactual wages, market rental rates or comparable projects, not directly observed in every decision.|OpenStax dùng ràng buộc ngân sách minh họa phương án bị bỏ. Chi phí cơ hội thực tế ước lượng qua lương phản thực tế, giá thuê thị trường hoặc dự án tương đương, không trực tiếp quan sát trong mọi quyết định.",
+      "application": "Include foregone rent, alternative project NPV and scarce capacity in capital budgeting; avoid double counting an opportunity cost already captured in cash flows or discount rates.|Tính tiền thuê bỏ lỡ, NPV dự án thay thế và công suất khan hiếm khi lập ngân sách vốn; tránh tính hai lần khoản đã phản ánh trong dòng tiền hoặc lãi suất chiết khấu.",
+      "criticism": "Alternatives may have different risks, timing and irreversibility; use risk-adjusted valuations rather than raw returns when necessary.|Phương án có thể khác rủi ro, thời gian và khả năng đảo ngược; dùng định giá điều chỉnh rủi ro khi cần.",
+      "publication": "OpenStax — Budget Constraints",
+      "url": "https://openstax.org/books/principles-microeconomics-3e/pages/2-1-how-individuals-make-choices-based-on-their-budget-constraint",
+      "sourceType": "secondary",
+      "references": [],
+      "decision": ""
+    },
+    {
+      "id": "pigou",
+      "cat": "micro",
+      "title": "Pigouvian Taxation|Thuế Pigou",
+      "author": "Arthur Cecil Pigou",
+      "year": 1920,
+      "nobel": null,
+      "summary": "A corrective tax can internalize a negative externality by aligning private marginal cost with social marginal cost.|Thuế điều chỉnh có thể nội hóa ngoại tác tiêu cực bằng cách đưa chi phí cận biên tư nhân gần chi phí xã hội.",
+      "mechanism": "In a competitive benchmark without other distortions, choose output where marginal social benefit equals marginal social cost. Set a per-unit tax equal to marginal external damage evaluated at the efficient quantity. The tax rate need not equal average damage.|Trong chuẩn cạnh tranh không có méo mó khác, chọn sản lượng khi lợi ích xã hội cận biên bằng chi phí xã hội cận biên. Đặt thuế mỗi đơn vị bằng thiệt hại ngoại tác cận biên tại lượng hiệu quả. Thuế không nhất thiết bằng thiệt hại bình quân.",
+      "formula": "MSC= MPC+MED; t*=MED(Q*); MSB(Q*)=MSC(Q*)",
+      "variables": "Demand P=100−Q, MPC=20, MED=10 constant. Without tax Q=80. Efficient Q*=70 and t*=10. Deadweight loss removed=0.5×10×10=50, ignoring other distortions; tax revenue=700 is a transfer, not net welfare gain.|Cầu P=100−Q, MPC=20, MED=10 cố định. Không thuế Q=80. Hiệu quả Q*=70, t*=10. Tổn thất vô ích loại bỏ=0,5×10×10=50, bỏ qua méo mó khác; thu thuế=700 là chuyển giao, không phải lợi ích phúc lợi ròng.",
+      "evidence": "Rivers and Schaufele (2015) estimate that British Columbia's carbon tax reduced short-run gasoline demand more than an equivalent ordinary price rise; their abstract attributes part of the response to tax salience. This does not establish the globally optimal tax rate.|Rivers và Schaufele (2015) ước tính thuế carbon British Columbia giảm cầu xăng ngắn hạn mạnh hơn tăng giá thông thường tương đương; tóm tắt quy một phần phản ứng cho độ nổi bật của thuế. Không xác lập mức thuế tối ưu toàn cầu.",
+      "application": "Model carbon costs, pass-through, abatement investment and regulatory exposure in cash-flow scenarios.|Mô hình hóa chi phí carbon, chuyển thuế vào giá, đầu tư giảm phát thải và rủi ro điều tiết trong dòng tiền.",
+      "criticism": "Marginal damages are uncertain, tax incidence varies, and pre-existing distortions, leakage and distributional effects can alter optimal design.|Thiệt hại cận biên bất định, gánh nặng thuế khác nhau; méo mó sẵn có, rò rỉ phát thải và phân phối có thể đổi thiết kế tối ưu.",
+      "publication": "The Economics of Welfare — Pigou (1920)",
+      "url": "https://www.econlib.org/library/NPDBooks/Pigou/pgEW.html",
+      "sourceType": "original",
+      "references": [
+        {
+          "title": "Rivers & Schaufele (2015), abstract and DOI",
+          "url": "https://ideas.repec.org/a/eee/jeeman/v74y2015icp23-36.html",
+          "type": "Empirical study — abstract"
+        }
+      ],
+      "decision": ""
+    },
+    {
+      "id": "contestable",
+      "cat": "micro",
+      "title": "Contestable Markets|Thị trường có khả năng tranh nhập",
+      "author": "William Baumol; John Panzar; Robert Willig",
+      "year": 1982,
+      "nobel": null,
+      "summary": "Potential entry can constrain incumbent pricing even with few active firms.|Gia nhập tiềm năng có thể kiềm chế giá của doanh nghiệp hiện hữu dù ít đối thủ đang hoạt động.",
+      "mechanism": "Perfect contestability assumes entrants can access comparable technology, enter and exit without unrecoverable costs, and exploit profitable opportunities before incumbents can respond. Concentration alone therefore need not imply durable market power in that benchmark.|Khả năng tranh nhập hoàn hảo giả định người mới tiếp cận công nghệ tương đương, gia nhập và rời đi không có chi phí không thu hồi, khai thác cơ hội sinh lời trước khi doanh nghiệp cũ phản ứng. Do đó tập trung không tự hàm ý quyền lực thị trường bền vững trong chuẩn này.",
+      "formula": "Illustrative entry profit = (p−c)q − F − S",
+      "variables": "If p=50,c=30,q=100, avoidable fixed entry cost F=500 and incremental unrecoverable exit cost S=0, potential entry profit=1,500. If S=2,000 it becomes −500, assuming price and sales remain unchanged. This is an illustrative entry test, not the full contestable-market equilibrium.|Nếu p=50,c=30,q=100, chi phí cố định gia nhập tránh được F=500 và chi phí rút lui không thu hồi tăng thêm S=0, lợi nhuận gia nhập tiềm năng=1.500. Nếu S=2.000 thì còn −500, giả định giá và lượng không đổi. Đây là kiểm tra minh họa, không phải cân bằng đầy đủ.",
+      "evidence": "Goolsbee and Syverson (2008) examine airline fare responses to changes in the threat of entry. Their research and subsequent re-examinations are useful tests of potential competition, but do not imply all airline routes are perfectly contestable.|Goolsbee và Syverson (2008) nghiên cứu phản ứng giá vé trước thay đổi đe dọa gia nhập. Nghiên cứu và kiểm tra lại về sau giúp đánh giá cạnh tranh tiềm năng, không hàm ý mọi đường bay tranh nhập hoàn hảo.",
+      "application": "Assess whether excess returns are protected by switching costs, sunk investments, licensing, distribution or network effects.|Đánh giá lợi nhuận vượt trội có được bảo vệ bởi chi phí chuyển đổi, đầu tư chìm, giấy phép, phân phối hay hiệu ứng mạng.",
+      "criticism": "Incumbent retaliation, asymmetric information, irreversible assets and slow entry can undermine the idealized benchmark.|Trả đũa của doanh nghiệp cũ, bất cân xứng thông tin, tài sản khó đảo ngược và gia nhập chậm có thể làm chuẩn lý tưởng không phù hợp.",
+      "publication": "Baumol (1982), Contestable Markets — bibliographic record",
+      "url": "https://ideas.repec.org/a/aea/aecrev/v72y1982i1p1-15.html",
+      "sourceType": "original",
+      "references": [
+        {
+          "title": "Goolsbee & Syverson (2008)",
+          "url": "https://ideas.repec.org/a/oup/qjecon/v123y2008i4p1611-1633..html",
+          "type": "Empirical study — indexed record"
+        },
+        {
+          "title": "Gayle & Wu — re-examination",
+          "url": "https://www.sciencedirect.com/science/article/pii/S2212012214000033",
+          "type": "Empirical follow-up"
+        }
+      ],
+      "decision": ""
+    },
+    {
+      "id": "new-classical",
+      "cat": "schools",
+      "title": "New Classical Economics|Kinh tế học cổ điển mới",
+      "author": "Robert Lucas; Thomas Sargent; Neil Wallace",
+      "year": 1970,
+      "nobel": 1995,
+      "summary": "New Classical macroeconomics emphasizes forward-looking expectations and explicit optimizing behavior in equilibrium models.|Kinh tế vĩ mô cổ điển mới nhấn mạnh kỳ vọng hướng tương lai và hành vi tối ưu rõ ràng trong mô hình cân bằng.",
+      "mechanism": "Rational expectations require model-consistent forecasts conditional on available information, not perfect foresight. In particular surprise-supply models, unexpected nominal shocks can move output temporarily; systematic policy may be anticipated. Policy invariance must be examined rather than assuming estimated historical relations persist.|Kỳ vọng hợp lý yêu cầu dự báo nhất quán mô hình có điều kiện theo thông tin sẵn có, không phải biết trước hoàn hảo. Trong mô hình cung bất ngờ cụ thể, cú sốc danh nghĩa ngoài dự kiến có thể đổi sản lượng tạm thời; chính sách có hệ thống có thể được dự đoán. Cần kiểm tra tính bất biến chính sách thay vì mặc định quan hệ lịch sử tồn tại.",
+      "formula": "Illustrative surprise supply: y−ȳ=α(π−Eπ), α>0",
+      "variables": "With α=0.5, actual inflation 4% and expected inflation 2%, the illustrated output gap is 1 percentage point. If expected inflation is also 4%, the gap is zero in this model only.|Với α=0,5, lạm phát thực 4% và kỳ vọng 2%, khoảng cách sản lượng minh họa là 1 điểm phần trăm. Nếu kỳ vọng cũng 4%, khoảng cách bằng 0 chỉ trong mô hình này.",
+      "evidence": "The Nobel historical survey identifies Lucas's work on expectations and policy evaluation. Empirical tests must distinguish anticipated and unanticipated policy from other simultaneous shocks; the award is not evidence that every policy is ineffective.|Tổng quan Nobel xác định đóng góp của Lucas về kỳ vọng và đánh giá chính sách. Kiểm định cần phân biệt chính sách dự kiến và bất ngờ với cú sốc đồng thời khác; giải thưởng không chứng minh mọi chính sách vô hiệu.",
+      "application": "Separate expected policy announcements from surprises when examining yield, FX and equity movements; test scenario assumptions after regime changes.|Tách công bố chính sách dự kiến khỏi bất ngờ khi phân tích lợi suất, tỷ giá, cổ phiếu; kiểm tra giả định sau thay đổi chế độ.",
+      "criticism": "Flexible prices and rapid adjustment may be unrealistic. Rational expectations do not themselves imply monetary neutrality at every horizon.|Giá linh hoạt và điều chỉnh nhanh có thể phi thực tế. Kỳ vọng hợp lý không tự hàm ý tiền trung lập ở mọi thời hạn.",
+      "publication": "Nobel historical survey — rational expectations",
+      "url": "https://www.nobelprize.org/prizes/themes/the-sveriges-riksbank-prize-in-economic-sciences-in-memory-of-alfred-nobel-1969-2007/",
+      "sourceType": "secondary",
+      "references": [
+        {
+          "title": "Lucas critique — Cambridge discussion",
+          "url": "https://www.cambridge.org/core/books/abs/philosophy-of-economics/econometrics-as-observation-the-lucas-critique-and-the-nature-of-econometric-inference/71CFB955137EFF1C4A616830DF3409EF",
+          "type": "Scholarly reference"
+        }
+      ],
+      "decision": ""
+    },
+    {
+      "id": "new-keynesian",
+      "cat": "schools",
+      "title": "New Keynesian Economics|Kinh tế học Keynes mới",
+      "author": "Stanley Fischer; John Taylor; Michael Woodford; Jordi Galí and others",
+      "year": 1980,
+      "nobel": null,
+      "summary": "New Keynesian models combine forward-looking optimization with nominal rigidities and imperfect competition.|Mô hình Keynes mới kết hợp tối ưu hóa hướng tương lai với độ cứng danh nghĩa và cạnh tranh không hoàn hảo.",
+      "mechanism": "Staggered price or wage adjustment allows monetary policy to affect real demand in the short run. Firms that cannot reset prices immediately respond to changes in sales and marginal costs; expectations of future inflation influence current inflation.|Điều chỉnh giá hoặc lương lệch thời điểm cho phép chính sách tiền tệ tác động cầu thực ngắn hạn. Doanh nghiệp không thể định lại giá ngay phản ứng theo doanh số và chi phí cận biên; kỳ vọng lạm phát tương lai ảnh hưởng lạm phát hiện tại.",
+      "formula": "πt = βEt[πt+1] + κxt + ut (stylized NK Phillips curve)",
+      "variables": "Use rates in percentage points, β=0.99, expected inflation deviation=1, output gap x=2, κ=0.1 and cost-push shock u=0.3. Current inflation deviation=0.99+0.2+0.3=1.49 pp. Coefficients illustrative; variables expressed as deviations from steady state.|Dùng điểm phần trăm, β=0,99, lệch lạm phát kỳ vọng=1, khoảng cách sản lượng x=2, κ=0,1, cú sốc chi phí u=0,3. Lệch lạm phát hiện tại=1,49 điểm %. Hệ số minh họa; biến tính theo độ lệch trạng thái dừng.",
+      "evidence": "Nakamura and Steinsson (2008) report that monthly median consumer price-change frequency is materially lower after excluding temporary sales. The finding supports studying price adjustment frictions but does not identify a unique macro model.|Nakamura và Steinsson (2008) ghi nhận tần suất đổi giá tiêu dùng trung vị hàng tháng thấp hơn đáng kể khi loại khuyến mãi tạm thời. Kết quả hỗ trợ nghiên cứu ma sát điều chỉnh giá nhưng không xác định mô hình vĩ mô duy nhất.",
+      "application": "Assess discount-rate transmission, delayed price pass-through and earnings sensitivity to demand shocks under alternative monetary regimes.|Đánh giá truyền dẫn tỷ lệ chiết khấu, chuyển chi phí vào giá chậm và độ nhạy lợi nhuận với cú sốc cầu dưới các chế độ tiền tệ.",
+      "criticism": "Representative-agent models, linearization near steady state and simple pricing frictions may miss distributional effects, financial crises and large inflation shocks.|Mô hình tác nhân đại diện, tuyến tính hóa gần trạng thái dừng và ma sát giá đơn giản có thể bỏ sót phân phối, khủng hoảng tài chính và cú sốc lạm phát lớn.",
+      "publication": "IMF — Questioning Assumptions",
+      "url": "https://www.elibrary.imf.org/view/journals/022/0059/004/article-A011-en.xml",
+      "sourceType": "secondary",
+      "references": [
+        {
+          "title": "Nakamura & Steinsson (2008), Five Facts about Prices",
+          "url": "https://doi.org/10.1162/qjec.2008.123.4.1415",
+          "type": "Empirical study — indexed abstract"
+        }
+      ],
+      "decision": ""
+    },
+    {
+      "id": "post-keynesian",
+      "cat": "schools",
+      "title": "Post-Keynesian Economics|Kinh tế học hậu Keynes",
+      "author": "Joan Robinson; Nicholas Kaldor; Hyman Minsky; Marc Lavoie and others",
+      "year": 1956,
+      "nobel": null,
+      "summary": "Post-Keynesian approaches emphasize effective demand, fundamental uncertainty, historical time and monetary institutions.|Các cách tiếp cận hậu Keynes nhấn mạnh cầu hiệu quả, bất định căn bản, thời gian lịch sử và thể chế tiền tệ.",
+      "mechanism": "Investment decisions depend on uncertain expectations and financing arrangements. Many models allow demand to affect capacity and growth over time; endogenous bank money and distribution matter in several strands. The school contains distinct frameworks, not one unified equation.|Quyết định đầu tư phụ thuộc kỳ vọng bất định và cấu trúc tài trợ. Nhiều mô hình cho phép cầu tác động công suất và tăng trưởng theo thời gian; tiền ngân hàng nội sinh và phân phối quan trọng trong một số nhánh. Trường phái có nhiều khung riêng, không phải một phương trình chung.",
+      "formula": "Illustrative Kaleckian pricing: p=(1+m)·unit direct cost",
+      "variables": "Unit direct cost=40, markup m=0.25: p=50. If unit cost rises to 44 and markup stays constant, p=55. Markup is over cost, not a 25% gross margin; initial margin is 20% under this simplified cost definition.|Chi phí trực tiếp đơn vị=40, tỷ lệ cộng giá m=0,25: p=50. Chi phí lên 44 và tỷ lệ cộng giá giữ nguyên thì p=55. Cộng giá tính trên chi phí, không phải biên 25%; biên ban đầu 20% theo định nghĩa chi phí giản lược.",
+      "evidence": "Lavoie's textbook and a comparative political economy survey discuss effective demand and uncertainty. They provide theoretical and contextual material, not a single decisive empirical test of the entire school.|Giáo trình Lavoie và tổng quan kinh tế chính trị so sánh bàn cầu hiệu quả và bất định. Đây là tài liệu lý thuyết và bối cảnh, không phải kiểm định thực nghiệm quyết định toàn bộ trường phái.",
+      "application": "Stress-test cash-flow resilience when business confidence weakens, lending standards tighten and demand recovery is uncertain.|Kiểm tra sức chịu đựng dòng tiền khi niềm tin suy yếu, tiêu chuẩn tín dụng siết và phục hồi cầu bất định.",
+      "criticism": "Different strands disagree on distribution, long-run adjustment and monetary policy. The predictive performance of individual models must be tested separately.|Các nhánh khác nhau về phân phối, điều chỉnh dài hạn và chính sách tiền tệ. Cần kiểm định riêng khả năng dự báo của từng mô hình.",
+      "publication": "Lavoie — Introduction to Post-Keynesian Economics",
+      "url": "https://link.springer.com/book/10.1057/9780230626300",
+      "sourceType": "secondary",
+      "references": [
+        {
+          "title": "Post-Keynesian macroeconomic foundations",
+          "url": "https://journals.sagepub.com/doi/full/10.1177/00323292211006562",
+          "type": "Scholarly overview"
+        }
+      ],
+      "decision": ""
+    },
+    {
+      "id": "schumpeterian",
+      "cat": "schools",
+      "title": "Schumpeterian Economics|Kinh tế học Schumpeter",
+      "author": "Joseph Schumpeter; Philippe Aghion; Peter Howitt",
+      "year": 1942,
+      "nobel": 2025,
+      "summary": "Innovation disrupts incumbent technologies and firms while creating new products and productivity gains.|Đổi mới phá vỡ công nghệ và doanh nghiệp cũ đồng thời tạo sản phẩm mới và tăng năng suất.",
+      "mechanism": "Innovators seek temporary rents; successful innovations can displace existing producers. Market structure, financing and policy affect both incentives to innovate and the diffusion of innovations. Later growth models formalize this mechanism; the historical school is broader than a single growth equation.|Nhà đổi mới tìm lợi nhuận vượt trội tạm thời; đổi mới thành công có thể thay thế nhà sản xuất cũ. Cấu trúc thị trường, tài chính và chính sách tác động động lực và lan tỏa đổi mới. Mô hình tăng trưởng sau này hình thức hóa cơ chế; trường phái rộng hơn một phương trình.",
+      "formula": "Illustrative log-productivity growth: E[Δln A]=λ ln γ (Poisson innovation, unit time)",
+      "variables": "With arrival intensity λ=0.2/year and productivity multiplier γ=1.1, expected log growth=0.2×ln(1.1)=0.01906/year, about 1.91 log percentage points. This assumes independent Poisson arrivals and constant step size, not the full Aghion–Howitt model.|Với cường độ đến λ=0,2/năm và hệ số năng suất γ=1,1, tăng trưởng log kỳ vọng=0,2×ln(1,1)=0,01906/năm, khoảng 1,91 điểm log %. Giả định quá trình Poisson độc lập và bước cố định, không phải mô hình Aghion–Howitt đầy đủ.",
+      "evidence": "Aghion, Akcigit and Howitt (2015) review innovation-led growth research; their framework links firm turnover, competition and productivity. The working-paper model supplies theory rather than a universal estimate of innovation effects.|Aghion, Akcigit và Howitt (2015) tổng quan nghiên cứu tăng trưởng nhờ đổi mới; khung liên hệ thay thế doanh nghiệp, cạnh tranh và năng suất. Mô hình working paper là lý thuyết, không phải ước lượng phổ quát tác động đổi mới.",
+      "application": "Analyze technology obsolescence, competitive advantage duration, R&D options and terminal-value scenarios without assuming historical market share persists.|Phân tích lỗi thời công nghệ, thời hạn lợi thế cạnh tranh, quyền chọn R&D và kịch bản giá trị cuối kỳ mà không mặc định thị phần lịch sử kéo dài.",
+      "criticism": "Innovation can be incremental rather than disruptive; creative destruction imposes transition costs. Market concentration and innovation may have nonlinear relationships.|Đổi mới có thể tiệm tiến thay vì phá vỡ; phá hủy sáng tạo gây chi phí chuyển đổi. Tập trung thị trường và đổi mới có thể liên hệ phi tuyến.",
+      "publication": "A Model of Growth Through Creative Destruction — working paper (1990)",
+      "url": "https://www.nber.org/papers/w3223",
+      "sourceType": "original",
+      "references": [
+        {
+          "title": "Aghion, Akcigit & Howitt (2015)",
+          "url": "https://www.annualreviews.org/content/journals/10.1146/annurev-economics-080614-115412",
+          "type": "Research review"
+        }
+      ],
+      "decision": ""
     }
   ],
   "prizes": [
@@ -794,6 +995,13 @@ window.CFA_RESEARCH_DATA={
       "url": "https://www.nobelprize.org/prizes/economic-sciences/1994/summary/"
     },
     {
+      "year": 1995,
+      "authors": "Robert E. Lucas Jr.",
+      "title": "Rational expectations and macroeconomic policy analysis|Kỳ vọng hợp lý và phân tích chính sách vĩ mô",
+      "topic": "new-classical",
+      "url": "https://www.nobelprize.org/prizes/economic-sciences/1995/summary/"
+    },
+    {
       "year": 2001,
       "authors": "George Akerlof; Michael Spence; Joseph Stiglitz",
       "title": "Markets with asymmetric information|Thị trường bất cân xứng thông tin",
@@ -832,7 +1040,7 @@ window.CFA_RESEARCH_DATA={
       "year": 2025,
       "authors": "Joel Mokyr; Philippe Aghion; Peter Howitt",
       "title": "Innovation-driven growth|Tăng trưởng dựa trên đổi mới",
-      "topic": null,
+      "topic": "schumpeterian",
       "url": "https://www.nobelprize.org/prizes/economic-sciences/2025/summary/"
     }
   ]
