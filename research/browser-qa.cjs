@@ -52,8 +52,13 @@ async function main(){
   assert.equal(await research.locator('select[data-compare="compareA"]').inputValue(),'solow');
   const overflow=await research.evaluate(el=>Math.max(0,el.scrollWidth-el.clientWidth));
   assert.ok(overflow<=2,'Research horizontal overflow '+overflow+' at '+viewport.width);
+  await research.locator('.er-chip[data-cat="all"]').click();
+  await search.fill('prospect theory');
+  await research.locator('.er-result[data-topic="prospect"]').click();
+  assert.equal(await research.locator('[data-quiz]').getAttribute('data-case-target'),'northriver-vytaleaf');
   await research.locator('[data-quiz]').click();
   await page.locator('#view-quiz .dl2-library-head').waitFor({state:'visible',timeout:20000});
+  assert.equal(await page.evaluate(()=>document.activeElement?.dataset?.case),'northriver-vytaleaf','related case should receive focus, not auto-start');
   assert.equal(await page.locator('#view-quiz .dl2-active').count(),0,'must open lobby, not active session');
   assert.deepEqual(errors,[],'browser page errors at '+viewport.width);
   console.log('PASS real Chromium '+viewport.width+' × '+viewport.height);
