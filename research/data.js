@@ -220,7 +220,13 @@ window.CFA_RESEARCH_DATA={
       "criticism": "Aggregate gains do not guarantee everyone gains; adjustment and distribution matter.|Lợi ích tổng thể không đảm bảo mọi người được lợi; điều chỉnh và phân phối rất quan trọng.",
       "publication": "On the Principles of Political Economy and Taxation",
       "url": "https://www.econlib.org/library/Ricardo/ricP.html",
-      "decision": "The Currency Squeeze"
+      "decision": "The Currency Squeeze",
+      "related": [
+        "absolute-advantage",
+        "heckscher-ohlin",
+        "new-trade",
+        "gravity"
+      ]
     },
     {
       "id": "lemons",
@@ -3525,6 +3531,282 @@ window.CFA_RESEARCH_DATA={
       "cat": "game",
       "sourceType": "original",
       "decision": ""
+    },
+    {
+      "id": "absolute-advantage",
+      "title": "Absolute Advantage|Lợi thế tuyệt đối",
+      "author": "Adam Smith",
+      "year": 1776,
+      "nobel": null,
+      "summary": "An economy has a productivity advantage in a good if it uses fewer comparable resources per unit than another economy.|Nền kinh tế có lợi thế năng suất ở một hàng nếu dùng ít nguồn lực tương đương hơn cho mỗi đơn vị.",
+      "mechanism": "Compare physical output per input or unit input requirements, holding quality and measurement conventions consistent. In a one-factor Ricardian model, absolute advantage depends on labor hours per unit while comparative advantage depends on relative hours across goods. Wages and exchange rates can reverse monetary cost rankings.|So sản lượng vật chất trên đầu vào hoặc yêu cầu đầu vào đơn vị, giữ chất lượng và quy ước đo nhất quán. Trong mô hình Ricardo một nhân tố, lợi thế tuyệt đối phụ thuộc giờ lao động mỗi đơn vị còn lợi thế so sánh phụ thuộc giờ tương đối giữa hàng. Lương và tỷ giá có thể đảo thứ hạng chi phí tiền.",
+      "formula": "Productivity=1/a; absolute advantage in X if a_AX<a_BX",
+      "variables": "A needs 2 hours per X and 4 per Y; B needs 6 per X and 8 per Y. A has absolute advantage in both. Opportunity cost of X is .5 Y in A and .75 Y in B, so A has comparative advantage in X and B in Y. At equal hourly wages, A has lower labor unit costs in both; this wage assumption is not needed for the physical comparison.|A cần 2 giờ mỗi X và 4 mỗi Y; B cần 6 mỗi X và 8 mỗi Y. A có lợi thế tuyệt đối cả hai. Chi phí cơ hội X là 0,5 Y ở A và 0,75 Y ở B, nên A có lợi thế so sánh X và B ở Y. Với lương giờ bằng nhau A có chi phí lao động đơn vị thấp hơn cả hai; giả định lương không cần cho so sánh vật chất.",
+      "evidence": "OpenStax illustrates the distinction using a two-good labor model; observed productivity differences motivate testing relative costs, but productivity alone does not identify bilateral trade flows.|OpenStax minh họa khác biệt bằng mô hình lao động hai hàng; chênh năng suất quan sát thúc đẩy kiểm định chi phí tương đối, nhưng chỉ năng suất không nhận dạng dòng thương mại song phương.",
+      "application": "Compare plant productivity and landed unit cost separately when evaluating sourcing or foreign production.|So năng suất nhà máy và chi phí đơn vị đến nơi riêng khi đánh giá nguồn cung hay sản xuất nước ngoài.",
+      "criticism": "Labor quality, capital inputs, transport, exchange rates and scale affect comparisons. Absolute advantage does not determine all trade specialization.|Chất lượng lao động, vốn, vận tải, tỷ giá và quy mô tác động so sánh. Lợi thế tuyệt đối không quyết định mọi chuyên môn hóa.",
+      "publication": "Smith, Wealth of Nations — Book IV, chapter II (context); OpenStax teaching reference",
+      "url": "https://openstax.org/books/principles-economics-3e/pages/33-1-absolute-and-comparative-advantage",
+      "sourceType": "secondary",
+      "references": [
+        {
+          "title": "WTO — Comparative Advantage",
+          "url": "https://www.wto.org/english/res_e/reser_e/cadv_e.htm",
+          "type": "Teaching and historical context"
+        }
+      ],
+      "related": [
+        "comparative",
+        "classical",
+        "opportunity-cost"
+      ],
+      "cat": "international",
+      "decision": ""
+    },
+    {
+      "id": "heckscher-ohlin",
+      "title": "Heckscher–Ohlin Theory|Lý thuyết Heckscher–Ohlin",
+      "author": "Eli Heckscher; Bertil Ohlin",
+      "year": 1933,
+      "nobel": 1977,
+      "summary": "Under standard two-country assumptions, relative factor abundance shapes comparative advantage in goods using that factor intensively.|Dưới giả định hai nước chuẩn, mức dồi dào nhân tố tương đối định hình lợi thế so sánh ở hàng dùng nhân tố đó nhiều.",
+      "mechanism": "Assume two goods, two factors, identical constant-returns technologies, competitive markets, no factor-intensity reversal and comparable homothetic preferences. A relatively capital-abundant country tends to export the capital-intensive good when trade opens. Physical abundance compares K/L, not absolute capital stocks.|Giả định hai hàng, hai nhân tố, công nghệ giống lợi suất không đổi, cạnh tranh, không đảo cường độ nhân tố và sở thích đồng dạng tương đương. Nước tương đối dồi dào vốn có xu hướng xuất hàng thâm dụng vốn khi mở thương mại. Dồi dào vật chất so K/L chứ không chỉ lượng vốn.",
+      "formula": "Capital abundance: K_A/L_A>K_B/L_B; capital-intensive X: a_KX/a_LX>a_KY/a_LY",
+      "variables": "A has K=120,L=60 (K/L=2); B has K=90,L=90 (K/L=1). X uses K/L=3 and Y uses K/L=.5 at the relevant common factor prices. The benchmark predicts A exports X and B exports Y, subject to the full assumptions.|A có K=120,L=60 (K/L=2); B có K=90,L=90 (K/L=1). X dùng K/L=3 và Y dùng K/L=0,5 tại giá nhân tố chung liên quan. Chuẩn dự đoán A xuất X và B xuất Y dưới đầy đủ giả định.",
+      "evidence": "Estevadeordal and Taylor's historical trade test discusses why measured factor content often fell short of simple factor-abundance predictions (missing trade). Tests using historical Japanese opening provide another identification approach. These studies do not imply one universal fit.|Kiểm định thương mại lịch sử Estevadeordal và Taylor bàn vì sao hàm lượng nhân tố đo được thường thấp hơn dự đoán dồi dào nhân tố đơn giản. Kiểm định mở cửa lịch sử Nhật dùng cách nhận dạng khác. Không hàm ý một độ khớp phổ quát.",
+      "application": "Evaluate labor-intensive versus capital-intensive sector exposure when resource supply or trade barriers change.|Đánh giá phơi nhiễm ngành thâm dụng lao động so với vốn khi cung nguồn lực hay rào cản thương mại đổi.",
+      "criticism": "Different technology, nontraded goods, trade costs, global supply chains and demand heterogeneity can overturn simple predictions.|Công nghệ khác, hàng không giao dịch, chi phí thương mại, chuỗi cung ứng toàn cầu và cầu khác nhau có thể đảo dự đoán.",
+      "publication": "Ohlin (1933), Interregional and International Trade — review of factor-proportions models",
+      "url": "https://academic.oup.com/mit-press-scholarship-online/book/20081",
+      "sourceType": "secondary",
+      "references": [
+        {
+          "title": "Testing Trade Theory in Ohlin's Time",
+          "url": "https://www.nber.org/papers/w8842",
+          "type": "Historical empirical study"
+        },
+        {
+          "title": "Testing the General Validity of the Heckscher–Ohlin Theorem",
+          "url": "https://www.aeaweb.org/articles?id=10.1257%2Fmic.20130126",
+          "type": "Historical empirical test"
+        }
+      ],
+      "related": [
+        "comparative",
+        "stolper-samuelson",
+        "rybczynski"
+      ],
+      "cat": "international",
+      "decision": ""
+    },
+    {
+      "id": "stolper-samuelson",
+      "title": "Stolper–Samuelson Theorem|Định lý Stolper–Samuelson",
+      "author": "Wolfgang Stolper; Paul Samuelson",
+      "year": 1941,
+      "nobel": 1970,
+      "summary": "In a diversified competitive two-good two-factor model, a rise in a good's relative price increases the real reward of its intensive factor and reduces the other's.|Trong mô hình cạnh tranh hai hàng hai nhân tố còn đa dạng sản xuất, giá tương đối một hàng tăng làm tăng thu nhập thực của nhân tố thâm dụng và giảm nhân tố kia.",
+      "mechanism": "Zero-profit conditions equate product prices to unit factor costs. With both goods produced, fixed technology and no factor-intensity reversal, price changes affect wage and rental rates; the reward of the factor used intensively in the higher-priced good rises more than that good's price in the standard theorem. Hold endowments fixed for this price comparative static.|Điều kiện lợi nhuận 0 cân giá hàng với chi phí nhân tố đơn vị. Khi sản xuất cả hai, công nghệ cố định và không đảo cường độ nhân tố, giá đổi tác động lương và giá thuê; thu nhập nhân tố thâm dụng trong hàng tăng giá tăng hơn giá hàng đó theo định lý chuẩn. Giữ nguồn lực cố định khi so tĩnh giá.",
+      "formula": "Illustrative fixed unit inputs: p_X=2w+r; p_Y=w+2r (X labor-intensive)",
+      "variables": "Initially p_X=p_Y=3 implies w=r=1. Raise p_X to 3.3 keeping p_Y=3: w=1.2, r=.9. Wage rises 20% nominal, also rises in units of X (1.2/3.3 versus 1/3) and Y; rental falls in both. This simple fixed-input system assumes both sectors remain active.|Ban đầu p_X=p_Y=3 cho w=r=1. Tăng p_X lên 3,3 giữ p_Y=3: w=1,2, r=0,9. Lương danh nghĩa tăng 20%, cũng tăng theo đơn vị X (1,2/3,3 so 1/3) và Y; giá thuê giảm theo cả hai. Hệ đầu vào cố định giả định hai ngành vẫn hoạt động.",
+      "evidence": "The original theorem is theoretical. The ILO review of trade and labor outcomes discusses how firm and worker heterogeneity and adjustment mechanisms complicate distributional predictions. Empirical wage changes require separating trade-price shocks from technology and institutions.|Định lý gốc là lý thuyết. Tổng quan ILO về thương mại và lao động bàn khác biệt doanh nghiệp, người lao động và cơ chế điều chỉnh làm phức tạp dự đoán phân phối. Biến động lương thực nghiệm cần tách cú sốc giá thương mại khỏi công nghệ và thể chế.",
+      "application": "Evaluate factor-income and sector-margin sensitivities when import prices or tariffs change; distinguish nominal and real compensation.|Đánh giá độ nhạy thu nhập nhân tố và biên ngành khi giá nhập hay thuế đổi; phân biệt thù lao danh nghĩa và thực.",
+      "criticism": "Specialization, many factors, adjustment frictions and specific factors weaken the two-factor prediction. A tariff's welfare effects are not given by the theorem alone.|Chuyên môn hóa, nhiều nhân tố, ma sát điều chỉnh và nhân tố đặc thù làm yếu dự đoán hai nhân tố. Phúc lợi thuế quan không chỉ do định lý quyết định.",
+      "publication": "Stolper & Samuelson (1941), Protection and Real Wages",
+      "url": "https://doi.org/10.2307/2967638",
+      "sourceType": "original",
+      "references": [
+        {
+          "title": "The Development and Testing of Heckscher–Ohlin Trade Models",
+          "url": "https://academic.oup.com/mit-press-scholarship-online/book/20081",
+          "type": "Scholarly review"
+        },
+        {
+          "title": "ILO — Trade and labour market outcomes",
+          "url": "https://webapps.ilo.org/static/english/intserv/working-papers/wp012/index.html",
+          "type": "Research review"
+        }
+      ],
+      "related": [
+        "heckscher-ohlin",
+        "rybczynski",
+        "welfare"
+      ],
+      "cat": "international",
+      "decision": ""
+    },
+    {
+      "id": "rybczynski",
+      "title": "Rybczynski Theorem|Định lý Rybczynski",
+      "author": "Tadeusz Rybczynski",
+      "year": 1955,
+      "nobel": null,
+      "summary": "At fixed goods prices and technology, increasing one factor endowment expands output of its intensive good and contracts the other in the standard diversified two-good model.|Tại giá hàng và công nghệ cố định, tăng nguồn lực một nhân tố mở rộng hàng thâm dụng nó và thu hẹp hàng kia trong mô hình hai hàng còn đa dạng chuẩn.",
+      "mechanism": "With both goods produced, competitive zero-profit conditions keep factor prices and unit input coefficients fixed when goods prices are fixed. Full-employment equations then require reallocation across industries. This is an endowment comparative static, distinct from Stolper–Samuelson's goods-price comparative static.|Khi sản xuất cả hai, lợi nhuận 0 cạnh tranh giữ giá nhân tố và hệ số đầu vào cố định nếu giá hàng cố định. Phương trình toàn dụng yêu cầu tái phân bổ ngành. Đây là so tĩnh nguồn lực, khác so tĩnh giá hàng Stolper–Samuelson.",
+      "formula": "Fixed coefficients: 2X+Y=L; X+2Y=K (X labor-intensive)",
+      "variables": "At L=K=90, X=Y=30. Increase L to 105 holding K=90 and prices fixed: X=40,Y=25. Labor-intensive output rises 33.33% while labor rises 16.67%; capital-intensive output contracts. Both outputs remain positive.|Tại L=K=90, X=Y=30. Tăng L lên 105 giữ K=90 và giá cố định: X=40,Y=25. Sản lượng thâm dụng lao động tăng 33,33% khi lao động tăng 16,67%; hàng thâm dụng vốn thu hẹp. Cả hai sản lượng còn dương.",
+      "evidence": "The 1955 Economica paper supplies the theoretical mechanism. Later research on the theorem in broader Heckscher–Ohlin settings demonstrates how relaxing assumptions can change signs; this is a robustness result, not a direct estimate of the example's output shifts.|Bài Economica 1955 cung cấp cơ chế lý thuyết. Nghiên cứu sau về định lý trong khung Heckscher–Ohlin rộng hơn cho thấy nới giả định có thể đổi dấu; đây là kết quả độ vững, không ước lượng trực tiếp dịch chuyển sản lượng ví dụ.",
+      "application": "Analyze sectoral changes after labor migration, capital accumulation or resource discoveries under alternative price and mobility assumptions.|Phân tích đổi ngành sau di cư lao động, tích lũy vốn hay phát hiện tài nguyên với giả định giá và di chuyển khác.",
+      "criticism": "If goods prices adjust, specialization occurs, or technology and factor intensities change, the sign results need not hold.|Nếu giá hàng điều chỉnh, xảy ra chuyên môn hóa hoặc công nghệ và cường độ nhân tố đổi, kết quả dấu có thể không giữ.",
+      "publication": "Rybczynski (1955), Factor Endowment and Relative Commodity Prices",
+      "url": "https://doi.org/10.2307/2551188",
+      "sourceType": "original",
+      "references": [
+        {
+          "title": "The Development and Testing of Heckscher–Ohlin Trade Models",
+          "url": "https://academic.oup.com/mit-press-scholarship-online/book/20081",
+          "type": "Scholarly review"
+        },
+        {
+          "title": "Rybczynski's Theorem in the Heckscher–Ohlin World — Anything Goes",
+          "url": "https://www.sciencedirect.com/science/article/pii/S0022199609000701",
+          "type": "Theoretical robustness"
+        }
+      ],
+      "related": [
+        "heckscher-ohlin",
+        "stolper-samuelson",
+        "demand"
+      ],
+      "cat": "international",
+      "decision": ""
+    },
+    {
+      "id": "new-trade",
+      "title": "New Trade Theory|Lý thuyết thương mại mới",
+      "author": "Paul Krugman",
+      "year": 1979,
+      "nobel": 2008,
+      "summary": "Increasing returns, differentiated products and imperfect competition can generate trade between similar economies.|Lợi suất tăng, hàng khác biệt và cạnh tranh không hoàn hảo có thể tạo thương mại giữa nền kinh tế tương tự.",
+      "mechanism": "Fixed production costs generate internal scale economies; differentiated varieties and love of variety permit monopolistic competition. Integration can expand available varieties and change firm scale, depending on market structure and preferences. The original symmetric model explains intra-industry trade without requiring different factor endowments.|Chi phí cố định tạo lợi thế quy mô nội bộ; hàng khác biệt và ưa đa dạng cho cạnh tranh độc quyền. Hội nhập có thể tăng số loại hàng và đổi quy mô doanh nghiệp tùy cấu trúc, sở thích. Mô hình đối xứng gốc giải thích thương mại nội ngành không cần nguồn lực khác nhau.",
+      "formula": "Illustrative cost C(q)=F+cq; AC=F/q+c; CES markup p=εc/(ε−1), ε>1",
+      "variables": "F=100,c=5. At q=20, AC=10; q=50 gives AC=7. With elasticity ε=5, CES markup price=6.25; free-entry zero profit at this price requires q=100/(6.25−5)=80. The cost example alone does not solve world equilibrium.|F=100,c=5. Tại q=20, AC=10; q=50 cho AC=7. Với co giãn ε=5, giá markup CES=6,25; gia nhập tự do lợi nhuận 0 tại giá này cần q=100/(6,25−5)=80. Ví dụ chi phí không tự giải cân bằng thế giới.",
+      "evidence": "ILO's literature review discusses intra-industry trade and home-market effects. Davis and Weinstein's NBER paper tests market-access effects and notes limitations of a simple Krugman specification for OECD data.|Tổng quan ILO bàn thương mại nội ngành và hiệu ứng thị trường nội địa. Bài NBER Davis–Weinstein kiểm định tiếp cận thị trường và nêu hạn chế đặc tả Krugman đơn giản trên dữ liệu OECD.",
+      "application": "Evaluate scale-sensitive exporters, fixed cost recovery, market expansion and product differentiation without assuming all firms gain.|Đánh giá nhà xuất khẩu nhạy quy mô, thu hồi chi phí cố định, mở rộng thị trường và khác biệt sản phẩm mà không mặc định mọi hãng được lợi.",
+      "criticism": "Entry, demand curvature, trade costs, firm heterogeneity and distribution effects alter gains. Scale economies alone do not justify a particular industrial subsidy.|Gia nhập, độ cong cầu, chi phí thương mại, khác biệt hãng và phân phối đổi lợi ích. Chỉ quy mô không biện minh trợ cấp ngành cụ thể.",
+      "publication": "Krugman (1979), Increasing Returns, Monopolistic Competition, and International Trade",
+      "url": "https://www.sciencedirect.com/science/article/pii/0022199679900175",
+      "sourceType": "original",
+      "references": [
+        {
+          "title": "ILO — Trade and labour market outcomes",
+          "url": "https://webapps.ilo.org/static/english/intserv/working-papers/wp012/index.html",
+          "type": "Research review"
+        },
+        {
+          "title": "Davis & Weinstein — Market Access, Economic Geography, and Comparative Advantage",
+          "url": "https://www.nber.org/papers/w6787",
+          "type": "Empirical assessment"
+        }
+      ],
+      "related": [
+        "scale",
+        "monopolistic-competition",
+        "economic-geography",
+        "melitz",
+        "comparative"
+      ],
+      "cat": "international",
+      "decision": ""
+    },
+    {
+      "id": "economic-geography",
+      "title": "New Economic Geography|Địa lý kinh tế mới",
+      "author": "Paul Krugman",
+      "year": 1991,
+      "nobel": 2008,
+      "summary": "Interactions among increasing returns, transport costs and mobile economic activity can produce spatial agglomeration.|Tương tác giữa lợi suất tăng, chi phí vận tải và hoạt động kinh tế di động có thể tạo tập trung không gian.",
+      "mechanism": "In core–periphery models, firms value access to consumers and workers value access to jobs and varieties. These forward and backward linkages can reinforce concentration as market access improves, while immobile demand or congestion may disperse activity. Equilibrium can exhibit path dependence and multiple outcomes.|Trong mô hình trung tâm–ngoại vi, hãng coi trọng tiếp cận người tiêu dùng và lao động coi trọng việc làm, hàng đa dạng. Liên kết xuôi ngược có thể củng cố tập trung khi tiếp cận thị trường cải thiện, trong khi cầu bất động hoặc tắc nghẽn có thể phân tán hoạt động. Cân bằng có thể phụ thuộc lịch sử và đa kết quả.",
+      "formula": "Illustrative market-access index MAᵢ=Σⱼ Eⱼ/τᵢⱼ^(σ−1), τ≥1; not a full NEG equilibrium",
+      "variables": "Two markets have expenditure 100 each; σ=3. Local trade cost τ=1 and remote τ=2 give local access index 100+100/4=125. If remote τ falls to 1.25, index rises to 164. This holds expenditure fixed; actual location equilibrium also changes wages, prices and population.|Hai thị trường chi tiêu 100 mỗi nơi; σ=3. Chi phí nội địa τ=1 và xa τ=2 cho chỉ số 100+100/4=125. Nếu τ xa giảm 1,25, chỉ số tăng 164. Giữ chi tiêu cố định; cân bằng vị trí thực còn đổi lương, giá và dân số.",
+      "evidence": "Davis and Weinstein (2002) compare alternative explanations of Japanese spatial economic activity and find support for a hybrid of geographic fundamentals and increasing returns. Their evidence cautions against attributing every cluster to self-reinforcing scale economies.|Davis và Weinstein (2002) so giải thích thay thế về phân bố hoạt động Nhật và tìm hỗ trợ kết hợp nền tảng địa lý với lợi suất tăng. Bằng chứng cảnh báo không quy mọi cụm ngành cho quy mô tự củng cố.",
+      "application": "Compare location and logistics scenarios, supplier clusters, market access and labor availability when analyzing regional investment.|So kịch bản vị trí và logistics, cụm nhà cung cấp, tiếp cận thị trường và lao động khi phân tích đầu tư vùng.",
+      "criticism": "Housing, congestion, amenities, geography and institutions can dominate simple agglomeration forces; transport-cost effects are not universally monotonic.|Nhà ở, tắc nghẽn, tiện nghi, địa lý và thể chế có thể lấn át lực tập trung đơn giản; tác động chi phí vận tải không luôn đơn điệu.",
+      "publication": "Krugman (1991), Increasing Returns and Economic Geography",
+      "url": "https://doi.org/10.1086/261763",
+      "sourceType": "original",
+      "references": [
+        {
+          "title": "Davis & Weinstein (2002), Geography of Economic Activity",
+          "url": "https://pubs.aeaweb.org/doi/10.1257/000282802762024502",
+          "type": "Empirical study"
+        }
+      ],
+      "related": [
+        "new-trade",
+        "gravity",
+        "scale"
+      ],
+      "cat": "international",
+      "decision": ""
+    },
+    {
+      "id": "melitz",
+      "title": "Melitz Heterogeneous-Firm Trade Model|Mô hình thương mại doanh nghiệp dị biệt Melitz",
+      "author": "Marc Melitz",
+      "year": 2003,
+      "nobel": null,
+      "summary": "Trade can reallocate market share toward productive firms and change aggregate industry productivity through entry, exit and export selection.|Thương mại có thể tái phân bổ thị phần về hãng năng suất cao và đổi năng suất ngành qua gia nhập, rời ngành và lựa chọn xuất khẩu.",
+      "mechanism": "Firms draw heterogeneous productivity after entry. Monopolistic competition and fixed operating/export costs imply productivity cutoffs for survival and exporting; variable iceberg costs affect foreign sales. Under the baseline, lower trade barriers can increase export participation and force less productive firms to exit, changing industry productivity even without within-firm improvements.|Hãng rút năng suất khác nhau sau gia nhập. Cạnh tranh độc quyền và chi phí cố định hoạt động/xuất khẩu tạo ngưỡng năng suất sống sót và xuất khẩu; chi phí iceberg biến đổi tác động bán nước ngoài. Trong chuẩn, giảm rào cản có thể tăng tham gia xuất khẩu và buộc hãng kém năng suất rời ngành, đổi năng suất ngành dù trong hãng không cải thiện.",
+      "formula": "Illustrative export operating profit π_x=(p−c)q_x−F_x; export if π_x≥0",
+      "variables": "At p=12, q_x=20, export fixed cost F_x=60, firm A has c=7, profit=40; firm B has c=10, profit=−20. Break-even unit cost=9. This holds export quantity and price fixed, unlike the endogenous CES demand and cutoff of Melitz's full model.|Tại p=12,q_x=20, chi phí cố định xuất F_x=60, hãng A có c=7, lợi nhuận=40; B c=10, lợi nhuận=−20. Chi phí đơn vị hòa vốn=9. Giữ giá và lượng xuất cố định, khác cầu CES và ngưỡng nội sinh trong mô hình đầy đủ.",
+      "evidence": "Bernard and Jensen (1999) find that successful US plants tend to become exporters, supporting selection into exporting. Whether exporting itself improves productivity is a separate causal question. Melitz (2003) formalizes heterogeneous-firm reallocation.|Bernard và Jensen (1999) thấy nhà máy Mỹ thành công có xu hướng thành nhà xuất khẩu, hỗ trợ lựa chọn vào xuất khẩu. Xuất khẩu tự cải thiện năng suất hay không là câu hỏi nhân quả riêng. Melitz (2003) hình thức hóa tái phân bổ hãng khác nhau.",
+      "application": "Model export entry costs, firm productivity, operating margins and exposure to foreign competition separately across firms.|Mô hình chi phí gia nhập xuất khẩu, năng suất, biên vận hành và phơi nhiễm cạnh tranh nước ngoài riêng theo hãng.",
+      "criticism": "Finance constraints, multiproduct firms, global value chains and learning can change cutoff predictions; aggregate gains do not eliminate worker adjustment losses.|Hạn chế tài chính, hãng đa sản phẩm, chuỗi giá trị và học hỏi có thể đổi dự đoán ngưỡng; lợi ích tổng không loại tổn thất điều chỉnh lao động.",
+      "publication": "Melitz (2003), The Impact of Trade on Intra-Industry Reallocations and Aggregate Industry Productivity",
+      "url": "https://doi.org/10.1111/1468-0262.00467",
+      "sourceType": "original",
+      "references": [
+        {
+          "title": "Bernard & Jensen (1999), Exceptional Exporter Performance",
+          "url": "https://www.nber.org/papers/w6272",
+          "type": "Firm-level empirical study"
+        },
+        {
+          "title": "ILO — Trade and labour market outcomes",
+          "url": "https://webapps.ilo.org/static/english/intserv/working-papers/wp012/index.html",
+          "type": "Research review"
+        }
+      ],
+      "related": [
+        "new-trade",
+        "scale",
+        "firm-theory",
+        "gravity"
+      ],
+      "cat": "international",
+      "decision": ""
+    },
+    {
+      "id": "gravity",
+      "title": "Gravity Model of Trade|Mô hình trọng lực thương mại",
+      "author": "Jan Tinbergen; James Anderson; Eric van Wincoop",
+      "year": 2003,
+      "nobel": null,
+      "summary": "Bilateral trade depends on economic size and bilateral trade costs relative to alternative trading opportunities.|Thương mại song phương phụ thuộc quy mô kinh tế và chi phí song phương so với cơ hội giao dịch thay thế.",
+      "mechanism": "Simple gravity relates exports to origin output, destination expenditure and distance or other cost proxies. Structural gravity adds outward and inward multilateral resistance, which summarize each partner's trade costs relative to all partners. A bilateral cost change can affect the entire system, so holding resistance fixed gives only partial equilibrium sensitivity.|Trọng lực đơn giản liên hệ xuất khẩu với sản lượng gốc, chi tiêu đích và khoảng cách hay đại diện chi phí. Trọng lực cấu trúc thêm kháng lực đa phương ra/vào tổng hợp chi phí từng bên so mọi đối tác. Đổi chi phí song phương có thể tác động cả hệ, giữ kháng lực cố định chỉ cho độ nhạy cân bằng riêng phần.",
+      "formula": "Xᵢⱼ=(YᵢEⱼ/Y_world)×[tᵢⱼ/(ΠᵢPⱼ)]^(1−σ)",
+      "variables": "Suppose σ=4, all other factors fixed, iceberg cost rises from 1.2 to 1.5. Relative trade flow=(1.5/1.2)^(-3)=.512, a 48.8% decline in the partial illustration. This is not a general-equilibrium forecast or a measured elasticity for all sectors.|Giả sử σ=4, mọi yếu tố khác cố định, chi phí iceberg tăng 1,2 lên 1,5. Dòng tương đối=(1,5/1,2)^(-3)=0,512, giảm 48,8% trong minh họa riêng phần. Không phải dự báo cân bằng tổng thể hay co giãn đo được mọi ngành.",
+      "evidence": "Anderson and van Wincoop (2003) address the border puzzle with a theory-consistent gravity specification and demonstrate the importance of multilateral resistance. Estimation and counterfactuals depend on model assumptions and data.|Anderson và van Wincoop (2003) xử lý câu đố biên giới bằng đặc tả trọng lực nhất quán lý thuyết và cho thấy tầm quan trọng kháng lực đa phương. Ước lượng và phản thực phụ thuộc giả định và dữ liệu.",
+      "application": "Estimate trade exposure, border friction and logistics sensitivity using sector-specific costs and alternative market access.|Ước lượng phơi nhiễm thương mại, ma sát biên giới và độ nhạy logistics bằng chi phí theo ngành và tiếp cận thị trường thay thế.",
+      "criticism": "Zero flows, endogenous policies, firm heterogeneity and input-output linkages complicate estimation; distance is a proxy rather than a transport cost by itself.|Dòng bằng 0, chính sách nội sinh, khác biệt hãng và liên kết đầu vào–đầu ra làm phức tạp ước lượng; khoảng cách là đại diện chứ không tự là chi phí vận tải.",
+      "publication": "Anderson & van Wincoop (2003), Gravity with Gravitas: A Solution to the Border Puzzle",
+      "url": "https://doi.org/10.1257/000282803321455214",
+      "sourceType": "original",
+      "references": [
+        {
+          "title": "Gravity Equations: Workhorse, Toolkit, and Cookbook",
+          "url": "https://www.sciencedirect.com/science/chapter/handbook/abs/pii/B9780444543141000033",
+          "type": "Methods review"
+        }
+      ],
+      "related": [
+        "economic-geography",
+        "melitz",
+        "comparative"
+      ],
+      "cat": "international",
+      "decision": ""
     }
   ],
   "prizes": [
@@ -3562,6 +3844,13 @@ window.CFA_RESEARCH_DATA={
       "title": "Consumption, monetary history and stabilization|Tiêu dùng, lịch sử tiền tệ và ổn định",
       "topic": "monetarism",
       "url": "https://www.nobelprize.org/prizes/economic-sciences/1976/summary/"
+    },
+    {
+      "year": 1977,
+      "authors": "Bertil Ohlin; James E. Meade",
+      "title": "Theory of international trade and international capital movements|Lý thuyết thương mại quốc tế và lưu chuyển vốn quốc tế",
+      "topic": "heckscher-ohlin",
+      "url": "https://www.nobelprize.org/prizes/economic-sciences/1977/summary/"
     },
     {
       "year": 1978,
@@ -3688,6 +3977,13 @@ window.CFA_RESEARCH_DATA={
       "title": "Foundations of mechanism design theory|Nền tảng lý thuyết thiết kế cơ chế",
       "topic": "mechanism-design",
       "url": "https://www.nobelprize.org/prizes/economic-sciences/2007/summary/"
+    },
+    {
+      "year": 2008,
+      "authors": "Paul Krugman",
+      "title": "Analysis of trade patterns and location of economic activity|Phân tích mô hình thương mại và vị trí hoạt động kinh tế",
+      "topic": "new-trade",
+      "url": "https://www.nobelprize.org/prizes/economic-sciences/2008/summary/"
     },
     {
       "year": 2009,
