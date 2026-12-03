@@ -704,23 +704,23 @@ window.CFA_CURRICULUM_AUDIT={
         {
           "key": "alternatives-module-5",
           "title": "Tài nguyên tự nhiên|Natural Resources",
-          "status": "partial",
-          "unit": "hedge-commodities",
-          "next": "Chờ bài riêng theo module 2027;overview hiện có chưa thay thế coverage chi tiết.|Pending dedicated2027 module;the existing overview does not replace detailed coverage."
+          "status": "developed",
+          "unit": "natural-resources",
+          "next": "Đã phát triển và ánh xạ nội bộ; còn cần đề luyện, kiểm tra giao diện rộng hơn và kiểm định độc lập.|Developed and internally mapped; mocks, broader UI checks and independent validation remain."
         },
         {
           "key": "alternatives-module-6",
           "title": "Hedge funds|Hedge Funds",
-          "status": "partial",
-          "unit": "hedge-commodities",
-          "next": "Chờ bài riêng theo module 2027;overview hiện có chưa thay thế coverage chi tiết.|Pending dedicated2027 module;the existing overview does not replace detailed coverage."
+          "status": "developed",
+          "unit": "hedge-funds",
+          "next": "Đã phát triển và ánh xạ nội bộ; còn cần đề luyện, kiểm tra giao diện rộng hơn và kiểm định độc lập.|Developed and internally mapped; mocks, broader UI checks and independent validation remain."
         },
         {
           "key": "alternatives-module-7",
           "title": "Giới thiệu tài sản số|Introduction to Digital Assets",
-          "status": "gap",
-          "unit": "valuation-risk",
-          "next": "Chờ bài riêng theo module 2027;overview hiện có chưa thay thế coverage chi tiết.|Pending dedicated2027 module;the existing overview does not replace detailed coverage."
+          "status": "developed",
+          "unit": "digital-assets",
+          "next": "Đã phát triển và ánh xạ nội bộ; còn cần đề luyện, kiểm tra giao diện rộng hơn và kiểm định độc lập.|Developed and internally mapped; mocks, broader UI checks and independent validation remain."
         }
       ]
     },
@@ -782,5 +782,5 @@ window.CFA_CURRICULUM_AUDIT={
     "psm": "https://www.cfainstitute.org/programs/cfa-program/candidate-resources/practical-skills-modules",
     "errata": "https://www.cfainstitute.org/programs/candidate-resources/submit-errata"
   },
-  "stage": "batch-82"
+  "stage": "batch-85"
 };

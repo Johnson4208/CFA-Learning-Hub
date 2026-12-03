@@ -2,7 +2,7 @@
   "year": 2027,
   "level": "I",
   "checkedOn": "2026-12-03",
-  "scope": "First 4 of 7 dedicated Level I Alternative Investments modules developed through Batch82: 12 of 22 original outcomes internally mapped; remaining 3 modules/10 outcomes pending. Not independent academic validation or exam readiness.",
+  "scope": "All 7 dedicated Level I Alternative Investments modules developed through Batch85: 22 of 22 original outcome paraphrases internally mapped. Editorial development completion is not independent academic validation, full-course exam readiness or Level II/III completion.",
   "sources": {
     "outline": {
       "title": "2027 Level I Topic Outline",
@@ -96,9 +96,11 @@
         "outline",
         "errata"
       ],
-      "development": "pending-dedicated-module",
-      "lesson": null,
-      "legacyOverview": "hedge-commodities"
+      "development": "developed-and-internally-mapped",
+      "lesson": "natural-resources",
+      "legacyOverview": "hedge-commodities",
+      "background2026": "https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/natural-resources",
+      "backgroundUse": "2026 conceptual support;2027 scope checked separately3December2026. Original calculations are numerical enrichment."
     },
     {
       "position": 6,
@@ -109,9 +111,11 @@
         "outline",
         "errata"
       ],
-      "development": "pending-dedicated-module",
-      "lesson": null,
-      "legacyOverview": "hedge-commodities"
+      "development": "developed-and-internally-mapped",
+      "lesson": "hedge-funds",
+      "legacyOverview": "hedge-commodities",
+      "background2026": "https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/hedge-funds-l1",
+      "backgroundUse": "2026 conceptual support;2027 scope checked separately3December2026. Original calculations are numerical enrichment."
     },
     {
       "position": 7,
@@ -122,9 +126,11 @@
         "outline",
         "errata"
       ],
-      "development": "pending-dedicated-module",
-      "lesson": null,
-      "legacyOverview": "valuation-risk"
+      "development": "developed-and-internally-mapped",
+      "lesson": "digital-assets",
+      "legacyOverview": "valuation-risk",
+      "background2026": "https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/introduction-to-digital-assets",
+      "backgroundUse": "2026 conceptual support;2027 scope checked separately3December2026. Original calculations are numerical enrichment."
     }
   ],
   "corrections": [
@@ -139,14 +145,14 @@
       "correction": "Physicalerratapp42–43,curriculumQ7p60/solutionp63:remove contradictory independent-fee sentence. Opening583.1 andgross642 USDmillions,MF12.84,postMF629.16,thresholdmax(610,583.1×1.04)=610,IF3.832,final625.328,net7.2419825073%. Do notcompoundHWM byhurdle orretain oldIF1.52/7.64%. Original teaching cases use different inputs;these figures are source-verification anchors."
     },
     {
-      "key": "hedge-cv-pending",
+      "key": "hedge-cv-applied",
       "module": 6,
-      "correction": "December2026 physicalp43/curriculump171:lower coefficient of variation means lower risk for the same positive mean,not higherCV=higher risk-adjusted return. Apply during dedicated module development;not yet developed."
+      "correction": "December2026 physicalp43/curriculump171:lower CV means lower risk for the same positive mean. Applied in hf-metrics,hf-cv,hf-case-cv and original quiz questions. Near-zero/negative mean limitations stated;CV is not Sharpe."
     },
     {
-      "key": "digital-etf-pending",
+      "key": "digital-etf-applied",
       "module": 7,
-      "correction": "December2026 physicalp44/curriculump182:specify futures-based cryptocurrency ETF for exposure via cryptocurrency futures,not every cryptoETF. Apply during dedicated module development;not yet developed."
+      "correction": "December2026 physicalp44/curriculump182:cryptocurrency futures exposure is specifically a futures-based cryptocurrency ETF,not every crypto ETF. Applied in da-futures,da-futures-c,da-case-etp and original quiz. Spot-holding vehicles are distinguished;historical US2024 structure is not generalized."
     },
     {
       "key": "private-real-assets-errata-check",
@@ -155,6 +161,11 @@
         4
       ],
       "correction": "No module3/4-specific entries found in the December2026 47-page notice, checked3December2026. Absence is not validation. Original cases distinguish EV/equity, nonparticipating preferences, NOI/CFADS, refinancing and finite concession rights."
+    },
+    {
+      "key": "natural-resources-errata-check",
+      "module": 5,
+      "correction": "No module5-specific entry found in December2026 47-page notice,checked3December2026. Absence is not validation. Original cases separate spot/producer/physical/futures exposures,notional resets,subsequent futures P&L and total-capital returns."
     }
   ]
 }

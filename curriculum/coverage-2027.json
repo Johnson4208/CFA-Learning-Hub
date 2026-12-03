@@ -7941,7 +7941,7 @@
       ],
       "validation": {
         "schema": "see-tests/curriculum-modules.test.cjs",
-        "numerical": "tests/alternatives-foundations-numerics.test.cjs + tests/private-real-assets-numerics.test.cjs; sampled question and case recomputations, not independent academic validation",
+        "numerical": "tests/alternatives-foundations-numerics.test.cjs + tests/private-real-assets-numerics.test.cjs + tests/alternatives-resources-hedge-digital.test.cjs; sampled question and case recomputations, not independent academic validation",
         "academic": "pending-independent-review",
         "browser": "see-CURRICULUM-ROADMAP.md"
       }
@@ -8103,7 +8103,7 @@
       ],
       "validation": {
         "schema": "see-tests/curriculum-modules.test.cjs",
-        "numerical": "tests/alternatives-foundations-numerics.test.cjs + tests/private-real-assets-numerics.test.cjs; sampled question and case recomputations, not independent academic validation",
+        "numerical": "tests/alternatives-foundations-numerics.test.cjs + tests/private-real-assets-numerics.test.cjs + tests/alternatives-resources-hedge-digital.test.cjs; sampled question and case recomputations, not independent academic validation",
         "academic": "pending-independent-review",
         "browser": "see-CURRICULUM-ROADMAP.md"
       }
@@ -8276,7 +8276,7 @@
       ],
       "validation": {
         "schema": "see-tests/curriculum-modules.test.cjs",
-        "numerical": "tests/alternatives-foundations-numerics.test.cjs + tests/private-real-assets-numerics.test.cjs; sampled question and case recomputations, not independent academic validation",
+        "numerical": "tests/alternatives-foundations-numerics.test.cjs + tests/private-real-assets-numerics.test.cjs + tests/alternatives-resources-hedge-digital.test.cjs; sampled question and case recomputations, not independent academic validation",
         "academic": "pending-independent-review",
         "browser": "see-CURRICULUM-ROADMAP.md"
       }
@@ -8481,7 +8481,529 @@
       ],
       "validation": {
         "schema": "see-tests/curriculum-modules.test.cjs",
-        "numerical": "tests/alternatives-foundations-numerics.test.cjs + tests/private-real-assets-numerics.test.cjs; sampled question and case recomputations, not independent academic validation",
+        "numerical": "tests/alternatives-foundations-numerics.test.cjs + tests/private-real-assets-numerics.test.cjs + tests/alternatives-resources-hedge-digital.test.cjs; sampled question and case recomputations, not independent academic validation",
+        "academic": "pending-independent-review",
+        "browser": "see-CURRICULUM-ROADMAP.md"
+      }
+    },
+    {
+      "level": "I",
+      "subject": "alternatives",
+      "module": "Natural Resources",
+      "lesson": "alternatives/natural-resources",
+      "source": "https://www.cfainstitute.org/sites/default/files/2027levelitopicoutline_online.pdf",
+      "pdfPage": 26,
+      "errataSource": "https://www.cfainstitute.org/sites/default/files/2027-cfa-program-level-1-errata-notice.pdf",
+      "outcomes": [
+        {
+          "internalId": "internal-2027-I-natural-resources-a",
+          "letter": "a",
+          "summary": "Giải thích đất thô, rừng và đất nông nghiệp bằng quyền sở hữu, nguồn thu, chu kỳ sản xuất và rủi ro.|Explain raw land, timberland and farmland through rights, income, production cycles and risks.",
+          "source": "https://www.cfainstitute.org/sites/default/files/2027levelitopicoutline_online.pdf",
+          "pdfPage": 26,
+          "sections": [
+            "nr-map",
+            "nr-land",
+            "nr-farm",
+            "nr-water",
+            "nr-timber",
+            "nr-memo"
+          ],
+          "concepts": [
+            "nr-land-c",
+            "nr-farm-c",
+            "nr-yield-c",
+            "nr-water-c",
+            "nr-timber-c"
+          ],
+          "formulas": [
+            "nr-land-return",
+            "nr-crop-sales",
+            "nr-farm-cash",
+            "nr-timber-growth"
+          ],
+          "examples": [
+            "nr-case-land",
+            "nr-case-farm",
+            "nr-case-timber",
+            "nr-case-choice"
+          ],
+          "questions": [
+            "nr-q01",
+            "nr-q02",
+            "nr-q03",
+            "nr-q04",
+            "nr-q05",
+            "nr-q06",
+            "nr-q07",
+            "nr-q08"
+          ],
+          "status": {
+            "content": "developed",
+            "numerical": "see-regression-evidence; not-independently-validated",
+            "academic": "not-independently-reviewed",
+            "browser": "see-module-checkpoint",
+            "coverage": "internally-mapped"
+          },
+          "lesson": "alternatives/natural-resources"
+        },
+        {
+          "internalId": "internal-2027-I-natural-resources-b",
+          "letter": "b",
+          "summary": "Phân biệt hàng hóa vật chất, hợp đồng và các phương tiện đầu tư cùng đặc điểm của chúng.|Distinguish physical commodities, contracts and investment vehicles and their characteristics.",
+          "source": "https://www.cfainstitute.org/sites/default/files/2027levelitopicoutline_online.pdf",
+          "pdfPage": 26,
+          "sections": [
+            "nr-map",
+            "nr-commodities",
+            "nr-vehicles",
+            "nr-curve",
+            "nr-memo"
+          ],
+          "concepts": [
+            "nr-grade-c",
+            "nr-carry-c",
+            "nr-curve-c",
+            "nr-roll-c",
+            "nr-vehicle-c"
+          ],
+          "formulas": [
+            "nr-futures-pnl"
+          ],
+          "examples": [
+            "nr-case-roll",
+            "nr-case-collateral",
+            "nr-case-choice"
+          ],
+          "questions": [
+            "nr-q09",
+            "nr-q10",
+            "nr-q11",
+            "nr-q12",
+            "nr-q13",
+            "nr-q14",
+            "nr-q15",
+            "nr-q16"
+          ],
+          "status": {
+            "content": "developed",
+            "numerical": "see-regression-evidence; not-independently-validated",
+            "academic": "not-independently-reviewed",
+            "browser": "see-module-checkpoint",
+            "coverage": "internally-mapped"
+          },
+          "lesson": "alternatives/natural-resources"
+        },
+        {
+          "internalId": "internal-2027-I-natural-resources-c",
+          "letter": "c",
+          "summary": "Đánh giá nguồn lợi nhuận, rủi ro và lợi ích đa dạng hóa có điều kiện của tài nguyên tự nhiên.|Assess natural-resource return drivers, risks and conditional diversification.",
+          "source": "https://www.cfainstitute.org/sites/default/files/2027levelitopicoutline_online.pdf",
+          "pdfPage": 26,
+          "sections": [
+            "nr-curve",
+            "nr-roll",
+            "nr-returns",
+            "nr-diversify",
+            "nr-memo"
+          ],
+          "concepts": [
+            "nr-water-c",
+            "nr-roll-c",
+            "nr-collateral-c",
+            "nr-real-c"
+          ],
+          "formulas": [
+            "nr-timber-growth",
+            "nr-collateral-return",
+            "nr-real-return"
+          ],
+          "examples": [
+            "nr-case-timber",
+            "nr-case-roll",
+            "nr-case-collateral",
+            "nr-case-choice"
+          ],
+          "questions": [
+            "nr-q17",
+            "nr-q18",
+            "nr-q19",
+            "nr-q20",
+            "nr-q21",
+            "nr-q22",
+            "nr-q23",
+            "nr-q24"
+          ],
+          "status": {
+            "content": "developed",
+            "numerical": "see-regression-evidence; not-independently-validated",
+            "academic": "not-independently-reviewed",
+            "browser": "see-module-checkpoint",
+            "coverage": "internally-mapped"
+          },
+          "lesson": "alternatives/natural-resources"
+        }
+      ],
+      "validation": {
+        "schema": "see-tests/curriculum-modules.test.cjs",
+        "numerical": "tests/alternatives-foundations-numerics.test.cjs + tests/private-real-assets-numerics.test.cjs + tests/alternatives-resources-hedge-digital.test.cjs; sampled question and case recomputations, not independent academic validation",
+        "academic": "pending-independent-review",
+        "browser": "see-CURRICULUM-ROADMAP.md"
+      }
+    },
+    {
+      "level": "I",
+      "subject": "alternatives",
+      "module": "Hedge Funds",
+      "lesson": "alternatives/hedge-funds",
+      "source": "https://www.cfainstitute.org/sites/default/files/2027levelitopicoutline_online.pdf",
+      "pdfPage": 26,
+      "errataSource": "https://www.cfainstitute.org/sites/default/files/2027-cfa-program-level-1-errata-notice.pdf",
+      "outcomes": [
+        {
+          "internalId": "internal-2027-I-hedge-funds-a",
+          "letter": "a",
+          "summary": "Giải thích các cơ chế đầu tư của hedge funds và sự khác biệt so với chỉ nắm tài sản cơ sở.|Explain hedge-fund investment mechanisms and how they differ from simply owning underlying assets.",
+          "source": "https://www.cfainstitute.org/sites/default/files/2027levelitopicoutline_online.pdf",
+          "pdfPage": 26,
+          "sections": [
+            "hf-map",
+            "hf-longshort",
+            "hf-short",
+            "hf-event",
+            "hf-relative",
+            "hf-macro"
+          ],
+          "concepts": [
+            "hf-strategy-c",
+            "hf-exposure-c",
+            "hf-factor-c",
+            "hf-short-c",
+            "hf-event-c",
+            "hf-rv-c",
+            "hf-trend-c"
+          ],
+          "formulas": [
+            "hf-gross",
+            "hf-net",
+            "hf-beta",
+            "hf-short-pnl"
+          ],
+          "examples": [
+            "hf-case-exposure",
+            "hf-case-event",
+            "hf-case-tail"
+          ],
+          "questions": [
+            "hf-q01",
+            "hf-q02",
+            "hf-q03",
+            "hf-q04",
+            "hf-q05",
+            "hf-q06",
+            "hf-q07",
+            "hf-q08"
+          ],
+          "status": {
+            "content": "developed",
+            "numerical": "see-regression-evidence; not-independently-validated",
+            "academic": "not-independently-reviewed",
+            "browser": "see-module-checkpoint",
+            "coverage": "internally-mapped"
+          },
+          "lesson": "alternatives/hedge-funds"
+        },
+        {
+          "internalId": "internal-2027-I-hedge-funds-b",
+          "letter": "b",
+          "summary": "So sánh phương tiện đầu tư, quyền, thanh khoản, phí và quản trị theo hợp đồng.|Compare vehicles, rights, liquidity, fees and contractual governance.",
+          "source": "https://www.cfainstitute.org/sites/default/files/2027levelitopicoutline_online.pdf",
+          "pdfPage": 26,
+          "sections": [
+            "hf-vehicles",
+            "hf-terms",
+            "hf-fees"
+          ],
+          "concepts": [
+            "hf-vehicle-c",
+            "hf-terms-c",
+            "hf-rv-c"
+          ],
+          "formulas": [
+            "hf-net-return"
+          ],
+          "examples": [
+            "hf-case-fees",
+            "hf-case-liquidity",
+            "hf-case-tail"
+          ],
+          "questions": [
+            "hf-q09",
+            "hf-q10",
+            "hf-q11",
+            "hf-q12",
+            "hf-q13",
+            "hf-q14",
+            "hf-q15",
+            "hf-q16"
+          ],
+          "status": {
+            "content": "developed",
+            "numerical": "see-regression-evidence; not-independently-validated",
+            "academic": "not-independently-reviewed",
+            "browser": "see-module-checkpoint",
+            "coverage": "internally-mapped"
+          },
+          "lesson": "alternatives/hedge-funds"
+        },
+        {
+          "internalId": "internal-2027-I-hedge-funds-c",
+          "letter": "c",
+          "summary": "Phân tích nguồn lợi nhuận, đòn bẩy, sai lệch đo lường, rủi ro đuôi và đa dạng hóa có điều kiện.|Analyze return sources, leverage, measurement bias, tail risk and conditional diversification.",
+          "source": "https://www.cfainstitute.org/sites/default/files/2027levelitopicoutline_online.pdf",
+          "pdfPage": 26,
+          "sections": [
+            "hf-fees",
+            "hf-risk",
+            "hf-metrics",
+            "hf-decision"
+          ],
+          "concepts": [
+            "hf-tail-c",
+            "hf-cv-c",
+            "hf-sharpe-c",
+            "hf-factor-c"
+          ],
+          "formulas": [
+            "hf-beta",
+            "hf-cv",
+            "hf-sharpe",
+            "hf-net-return"
+          ],
+          "examples": [
+            "hf-case-exposure",
+            "hf-case-event",
+            "hf-case-fees",
+            "hf-case-cv",
+            "hf-case-tail"
+          ],
+          "questions": [
+            "hf-q17",
+            "hf-q18",
+            "hf-q19",
+            "hf-q20",
+            "hf-q21",
+            "hf-q22",
+            "hf-q23",
+            "hf-q24"
+          ],
+          "status": {
+            "content": "developed",
+            "numerical": "see-regression-evidence; not-independently-validated",
+            "academic": "not-independently-reviewed",
+            "browser": "see-module-checkpoint",
+            "coverage": "internally-mapped"
+          },
+          "lesson": "alternatives/hedge-funds"
+        }
+      ],
+      "validation": {
+        "schema": "see-tests/curriculum-modules.test.cjs",
+        "numerical": "tests/alternatives-foundations-numerics.test.cjs + tests/private-real-assets-numerics.test.cjs + tests/alternatives-resources-hedge-digital.test.cjs; sampled question and case recomputations, not independent academic validation",
+        "academic": "pending-independent-review",
+        "browser": "see-CURRICULUM-ROADMAP.md"
+      }
+    },
+    {
+      "level": "I",
+      "subject": "alternatives",
+      "module": "Introduction to Digital Assets",
+      "lesson": "alternatives/digital-assets",
+      "source": "https://www.cfainstitute.org/sites/default/files/2027levelitopicoutline_online.pdf",
+      "pdfPage": 26,
+      "errataSource": "https://www.cfainstitute.org/sites/default/files/2027-cfa-program-level-1-errata-notice.pdf",
+      "outcomes": [
+        {
+          "internalId": "internal-2027-I-digital-assets-a",
+          "letter": "a",
+          "summary": "Giải thích ứng dụng tài chính của DLT cùng giới hạn về đồng thuận, dữ liệu và thực thi quyền.|Explain financial DLT applications and limits involving consensus, data and enforceable rights.",
+          "source": "https://www.cfainstitute.org/sites/default/files/2027levelitopicoutline_online.pdf",
+          "pdfPage": 26,
+          "sections": [
+            "da-ledger",
+            "da-consensus",
+            "da-applications",
+            "da-contracts"
+          ],
+          "concepts": [
+            "da-dlt-c",
+            "da-consensus-c",
+            "da-tokenize-c",
+            "da-smart-c"
+          ],
+          "formulas": [],
+          "examples": [
+            "da-case-bond",
+            "da-case-risk"
+          ],
+          "questions": [
+            "da-q01",
+            "da-q02",
+            "da-q03",
+            "da-q04",
+            "da-q05"
+          ],
+          "status": {
+            "content": "developed",
+            "numerical": "see-regression-evidence; not-independently-validated",
+            "academic": "not-independently-reviewed",
+            "browser": "see-module-checkpoint",
+            "coverage": "internally-mapped"
+          },
+          "lesson": "alternatives/digital-assets"
+        },
+        {
+          "internalId": "internal-2027-I-digital-assets-b",
+          "letter": "b",
+          "summary": "Phân biệt các loại tài sản số bằng quyền kinh tế, nguồn lợi nhuận và đặc điểm khác tài sản truyền thống.|Distinguish digital assets by economic rights, return drivers and differences from traditional assets.",
+          "source": "https://www.cfainstitute.org/sites/default/files/2027levelitopicoutline_online.pdf",
+          "pdfPage": 26,
+          "sections": [
+            "da-types",
+            "da-stable",
+            "da-value",
+            "da-yield"
+          ],
+          "concepts": [
+            "da-types-c",
+            "da-stable-c",
+            "da-supply-c",
+            "da-stake-c"
+          ],
+          "formulas": [
+            "da-marketcap",
+            "da-fdv",
+            "da-token-return"
+          ],
+          "examples": [
+            "da-case-bond",
+            "da-case-supply",
+            "da-case-staking",
+            "da-case-risk"
+          ],
+          "questions": [
+            "da-q06",
+            "da-q07",
+            "da-q08",
+            "da-q09",
+            "da-q10",
+            "da-q11",
+            "da-q12"
+          ],
+          "status": {
+            "content": "developed",
+            "numerical": "see-regression-evidence; not-independently-validated",
+            "academic": "not-independently-reviewed",
+            "browser": "see-module-checkpoint",
+            "coverage": "internally-mapped"
+          },
+          "lesson": "alternatives/digital-assets"
+        },
+        {
+          "internalId": "internal-2027-I-digital-assets-c",
+          "letter": "c",
+          "summary": "So sánh sở hữu trực tiếp, lưu ký, sản phẩm nắm giao ngay và sản phẩm dùng futures.|Compare direct ownership, custody, spot-holding products and futures-based vehicles.",
+          "source": "https://www.cfainstitute.org/sites/default/files/2027levelitopicoutline_online.pdf",
+          "pdfPage": 26,
+          "sections": [
+            "da-custody",
+            "da-vehicles",
+            "da-futures"
+          ],
+          "concepts": [
+            "da-custody-c",
+            "da-spot-c",
+            "da-futures-c"
+          ],
+          "formulas": [
+            "da-purchase-cost",
+            "da-premium"
+          ],
+          "examples": [
+            "da-case-custody",
+            "da-case-etp",
+            "da-case-risk"
+          ],
+          "questions": [
+            "da-q13",
+            "da-q14",
+            "da-q15",
+            "da-q16",
+            "da-q17",
+            "da-q18"
+          ],
+          "status": {
+            "content": "developed",
+            "numerical": "see-regression-evidence; not-independently-validated",
+            "academic": "not-independently-reviewed",
+            "browser": "see-module-checkpoint",
+            "coverage": "internally-mapped"
+          },
+          "lesson": "alternatives/digital-assets"
+        },
+        {
+          "internalId": "internal-2027-I-digital-assets-d",
+          "letter": "d",
+          "summary": "Phân tích rủi ro thị trường, công nghệ, lưu ký, thanh khoản, đòn bẩy và đa dạng hóa có điều kiện.|Analyze market, technology, custody, liquidity, leverage and conditional diversification risks.",
+          "source": "https://www.cfainstitute.org/sites/default/files/2027levelitopicoutline_online.pdf",
+          "pdfPage": 26,
+          "sections": [
+            "da-contracts",
+            "da-stable",
+            "da-custody",
+            "da-futures",
+            "da-yield",
+            "da-risk"
+          ],
+          "concepts": [
+            "da-liquidity-c",
+            "da-smart-c",
+            "da-custody-c",
+            "da-stake-c",
+            "da-stable-c"
+          ],
+          "formulas": [
+            "da-token-return",
+            "da-futures-return",
+            "da-recovery"
+          ],
+          "examples": [
+            "da-case-custody",
+            "da-case-etp",
+            "da-case-staking",
+            "da-case-risk"
+          ],
+          "questions": [
+            "da-q19",
+            "da-q20",
+            "da-q21",
+            "da-q22",
+            "da-q23",
+            "da-q24"
+          ],
+          "status": {
+            "content": "developed",
+            "numerical": "see-regression-evidence; not-independently-validated",
+            "academic": "not-independently-reviewed",
+            "browser": "see-module-checkpoint",
+            "coverage": "internally-mapped"
+          },
+          "lesson": "alternatives/digital-assets"
+        }
+      ],
+      "validation": {
+        "schema": "see-tests/curriculum-modules.test.cjs",
+        "numerical": "tests/alternatives-foundations-numerics.test.cjs + tests/private-real-assets-numerics.test.cjs + tests/alternatives-resources-hedge-digital.test.cjs; sampled question and case recomputations, not independent academic validation",
         "academic": "pending-independent-review",
         "browser": "see-CURRICULUM-ROADMAP.md"
       }

@@ -74,5 +74,5 @@ for(const m of mods){
 assert.deepEqual(Array.from(mods[0].outcomes.map(o=>o.pdfPage)),[25,25,25]);
 assert.deepEqual(Array.from(mods[1].outcomes.map(o=>o.pdfPage)),[25,25,26,26]);
 const inv=JSON.parse(read('curriculum/alternatives-source-map-2027.json'));
-assert.equal(inv.modules.filter(m=>m.lesson).length,4);assert.equal(inv.modules.filter(m=>m.lesson).reduce((s,m)=>s+m.outcomeCount,0),12);
+assert.equal(inv.modules.filter(m=>m.lesson).length,7);assert.equal(inv.modules.filter(m=>m.lesson).reduce((s,m)=>s+m.outcomeCount,0),22);
 console.log('PASS 24 numeric answers; capitalization/dilution/preference conservation, EV/debt bridge, senior recovery, PIK/credit loss, covariance, NOI/cash reconciliation, cap rates/equity stress, dated DCF/sale costs, refinancing, PPP cash and finite-concession/handback checks.');
