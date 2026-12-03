@@ -1707,6 +1707,232 @@ window.CFA_RESEARCH_DATA={
       "cat": "macro",
       "sourceType": "original",
       "decision": ""
+    },
+    {
+      "id": "efficient-frontier",
+      "title": "Efficient Frontier|Biên hiệu quả",
+      "author": "Harry Markowitz",
+      "year": 1952,
+      "nobel": 1990,
+      "summary": "The efficient frontier contains feasible portfolios for which no alternative offers higher expected return with no greater variance, or lower variance with no lower expected return.|Biên hiệu quả gồm các danh mục khả thi không có phương án khác cho lợi suất kỳ vọng cao hơn mà phương sai không tăng, hoặc phương sai thấp hơn mà lợi suất không giảm.",
+      "mechanism": "Minimize variance for a target expected return subject to full investment and any trading constraints; retain the undominated portfolios. Correlation and covariance determine diversification, not just asset count. Distinguish the risky-asset frontier from a capital allocation line that includes a risk-free asset.|Tối thiểu phương sai cho lợi suất kỳ vọng mục tiêu với ràng buộc đầu tư đủ vốn và giao dịch; giữ các danh mục không bị chi phối. Tương quan và hiệp phương sai quyết định đa dạng hóa, không chỉ số tài sản. Phân biệt biên tài sản rủi ro với đường phân bổ vốn có tài sản phi rủi ro.",
+      "formula": "min wᵀΣw subject to wᵀμ=μ*, 1ᵀw=1; additional constraints as needed",
+      "variables": "Two risky assets have means 6% and 10%, volatilities 10% and 20%, correlation 0. At 50/50 weights, expected return=8%, volatility=√(.25×.01+.25×.04)=11.18%. Minimum-variance weights are 80% and 20%, giving return 6.8% and volatility 8.94%. These are hypothetical estimates, not forecasts.|Hai tài sản có lợi suất 6% và 10%, biến động 10% và 20%, tương quan 0. Trọng số 50/50 cho lợi suất 8%, biến động 11,18%. Trọng số phương sai tối thiểu 80% và 20%, lợi suất 6,8%, biến động 8,94%. Đây là giả định minh họa, không phải dự báo.",
+      "evidence": "Markowitz's 1952 paper develops the theoretical efficient-set criterion. Applying the frontier empirically requires estimating expected returns and covariances and testing portfolios out of sample; the optimum is conditional on those estimates.|Bài Markowitz 1952 xây tiêu chí tập hiệu quả lý thuyết. Ứng dụng thực nghiệm cần ước lượng lợi suất, hiệp phương sai và kiểm định ngoài mẫu; nghiệm tối ưu phụ thuộc các ước lượng.",
+      "application": "Compare feasible portfolio allocations, concentration and risk budgets under identical constraints.|So sánh phân bổ danh mục khả thi, tập trung và ngân sách rủi ro dưới cùng ràng buộc.",
+      "criticism": "Estimation error, unstable correlations, non-normal tails, costs and constraints can make optimized weights fragile.|Sai số ước lượng, tương quan bất ổn, rủi ro đuôi, chi phí và ràng buộc có thể làm trọng số tối ưu mong manh.",
+      "publication": "Markowitz (1952), Portfolio Selection",
+      "url": "https://doi.org/10.1111/j.1540-6261.1952.tb01525.x",
+      "references": [],
+      "related": [
+        "portfolio",
+        "cml",
+        "capm"
+      ],
+      "cat": "finance",
+      "sourceType": "original",
+      "decision": ""
+    },
+    {
+      "id": "capm",
+      "title": "Capital Asset Pricing Model (CAPM)|Mô hình định giá tài sản vốn",
+      "author": "William Sharpe; John Lintner; Jan Mossin",
+      "year": 1964,
+      "nobel": 1990,
+      "summary": "In the standard equilibrium model, expected excess return is proportional to systematic market risk measured by beta.|Trong mô hình cân bằng chuẩn, lợi suất vượt trội kỳ vọng tỷ lệ với rủi ro hệ thống thị trường đo bằng beta.",
+      "mechanism": "With a common investment horizon, homogeneous expectations, frictionless markets, mean–variance decisions and borrowing/lending at a common risk-free rate, the market portfolio is mean–variance efficient. Diversifiable residual risk is not priced in this benchmark; covariance with the market determines beta.|Với kỳ hạn chung, kỳ vọng đồng nhất, thị trường không ma sát, quyết định trung bình–phương sai và vay/cho vay cùng lãi phi rủi ro, danh mục thị trường hiệu quả trung bình–phương sai. Rủi ro riêng có thể đa dạng hóa không được định giá trong chuẩn; hiệp phương sai với thị trường xác định beta.",
+      "formula": "E(Rᵢ)=Rf+βᵢ[E(RM)−Rf]; βᵢ=Cov(Rᵢ,RM)/Var(RM)",
+      "variables": "Rf=3%, expected market return=9%, beta=1.2: required expected return=10.2%. A 1% rise in the market premium raises the model return by 1.2 percentage points, holding other inputs fixed. Beta is not total volatility.|Rf=3%, lợi suất thị trường kỳ vọng=9%, beta=1,2: lợi suất yêu cầu=10,2%. Phần bù thị trường tăng 1 điểm % làm lợi suất mô hình tăng 1,2 điểm %, giữ yếu tố khác cố định. Beta không phải biến động tổng.",
+      "evidence": "Fama and French (2004) review empirical problems with the model, including the explanatory role of size and value-related characteristics beyond market beta. Tests also depend on the proxy for the unobservable comprehensive market portfolio.|Fama và French (2004) tổng quan vấn đề thực nghiệm, gồm vai trò giải thích của quy mô và đặc tính giá trị ngoài beta thị trường. Kiểm định còn phụ thuộc biến đại diện cho danh mục thị trường đầy đủ không quan sát được.",
+      "application": "Estimate a cost-of-equity benchmark for valuation and evaluate systematic exposures, with sensitivity to beta and the equity risk premium.|Ước lượng chuẩn chi phí vốn cổ phần để định giá và đánh giá phơi nhiễm hệ thống, kiểm tra độ nhạy beta và phần bù cổ phiếu.",
+      "criticism": "Beta instability, omitted factors, borrowing constraints and market-proxy limitations undermine exact predictions. Expected returns are not realized returns.|Beta bất ổn, nhân tố bị bỏ, hạn chế vay và giới hạn biến đại diện thị trường làm suy yếu dự đoán chính xác. Lợi suất kỳ vọng không phải lợi suất thực hiện.",
+      "publication": "Sharpe (1964), Capital Asset Prices",
+      "url": "https://doi.org/10.1111/j.1540-6261.1964.tb02865.x",
+      "references": [
+        {
+          "title": "Fama & French (2004), The CAPM: Theory and Evidence",
+          "url": "https://pubs.aeaweb.org/doi/10.1257/0895330042162430",
+          "type": "Empirical research review"
+        }
+      ],
+      "related": [
+        "portfolio",
+        "efficient-frontier",
+        "cml",
+        "sml",
+        "apt",
+        "fama-french"
+      ],
+      "cat": "finance",
+      "sourceType": "original",
+      "decision": ""
+    },
+    {
+      "id": "cml",
+      "title": "Capital Market Line (CML)|Đường thị trường vốn",
+      "author": "William Sharpe; James Tobin",
+      "year": 1964,
+      "nobel": 1990,
+      "summary": "The CML describes the expected return and total volatility of efficient combinations of the market portfolio and a risk-free asset under standard CAPM assumptions.|CML mô tả lợi suất kỳ vọng và biến động tổng của tổ hợp hiệu quả giữa danh mục thị trường và tài sản phi rủi ro dưới giả định CAPM chuẩn.",
+      "mechanism": "The tangency portfolio maximizes the Sharpe ratio in the unconstrained common borrowing/lending benchmark. Combinations with nonnegative market weight trace the efficient ray. An arbitrary capital allocation line uses any risky portfolio; only the market tangency line is the CML in equilibrium.|Danh mục tiếp tuyến tối đa tỷ lệ Sharpe trong chuẩn vay/cho vay chung không ràng buộc. Tổ hợp có trọng số thị trường không âm tạo tia hiệu quả. Đường phân bổ vốn bất kỳ dùng danh mục rủi ro bất kỳ; chỉ đường tiếp tuyến thị trường là CML trong cân bằng.",
+      "formula": "E(Rp)=Rf+[E(RM)−Rf]/σM × σp (efficient portfolios)",
+      "variables": "Rf=3%, E(RM)=9%, σM=15%. Slope=.4. A portfolio with 60% in market and 40% risk-free has σp=9%, expected return=6.6%. At 120% market weight and borrowing 20% at Rf, σp=18%, expected return=10.2%.|Rf=3%, E(RM)=9%, σM=15%. Độ dốc=0,4. Danh mục 60% thị trường và 40% phi rủi ro có σp=9%, lợi suất 6,6%. Trọng số thị trường 120%, vay 20% tại Rf cho σp=18%, lợi suất 10,2%.",
+      "evidence": "Sharpe's equilibrium derivation is theoretical; Fama and French's review discusses difficulty testing market-portfolio efficiency with an incomplete proxy. Observed portfolio Sharpe ratios alone do not establish the CML.|Suy luận cân bằng của Sharpe là lý thuyết; tổng quan Fama–French bàn khó khăn kiểm định hiệu quả danh mục thị trường bằng đại diện không đầy đủ. Sharpe quan sát được không tự xác lập CML.",
+      "application": "Evaluate efficient portfolio-level risk/return tradeoffs and compare capital allocation strategies at consistent horizons.|Đánh giá đánh đổi rủi ro/lợi suất cấp danh mục và so sánh chiến lược phân bổ vốn cùng kỳ hạn.",
+      "criticism": "Different borrowing and lending rates, leverage restrictions, estimation error and transaction costs may produce a kinked or different frontier. CML does not price individual inefficient securities.|Lãi vay/cho vay khác nhau, hạn chế đòn bẩy, sai số và chi phí có thể tạo biên gấp khúc hoặc khác. CML không định giá chứng khoán riêng lẻ không hiệu quả.",
+      "publication": "Sharpe (1964), Capital Asset Prices",
+      "url": "https://doi.org/10.1111/j.1540-6261.1964.tb02865.x",
+      "references": [
+        {
+          "title": "Fama & French (2004), The CAPM: Theory and Evidence",
+          "url": "https://pubs.aeaweb.org/doi/10.1257/0895330042162430",
+          "type": "Empirical research review"
+        }
+      ],
+      "related": [
+        "capm",
+        "sml",
+        "efficient-frontier"
+      ],
+      "cat": "finance",
+      "sourceType": "original",
+      "decision": ""
+    },
+    {
+      "id": "sml",
+      "title": "Security Market Line (SML)|Đường thị trường chứng khoán",
+      "author": "William Sharpe; John Lintner",
+      "year": 1964,
+      "nobel": 1990,
+      "summary": "The SML plots the CAPM equilibrium expected return against market beta for any priced asset or portfolio.|SML biểu diễn lợi suất kỳ vọng cân bằng CAPM theo beta thị trường cho mọi tài sản hoặc danh mục được định giá.",
+      "mechanism": "The intercept is the risk-free rate and slope the expected market excess return. Unlike CML, the horizontal axis is beta, not total standard deviation. A forecast return above the model benchmark implies positive ex ante alpha relative to CAPM, not guaranteed mispricing or realized profit.|Tung độ gốc là lãi phi rủi ro, độ dốc là lợi suất vượt trội thị trường kỳ vọng. Khác CML, trục ngang là beta, không phải độ lệch chuẩn tổng. Lợi suất dự báo trên chuẩn hàm ý alpha kỳ vọng dương so với CAPM, không đảm bảo định giá sai hoặc lợi nhuận thực.",
+      "formula": "E(Rᵢ)=Rf+βᵢ×ERP; forecast alpha=forecast E(Rᵢ)−CAPM benchmark",
+      "variables": "Rf=3%, ERP=6%, beta=.8: benchmark=7.8%. A separately estimated return of 9% implies forecast alpha=1.2 pp. It may reflect model misspecification or forecast error, not a sure arbitrage.|Rf=3%, ERP=6%, beta=0,8: chuẩn=7,8%. Lợi suất ước lượng riêng 9% cho alpha dự báo=1,2 điểm %. Có thể do sai mô hình hoặc dự báo, không phải arbitrage chắc chắn.",
+      "evidence": "Cross-sectional tests reviewed by Fama and French (2004) challenge the simple beta–average-return relation. A positive realized regression intercept depends on sample, benchmark and statistical uncertainty.|Kiểm định chéo được Fama–French (2004) tổng quan thách thức quan hệ beta–lợi suất bình quân đơn giản. Hệ số chặn hồi quy thực hiện dương phụ thuộc mẫu, chuẩn và bất định thống kê.",
+      "application": "Compare security-level forecast returns with a transparent systematic-risk benchmark; distinguish ex ante alpha from realized Jensen's alpha.|So lợi suất dự báo chứng khoán với chuẩn rủi ro hệ thống minh bạch; phân biệt alpha kỳ vọng với Jensen alpha thực hiện.",
+      "criticism": "Model rejection, noisy beta and equity-premium forecasts limit inference; an asset above the line need not be undervalued.|Bác bỏ mô hình, beta nhiễu và dự báo phần bù giới hạn suy luận; tài sản trên đường không nhất thiết bị định giá thấp.",
+      "publication": "Sharpe (1964), Capital Asset Prices",
+      "url": "https://doi.org/10.1111/j.1540-6261.1964.tb02865.x",
+      "references": [
+        {
+          "title": "Fama & French (2004), The CAPM: Theory and Evidence",
+          "url": "https://pubs.aeaweb.org/doi/10.1257/0895330042162430",
+          "type": "Empirical research review"
+        }
+      ],
+      "related": [
+        "capm",
+        "cml",
+        "fama-french"
+      ],
+      "cat": "finance",
+      "sourceType": "original",
+      "decision": ""
+    },
+    {
+      "id": "apt",
+      "title": "Arbitrage Pricing Theory (APT)|Lý thuyết định giá chênh lệch",
+      "author": "Stephen A. Ross",
+      "year": 1976,
+      "nobel": null,
+      "summary": "Under a factor structure and suitable no-arbitrage conditions, expected returns are approximately linear in common factor exposures for diversified portfolios.|Dưới cấu trúc nhân tố và điều kiện không arbitrage thích hợp, lợi suất kỳ vọng gần tuyến tính theo phơi nhiễm nhân tố chung với danh mục đa dạng hóa.",
+      "mechanism": "A factor return model separates common shocks from idiosyncratic residuals. In a sufficiently large market, diversification can shrink residual risk. Inconsistent expected returns for equivalent factor exposures may permit approximate arbitrage; the argument constrains expected returns but does not uniquely identify economic factors.|Mô hình lợi suất nhân tố tách cú sốc chung khỏi phần dư riêng. Trong thị trường đủ lớn, đa dạng hóa có thể giảm rủi ro phần dư. Lợi suất kỳ vọng không nhất quán với cùng phơi nhiễm có thể cho arbitrage gần đúng; lập luận ràng buộc lợi suất nhưng không xác định duy nhất nhân tố kinh tế.",
+      "formula": "Rᵢ=E(Rᵢ)+ΣβᵢkFₖ+εᵢ; E(Rᵢ)≈Rf+Σβᵢkλₖ",
+      "variables": "Rf=3%, exposures 1.2 and −.5, factor premiums 4% and 2%: expected return≈3+4.8−1=6.8%. Factor shocks F are zero-mean innovations; λ are expected premiums, not the same quantity.|Rf=3%, phơi nhiễm 1,2 và −0,5, phần bù 4% và 2%: lợi suất kỳ vọng≈6,8%. Cú sốc F là đổi mới trung bình 0; λ là phần bù kỳ vọng, không phải cùng đại lượng.",
+      "evidence": "Ross (1976) derives the pricing restriction. Fama's 1991 review discusses empirical factor-analysis tests and the difficulty of assigning economic interpretations to extracted factors.|Ross (1976) suy ra ràng buộc định giá. Tổng quan Fama 1991 bàn kiểm định phân tích nhân tố và khó khăn gán ý nghĩa kinh tế cho nhân tố trích xuất.",
+      "application": "Evaluate portfolio exposure to several priced risk sources and compare scenario-based return benchmarks.|Đánh giá phơi nhiễm danh mục với nhiều nguồn rủi ro được định giá và so chuẩn lợi suất theo kịch bản.",
+      "criticism": "Factor choice, estimated premiums, residual correlations and trading constraints limit exact no-arbitrage conclusions. A model residual is not a riskless trading profit.|Lựa chọn nhân tố, phần bù ước lượng, tương quan phần dư và ràng buộc giao dịch hạn chế kết luận không arbitrage chính xác. Phần dư mô hình không phải lợi nhuận phi rủi ro.",
+      "publication": "Ross (1976), The Arbitrage Theory of Capital Asset Pricing",
+      "url": "https://doi.org/10.1016/0022-0531%2876%2990046-6",
+      "references": [
+        {
+          "title": "Fama (1991), Efficient Capital Markets II",
+          "url": "https://doi.org/10.1111/j.1540-6261.1991.tb04636.x",
+          "type": "Research review"
+        }
+      ],
+      "related": [
+        "capm",
+        "fama-french",
+        "emh"
+      ],
+      "cat": "finance",
+      "sourceType": "original",
+      "decision": ""
+    },
+    {
+      "id": "emh",
+      "title": "Efficient Market Hypothesis (EMH)|Giả thuyết thị trường hiệu quả",
+      "author": "Eugene Fama and earlier researchers",
+      "year": 1970,
+      "nobel": 2013,
+      "summary": "Market efficiency concerns how prices incorporate a specified information set relative to an expected-return model.|Hiệu quả thị trường liên quan cách giá phản ánh tập thông tin xác định so với mô hình lợi suất kỳ vọng.",
+      "mechanism": "Weak form considers past market data, semi-strong form public information and strong form all relevant information including private information. Tests are joint tests of efficiency and the expected-return benchmark. Efficient prices can still change sharply as information and discount rates change.|Dạng yếu xét dữ liệu thị trường quá khứ, bán mạnh xét thông tin công khai và mạnh xét mọi thông tin liên quan kể cả riêng tư. Kiểm định đồng thời hiệu quả và chuẩn lợi suất kỳ vọng. Giá hiệu quả vẫn có thể biến động mạnh khi thông tin và lãi chiết khấu đổi.",
+      "formula": "Abnormal return ARₜ=Rₜ−E(Rₜ|benchmark); CAR=ΣARₜ over event window",
+      "variables": "An announcement-day return of 5% against an estimated normal return of 1% produces AR=4 pp. If next-day AR=−1 pp, two-day arithmetic CAR=3 pp. This illustrative event study is not proof of efficiency or inefficiency without inference and a credible benchmark.|Lợi suất ngày công bố 5% so chuẩn 1% cho AR=4 điểm %. Nếu AR hôm sau=−1 điểm %, CAR cộng số học hai ngày=3 điểm %. Nghiên cứu sự kiện minh họa không chứng minh hiệu quả hay phi hiệu quả nếu thiếu suy luận thống kê và chuẩn đáng tin.",
+      "evidence": "Fama (1970, 1991) reviews market-efficiency evidence and return predictability. The 2013 prize recognized Fama, Hansen and Shiller for empirical asset-price research, not an award certifying every version of EMH.|Fama (1970, 1991) tổng quan bằng chứng hiệu quả và khả năng dự báo lợi suất. Giải 2013 vinh danh Fama, Hansen, Shiller về nghiên cứu thực nghiệm giá tài sản, không chứng nhận mọi dạng EMH.",
+      "application": "Design event studies with pre-defined windows, risk adjustment, transaction costs and tests against data mining.|Thiết kế nghiên cứu sự kiện với cửa sổ định trước, điều chỉnh rủi ro, chi phí giao dịch và kiểm tra khai thác dữ liệu quá mức.",
+      "criticism": "Information costs, limits to arbitrage, behavioral biases and model uncertainty complicate testing. Predictability can reflect changing risk premiums rather than irrationality.|Chi phí thông tin, giới hạn arbitrage, thiên lệch và bất định mô hình làm kiểm định phức tạp. Khả năng dự báo có thể phản ánh phần bù rủi ro thay đổi thay vì phi lý.",
+      "publication": "Fama (1970), Efficient Capital Markets",
+      "url": "https://doi.org/10.1111/j.1540-6261.1970.tb00518.x",
+      "references": [
+        {
+          "title": "Fama (1991), Efficient Capital Markets II",
+          "url": "https://doi.org/10.1111/j.1540-6261.1991.tb04636.x",
+          "type": "Research review"
+        },
+        {
+          "title": "Royal Swedish Academy of Sciences — 2013 award",
+          "url": "https://www.kva.se/en/news/ekonomipriset-2013-2/",
+          "type": "Official award statement"
+        }
+      ],
+      "related": [
+        "capm",
+        "apt",
+        "fama-french",
+        "prospect"
+      ],
+      "cat": "finance",
+      "sourceType": "original",
+      "decision": ""
+    },
+    {
+      "id": "fama-french",
+      "title": "Fama–French Factor Models|Mô hình nhân tố Fama–French",
+      "author": "Eugene Fama; Kenneth French",
+      "year": 1993,
+      "nobel": 2013,
+      "summary": "Empirical factor models explain returns using market, size and value exposures; later versions add profitability and investment factors.|Mô hình nhân tố thực nghiệm giải thích lợi suất bằng thị trường, quy mô và giá trị; phiên bản sau thêm lợi nhuận hoạt động và đầu tư.",
+      "mechanism": "The three-factor equity regression adds SMB (small minus big) and HML (high minus low book-to-market) to market excess return. The original 1993 study also examined bond factors; the equity specification is not the entire paper. The 2015 five-factor equity model adds RMW and CMA. Factor returns and loadings must share a period and construction convention.|Hồi quy cổ phiếu ba nhân tố thêm SMB (nhỏ trừ lớn) và HML (book-to-market cao trừ thấp) vào lợi suất thị trường vượt trội. Nghiên cứu 1993 còn xét nhân tố trái phiếu; đặc tả cổ phiếu không phải toàn bộ bài. Mô hình năm nhân tố 2015 thêm RMW và CMA. Lợi suất và hệ số nhân tố phải cùng kỳ và quy ước.",
+      "formula": "Rᵢ−Rf=αᵢ+βM(RM−Rf)+s·SMB+h·HML+εᵢ; benchmark E(Rᵢ)=Rf+βMλM+sλSMB+hλHML",
+      "variables": "Annual illustrative premiums: market=6%, SMB=2%, HML=3%. Rf=3%, loadings 1.1, .4, −.2. Zero-alpha benchmark=3+6.6+.8−.6=9.8%. Negative HML loading indicates growth-like exposure, not a negative realized return guarantee.|Phần bù năm minh họa: thị trường=6%, SMB=2%, HML=3%. Rf=3%, hệ số 1,1; 0,4; −0,2. Chuẩn alpha 0=3+6,6+0,8−0,6=9,8%. Hệ số HML âm biểu thị phơi nhiễm thiên tăng trưởng, không bảo đảm lợi suất thực âm.",
+      "evidence": "Fama and French (1993) identify common variation related to size and book-to-market beyond the market factor. The French Data Library documents portfolio construction and publishes historical factor series; historical averages are not fixed future premiums.|Fama và French (1993) xác định biến động chung liên quan quy mô và book-to-market ngoài nhân tố thị trường. French Data Library mô tả xây dựng danh mục và cung cấp chuỗi lịch sử; bình quân lịch sử không phải phần bù tương lai cố định.",
+      "application": "Decompose portfolio returns into factor exposures and residual alpha, test factor overlap and compare out-of-sample performance net of costs.|Phân rã lợi suất danh mục thành phơi nhiễm nhân tố và alpha phần dư, kiểm tra giao thoa và so hiệu quả ngoài mẫu sau chi phí.",
+      "criticism": "Factor premiums vary by period and market; risk-based and behavioral explanations coexist. Factor mining, turnover, data revisions and implementation costs matter. Kenneth French did not share the 2013 Nobel award.|Phần bù thay đổi theo thời kỳ và thị trường; lý giải rủi ro và hành vi cùng tồn tại. Khai thác nhân tố, vòng quay, sửa dữ liệu và chi phí quan trọng. Kenneth French không đồng nhận Nobel 2013.",
+      "publication": "Fama & French (1993), Common Risk Factors in the Returns on Stocks and Bonds",
+      "url": "https://doi.org/10.1016/0304-405X%2893%2990023-5",
+      "references": [
+        {
+          "title": "Kenneth French Data Library — three factors",
+          "url": "https://mba.tuck.dartmouth.edu/pages/faculty/Ken.french/Data_Library/f-f_factors.html",
+          "type": "Data and methodology"
+        },
+        {
+          "title": "Five-factor construction",
+          "url": "https://mba.tuck.dartmouth.edu/pages/faculty/Ken.French/Data_Library/f-f_5_factors_2x3.html",
+          "type": "Data and methodology"
+        }
+      ],
+      "related": [
+        "capm",
+        "apt",
+        "emh",
+        "sml"
+      ],
+      "cat": "finance",
+      "sourceType": "original",
+      "decision": ""
     }
   ],
   "prizes": [
@@ -1856,6 +2082,13 @@ window.CFA_RESEARCH_DATA={
       "title": "Empirical cause and effect in macroeconomics|Nghiên cứu thực nghiệm nhân quả kinh tế vĩ mô",
       "topic": null,
       "url": "https://www.nobelprize.org/prizes/economic-sciences/2011/summary/"
+    },
+    {
+      "year": 2013,
+      "authors": "Eugene F. Fama; Lars Peter Hansen; Robert J. Shiller",
+      "title": "Empirical analysis of asset prices|Phân tích thực nghiệm giá tài sản",
+      "topic": "emh",
+      "url": "https://www.nobelprize.org/prizes/economic-sciences/2013/summary/"
     },
     {
       "year": 2022,
