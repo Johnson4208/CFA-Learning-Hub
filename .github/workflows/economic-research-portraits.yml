@@ -1,0 +1,23 @@
+name: Economic Research licensed portrait import (feature only)
+on:
+  push:
+    branches:
+      - feature/economic-research
+    paths:
+      - 'research/portrait-fetch.py'
+      - 'research/portraits.json'
+      - '.github/workflows/economic-research-portraits.yml'
+permissions:
+  contents: read
+jobs:
+  portrait-import:
+    if: github.ref == 'refs/heads/feature/economic-research'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 6
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install Pillow==11.3.0
+      - run: python research/portrait-fetch.py

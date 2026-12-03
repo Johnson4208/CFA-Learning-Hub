@@ -1,0 +1,76 @@
+/* Real browser check for the full feature branch. Requires playwright + Chromium. */
+'use strict';
+const assert=require('node:assert/strict'),fs=require('node:fs'),http=require('node:http'),path=require('node:path');
+const {chromium}=require('playwright');
+const root=path.resolve(__dirname,'..');
+const mime={'.html':'text/html; charset=utf-8','.js':'text/javascript; charset=utf-8','.css':'text/css; charset=utf-8','.svg':'image/svg+xml','.png':'image/png','.jpg':'image/jpeg','.webp':'image/webp','.woff2':'font/woff2'};
+const server=http.createServer((req,res)=>{
+ try{const p=path.resolve(root,'.'+decodeURIComponent(new URL(req.url,'http://localhost').pathname));if(p!==root&&!p.startsWith(root+path.sep)){res.writeHead(403);return res.end()}const f=p===root?path.join(root,'index.html'):p;if(!fs.existsSync(f)||!fs.statSync(f).isFile()){res.writeHead(404);return res.end()}res.writeHead(200,{'Content-Type':mime[path.extname(f)]||'application/octet-stream','Cache-Control':'no-store'});fs.createReadStream(f).pipe(res)}catch(e){res.writeHead(404);res.end()}
+});
+async function main(){
+ await new Promise(r=>server.listen(0,'127.0.0.1',r));
+ const url='http://127.0.0.1:'+server.address().port+'/';
+ const browser=await chromium.launch({headless:true});try{
+ for(const viewport of [{width:1440,height:900},{width:390,height:844},{width:320,height:700}]){
+  const page=await browser.newPage({viewport,deviceScaleFactor:1});const errors=[];
+  page.on('pageerror',e=>errors.push(e.message));
+  await page.goto(url,{waitUntil:'domcontentloaded',timeout:60000});
+  await page.waitForFunction(()=>typeof window.switchTab==='function'&&typeof window.setLanguage==='function');
+  await page.evaluate(()=>window.setLanguage('en'));
+  const nav=page.locator(viewport.width<=650?'#m-tab-research':'#tab-btn-research');
+  await nav.click({timeout:20000});
+  const research=page.locator('#view-research');
+  await research.locator('.er-hero').waitFor({state:'visible',timeout:30000});
+  assert.equal(await research.locator('h1').textContent(),'Economic Research');
+  const search=research.locator('.er-search');
+  await search.fill('ly thuyet trien vong');
+  await research.locator('.er-result[data-topic="prospect"]').click();
+  const portrait=research.locator('[data-portrait="kahneman"] img');
+  await portrait.scrollIntoViewIfNeeded();
+  await page.waitForFunction(()=>{const im=document.querySelector('#view-research [data-portrait="kahneman"] img');return im?.complete&&im.naturalWidth>0});
+  assert.equal(await portrait.getAttribute('src'),'research/portraits/kahneman.jpg');
+  assert.equal(await portrait.getAttribute('alt'),'Daniel Kahneman');
+  assert.ok(await research.locator('[data-portrait="kahneman"] a[href*="creativecommons.org"]').count());
+  await research.locator('[data-save="prospect"]').click();
+  assert.ok(await page.evaluate(()=>JSON.parse(localStorage.getItem('cfa_research_saved_v1')).includes('prospect')));
+  await search.fill('');
+  await research.locator('.er-chip[data-cat="saved"]').click();
+  await research.locator('[data-save="prospect"]').click();
+  assert.ok(!(await research.locator('[data-save="prospect"]').count()));
+  await research.locator('.er-chip[data-cat="all"]').click();
+  await search.fill('monopoly');
+  await research.locator('.er-result[data-topic="monopoly"]').click();
+  await research.locator('[data-tab="model"]').click();
+  const initial=await research.locator('[data-macro-result]').innerText();
+  await research.locator('[data-macro="marginalCost"]').fill('30');
+  assert.notEqual(await research.locator('[data-macro-result]').innerText(),initial);
+  await research.locator('[data-macro-reset]').click();
+  assert.equal(await research.locator('[data-macro-result]').innerText(),initial);
+  await page.evaluate(()=>window.setLanguage('vi'));
+  await research.locator('h1').waitFor();
+  assert.match(await research.locator('h1').textContent(),/Nghiên cứu kinh tế/);
+  await search.fill('');
+  await research.locator('.er-chip[data-cat="nobel"]').click();
+  assert.match(await research.innerText(),/2026/);
+  for(const id of ['sen','stiglitz']){const im=research.locator('[data-portrait="'+id+'"] img');await im.scrollIntoViewIfNeeded();await page.waitForFunction(id=>{const im=document.querySelector('#view-research [data-portrait="'+id+'"] img');return im?.complete&&im.naturalWidth>0},id);assert.ok(await research.locator('[data-portrait="'+id+'"] a[href*="creativecommons.org"]').count());}
+  await research.locator('[data-mode="compare"]').click();
+  assert.equal(await research.locator('select[data-compare]').count(),2);
+  await research.locator('select[data-compare="compareA"]').selectOption('solow');
+  assert.equal(await research.locator('select[data-compare="compareA"]').inputValue(),'solow');
+  const overflow=await research.evaluate(el=>Math.max(0,el.scrollWidth-el.clientWidth));
+  assert.ok(overflow<=2,'Research horizontal overflow '+overflow+' at '+viewport.width);
+  await research.locator('.er-chip[data-cat="all"]').click();
+  await search.fill('prospect theory');
+  await research.locator('.er-result[data-topic="prospect"]').click();
+  assert.equal(await research.locator('[data-quiz]').getAttribute('data-case-target'),'northriver-vytaleaf');
+  await research.locator('[data-quiz]').click();
+  await page.locator('#view-quiz .dl2-library-head').waitFor({state:'visible',timeout:20000});
+  assert.equal(await page.evaluate(()=>document.activeElement?.dataset?.case),'northriver-vytaleaf','related case should receive focus, not auto-start');
+  assert.equal(await page.locator('#view-quiz .dl2-active').count(),0,'must open lobby, not active session');
+  assert.deepEqual(errors,[],'browser page errors at '+viewport.width);
+  console.log('PASS real Chromium '+viewport.width+' × '+viewport.height);
+  await page.close();
+ }
+ }finally{await browser.close()}
+}
+main().catch(e=>{console.error(e);process.exitCode=1}).finally(()=>server.close());
