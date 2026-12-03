@@ -819,7 +819,9 @@ window.CFA_RESEARCH_DATA={
       ],
       "decision": "",
       "related": [
-        "coase-theorem"
+        "coase-theorem",
+        "carbon-tax",
+        "cap-and-trade"
       ]
     },
     {
@@ -3233,7 +3235,8 @@ window.CFA_RESEARCH_DATA={
       "related": [
         "mechanism-design",
         "incentive-compatibility",
-        "nash"
+        "nash",
+        "labor-search"
       ],
       "cat": "game",
       "sourceType": "original",
@@ -4195,7 +4198,8 @@ window.CFA_RESEARCH_DATA={
         "solow",
         "harrod-domar",
         "consumption-capm",
-        "life-cycle"
+        "life-cycle",
+        "climate-iam"
       ],
       "cat": "growth",
       "decision": ""
@@ -4258,7 +4262,9 @@ window.CFA_RESEARCH_DATA={
       "related": [
         "signaling",
         "endogenous-growth",
-        "opportunity-cost"
+        "opportunity-cost",
+        "labor-supply",
+        "gender-earnings-gap"
       ],
       "cat": "growth",
       "decision": ""
@@ -4910,7 +4916,8 @@ window.CFA_RESEARCH_DATA={
       "related": [
         "ols",
         "rct",
-        "instrumental-variables"
+        "instrumental-variables",
+        "minimum-wage"
       ],
       "references": [
         {
@@ -5074,6 +5081,251 @@ window.CFA_RESEARCH_DATA={
         }
       ],
       "decision": ""
+    },
+    {
+      "id": "labor-search",
+      "cat": "methods",
+      "title": "Labor Search & Matching (DMP)|Tìm kiếm và ghép nối lao động",
+      "author": "Peter Diamond; Dale Mortensen; Christopher Pissarides",
+      "year": 1994,
+      "nobel": 2010,
+      "summary": "Costly search means unemployment and vacancies can coexist even when workers and firms want to trade.|Tìm kiếm tốn chi phí khiến thất nghiệp và vị trí trống có thể cùng tồn tại dù người lao động và doanh nghiệp muốn giao dịch.",
+      "mechanism": "A matching function combines unemployed workers and vacancies into new matches. Firms create vacancies when expected match surplus justifies recruitment costs; bargaining determines wages in many DMP variants. Job finding and separation govern unemployment flows. Unlike stable assignment matching, this model focuses on search frictions and dynamic job creation.|Hàm ghép nối kết hợp người thất nghiệp và vị trí trống thành việc làm mới. Doanh nghiệp mở vị trí khi thặng dư ghép nối kỳ vọng bù chi phí tuyển; thương lượng quyết định lương trong nhiều biến thể DMP. Tìm việc và mất việc chi phối dòng thất nghiệp. Khác ghép nối phân bổ ổn định, mô hình chú trọng ma sát tìm kiếm và tạo việc làm động.",
+      "formula": "M=μU^αV^(1−α); f=M/U; u*=s/(s+f) in a two-state steady-state flow model",
+      "variables": "U=100,V=25,μ=.4,α=.5 gives M=20 per period and f=.2. With separation s=.05, steady unemployment share u*=.05/.25=.20. Both transition rates use the same time unit; fixed rates and a constant labor force are illustrative assumptions.|U=100,V=25,μ=0,4,α=0,5 cho M=20 mỗi kỳ và f=0,2. Với mất việc s=0,05, tỷ lệ thất nghiệp dừng u*=0,05/0,25=0,20. Cả hai tỷ lệ chuyển trạng thái cùng đơn vị thời gian; tỷ lệ cố định và lực lượng lao động không đổi là giả định minh họa.",
+      "evidence": "The 2010 Nobel award recognized research on markets with search frictions. Mortensen's biography explains the job-creation condition in DMP; the numerical example is not an empirical estimate.|Nobel 2010 ghi nhận nghiên cứu thị trường có ma sát tìm kiếm. Tiểu sử Mortensen giải thích điều kiện tạo việc làm DMP; ví dụ số không phải ước lượng thực nghiệm.",
+      "application": "Track vacancies, hiring rates, separations and recruiting costs to distinguish weak labor demand from matching inefficiency.|Theo dõi vị trí trống, tỷ lệ tuyển, mất việc và chi phí tuyển để phân biệt cầu lao động yếu với ghép nối kém hiệu quả.",
+      "criticism": "Heterogeneous skills, on-the-job search, wage rigidity and endogenous participation complicate a two-state model; the matching function can shift.|Kỹ năng khác nhau, tìm việc khi đang làm, lương cứng nhắc và tham gia nội sinh làm phức tạp mô hình hai trạng thái; hàm ghép nối có thể dịch chuyển.",
+      "publication": "Nobel Prize — Mortensen biographical account of DMP",
+      "url": "https://www.nobelprize.org/prizes/economic-sciences/2010/mortensen/biographical/",
+      "sourceType": "reference",
+      "related": [
+        "matching",
+        "nash-bargaining",
+        "phillips",
+        "human-capital"
+      ],
+      "references": [
+        {
+          "title": "Pissarides — Nobel biographical account",
+          "url": "https://www.nobelprize.org/prizes/economic-sciences/2010/pissarides/biographical/",
+          "type": "Reference"
+        }
+      ],
+      "decision": ""
+    },
+    {
+      "id": "labor-monopsony",
+      "cat": "methods",
+      "title": "Labor Market Monopsony|Quyền lực độc quyền mua lao động",
+      "author": "Joan Robinson; modern labor economics",
+      "year": 1933,
+      "nobel": null,
+      "summary": "Employers may face upward-sloping firm-specific labor supply and possess wage-setting power even when many firms exist.|Doanh nghiệp có thể đối mặt cung lao động riêng dốc lên và có quyền định lương dù tồn tại nhiều doanh nghiệp.",
+      "mechanism": "With uniform wages and differentiable upward-sloping labor supply, hiring an additional worker raises the wage bill by more than the worker's wage. A profit-maximizing firm equates marginal expenditure on labor with marginal revenue product. Search costs and differentiated job amenities can create this power without a literal single buyer.|Với lương đồng nhất và cung lao động dốc lên khả vi, tuyển thêm một người làm quỹ lương tăng nhiều hơn lương người đó. Doanh nghiệp tối đa hóa lợi nhuận cân bằng chi tiêu cận biên lao động với sản phẩm doanh thu cận biên. Chi phí tìm việc và tiện ích công việc khác biệt tạo quyền lực này dù không chỉ một bên mua.",
+      "formula": "ME_L=w(1+1/ε); at interior optimum w=MRPL·ε/(1+ε)",
+      "variables": "At firm-specific wage elasticity ε=4 and MRPL=25, illustrative wage=20 and marginal labor expenditure=25. The markdown relative to MRPL is 20%, not the same denominator as MRPL/w−1=25%.|Với độ co giãn cung lao động riêng ε=4 và MRPL=25, lương minh họa=20 và chi tiêu cận biên=25. Mức giảm so MRPL là 20%, khác mẫu số của MRPL/w−1=25%.",
+      "evidence": "NBER's review of monopsony discusses firm-level supply elasticity, amenities and wage markdowns; markdowns alone do not establish the magnitude of welfare loss.|Tổng quan NBER về monopsony bàn độ co giãn cung cấp doanh nghiệp, tiện ích và mức giảm lương; mức giảm riêng lẻ không xác định quy mô tổn thất phúc lợi.",
+      "application": "Analyze worker mobility, employer competition, recruitment costs and wage sensitivity rather than assuming concentration alone proves market power.|Phân tích di chuyển lao động, cạnh tranh tuyển dụng, chi phí tuyển và độ nhạy lương thay vì giả định tập trung tự chứng minh quyền lực thị trường.",
+      "criticism": "Uniform-wage and static assumptions may fail; bargaining, amenities, productivity differences and labor-market dynamics alter the simple formula.|Giả định lương đồng nhất và tĩnh có thể sai; thương lượng, tiện ích, khác biệt năng suất và động lực thị trường làm đổi công thức giản lược.",
+      "publication": "NBER — Labor Market Monopsony: Fundamentals and Frontiers",
+      "url": "https://www.nber.org/papers/w33467",
+      "sourceType": "reference",
+      "related": [
+        "labor-search",
+        "minimum-wage",
+        "monopoly",
+        "elasticity"
+      ],
+      "references": [],
+      "decision": ""
+    },
+    {
+      "id": "minimum-wage",
+      "cat": "methods",
+      "title": "Minimum Wage Economics|Kinh tế học lương tối thiểu",
+      "author": "David Card; Alan Krueger; labor economics literature",
+      "year": 1994,
+      "nobel": 2021,
+      "summary": "A wage floor can reduce employment in a competitive benchmark but may increase employment over a range in a simple monopsony model.|Sàn lương có thể giảm việc làm trong chuẩn cạnh tranh nhưng có thể tăng việc làm trong một khoảng ở mô hình monopsony đơn giản.",
+      "mechanism": "Competitive employment is constrained by labor demand at a binding wage floor. In a uniform-wage monopsony, a moderately binding floor can flatten marginal expenditure over a segment and induce more hiring. Actual responses also depend on prices, hours, productivity, compliance and firm entry or exit.|Việc làm cạnh tranh bị giới hạn bởi cầu lao động khi sàn lương có hiệu lực. Trong monopsony lương đồng nhất, sàn vừa phải có thể làm phẳng chi tiêu cận biên trên một đoạn và tăng tuyển. Phản ứng thực tế còn tùy giá, giờ làm, năng suất, tuân thủ và doanh nghiệp gia nhập hay rời thị trường.",
+      "formula": "Toy supply w=10+L; MRPL=40−L; monopsony ME=10+2L",
+      "variables": "Monopsony gives L=10,w=20. Competitive equilibrium L=15,w=25. Floor w=24 yields L=14 under the toy model; floor w=30 yields demand L=10 while supply L=20. These are model outputs, not empirical policy predictions.|Monopsony cho L=10,w=20. Cân bằng cạnh tranh L=15,w=25. Sàn w=24 cho L=14 trong minh họa; sàn w=30 cho cầu L=10 trong khi cung L=20. Đây là kết quả mô hình, không phải dự báo chính sách thực nghiệm.",
+      "evidence": "Card and Krueger studied employment around a New Jersey wage increase using a comparison region. Subsequent NBER work examines search responses and heterogeneity in employment effects; no single result establishes a universal policy elasticity.|Card và Krueger nghiên cứu việc làm quanh tăng lương New Jersey với vùng so sánh. Nghiên cứu NBER sau xem phản ứng tìm việc và khác biệt tác động việc làm; không kết quả riêng nào xác lập độ co giãn chính sách phổ quát.",
+      "application": "Stress-test staffing, hours, prices and operating margins under different wage floors; evaluate observed outcomes using credible comparison groups.|Kiểm tra nhân sự, giờ, giá và biên hoạt động theo các sàn lương; đánh giá kết quả quan sát bằng nhóm so sánh đáng tin.",
+      "criticism": "Results vary by baseline wages, sector, local competition and policy size; employment counts alone miss hours, earnings and distributional changes.|Kết quả thay đổi theo lương ban đầu, ngành, cạnh tranh địa phương và độ lớn chính sách; số việc làm không phản ánh hết giờ, thu nhập và phân phối.",
+      "publication": "Card & Krueger — Minimum Wages and Employment (working paper 1993; publication 1994)",
+      "url": "https://www.nber.org/papers/w4509",
+      "sourceType": "original",
+      "related": [
+        "labor-monopsony",
+        "difference-in-differences",
+        "labor-search"
+      ],
+      "references": [
+        {
+          "title": "NBER — The Minimum Wage and Search Effort",
+          "url": "https://www.nber.org/papers/w25128",
+          "type": "Empirical research"
+        }
+      ],
+      "decision": ""
+    },
+    {
+      "id": "labor-supply",
+      "cat": "methods",
+      "title": "Labor Supply & Leisure Choice|Cung lao động và lựa chọn nghỉ ngơi",
+      "author": "Labor economics literature",
+      "year": 2017,
+      "nobel": null,
+      "summary": "Individuals allocate time between paid work and nonmarket activities subject to a budget and time constraint.|Cá nhân phân bổ thời gian giữa làm việc có lương và hoạt động phi thị trường dưới ràng buộc ngân sách và thời gian.",
+      "mechanism": "A higher net wage raises the opportunity cost of leisure, encouraging work through substitution; if leisure is normal, higher purchasing power can encourage leisure through the income effect. Participation is an extensive margin; hours conditional on working are an intensive margin.|Lương ròng cao hơn tăng chi phí cơ hội nghỉ ngơi, khuyến khích làm việc qua thay thế; nếu nghỉ ngơi là hàng hóa thông thường, sức mua cao hơn có thể khuyến khích nghỉ qua hiệu ứng thu nhập. Tham gia là biên mở rộng; số giờ khi làm là biên chuyên sâu.",
+      "formula": "C=w(T−ℓ)+Y₀; interior optimum MRS(ℓ,C)=w",
+      "variables": "With T=16 discretionary hours, Y₀=40 and w=15, working 8 hours gives consumption budget 160; working 6 gives 130. At w=20, working 6 gives 160. These are feasible budgets, not optimal choices without preferences.|Với T=16 giờ tùy ý, Y₀=40 và w=15, làm 8 giờ cho ngân sách 160; làm 6 giờ cho 130. Tại w=20, làm 6 giờ cho 160. Đây là ngân sách khả thi, không phải lựa chọn tối ưu nếu chưa biết sở thích.",
+      "evidence": "OpenStax illustrates the competing income and substitution effects in labor-leisure choice. Elasticities differ across populations and between participation and hours.|OpenStax minh họa hai hiệu ứng đối nghịch trong lựa chọn lao động-nghỉ ngơi. Độ co giãn khác giữa dân số và giữa tham gia với số giờ.",
+      "application": "Assess net wages, childcare costs, benefits withdrawal, scheduling flexibility and labor participation when forecasting staffing.|Đánh giá lương ròng, chi phí chăm trẻ, giảm trợ cấp, linh hoạt lịch và tham gia lao động khi dự báo nhân sự.",
+      "criticism": "Unpaid caregiving is not simply leisure; fixed work schedules, household bargaining, taxes and constraints can make the smooth interior solution unrealistic.|Chăm sóc không lương không chỉ là nghỉ ngơi; lịch cố định, thương lượng hộ, thuế và ràng buộc có thể làm nghiệm nội trơn không thực tế.",
+      "publication": "OpenStax — Indifference Curves, labor-leisure choice",
+      "url": "https://openstax.org/books/principles-microeconomics-2e/pages/b-indifference-curves",
+      "sourceType": "reference",
+      "related": [
+        "consumer-choice",
+        "elasticity",
+        "human-capital",
+        "gender-earnings-gap"
+      ],
+      "references": [],
+      "decision": ""
+    },
+    {
+      "id": "labor-discrimination",
+      "cat": "methods",
+      "title": "Economics of Labor Discrimination|Kinh tế học phân biệt đối xử lao động",
+      "author": "Gary Becker; Kenneth Arrow; Edmund Phelps",
+      "year": 1957,
+      "nobel": 1992,
+      "summary": "Unequal treatment may arise from preferences, group-based inference, institutional barriers or other mechanisms unrelated to individual productivity.|Đối xử bất bình đẳng có thể phát sinh từ định kiến, suy luận theo nhóm, rào cản thể chế hoặc cơ chế khác không liên quan năng suất cá nhân.",
+      "mechanism": "Taste-based models represent an employer's discriminatory preference as a perceived additional cost. Statistical-discrimination models analyze reliance on group information when individual signals are noisy; explanation does not justify discriminatory treatment. Randomized correspondence studies can isolate differential callbacks caused by a manipulated signal.|Mô hình định kiến biểu diễn sở thích phân biệt của nhà tuyển dụng như chi phí cảm nhận bổ sung. Mô hình phân biệt thống kê phân tích dựa trên thông tin nhóm khi tín hiệu cá nhân nhiễu; giải thích không biện minh đối xử phân biệt. Thử nghiệm hồ sơ ngẫu nhiên có thể cô lập chênh lệch gọi lại do tín hiệu được thay đổi.",
+      "formula": "Toy perceived cost=w+d; callback gap=p_A−p_B",
+      "variables": "At equal wage 20 and hypothetical bias cost d=3, perceived cost becomes 23. In a separate illustrative audit with 1000 applications per group and 120 versus 80 callbacks, rates are 12% and 8%; gap 4 percentage points, relative ratio 1.5. These are not measured study counts.|Cùng lương 20 và chi phí định kiến giả định d=3, chi phí cảm nhận thành 23. Trong kiểm tra minh họa riêng với 1000 hồ sơ mỗi nhóm và 120 so 80 lượt gọi, tỷ lệ 12% và 8%; chênh 4 điểm phần trăm, tỷ số 1,5. Đây không phải số liệu nghiên cứu đo được.",
+      "evidence": "Bertrand and Mullainathan randomized perceived racial-name signals on fictitious applications and reported differential callbacks in their study setting. The result concerns hiring callbacks, not all stages of employment; Becker's 1992 award covered wider economic analysis of human behavior.|Bertrand và Mullainathan ngẫu nhiên hóa tín hiệu tên gợi chủng tộc trên hồ sơ giả và ghi nhận khác biệt gọi lại trong bối cảnh nghiên cứu. Kết quả nói về gọi tuyển, không phải mọi giai đoạn việc làm; Nobel 1992 của Becker ghi nhận phân tích kinh tế rộng hơn về hành vi con người.",
+      "application": "Use structured job criteria, consistent assessments and appropriately designed audits to identify barriers in recruitment and promotion.|Dùng tiêu chí công việc có cấu trúc, đánh giá nhất quán và kiểm tra thiết kế phù hợp để xác định rào cản tuyển dụng và thăng tiến.",
+      "criticism": "Unexplained regression residuals are not pure measures of discrimination; audit signals can carry multiple meanings, and a callback experiment does not identify every underlying mechanism.|Phần dư hồi quy chưa giải thích không phải thước đo thuần phân biệt; tín hiệu kiểm tra có thể mang nhiều nghĩa và thử nghiệm gọi lại không nhận dạng mọi cơ chế.",
+      "publication": "Bertrand & Mullainathan — Are Emily and Greg More Employable than Lakisha and Jamal? (working paper 2003)",
+      "url": "https://www.nber.org/papers/w9873",
+      "sourceType": "original",
+      "related": [
+        "rct",
+        "ols",
+        "signaling",
+        "gender-earnings-gap"
+      ],
+      "references": [],
+      "decision": ""
+    },
+    {
+      "id": "gender-earnings-gap",
+      "cat": "methods",
+      "title": "Gender Earnings Gap & Career Dynamics|Chênh lệch thu nhập theo giới và động lực nghề nghiệp",
+      "author": "Claudia Goldin",
+      "year": 2023,
+      "nobel": 2023,
+      "summary": "Earnings gaps reflect multiple mechanisms involving participation, occupation, hours, career interruptions, job flexibility and unequal treatment.|Chênh lệch thu nhập phản ánh nhiều cơ chế về tham gia, nghề, giờ, gián đoạn sự nghiệp, linh hoạt công việc và đối xử bất bình đẳng.",
+      "mechanism": "Historical changes in education, family roles and employment alter participation and careers. Some jobs reward continuous availability or long hours disproportionately, making flexibility costly. Compare hourly versus annual earnings and distinguish raw gaps from conditional regression gaps.|Biến đổi lịch sử giáo dục, vai trò gia đình và việc làm ảnh hưởng tham gia và nghề nghiệp. Một số việc thưởng khả dụng liên tục hoặc giờ dài không tỷ lệ thuận, làm linh hoạt tốn kém. So thu nhập giờ với năm và phân biệt chênh thô với chênh hồi quy có điều kiện.",
+      "formula": "Raw relative gap=1−median earnings_B/median earnings_A",
+      "variables": "Comparable annual medians 48,000 and 60,000 yield a 20% gap relative to group A. Group A earns 25% more than group B. Neither calculation identifies discrimination or controls for hours and selection into work.|Trung vị năm có thể so sánh 48.000 và 60.000 cho chênh 20% so nhóm A. Nhóm A thu cao hơn nhóm B 25%. Cả hai phép tính không nhận dạng phân biệt hoặc kiểm soát giờ và lựa chọn tham gia.",
+      "evidence": "Goldin's 2023 prize recognized advances in understanding women's labor-market outcomes. Her historical research documents changes in participation and careers; raw cross-sectional gaps do not establish a single causal explanation.|Nobel 2023 Goldin ghi nhận tiến bộ hiểu kết quả thị trường lao động của phụ nữ. Nghiên cứu lịch sử ghi nhận thay đổi tham gia và nghề nghiệp; chênh cắt ngang thô không xác định một giải thích nhân quả duy nhất.",
+      "application": "Compare pay within clearly defined job categories, promotion patterns, retention and scheduling; examine how workplace design affects career continuity.|So lương trong nhóm công việc xác định rõ, thăng tiến, giữ chân và lịch làm; xem thiết kế nơi làm ảnh hưởng tính liên tục nghề nghiệp.",
+      "criticism": "Selection into employment, omitted variables and differences in hours complicate comparisons. Controlling for variables that are themselves affected by discrimination may conceal relevant channels.|Lựa chọn tham gia, biến bỏ sót và khác biệt giờ làm gây khó so sánh. Kiểm soát biến tự chịu ảnh hưởng phân biệt có thể che kênh liên quan.",
+      "publication": "Goldin — Nobel Prize biographical account",
+      "url": "https://www.nobelprize.org/prizes/economic-sciences/2023/goldin/biographical/",
+      "sourceType": "reference",
+      "related": [
+        "labor-supply",
+        "labor-discrimination",
+        "human-capital",
+        "ols"
+      ],
+      "references": [],
+      "decision": ""
+    },
+    {
+      "id": "carbon-tax",
+      "cat": "methods",
+      "title": "Carbon Tax & Social Cost of Carbon|Thuế carbon và chi phí xã hội carbon",
+      "author": "Arthur Pigou; climate economics literature",
+      "year": 2018,
+      "nobel": 2018,
+      "summary": "A carbon tax attaches a monetary cost to covered emissions, creating an incentive to reduce emissions when abatement is cheaper than the tax.|Thuế carbon gắn chi phí tiền tệ với phát thải thuộc phạm vi, khuyến khích giảm khi chi phí giảm thải thấp hơn thuế.",
+      "mechanism": "In an idealized first-best setting, an emissions tax equals marginal external damage at the efficient emissions level. The social cost of carbon is a modeled discounted marginal damage from an extra tonne of CO₂, not necessarily a market allowance price or the actual tax. Tax incidence depends on supply and demand.|Trong bối cảnh tối ưu bậc nhất lý tưởng, thuế phát thải bằng thiệt hại ngoại tác cận biên tại mức phát thải hiệu quả. Chi phí xã hội carbon là thiệt hại cận biên chiết khấu mô hình hóa từ một tấn CO₂ thêm, không nhất thiết giá hạn ngạch hoặc thuế thực. Gánh thuế tùy cung cầu.",
+      "formula": "Tax liability=τ·E; choose abatement where MAC≤τ (interior optimum MAC=τ)",
+      "variables": "At tax 50 per tonne and emissions 1000 tonnes, gross tax=50,000. Cutting 100 tonnes saves 5,000 tax; if total abatement cost=3,000, net private savings=2,000, ignoring exemptions and other costs.|Thuế 50 mỗi tấn và phát thải 1000 tấn cho thuế gộp=50.000. Giảm 100 tấn tiết kiệm 5.000 thuế; chi phí giảm thải tổng 3.000 cho tiết kiệm riêng ròng=2.000, bỏ miễn trừ và chi phí khác.",
+      "evidence": "World Bank tracks real carbon-tax and emissions-trading instruments and their different coverage and designs. Nordhaus's 2018 prize includes climate change in long-run macroeconomic analysis, not a particular universal tax value.|World Bank theo dõi công cụ thuế carbon và giao dịch phát thải thực tế với phạm vi và thiết kế khác nhau. Nobel 2018 của Nordhaus gồm biến đổi khí hậu trong phân tích vĩ mô dài hạn, không phải mức thuế phổ quát cụ thể.",
+      "application": "Model covered emissions, pass-through, abatement investments and policy scenarios when estimating operating costs and asset values.|Mô hình hóa phát thải thuộc phạm vi, chuyển chi phí, đầu tư giảm thải và kịch bản chính sách khi ước lượng chi phí hoạt động và giá trị tài sản.",
+      "criticism": "Damage uncertainty, discounting, leakage, distributional impacts and measurement constraints affect optimal policy. Actual tax rates may differ from modeled marginal damages.|Bất định thiệt hại, chiết khấu, rò rỉ, phân phối và ràng buộc đo lường ảnh hưởng chính sách tối ưu. Thuế thực có thể khác thiệt hại cận biên mô hình.",
+      "publication": "World Bank — Carbon Pricing Dashboard",
+      "url": "https://carbonpricingdashboard.worldbank.org/",
+      "sourceType": "reference",
+      "related": [
+        "pigou",
+        "coase-theorem",
+        "cap-and-trade",
+        "climate-iam"
+      ],
+      "references": [],
+      "decision": ""
+    },
+    {
+      "id": "cap-and-trade",
+      "cat": "methods",
+      "title": "Cap-and-Trade & Emissions Trading|Hạn ngạch và giao dịch phát thải",
+      "author": "Environmental economics literature",
+      "year": 2022,
+      "nobel": null,
+      "summary": "An ideal cap-and-trade system limits covered emissions and permits trading of allowances to reduce the cost of meeting the cap.|Hệ hạn ngạch và giao dịch lý tưởng giới hạn phát thải thuộc phạm vi và cho giao dịch quyền phát thải để giảm chi phí đạt trần.",
+      "mechanism": "With competitive trading, monitoring and enforceable surrender obligations, firms with lower marginal abatement costs reduce more and sell or buy fewer allowances. An interior efficient allocation equalizes marginal abatement costs across firms. Banking, offsets, reserves and intensity-based designs complicate the textbook fixed cap.|Với giao dịch cạnh tranh, giám sát và nghĩa vụ nộp quyền thực thi được, doanh nghiệp có chi phí giảm thải cận biên thấp giảm nhiều hơn và bán hoặc mua ít quyền. Phân bổ hiệu quả nội cân bằng chi phí giảm thải cận biên giữa doanh nghiệp. Tích trữ, bù trừ, dự trữ và thiết kế theo cường độ làm phức tạp trần cố định sách giáo khoa.",
+      "formula": "Toy MAC_A=2a_A, MAC_B=4a_B; a_A+a_B=60; set MAC_A=MAC_B",
+      "variables": "Optimal illustrative abatement A=40,B=20, price=80 per tonne. Total cost integrates MAC: 40²+2·20²=2400. Equal cuts 30 each cost 30²+2·30²=2700; trading saves 300 under these curves.|Giảm thải tối ưu minh họa A=40,B=20, giá=80 mỗi tấn. Chi phí tổng tích phân MAC: 40²+2·20²=2400. Giảm đều 30 mỗi bên tốn 30²+2·30²=2700; giao dịch tiết kiệm 300 theo các đường này.",
+      "evidence": "World Bank distinguishes direct carbon taxes and emissions trading and tracks institutional features. The toy cost savings require the specified curves and do not represent observed market performance.|World Bank phân biệt thuế carbon trực tiếp và giao dịch phát thải, theo dõi đặc điểm thể chế. Tiết kiệm chi phí minh họa cần các đường đã cho và không đại diện hiệu quả thị trường quan sát.",
+      "application": "Compare allowance needs, marginal abatement investments and exposure to price volatility; distinguish compliance allowances from project-based carbon credits.|So nhu cầu quyền phát thải, đầu tư giảm thải cận biên và phơi nhiễm biến động giá; phân biệt hạn ngạch tuân thủ với tín chỉ carbon theo dự án.",
+      "criticism": "Market power, weak monitoring, leakage, over-allocation, volatile prices and offset quality may weaken outcomes. An intensity-based scheme need not cap absolute emissions.|Quyền lực thị trường, giám sát yếu, rò rỉ, phân bổ dư, giá biến động và chất lượng bù trừ có thể giảm hiệu quả. Hệ dựa cường độ không nhất thiết giới hạn phát thải tuyệt đối.",
+      "publication": "World Bank — Carbon Pricing Dashboard, instrument factsheets",
+      "url": "https://carbonpricingdashboard.worldbank.org/explore-factsheets",
+      "sourceType": "reference",
+      "related": [
+        "carbon-tax",
+        "pigou",
+        "regulatory-capture",
+        "climate-iam"
+      ],
+      "references": [],
+      "decision": ""
+    },
+    {
+      "id": "climate-iam",
+      "cat": "methods",
+      "title": "Climate Integrated Assessment Models (IAM)|Mô hình đánh giá tích hợp khí hậu",
+      "author": "William Nordhaus; integrated assessment literature",
+      "year": 2018,
+      "nobel": 2018,
+      "summary": "IAMs connect economic activity, emissions, climate dynamics, damages and mitigation costs to compare long-run policy scenarios.|IAM kết nối hoạt động kinh tế, phát thải, động lực khí hậu, thiệt hại và chi phí giảm thiểu để so kịch bản chính sách dài hạn.",
+      "mechanism": "In models such as DICE, output and investment affect emissions, emissions affect climate states, and warming affects economic damages. A welfare objective balances consumption over time with mitigation and climate outcomes. Model structure, damage assumptions and ethical discounting choices materially influence results.|Trong mô hình như DICE, sản lượng và đầu tư ảnh hưởng phát thải, phát thải ảnh hưởng trạng thái khí hậu, và ấm lên ảnh hưởng thiệt hại kinh tế. Mục tiêu phúc lợi cân bằng tiêu dùng theo thời gian với giảm thiểu và kết quả khí hậu. Cấu trúc, giả định thiệt hại và lựa chọn chiết khấu đạo đức ảnh hưởng mạnh kết quả.",
+      "formula": "Toy discounted marginal damages PV=Σ ΔDₜ/(1+r)ᵗ",
+      "variables": "If one incremental tonne causes hypothetical marginal damages of 30 in year 1 and 50 in year 2, PV at 3%=30/1.03+50/1.03²≈76.26; at 5%≈73.92. This is a two-period illustration, not an estimated social cost of carbon or DICE calibration.|Nếu một tấn thêm gây thiệt hại cận biên giả định 30 năm 1 và 50 năm 2, PV tại 3%=30/1,03+50/1,03²≈76,26; tại 5%≈73,92. Đây là minh họa hai kỳ, không phải ước lượng chi phí xã hội carbon hay hiệu chỉnh DICE.",
+      "evidence": "Nordhaus's Nobel biography describes the development of early climate-economy integrated assessment models. Model comparisons and scenario analysis reveal sensitivity to assumptions; no single illustrative discount calculation validates a full IAM.|Tiểu sử Nobel Nordhaus mô tả phát triển mô hình đánh giá tích hợp khí hậu-kinh tế ban đầu. So mô hình và phân tích kịch bản cho thấy độ nhạy giả định; phép tính chiết khấu minh họa không xác nhận IAM đầy đủ.",
+      "application": "Use multiple climate, damage and transition scenarios for long-term infrastructure and risk assessment; report sensitivity to discount rates and model scope.|Dùng nhiều kịch bản khí hậu, thiệt hại và chuyển đổi cho hạ tầng dài hạn và đánh giá rủi ro; báo độ nhạy lãi chiết khấu và phạm vi mô hình.",
+      "criticism": "Nonmarket losses, tipping risks, regional distribution, uncertainty and irreversible damages are difficult to represent; monetization and welfare weights involve value judgments.|Tổn thất phi thị trường, rủi ro điểm tới hạn, phân phối vùng, bất định và thiệt hại không đảo ngược khó biểu diễn; tiền tệ hóa và trọng số phúc lợi chứa phán đoán giá trị.",
+      "publication": "Nordhaus — Nobel Prize biographical account of integrated assessment",
+      "url": "https://www.nobelprize.org/prizes/economic-sciences/2018/nordhaus/biographical/",
+      "sourceType": "reference",
+      "related": [
+        "carbon-tax",
+        "cap-and-trade",
+        "ramsey",
+        "solow"
+      ],
+      "references": [],
+      "decision": ""
     }
   ],
   "prizes": [
@@ -5197,6 +5449,13 @@ window.CFA_RESEARCH_DATA={
       "url": "https://www.nobelprize.org/prizes/economic-sciences/1991/summary/"
     },
     {
+      "year": 1992,
+      "authors": "Gary S. Becker",
+      "title": "Economic analysis of human behavior and interaction beyond markets|Phân tích kinh tế hành vi và tương tác con người ngoài thị trường",
+      "topic": "labor-discrimination",
+      "url": "https://www.nobelprize.org/prizes/economic-sciences/1992/summary/"
+    },
+    {
       "year": 1993,
       "authors": "Robert W. Fogel; Douglass C. North",
       "title": "Economic history using economic theory and quantitative methods|Lịch sử kinh tế sử dụng lý thuyết và phương pháp định lượng",
@@ -5309,6 +5568,13 @@ window.CFA_RESEARCH_DATA={
       "url": "https://www.nobelprize.org/prizes/economic-sciences/2009/summary/"
     },
     {
+      "year": 2010,
+      "authors": "Peter A. Diamond; Dale T. Mortensen; Christopher A. Pissarides",
+      "title": "Analysis of markets with search frictions|Phân tích thị trường có ma sát tìm kiếm",
+      "topic": "labor-search",
+      "url": "https://www.nobelprize.org/prizes/economic-sciences/2010/summary/"
+    },
+    {
       "year": 2011,
       "authors": "Thomas J. Sargent; Christopher A. Sims",
       "title": "Empirical cause and effect in macroeconomics|Nghiên cứu thực nghiệm nhân quả kinh tế vĩ mô",
@@ -5377,6 +5643,13 @@ window.CFA_RESEARCH_DATA={
       "title": "Banks and financial crises|Ngân hàng và khủng hoảng tài chính",
       "topic": "bankrun",
       "url": "https://www.nobelprize.org/prizes/economic-sciences/2022/summary/"
+    },
+    {
+      "year": 2023,
+      "authors": "Claudia Goldin",
+      "title": "Understanding women's labor market outcomes|Hiểu kết quả thị trường lao động của phụ nữ",
+      "topic": "gender-earnings-gap",
+      "url": "https://www.nobelprize.org/prizes/economic-sciences/2023/summary/"
     },
     {
       "year": 2024,
