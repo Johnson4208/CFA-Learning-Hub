@@ -690,16 +690,16 @@ window.CFA_CURRICULUM_AUDIT={
         {
           "key": "alternatives-module-3",
           "title": "Private equity và private debt|Investments in Private Capital: Equity and Debt",
-          "status": "partial",
-          "unit": "private-capital",
-          "next": "Chờ bài riêng theo module 2027;overview hiện có chưa thay thế coverage chi tiết.|Pending dedicated2027 module;the existing overview does not replace detailed coverage."
+          "status": "developed",
+          "unit": "private-capital-equity-debt",
+          "next": "Đã mở rộng và ánh xạ nội bộ; còn cần đề luyện, kiểm tra giao diện rộng hơn và kiểm định độc lập.|Developed and internally mapped; mocks, broader UI checks and independent validation remain."
         },
         {
           "key": "alternatives-module-4",
           "title": "Bất động sản và hạ tầng|Real Estate and Infrastructure",
-          "status": "partial",
-          "unit": "real-assets",
-          "next": "Chờ bài riêng theo module 2027;overview hiện có chưa thay thế coverage chi tiết.|Pending dedicated2027 module;the existing overview does not replace detailed coverage."
+          "status": "developed",
+          "unit": "real-estate-infrastructure",
+          "next": "Đã mở rộng và ánh xạ nội bộ; còn cần đề luyện, kiểm tra giao diện rộng hơn và kiểm định độc lập.|Developed and internally mapped; mocks, broader UI checks and independent validation remain."
         },
         {
           "key": "alternatives-module-5",
@@ -782,5 +782,5 @@ window.CFA_CURRICULUM_AUDIT={
     "psm": "https://www.cfainstitute.org/programs/cfa-program/candidate-resources/practical-skills-modules",
     "errata": "https://www.cfainstitute.org/programs/candidate-resources/submit-errata"
   },
-  "stage": "batch-80"
+  "stage": "batch-82"
 };

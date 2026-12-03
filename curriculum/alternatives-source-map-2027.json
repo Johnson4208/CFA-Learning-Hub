@@ -2,7 +2,7 @@
   "year": 2027,
   "level": "I",
   "checkedOn": "2026-12-03",
-  "scope": "First2 of7 dedicated Level I Alternative Investments modules developed through Batch80:5 of22 original outcomes internally mapped;remaining5 modules/17 outcomes pending. Not independent academic validation or exam readiness.",
+  "scope": "First 4 of 7 dedicated Level I Alternative Investments modules developed through Batch82: 12 of 22 original outcomes internally mapped; remaining 3 modules/10 outcomes pending. Not independent academic validation or exam readiness.",
   "sources": {
     "outline": {
       "title": "2027 Level I Topic Outline",
@@ -60,9 +60,11 @@
         "outline",
         "errata"
       ],
-      "development": "pending-dedicated-module",
-      "lesson": null,
-      "legacyOverview": "private-capital"
+      "development": "developed-and-internally-mapped",
+      "lesson": "private-capital-equity-debt",
+      "legacyOverview": "private-capital",
+      "background2026": "https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/investments-in-private-capital-equity-debt",
+      "backgroundUse": "2026 conceptual support; 2027 scope checked separately 3 December 2026. Numerical examples are enrichment for descriptive outcomes."
     },
     {
       "position": 4,
@@ -73,15 +75,17 @@
         "outline",
         "errata"
       ],
-      "development": "pending-dedicated-module",
-      "lesson": null,
+      "development": "developed-and-internally-mapped",
+      "lesson": "real-estate-infrastructure",
       "legacyOverview": "real-assets",
       "outcomePages": [
         25,
         25,
         26,
         26
-      ]
+      ],
+      "background2026": "https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/real-estate-and-infrastructure",
+      "backgroundUse": "2026 conceptual support; 2027 scope checked separately 3 December 2026. Numerical examples are enrichment for descriptive outcomes."
     },
     {
       "position": 5,
@@ -143,6 +147,14 @@
       "key": "digital-etf-pending",
       "module": 7,
       "correction": "December2026 physicalp44/curriculump182:specify futures-based cryptocurrency ETF for exposure via cryptocurrency futures,not every cryptoETF. Apply during dedicated module development;not yet developed."
+    },
+    {
+      "key": "private-real-assets-errata-check",
+      "module": [
+        3,
+        4
+      ],
+      "correction": "No module3/4-specific entries found in the December2026 47-page notice, checked3December2026. Absence is not validation. Original cases distinguish EV/equity, nonparticipating preferences, NOI/CFADS, refinancing and finite concession rights."
     }
   ]
 }

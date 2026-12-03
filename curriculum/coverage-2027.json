@@ -7941,7 +7941,7 @@
       ],
       "validation": {
         "schema": "see-tests/curriculum-modules.test.cjs",
-        "numerical": "tests/alternatives-foundations-numerics.test.cjs; sampled question and case recomputations, not independent academic validation",
+        "numerical": "tests/alternatives-foundations-numerics.test.cjs + tests/private-real-assets-numerics.test.cjs; sampled question and case recomputations, not independent academic validation",
         "academic": "pending-independent-review",
         "browser": "see-CURRICULUM-ROADMAP.md"
       }
@@ -8103,7 +8103,385 @@
       ],
       "validation": {
         "schema": "see-tests/curriculum-modules.test.cjs",
-        "numerical": "tests/alternatives-foundations-numerics.test.cjs; sampled question and case recomputations, not independent academic validation",
+        "numerical": "tests/alternatives-foundations-numerics.test.cjs + tests/private-real-assets-numerics.test.cjs; sampled question and case recomputations, not independent academic validation",
+        "academic": "pending-independent-review",
+        "browser": "see-CURRICULUM-ROADMAP.md"
+      }
+    },
+    {
+      "level": "I",
+      "subject": "alternatives",
+      "module": "Investments in Private Capital: Equity and Debt",
+      "lesson": "alternatives/private-capital-equity-debt",
+      "source": "https://www.cfainstitute.org/sites/default/files/2027levelitopicoutline_online.pdf",
+      "pdfPage": 25,
+      "errataSource": "https://www.cfainstitute.org/sites/default/files/2027-cfa-program-level-1-errata-notice.pdf",
+      "outcomes": [
+        {
+          "internalId": "internal-2027-I-private-capital-equity-debt-a",
+          "letter": "a",
+          "summary": "Giải thích cổ phần tư nhân qua giai đoạn doanh nghiệp, quyền sở hữu, tạo giá trị, thoái vốn và rủi ro.|Explain private equity through company stages, ownership, value creation, exits and risks.",
+          "source": "https://www.cfainstitute.org/sites/default/files/2027levelitopicoutline_online.pdf",
+          "pdfPage": 25,
+          "sections": [
+            "pc-map",
+            "pc-stages",
+            "pc-venture",
+            "pc-dilution",
+            "pc-growth",
+            "pc-buyout",
+            "pc-exit",
+            "pc-memo"
+          ],
+          "concepts": [
+            "pc-equity",
+            "pc-vc",
+            "pc-runway",
+            "pc-premoney",
+            "pc-dilution",
+            "pc-preference",
+            "pc-growth",
+            "pc-lbo",
+            "pc-ev",
+            "pc-exit"
+          ],
+          "formulas": [
+            "pc-post",
+            "pc-stake",
+            "pc-dilute",
+            "pc-runway-f",
+            "pc-ev-f",
+            "pc-equity-f",
+            "pc-moic-f"
+          ],
+          "examples": [
+            "pc-case-round",
+            "pc-case-preference",
+            "pc-case-lbo"
+          ],
+          "questions": [
+            "pc-q01",
+            "pc-q02",
+            "pc-q03",
+            "pc-q04",
+            "pc-q05",
+            "pc-q06",
+            "pc-q07",
+            "pc-q08",
+            "pc-q09",
+            "pc-q10",
+            "pc-q11"
+          ],
+          "status": {
+            "content": "developed",
+            "numerical": "see-regression-evidence; not-independently-validated",
+            "academic": "not-independently-reviewed",
+            "browser": "see-module-checkpoint",
+            "coverage": "internally-mapped"
+          },
+          "lesson": "alternatives/private-capital-equity-debt"
+        },
+        {
+          "internalId": "internal-2027-I-private-capital-equity-debt-b",
+          "letter": "b",
+          "summary": "Phân biệt các hình thức nợ tư nhân bằng dòng tiền, thứ tự ưu tiên, điều khoản và rủi ro tín dụng.|Distinguish private debt strategies by cash flows, priority, contractual terms and credit risks.",
+          "source": "https://www.cfainstitute.org/sites/default/files/2027levelitopicoutline_online.pdf",
+          "pdfPage": 25,
+          "sections": [
+            "pc-map",
+            "pc-debt",
+            "pc-debt-types",
+            "pc-priority",
+            "pc-credit",
+            "pc-memo"
+          ],
+          "concepts": [
+            "pc-private-debt",
+            "pc-mezz",
+            "pc-unitranche",
+            "pc-pik",
+            "pc-capital-stack",
+            "pc-credit"
+          ],
+          "formulas": [
+            "pc-coverage-f",
+            "pc-interest-f",
+            "pc-pik-f",
+            "pc-loss-f"
+          ],
+          "examples": [
+            "pc-case-waterfall",
+            "pc-case-floating",
+            "pc-case-pik"
+          ],
+          "questions": [
+            "pc-q12",
+            "pc-q13",
+            "pc-q14",
+            "pc-q15",
+            "pc-q16",
+            "pc-q17",
+            "pc-q18",
+            "pc-q19"
+          ],
+          "status": {
+            "content": "developed",
+            "numerical": "see-regression-evidence; not-independently-validated",
+            "academic": "not-independently-reviewed",
+            "browser": "see-module-checkpoint",
+            "coverage": "internally-mapped"
+          },
+          "lesson": "alternatives/private-capital-equity-debt"
+        },
+        {
+          "internalId": "internal-2027-I-private-capital-equity-debt-c",
+          "letter": "c",
+          "summary": "Đánh giá lợi ích đa dạng hóa có điều kiện theo yếu tố kinh tế, niên khóa, định giá và thanh khoản.|Assess conditional diversification across economic factors, vintages, valuation methods and liquidity.",
+          "source": "https://www.cfainstitute.org/sites/default/files/2027levelitopicoutline_online.pdf",
+          "pdfPage": 25,
+          "sections": [
+            "pc-vintage",
+            "pc-diversify",
+            "pc-memo"
+          ],
+          "concepts": [
+            "pc-vintage",
+            "pc-pacing",
+            "pc-diversification",
+            "pc-capital-stack"
+          ],
+          "formulas": [
+            "pc-var-f"
+          ],
+          "examples": [
+            "pc-case-pacing",
+            "pc-case-diversify"
+          ],
+          "questions": [
+            "pc-q20",
+            "pc-q21",
+            "pc-q22",
+            "pc-q23",
+            "pc-q24"
+          ],
+          "status": {
+            "content": "developed",
+            "numerical": "see-regression-evidence; not-independently-validated",
+            "academic": "not-independently-reviewed",
+            "browser": "see-module-checkpoint",
+            "coverage": "internally-mapped"
+          },
+          "lesson": "alternatives/private-capital-equity-debt"
+        }
+      ],
+      "validation": {
+        "schema": "see-tests/curriculum-modules.test.cjs",
+        "numerical": "tests/alternatives-foundations-numerics.test.cjs + tests/private-real-assets-numerics.test.cjs; sampled question and case recomputations, not independent academic validation",
+        "academic": "pending-independent-review",
+        "browser": "see-CURRICULUM-ROADMAP.md"
+      }
+    },
+    {
+      "level": "I",
+      "subject": "alternatives",
+      "module": "Real Estate and Infrastructure",
+      "lesson": "alternatives/real-estate-infrastructure",
+      "source": "https://www.cfainstitute.org/sites/default/files/2027levelitopicoutline_online.pdf",
+      "pdfPage": 25,
+      "errataSource": "https://www.cfainstitute.org/sites/default/files/2027-cfa-program-level-1-errata-notice.pdf",
+      "outcomes": [
+        {
+          "internalId": "internal-2027-I-real-estate-infrastructure-a",
+          "letter": "a",
+          "summary": "Giải thích tài sản, quyền sở hữu, phân khúc và các cấu trúc đầu tư bất động sản.|Explain property assets, ownership rights, sectors and investment structures.",
+          "source": "https://www.cfainstitute.org/sites/default/files/2027levelitopicoutline_online.pdf",
+          "pdfPage": 25,
+          "sections": [
+            "ri-property",
+            "ri-sectors",
+            "ri-routes"
+          ],
+          "concepts": [
+            "ri-rights",
+            "ri-sectors",
+            "ri-lease",
+            "ri-vacancy"
+          ],
+          "formulas": [],
+          "examples": [
+            "ri-case-noi"
+          ],
+          "questions": [
+            "ri-q01",
+            "ri-q02",
+            "ri-q05",
+            "ri-q06"
+          ],
+          "status": {
+            "content": "developed",
+            "numerical": "see-regression-evidence; not-independently-validated",
+            "academic": "not-independently-reviewed",
+            "browser": "see-module-checkpoint",
+            "coverage": "internally-mapped"
+          },
+          "lesson": "alternatives/real-estate-infrastructure"
+        },
+        {
+          "internalId": "internal-2027-I-real-estate-infrastructure-b",
+          "letter": "b",
+          "summary": "Phân tích nguồn lợi nhuận và rủi ro bất động sản theo tiền thuê, định giá, tái đầu tư, đòn bẩy và thanh khoản.|Analyze property return and risk through rents, valuation, reinvestment, leverage and liquidity.",
+          "source": "https://www.cfainstitute.org/sites/default/files/2027levelitopicoutline_online.pdf",
+          "pdfPage": 25,
+          "sections": [
+            "ri-sectors",
+            "ri-income",
+            "ri-cash",
+            "ri-cap",
+            "ri-dcf",
+            "ri-leverage",
+            "ri-strategy",
+            "ri-risk",
+            "ri-committee"
+          ],
+          "concepts": [
+            "ri-noi",
+            "ri-capex",
+            "ri-cap-rate",
+            "ri-terminal",
+            "ri-ltv",
+            "ri-dscr",
+            "ri-refinance",
+            "ri-strategy"
+          ],
+          "formulas": [
+            "ri-egi-f",
+            "ri-noi-f",
+            "ri-equitycash-f",
+            "ri-cap-f",
+            "ri-ltv-f",
+            "ri-dscr-f",
+            "ri-refi-f",
+            "ri-dcf-f",
+            "ri-terminal-f"
+          ],
+          "examples": [
+            "ri-case-noi",
+            "ri-case-cap",
+            "ri-case-dcf",
+            "ri-case-refi",
+            "ri-case-inflation"
+          ],
+          "questions": [
+            "ri-q03",
+            "ri-q04",
+            "ri-q07",
+            "ri-q08",
+            "ri-q09",
+            "ri-q10",
+            "ri-q11",
+            "ri-q12",
+            "ri-q13"
+          ],
+          "status": {
+            "content": "developed",
+            "numerical": "see-regression-evidence; not-independently-validated",
+            "academic": "not-independently-reviewed",
+            "browser": "see-module-checkpoint",
+            "coverage": "internally-mapped"
+          },
+          "lesson": "alternatives/real-estate-infrastructure"
+        },
+        {
+          "internalId": "internal-2027-I-real-estate-infrastructure-c",
+          "letter": "c",
+          "summary": "Giải thích loại tài sản, giai đoạn dự án và cơ chế hợp đồng hạ tầng.|Explain infrastructure asset types, project stages and contractual mechanisms.",
+          "source": "https://www.cfainstitute.org/sites/default/files/2027levelitopicoutline_online.pdf",
+          "pdfPage": 26,
+          "sections": [
+            "ri-infra",
+            "ri-stages",
+            "ri-payment"
+          ],
+          "concepts": [
+            "ri-infra",
+            "ri-greenfield",
+            "ri-payment",
+            "ri-concession"
+          ],
+          "formulas": [],
+          "examples": [
+            "ri-case-risks",
+            "ri-case-handback"
+          ],
+          "questions": [
+            "ri-q14",
+            "ri-q15",
+            "ri-q16"
+          ],
+          "status": {
+            "content": "developed",
+            "numerical": "see-regression-evidence; not-independently-validated",
+            "academic": "not-independently-reviewed",
+            "browser": "see-module-checkpoint",
+            "coverage": "internally-mapped"
+          },
+          "lesson": "alternatives/real-estate-infrastructure"
+        },
+        {
+          "internalId": "internal-2027-I-real-estate-infrastructure-d",
+          "letter": "d",
+          "summary": "Đánh giá lợi nhuận và rủi ro hạ tầng theo cơ chế thu tiền, phân bổ rủi ro, tài trợ vốn và thời hạn dự án.|Assess infrastructure return and risk through payment mechanisms, risk allocation, financing and project life.",
+          "source": "https://www.cfainstitute.org/sites/default/files/2027levelitopicoutline_online.pdf",
+          "pdfPage": 26,
+          "sections": [
+            "ri-stages",
+            "ri-payment",
+            "ri-cfads",
+            "ri-concession",
+            "ri-committee"
+          ],
+          "concepts": [
+            "ri-payment",
+            "ri-risk",
+            "ri-cfads",
+            "ri-concession"
+          ],
+          "formulas": [
+            "ri-dscr-f",
+            "ri-toll-f",
+            "ri-availability-f",
+            "ri-cfads-f",
+            "ri-concession-f"
+          ],
+          "examples": [
+            "ri-case-risks",
+            "ri-case-cfads",
+            "ri-case-handback",
+            "ri-case-inflation"
+          ],
+          "questions": [
+            "ri-q17",
+            "ri-q18",
+            "ri-q19",
+            "ri-q20",
+            "ri-q21",
+            "ri-q22",
+            "ri-q23",
+            "ri-q24"
+          ],
+          "status": {
+            "content": "developed",
+            "numerical": "see-regression-evidence; not-independently-validated",
+            "academic": "not-independently-reviewed",
+            "browser": "see-module-checkpoint",
+            "coverage": "internally-mapped"
+          },
+          "lesson": "alternatives/real-estate-infrastructure"
+        }
+      ],
+      "validation": {
+        "schema": "see-tests/curriculum-modules.test.cjs",
+        "numerical": "tests/alternatives-foundations-numerics.test.cjs + tests/private-real-assets-numerics.test.cjs; sampled question and case recomputations, not independent academic validation",
         "academic": "pending-independent-review",
         "browser": "see-CURRICULUM-ROADMAP.md"
       }
