@@ -1166,6 +1166,233 @@ window.CFA_RESEARCH_DATA={
         "monetarism"
       ],
       "decision": ""
+    },
+    {
+      "id": "say-law",
+      "cat": "macro",
+      "title": "Say’s Law of Markets|Quy luật thị trường của Say",
+      "author": "Jean-Baptiste Say",
+      "year": 1803,
+      "nobel": null,
+      "summary": "Production generates income and purchasing capacity; classical interpretations of how this becomes expenditure differ.|Sản xuất tạo thu nhập và khả năng mua; các diễn giải cổ điển về cách thu nhập chuyển thành chi tiêu khác nhau.",
+      "mechanism": "Say emphasized exchange of products through money. Production generates claims on goods, but a strong assertion that aggregate demand deficiency is impossible requires additional assumptions about spending, saving, prices and monetary adjustment. Keynes challenged that strong interpretation in depression conditions.|Say nhấn mạnh trao đổi sản phẩm qua tiền. Sản xuất tạo quyền mua hàng hóa, nhưng khẳng định mạnh rằng thiếu tổng cầu không thể xảy ra cần giả định thêm về chi tiêu, tiết kiệm, giá và điều chỉnh tiền tệ. Keynes phản bác cách hiểu mạnh trong điều kiện suy thoái.",
+      "formula": "Accounting illustration: Y=C+I (closed economy without government, realized quantities); S=Y−C=I ex post",
+      "variables": "If planned output and income equal 100, desired consumption=70 and planned investment=20, planned expenditure=90. Unsold inventories of 10 count as realized investment, so actual I=30 and S=30. The accounting identity holds even though plans differ; output may adjust downward.|Nếu sản lượng và thu nhập dự kiến=100, tiêu dùng mong muốn=70 và đầu tư dự kiến=20, chi tiêu dự kiến=90. Tồn kho ngoài dự kiến 10 được tính là đầu tư thực hiện, nên I=30 và S=30. Đồng nhất thức vẫn đúng dù kế hoạch lệch; sản lượng có thể giảm.",
+      "evidence": "The 2020 Journal of the History of Economic Thought exchange illustrates disagreement over the law's meaning and historical scope; it is not a statistical test. Inventory and expenditure data are needed to assess demand shortfalls in specific episodes.|Tranh luận Journal of the History of Economic Thought năm 2020 minh họa bất đồng về ý nghĩa và phạm vi lịch sử; không phải kiểm định thống kê. Cần dữ liệu tồn kho và chi tiêu để đánh giá thiếu cầu trong từng giai đoạn.",
+      "application": "Separate realized accounting balances from planned sales when forecasting inventories, capacity utilization and cyclical revenue.|Tách cân đối kế toán thực hiện khỏi doanh số dự kiến khi dự báo tồn kho, sử dụng công suất và doanh thu chu kỳ.",
+      "criticism": "Money holding, credit frictions, precautionary saving and nominal rigidities can impede expenditure adjustment. Do not reduce all historical interpretations to a single slogan.|Nắm giữ tiền, ma sát tín dụng, tiết kiệm phòng ngừa và độ cứng danh nghĩa cản trở điều chỉnh chi tiêu. Không quy mọi diễn giải lịch sử về một khẩu hiệu.",
+      "publication": "Say — A Treatise on Political Economy",
+      "url": "https://www.econlib.org/library/Say/sayT.html",
+      "sourceType": "original",
+      "references": [
+        {
+          "title": "Say's Law: Its Origins and Meaning",
+          "url": "https://www.cambridge.org/core/journals/journal-of-the-history-of-economic-thought/article/letter-to-the-editors-says-law-its-origins-and-meaning/1CAFD1E83C07C4C1769A189FF69D3B65",
+          "type": "Historical debate"
+        }
+      ],
+      "related": [
+        "classical",
+        "keynes",
+        "multiplier"
+      ],
+      "decision": ""
+    },
+    {
+      "id": "quantity-money",
+      "cat": "macro",
+      "title": "Quantity Theory of Money|Lý thuyết số lượng tiền tệ",
+      "author": "Irving Fisher; Milton Friedman and others",
+      "year": 1911,
+      "nobel": 1976,
+      "summary": "The equation of exchange relates a specified money stock and its velocity to nominal output; a quantity theory adds behavioral assumptions.|Phương trình trao đổi liên hệ lượng tiền xác định và tốc độ lưu thông với sản lượng danh nghĩa; lý thuyết số lượng bổ sung giả định hành vi.",
+      "mechanism": "Define velocity consistently as nominal GDP divided by the selected money stock. If velocity is stable and real output follows a path independent of money in the long run, sustained money growth above real output growth implies inflation. The identity alone does not establish direction of causality or short-run policy effects.|Định nghĩa tốc độ lưu thông nhất quán bằng GDP danh nghĩa chia lượng tiền đã chọn. Nếu tốc độ ổn định và sản lượng thực có quỹ đạo độc lập với tiền dài hạn, tăng tiền kéo dài vượt tăng sản lượng thực hàm ý lạm phát. Đồng nhất thức không tự xác lập chiều nhân quả hay tác động chính sách ngắn hạn.",
+      "formula": "MV=PY; exact 1+π=(1+gM)(1+gV)/(1+gY); log growth ΔlnP=ΔlnM+ΔlnV−ΔlnY",
+      "variables": "Money grows 10%, velocity falls 5%, real output grows 3%: price growth=(1.10×0.95)/1.03−1≈1.456%. The simple percentage-point approximation is 2%; exact compounding matters. Use one consistent monetary aggregate and output deflator.|Tiền tăng 10%, tốc độ giảm 5%, sản lượng thực tăng 3%: tăng giá=(1,10×0,95)/1,03−1≈1,456%. Xấp xỉ cộng điểm phần trăm là 2%; cần tính ghép chính xác. Dùng một tổng lượng tiền và chỉ số giảm phát nhất quán.",
+      "evidence": "Wen and Arias (St. Louis Fed, 2014) document a sharp decline in monetary-base velocity after the financial crisis, explaining why base expansion was not matched by proportionate nominal GDP growth. Their descriptive decomposition does not identify a structural policy multiplier.|Wen và Arias (St. Louis Fed, 2014) ghi nhận tốc độ lưu thông tiền cơ sở giảm mạnh sau khủng hoảng, giải thích vì sao GDP danh nghĩa không tăng tỷ lệ thuận với tiền cơ sở. Phân rã mô tả không nhận dạng số nhân chính sách cấu trúc.",
+      "application": "Stress-test inflation and real returns using money, output and velocity scenarios; distinguish base money from broad money and CPI from the GDP deflator.|Kiểm tra độ nhạy lạm phát và lợi suất thực theo tiền, sản lượng và tốc độ lưu thông; phân biệt tiền cơ sở với tiền rộng, CPI với chỉ số giảm phát GDP.",
+      "criticism": "Velocity varies with interest rates, payment technology, liquidity demand and institutions; endogenous money and policy feedback complicate causal identification.|Tốc độ biến đổi theo lãi suất, công nghệ thanh toán, nhu cầu thanh khoản và thể chế; tiền nội sinh và phản ứng chính sách làm nhận dạng nhân quả phức tạp.",
+      "publication": "St. Louis Fed — What Does Money Velocity Tell Us about Low Inflation in the U.S.? ",
+      "url": "https://www.stlouisfed.org/on-the-economy/2014/september/what-does-money-velocity-tell-us-about-low-inflation-in-the-us",
+      "sourceType": "secondary",
+      "references": [
+        {
+          "title": "St. Louis Fed — Money and Inflation Explained",
+          "url": "https://www.stlouisfed.org/education/feducation-video-series/money-and-inflation-explained",
+          "type": "Teaching reference"
+        }
+      ],
+      "related": [
+        "monetarism",
+        "liquidity-preference",
+        "ad-as"
+      ],
+      "decision": ""
+    },
+    {
+      "id": "liquidity-preference",
+      "cat": "macro",
+      "title": "Liquidity Preference Theory|Lý thuyết ưa thích thanh khoản",
+      "author": "John Maynard Keynes",
+      "year": 1936,
+      "nobel": null,
+      "summary": "People hold money for transactions, precaution and portfolio reasons; interest rates affect the opportunity cost of holding money.|Con người giữ tiền vì giao dịch, phòng ngừa và danh mục; lãi suất tác động chi phí cơ hội nắm giữ tiền.",
+      "mechanism": "Keynes distinguishes transaction and precautionary balances from speculative money holdings. In a simplified fixed-price money market, higher income raises money demand and a higher opportunity cost of money lowers it. With given real money supply, the interest rate adjusts; modern central banks often target rates instead of fixing a money quantity.|Keynes phân biệt số dư giao dịch và phòng ngừa với giữ tiền đầu cơ. Trong thị trường tiền giản lược giá cố định, thu nhập cao tăng cầu tiền, chi phí cơ hội tiền cao giảm cầu. Với cung tiền thực cho trước, lãi suất điều chỉnh; ngân hàng trung ương hiện đại thường nhắm lãi suất thay vì cố định lượng tiền.",
+      "formula": "M/P=L(Y,i)=kY−hi; i=(kY−M/P)/h, k,h>0",
+      "variables": "Y=200, k=0.5, h=10, real balances=60: i=(100−60)/10=4 percentage points. Raise balances to 70 holding Y fixed: i=3. This is a linear illustration of money-market equilibrium, not a forecast or a complete liquidity-trap model.|Y=200, k=0,5, h=10, số dư thực=60: i=(100−60)/10=4 điểm %. Tăng số dư lên 70 giữ Y cố định: i=3. Đây là minh họa tuyến tính cân bằng tiền tệ, không phải dự báo hoặc mô hình bẫy thanh khoản đầy đủ.",
+      "evidence": "The St. Louis Fed 2014 account of declining monetary-base velocity discusses greater demand for liquidity when short-term rates were near zero. This is consistent with mechanisms of liquidity preference, but does not uniquely establish the Keynesian model.|Bài St. Louis Fed 2014 về tốc độ tiền cơ sở giảm bàn cầu thanh khoản tăng khi lãi suất ngắn hạn gần 0. Điều này phù hợp với cơ chế ưa thích thanh khoản, nhưng không chứng minh riêng mô hình Keynes.",
+      "application": "Distinguish cash buffers, opportunity cost of cash, funding liquidity and market liquidity in treasury and fixed-income analysis.|Phân biệt dự trữ tiền, chi phí cơ hội tiền, thanh khoản tài trợ và thanh khoản thị trường khi phân tích ngân quỹ và trái phiếu.",
+      "criticism": "Interest-bearing money, bank intermediation, monetary operating frameworks and multiple asset yields complicate the single-rate model. A preference for cash is not the same as a term premium.|Tiền sinh lãi, trung gian ngân hàng, cơ chế điều hành tiền tệ và nhiều lợi suất làm mô hình một lãi suất phức tạp. Ưa giữ tiền không đồng nghĩa phần bù kỳ hạn.",
+      "publication": "Keynes — The General Theory, Chapter 15",
+      "url": "https://www.hetwebsite.net/het/texts/keynes/gt/chap15.htm",
+      "sourceType": "original",
+      "references": [
+        {
+          "title": "Wen & Arias (2014), St. Louis Fed",
+          "url": "https://www.stlouisfed.org/on-the-economy/2014/september/what-does-money-velocity-tell-us-about-low-inflation-in-the-us",
+          "type": "Historical data discussion"
+        }
+      ],
+      "related": [
+        "keynes",
+        "is-lm",
+        "quantity-money",
+        "bankrun"
+      ],
+      "decision": ""
+    },
+    {
+      "id": "permanent-income",
+      "cat": "macro",
+      "title": "Permanent Income Hypothesis|Giả thuyết thu nhập thường xuyên",
+      "author": "Milton Friedman",
+      "year": 1957,
+      "nobel": 1976,
+      "summary": "Consumption responds to expected durable resources more than purely temporary income changes in the baseline model.|Tiêu dùng phản ứng với nguồn lực kỳ vọng bền vững mạnh hơn biến động thu nhập nhất thời trong mô hình cơ sở.",
+      "mechanism": "Distinguish permanent income from transitory income. A forward-looking household smooths consumption across time given wealth, expected labor income, borrowing access, preferences and interest rates. Later optimizing models express smoothing with an Euler equation; they are not identical to every assumption in Friedman's original work.|Phân biệt thu nhập thường xuyên và nhất thời. Hộ gia đình hướng tương lai san bằng tiêu dùng theo tài sản, thu nhập lao động kỳ vọng, khả năng vay, sở thích và lãi suất. Mô hình tối ưu về sau biểu diễn bằng phương trình Euler; không đồng nhất mọi giả định với công trình gốc Friedman.",
+      "formula": "For constant real consumption over T periods: C=PV(resources)/Σ[t=1…T](1+r)^(-t)",
+      "variables": "At r=0 and 20 remaining periods, an unexpected one-time income bonus of 2,000 raises equal consumption by 100 per period, while a permanent extra 2,000 each period raises it by 2,000 per period, with no borrowing constraint or bequest.|Tại r=0 và 20 kỳ còn lại, khoản thưởng bất ngờ một lần 2.000 tăng tiêu dùng đều 100 mỗi kỳ, còn tăng thu nhập thường xuyên 2.000 mỗi kỳ tăng tiêu dùng 2.000 mỗi kỳ, không hạn chế vay hoặc di sản.",
+      "evidence": "Friedman (1957) compares predictions with budget and time-series evidence. Hall (1978) derives stochastic implications under additional assumptions and reports support for a modified model; later tests examine departures from the simple random-walk prediction.|Friedman (1957) so dự đoán với dữ liệu ngân sách và chuỗi thời gian. Hall (1978) suy ra hệ quả ngẫu nhiên dưới giả định bổ sung và ghi nhận hỗ trợ mô hình sửa đổi; kiểm định sau xem xét lệch dự đoán bước ngẫu nhiên đơn giản.",
+      "application": "Distinguish one-off rebates from lasting wage changes in consumer-sector earnings forecasts; assess credit constraints before assuming low spending response to temporary shocks.|Phân biệt hoàn tiền một lần với tăng lương bền vững khi dự báo lợi nhuận ngành tiêu dùng; đánh giá hạn chế tín dụng trước khi giả định phản ứng chi thấp với cú sốc tạm thời.",
+      "criticism": "Liquidity constraints, precautionary saving, uncertainty and heterogeneous marginal propensities to consume matter. Random-walk consumption is not implied without restrictive extra assumptions.|Hạn chế thanh khoản, tiết kiệm phòng ngừa, bất định và xu hướng tiêu dùng cận biên khác nhau rất quan trọng. Tiêu dùng bước ngẫu nhiên không suy ra nếu thiếu giả định bổ sung chặt.",
+      "publication": "Friedman (1957), The Permanent Income Hypothesis",
+      "url": "https://www.nber.org/books-and-chapters/theory-consumption-function/permanent-income-hypothesis",
+      "sourceType": "original",
+      "references": [
+        {
+          "title": "Hall (1978), Theory and Evidence",
+          "url": "https://www.journals.uchicago.edu/doi/10.1086/260724?mobileUi=0",
+          "type": "Empirical study — indexed abstract"
+        },
+        {
+          "title": "Friedman (1957), budget studies",
+          "url": "https://www.nber.org/books-and-chapters/theory-consumption-function/consistency-permanent-income-hypothesis-existing-evidence-relation-between-consumption-and-income",
+          "type": "Original evidence chapter"
+        }
+      ],
+      "related": [
+        "life-cycle",
+        "multiplier",
+        "rational-expectations"
+      ],
+      "decision": ""
+    },
+    {
+      "id": "life-cycle",
+      "cat": "macro",
+      "title": "Life-Cycle Hypothesis|Giả thuyết vòng đời",
+      "author": "Franco Modigliani; Richard Brumberg",
+      "year": 1954,
+      "nobel": 1985,
+      "summary": "Households plan saving and consumption across working life and retirement, rather than consuming only current income.|Hộ gia đình lập kế hoạch tiết kiệm và tiêu dùng suốt thời gian làm việc và nghỉ hưu thay vì chỉ tiêu thu nhập hiện tại.",
+      "mechanism": "A simple finite-horizon household allocates wealth and expected earnings across remaining periods subject to a lifetime budget. Saving during high-income years can finance consumption after earnings decline. Aggregate saving depends on income growth, population age structure, wealth and institutional arrangements, not age alone.|Hộ gia đình hữu hạn kỳ phân bổ tài sản và thu nhập kỳ vọng qua các kỳ còn lại dưới ràng buộc ngân sách trọn đời. Tiết kiệm năm thu nhập cao tài trợ tiêu dùng khi thu nhập giảm. Tiết kiệm tổng thể phụ thuộc tăng thu nhập, cơ cấu tuổi, tài sản và thể chế, không chỉ tuổi.",
+      "formula": "With r=0, no bequest and equal consumption: C=(W+ΣYt)/T; saving in period t=Yt−C",
+      "variables": "Initial wealth=100, earnings=50 each year for 20 working years, retirement=10 years with no earnings. Total resources=1,100; C=1,100/30≈36.67. Working-year saving≈13.33; retirement starts with ≈366.67 and draws down that amount over ten years, assuming exact unrounded values.|Tài sản ban đầu=100, thu nhập=50/năm trong 20 năm làm việc, nghỉ hưu 10 năm không thu nhập. Tổng nguồn lực=1.100; C=1.100/30≈36,67. Tiết kiệm năm làm việc≈13,33; tài sản đầu nghỉ hưu≈366,67 và rút hết trong 10 năm, dùng giá trị chưa làm tròn.",
+      "evidence": "Modigliani's 1985 prize lecture reviews individual and aggregate empirical implications. Hall (1978) tests a later stochastic life-cycle/permanent-income framework. These studies motivate further testing with household wealth and consumption data.|Bài giảng Nobel 1985 của Modigliani tổng quan hệ quả thực nghiệm cấp cá nhân và tổng thể. Hall (1978) kiểm định khung ngẫu nhiên vòng đời/thu nhập thường xuyên về sau. Các nghiên cứu thúc đẩy kiểm định thêm với dữ liệu tài sản và tiêu dùng hộ.",
+      "application": "Connect financial planning horizons to asset allocation and retirement spending assumptions; evaluate demographic scenarios for long-term sector demand.|Liên hệ kỳ hạn lập kế hoạch tài chính với phân bổ tài sản và giả định chi tiêu nghỉ hưu; đánh giá nhân khẩu học cho cầu ngành dài hạn.",
+      "criticism": "Longevity uncertainty, bequests, pensions, borrowing constraints and precautionary motives can prevent the simple full-decumulation prediction.|Bất định tuổi thọ, di sản, lương hưu, hạn chế vay và động cơ phòng ngừa có thể khiến dự đoán rút hết tài sản giản lược không đúng.",
+      "publication": "Modigliani — Life Cycle, Individual Thrift and the Wealth of Nations (1985 lecture)",
+      "url": "https://www.nobelprize.org/prizes/economic-sciences/1985/modigliani/lecture/",
+      "sourceType": "original",
+      "references": [
+        {
+          "title": "Modigliani (1986), American Economic Review record",
+          "url": "https://ideas.repec.org/a/aea/aecrev/v76y1986i3p297-313.html",
+          "type": "Research review — indexed record"
+        },
+        {
+          "title": "Hall (1978)",
+          "url": "https://www.journals.uchicago.edu/doi/10.1086/260724?mobileUi=0",
+          "type": "Empirical study — indexed abstract"
+        }
+      ],
+      "related": [
+        "permanent-income",
+        "consumer-choice"
+      ],
+      "decision": ""
+    },
+    {
+      "id": "rational-expectations",
+      "cat": "macro",
+      "title": "Rational Expectations|Kỳ vọng hợp lý",
+      "author": "John F. Muth; Robert Lucas",
+      "year": 1961,
+      "nobel": 1995,
+      "summary": "Forecasts are consistent with the probability law of a specified economic model conditional on the relevant information set.|Dự báo nhất quán với quy luật xác suất của mô hình kinh tế xác định, có điều kiện theo tập thông tin liên quan.",
+      "mechanism": "Expectations affect choices, which can affect equilibrium outcomes. Model-consistent expectations require forecast errors to have conditional mean zero under the maintained model; agents can still make large errors when shocks occur. This assumption differs from perfect foresight, adaptive expectations and a guarantee of efficient markets.|Kỳ vọng tác động lựa chọn, từ đó tác động cân bằng. Kỳ vọng nhất quán mô hình yêu cầu sai số dự báo có trung bình có điều kiện bằng 0 theo mô hình duy trì; vẫn có sai số lớn khi cú sốc xảy ra. Giả định khác biết trước hoàn hảo, kỳ vọng thích nghi và bảo đảm thị trường hiệu quả.",
+      "formula": "xᵉ(t+1)=E[x(t+1)|I_t]; E[x(t+1)−xᵉ(t+1)|I_t]=0",
+      "variables": "Conditional outcomes 90 and 120 have probabilities 0.4 and 0.6. Expected value=108. Errors are −18 and +12; expected error=−7.2+7.2=0, although neither realized outcome equals the forecast.|Kết quả có điều kiện 90 và 120 có xác suất 0,4 và 0,6. Kỳ vọng=108. Sai số −18 và +12; sai số kỳ vọng=−7,2+7,2=0, dù không kết quả thực nào bằng dự báo.",
+      "evidence": "Muth (1961) develops the theoretical hypothesis in a market with production lags. The 2026 Economic Journal discussion examines difficulties of using rational expectations in heterogeneous-agent settings. Such criticism is distinct from a direct survey-based test of expectations.|Muth (1961) phát triển giả thuyết lý thuyết trong thị trường có độ trễ sản xuất. Thảo luận Economic Journal 2026 xem xét khó khăn của kỳ vọng hợp lý trong mô hình tác nhân không đồng nhất. Phê bình này khác kiểm định trực tiếp kỳ vọng bằng khảo sát.",
+      "application": "Separate news surprises from expected announcements and compare forecast errors conditional on the information available at the decision date.|Tách tin bất ngờ khỏi công bố đã dự kiến và so sai số dự báo theo thông tin có tại ngày quyết định.",
+      "criticism": "Information acquisition is costly, beliefs differ and the model can be misspecified. Conditional unbiasedness is joint with assumptions about the information set and model.|Thu thập thông tin tốn kém, niềm tin khác nhau và mô hình có thể sai. Không chệch có điều kiện gắn với giả định tập thông tin và mô hình.",
+      "publication": "Muth (1961), Rational Expectations and the Theory of Price Movements",
+      "url": "https://doi.org/10.2307/1909635",
+      "sourceType": "original",
+      "references": [
+        {
+          "title": "The Trouble with Rational Expectations in Heterogeneous Agent Models",
+          "url": "https://academic.oup.com/ej/article/136/676/1173/8323145",
+          "type": "Research discussion — indexed result"
+        }
+      ],
+      "related": [
+        "new-classical",
+        "lucas-critique",
+        "expectations-phillips"
+      ],
+      "decision": ""
+    },
+    {
+      "id": "lucas-critique",
+      "cat": "macro",
+      "title": "Lucas Critique|Phê bình Lucas",
+      "author": "Robert E. Lucas Jr.",
+      "year": 1976,
+      "nobel": 1995,
+      "summary": "Historical reduced-form relationships may change when the policy rules that influence private behavior change.|Quan hệ dạng rút gọn lịch sử có thể thay đổi khi quy tắc chính sách chi phối hành vi tư nhân thay đổi.",
+      "mechanism": "An estimated relationship summarizes behavior under a particular policy regime. If households or firms change expectations and decisions after a new rule, its coefficients may no longer describe outcomes. Structural models aim to represent deeper preferences, technologies and constraints, but their invariance also requires testing.|Quan hệ ước lượng tóm tắt hành vi dưới một chế độ chính sách. Nếu hộ hoặc doanh nghiệp đổi kỳ vọng và quyết định sau quy tắc mới, hệ số có thể không còn mô tả kết quả. Mô hình cấu trúc cố biểu diễn sở thích, công nghệ và ràng buộc sâu hơn, nhưng tính bất biến vẫn cần kiểm định.",
+      "formula": "Illustration: y−ȳ=α(π−Eπ); reduced-form effects depend on expectation formation",
+      "variables": "With α=0.5 and initial expected inflation 2%, a surprise 4% inflation yields output gap 1 pp. If a persistent policy shift makes expected inflation 4%, the same actual inflation yields zero gap in this model. Extrapolating the historical response would overstate output by 1 pp.|Với α=0,5 và kỳ vọng ban đầu 2%, lạm phát bất ngờ 4% cho khoảng cách sản lượng 1 điểm %. Nếu đổi chính sách lâu dài làm kỳ vọng lên 4%, lạm phát thực tương tự cho khoảng cách 0 trong mô hình. Ngoại suy phản ứng lịch sử sẽ đánh giá cao sản lượng 1 điểm %.",
+      "evidence": "The IMF's discussion of macroeconomic policy modeling explains why reduced-form models fitted to historical data may fail to accommodate behavioral changes. Lucas (1976) is a methodological argument, not proof that any particular coefficient will change by a specified amount.|Thảo luận IMF về mô hình chính sách vĩ mô giải thích vì sao mô hình dạng rút gọn khớp dữ liệu lịch sử có thể không phản ánh thay đổi hành vi. Lucas (1976) là lập luận phương pháp, không chứng minh hệ số cụ thể đổi một lượng xác định.",
+      "application": "Re-estimate or stress-test historical inflation, interest-rate and earnings relationships after policy regime changes; distinguish temporary interventions from credible rule changes.|Ước lượng lại hoặc kiểm tra độ nhạy quan hệ lịch sử lạm phát, lãi suất và lợi nhuận sau đổi chế độ; phân biệt can thiệp tạm thời với đổi quy tắc đáng tin.",
+      "criticism": "Structural parameters can also vary, learning can be gradual, and credible empirical identification is difficult. The critique does not establish that all reduced-form forecasts are useless.|Tham số cấu trúc cũng có thể đổi, học hỏi có thể chậm và nhận dạng thực nghiệm khó. Phê bình không chứng minh mọi dự báo dạng rút gọn vô ích.",
+      "publication": "Lucas (1976), Econometric Policy Evaluation: A Critique",
+      "url": "https://doi.org/10.1016/S0167-2231(76)80003-6",
+      "sourceType": "original",
+      "references": [
+        {
+          "title": "IMF — Philosophy and Approach",
+          "url": "https://www.elibrary.imf.org/view/book/9781589063754/ch02.xml",
+          "type": "Methodological context"
+        }
+      ],
+      "related": [
+        "rational-expectations",
+        "new-classical",
+        "expectations-phillips"
+      ],
+      "decision": ""
     }
   ],
   "prizes": [
@@ -1215,7 +1442,7 @@ window.CFA_RESEARCH_DATA={
       "year": 1985,
       "authors": "Franco Modigliani",
       "title": "Saving and financial markets|Tiết kiệm và thị trường tài chính",
-      "topic": null,
+      "topic": "life-cycle",
       "url": "https://www.nobelprize.org/prizes/economic-sciences/1985/summary/"
     },
     {
@@ -1268,11 +1495,25 @@ window.CFA_RESEARCH_DATA={
       "url": "https://www.nobelprize.org/prizes/economic-sciences/2002/summary/"
     },
     {
+      "year": 2006,
+      "authors": "Edmund S. Phelps",
+      "title": "Intertemporal tradeoffs in macroeconomic policy|Đánh đổi liên thời gian trong chính sách vĩ mô",
+      "topic": "expectations-phillips",
+      "url": "https://www.nobelprize.org/prizes/economic-sciences/2006/summary/"
+    },
+    {
       "year": 2009,
       "authors": "Elinor Ostrom; Oliver Williamson",
       "title": "Economic governance|Quản trị kinh tế",
       "topic": "commons",
       "url": "https://www.nobelprize.org/prizes/economic-sciences/2009/summary/"
+    },
+    {
+      "year": 2011,
+      "authors": "Thomas J. Sargent; Christopher A. Sims",
+      "title": "Empirical cause and effect in macroeconomics|Nghiên cứu thực nghiệm nhân quả kinh tế vĩ mô",
+      "topic": null,
+      "url": "https://www.nobelprize.org/prizes/economic-sciences/2011/summary/"
     },
     {
       "year": 2022,
