@@ -543,6 +543,12 @@
           const script=value.startsWith('frac(')?formatEquation(value).replace(/^<math[^>]*>/,'').replace(/<\/math>$/,''):atom(value);
           const base=nodes.pop();nodes.push('<m'+(isSuper?'sup':'sub')+'>'+base+script+'</m'+(isSuper?'sup':'sub')+'>');continue;
         }
+        // Grouped radicals must contain the complete expression, including nested fractions.
+        if(source.startsWith('sqrt(',cursor)||(c==='√'&&source[cursor+1]==='(')){
+          cursor+=c==='√'?2:5;const inside=parse(')');
+          if(source[cursor]!==')')throw Error('Unclosed square-root group');
+          cursor++;nodes.push('<msqrt>'+inside+'</msqrt>');continue;
+        }
         if(c==='√'){cursor++;const m=source.slice(cursor).match(/^[A-Za-z0-9]+/);const value=m?m[0]:source[cursor]||'';cursor+=value.length;nodes.push('<msqrt>'+atom(value)+'</msqrt>');continue;}
         const match=source.slice(cursor).match(/^[A-Za-z]+|^[Α-ω]|^\d+(?:\.\d+)?/u);
         if(match){cursor+=match[0].length;nodes.push(atom(match[0]));}

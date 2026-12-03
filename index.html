@@ -2228,13 +2228,13 @@ function setLevel(value){studyLevel=value.split(' ').pop();state.level='LVL '+st
     });
     document.addEventListener('keydown',e=>{if((e.ctrlKey||e.metaKey)&&e.key.toLowerCase()==='k'){e.preventDefault();byId('global-search-input').focus()}if(e.key==='Escape')closeLosDrawer()});
   </script>
-  <script src="course-textbook.js?v=20261203-alt07"></script>
+  <script src="course-textbook.js?v=20261203-quant-delta1"></script>
   <script src="core-depth.js?v=20261127-core2"></script>
   <script src="course-keywords.js?v=20261128-term-audit2"></script>
   <script src="concept-depth.js?v=20261130-econ2"></script>
   <script src="inline-concepts.js?v=20261203-alt07"></script>
-  <script src="curriculum-audit-data.js?v=20261203-alt07"></script>
-  <script src="quant-review-data.js?v=20261129-quant5b"></script>
+  <script src="curriculum-audit-data.js?v=20261203-pc06"></script>
+  <script src="quant-review-data.js?v=20261203-quant-delta1"></script>
   <script src="quant-review.js?v=20261130-ethics5"></script>
   <script src="ethics-review-data.js?v=20261130-ethics5"></script>
   <script src="ethics-review.js?v=20261130-ethics5"></script>
@@ -2301,13 +2301,21 @@ function setLevel(value){studyLevel=value.split(' ').pop();state.level='LVL '+st
   <script src="curriculum/natural-resources.js?v=20261203-alt07"></script>
   <script src="curriculum/hedge-funds.js?v=20261203-alt07"></script>
   <script src="curriculum/digital-assets.js?v=20261203-alt07"></script>
+  <script src="curriculum/portfolio-risk-return-part-1.js?v=20261203-pc02"></script>
+  <script src="curriculum/portfolio-risk-return-part-2.js?v=20261203-pc02"></script>
+  <script src="curriculum/portfolio-management-overview.js?v=20261203-pc04"></script>
+  <script src="curriculum/portfolio-planning-construction.js?v=20261203-pc04"></script>
+  <script src="curriculum/behavioral-biases-individuals.js?v=20261203-pc06"></script>
+  <script src="curriculum/introduction-risk-management.js?v=20261203-pc06"></script>
+  <script src="quant-distribution-update.js?v=20261203-quant-delta1"></script>
+  <script src="fsa-tax-evidence-update.js?v=20261203-tax93"></script>
   <script src="deep-course.js?v=20261203-alt07"></script>
   <script src="curriculum/practice.js?v=20261203-alt07"></script>
   <script src="concept-library.js?v=20261203-alt07"></script>
   <script src="concept-preview.js?v=20261129-mobile3"></script>
   <script src="formula-library-data.js?v=20261130-econ2"></script>
   <script src="formula-applications.js?v=20261128-accuracy3"></script>
-  <script>window.CFA_MODULE_REGISTRY?.attachFormulas();</script>
+  <script>window.CFA_MODULE_REGISTRY?.attachFormulas();window.CFA_QUANT_DISTRIBUTION_UPDATE?.attachFormulas();</script>
   <script src="formula-library.js?v=20261203-alt07"></script>
   <script src="note-pen.js?v=20261129-mobile3"></script>
   <script src="decision-lab-cases.js?v=20261129-numerics2"></script>

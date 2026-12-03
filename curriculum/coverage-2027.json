@@ -9007,6 +9007,1679 @@
         "academic": "pending-independent-review",
         "browser": "see-CURRICULUM-ROADMAP.md"
       }
+    },
+    {
+      "level": "I",
+      "subject": "portfolio",
+      "module": "Portfolio Risk and Return: Part I",
+      "lesson": "portfolio/portfolio-risk-return-part-1",
+      "source": "https://www.cfainstitute.org/sites/default/files/2027levelitopicoutline_online.pdf",
+      "pdfPage": 27,
+      "errataSource": "https://www.cfainstitute.org/sites/default/files/2027-cfa-program-level-1-errata-notice.pdf",
+      "outcomes": [
+        {
+          "internalId": "internal-2027-I-portfolio-risk-return-part-1-a",
+          "letter": "a",
+          "summary": "So sánh các nhóm tài sản bằng nguồn tiền, rủi ro, thanh khoản và vai trò danh mục.|Compare asset classes by cash sources, risks, liquidity and portfolio role.",
+          "source": "https://www.cfainstitute.org/sites/default/files/2027levelitopicoutline_online.pdf",
+          "pdfPage": 27,
+          "sections": [
+            "p1-assets"
+          ],
+          "concepts": [
+            "p1-classes-c"
+          ],
+          "formulas": [],
+          "examples": [
+            "p1-case-assets"
+          ],
+          "questions": [
+            "p1-q01",
+            "p1-q02",
+            "p1-q03",
+            "p1-q04"
+          ],
+          "status": {
+            "content": "developed",
+            "numerical": "see-regression-evidence; not-independently-validated",
+            "academic": "not-independently-reviewed",
+            "browser": "see-module-checkpoint",
+            "coverage": "internally-mapped"
+          },
+          "lesson": "portfolio/portfolio-risk-return-part-1"
+        },
+        {
+          "internalId": "internal-2027-I-portfolio-risk-return-part-1-b",
+          "letter": "b",
+          "summary": "Giải thích mức ngại rủi ro và cách nó tác động lựa chọn theo utility.|Explain risk aversion and its effects on utility-based choices.",
+          "source": "https://www.cfainstitute.org/sites/default/files/2027levelitopicoutline_online.pdf",
+          "pdfPage": 27,
+          "sections": [
+            "p1-utility",
+            "p1-indifference"
+          ],
+          "concepts": [
+            "p1-aversion-c",
+            "p1-utility-c",
+            "p1-indifference-c"
+          ],
+          "formulas": [
+            "p1-utility-f"
+          ],
+          "examples": [
+            "p1-case-assets",
+            "p1-case-utility"
+          ],
+          "questions": [
+            "p1-q05",
+            "p1-q06",
+            "p1-q07",
+            "p1-q08"
+          ],
+          "status": {
+            "content": "developed",
+            "numerical": "see-regression-evidence; not-independently-validated",
+            "academic": "not-independently-reviewed",
+            "browser": "see-module-checkpoint",
+            "coverage": "internally-mapped"
+          },
+          "lesson": "portfolio/portfolio-risk-return-part-1"
+        },
+        {
+          "internalId": "internal-2027-I-portfolio-risk-return-part-1-c",
+          "letter": "c",
+          "summary": "Chọn kết hợp tài sản phi rủi ro với danh mục rủi ro theo CAL và sở thích đã nêu.|Select a risk-free/risky combination using the CAL and stated preferences.",
+          "source": "https://www.cfainstitute.org/sites/default/files/2027levelitopicoutline_online.pdf",
+          "pdfPage": 27,
+          "sections": [
+            "p1-indifference",
+            "p1-cal"
+          ],
+          "concepts": [
+            "p1-cal-c",
+            "p1-separation-c",
+            "p1-indifference-c"
+          ],
+          "formulas": [
+            "p1-cal-return-f",
+            "p1-cal-vol-f",
+            "p1-y-f"
+          ],
+          "examples": [
+            "p1-case-utility"
+          ],
+          "questions": [
+            "p1-q09",
+            "p1-q10",
+            "p1-q11",
+            "p1-q12"
+          ],
+          "status": {
+            "content": "developed",
+            "numerical": "see-regression-evidence; not-independently-validated",
+            "academic": "not-independently-reviewed",
+            "browser": "see-module-checkpoint",
+            "coverage": "internally-mapped"
+          },
+          "lesson": "portfolio/portfolio-risk-return-part-1"
+        },
+        {
+          "internalId": "internal-2027-I-portfolio-risk-return-part-1-d",
+          "letter": "d",
+          "summary": "Tính và diễn giải thống kê lợi nhuận lịch sử, phương sai, covariance và correlation trên cơ sở nhất quán.|Calculate and interpret historical return moments, covariance and correlation consistently.",
+          "source": "https://www.cfainstitute.org/sites/default/files/2027levelitopicoutline_online.pdf",
+          "pdfPage": 27,
+          "sections": [
+            "p1-data",
+            "p1-moments",
+            "p1-fx"
+          ],
+          "concepts": [
+            "p1-mean-c",
+            "p1-sample-c",
+            "p1-cov-c",
+            "p1-corr-c",
+            "p1-fx-c"
+          ],
+          "formulas": [
+            "p1-mean-f",
+            "p1-sample-var-f",
+            "p1-sample-cov-f",
+            "p1-corr-f",
+            "p1-fx-return-f"
+          ],
+          "examples": [
+            "p1-case-sample",
+            "p1-case-fx"
+          ],
+          "questions": [
+            "p1-q13",
+            "p1-q14",
+            "p1-q15",
+            "p1-q16"
+          ],
+          "status": {
+            "content": "developed",
+            "numerical": "see-regression-evidence; not-independently-validated",
+            "academic": "not-independently-reviewed",
+            "browser": "see-module-checkpoint",
+            "coverage": "internally-mapped"
+          },
+          "lesson": "portfolio/portfolio-risk-return-part-1"
+        },
+        {
+          "internalId": "internal-2027-I-portfolio-risk-return-part-1-e",
+          "letter": "e",
+          "summary": "Tính độ lệch chuẩn toàn danh mục bằng trọng số cùng covariance.|Calculate portfolio standard deviation from weights and covariance.",
+          "source": "https://www.cfainstitute.org/sites/default/files/2027levelitopicoutline_online.pdf",
+          "pdfPage": 27,
+          "sections": [
+            "p1-return",
+            "p1-variance",
+            "p1-fx"
+          ],
+          "concepts": [
+            "p1-weights-c",
+            "p1-variance-c"
+          ],
+          "formulas": [
+            "p1-return-f",
+            "p1-vol-f"
+          ],
+          "examples": [
+            "p1-case-sample",
+            "p1-case-correlation",
+            "p1-case-fx"
+          ],
+          "questions": [
+            "p1-q17",
+            "p1-q18",
+            "p1-q19",
+            "p1-q20"
+          ],
+          "status": {
+            "content": "developed",
+            "numerical": "see-regression-evidence; not-independently-validated",
+            "academic": "not-independently-reviewed",
+            "browser": "see-module-checkpoint",
+            "coverage": "internally-mapped"
+          },
+          "lesson": "portfolio/portfolio-risk-return-part-1"
+        },
+        {
+          "internalId": "internal-2027-I-portfolio-risk-return-part-1-f",
+          "letter": "f",
+          "summary": "Giải thích đa dạng hóa khi các tài sản không tương quan hoàn hảo.|Explain diversification when assets are not perfectly correlated.",
+          "source": "https://www.cfainstitute.org/sites/default/files/2027levelitopicoutline_online.pdf",
+          "pdfPage": 27,
+          "sections": [
+            "p1-variance",
+            "p1-diversification",
+            "p1-fx"
+          ],
+          "concepts": [
+            "p1-div-c",
+            "p1-corr-c",
+            "p1-fx-c"
+          ],
+          "formulas": [
+            "p1-vol-f",
+            "p1-fx-vol-f"
+          ],
+          "examples": [
+            "p1-case-correlation",
+            "p1-case-fx"
+          ],
+          "questions": [
+            "p1-q21",
+            "p1-q22",
+            "p1-q23",
+            "p1-q24"
+          ],
+          "status": {
+            "content": "developed",
+            "numerical": "see-regression-evidence; not-independently-validated",
+            "academic": "not-independently-reviewed",
+            "browser": "see-module-checkpoint",
+            "coverage": "internally-mapped"
+          },
+          "lesson": "portfolio/portfolio-risk-return-part-1"
+        },
+        {
+          "internalId": "internal-2027-I-portfolio-risk-return-part-1-g",
+          "letter": "g",
+          "summary": "Phân biệt tập khả thi, biên phương sai tối thiểu, biên hiệu quả và GMV cùng giới hạn.|Distinguish feasible portfolios, minimum-variance and efficient frontiers and GMV with their limits.",
+          "source": "https://www.cfainstitute.org/sites/default/files/2027levelitopicoutline_online.pdf",
+          "pdfPage": 27,
+          "sections": [
+            "p1-frontier",
+            "p1-gmv",
+            "p1-fx"
+          ],
+          "concepts": [
+            "p1-frontier-c",
+            "p1-gmv-c"
+          ],
+          "formulas": [
+            "p1-gmv-f"
+          ],
+          "examples": [
+            "p1-case-gmv"
+          ],
+          "questions": [
+            "p1-q25",
+            "p1-q26",
+            "p1-q27",
+            "p1-q28"
+          ],
+          "status": {
+            "content": "developed",
+            "numerical": "see-regression-evidence; not-independently-validated",
+            "academic": "not-independently-reviewed",
+            "browser": "see-module-checkpoint",
+            "coverage": "internally-mapped"
+          },
+          "lesson": "portfolio/portfolio-risk-return-part-1"
+        }
+      ],
+      "validation": {
+        "schema": "see-tests/curriculum-modules.test.cjs",
+        "numerical": "tests/portfolio-risk-foundations-numerics.test.cjs + tests/portfolio-planning-numerics.test.cjs + tests/portfolio-behavior-risk.test.cjs; sampled question and case recomputations, not independent academic validation",
+        "academic": "pending-independent-review",
+        "browser": "see-CURRICULUM-ROADMAP.md"
+      }
+    },
+    {
+      "level": "I",
+      "subject": "portfolio",
+      "module": "Portfolio Risk and Return: Part II",
+      "lesson": "portfolio/portfolio-risk-return-part-2",
+      "source": "https://www.cfainstitute.org/sites/default/files/2027levelitopicoutline_online.pdf",
+      "pdfPage": 27,
+      "errataSource": "https://www.cfainstitute.org/sites/default/files/2027-cfa-program-level-1-errata-notice.pdf",
+      "outcomes": [
+        {
+          "internalId": "internal-2027-I-portfolio-risk-return-part-2-a",
+          "letter": "a",
+          "summary": "Phân tích kết hợp tài sản phi rủi ro với danh mục rủi ro, kể cả vay và giới hạn.|Analyze risk-free/risky combinations including borrowing and constraints.",
+          "source": "https://www.cfainstitute.org/sites/default/files/2027levelitopicoutline_online.pdf",
+          "pdfPage": 27,
+          "sections": [
+            "p2-combine",
+            "p2-decision"
+          ],
+          "concepts": [
+            "p2-funding-c"
+          ],
+          "formulas": [
+            "p2-mix-return-f",
+            "p2-mix-vol-f",
+            "p2-borrow-f"
+          ],
+          "examples": [
+            "p2-case-funding",
+            "p2-case-choice"
+          ],
+          "questions": [
+            "p2-q01",
+            "p2-q02",
+            "p2-q03",
+            "p2-q04"
+          ],
+          "status": {
+            "content": "developed",
+            "numerical": "see-regression-evidence; not-independently-validated",
+            "academic": "not-independently-reviewed",
+            "browser": "see-module-checkpoint",
+            "coverage": "internally-mapped"
+          },
+          "lesson": "portfolio/portfolio-risk-return-part-2"
+        },
+        {
+          "internalId": "internal-2027-I-portfolio-risk-return-part-2-b",
+          "letter": "b",
+          "summary": "Phân biệt CAL chung với CML dùng danh mục thị trường trong mô hình.|Distinguish a general CAL from the market-portfolio CML.",
+          "source": "https://www.cfainstitute.org/sites/default/files/2027levelitopicoutline_online.pdf",
+          "pdfPage": 27,
+          "sections": [
+            "p2-lines",
+            "p2-decision"
+          ],
+          "concepts": [
+            "p2-cml-c",
+            "p2-sml-c"
+          ],
+          "formulas": [],
+          "examples": [
+            "p2-case-funding",
+            "p2-case-choice"
+          ],
+          "questions": [
+            "p2-q05",
+            "p2-q06",
+            "p2-q07",
+            "p2-q08"
+          ],
+          "status": {
+            "content": "developed",
+            "numerical": "see-regression-evidence; not-independently-validated",
+            "academic": "not-independently-reviewed",
+            "browser": "see-module-checkpoint",
+            "coverage": "internally-mapped"
+          },
+          "lesson": "portfolio/portfolio-risk-return-part-2"
+        },
+        {
+          "internalId": "internal-2027-I-portfolio-risk-return-part-2-c",
+          "letter": "c",
+          "summary": "Phân biệt rủi ro hệ thống với rủi ro riêng và ý nghĩa đa dạng hóa trong mô hình định giá.|Distinguish systematic and specific risk and the pricing-model role of diversification.",
+          "source": "https://www.cfainstitute.org/sites/default/files/2027levelitopicoutline_online.pdf",
+          "pdfPage": 27,
+          "sections": [
+            "p2-risk",
+            "p2-decompose",
+            "p2-decision"
+          ],
+          "concepts": [
+            "p2-system-c",
+            "p2-idio-c",
+            "p2-decomp-c"
+          ],
+          "formulas": [
+            "p2-variance-f"
+          ],
+          "examples": [
+            "p2-case-model",
+            "p2-case-choice"
+          ],
+          "questions": [
+            "p2-q09",
+            "p2-q10",
+            "p2-q11",
+            "p2-q12"
+          ],
+          "status": {
+            "content": "developed",
+            "numerical": "see-regression-evidence; not-independently-validated",
+            "academic": "not-independently-reviewed",
+            "browser": "see-module-checkpoint",
+            "coverage": "internally-mapped"
+          },
+          "lesson": "portfolio/portfolio-risk-return-part-2"
+        },
+        {
+          "internalId": "internal-2027-I-portfolio-risk-return-part-2-d",
+          "letter": "d",
+          "summary": "Diễn giải mô hình tạo lợi nhuận, market model và phần dư theo cơ sở được nêu.|Interpret return-generating and market models with residuals on a stated basis.",
+          "source": "https://www.cfainstitute.org/sites/default/files/2027levelitopicoutline_online.pdf",
+          "pdfPage": 27,
+          "sections": [
+            "p2-model",
+            "p2-decompose",
+            "p2-decision"
+          ],
+          "concepts": [
+            "p2-model-c",
+            "p2-decomp-c"
+          ],
+          "formulas": [
+            "p2-market-f",
+            "p2-variance-f"
+          ],
+          "examples": [
+            "p2-case-model"
+          ],
+          "questions": [
+            "p2-q13",
+            "p2-q14",
+            "p2-q15",
+            "p2-q16"
+          ],
+          "status": {
+            "content": "developed",
+            "numerical": "see-regression-evidence; not-independently-validated",
+            "academic": "not-independently-reviewed",
+            "browser": "see-module-checkpoint",
+            "coverage": "internally-mapped"
+          },
+          "lesson": "portfolio/portfolio-risk-return-part-2"
+        },
+        {
+          "internalId": "internal-2027-I-portfolio-risk-return-part-2-e",
+          "letter": "e",
+          "summary": "Tính beta bằng covariance hoặc correlation cùng vol và diễn giải giới hạn.|Calculate beta from covariance or correlation/volatility and interpret its limits.",
+          "source": "https://www.cfainstitute.org/sites/default/files/2027levelitopicoutline_online.pdf",
+          "pdfPage": 27,
+          "sections": [
+            "p2-beta",
+            "p2-decompose",
+            "p2-decision"
+          ],
+          "concepts": [
+            "p2-beta-c",
+            "p2-decomp-c"
+          ],
+          "formulas": [
+            "p2-beta-cov-f",
+            "p2-beta-corr-f",
+            "p2-beta-port-f"
+          ],
+          "examples": [
+            "p2-case-model",
+            "p2-case-beta"
+          ],
+          "questions": [
+            "p2-q17",
+            "p2-q18",
+            "p2-q19",
+            "p2-q20"
+          ],
+          "status": {
+            "content": "developed",
+            "numerical": "see-regression-evidence; not-independently-validated",
+            "academic": "not-independently-reviewed",
+            "browser": "see-module-checkpoint",
+            "coverage": "internally-mapped"
+          },
+          "lesson": "portfolio/portfolio-risk-return-part-2"
+        },
+        {
+          "internalId": "internal-2027-I-portfolio-risk-return-part-2-f",
+          "letter": "f",
+          "summary": "Giải thích giả định CAPM và đường SML cùng phạm vi áp dụng.|Explain CAPM assumptions and the SML and their scope.",
+          "source": "https://www.cfainstitute.org/sites/default/files/2027levelitopicoutline_online.pdf",
+          "pdfPage": 28,
+          "sections": [
+            "p2-capm",
+            "p2-decision"
+          ],
+          "concepts": [
+            "p2-capm-c",
+            "p2-premium-c"
+          ],
+          "formulas": [],
+          "examples": [
+            "p2-case-capm",
+            "p2-case-beta"
+          ],
+          "questions": [
+            "p2-q21",
+            "p2-q22",
+            "p2-q23",
+            "p2-q24"
+          ],
+          "status": {
+            "content": "developed",
+            "numerical": "see-regression-evidence; not-independently-validated",
+            "academic": "not-independently-reviewed",
+            "browser": "see-module-checkpoint",
+            "coverage": "internally-mapped"
+          },
+          "lesson": "portfolio/portfolio-risk-return-part-2"
+        },
+        {
+          "internalId": "internal-2027-I-portfolio-risk-return-part-2-g",
+          "letter": "g",
+          "summary": "Tính tỷ suất yêu cầu theo CAPM từ rf, beta và phần bù thị trường.|Calculate a CAPM required return from rf, beta and market risk premium.",
+          "source": "https://www.cfainstitute.org/sites/default/files/2027levelitopicoutline_online.pdf",
+          "pdfPage": 28,
+          "sections": [
+            "p2-required",
+            "p2-decision"
+          ],
+          "concepts": [
+            "p2-premium-c",
+            "p2-capm-c"
+          ],
+          "formulas": [
+            "p2-capm-f"
+          ],
+          "examples": [
+            "p2-case-capm"
+          ],
+          "questions": [
+            "p2-q25",
+            "p2-q26",
+            "p2-q27",
+            "p2-q28"
+          ],
+          "status": {
+            "content": "developed",
+            "numerical": "see-regression-evidence; not-independently-validated",
+            "academic": "not-independently-reviewed",
+            "browser": "see-module-checkpoint",
+            "coverage": "internally-mapped"
+          },
+          "lesson": "portfolio/portfolio-risk-return-part-2"
+        },
+        {
+          "internalId": "internal-2027-I-portfolio-risk-return-part-2-h",
+          "letter": "h",
+          "summary": "Ứng dụng SML để so dự báo với tỷ suất yêu cầu theo mô hình mà không coi dự báo là chắc chắn.|Use the SML to compare forecasts with model-required returns without treating forecasts as certain.",
+          "source": "https://www.cfainstitute.org/sites/default/files/2027levelitopicoutline_online.pdf",
+          "pdfPage": 28,
+          "sections": [
+            "p2-sml",
+            "p2-decision"
+          ],
+          "concepts": [
+            "p2-expected-alpha-c",
+            "p2-sml-c"
+          ],
+          "formulas": [
+            "p2-expected-alpha-f"
+          ],
+          "examples": [
+            "p2-case-capm",
+            "p2-case-choice"
+          ],
+          "questions": [
+            "p2-q29",
+            "p2-q30",
+            "p2-q31",
+            "p2-q32"
+          ],
+          "status": {
+            "content": "developed",
+            "numerical": "see-regression-evidence; not-independently-validated",
+            "academic": "not-independently-reviewed",
+            "browser": "see-module-checkpoint",
+            "coverage": "internally-mapped"
+          },
+          "lesson": "portfolio/portfolio-risk-return-part-2"
+        },
+        {
+          "internalId": "internal-2027-I-portfolio-risk-return-part-2-i",
+          "letter": "i",
+          "summary": "Tính và so Sharpe, Treynor, M² và Jensen alpha với chuẩn, kỳ và đơn vị nhất quán.|Calculate and compare Sharpe, Treynor, M² and Jensen alpha using consistent benchmarks, horizons and units.",
+          "source": "https://www.cfainstitute.org/sites/default/files/2027levelitopicoutline_online.pdf",
+          "pdfPage": 28,
+          "sections": [
+            "p2-appraisal",
+            "p2-m2",
+            "p2-decision"
+          ],
+          "concepts": [
+            "p2-sharpe-c",
+            "p2-treynor-c",
+            "p2-jensen-c",
+            "p2-m2-c",
+            "p2-consistency-c"
+          ],
+          "formulas": [
+            "p2-sharpe-f",
+            "p2-treynor-f",
+            "p2-jensen-f",
+            "p2-m2-level-f",
+            "p2-m2-relative-f"
+          ],
+          "examples": [
+            "p2-case-appraisal",
+            "p2-case-choice"
+          ],
+          "questions": [
+            "p2-q33",
+            "p2-q34",
+            "p2-q35",
+            "p2-q36"
+          ],
+          "status": {
+            "content": "developed",
+            "numerical": "see-regression-evidence; not-independently-validated",
+            "academic": "not-independently-reviewed",
+            "browser": "see-module-checkpoint",
+            "coverage": "internally-mapped"
+          },
+          "lesson": "portfolio/portfolio-risk-return-part-2"
+        }
+      ],
+      "validation": {
+        "schema": "see-tests/curriculum-modules.test.cjs",
+        "numerical": "tests/portfolio-risk-foundations-numerics.test.cjs + tests/portfolio-planning-numerics.test.cjs + tests/portfolio-behavior-risk.test.cjs; sampled question and case recomputations, not independent academic validation",
+        "academic": "pending-independent-review",
+        "browser": "see-CURRICULUM-ROADMAP.md"
+      }
+    },
+    {
+      "level": "I",
+      "subject": "portfolio",
+      "module": "Portfolio Management: An Overview",
+      "lesson": "portfolio/portfolio-management-overview",
+      "source": "https://www.cfainstitute.org/sites/default/files/2027levelitopicoutline_online.pdf",
+      "pdfPage": 28,
+      "errataSource": "https://www.cfainstitute.org/sites/default/files/2027-cfa-program-level-1-errata-notice.pdf",
+      "outcomes": [
+        {
+          "internalId": "internal-2027-I-portfolio-management-overview-a",
+          "letter": "a",
+          "summary": "Giải thích cách xét tổng thể danh mục thay vì đánh giá từng khoản đầu tư riêng lẻ.|Explain investing at the total-portfolio level rather than judging holdings in isolation.",
+          "source": "https://www.cfainstitute.org/sites/default/files/2027levelitopicoutline_online.pdf",
+          "pdfPage": 28,
+          "sections": [
+            "ov-whole",
+            "ov-diversify"
+          ],
+          "concepts": [
+            "ov-approach-c",
+            "ov-lookthrough-c",
+            "ov-human-c"
+          ],
+          "formulas": [],
+          "examples": [
+            "ov-case-household"
+          ],
+          "questions": [
+            "ov-q01",
+            "ov-q02",
+            "ov-q03",
+            "ov-q04"
+          ],
+          "status": {
+            "content": "developed",
+            "numerical": "see-regression-evidence; not-independently-validated",
+            "academic": "not-independently-reviewed",
+            "browser": "see-module-checkpoint",
+            "coverage": "internally-mapped"
+          },
+          "lesson": "portfolio/portfolio-management-overview"
+        },
+        {
+          "internalId": "internal-2027-I-portfolio-management-overview-b",
+          "letter": "b",
+          "summary": "Mô tả chu trình lập kế hoạch, triển khai, giám sát và đánh giá danh mục.|Describe the cycle of planning, implementation, monitoring and evaluation.",
+          "source": "https://www.cfainstitute.org/sites/default/files/2027levelitopicoutline_online.pdf",
+          "pdfPage": 28,
+          "sections": [
+            "ov-plan",
+            "ov-cycle"
+          ],
+          "concepts": [
+            "ov-process-c",
+            "ov-owner-c"
+          ],
+          "formulas": [
+            "ov-aum-f"
+          ],
+          "examples": [
+            "ov-case-workflow"
+          ],
+          "questions": [
+            "ov-q05",
+            "ov-q06",
+            "ov-q07",
+            "ov-q08"
+          ],
+          "status": {
+            "content": "developed",
+            "numerical": "see-regression-evidence; not-independently-validated",
+            "academic": "not-independently-reviewed",
+            "browser": "see-module-checkpoint",
+            "coverage": "internally-mapped"
+          },
+          "lesson": "portfolio/portfolio-management-overview"
+        },
+        {
+          "internalId": "internal-2027-I-portfolio-management-overview-c",
+          "letter": "c",
+          "summary": "Phân biệt nhu cầu và giới hạn của cá nhân cùng các nhóm nhà đầu tư tổ chức.|Distinguish the needs and constraints of individuals and institutional investor groups.",
+          "source": "https://www.cfainstitute.org/sites/default/files/2027levelitopicoutline_online.pdf",
+          "pdfPage": 28,
+          "sections": [
+            "ov-individual",
+            "ov-liability",
+            "ov-institutions"
+          ],
+          "concepts": [
+            "ov-human-c",
+            "ov-alm-c",
+            "ov-endowment-c",
+            "ov-sovereign-c"
+          ],
+          "formulas": [],
+          "examples": [
+            "ov-case-household",
+            "ov-case-db",
+            "ov-case-funding"
+          ],
+          "questions": [
+            "ov-q09",
+            "ov-q10",
+            "ov-q11",
+            "ov-q12"
+          ],
+          "status": {
+            "content": "developed",
+            "numerical": "see-regression-evidence; not-independently-validated",
+            "academic": "not-independently-reviewed",
+            "browser": "see-module-checkpoint",
+            "coverage": "internally-mapped"
+          },
+          "lesson": "portfolio/portfolio-management-overview"
+        },
+        {
+          "internalId": "internal-2027-I-portfolio-management-overview-d",
+          "letter": "d",
+          "summary": "So sánh cơ chế, nghĩa vụ và bên gánh rủi ro của quỹ hưu trí DB và DC.|Compare benefit mechanisms, obligations and risk allocation in DB and DC retirement plans.",
+          "source": "https://www.cfainstitute.org/sites/default/files/2027levelitopicoutline_online.pdf",
+          "pdfPage": 28,
+          "sections": [
+            "ov-db",
+            "ov-dc",
+            "ov-funding"
+          ],
+          "concepts": [
+            "ov-db-c",
+            "ov-dc-c",
+            "ov-funded-c",
+            "ov-alm-c"
+          ],
+          "formulas": [
+            "ov-benefit-f",
+            "ov-dc-f",
+            "ov-funded-f",
+            "ov-surplus-f"
+          ],
+          "examples": [
+            "ov-case-db",
+            "ov-case-dc",
+            "ov-case-funding"
+          ],
+          "questions": [
+            "ov-q13",
+            "ov-q14",
+            "ov-q15",
+            "ov-q16"
+          ],
+          "status": {
+            "content": "developed",
+            "numerical": "see-regression-evidence; not-independently-validated",
+            "academic": "not-independently-reviewed",
+            "browser": "see-module-checkpoint",
+            "coverage": "internally-mapped"
+          },
+          "lesson": "portfolio/portfolio-management-overview"
+        },
+        {
+          "internalId": "internal-2027-I-portfolio-management-overview-e",
+          "letter": "e",
+          "summary": "Mô tả vai trò, mô hình kinh doanh và các thay đổi của ngành quản lý tài sản.|Describe asset-management roles, business models and industry developments.",
+          "source": "https://www.cfainstitute.org/sites/default/files/2027levelitopicoutline_online.pdf",
+          "pdfPage": 28,
+          "sections": [
+            "ov-industry",
+            "ov-strategy"
+          ],
+          "concepts": [
+            "ov-owner-c",
+            "ov-manager-c",
+            "ov-custody-c",
+            "ov-activepassive-c"
+          ],
+          "formulas": [
+            "ov-aum-f",
+            "ov-net-f"
+          ],
+          "examples": [
+            "ov-case-workflow",
+            "ov-case-fees"
+          ],
+          "questions": [
+            "ov-q17",
+            "ov-q18",
+            "ov-q19",
+            "ov-q20"
+          ],
+          "status": {
+            "content": "developed",
+            "numerical": "see-regression-evidence; not-independently-validated",
+            "academic": "not-independently-reviewed",
+            "browser": "see-module-checkpoint",
+            "coverage": "internally-mapped"
+          },
+          "lesson": "portfolio/portfolio-management-overview"
+        },
+        {
+          "internalId": "internal-2027-I-portfolio-management-overview-f",
+          "letter": "f",
+          "summary": "So sánh quỹ tương hỗ với ETF, quỹ đóng và các hình thức đầu tư gộp khác.|Compare mutual funds with ETFs, closed-end funds and other pooled structures.",
+          "source": "https://www.cfainstitute.org/sites/default/files/2027levelitopicoutline_online.pdf",
+          "pdfPage": 28,
+          "sections": [
+            "ov-vehicles",
+            "ov-select"
+          ],
+          "concepts": [
+            "ov-nav-c",
+            "ov-etf-c",
+            "ov-cef-c",
+            "ov-sma-c"
+          ],
+          "formulas": [
+            "ov-nav-f",
+            "ov-premium-f"
+          ],
+          "examples": [
+            "ov-case-etf",
+            "ov-case-cef"
+          ],
+          "questions": [
+            "ov-q21",
+            "ov-q22",
+            "ov-q23",
+            "ov-q24"
+          ],
+          "status": {
+            "content": "developed",
+            "numerical": "see-regression-evidence; not-independently-validated",
+            "academic": "not-independently-reviewed",
+            "browser": "see-module-checkpoint",
+            "coverage": "internally-mapped"
+          },
+          "lesson": "portfolio/portfolio-management-overview"
+        }
+      ],
+      "validation": {
+        "schema": "see-tests/curriculum-modules.test.cjs",
+        "numerical": "tests/portfolio-risk-foundations-numerics.test.cjs + tests/portfolio-planning-numerics.test.cjs + tests/portfolio-behavior-risk.test.cjs; sampled question and case recomputations, not independent academic validation",
+        "academic": "pending-independent-review",
+        "browser": "see-CURRICULUM-ROADMAP.md"
+      }
+    },
+    {
+      "level": "I",
+      "subject": "portfolio",
+      "module": "Basics of Portfolio Planning and Construction",
+      "lesson": "portfolio/portfolio-planning-construction",
+      "source": "https://www.cfainstitute.org/sites/default/files/2027levelitopicoutline_online.pdf",
+      "pdfPage": 28,
+      "errataSource": "https://www.cfainstitute.org/sites/default/files/2027-cfa-program-level-1-errata-notice.pdf",
+      "outcomes": [
+        {
+          "internalId": "internal-2027-I-portfolio-planning-construction-a",
+          "letter": "a",
+          "summary": "Giải thích vì sao cần IPS thành văn và khi nào phải xem xét lại.|Explain why a written IPS is needed and when it should be reviewed.",
+          "source": "https://www.cfainstitute.org/sites/default/files/2027levelitopicoutline_online.pdf",
+          "pdfPage": 28,
+          "sections": [
+            "ip-purpose",
+            "ip-memo"
+          ],
+          "concepts": [
+            "ip-ips-c",
+            "ip-mandate-c"
+          ],
+          "formulas": [],
+          "examples": [
+            "ip-case-policy"
+          ],
+          "questions": [
+            "ip-q01",
+            "ip-q02",
+            "ip-q03",
+            "ip-q04"
+          ],
+          "status": {
+            "content": "developed",
+            "numerical": "see-regression-evidence; not-independently-validated",
+            "academic": "not-independently-reviewed",
+            "browser": "see-module-checkpoint",
+            "coverage": "internally-mapped"
+          },
+          "lesson": "portfolio/portfolio-planning-construction"
+        },
+        {
+          "internalId": "internal-2027-I-portfolio-planning-construction-b",
+          "letter": "b",
+          "summary": "Mô tả các phần chính của IPS và trách nhiệm thực hiện.|Describe the main IPS components and implementation responsibilities.",
+          "source": "https://www.cfainstitute.org/sites/default/files/2027levelitopicoutline_online.pdf",
+          "pdfPage": 28,
+          "sections": [
+            "ip-components",
+            "ip-memo"
+          ],
+          "concepts": [
+            "ip-ips-c",
+            "ip-mandate-c"
+          ],
+          "formulas": [],
+          "examples": [
+            "ip-case-policy"
+          ],
+          "questions": [
+            "ip-q05",
+            "ip-q06",
+            "ip-q07",
+            "ip-q08"
+          ],
+          "status": {
+            "content": "developed",
+            "numerical": "see-regression-evidence; not-independently-validated",
+            "academic": "not-independently-reviewed",
+            "browser": "see-module-checkpoint",
+            "coverage": "internally-mapped"
+          },
+          "lesson": "portfolio/portfolio-planning-construction"
+        },
+        {
+          "internalId": "internal-2027-I-portfolio-planning-construction-c",
+          "letter": "c",
+          "summary": "Xây dựng mục tiêu lợi nhuận và rủi ro phù hợp tình hình khách hàng.|Develop return and risk objectives consistent with client circumstances.",
+          "source": "https://www.cfainstitute.org/sites/default/files/2027levelitopicoutline_online.pdf",
+          "pdfPage": 28,
+          "sections": [
+            "ip-return",
+            "ip-risk",
+            "ip-memo"
+          ],
+          "concepts": [
+            "ip-required-c",
+            "ip-expected-c",
+            "ip-real-c",
+            "ip-absolute-c",
+            "ip-relative-c"
+          ],
+          "formulas": [
+            "ip-required-f",
+            "ip-real-f",
+            "ip-prefee-f",
+            "ip-tracking-f"
+          ],
+          "examples": [
+            "ip-case-target",
+            "ip-case-risk"
+          ],
+          "questions": [
+            "ip-q09",
+            "ip-q10",
+            "ip-q11",
+            "ip-q12"
+          ],
+          "status": {
+            "content": "developed",
+            "numerical": "see-regression-evidence; not-independently-validated",
+            "academic": "not-independently-reviewed",
+            "browser": "see-module-checkpoint",
+            "coverage": "internally-mapped"
+          },
+          "lesson": "portfolio/portfolio-planning-construction"
+        },
+        {
+          "internalId": "internal-2027-I-portfolio-planning-construction-d",
+          "letter": "d",
+          "summary": "Phân biệt mong muốn chịu rủi ro với năng lực tài chính chịu tổn thất.|Distinguish willingness to take risk from financial capacity to absorb loss.",
+          "source": "https://www.cfainstitute.org/sites/default/files/2027levelitopicoutline_online.pdf",
+          "pdfPage": 28,
+          "sections": [
+            "ip-capacity",
+            "ip-memo"
+          ],
+          "concepts": [
+            "ip-willing-c",
+            "ip-capacity-c"
+          ],
+          "formulas": [
+            "ip-loss-f"
+          ],
+          "examples": [
+            "ip-case-risk"
+          ],
+          "questions": [
+            "ip-q13",
+            "ip-q14",
+            "ip-q15",
+            "ip-q16"
+          ],
+          "status": {
+            "content": "developed",
+            "numerical": "see-regression-evidence; not-independently-validated",
+            "academic": "not-independently-reviewed",
+            "browser": "see-module-checkpoint",
+            "coverage": "internally-mapped"
+          },
+          "lesson": "portfolio/portfolio-planning-construction"
+        },
+        {
+          "internalId": "internal-2027-I-portfolio-planning-construction-e",
+          "letter": "e",
+          "summary": "Phân tích các giới hạn thanh khoản, thời gian, thuế, pháp lý và hoàn cảnh riêng.|Analyze liquidity, horizon, tax, legal and regulatory constraints and unique circumstances.",
+          "source": "https://www.cfainstitute.org/sites/default/files/2027levelitopicoutline_online.pdf",
+          "pdfPage": 28,
+          "sections": [
+            "ip-liquidity",
+            "ip-horizon",
+            "ip-taxlaw",
+            "ip-memo"
+          ],
+          "concepts": [
+            "ip-liquidity-c",
+            "ip-horizon-c",
+            "ip-tax-c"
+          ],
+          "formulas": [
+            "ip-cash-f",
+            "ip-tax-f"
+          ],
+          "examples": [
+            "ip-case-cash",
+            "ip-case-tax"
+          ],
+          "questions": [
+            "ip-q17",
+            "ip-q18",
+            "ip-q19",
+            "ip-q20"
+          ],
+          "status": {
+            "content": "developed",
+            "numerical": "see-regression-evidence; not-independently-validated",
+            "academic": "not-independently-reviewed",
+            "browser": "see-module-checkpoint",
+            "coverage": "internally-mapped"
+          },
+          "lesson": "portfolio/portfolio-planning-construction"
+        },
+        {
+          "internalId": "internal-2027-I-portfolio-planning-construction-f",
+          "letter": "f",
+          "summary": "Giải thích cách xác định nhóm tài sản dùng trong phân bổ.|Explain how asset classes are specified for allocation.",
+          "source": "https://www.cfainstitute.org/sites/default/files/2027levelitopicoutline_online.pdf",
+          "pdfPage": 28,
+          "sections": [
+            "ip-classes",
+            "ip-memo"
+          ],
+          "concepts": [
+            "ip-class-c"
+          ],
+          "formulas": [],
+          "examples": [
+            "ip-case-class",
+            "ip-case-build"
+          ],
+          "questions": [
+            "ip-q21",
+            "ip-q22",
+            "ip-q23",
+            "ip-q24"
+          ],
+          "status": {
+            "content": "developed",
+            "numerical": "see-regression-evidence; not-independently-validated",
+            "academic": "not-independently-reviewed",
+            "browser": "see-module-checkpoint",
+            "coverage": "internally-mapped"
+          },
+          "lesson": "portfolio/portfolio-planning-construction"
+        },
+        {
+          "internalId": "internal-2027-I-portfolio-planning-construction-g",
+          "letter": "g",
+          "summary": "Nối IPS, kỳ vọng thị trường, phân bổ chiến lược và nguyên tắc xây dựng danh mục.|Connect the IPS, market expectations, strategic allocation and portfolio-construction principles.",
+          "source": "https://www.cfainstitute.org/sites/default/files/2027levelitopicoutline_online.pdf",
+          "pdfPage": 28,
+          "sections": [
+            "ip-allocation",
+            "ip-rebalance",
+            "ip-memo"
+          ],
+          "concepts": [
+            "ip-saa-c",
+            "ip-taa-c",
+            "ip-rebalance-c"
+          ],
+          "formulas": [
+            "ip-return-f",
+            "ip-vol-f",
+            "ip-rebalance-f",
+            "ip-contribution-f"
+          ],
+          "examples": [
+            "ip-case-build"
+          ],
+          "questions": [
+            "ip-q25",
+            "ip-q26",
+            "ip-q27",
+            "ip-q28"
+          ],
+          "status": {
+            "content": "developed",
+            "numerical": "see-regression-evidence; not-independently-validated",
+            "academic": "not-independently-reviewed",
+            "browser": "see-module-checkpoint",
+            "coverage": "internally-mapped"
+          },
+          "lesson": "portfolio/portfolio-planning-construction"
+        },
+        {
+          "internalId": "internal-2027-I-portfolio-planning-construction-h",
+          "letter": "h",
+          "summary": "Phân biệt các cách đưa ESG vào kế hoạch, lựa chọn và giám sát đầu tư.|Distinguish approaches to integrating ESG into planning, selection and oversight.",
+          "source": "https://www.cfainstitute.org/sites/default/files/2027levelitopicoutline_online.pdf",
+          "pdfPage": 28,
+          "sections": [
+            "ip-esg",
+            "ip-steward",
+            "ip-memo"
+          ],
+          "concepts": [
+            "ip-esg-integration-c",
+            "ip-screen-c",
+            "ip-steward-c",
+            "ip-impact-c"
+          ],
+          "formulas": [
+            "ip-waci-f"
+          ],
+          "examples": [
+            "ip-case-esg"
+          ],
+          "questions": [
+            "ip-q29",
+            "ip-q30",
+            "ip-q31",
+            "ip-q32"
+          ],
+          "status": {
+            "content": "developed",
+            "numerical": "see-regression-evidence; not-independently-validated",
+            "academic": "not-independently-reviewed",
+            "browser": "see-module-checkpoint",
+            "coverage": "internally-mapped"
+          },
+          "lesson": "portfolio/portfolio-planning-construction"
+        }
+      ],
+      "validation": {
+        "schema": "see-tests/curriculum-modules.test.cjs",
+        "numerical": "tests/portfolio-risk-foundations-numerics.test.cjs + tests/portfolio-planning-numerics.test.cjs + tests/portfolio-behavior-risk.test.cjs; sampled question and case recomputations, not independent academic validation",
+        "academic": "pending-independent-review",
+        "browser": "see-CURRICULUM-ROADMAP.md"
+      }
+    },
+    {
+      "level": "I",
+      "subject": "portfolio",
+      "module": "The Behavioral Biases of Individuals",
+      "lesson": "portfolio/behavioral-biases-individuals",
+      "source": "https://www.cfainstitute.org/sites/default/files/2027levelitopicoutline_online.pdf",
+      "pdfPage": 28,
+      "errataSource": "https://www.cfainstitute.org/sites/default/files/2027-cfa-program-level-1-errata-notice.pdf",
+      "outcomes": [
+        {
+          "internalId": "internal-2027-I-behavioral-biases-individuals-a",
+          "letter": "a",
+          "summary": "Phân biệt lỗi nhận thức với thiên kiến cảm xúc và cách giảm hoặc thích nghi phù hợp.|Distinguish cognitive errors from emotional biases and suitable moderation or adaptation.",
+          "source": "https://www.cfainstitute.org/sites/default/files/2027levelitopicoutline_online.pdf",
+          "pdfPage": 28,
+          "sections": [
+            "bh-diagnose",
+            "bh-controls",
+            "bh-capstone"
+          ],
+          "concepts": [
+            "bh-cognitive-c",
+            "bh-emotional-c",
+            "bh-moderate-c",
+            "bh-adapt-c"
+          ],
+          "formulas": [],
+          "examples": [
+            "bh-case-diagnosis",
+            "bh-case-frameloss",
+            "bh-case-controls"
+          ],
+          "questions": [
+            "bh-q01",
+            "bh-q02",
+            "bh-q03",
+            "bh-q04",
+            "bh-q05",
+            "bh-q06"
+          ],
+          "status": {
+            "content": "developed",
+            "numerical": "see-regression-evidence; not-independently-validated",
+            "academic": "not-independently-reviewed",
+            "browser": "see-module-checkpoint",
+            "coverage": "internally-mapped"
+          },
+          "lesson": "portfolio/behavioral-biases-individuals"
+        },
+        {
+          "internalId": "internal-2027-I-behavioral-biases-individuals-b",
+          "letter": "b",
+          "summary": "Nhận diện các thiên kiến phổ biến, hệ quả và biện pháp xử lý trong quyết định tài chính.|Recognize common biases, their financial consequences and practical responses.",
+          "source": "https://www.cfainstitute.org/sites/default/files/2027levelitopicoutline_online.pdf",
+          "pdfPage": 28,
+          "sections": [
+            "bh-beliefs",
+            "bh-base",
+            "bh-control",
+            "bh-anchor",
+            "bh-accounts",
+            "bh-frame",
+            "bh-loss",
+            "bh-confidence",
+            "bh-selfcontrol",
+            "bh-inertia",
+            "bh-regret",
+            "bh-controls",
+            "bh-capstone"
+          ],
+          "concepts": [
+            "bh-cognitive-c",
+            "bh-emotional-c",
+            "bh-conservatism-c",
+            "bh-confirmation-c",
+            "bh-represent-c",
+            "bh-control-c",
+            "bh-hindsight-c",
+            "bh-anchor-c",
+            "bh-mental-c",
+            "bh-framing-c",
+            "bh-availability-c",
+            "bh-loss-c",
+            "bh-confidence-c",
+            "bh-selfcontrol-c",
+            "bh-status-c",
+            "bh-endowment-c",
+            "bh-regret-c",
+            "bh-moderate-c",
+            "bh-adapt-c",
+            "bh-calibration-c"
+          ],
+          "formulas": [
+            "bh-bayes-f",
+            "bh-recover-f",
+            "bh-carry-f",
+            "bh-gain-f",
+            "bh-loss-f",
+            "bh-value-f",
+            "bh-brier-f"
+          ],
+          "examples": [
+            "bh-case-diagnosis",
+            "bh-case-base",
+            "bh-case-anchor",
+            "bh-case-mental",
+            "bh-case-frameloss",
+            "bh-case-calibration",
+            "bh-case-controls"
+          ],
+          "questions": [
+            "bh-q07",
+            "bh-q08",
+            "bh-q09",
+            "bh-q10",
+            "bh-q11",
+            "bh-q12",
+            "bh-q13",
+            "bh-q14",
+            "bh-q15",
+            "bh-q16",
+            "bh-q17",
+            "bh-q18",
+            "bh-q19",
+            "bh-q20"
+          ],
+          "status": {
+            "content": "developed",
+            "numerical": "see-regression-evidence; not-independently-validated",
+            "academic": "not-independently-reviewed",
+            "browser": "see-module-checkpoint",
+            "coverage": "internally-mapped"
+          },
+          "lesson": "portfolio/behavioral-biases-individuals"
+        },
+        {
+          "internalId": "internal-2027-I-behavioral-biases-individuals-c",
+          "letter": "c",
+          "summary": "Giải thích cơ chế hành vi có thể góp phần tạo hiện tượng thị trường và giới hạn của cách giải thích.|Explain how behavior may contribute to market patterns and the limits of such explanations.",
+          "source": "https://www.cfainstitute.org/sites/default/files/2027levelitopicoutline_online.pdf",
+          "pdfPage": 28,
+          "sections": [
+            "bh-patterns",
+            "bh-market",
+            "bh-capstone"
+          ],
+          "concepts": [
+            "bh-anomaly-c",
+            "bh-herd-c",
+            "bh-arbitrage-c"
+          ],
+          "formulas": [],
+          "examples": [
+            "bh-case-market"
+          ],
+          "questions": [
+            "bh-q21",
+            "bh-q22",
+            "bh-q23",
+            "bh-q24",
+            "bh-q25",
+            "bh-q26",
+            "bh-q27",
+            "bh-q28"
+          ],
+          "status": {
+            "content": "developed",
+            "numerical": "see-regression-evidence; not-independently-validated",
+            "academic": "not-independently-reviewed",
+            "browser": "see-module-checkpoint",
+            "coverage": "internally-mapped"
+          },
+          "lesson": "portfolio/behavioral-biases-individuals"
+        }
+      ],
+      "validation": {
+        "schema": "see-tests/curriculum-modules.test.cjs",
+        "numerical": "tests/portfolio-risk-foundations-numerics.test.cjs + tests/portfolio-planning-numerics.test.cjs + tests/portfolio-behavior-risk.test.cjs; sampled question and case recomputations, not independent academic validation",
+        "academic": "pending-independent-review",
+        "browser": "see-CURRICULUM-ROADMAP.md"
+      }
+    },
+    {
+      "level": "I",
+      "subject": "portfolio",
+      "module": "Introduction to Risk Management",
+      "lesson": "portfolio/introduction-risk-management",
+      "source": "https://www.cfainstitute.org/sites/default/files/2027levelitopicoutline_online.pdf",
+      "pdfPage": 28,
+      "errataSource": "https://www.cfainstitute.org/sites/default/files/2027-cfa-program-level-1-errata-notice.pdf",
+      "outcomes": [
+        {
+          "internalId": "internal-2027-I-introduction-risk-management-a",
+          "letter": "a",
+          "summary": "Định nghĩa quản trị rủi ro như quá trình lựa chọn và điều chỉnh rủi ro để phục vụ mục tiêu.|Define risk management as selecting and adjusting risks to serve objectives.",
+          "source": "https://www.cfainstitute.org/sites/default/files/2027levelitopicoutline_online.pdf",
+          "pdfPage": 28,
+          "sections": [
+            "rm-objective",
+            "rm-capstone"
+          ],
+          "concepts": [
+            "rm-process-c",
+            "rm-residual-c"
+          ],
+          "formulas": [],
+          "examples": [
+            "rm-case-governance"
+          ],
+          "questions": [
+            "rm-q01",
+            "rm-q02",
+            "rm-q03",
+            "rm-q04"
+          ],
+          "status": {
+            "content": "developed",
+            "numerical": "see-regression-evidence; not-independently-validated",
+            "academic": "not-independently-reviewed",
+            "browser": "see-module-checkpoint",
+            "coverage": "internally-mapped"
+          },
+          "lesson": "portfolio/introduction-risk-management"
+        },
+        {
+          "internalId": "internal-2027-I-introduction-risk-management-b",
+          "letter": "b",
+          "summary": "Mô tả hạ tầng, nhận diện, đo lường, chính sách, hành động và phản hồi của khung quản trị.|Describe infrastructure, identification, measurement, policies, actions and feedback in a risk framework.",
+          "source": "https://www.cfainstitute.org/sites/default/files/2027levelitopicoutline_online.pdf",
+          "pdfPage": 28,
+          "sections": [
+            "rm-framework",
+            "rm-data",
+            "rm-interactions",
+            "rm-capstone"
+          ],
+          "concepts": [
+            "rm-framework-c",
+            "rm-infrastructure-c",
+            "rm-model-c"
+          ],
+          "formulas": [],
+          "examples": [
+            "rm-case-governance",
+            "rm-case-chain"
+          ],
+          "questions": [
+            "rm-q05",
+            "rm-q06",
+            "rm-q07",
+            "rm-q08"
+          ],
+          "status": {
+            "content": "developed",
+            "numerical": "see-regression-evidence; not-independently-validated",
+            "academic": "not-independently-reviewed",
+            "browser": "see-module-checkpoint",
+            "coverage": "internally-mapped"
+          },
+          "lesson": "portfolio/introduction-risk-management"
+        },
+        {
+          "internalId": "internal-2027-I-introduction-risk-management-c",
+          "letter": "c",
+          "summary": "Giải thích giám sát cấp cao, quyền hạn, trách nhiệm và yếu tố quản trị hiệu quả.|Explain oversight, authority, accountability and effective risk governance.",
+          "source": "https://www.cfainstitute.org/sites/default/files/2027levelitopicoutline_online.pdf",
+          "pdfPage": 28,
+          "sections": [
+            "rm-governance",
+            "rm-culture",
+            "rm-interactions",
+            "rm-capstone"
+          ],
+          "concepts": [
+            "rm-governance-c",
+            "rm-culture-c",
+            "rm-limit-c"
+          ],
+          "formulas": [],
+          "examples": [
+            "rm-case-governance",
+            "rm-case-chain"
+          ],
+          "questions": [
+            "rm-q09",
+            "rm-q10",
+            "rm-q11",
+            "rm-q12"
+          ],
+          "status": {
+            "content": "developed",
+            "numerical": "see-regression-evidence; not-independently-validated",
+            "academic": "not-independently-reviewed",
+            "browser": "see-module-checkpoint",
+            "coverage": "internally-mapped"
+          },
+          "lesson": "portfolio/introduction-risk-management"
+        },
+        {
+          "internalId": "internal-2027-I-introduction-risk-management-d",
+          "letter": "d",
+          "summary": "Nối risk tolerance với giới hạn, theo dõi và hành động khi vi phạm.|Connect risk tolerance with limits, monitoring and breach actions.",
+          "source": "https://www.cfainstitute.org/sites/default/files/2027levelitopicoutline_online.pdf",
+          "pdfPage": 28,
+          "sections": [
+            "rm-tolerance",
+            "rm-capstone"
+          ],
+          "concepts": [
+            "rm-tolerance-c",
+            "rm-limit-c"
+          ],
+          "formulas": [
+            "rm-stress-f"
+          ],
+          "examples": [
+            "rm-case-tolerance"
+          ],
+          "questions": [
+            "rm-q13",
+            "rm-q14",
+            "rm-q15",
+            "rm-q16"
+          ],
+          "status": {
+            "content": "developed",
+            "numerical": "see-regression-evidence; not-independently-validated",
+            "academic": "not-independently-reviewed",
+            "browser": "see-module-checkpoint",
+            "coverage": "internally-mapped"
+          },
+          "lesson": "portfolio/introduction-risk-management"
+        },
+        {
+          "internalId": "internal-2027-I-introduction-risk-management-e",
+          "letter": "e",
+          "summary": "Giải thích ngân sách rủi ro và vai trò của nó trong phân bổ cùng quản trị.|Explain risk budgeting and its role in allocation and governance.",
+          "source": "https://www.cfainstitute.org/sites/default/files/2027levelitopicoutline_online.pdf",
+          "pdfPage": 28,
+          "sections": [
+            "rm-budget",
+            "rm-contributions",
+            "rm-capstone"
+          ],
+          "concepts": [
+            "rm-budget-c",
+            "rm-contribution-c"
+          ],
+          "formulas": [
+            "rm-varp-f",
+            "rm-rc-f",
+            "rm-share-f"
+          ],
+          "examples": [
+            "rm-case-budget"
+          ],
+          "questions": [
+            "rm-q17",
+            "rm-q18",
+            "rm-q19",
+            "rm-q20"
+          ],
+          "status": {
+            "content": "developed",
+            "numerical": "see-regression-evidence; not-independently-validated",
+            "academic": "not-independently-reviewed",
+            "browser": "see-module-checkpoint",
+            "coverage": "internally-mapped"
+          },
+          "lesson": "portfolio/introduction-risk-management"
+        },
+        {
+          "internalId": "internal-2027-I-introduction-risk-management-f",
+          "letter": "f",
+          "summary": "Nhận diện nguồn rủi ro tài chính, phi tài chính và cơ chế tương tác.|Identify financial and non-financial risks and their interactions.",
+          "source": "https://www.cfainstitute.org/sites/default/files/2027levelitopicoutline_online.pdf",
+          "pdfPage": 28,
+          "sections": [
+            "rm-data",
+            "rm-financial",
+            "rm-nonfinancial",
+            "rm-interactions",
+            "rm-hedging",
+            "rm-capstone"
+          ],
+          "concepts": [
+            "rm-market-c",
+            "rm-credit-c",
+            "rm-liquidity-c",
+            "rm-operational-c",
+            "rm-legal-c",
+            "rm-model-c",
+            "rm-interaction-c"
+          ],
+          "formulas": [
+            "rm-el-f",
+            "rm-gap-f",
+            "rm-fxreturn-f",
+            "rm-fxvol-f"
+          ],
+          "examples": [
+            "rm-case-liquidity",
+            "rm-case-credit",
+            "rm-case-fx",
+            "rm-case-chain"
+          ],
+          "questions": [
+            "rm-q21",
+            "rm-q22",
+            "rm-q23",
+            "rm-q24"
+          ],
+          "status": {
+            "content": "developed",
+            "numerical": "see-regression-evidence; not-independently-validated",
+            "academic": "not-independently-reviewed",
+            "browser": "see-module-checkpoint",
+            "coverage": "internally-mapped"
+          },
+          "lesson": "portfolio/introduction-risk-management"
+        },
+        {
+          "internalId": "internal-2027-I-introduction-risk-management-g",
+          "letter": "g",
+          "summary": "So sánh cách đo, giữ lại, tránh, giảm và chuyển rủi ro theo chi phí, lợi ích và rủi ro còn lại.|Compare measurement, retention, avoidance, mitigation and transfer methods using costs, benefits and residual risks.",
+          "source": "https://www.cfainstitute.org/sites/default/files/2027levelitopicoutline_online.pdf",
+          "pdfPage": 28,
+          "sections": [
+            "rm-measures",
+            "rm-tail",
+            "rm-responses",
+            "rm-hedging",
+            "rm-capstone"
+          ],
+          "concepts": [
+            "rm-var-c",
+            "rm-es-c",
+            "rm-stress-c",
+            "rm-retention-c",
+            "rm-insurance-c",
+            "rm-basis-c",
+            "rm-residual-c"
+          ],
+          "formulas": [
+            "rm-var-f",
+            "rm-es-f",
+            "rm-hedge-f",
+            "rm-contracts-f",
+            "rm-insure-f",
+            "rm-gap-f",
+            "rm-fxvol-f"
+          ],
+          "examples": [
+            "rm-case-credit",
+            "rm-case-tail",
+            "rm-case-hedge",
+            "rm-case-insurance",
+            "rm-case-fx"
+          ],
+          "questions": [
+            "rm-q25",
+            "rm-q26",
+            "rm-q27",
+            "rm-q28",
+            "rm-q29",
+            "rm-q30"
+          ],
+          "status": {
+            "content": "developed",
+            "numerical": "see-regression-evidence; not-independently-validated",
+            "academic": "not-independently-reviewed",
+            "browser": "see-module-checkpoint",
+            "coverage": "internally-mapped"
+          },
+          "lesson": "portfolio/introduction-risk-management"
+        }
+      ],
+      "validation": {
+        "schema": "see-tests/curriculum-modules.test.cjs",
+        "numerical": "tests/portfolio-risk-foundations-numerics.test.cjs + tests/portfolio-planning-numerics.test.cjs + tests/portfolio-behavior-risk.test.cjs; sampled question and case recomputations, not independent academic validation",
+        "academic": "pending-independent-review",
+        "browser": "see-CURRICULUM-ROADMAP.md"
+      }
     }
   ]
 }

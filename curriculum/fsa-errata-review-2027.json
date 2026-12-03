@@ -1,0 +1,24 @@
+{
+  "batch": 93,
+  "checkedOn": "2026-12-03",
+  "source": "https://www.cfainstitute.org/sites/default/files/2027-cfa-program-level-1-errata-notice.pdf",
+  "scope": "Selected FSA entries inspected on physical pages 25–26. This release deepens DTA evidence and noncash earnings reconciliation in an existing lesson; it does not certify all FSA content or create official modules/outcomes.",
+  "implemented": {
+    "dated": "2026-05-07",
+    "bookPage": 284,
+    "finding": "Recoverability sentence concerns a deferred tax asset, not a deferred tax liability.",
+    "development": "Two original bilingual explanatory sections, two fictional decision cases, six questions (five numerical). Supplements existing revenue-tax lesson without replacing its prior treatment.",
+    "file": "fsa-tax-evidence-update.js",
+    "primaryBackground": "https://www.ifrs.org/issued-standards/list-of-standards/ias-12-income-taxes/"
+  },
+  "inspectedButNotClaimedApplied": [
+    {"bookPage": 57, "finding": "Capitalized-interest correction refers to investing cash flows. Existing lesson already includes a dedicated borrowing-cost errata section; no blanket cash-flow classification change made here."},
+    {"bookPage": 161, "finding": "Official exhibit financing subtotal changes; original Hub cases require their own reconciliation rather than copying the exhibit."},
+    {"bookPage": 262, "finding": "Share-award modification paragraph completed; issuer-specific disclosure not reproduced."},
+    {"bookPage": 301, "finding": "Deferred-tax example exhibit cross-references changed; original Hub case uses no official exhibit numbering."},
+    {"bookPage": 372, "finding": "Credit bid/offer row contains internally inconsistent displayed quotes and solution wording. Pending clarification; do not apply the malformed quote as a general rule."},
+    {"bookPage": 456, "finding": "Official model exhibit cell corrected; no corresponding official table reproduced in this release."}
+  ],
+  "academic": "not-independently-reviewed",
+  "remaining": "Other cross-topic errata/year changes; external Quant replacement case; dedicated Level II/III mapping and depth; PSM, timed mocks and narrow-device/independent academic QA."
+}

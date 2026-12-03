@@ -1,0 +1,189 @@
+{
+  "year": 2027,
+  "level": "I",
+  "checkedOn": "2026-12-03",
+  "scope": "All 6 dedicated Portfolio Construction modules developed through Batch91; 40 of 40 original outcome paraphrases internally mapped. Internal editorial development is not independent academic validation, full-course exam readiness or Level II/III completion. Five legacy overview lessons remain for continuity.",
+  "sources": {
+    "outline": {
+      "title": "2027 Level I Topic Outline",
+      "url": "https://www.cfainstitute.org/sites/default/files/2027levelitopicoutline_online.pdf",
+      "sourceType": "official-current-outline",
+      "checkedOn": "2026-12-03",
+      "useNote": "Physical PDF pp27–28, viewer26–27. Six modules with 7/9/6/8/3/7 outcomes; Part II spans both pages."
+    },
+    "errata": {
+      "title": "2027 Level I Errata Notice, December 2026",
+      "url": "https://www.cfainstitute.org/sites/default/files/2027-cfa-program-level-1-errata-notice.pdf",
+      "sourceType": "official-current-linked-errata",
+      "checkedOn": "2026-12-03",
+      "pages": 47,
+      "useNote": "Physical p45: Part I covariance cross product, Planning >=5% return/<=10% volatility, and Risk Management local Treasury4%/FX9%/FTSE13.2% distinctions applied. No Part II, Overview or Behavioral entry found; absence is not validation."
+    }
+  },
+  "modules": [
+    {
+      "position": 1,
+      "title": "Portfolio Risk and Return: Part I",
+      "pdfPage": 27,
+      "outcomeCount": 7,
+      "sourceKeys": [
+        "outline",
+        "errata"
+      ],
+      "development": "developed-and-internally-mapped",
+      "legacyOverview": "risk-return",
+      "lesson": "portfolio-risk-return-part-1",
+      "outcomePages": [
+        27,
+        27,
+        27,
+        27,
+        27,
+        27,
+        27
+      ],
+      "background2026": "https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/portfolio-risk-return-part-1",
+      "backgroundUse": "2026 conceptual background; 2027 scope and December errata checked separately. Numerical enrichment is labeled when attached to descriptive-only outcomes."
+    },
+    {
+      "position": 2,
+      "title": "Portfolio Risk and Return: Part II",
+      "pdfPage": 27,
+      "outcomeCount": 9,
+      "sourceKeys": [
+        "outline",
+        "errata"
+      ],
+      "development": "developed-and-internally-mapped",
+      "legacyOverview": "capm",
+      "lesson": "portfolio-risk-return-part-2",
+      "outcomePages": [
+        27,
+        27,
+        27,
+        27,
+        27,
+        28,
+        28,
+        28,
+        28
+      ],
+      "background2026": "https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/portfolio-risk-return-part-2",
+      "backgroundUse": "2026 conceptual background; 2027 scope and December errata checked separately. Numerical enrichment is labeled when attached to descriptive-only outcomes."
+    },
+    {
+      "position": 3,
+      "title": "Portfolio Management: An Overview",
+      "pdfPage": 28,
+      "outcomeCount": 6,
+      "sourceKeys": [
+        "outline",
+        "errata"
+      ],
+      "development": "developed-and-internally-mapped",
+      "legacyOverview": "ips",
+      "lesson": "portfolio-management-overview",
+      "outcomePages": [
+        28,
+        28,
+        28,
+        28,
+        28,
+        28
+      ],
+      "background2026": "https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/portfolio-management-overview",
+      "backgroundUse": "2026 conceptual background; 2027 scope and December errata checked separately. Original numerical examples are enrichment for descriptive outcomes."
+    },
+    {
+      "position": 4,
+      "title": "Basics of Portfolio Planning and Construction",
+      "pdfPage": 28,
+      "outcomeCount": 8,
+      "sourceKeys": [
+        "outline",
+        "errata"
+      ],
+      "development": "developed-and-internally-mapped",
+      "legacyOverview": "ips",
+      "lesson": "portfolio-planning-construction",
+      "outcomePages": [
+        28,
+        28,
+        28,
+        28,
+        28,
+        28,
+        28,
+        28
+      ],
+      "background2026": "https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/basics-of-portfolio-planning-and-construction",
+      "backgroundUse": "2026 conceptual background; 2027 scope and December errata checked separately. Original numerical examples are enrichment for descriptive outcomes."
+    },
+    {
+      "position": 5,
+      "title": "The Behavioral Biases of Individuals",
+      "pdfPage": 28,
+      "outcomeCount": 3,
+      "sourceKeys": [
+        "outline",
+        "errata"
+      ],
+      "development": "developed-and-internally-mapped",
+      "legacyOverview": "wealth-risk",
+      "lesson": "behavioral-biases-individuals",
+      "outcomePages": [
+        28,
+        28,
+        28
+      ],
+      "background2026": "https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/the-behavioral-biases-of-individuals",
+      "backgroundUse": "2026 conceptual background; 2027 scope and December errata checked separately. Original numerical illustrations are enrichment for descriptive outcomes."
+    },
+    {
+      "position": 6,
+      "title": "Introduction to Risk Management",
+      "pdfPage": 28,
+      "outcomeCount": 7,
+      "sourceKeys": [
+        "outline",
+        "errata"
+      ],
+      "development": "developed-and-internally-mapped",
+      "legacyOverview": "rebalancing",
+      "lesson": "introduction-risk-management",
+      "outcomePages": [
+        28,
+        28,
+        28,
+        28,
+        28,
+        28,
+        28
+      ],
+      "background2026": "https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/introduction-risk-management",
+      "backgroundUse": "2026 conceptual background; 2027 scope and December errata checked separately. Original numerical illustrations are enrichment for descriptive outcomes."
+    }
+  ],
+  "errataChecks": [
+    {
+      "modulePosition": 1,
+      "sourcePage": 45,
+      "curriculumPage": 29,
+      "location": "Example 5, question 2",
+      "correction": "Use the covariance cross product 2 × correlation × local volatility × FX volatility with consistent inputs; avoid the erroneous standalone addition. Foreign-return volatility is first-order when omitting the random product term.",
+      "development": "applied-to-original-teaching; no official question reproduced"
+    },
+    {
+      "modulePosition": 4,
+      "sourcePage": 45,
+      "correction": "Planning example target return at least 5%, volatility no more than 10%; supersedes 6% and 12%.",
+      "development": "applied-to-original-illustration; inclusive >=5% return and <=10% volatility boundaries tested; no official exercise reproduced"
+    },
+    {
+      "modulePosition": 6,
+      "sourcePage": 45,
+      "correction": "Risk example local Treasury volatility 4%, FX volatility 9%, FTSE volatility 13.2%; do not treat 11% sterling return volatility as local Treasury volatility.",
+      "development": "applied-to-original-teaching; local and converted volatility distinguished; original numerical case uses different inputs, no official question reproduced"
+    }
+  ]
+}

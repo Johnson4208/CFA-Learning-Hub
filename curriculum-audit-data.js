@@ -732,44 +732,44 @@ window.CFA_CURRICULUM_AUDIT={
         {
           "key": "portfolio-risk",
           "title": "Rủi ro, lợi suất và utility|Risk, return and utility",
-          "status": "partial",
-          "unit": "risk-return",
-          "next": "Thêm efficient frontier, GMV và optimal allocation.|Develop efficient frontier, GMV and optimal allocation."
+          "status": "developed",
+          "unit": "portfolio-risk-return-part-1",
+          "next": "Đã phát triển Part I: thống kê, covariance, utility, CAL và GMV; chờ kiểm định học thuật độc lập.|Part I developed: moments, covariance, utility, CAL and GMV; independent academic review pending."
         },
         {
           "key": "portfolio-capm",
           "title": "CAPM và đánh giá hiệu quả|CAPM and appraisal",
-          "status": "partial",
-          "unit": "capm",
-          "next": "Thêm CAL/CML, Treynor, M² và Jensen alpha.|Expand capital allocation lines and performance measures."
+          "status": "developed",
+          "unit": "portfolio-risk-return-part-2",
+          "next": "Đã phát triển Part II: CAL/CML/SML, beta, CAPM và appraisal; chờ kiểm định học thuật độc lập.|Part II developed: CAL/CML/SML, beta, CAPM and appraisal; independent academic review pending."
         },
         {
           "key": "portfolio-investors",
           "title": "Nhà đầu tư và quỹ|Investors and pooled vehicles",
-          "status": "partial",
-          "unit": "ips",
-          "next": "Thêm pension DB/DC, fund structures và management process.|Add pension types, vehicles and management process."
+          "status": "developed",
+          "unit": "portfolio-management-overview",
+          "next": "Đã phát triển quy trình, các loại nhà đầu tư, DB/DC và phương tiện quỹ; chờ kiểm định học thuật độc lập.|Process, investors, DB/DC and fund vehicles developed; independent academic review pending."
         },
         {
           "key": "portfolio-ips",
           "title": "IPS và phân bổ|IPS and allocation",
-          "status": "partial",
-          "unit": "ips",
-          "next": "Luyện objectives, constraints, ESG và construction.|Practice objectives, constraints, ESG and construction."
+          "status": "developed",
+          "unit": "portfolio-planning-construction",
+          "next": "Đã phát triển IPS, mục tiêu, capacity, giới hạn, phân bổ và ESG; chờ kiểm định học thuật độc lập.|IPS, objectives, capacity, constraints, allocation and ESG developed; independent academic review pending."
         },
         {
           "key": "portfolio-behavior",
           "title": "Tài chính hành vi|Behavioral finance",
-          "status": "partial",
-          "unit": "wealth-risk",
-          "next": "Tách cognitive errors, emotional biases và mitigation.|Separate cognitive errors, emotional biases and mitigation."
+          "status": "developed",
+          "unit": "behavioral-biases-individuals",
+          "next": "Đã phát triển nhận diện thiên kiến, kiểm soát và cơ chế thị trường; chưa kiểm định học thuật độc lập.|Bias diagnosis, controls and market mechanisms developed; independent academic review pending."
         },
         {
           "key": "portfolio-governance",
           "title": "Quản trị rủi ro|Risk governance",
-          "status": "partial",
-          "unit": "rebalancing",
-          "next": "Thêm risk budgeting, governance, financial/nonfinancial risk.|Develop risk budgeting, governance and risk categories."
+          "status": "developed",
+          "unit": "introduction-risk-management",
+          "next": "Đã phát triển khung quản trị, tolerance, budget và phương án xử lý; chưa kiểm định học thuật độc lập.|Framework, tolerance, budgeting and risk responses developed; independent academic review pending."
         }
       ]
     }
@@ -782,5 +782,5 @@ window.CFA_CURRICULUM_AUDIT={
     "psm": "https://www.cfainstitute.org/programs/cfa-program/candidate-resources/practical-skills-modules",
     "errata": "https://www.cfainstitute.org/programs/candidate-resources/submit-errata"
   },
-  "stage": "batch-85"
+  "stage": "batch-91"
 };
