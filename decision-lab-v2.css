@@ -1323,3 +1323,74 @@
  .dl2-game-cinematic .dl2-decision{height:auto!important;overflow:visible!important;padding:12px!important}
  .dl2-game-cinematic .dl2-decision-body{height:auto!important;overflow:visible!important}
 }
+
+/* 2026-12-03 — Approved Version A: edge-to-edge cinematic image + seamless decision panel. */
+.dl2-game-cinematic .dl2-cinematic-workspace{
+ gap:0!important;padding:0!important;
+ border:1px solid #e0e0e2!important;border-radius:14px!important;
+ background:#fff!important;overflow:hidden!important;
+ box-shadow:0 3px 12px rgba(24,24,27,.045)!important;
+}
+.dl2-game-cinematic .dl2-scene{
+ position:relative!important;isolation:isolate;
+ grid-template-columns:minmax(0,1fr)!important;
+ grid-template-rows:auto minmax(0,1fr) auto!important;
+ border:0!important;border-radius:0!important;box-shadow:none!important;
+ background:#182128!important;color:#fff!important;
+}
+.dl2-game-cinematic .dl2-scene-media{
+ position:absolute!important;inset:0!important;z-index:0!important;
+ width:100%!important;height:100%!important;
+ aspect-ratio:auto!important;margin:0!important;border:0!important;border-radius:0!important;
+ background:#182128!important;
+}
+.dl2-game-cinematic .dl2-scene-image{
+ display:block!important;width:100%!important;height:100%!important;
+ object-fit:cover!important;object-position:center!important;
+ filter:none!important;transform:none!important;
+}
+.dl2-game-cinematic .dl2-scene-media::after{
+ content:"";position:absolute;inset:0;pointer-events:none;z-index:1;
+ background:linear-gradient(180deg,rgba(9,16,23,.75) 0%,rgba(9,16,23,.14) 30%,transparent 48%,rgba(9,16,23,.24) 65%,rgba(9,16,23,.86) 100%);
+}
+.dl2-game-cinematic .dl2-scene-brand{
+ grid-column:1;grid-row:1;position:relative!important;z-index:2!important;
+ border:0!important;background:transparent!important;
+ color:#fff!important;text-shadow:0 1px 8px rgba(0,0,0,.55)!important;
+ padding:clamp(18px,2vw,32px)!important;
+}
+.dl2-game-cinematic .dl2-scene-brand strong{color:#fff!important}
+.dl2-game-cinematic .dl2-scene-brand span{color:#e3e9ee!important}
+.dl2-game-cinematic .dl2-scene-copy{
+ grid-column:1;grid-row:3;position:relative!important;z-index:2!important;
+ border:0!important;background:transparent!important;
+ padding:clamp(18px,2vw,32px)!important;
+ text-shadow:0 1px 10px rgba(0,0,0,.65);
+}
+.dl2-game-cinematic .dl2-scene-copy>span{
+ color:#fff!important;background:transparent!important;border-radius:0!important;
+ padding:0 0 7px!important;border-bottom:1px solid rgba(255,255,255,.75)!important;
+}
+.dl2-game-cinematic .dl2-scene-copy h1{color:#fff!important}
+.dl2-game-cinematic .dl2-scene-copy p{color:#e3e9ee!important}
+.dl2-game-cinematic .dl2-resurfaced{
+ grid-column:1;grid-row:2;align-self:start;z-index:3!important;
+ margin:0 clamp(18px,2vw,32px)!important;max-height:100%;overflow:auto;
+ background:rgba(16,24,32,.88)!important;color:#fff!important;border-color:rgba(255,255,255,.25)!important;
+}
+.dl2-game-cinematic .dl2-resurfaced p{color:#e3e9ee!important}
+.dl2-game-cinematic .dl2-decision{
+ border:0!important;border-radius:0!important;box-shadow:none!important;background:#fff!important;
+}
+@media(min-width:901px){
+ .dl2-game-cinematic .dl2-cinematic-workspace{grid-template-columns:minmax(0,1.08fr) minmax(430px,1fr)!important}
+ .dl2-game-cinematic .dl2-decision{border-left:1px solid #e4e4e7!important}
+}
+@media(max-width:900px){
+ .dl2-game-cinematic .dl2-cinematic-workspace{gap:0!important;padding:0!important}
+ .dl2-game-cinematic .dl2-scene{
+  min-height:clamp(290px,58vw,440px)!important;height:auto!important;
+  grid-template-rows:auto minmax(40px,1fr) auto!important;
+ }
+ .dl2-game-cinematic .dl2-decision{border-top:1px solid #e4e4e7!important}
+}
