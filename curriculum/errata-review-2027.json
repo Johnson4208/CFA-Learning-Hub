@@ -1,0 +1,88 @@
+{
+  "id": "selected-errata-review-2027",
+  "batch": 92,
+  "checkedOn": "2026-12-03",
+  "issue": "December 2026",
+  "source": "https://www.cfainstitute.org/sites/default/files/2027-cfa-program-level-1-errata-notice.pdf",
+  "sourcePhysicalPages": 47,
+  "scope": "Selected Level I Quantitative Methods corrections and a shared MathML rendering defect. This is a partial cross-topic review, not full curriculum verification, official approval or exam-readiness certification.",
+  "counting": "Original supplementary teaching in three existing legacy lessons; zero new official modules or mapped outcomes. Dedicated-module inventory remains 67 modules, 216 original outcome paraphrases and 1450 questions; this batch adds 18 separately tracked legacy-lesson questions.",
+  "checks": [
+    {
+      "id": "quant-binomial-direction",
+      "dated": "2026-10-26",
+      "module": 6,
+      "bookPage": 268,
+      "errataPhysicalPages": [18],
+      "finding": "For nondegenerate binomial counts: p below one half is right-skewed, p above one half is left-skewed. Endpoints have zero variance and undefined standardized skewness.",
+      "status": "applied-to-original-teaching",
+      "sections": ["qd-binomial"],
+      "case": "qd-case-binomial"
+    },
+    {
+      "id": "quant-log-support",
+      "dated": "2026-11-06",
+      "module": 6,
+      "bookPage": 275,
+      "errataPhysicalPages": [18],
+      "finding": "Finite log returns have no finite lower/upper bounds with positive gross prices. They add over consecutive periods; this does not imply a weighted average of constituent logs equals portfolio log return.",
+      "status": "applied-to-original-teaching",
+      "sections": ["qd-support", "qd-aggregation"],
+      "case": "qd-case-aggregation"
+    },
+    {
+      "id": "quant-external-replacement-case",
+      "dated": "2026-11-17",
+      "module": 6,
+      "bookPage": 276,
+      "errataPhysicalPages": [18],
+      "finding": "Errata links an external replacement Modeling Asset Prices case. The full external replacement was not retrieved; the notice alone does not establish its full content.",
+      "status": "pending-full-external-revision-review",
+      "applied": false
+    },
+    {
+      "id": "quant-drift-wording",
+      "dated": "2026-11-17",
+      "module": 6,
+      "bookPage": 277,
+      "errataPhysicalPages": [5, 6, 18, 19],
+      "finding": "Question wording describes a mean of log returns while the solution uses a price-drift convention with the variance adjustment. The Hub explicitly distinguishes annual mean log rate a from proportional price drift mu. It does not silently equate them, reproduce the official question or certify the entire external case.",
+      "status": "convention-qualified-ambiguity-recorded",
+      "followUp": "Verify intended input convention in the current LES or subsequent official correction. Keep assumptions explicit until resolved.",
+      "sections": ["qd-moments", "qd-conventions", "qd-read-input", "qd-scenario", "qd-model-limits"],
+      "case": "qd-case-conventions",
+      "primaryMathematicalCrossChecks": [
+        "https://www.columbia.edu/~ks20/FE-Notes/4700-07-Notes-GBM.pdf",
+        "https://columbia.edu/~ww2040/4701Sum07/lec0820.pdf"
+      ]
+    },
+    {
+      "id": "quant-real-option-increment",
+      "dated": "2026-11-25",
+      "module": 4,
+      "bookPage": 175,
+      "errataPhysicalPages": [17],
+      "finding": "Use incremental value between consistently based flexible and baseline NPVs. Keep acquisition cost conventions explicit and avoid adding an already included option twice.",
+      "status": "applied-to-original-teaching",
+      "sections": ["qd-option"],
+      "case": "qd-case-option"
+    }
+  ],
+  "internalRenderingFix": {
+    "category": "Hub defect; not an official CFA erratum",
+    "finding": "Grouped square roots previously enclosed only the opening parenthesis, leaving the expression outside the radical. Parse the complete nested group for both Unicode radical and sqrt() input; preserve scalar-root rendering.",
+    "affectedFormulaIds": ["q-semidev", "q-welch", "q-pearson-test", "q-mc-prob-se", "q-see", "q-prediction-se", "q-rmse"],
+    "regressionTest": "tests/quant-december-delta.test.cjs"
+  },
+  "verification": {
+    "content": "Nine bilingual sections, six new concepts, eight new formula rows, five original cases, eighteen questions including fourteen numerical calculations. Three existing formula rows and two existing concept explanations are clarified; existing question q2027-advancedquant-12 retains its options and correct answer.",
+    "automated": "tests/quant-december-delta.test.cjs covers independently recomputed answers, parameter bridges, time versus portfolio aggregation, binomial moments, MC scaling and units, option-fee accounting, nested radicals, bilingual rendering, idempotence and retained legacy learning state. Full repository checks are recorded in CURRICULUM-ROADMAP.md.",
+    "academic": "not-independently-reviewed"
+  },
+  "pending": [
+    "Full externally linked Modeling Asset Prices replacement case and drift wording follow-up",
+    "Remaining cross-topic December errata and year-delta consistency review, including FSA and Ethics",
+    "Dedicated Level II and III mapping/depth, Practical Skills Modules and timed mocks",
+    "Narrow-device QA and independent academic validation"
+  ]
+}

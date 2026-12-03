@@ -1,7 +1,7 @@
 window.CFA_QUANT_REVIEW={
   "year": 2027,
   "source": "https://www.cfainstitute.org/sites/default/files/2027levelitopicoutline_online.pdf",
-  "errata": "https://www.cfainstitute.org/sites/default/files/docs/programs/cfa-program/candidate-resources/2027-cfa-program-level-1-notice.pdf",
+  "errata": "https://www.cfainstitute.org/sites/default/files/2027-cfa-program-level-1-errata-notice.pdf",
   "minutes": 45,
   "questions": [
     {
