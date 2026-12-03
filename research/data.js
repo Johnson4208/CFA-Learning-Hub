@@ -409,6 +409,156 @@ window.CFA_RESEARCH_DATA={
       "url": "https://openstax.org/books/principles-economics-3e/pages/9-key-concepts-and-summary",
       "sourceType": "secondary",
       "decision": ""
+    },
+    {
+      "id": "austrian",
+      "cat": "schools",
+      "title": "Austrian School — dispersed knowledge|Trường phái Áo — tri thức phân tán",
+      "author": "Carl Menger; Friedrich Hayek",
+      "year": 1945,
+      "nobel": 1974,
+      "summary": "Economic coordination relies on local knowledge distributed across participants.|Điều phối kinh tế dựa vào tri thức địa phương phân tán giữa các chủ thể.",
+      "mechanism": "Prices can signal relative scarcity without conveying every underlying cause. Entrepreneurs adapt subject to institutions, competition and incentives.|Giá truyền tín hiệu khan hiếm tương đối mà không cần truyền mọi nguyên nhân. Doanh nhân thích ứng tùy thể chế, cạnh tranh và động lực.",
+      "formula": "Input expenditure = price × quantity",
+      "variables": "Illustration: 100 units at 20 cost 2,000; at 25 they cost 2,500, up 25%. This is not a formal Austrian equilibrium model.|Minh họa: 100 đơn vị giá 20 tốn 2.000; giá 25 tốn 2.500, tăng 25%. Đây không phải mô hình cân bằng Áo.",
+      "evidence": "Hayek (1945) provides a theoretical argument, not a controlled empirical test. The 1974 prize lecture further examines limits of economic knowledge.|Hayek (1945) đưa ra lập luận lý thuyết, không phải kiểm định thực nghiệm. Bài giảng Nobel 1974 bàn thêm giới hạn tri thức kinh tế.",
+      "application": "Monitor price signals alongside supply concentration and inventories in company analysis.|Theo dõi tín hiệu giá cùng tập trung nguồn cung và tồn kho khi phân tích doanh nghiệp.",
+      "criticism": "Prices may omit external costs and reflect manipulation or market power. Austrian authors differ on cycles and institutions.|Giá có thể bỏ sót ngoại tác hoặc phản ánh thao túng, quyền lực thị trường. Các tác giả Áo khác nhau về chu kỳ và thể chế.",
+      "publication": "The Use of Knowledge in Society (1945)",
+      "url": "https://www.econlib.org/library/Essays/hykKnw.html",
+      "sourceType": "original",
+      "references": [
+        {
+          "title": "Hayek — Prize lecture (1974)",
+          "url": "https://www.nobelprize.org/prizes/economic-sciences/1974/hayek/lecture/",
+          "type": "Primary lecture"
+        }
+      ],
+      "decision": ""
+    },
+    {
+      "id": "consumer-choice",
+      "cat": "micro",
+      "title": "Consumer Choice Theory|Lý thuyết lựa chọn tiêu dùng",
+      "author": "Hicks; Allen; Samuelson and others",
+      "year": 1934,
+      "nobel": null,
+      "summary": "Consumers select preferred feasible bundles given income and prices.|Người tiêu dùng chọn tổ hợp ưa thích trong khả năng chi trả.",
+      "mechanism": "Assume stable complete and transitive preferences, positive prices and local nonsatiation. An interior differentiable optimum equates marginal rate of substitution with the price ratio; corners require inequalities.|Giả định sở thích ổn định, đầy đủ, bắc cầu, giá dương và không bão hòa cục bộ. Nghiệm nội khả vi cân bằng tỷ lệ thay thế cận biên với tỷ lệ giá; nghiệm góc cần bất đẳng thức.",
+      "formula": "max U(x,y), subject to px·x + py·y ≤ I; interior MRS=px/py",
+      "variables": "U=√(xy), I=120, px=4, py=2 implies x=15, y=30. Spending=120; MRS=y/x=2.|U=√(xy), I=120, px=4, py=2 cho x=15, y=30. Chi tiêu=120; MRS=y/x=2.",
+      "evidence": "A 1997 Economic Journal laboratory experiment with actual consumption found violations of revealed preference among most participants; this challenges universal descriptive validity, not every demand model.|Thí nghiệm Economic Journal năm 1997 dùng tiêu dùng thực ghi nhận phần lớn đối tượng vi phạm sở thích bộc lộ; điều này thách thức tính mô tả phổ quát, không bác bỏ mọi mô hình cầu.",
+      "application": "Analyze substitution and real-income effects when forecasting company sales.|Phân tích thay thế và thu nhập thực khi dự báo doanh thu.",
+      "criticism": "Preferences may change; indivisibilities, credit constraints and habits alter the benchmark.|Sở thích có thể đổi; tính không chia nhỏ, hạn chế tín dụng và thói quen làm thay đổi chuẩn.",
+      "publication": "OpenStax — Consumer Choices",
+      "url": "https://openstax.org/books/principles-microeconomics-3e/pages/6-key-concepts-and-summary",
+      "sourceType": "secondary",
+      "references": [
+        {
+          "title": "An Experiment on the Pure Theory of Consumer’s Behaviour (1997)",
+          "url": "https://academic.oup.com/ej/article/107/444/1431/5064012",
+          "type": "Empirical study"
+        }
+      ],
+      "decision": ""
+    },
+    {
+      "id": "revealed-preference",
+      "cat": "micro",
+      "title": "Revealed Preference Theory|Lý thuyết sở thích bộc lộ",
+      "author": "Paul Samuelson",
+      "year": 1938,
+      "nobel": null,
+      "summary": "Observed choices restrict preferences when alternative bundles are affordable.|Lựa chọn quan sát được ràng buộc sở thích khi tổ hợp thay thế nằm trong ngân sách.",
+      "mechanism": "With stable utility maximization, if A is chosen when B is affordable, A is revealed weakly preferred. GARP rules out cycles that imply strict preference contradictions.|Với tối đa hóa lợi ích ổn định, nếu chọn A khi B khả thi, A bộc lộ được ưa thích ít nhất ngang B. GARP loại chuỗi dẫn tới mâu thuẫn ưa thích nghiêm ngặt.",
+      "formula": "Direct revealed preference: pᵗ·xᵗ ≥ pᵗ·xˢ",
+      "variables": "A=(2,1), B=(1,2). At prices (1,2), A costs 4, B 5; at (2,1), A costs 5, B 4. Choosing A then B at budgets of 4 does not violate consistency because neither alternative is affordable.|A=(2,1), B=(1,2). Giá (1,2): A=4, B=5; giá (2,1): A=5, B=4. Chọn A rồi B với ngân sách 4 không vi phạm vì phương án kia không khả thi.",
+      "evidence": "The 1997 Economic Journal study reports violations in controlled consumption choices; measurement error, changing tastes and sparse budget intersections complicate field tests.|Nghiên cứu Economic Journal 1997 ghi nhận vi phạm trong lựa chọn có kiểm soát; sai số đo, sở thích thay đổi và ít giao ngân sách gây khó kiểm định thực địa.",
+      "application": "Use observed switching decisions to challenge survey-based assumptions about customers.|Dùng quyết định chuyển đổi thực tế để kiểm tra giả định khách hàng từ khảo sát.",
+      "criticism": "Passing the tests does not identify a unique utility function; statistical power depends on price and budget variation.|Vượt kiểm tra không xác định hàm lợi ích duy nhất; sức mạnh kiểm định phụ thuộc biến động giá và ngân sách.",
+      "publication": "A Note on the Pure Theory of Consumer’s Behaviour (1938)",
+      "url": "https://doi.org/10.2307/2548836",
+      "sourceType": "original",
+      "references": [
+        {
+          "title": "An Experiment on the Pure Theory of Consumer’s Behaviour (1997)",
+          "url": "https://academic.oup.com/ej/article/107/444/1431/5064012",
+          "type": "Empirical study"
+        }
+      ],
+      "decision": ""
+    },
+    {
+      "id": "monopolistic-competition",
+      "cat": "micro",
+      "title": "Monopolistic Competition|Cạnh tranh độc quyền",
+      "author": "Edward Chamberlin; Joan Robinson",
+      "year": 1933,
+      "nobel": null,
+      "summary": "Many sellers offer differentiated products with some pricing power and relatively open entry.|Nhiều bên bán sản phẩm khác biệt, có quyền định giá nhất định và tương đối dễ gia nhập.",
+      "mechanism": "Firms face downward-sloping demand. In the symmetric long-run textbook benchmark, entry erodes economic profit until price equals average cost; price can remain above marginal cost.|Doanh nghiệp đối diện cầu dốc xuống. Trong chuẩn dài hạn đối xứng, gia nhập làm lợi nhuận kinh tế giảm đến khi giá bằng chi phí bình quân; giá vẫn có thể cao hơn chi phí cận biên.",
+      "formula": "MR=MC; long-run benchmark P=AC",
+      "variables": "P=40−Q, MC=10, fixed cost=225 imply Q=15, P=25. Revenue=375, cost=375, economic profit=0; markup=15.|P=40−Q, MC=10, định phí=225 cho Q=15, P=25. Doanh thu=375, chi phí=375, lợi nhuận kinh tế=0; chênh giá=15.",
+      "evidence": "Berry, Levinsohn and Pakes study substitution between differentiated automobiles using consumer-level data. This is relevant to differentiation, not evidence of free entry in autos.|Berry, Levinsohn và Pakes nghiên cứu thay thế giữa ô tô khác biệt bằng dữ liệu người tiêu dùng. Liên quan khác biệt sản phẩm, không phải bằng chứng gia nhập tự do ngành ô tô.",
+      "application": "Assess branding, retention and margin erosion from new competition.|Đánh giá thương hiệu, giữ chân khách hàng và xói mòn biên lợi nhuận do cạnh tranh mới.",
+      "criticism": "Entry barriers, multiproduct firms and strategic pricing may invalidate the symmetric textbook benchmark.|Rào cản gia nhập, doanh nghiệp đa sản phẩm và định giá chiến lược có thể làm chuẩn đối xứng không phù hợp.",
+      "publication": "OpenStax — Monopolistic Competition",
+      "url": "https://openstax.org/books/principles-microeconomics-3e/pages/10-1-monopolistic-competition",
+      "sourceType": "secondary",
+      "references": [
+        {
+          "title": "Berry, Levinsohn & Pakes — Differentiated Products Demand Systems (1998 working paper)",
+          "url": "https://www.nber.org/papers/w6481",
+          "type": "Empirical research"
+        }
+      ],
+      "decision": ""
+    },
+    {
+      "id": "cournot",
+      "cat": "micro",
+      "title": "Cournot Competition|Cạnh tranh Cournot",
+      "author": "Antoine Augustin Cournot",
+      "year": 1838,
+      "nobel": null,
+      "summary": "Firms simultaneously choose quantities; aggregate output determines market price.|Doanh nghiệp đồng thời chọn sản lượng; tổng sản lượng quyết định giá.",
+      "mechanism": "Assume homogeneous products, linear inverse demand P=a−b(q1+q2), equal constant marginal costs c and unconstrained capacity. Each firm's output is a best response to its rival.|Giả định sản phẩm đồng nhất, cầu ngược tuyến tính P=a−b(q1+q2), chi phí cận biên c giống nhau và không giới hạn công suất. Sản lượng mỗi bên phản ứng tối ưu với đối thủ.",
+      "formula": "qi=max(0,(a−c−bqj)/(2b)); symmetric qi*=(a−c)/(3b), a>c",
+      "variables": "a=100,b=1,c=20: each produces 80/3≈26.67; total=53.33, price≈46.67; each profit before fixed costs≈711.11. Monopoly output=40.|a=100,b=1,c=20: mỗi bên sản xuất 80/3≈26,67; tổng=53,33, giá≈46,67; lợi nhuận trước định phí≈711,11 mỗi bên. Độc quyền có sản lượng=40.",
+      "evidence": "OpenStax describes strategic interdependence in oligopoly; the numeric equilibrium is theoretical, not an empirical estimate. Identifying real conduct needs data on demand and costs.|OpenStax mô tả phụ thuộc chiến lược trong độc quyền nhóm; cân bằng số là lý thuyết, không phải ước lượng thực nghiệm. Nhận dạng hành vi cần dữ liệu cầu và chi phí.",
+      "application": "Stress-test capacity expansion when competitors also add production.|Kiểm tra kịch bản mở rộng công suất khi đối thủ cũng tăng sản lượng.",
+      "criticism": "Price competition, differentiation, repeated interaction and capacity constraints can change equilibrium.|Cạnh tranh giá, khác biệt sản phẩm, tương tác lặp và hạn chế công suất có thể đổi cân bằng.",
+      "publication": "OpenStax — Oligopoly (context)",
+      "url": "https://openstax.org/books/principles-microeconomics-3e/pages/10-2-oligopoly",
+      "sourceType": "secondary",
+      "references": [],
+      "decision": ""
+    },
+    {
+      "id": "public-goods",
+      "cat": "micro",
+      "title": "Public Goods Theory|Lý thuyết hàng hóa công cộng",
+      "author": "Paul Samuelson",
+      "year": 1954,
+      "nobel": null,
+      "summary": "Pure public goods are nonrival and nonexcludable, creating free-riding incentives.|Hàng hóa công thuần túy không cạnh tranh tiêu dùng và không loại trừ, tạo động lực hưởng lợi miễn phí.",
+      "mechanism": "Everyone consumes the same public-good quantity. At a differentiable interior efficient allocation, sum individual marginal willingness to pay and equate it to marginal resource cost.|Mọi người tiêu dùng cùng lượng hàng hóa công. Tại phân bổ hiệu quả nghiệm nội khả vi, tổng mức sẵn lòng trả cận biên bằng chi phí nguồn lực cận biên.",
+      "formula": "Σᵢ MRSᵢ=MRT; equivalently Σᵢ MBᵢ=MC in money units",
+      "variables": "MB1=12−Q, MB2=8−Q, MC=10: solve 20−2Q=10, giving Q=5, with both marginal benefits positive.|MB1=12−Q, MB2=8−Q, MC=10: giải 20−2Q=10, cho Q=5, cả hai lợi ích cận biên dương.",
+      "evidence": "Samuelson (1954) provides theory, while OpenStax explains free riding. The example is not empirical evidence; actual provision depends on institutions and behavior.|Samuelson (1954) cung cấp lý thuyết, OpenStax giải thích hưởng lợi miễn phí. Ví dụ không phải bằng chứng thực nghiệm; cung ứng thực tế phụ thuộc thể chế và hành vi.",
+      "application": "Evaluate shared infrastructure incentives and distinguish pure public goods from rival common-pool resources.|Đánh giá động lực đầu tư hạ tầng chung và phân biệt hàng hóa công thuần túy với tài nguyên chung có cạnh tranh sử dụng.",
+      "criticism": "Congestion, partial exclusion, heterogeneous preferences and costly taxation complicate efficient provision.|Tắc nghẽn, loại trừ một phần, sở thích khác nhau và chi phí thuế làm phức tạp cung ứng hiệu quả.",
+      "publication": "The Pure Theory of Public Expenditure (1954)",
+      "url": "https://doi.org/10.2307/1925895",
+      "sourceType": "original",
+      "references": [
+        {
+          "title": "OpenStax — Public Goods",
+          "url": "https://openstax.org/books/principles-microeconomics-3e/pages/13-3-public-goods",
+          "type": "Textbook"
+        }
+      ],
+      "decision": ""
     }
   ],
   "prizes": [
