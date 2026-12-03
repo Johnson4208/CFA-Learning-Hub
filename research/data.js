@@ -3807,6 +3807,288 @@ window.CFA_RESEARCH_DATA={
       ],
       "cat": "international",
       "decision": ""
+    },
+    {
+      "id": "ppp",
+      "title": "Purchasing Power Parity (PPP)|Ngang giá sức mua",
+      "author": "Gustav Cassel",
+      "year": 1918,
+      "nobel": null,
+      "summary": "Comparable baskets should have the same common-currency price in the absolute PPP benchmark.|Rổ hàng tương đương có cùng giá theo một đồng tiền trong chuẩn PPP tuyệt đối.",
+      "mechanism": "Define S as domestic currency per foreign currency; an increase is domestic depreciation. Absolute PPP assumes comparable baskets and negligible goods-market frictions. Relative PPP instead predicts constant real exchange rate, linking nominal depreciation to relative inflation. Nontraded goods, productivity and price rigidity can create persistent deviations.|Định nghĩa S là nội tệ trên một đơn vị ngoại tệ; S tăng là nội tệ mất giá. PPP tuyệt đối giả định rổ tương đương và ma sát hàng hóa không đáng kể. PPP tương đối dự đoán tỷ giá thực không đổi, nối mất giá danh nghĩa với lạm phát tương đối. Hàng không giao dịch, năng suất và giá cứng có thể tạo lệch kéo dài.",
+      "formula": "S_PPP=P_d/P_f; q=S P_f/P_d; S₁/S₀=(1+π_d)/(1+π_f) under relative PPP",
+      "variables": "Domestic basket costs 150 and foreign basket 100: S_PPP=1.5. At market S=1.8, q=1.2. With domestic inflation 6% and foreign 2%, relative PPP implies S rises 1.06/1.02−1≈3.92%, not precisely 4%.|Rổ nội địa giá 150, ngoại địa 100: S_PPP=1,5. Tại S thị trường=1,8, q=1,2. Lạm phát nội địa 6%, ngoại địa 2%: PPP tương đối cho S tăng 1,06/1,02−1≈3,92%, không đúng tuyệt đối 4%.",
+      "evidence": "IMF's 2002 PPP review discusses Rogoff's puzzle of volatile real rates and slow reversion; Cashin and McDermott's later cross-country work finds finite deviations for many countries. Mean reversion is model- and sample-dependent, not a short-horizon forecast.|Tổng quan PPP của IMF 2002 bàn câu đố Rogoff về tỷ giá thực biến động và hồi quy chậm; nghiên cứu nhiều nước sau của Cashin và McDermott thấy sai lệch hữu hạn ở nhiều nước. Hồi quy phụ thuộc mô hình và mẫu, không dự báo ngắn hạn.",
+      "application": "Compare real purchasing power and long-run FX valuation scenarios; use matched baskets and consistent currencies.|So sức mua thực và kịch bản định giá ngoại tệ dài hạn; dùng rổ và tiền tệ nhất quán.",
+      "criticism": "Nontraded goods, taxes, tariffs, differing CPI baskets and Balassa–Samuelson effects limit absolute and relative PPP.|Hàng không giao dịch, thuế, thuế quan, rổ CPI khác và hiệu ứng Balassa–Samuelson hạn chế PPP tuyệt đối và tương đối.",
+      "publication": "IMF (2002), Purchasing Power Parity and the Real Exchange Rate",
+      "url": "https://www.elibrary.imf.org/abstract/journals/024/2002/002/article-A005-en.xml",
+      "sourceType": "secondary",
+      "references": [
+        {
+          "title": "Cashin & McDermott — Parity Reversion in Real Exchange Rates",
+          "url": "https://www.imf.org/en/publications/wp/issues/2016/12/30/parity-reversion-in-real-exchange-rates-fast-slow-or-not-at-all-17519",
+          "type": "Cross-country study"
+        }
+      ],
+      "related": [
+        "cip",
+        "uip",
+        "quantity-money"
+      ],
+      "cat": "international",
+      "decision": ""
+    },
+    {
+      "id": "cip",
+      "title": "Covered Interest Parity (CIP)|Ngang giá lãi suất có phòng hộ",
+      "author": "John Maynard Keynes; international finance researchers",
+      "year": 1923,
+      "nobel": null,
+      "summary": "Comparable domestic and currency-hedged foreign investments have equal returns in a frictionless no-arbitrage benchmark.|Đầu tư nội địa và đầu tư ngoại tệ đã phòng hộ tương đương có lợi suất bằng nhau trong chuẩn không arbitrage không ma sát.",
+      "mechanism": "Use S and F in domestic currency per foreign currency. Convert one domestic unit into 1/S foreign units, invest at the foreign rate and lock the conversion back with a forward. Compare the covered domestic payoff with domestic investing for equal maturity, credit quality and accessible funding. Observed cross-currency bases reflect financing and balance-sheet frictions.|Dùng S và F theo nội tệ trên ngoại tệ. Đổi một nội tệ thành 1/S ngoại tệ, đầu tư theo lãi ngoại rồi khóa tỷ giá đổi về bằng kỳ hạn. So khoản thu nội tệ đã phòng hộ với đầu tư nội địa cùng kỳ hạn, chất lượng tín dụng và khả năng tài trợ. Basis quan sát phản ánh ma sát tài trợ và bảng cân đối.",
+      "formula": "(1+i_d)=(F/S)(1+i_f); F*=S(1+i_d)/(1+i_f)",
+      "variables": "S=150, annual domestic rate 5%, foreign 2%: F*=154.4118. At quoted F=155, covered foreign gross return=(155/150)×1.02=1.054, or 5.4%; difference from domestic is +.4 pp before costs and constraints. Not an executable risk-free profit guarantee.|S=150, lãi nội địa năm 5%, ngoại 2%: F*=154,4118. Nếu F niêm yết=155, lợi suất gộp ngoại đã phòng hộ=(155/150)×1,02=1,054, hay 5,4%; chênh nội địa +0,4 điểm % trước chi phí và ràng buộc. Không bảo đảm lợi nhuận phi rủi ro thực thi.",
+      "evidence": "Borio et al. (BIS 2016) discuss persistent dollar cross-currency basis after the global financial crisis and link deviations to hedging demand and costly balance sheets.|Borio và cộng sự (BIS 2016) bàn basis chéo đồng USD kéo dài sau khủng hoảng tài chính toàn cầu và liên hệ sai lệch với cầu phòng hộ, chi phí bảng cân đối.",
+      "application": "Compare hedged foreign-bond returns and funding costs with maturity-matched domestic instruments; check quote direction, compounding and collateral.|So lợi suất trái phiếu ngoại phòng hộ và chi phí vốn với công cụ nội địa cùng kỳ hạn; kiểm tra chiều báo giá, ghép lãi và tài sản bảo đảm.",
+      "criticism": "Bid–ask spreads, funding access, margin, credit and balance-sheet costs can prevent apparent deviations from being exploitable.|Spread mua bán, tiếp cận vốn, ký quỹ, tín dụng và chi phí bảng cân đối có thể ngăn khai thác lệch biểu kiến.",
+      "publication": "Borio et al. (2016), Covered interest parity lost: understanding the cross-currency basis",
+      "url": "https://www.bis.org/publications/qr-201609/covered-interest-parity-lost-understanding-cross-currency-basis",
+      "sourceType": "secondary",
+      "references": [
+        {
+          "title": "BIS Working Paper 590 — FX hedging demand and costly balance sheets",
+          "url": "https://www.bis.org/publications/working-paper-590-failure-covered-interest-parity-fx-hedging-demand-and-costly-balance-sheets",
+          "type": "Research study"
+        }
+      ],
+      "related": [
+        "uip",
+        "term-structure",
+        "market-funding-liquidity"
+      ],
+      "cat": "international",
+      "decision": ""
+    },
+    {
+      "id": "uip",
+      "title": "Uncovered Interest Parity (UIP)|Ngang giá lãi suất không phòng hộ",
+      "author": "Eugene Fama; international asset-pricing researchers",
+      "year": 1984,
+      "nobel": null,
+      "summary": "Under risk neutrality and model-consistent expectations, expected unhedged foreign returns equal comparable domestic returns.|Dưới trung lập rủi ro và kỳ vọng nhất quán mô hình, lợi suất ngoại không phòng hộ kỳ vọng bằng lợi suất nội tương đương.",
+      "mechanism": "Unlike CIP, the future spot rate is uncertain, not locked by a contract. With S domestic per foreign, risk-neutral expected foreign-currency conversion implies expected domestic depreciation when domestic interest exceeds foreign. Risk premiums and forecast errors can break the benchmark. A forward rate is not automatically an unbiased forecast.|Khác CIP, tỷ giá giao ngay tương lai bất định, không khóa bằng hợp đồng. Với S nội tệ trên ngoại tệ, đổi ngoại tệ kỳ vọng trung lập rủi ro hàm ý nội tệ mất giá kỳ vọng khi lãi nội cao hơn ngoại. Phần bù rủi ro và sai số dự báo có thể phá chuẩn. Tỷ giá kỳ hạn không tự là dự báo không chệch.",
+      "formula": "Eₜ[S₁]/S₀=(1+i_d)/(1+i_f); realized foreign return=(S₁/S₀)(1+i_f)−1",
+      "variables": "S₀=150, i_d=5%, i_f=2% imply E[S₁]=154.4118 under UIP. If realized S₁=145, foreign investment returns −1.4% in domestic currency, not the benchmark 5%.|S₀=150, i_d=5%, i_f=2% cho E[S₁]=154,4118 theo UIP. Nếu S₁ thực=145, đầu tư ngoại cho −1,4% theo nội tệ, không phải chuẩn 5%.",
+      "evidence": "The forward-discount puzzle reviewed in Forward Bias, Uncovered Interest Parity and Related Puzzles traces empirical departures to Fama (1984). Risk-premium variation and expectations are competing explanations; empirical coefficients vary with period and specification.|Câu đố forward discount được tổng quan Forward Bias, Uncovered Interest Parity and Related Puzzles truy về sai lệch thực nghiệm Fama (1984). Phần bù biến đổi và kỳ vọng là giải thích cạnh tranh; hệ số thực nghiệm đổi theo giai đoạn và đặc tả.",
+      "application": "Evaluate carry exposure and unhedged foreign-asset returns under exchange-rate scenarios, separately from covered returns.|Đánh giá phơi nhiễm carry và lợi suất tài sản ngoại không phòng hộ theo kịch bản tỷ giá, riêng với lợi suất phòng hộ.",
+      "criticism": "Exchange-rate risk, rare events, risk premiums and estimation errors matter. The equality is not riskless arbitrage or a guaranteed forecast.|Rủi ro tỷ giá, sự kiện hiếm, phần bù và sai số ước lượng quan trọng. Đẳng thức không phải arbitrage phi rủi ro hay dự báo bảo đảm.",
+      "publication": "Forward Bias, Uncovered Interest Parity and Related Puzzles",
+      "url": "https://escholarship.org/uc/item/1778z416",
+      "sourceType": "secondary",
+      "references": [
+        {
+          "title": "FRASER — Incomplete Information Processing: A Solution to the Forward Discount Puzzle",
+          "url": "https://fraser.stlouisfed.org/title/working-papers-federal-reserve-bank-san-francisco-7038/incomplete-information-processing-639752/fulltext",
+          "type": "Research study"
+        }
+      ],
+      "related": [
+        "cip",
+        "ppp",
+        "rational-expectations",
+        "consumption-capm"
+      ],
+      "cat": "international",
+      "decision": ""
+    },
+    {
+      "id": "mundell-fleming",
+      "title": "Mundell–Fleming Model|Mô hình Mundell–Fleming",
+      "author": "Robert Mundell; Marcus Fleming",
+      "year": 1962,
+      "nobel": 1999,
+      "summary": "Exchange-rate regimes and capital mobility shape the short-run effectiveness of fiscal and monetary policy in an open economy.|Chế độ tỷ giá và di chuyển vốn định hình hiệu lực ngắn hạn tài khóa và tiền tệ trong nền kinh tế mở.",
+      "mechanism": "In a small open economy with fixed prices, perfect capital mobility and static expectations, the interest rate equals the world rate. Under floating rates a monetary expansion can depreciate the currency and raise net exports; fiscal expansion is offset through appreciation in the textbook limiting case. Under a credible fixed rate, reserve intervention adjusts money supply, so independent monetary policy is ineffective while fiscal expansion can raise output.|Trong nền kinh tế mở nhỏ giá cố định, vốn di chuyển hoàn hảo và kỳ vọng tĩnh, lãi bằng lãi thế giới. Tỷ giá thả nổi: mở rộng tiền có thể làm nội tệ mất giá và tăng xuất khẩu ròng; mở rộng tài khóa bị triệt qua lên giá trong trường hợp giới hạn giáo khoa. Tỷ giá cố định đáng tin: can thiệp dự trữ điều chỉnh cung tiền nên tiền tệ độc lập không hiệu lực, tài khóa có thể tăng sản lượng.",
+      "formula": "Illustrative IS*: Y=100+G+10q; LM*: M/P=.5Y−10i*; q higher means real depreciation",
+      "variables": "Set i*=2 in percentage points, G=20 and M/P=60. LM implies Y=160; IS implies q=4. Floating rate, M/P rises to 70: Y=180,q=6. Instead G rises to 30 at original money: Y=160,q=3. q is a stylized index; this is a fixed-price static illustration.|Đặt i*=2 theo điểm %, G=20 và M/P=60. LM cho Y=160; IS cho q=4. Thả nổi, M/P tăng 70: Y=180,q=6. Nếu thay bằng tăng G lên 30 tại tiền gốc: Y=160,q=3. q là chỉ số giản lược; đây là minh họa tĩnh giá cố định.",
+      "evidence": "IMF's unified exposition (1987) and 2024 integrated policy framework discuss extensions to the textbook model, including capital-market frictions. Different regimes and shocks require empirical estimates rather than treating the polar multipliers as universal.|Trình bày thống nhất IMF 1987 và khung chính sách tích hợp 2024 bàn mở rộng mô hình, gồm ma sát thị trường vốn. Chế độ và cú sốc khác cần ước lượng thực nghiệm thay vì coi số nhân cực hạn phổ quát.",
+      "application": "Build macro scenarios linking domestic rates, FX, demand and trade; identify the exchange-rate regime first.|Xây kịch bản nối lãi nội, ngoại tệ, cầu và thương mại; xác định chế độ tỷ giá trước.",
+      "criticism": "Sticky versus flexible prices, imperfect mobility, risk premiums, expectations, FX debt and financial frictions can change the textbook conclusions.|Giá cứng hay linh hoạt, vốn không hoàn hảo, phần bù, kỳ vọng, nợ ngoại tệ và ma sát tài chính có thể đổi kết luận giáo khoa.",
+      "publication": "IMF (1987), The Mundell–Fleming Model: A Quarter Century Later",
+      "url": "https://www.elibrary.imf.org/view/journals/024/1987/003/article-A001-en.xml",
+      "sourceType": "secondary",
+      "references": [
+        {
+          "title": "IMF (2024), An Integrated Policy Framework Diagram",
+          "url": "https://www.elibrary.imf.org/abstract/journals/001/2024/038/article-A001-en.xml",
+          "type": "Modern extension"
+        }
+      ],
+      "related": [
+        "is-lm",
+        "uip",
+        "trilemma",
+        "currency-crisis"
+      ],
+      "cat": "international",
+      "decision": ""
+    },
+    {
+      "id": "trilemma",
+      "title": "Impossible Trinity (Trilemma)|Bộ ba bất khả thi",
+      "author": "Mundell–Fleming; Obstfeld, Shambaugh and Taylor",
+      "year": 1963,
+      "nobel": 1999,
+      "summary": "A country cannot fully sustain a fixed exchange rate, free capital movement and independent monetary policy simultaneously in the textbook benchmark.|Một nước không thể duy trì trọn vẹn tỷ giá cố định, vốn tự do và tiền tệ độc lập cùng lúc trong chuẩn giáo khoa.",
+      "mechanism": "With a credible peg and freely mobile comparable capital, domestic rates are tied to foreign rates under parity assumptions. An independent rate target requires either exchange-rate adjustment or constraints on capital arbitrage. Real-world regimes allow degrees of flexibility and policy autonomy, not only three discrete choices.|Với neo đáng tin và vốn tương đương di chuyển tự do, lãi nội gắn lãi ngoại theo giả định ngang giá. Mục tiêu lãi độc lập cần tỷ giá điều chỉnh hoặc hạn chế arbitrage vốn. Chế độ thực có mức linh hoạt và tự chủ khác nhau, không chỉ ba lựa chọn rời rạc.",
+      "formula": "Ideal peg + zero expected depreciation + zero risk premium ⇒ i_d≈i_f",
+      "variables": "Foreign rate=4%, domestic desired rate=2%. Under a perfectly credible peg and frictionless mobility, the 2 pp differential cannot persist for identical risk instruments without adjustment. Reserves, capital controls or exchange-rate flexibility may absorb pressure, but costs differ.|Lãi ngoại=4%, lãi nội mong muốn=2%. Với neo hoàn toàn đáng tin và vốn không ma sát, chênh 2 điểm % không thể tồn tại cho công cụ cùng rủi ro nếu không điều chỉnh. Dự trữ, kiểm soát vốn hay linh hoạt tỷ giá có thể hấp thụ áp lực, nhưng chi phí khác.",
+      "evidence": "Obstfeld, Shambaugh and Taylor's interwar study tests the historical relationship between exchange-rate regimes, capital controls and monetary autonomy. The IMF's historical regime survey discusses intermediate arrangements.|Nghiên cứu giữa hai thế chiến của Obstfeld, Shambaugh và Taylor kiểm định liên hệ lịch sử chế độ tỷ giá, kiểm soát vốn và tự chủ tiền tệ. Tổng quan chế độ IMF bàn cơ chế trung gian.",
+      "application": "Assess monetary-policy exposure of pegged currencies, reserve needs and financing sensitivity to foreign rates.|Đánh giá phơi nhiễm tiền tệ của đồng neo, nhu cầu dự trữ và độ nhạy tài trợ theo lãi ngoại.",
+      "criticism": "Risk premiums, sterilized intervention, macroprudential policies and partial mobility permit some short-run autonomy; the benchmark does not eliminate all policy discretion.|Phần bù, can thiệp trung hòa, chính sách an toàn vĩ mô và vốn di chuyển một phần cho tự chủ ngắn hạn; chuẩn không loại mọi tùy nghi.",
+      "publication": "IMF (2003), Exchange Rate Regime Choice in Historical Perspective",
+      "url": "https://www.elibrary.imf.org/view/journals/001/2003/160/article-A001-en.xml",
+      "sourceType": "secondary",
+      "references": [
+        {
+          "title": "Obstfeld, Shambaugh & Taylor (2004), Monetary Sovereignty, Exchange Rates and Capital Controls",
+          "url": "https://www.imf.org/External/Pubs/FT/staffp/2003/00-00/ost.pdf",
+          "type": "Historical empirical study"
+        }
+      ],
+      "related": [
+        "mundell-fleming",
+        "cip",
+        "uip",
+        "optimal-currency-area"
+      ],
+      "cat": "international",
+      "decision": ""
+    },
+    {
+      "id": "optimal-currency-area",
+      "title": "Optimal Currency Area (OCA)|Khu vực tiền tệ tối ưu",
+      "author": "Robert Mundell; Ronald McKinnon; Peter Kenen",
+      "year": 1961,
+      "nobel": 1999,
+      "summary": "A shared currency trades lower currency-related frictions against the loss of independent exchange-rate and monetary adjustment.|Tiền chung đánh đổi giảm ma sát tiền tệ với mất điều chỉnh tỷ giá và tiền tệ độc lập.",
+      "mechanism": "Benefits include lower conversion costs and exchange-rate uncertainty. Costs are larger when member economies face asymmetric shocks and have limited labor mobility, wage flexibility or fiscal risk sharing. Openness, diversification and integration may influence both benefits and costs. No universal numeric threshold determines membership.|Lợi ích gồm giảm chi phí đổi tiền và bất định tỷ giá. Chi phí lớn hơn khi thành viên gặp cú sốc bất đối xứng và di chuyển lao động, linh hoạt lương hay chia sẻ rủi ro tài khóa hạn chế. Mở cửa, đa dạng hóa và hội nhập ảnh hưởng cả lợi ích, chi phí. Không có ngưỡng số phổ quát quyết định thành viên.",
+      "formula": "Illustrative net benefit=PV(transaction and uncertainty savings)−PV(adjustment and transition costs)",
+      "variables": "Assume comparable present-value savings=12 and adjustment plus transition costs=9: net benefit=3. With asymmetric-shock costs rising to 15, net=−3. These are hypothetical inputs, not a measured assessment of any currency union.|Giả định hiện giá tiết kiệm=12 và chi phí điều chỉnh cộng chuyển tiếp=9: ròng=3. Nếu chi phí cú sốc bất đối xứng tăng lên 15, ròng=−3. Đầu vào giả định, không đánh giá đo được liên minh nào.",
+      "evidence": "The IMF's survey of optimum currency areas examines factor mobility, openness and fiscal transfers and notes limitations of simple criteria. Real union evaluations need empirical estimates of shocks, mobility, integration and adjustment costs.|Tổng quan IMF về khu vực tối ưu xét di chuyển nhân tố, mở cửa và chuyển giao tài khóa, nêu hạn chế tiêu chí đơn giản. Đánh giá liên minh thực cần ước lượng cú sốc, di chuyển, hội nhập và chi phí điều chỉnh.",
+      "application": "Analyze regional revenue, sovereign risk and currency-mismatch exposure under a common monetary policy.|Phân tích doanh thu vùng, rủi ro chính phủ và lệch tiền tệ dưới chính sách tiền chung.",
+      "criticism": "Integration can change shock correlation and trade endogenously; political and institutional arrangements matter. Stability, efficiency and distribution are distinct evaluation criteria.|Hội nhập có thể đổi tương quan cú sốc và thương mại nội sinh; thể chế và chính trị quan trọng. Ổn định, hiệu quả và phân phối là tiêu chí riêng.",
+      "publication": "IMF (1975), The Theory of Optimum Currency Areas: A Survey",
+      "url": "https://www.elibrary.imf.org/view/journals/024/1975/002/article-A004-en.xml",
+      "sourceType": "secondary",
+      "references": [
+        {
+          "title": "IMF (1997), A Model of an Optimum Currency Area",
+          "url": "https://www.elibrary.imf.org/view/journals/001/1997/076/article-A001-en.xml",
+          "type": "Theoretical extension"
+        },
+        {
+          "title": "IMF — Exchange Rate Regime Choice",
+          "url": "https://www.elibrary.imf.org/view/journals/001/2003/160/article-A001-en.xml",
+          "type": "Historical context"
+        }
+      ],
+      "related": [
+        "trilemma",
+        "mundell-fleming",
+        "comparative"
+      ],
+      "cat": "international",
+      "decision": ""
+    },
+    {
+      "id": "j-curve",
+      "title": "J-Curve Effect|Hiệu ứng đường cong J",
+      "author": "Stephen Magee; exchange-rate adjustment research",
+      "year": 1973,
+      "nobel": null,
+      "summary": "A depreciation may initially worsen the trade balance before improving it as quantities and contracts adjust.|Mất giá có thể ban đầu làm xấu cán cân thương mại rồi cải thiện khi lượng và hợp đồng điều chỉnh.",
+      "mechanism": "With domestic currency per foreign currency S, assume exports priced in domestic currency and imports in foreign currency. A depreciation raises domestic import costs immediately when quantities are fixed. Over time, quantities may respond to relative prices, improving the balance if demand responses are sufficient. Invoice currency and pass-through affect the initial sign.|Với S nội tệ trên ngoại tệ, giả định xuất khẩu định giá nội tệ, nhập khẩu định giá ngoại tệ. Mất giá tăng chi phí nhập nội tệ ngay khi lượng cố định. Theo thời gian, lượng có thể phản ứng giá tương đối, cải thiện cán cân nếu cầu đủ nhạy. Tiền lập hóa đơn và truyền dẫn ảnh hưởng dấu ban đầu.",
+      "formula": "TB=p_x X−S p_m* M (domestic currency)",
+      "variables": "Initially S=1, p_x=p_m*=1, X=M=100: TB=0. S rises to 1.1 with quantities fixed: TB=−10. Later X=112,M=90 at unchanged prices and S=1.1: TB=13. This sequence is hypothetical, not a predicted adjustment timeline.|Ban đầu S=1, p_x=p_m*=1, X=M=100: TB=0. S tăng 1,1 giữ lượng: TB=−10. Sau X=112,M=90 giữ giá và S=1,1: TB=13. Chuỗi giả định, không dự báo thời gian điều chỉnh.",
+      "evidence": "IMF (2016) reviews mixed evidence: Bayoumi and Faruqee find results consistent with delayed adjustment, whereas Rose and Yellen do not find support for a J-curve in their study. The pattern is not universal.|IMF 2016 tổng quan bằng chứng hỗn hợp: Bayoumi và Faruqee thấy phù hợp điều chỉnh trễ, còn Rose và Yellen không tìm hỗ trợ đường J trong nghiên cứu. Mẫu không phổ quát.",
+      "application": "Model contract repricing, imported input costs and volume elasticity separately when forecasting exporter and importer cash flows.|Mô hình định giá lại hợp đồng, chi phí đầu vào nhập và co giãn lượng riêng khi dự báo dòng tiền xuất nhập.",
+      "criticism": "Pass-through, pricing currency, initial balance, supply capacity and global value chains can change the path or prevent improvement.|Truyền dẫn, tiền định giá, cán cân ban đầu, năng lực cung và chuỗi giá trị có thể đổi quỹ đạo hoặc ngăn cải thiện.",
+      "publication": "IMF (2016), External Adjustment in Oil Exporters",
+      "url": "https://www.elibrary.imf.org/view/journals/001/2016/107/article-A001-en.xml",
+      "sourceType": "secondary",
+      "references": [],
+      "related": [
+        "marshall-lerner",
+        "ppp",
+        "mundell-fleming"
+      ],
+      "cat": "international",
+      "decision": ""
+    },
+    {
+      "id": "marshall-lerner",
+      "title": "Marshall–Lerner Condition|Điều kiện Marshall–Lerner",
+      "author": "Alfred Marshall; Abba Lerner",
+      "year": 1944,
+      "nobel": null,
+      "summary": "With initial trade balance and standard price assumptions, depreciation improves the trade balance locally if the sum of absolute export and import demand elasticities exceeds one.|Với cán cân ban đầu cân bằng và giả định giá chuẩn, mất giá cải thiện cán cân cục bộ nếu tổng trị tuyệt đối co giãn cầu xuất và nhập lớn hơn một.",
+      "mechanism": "Assume export prices fixed in domestic currency, import prices fixed in foreign currency, full pass-through to buyers, initial balanced trade and sufficient supply. A small depreciation raises export volume and reduces import volume but increases domestic unit import price. The volume effects must exceed the price effect.|Giả định giá xuất cố định nội tệ, giá nhập cố định ngoại tệ, truyền dẫn đầy đủ đến người mua, thương mại ban đầu cân bằng và cung đủ. Mất giá nhỏ tăng lượng xuất và giảm lượng nhập nhưng tăng giá nhập đơn vị nội tệ. Tác động lượng phải vượt tác động giá.",
+      "formula": "At balanced trade: dTB≈V(η_x+η_m−1)dS/S; η_x,η_m≥0",
+      "variables": "Initial export/import value V=100 each, small depreciation 2%, elasticities .7 and .6: first-order dTB≈100×(.7+.6−1)×.02=.6. If elasticities .2 and .3, dTB≈−1. These are local approximations, not exact large-shock predictions.|Giá trị xuất/nhập ban đầu V=100 mỗi bên, mất giá nhỏ 2%, co giãn 0,7 và 0,6: dTB bậc nhất≈0,6. Nếu co giãn 0,2 và 0,3, dTB≈−1. Đây là xấp xỉ cục bộ, không dự báo chính xác cú sốc lớn.",
+      "evidence": "IMF (2016) reports Leigh et al. (2015) find conditions consistent with improvement for much but not all of a broad country sample. Elasticities differ by product and adjustment horizon.|IMF 2016 nêu Leigh và cộng sự 2015 thấy điều kiện phù hợp cải thiện ở phần lớn nhưng không toàn bộ mẫu nhiều nước. Co giãn khác theo sản phẩm và kỳ điều chỉnh.",
+      "application": "Stress-test trade balance and sector revenues using short- and long-run volume sensitivities, not depreciation alone.|Kiểm tra cán cân và doanh thu ngành bằng độ nhạy lượng ngắn, dài hạn, không chỉ mất giá.",
+      "criticism": "Initial imbalance, partial pass-through, endogenous prices, supply constraints and income responses change the formula. Do not apply the balanced-trade threshold mechanically.|Mất cân đối ban đầu, truyền dẫn một phần, giá nội sinh, giới hạn cung và phản ứng thu nhập đổi công thức. Không áp ngưỡng cân bằng máy móc.",
+      "publication": "IMF (2016), External Adjustment in Oil Exporters",
+      "url": "https://www.elibrary.imf.org/view/journals/001/2016/107/article-A001-en.xml",
+      "sourceType": "secondary",
+      "references": [],
+      "related": [
+        "j-curve",
+        "elasticity",
+        "mundell-fleming"
+      ],
+      "cat": "international",
+      "decision": ""
+    },
+    {
+      "id": "currency-crisis",
+      "title": "Currency Crisis Theory|Lý thuyết khủng hoảng tiền tệ",
+      "author": "Paul Krugman; Maurice Obstfeld; later balance-sheet models",
+      "year": 1979,
+      "nobel": null,
+      "summary": "Currency crises can reflect inconsistent policies, self-fulfilling expectations or amplification through foreign-currency liabilities.|Khủng hoảng tiền tệ có thể phản ánh chính sách không nhất quán, kỳ vọng tự thực hiện hoặc khuếch đại qua nợ ngoại tệ.",
+      "mechanism": "First-generation models emphasize reserve loss under incompatible domestic credit and fixed exchange-rate policies. Second-generation models emphasize government's trade-off between peg defense and other objectives, allowing multiple equilibria. Third-generation models emphasize balance-sheet mismatches, capital flows and financial distress. These mechanisms may coexist.|Mô hình thế hệ một nhấn mạnh mất dự trữ dưới tín dụng nội và neo tỷ giá không tương thích. Thế hệ hai nhấn mạnh đánh đổi chính phủ giữa bảo vệ neo và mục tiêu khác, cho đa cân bằng. Thế hệ ba nhấn mạnh lệch bảng cân đối, dòng vốn và kiệt quệ. Các cơ chế có thể đồng tồn tại.",
+      "formula": "Domestic value of FX debt=D_f×S; illustrative reserve change=net FX inflows−net FX outflows",
+      "variables": "A firm owes 100 foreign units; S rises from 1 to 1.3, raising domestic debt value 100→130 (+30%) absent hedges or repayment. If reserves=50 and net outflow=5 per month, mechanical exhaustion time=10 months at constant flows; actual crises can occur earlier or not at all.|Doanh nghiệp nợ 100 ngoại tệ; S tăng 1 lên 1,3, nợ nội tệ 100→130 (+30%) nếu không phòng hộ hay trả nợ. Dự trữ=50, dòng ra ròng=5/tháng, thời gian cạn cơ học=10 tháng nếu dòng cố định; khủng hoảng thực có thể sớm hơn hoặc không xảy ra.",
+      "evidence": "IMF Leading Indicators of Currency Crises (1998) examines warning indicators; later IMF comparative and crisis surveys discuss differing mechanisms and limited predictive performance. Indicators are probabilistic, not a crisis countdown.|IMF Leading Indicators of Currency Crises 1998 xét chỉ báo cảnh báo; tổng quan và nghiên cứu so sánh sau bàn cơ chế khác nhau và giới hạn dự báo. Chỉ báo mang tính xác suất, không đếm ngược khủng hoảng.",
+      "application": "Assess currency mismatches, reserve adequacy, rollover risk, hedging and liquidity under adverse scenarios.|Đánh giá lệch tiền tệ, đủ dự trữ, rủi ro đảo nợ, phòng hộ và thanh khoản dưới kịch bản xấu.",
+      "criticism": "Policy responses, contingent credit lines, capital controls, expectations and measurement uncertainty change outcomes. Reserve or debt ratios alone cannot establish a crisis probability.|Phản ứng chính sách, hạn mức tín dụng dự phòng, kiểm soát vốn, kỳ vọng và bất định đo đổi kết quả. Chỉ tỷ lệ dự trữ hay nợ không xác lập xác suất khủng hoảng.",
+      "publication": "Krugman (1979), A Model of Balance-of-Payments Crises",
+      "url": "https://stonecenter.gc.cuny.edu/publications/a-model-of-balance-of-payment-crises/",
+      "sourceType": "original",
+      "references": [
+        {
+          "title": "IMF (1998), Leading Indicators of Currency Crises",
+          "url": "https://www.elibrary.imf.org/view/journals/024/1998/004/article-A001-en.xml",
+          "type": "Empirical study"
+        },
+        {
+          "title": "IMF (2013), Financial Crises: Explanations, Types, and Implications",
+          "url": "https://www.elibrary.imf.org/abstract/journals/001/2013/028/article-A001-en.xml",
+          "type": "Research review"
+        }
+      ],
+      "related": [
+        "trilemma",
+        "mundell-fleming",
+        "financial-accelerator",
+        "debt-deflation",
+        "market-funding-liquidity"
+      ],
+      "cat": "international",
+      "decision": ""
     }
   ],
   "prizes": [
@@ -3935,6 +4217,13 @@ window.CFA_RESEARCH_DATA={
       "title": "A new method to determine the value of derivatives|Phương pháp mới xác định giá trị công cụ phái sinh",
       "topic": "bsm",
       "url": "https://www.nobelprize.org/prizes/economic-sciences/1997/summary/"
+    },
+    {
+      "year": 1999,
+      "authors": "Robert A. Mundell",
+      "title": "Monetary and fiscal policy under different exchange rate regimes and optimum currency areas|Chính sách tiền tệ và tài khóa dưới các chế độ tỷ giá và khu vực tiền tệ tối ưu",
+      "topic": "mundell-fleming",
+      "url": "https://www.nobelprize.org/prizes/economic-sciences/1999/summary/"
     },
     {
       "year": 2001,
