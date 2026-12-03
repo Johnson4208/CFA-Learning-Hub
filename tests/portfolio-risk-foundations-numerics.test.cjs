@@ -69,10 +69,10 @@ const standalone=qs.find(q=>q.id==='p1-q26').question;assert.ok(standalone.inclu
 // Source inventory and emitted formulas: physical pages, every LOS and no invented academic approval.
 const inv=JSON.parse(read('curriculum/portfolio-source-map-2027.json'));
 assert.deepEqual(inv.modules.map(m=>m.outcomeCount),[7,9,6,8,3,7]);assert.equal(inv.modules.reduce((n,m)=>n+m.outcomeCount,0),40);
-assert.equal(inv.modules.filter(m=>m.lesson).length,4);assert.equal(inv.modules.filter(m=>m.lesson).reduce((n,m)=>n+m.outcomeCount,0),30);
+assert.equal(inv.modules.filter(m=>m.lesson).length,6);assert.equal(inv.modules.filter(m=>m.lesson).reduce((n,m)=>n+m.outcomeCount,0),40);
 assert.deepEqual(Array.from(mods[0].outcomes.map(o=>o.pdfPage)),[27,27,27,27,27,27,27]);
 assert.deepEqual(Array.from(mods[1].outcomes.map(o=>o.pdfPage)),[27,27,27,27,27,28,28,28,28]);
 for(const m of mods){assert.equal(m.course,'portfolio');assert.ok(read('index.html').includes('curriculum/'+m.id+'.js'));
  for(const f of m.formulas){const h=c.window.CFA_TEXTBOOK.formatEquation(f.eq);assert.ok(h.startsWith('<math '));assert.ok(!h.includes('frac('),f.id);assert.ok(!h.includes('<mi>sqrt</mi>'),f.id);assert.ok(!h.includes('<mo>̄</mo>'),f.id);if(['p1-vol-f','p1-cal-vol-f','p1-fx-vol-f','p2-mix-vol-f'].includes(f.id))assert.ok(h.includes('<mfrac>')&&h.includes('<msup>'),f.id);}
  for(const o of m.outcomes){assert.ok(o.examples.length);assert.equal(o.questions.length,4);assert.equal(o.status.academic,'not-independently-reviewed');}}
-console.log('PASS 35 numerical answers; sample/probability moments, paired covariance, direct portfolio risk, correlation endpoints, GMV constraints/degeneracy, utility optimality, exact FX return/first-order volatility, levered funding, raw/excess intercepts, beta/factor variance, CAPM and Sharpe/Treynor/Jensen/M² unit checks; First two Portfolio module numerics retained; inventory now 4/6 modules, 30/40 internal outcome mappings.');
+console.log('PASS 35 numerical answers; sample/probability moments, paired covariance, direct portfolio risk, correlation endpoints, GMV constraints/degeneracy, utility optimality, exact FX return/first-order volatility, levered funding, raw/excess intercepts, beta/factor variance, CAPM and Sharpe/Treynor/Jensen/M² unit checks; First two Portfolio module numerics retained; inventory now 6/6 modules, 40/40 internal outcome mappings.');

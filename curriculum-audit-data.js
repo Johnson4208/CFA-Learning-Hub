@@ -760,16 +760,16 @@ window.CFA_CURRICULUM_AUDIT={
         {
           "key": "portfolio-behavior",
           "title": "Tài chính hành vi|Behavioral finance",
-          "status": "partial",
-          "unit": "wealth-risk",
-          "next": "Tách cognitive errors, emotional biases và mitigation.|Separate cognitive errors, emotional biases and mitigation."
+          "status": "developed",
+          "unit": "behavioral-biases-individuals",
+          "next": "Đã phát triển nhận diện thiên kiến, kiểm soát và cơ chế thị trường; chưa kiểm định học thuật độc lập.|Bias diagnosis, controls and market mechanisms developed; independent academic review pending."
         },
         {
           "key": "portfolio-governance",
           "title": "Quản trị rủi ro|Risk governance",
-          "status": "partial",
-          "unit": "rebalancing",
-          "next": "Thêm risk budgeting, governance, financial/nonfinancial risk.|Develop risk budgeting, governance and risk categories."
+          "status": "developed",
+          "unit": "introduction-risk-management",
+          "next": "Đã phát triển khung quản trị, tolerance, budget và phương án xử lý; chưa kiểm định học thuật độc lập.|Framework, tolerance, budgeting and risk responses developed; independent academic review pending."
         }
       ]
     }
@@ -782,5 +782,5 @@ window.CFA_CURRICULUM_AUDIT={
     "psm": "https://www.cfainstitute.org/programs/cfa-program/candidate-resources/practical-skills-modules",
     "errata": "https://www.cfainstitute.org/programs/candidate-resources/submit-errata"
   },
-  "stage": "batch-89"
+  "stage": "batch-91"
 };

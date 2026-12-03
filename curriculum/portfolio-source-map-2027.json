@@ -2,7 +2,7 @@
   "year": 2027,
   "level": "I",
   "checkedOn": "2026-12-03",
-  "scope": "First 4 of 6 dedicated Portfolio Construction modules developed through Batch89; 30 of 40 original outcome paraphrases internally mapped. Internal mapping is not independent academic validation, full-course exam readiness or Level II/III completion. Five legacy overview lessons remain for continuity.",
+  "scope": "All 6 dedicated Portfolio Construction modules developed through Batch91; 40 of 40 original outcome paraphrases internally mapped. Internal editorial development is not independent academic validation, full-course exam readiness or Level II/III completion. Five legacy overview lessons remain for continuity.",
   "sources": {
     "outline": {
       "title": "2027 Level I Topic Outline",
@@ -17,7 +17,7 @@
       "sourceType": "official-current-linked-errata",
       "checkedOn": "2026-12-03",
       "pages": 47,
-      "useNote": "Physical p45: Part I covariance cross product and Planning thresholds applied to original teaching; Planning uses return >=5%, volatility <=10%. Pending Risk Management records local Treasury4%, FX9%, FTSE13.2%. No Overview or Part II entry found; absence is not validation."
+      "useNote": "Physical p45: Part I covariance cross product, Planning >=5% return/<=10% volatility, and Risk Management local Treasury4%/FX9%/FTSE13.2% distinctions applied. No Part II, Overview or Behavioral entry found; absence is not validation."
     }
   },
   "modules": [
@@ -128,8 +128,16 @@
         "outline",
         "errata"
       ],
-      "development": "pending-dedicated-development",
-      "legacyOverview": "wealth-risk"
+      "development": "developed-and-internally-mapped",
+      "legacyOverview": "wealth-risk",
+      "lesson": "behavioral-biases-individuals",
+      "outcomePages": [
+        28,
+        28,
+        28
+      ],
+      "background2026": "https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/the-behavioral-biases-of-individuals",
+      "backgroundUse": "2026 conceptual background; 2027 scope and December errata checked separately. Original numerical illustrations are enrichment for descriptive outcomes."
     },
     {
       "position": 6,
@@ -140,8 +148,20 @@
         "outline",
         "errata"
       ],
-      "development": "pending-dedicated-development",
-      "legacyOverview": "rebalancing"
+      "development": "developed-and-internally-mapped",
+      "legacyOverview": "rebalancing",
+      "lesson": "introduction-risk-management",
+      "outcomePages": [
+        28,
+        28,
+        28,
+        28,
+        28,
+        28,
+        28
+      ],
+      "background2026": "https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/introduction-risk-management",
+      "backgroundUse": "2026 conceptual background; 2027 scope and December errata checked separately. Original numerical illustrations are enrichment for descriptive outcomes."
     }
   ],
   "errataChecks": [
@@ -163,7 +183,7 @@
       "modulePosition": 6,
       "sourcePage": 45,
       "correction": "Risk example local Treasury volatility 4%, FX volatility 9%, FTSE volatility 13.2%; do not treat 11% sterling return volatility as local Treasury volatility.",
-      "development": "recorded-for-pending-authorship"
+      "development": "applied-to-original-teaching; local and converted volatility distinguished; original numerical case uses different inputs, no official question reproduced"
     }
   ]
 }
