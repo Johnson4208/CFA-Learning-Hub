@@ -40,6 +40,7 @@ async function main(){
   await research.locator('.er-chip[data-cat="all"]').click();
   await search.fill('monopoly');
   await research.locator('.er-result[data-topic="monopoly"]').click();
+  if(viewport.width>=1200)assert.equal(await research.locator('.er-content').evaluate(el=>el.scrollTop),0,'selected topic starts at top');
   await research.locator('[data-tab="model"]').click();
   const initial=await research.locator('[data-macro-result]').innerText();
   await research.locator('[data-macro="marginalCost"]').fill('30');
@@ -52,6 +53,20 @@ async function main(){
   await search.fill('');
   await research.locator('.er-chip[data-cat="nobel"]').click();
   assert.match(await research.innerText(),/2026/);
+  const year=research.locator('[data-prize-year]');
+  await year.selectOption('2022');assert.equal(await research.locator('.er-award').count(),1);
+  assert.match(await research.locator('.er-award').innerText(),/2022/);
+  await year.selectOption('all');assert.equal(await research.locator('.er-award').count(),58);
+  if(viewport.width>=1200){
+    const before=await research.locator('.er-sidebar').boundingBox();
+    await research.locator('.er-content').evaluate(el=>el.scrollTop=el.scrollHeight);
+    const after=await research.locator('.er-sidebar').boundingBox();
+    assert.ok(Math.abs(before.y-after.y)<=1,'category rail moved while reading Nobel');
+    assert.ok(await research.locator('.er-content').evaluate(el=>el.scrollTop>0),'reading area must scroll independently');
+    assert.equal(await page.evaluate(()=>window.scrollY),0);
+    const count=await research.locator('.er-category-count').evaluateAll(els=>els.every(el=>getComputedStyle(el).whiteSpace==='nowrap'));
+    assert.ok(count,'category counts must stay on one line');
+  }
   for(const id of ['sen','stiglitz']){const im=research.locator('[data-portrait="'+id+'"] img');await im.scrollIntoViewIfNeeded();await page.waitForFunction(id=>{const im=document.querySelector('#view-research [data-portrait="'+id+'"] img');return im?.complete&&im.naturalWidth>0},id);assert.ok(await research.locator('[data-portrait="'+id+'"] a[href*="creativecommons.org"]').count());}
   await research.locator('[data-mode="compare"]').click();
   assert.equal(await research.locator('select[data-compare]').count(),2);

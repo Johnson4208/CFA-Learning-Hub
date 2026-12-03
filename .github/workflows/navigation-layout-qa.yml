@@ -2,7 +2,7 @@ name: Navigation layout QA
 on:
   push:
     branches: [master]
-    paths: ['index.html','mobile-layout.css','research/research.css','tests/navigation-fit.browser.cjs','.github/workflows/navigation-layout-qa.yml']
+    paths: ['index.html','mobile-layout.css','research/research.css','research/research.js','research/browser-qa.cjs','tests/navigation-fit.browser.cjs','.github/workflows/navigation-layout-qa.yml']
   workflow_dispatch:
 permissions:
   contents: read
@@ -19,4 +19,5 @@ jobs:
       - run: node research/qa.test.cjs
       - run: npm install --no-save --no-package-lock playwright@1.56.1
       - run: npx playwright install --with-deps chromium
+      - run: node research/browser-qa.cjs
       - run: node tests/navigation-fit.browser.cjs
