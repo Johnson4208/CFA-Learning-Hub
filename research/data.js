@@ -3149,6 +3149,382 @@ window.CFA_RESEARCH_DATA={
       ],
       "cat": "game",
       "decision": ""
+    },
+    {
+      "id": "winners-curse",
+      "title": "Winner’s Curse|Lời nguyền người thắng",
+      "author": "John Kagel; Dan Levin; common-value auction research",
+      "year": 1986,
+      "nobel": null,
+      "summary": "Winning a common-value auction can reveal that one's estimate was unusually optimistic.|Thắng đấu giá giá trị chung có thể tiết lộ ước lượng của mình quá lạc quan.",
+      "mechanism": "With a common but uncertain value, bidders receive noisy signals. Conditioning on winning changes the distribution of the value given one's signal; a rational bid accounts for this selection. Actual systematic overpayment is a behavioral outcome, not an inevitable consequence of winning.|Với giá trị chung chưa biết, người đặt nhận tín hiệu nhiễu. Điều kiện thắng làm đổi phân phối giá trị theo tín hiệu riêng; giá hợp lý xét hiệu ứng chọn mẫu này. Trả quá mức có hệ thống là kết quả hành vi, không tất yếu khi thắng.",
+      "formula": "Expected profit given win=E[V | signal,win]−bid−cost",
+      "variables": "Suppose unconditional estimate=120, estimated conditional value given win=95 and bid=110; with zero other cost, conditional expected profit=−15. A bid of 90 would give 5 if the same conditional expectation applied, but changing the bid can also change the winning event and that expectation.|Giả sử ước lượng không điều kiện=120, kỳ vọng có điều kiện thắng=95, đặt giá=110, không chi phí khác: lợi nhuận kỳ vọng=−15. Đặt 90 cho 5 nếu kỳ vọng có điều kiện vẫn thế, nhưng đổi giá có thể đổi sự kiện thắng và kỳ vọng đó.",
+      "evidence": "Kagel and Levin (1986) document judgment errors and deviations in experimental common-value auctions. The estimates depend on auction rules, experience and information.|Kagel và Levin (1986) ghi nhận sai số phán đoán và sai lệch trong thí nghiệm đấu giá giá trị chung. Kết quả tùy quy tắc, kinh nghiệm và thông tin.",
+      "application": "Separate acquisition valuation from competitive bidding pressure; assess the information implied by winning.|Tách định giá mua lại khỏi áp lực cạnh tranh đặt giá; đánh giá thông tin hàm chứa khi thắng.",
+      "criticism": "Private values, different synergies, disclosure and asymmetric signals can change conclusions. Winning alone is not proof of overpayment.|Giá trị riêng, hiệp lực khác nhau, công bố và tín hiệu bất đối xứng có thể đổi kết luận. Chỉ thắng không chứng minh trả quá mức.",
+      "publication": "Kagel & Levin (1986), The Winner's Curse and Public Information in Common Value Auctions",
+      "url": "https://ideas.repec.org/a/aea/aecrev/v76y1986i5p894-920.html",
+      "references": [
+        {
+          "title": "Charness, Levin & Schmeidler (2019), experimental common-value auctions",
+          "url": "https://doi.org/10.1016/j.jet.2018.10.009",
+          "type": "Experimental study"
+        }
+      ],
+      "related": [
+        "auction-theory",
+        "bayesian-games",
+        "overconfidence"
+      ],
+      "cat": "game",
+      "sourceType": "original",
+      "decision": ""
+    },
+    {
+      "id": "matching",
+      "title": "Matching Theory & Deferred Acceptance|Lý thuyết ghép cặp và chấp nhận trì hoãn",
+      "author": "David Gale; Lloyd Shapley; Alvin Roth",
+      "year": 1962,
+      "nobel": 2012,
+      "summary": "Stable matching pairs participants with preferences when prices alone cannot organize allocation.|Ghép cặp ổn định kết nối người tham gia có sở thích khi chỉ giá không tổ chức được phân bổ.",
+      "mechanism": "In one-to-one matching, unmatched proposers apply to their most preferred remaining acceptable partner. Receivers tentatively keep their preferred proposal and reject others. Repeat until no proposals remain. Stability means individual rationality and no blocking pair who both prefer each other to current assignments. Under standard strict preferences the result is proposer-optimal among stable matchings.|Trong ghép một-một, bên đề xuất chưa ghép nộp cho đối tác chấp nhận được ưa thích nhất còn lại. Bên nhận tạm giữ đề xuất ưa thích và từ chối phần còn. Lặp đến hết. Ổn định nghĩa là hợp lý cá nhân và không cặp chặn cùng thích nhau hơn ghép hiện tại. Với sở thích nghiêm ngặt chuẩn, kết quả tối ưu cho bên đề xuất trong các ghép ổn định.",
+      "formula": "Blocking pair (i,j): j ≻ᵢ μ(i) and i ≻ⱼ μ(j)",
+      "variables": "A and B both prefer X then Y; X prefers B then A; Y prefers A then B. Both propose to X; X holds B and rejects A; A proposes to Y. Result A–Y, B–X. A prefers X but X prefers B, so no blocking pair exists.|A và B cùng thích X rồi Y; X thích B rồi A; Y thích A rồi B. Cả hai đề xuất X; X giữ B, từ chối A; A đề xuất Y. Kết quả A–Y, B–X. A thích X nhưng X thích B nên không có cặp chặn.",
+      "evidence": "Roth's historical research identifies deferred-acceptance-like features in medical residency matching. Applications illustrate stable-market design, not a guarantee of fairness under all criteria.|Nghiên cứu lịch sử Roth nhận diện đặc điểm giống chấp nhận trì hoãn trong ghép bác sĩ nội trú. Ứng dụng minh họa thiết kế thị trường ổn định, không bảo đảm công bằng theo mọi tiêu chí.",
+      "application": "Evaluate candidate-role matching, capacity constraints and preferences before implementing allocation rules.|Đánh giá ghép ứng viên–vai trò, sức chứa và sở thích trước khi triển khai quy tắc phân bổ.",
+      "criticism": "Couples, ties, complementarities and quotas complicate existence and strategy-proofness. Stability is distinct from maximizing total numerical welfare.|Cặp đôi, đồng hạng, bổ sung và hạn ngạch làm phức tạp tồn tại và chống thao túng. Ổn định khác tối đa tổng phúc lợi số.",
+      "publication": "Gale & Shapley (1962), College Admissions and the Stability of Marriage",
+      "url": "https://doi.org/10.1080/00029890.1962.11989827",
+      "references": [
+        {
+          "title": "Roth — Nobel biography, medical match",
+          "url": "https://www.nobelprize.org/prizes/economic-sciences/2012/roth/biographical/",
+          "type": "Historical application"
+        },
+        {
+          "title": "Royal Swedish Academy — 2012 prize",
+          "url": "https://www.kva.se/en/news/ekonomipriset-2012-2/",
+          "type": "Official award"
+        }
+      ],
+      "related": [
+        "mechanism-design",
+        "incentive-compatibility",
+        "nash"
+      ],
+      "cat": "game",
+      "sourceType": "original",
+      "decision": ""
+    },
+    {
+      "id": "asymmetric-information",
+      "title": "Asymmetric Information|Thông tin bất cân xứng",
+      "author": "George Akerlof; Michael Spence; Joseph Stiglitz",
+      "year": 1970,
+      "nobel": 2001,
+      "summary": "Different parties possess different payoff-relevant information, changing trade and contractual incentives.|Các bên có thông tin liên quan lợi ích khác nhau, làm đổi giao dịch và động lực hợp đồng.",
+      "mechanism": "Hidden characteristics before contracting may create adverse selection; hidden actions after contracting may create moral hazard. Informed agents can signal and uninformed agents can screen. The umbrella concept includes both mechanisms and does not imply every informational gap destroys trade.|Đặc tính ẩn trước hợp đồng có thể tạo lựa chọn bất lợi; hành động ẩn sau hợp đồng có thể tạo rủi ro đạo đức. Bên có thông tin phát tín hiệu, bên thiếu thông tin sàng lọc. Khái niệm bao gồm cả hai cơ chế và không hàm ý mọi chênh thông tin phá hủy giao dịch.",
+      "formula": "Bayesian expected payoff E[V|I]=Σ p(θ|I)V(θ)",
+      "variables": "Two equally likely asset types are worth 140 and 60, giving pooling value 100 before additional information. A verifiable test identifying the type allows type-specific valuations of 140 and 60. The example ignores test costs, incentives and equilibrium supply changes.|Hai kiểu tài sản đồng xác suất đáng giá 140 và 60, cho giá trị gộp 100 trước thông tin bổ sung. Kiểm định xác minh được kiểu cho định giá riêng 140 và 60. Ví dụ bỏ qua chi phí kiểm định, động lực và đổi cung cân bằng.",
+      "evidence": "Insurance studies reviewed in Beyond Testing report mixed evidence across markets; Chiappori and Salanié study coverage and accident data in French auto insurance. Correlation alone does not separate hidden types from hidden actions.|Các nghiên cứu bảo hiểm trong Beyond Testing ghi nhận bằng chứng hỗn hợp giữa thị trường; Chiappori và Salanié nghiên cứu độ bảo hiểm và tai nạn tại Pháp. Chỉ tương quan không tách kiểu ẩn khỏi hành động ẩn.",
+      "application": "Map who knows what and when in due diligence, underwriting and executive compensation; estimate the value of verifiable disclosure.|Lập bản đồ ai biết gì và khi nào trong thẩm định, cấp bảo hiểm và thưởng quản lý; ước lượng giá trị công bố xác minh được.",
+      "criticism": "Information can be costly, multidimensional and selectively revealed. Private information need not be harmful if contracts or reputation mitigate conflicts.|Thông tin có thể tốn kém, đa chiều và tiết lộ chọn lọc. Thông tin riêng không nhất thiết gây hại nếu hợp đồng hoặc danh tiếng giảm xung đột.",
+      "publication": "Nobel historical survey — asymmetric information",
+      "url": "https://www.nobelprize.org/prizes/themes/the-sveriges-riksbank-prize-in-economic-sciences-in-memory-of-alfred-nobel-1969-2007/",
+      "references": [
+        {
+          "title": "Chiappori & Salanié (2000), Testing for Asymmetric Information in Insurance Markets",
+          "url": "https://doi.org/10.1086/262111",
+          "type": "Empirical study"
+        },
+        {
+          "title": "Beyond Testing: Empirical Models of Insurance Markets",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3092551/",
+          "type": "Empirical review"
+        }
+      ],
+      "related": [
+        "lemons",
+        "signaling",
+        "screening",
+        "moral-hazard",
+        "adverse-selection"
+      ],
+      "cat": "game",
+      "sourceType": "secondary",
+      "decision": ""
+    },
+    {
+      "id": "signaling",
+      "title": "Signaling Theory|Lý thuyết phát tín hiệu",
+      "author": "Michael Spence",
+      "year": 1973,
+      "nobel": 2001,
+      "summary": "Informed parties may choose observable actions that communicate hidden characteristics when incentives support credibility.|Bên có thông tin có thể chọn hành động quan sát được để truyền đặc tính ẩn khi động lực hỗ trợ độ tin cậy.",
+      "mechanism": "In the basic education signaling model, workers know productivity and firms do not. A separating equilibrium can arise if achieving a credential costs high-productivity workers less and wages support self-selection. Education can simultaneously build human capital; signaling does not imply schooling has no productive value.|Trong mô hình tín hiệu giáo dục cơ sở, lao động biết năng suất còn doanh nghiệp không. Cân bằng tách có thể hình thành nếu chứng chỉ ít tốn kém với người năng suất cao và lương hỗ trợ tự chọn. Giáo dục đồng thời có thể tạo vốn nhân lực; tín hiệu không hàm ý học không có giá trị sản xuất.",
+      "formula": "Separating IC: Δw≥c_H and Δw≤c_L, given c_H≤c_L",
+      "variables": "Credential wage premium=20; credential cost high type=10 and low type=30. Net signal gain high=10, low=−10. Both choose intended actions; employer beliefs and wage consistency still need verification to establish equilibrium.|Phần bù lương chứng chỉ=20; chi phí kiểu cao=10, thấp=30. Lợi ích ròng tín hiệu cao=10, thấp=−10. Hai kiểu chọn đúng dự kiến; vẫn cần kiểm tra niềm tin và lương nhất quán để xác lập cân bằng.",
+      "evidence": "Altonji and Pierret examine employer learning using NLSY data and auxiliary assumptions to assess educational signaling. Identification of signaling versus skill formation remains challenging.|Altonji và Pierret xét doanh nghiệp học hỏi bằng NLSY và giả định phụ để đánh giá tín hiệu giáo dục. Nhận dạng tín hiệu so với hình thành kỹ năng vẫn khó.",
+      "application": "Evaluate whether disclosures, certifications or financing decisions are credible given the cost to different issuer types.|Đánh giá công bố, chứng chỉ hay quyết định tài trợ có đáng tin theo chi phí đối với các kiểu tổ chức phát hành khác nhau.",
+      "criticism": "Signals can be mimicked, employers may learn over time, and multiple pooling or separating equilibria can coexist. Costly does not automatically mean credible.|Tín hiệu có thể bị bắt chước, doanh nghiệp học theo thời gian và nhiều cân bằng gộp hoặc tách có thể cùng tồn tại. Tốn kém không tự động đáng tin.",
+      "publication": "Spence (1973), Job Market Signaling",
+      "url": "https://doi.org/10.2307/1882010",
+      "references": [
+        {
+          "title": "Altonji & Pierret — Employer Learning and the Signaling Value of Education",
+          "url": "https://www.nber.org/papers/w5438",
+          "type": "Empirical study"
+        }
+      ],
+      "related": [
+        "asymmetric-information",
+        "screening",
+        "pecking-order",
+        "incentive-compatibility"
+      ],
+      "cat": "game",
+      "sourceType": "original",
+      "decision": ""
+    },
+    {
+      "id": "screening",
+      "title": "Screening & Self-Selection|Sàng lọc và tự lựa chọn",
+      "author": "Michael Rothschild; Joseph Stiglitz",
+      "year": 1976,
+      "nobel": 2001,
+      "summary": "An uninformed party can offer differentiated contracts so informed agents reveal information through their choices.|Bên thiếu thông tin có thể đưa hợp đồng khác nhau để bên có thông tin tiết lộ qua lựa chọn.",
+      "mechanism": "Insurance menus combine premiums and coverage; types with different risks or preferences may sort into different contracts. Incentive constraints require each type to prefer its intended contract; participation requires it to beat the outside option. A feasible menu is not necessarily a competitive equilibrium or profit optimum.|Danh mục bảo hiểm kết hợp phí và mức bảo hiểm; kiểu rủi ro hay sở thích khác có thể tự phân loại. Ràng buộc động lực yêu cầu mỗi kiểu thích hợp đồng dành cho mình; tham gia yêu cầu tốt hơn phương án ngoài. Danh mục khả thi không nhất thiết cân bằng cạnh tranh hay tối ưu lợi nhuận.",
+      "formula": "IC_H: U_H(C_H)≥U_H(C_L); IC_L: U_L(C_L)≥U_L(C_H); IRᵢ: Uᵢ(Cᵢ)≥Uᵢ(out)",
+      "variables": "Illustrative net utilities: high-risk type values comprehensive/basic at 12/8, low-risk at 3/7; outside=0. High selects comprehensive, low selects basic; both participate. Insurer profits and competing offers are not specified.|Lợi ích ròng minh họa: kiểu rủi ro cao định giá toàn diện/cơ bản 12/8, kiểu thấp 3/7; ngoài=0. Cao chọn toàn diện, thấp chọn cơ bản; cả hai tham gia. Chưa xác định lợi nhuận bảo hiểm và đề nghị cạnh tranh.",
+      "evidence": "Rothschild–Stiglitz derive competitive insurance outcomes under private risk information. Later research studies equilibrium existence and empirically tests coverage-risk association, with mixed results.|Rothschild–Stiglitz suy ra kết quả bảo hiểm cạnh tranh dưới thông tin rủi ro riêng. Nghiên cứu sau xét tồn tại cân bằng và kiểm định liên hệ độ bảo hiểm–rủi ro với kết quả hỗn hợp.",
+      "application": "Design differentiated financing terms and evaluate self-selection, profitability and legal constraints.|Thiết kế điều kiện tài trợ khác nhau và đánh giá tự chọn, lợi nhuận, ràng buộc pháp lý.",
+      "criticism": "Multidimensional risk, preferences, exclusivity and competitive entry complicate menus. Screening may distort allocations and need not reveal types perfectly.|Rủi ro đa chiều, sở thích, độc quyền hợp đồng và gia nhập cạnh tranh làm phức tạp danh mục. Sàng lọc có thể làm méo phân bổ và không tiết lộ kiểu hoàn hảo.",
+      "publication": "Rothschild & Stiglitz (1976), Equilibrium in Competitive Insurance Markets",
+      "url": "https://doi.org/10.2307/1885326",
+      "references": [
+        {
+          "title": "Chiappori & Salanié (2000), Testing for Asymmetric Information in Insurance Markets",
+          "url": "https://doi.org/10.1086/262111",
+          "type": "Empirical study"
+        },
+        {
+          "title": "Beyond Testing: Empirical Models of Insurance Markets",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3092551/",
+          "type": "Empirical review"
+        }
+      ],
+      "related": [
+        "asymmetric-information",
+        "signaling",
+        "adverse-selection",
+        "incentive-compatibility"
+      ],
+      "cat": "game",
+      "sourceType": "original",
+      "decision": ""
+    },
+    {
+      "id": "moral-hazard",
+      "title": "Moral Hazard|Rủi ro đạo đức",
+      "author": "Bengt Holmström; insurance and agency researchers",
+      "year": 1979,
+      "nobel": 2016,
+      "summary": "Hidden or imperfectly contractible actions may change after a contract shifts risks or rewards.|Hành động ẩn hoặc khó ghi hợp đồng có thể đổi sau khi hợp đồng chuyển rủi ro hay phần thưởng.",
+      "mechanism": "Insurance can lower the marginal cost of an insured action; delegated managers may choose effort that is costly personally but valuable to owners. Contracts use observable outcomes or signals to balance incentives and risk sharing. Moral hazard is an economic mechanism, not an allegation of dishonesty.|Bảo hiểm có thể giảm chi phí cận biên hành động được bảo hiểm; quản lý ủy quyền có thể chọn nỗ lực tốn kém cá nhân nhưng có giá trị cho chủ. Hợp đồng dùng kết quả hay tín hiệu quan sát được để cân bằng động lực và chia sẻ rủi ro. Rủi ro đạo đức là cơ chế kinh tế, không cáo buộc gian dối.",
+      "formula": "Risk-neutral effort IC: (p_H−p_L)b≥c_H−c_L",
+      "variables": "If high effort raises success probability from .4 to .7 and costs 9 extra, success bonus must be at least 9/.3=30 for weak incentive compatibility. A bonus of 40 yields incremental expected utility 12−9=3. Ignore base pay and risk aversion.|Nếu nỗ lực cao tăng xác suất thành công từ 0,4 lên 0,7 và tốn thêm 9, thưởng thành công tối thiểu 9/0,3=30 để tương thích yếu. Thưởng 40 cho lợi ích tăng kỳ vọng 12−9=3. Bỏ qua lương cơ bản và ngại rủi ro.",
+      "evidence": "Einav and Finkelstein review randomized and quasi-experimental evidence on insurance coverage and health spending. Spending responses do not necessarily imply fraudulent or socially wasteful care.|Einav và Finkelstein tổng quan bằng chứng ngẫu nhiên và bán thực nghiệm về bảo hiểm và chi y tế. Phản ứng chi không nhất thiết là gian lận hay chăm sóc lãng phí xã hội.",
+      "application": "Assess retention, deductibles, performance pay and monitoring; distinguish changes in behavior from selection before contracting.|Đánh giá phần rủi ro giữ lại, khấu trừ, thưởng hiệu suất và giám sát; phân biệt đổi hành vi với chọn lọc trước hợp đồng.",
+      "criticism": "Risk aversion, measurement noise, multitasking and limited liability constrain incentives. Welfare effects require more than observing higher use.|Ngại rủi ro, nhiễu đo, đa nhiệm và trách nhiệm hữu hạn hạn chế động lực. Tác động phúc lợi cần hơn quan sát sử dụng tăng.",
+      "publication": "Holmström (1979), Moral Hazard and Observability",
+      "url": "https://ideas.repec.org/a/rje/bellje/v10y1979ispringp74-91.html",
+      "references": [
+        {
+          "title": "Einav & Finkelstein — Moral Hazard in Health Insurance",
+          "url": "https://www.nber.org/papers/w24055",
+          "type": "Empirical review"
+        }
+      ],
+      "related": [
+        "agency",
+        "principal-agent",
+        "adverse-selection",
+        "contract-theory"
+      ],
+      "cat": "game",
+      "sourceType": "original",
+      "decision": ""
+    },
+    {
+      "id": "adverse-selection",
+      "title": "Adverse Selection|Lựa chọn bất lợi",
+      "author": "George Akerlof; Michael Rothschild; Joseph Stiglitz",
+      "year": 1976,
+      "nobel": 2001,
+      "summary": "Hidden characteristics can lead contract terms to attract a systematically different pool of participants.|Đặc tính ẩn có thể khiến điều kiện hợp đồng thu hút nhóm người tham gia khác có hệ thống.",
+      "mechanism": "A common premium reflects the expected loss of those who enroll, not necessarily the whole population. Lower-risk participants may exit when the premium is high, increasing the remaining pool's expected loss. This differs from moral hazard, where coverage changes actions or utilization after contracting.|Phí chung phản ánh tổn thất kỳ vọng của người tham gia, không nhất thiết toàn dân. Người rủi ro thấp có thể rời khi phí cao, tăng tổn thất kỳ vọng của nhóm còn lại. Khác rủi ro đạo đức, nơi bảo hiểm đổi hành động hay sử dụng sau hợp đồng.",
+      "formula": "Fair pooled premium=Σ wᵢ pᵢ Lᵢ, ignoring loading",
+      "variables": "Equal groups have expected claim costs 20 and 80, so pooled actuarial premium=50. If the low-cost group exits entirely, remaining expected claim cost=80. Exit is assumed; actual willingness to pay also depends on risk aversion and alternatives.|Hai nhóm bằng nhau có chi phí bồi thường kỳ vọng 20 và 80 nên phí gộp=50. Nếu nhóm thấp rời hoàn toàn, chi phí kỳ vọng còn=80. Rời là giả định; mức sẵn trả thực còn phụ thuộc ngại rủi ro và phương án khác.",
+      "evidence": "Chiappori–Salanié and later insurance research report heterogeneous evidence; positive coverage-risk association may arise from selection, moral hazard or both, while offsetting preference heterogeneity can mask selection.|Chiappori–Salanié và nghiên cứu sau ghi nhận bằng chứng khác nhau; liên hệ dương bảo hiểm–rủi ro có thể do chọn lọc, rủi ro đạo đức hoặc cả hai, trong khi khác biệt sở thích có thể che chọn lọc.",
+      "application": "Stress-test participation, pricing and loss ratios as the borrower or insured pool changes.|Kiểm tra tham gia, định giá và tỷ lệ tổn thất khi nhóm vay hay bảo hiểm đổi.",
+      "criticism": "Risk adjustment, subsidies, mandates, screening and market competition change sorting. A high premium alone does not establish adverse selection.|Điều chỉnh rủi ro, trợ cấp, bắt buộc tham gia, sàng lọc và cạnh tranh đổi phân loại. Chỉ phí cao không xác lập lựa chọn bất lợi.",
+      "publication": "Rothschild & Stiglitz (1976), Equilibrium in Competitive Insurance Markets",
+      "url": "https://doi.org/10.2307/1885326",
+      "references": [
+        {
+          "title": "Chiappori & Salanié (2000), Testing for Asymmetric Information in Insurance Markets",
+          "url": "https://doi.org/10.1086/262111",
+          "type": "Empirical study"
+        },
+        {
+          "title": "Beyond Testing: Empirical Models of Insurance Markets",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3092551/",
+          "type": "Empirical review"
+        }
+      ],
+      "related": [
+        "lemons",
+        "screening",
+        "moral-hazard",
+        "credit-rationing"
+      ],
+      "cat": "game",
+      "sourceType": "original",
+      "decision": ""
+    },
+    {
+      "id": "principal-agent",
+      "title": "Principal–Agent Model|Mô hình người ủy quyền–người đại diện",
+      "author": "Bengt Holmström; principal–agent researchers",
+      "year": 1979,
+      "nobel": 2016,
+      "summary": "An optimal contract balances the principal's objective against the agent's incentives, participation and risk exposure.|Hợp đồng tối ưu cân bằng mục tiêu bên ủy quyền với động lực, tham gia và phơi nhiễm rủi ro của đại diện.",
+      "mechanism": "Unlike the corporate agency-cost accounting in the finance article, this model specifies preferences, hidden effort and a contract contingent on observable output. A risk-neutral principal chooses compensation subject to incentive and participation constraints; a risk-averse agent may demand compensation for noisy performance pay.|Khác bài tài chính về tổng chi phí đại diện, mô hình này xác định sở thích, nỗ lực ẩn và hợp đồng theo sản lượng quan sát. Bên ủy quyền trung lập rủi ro chọn lương theo ràng buộc động lực và tham gia; đại diện ngại rủi ro có thể yêu cầu bù đắp thưởng nhiễu.",
+      "formula": "max E[Y−w(Y)]; IC: e∈argmax E[u(w(Y))|e]−c(e); IR≥outside utility",
+      "variables": "Risk-neutral worker, high success .8, low .5, high effort extra cost 6, bonus 25, no base pay. Net expected high bonus less cost=14, low=12.5; high effort preferred. If outside utility=15, participation fails even though IC holds.|Lao động trung lập rủi ro, xác suất thành công cao 0,8, thấp 0,5, nỗ lực cao thêm chi phí 6, thưởng 25, không lương cơ bản. Lợi ích cao ròng=14, thấp=12,5; thích nỗ lực cao. Nếu phương án ngoài=15, không tham gia dù IC đạt.",
+      "evidence": "Holmström's observability analysis explains the value of informative performance measures under model assumptions. Insurance evidence helps illustrate incentive responses, but wage and effort parameters must be estimated separately for employment contracts.|Phân tích khả năng quan sát Holmström giải thích giá trị thước đo hiệu suất có thông tin dưới giả định mô hình. Bằng chứng bảo hiểm minh họa phản ứng động lực, nhưng tham số lương và nỗ lực cần ước lượng riêng cho hợp đồng lao động.",
+      "application": "Compare compensation structures using both incentive and participation constraints and the quality of performance metrics.|So cơ cấu thưởng theo cả ràng buộc động lực, tham gia và chất lượng chỉ tiêu hiệu suất.",
+      "criticism": "Limited liability, multiple tasks, bargaining power, intrinsic motivation and imperfect enforcement can change optimal contracts.|Trách nhiệm hữu hạn, đa nhiệm, quyền thương lượng, động lực nội tại và thực thi không hoàn hảo có thể đổi hợp đồng tối ưu.",
+      "publication": "Holmström (1979), Moral Hazard and Observability",
+      "url": "https://ideas.repec.org/a/rje/bellje/v10y1979ispringp74-91.html",
+      "references": [
+        {
+          "title": "Nobel 2016 — contract theory press release",
+          "url": "https://www.nobelprize.org/prizes/economic-sciences/2016/press-release/",
+          "type": "Official context"
+        }
+      ],
+      "related": [
+        "agency",
+        "moral-hazard",
+        "contract-theory",
+        "incentive-compatibility"
+      ],
+      "cat": "game",
+      "sourceType": "original",
+      "decision": ""
+    },
+    {
+      "id": "contract-theory",
+      "title": "Contract Theory|Lý thuyết hợp đồng",
+      "author": "Bengt Holmström; Oliver Hart",
+      "year": 1979,
+      "nobel": 2016,
+      "summary": "Contract theory studies how agreements allocate risk, incentives, information and decision rights.|Lý thuyết hợp đồng nghiên cứu cách thỏa thuận phân bổ rủi ro, động lực, thông tin và quyền quyết định.",
+      "mechanism": "Complete-contract benchmarks specify enforceable outcomes for relevant contingencies; hidden action and hidden information introduce incentive constraints. Incomplete contracts leave some contingencies or choices unspecified or unverifiable, making residual control and renegotiation important. The field integrates these mechanisms rather than offering one universal compensation rule.|Chuẩn hợp đồng đầy đủ xác định kết quả thực thi theo tình huống liên quan; hành động và thông tin ẩn đưa ràng buộc động lực. Hợp đồng không đầy đủ để một số tình huống hay lựa chọn chưa xác định hoặc không xác minh được, khiến quyền kiểm soát còn lại và đàm phán lại quan trọng. Lĩnh vực kết hợp cơ chế thay vì một quy tắc lương phổ quát.",
+      "formula": "Illustrative risk sharing with CARA-normal pay: certainty equivalent=a+bE[Y]−γb²Var(Y)/2−effort cost",
+      "variables": "Fixed pay a=10, output mean=100, variance=400, incentive share b=.2, risk aversion γ=.1 and effort cost=3: certainty equivalent=10+20−.8−3=26.2. This assumes normal output and CARA utility, conditional on effort; it is not the optimal b without solving the effort and principal problems.|Lương cố định a=10, sản lượng trung bình=100, phương sai=400, tỷ lệ thưởng b=0,2, ngại rủi ro γ=0,1 và chi phí nỗ lực=3: tương đương chắc chắn=10+20−0,8−3=26,2. Giả định sản lượng chuẩn và lợi ích CARA, có điều kiện theo nỗ lực; chưa tối ưu b nếu chưa giải bài toán nỗ lực và chủ.",
+      "evidence": "The 2016 Nobel materials distinguish Holmström's incentive-contract research and Hart's incomplete-contract research. Both are theoretical foundations with applications requiring institutional and empirical evaluation.|Tài liệu Nobel 2016 phân biệt nghiên cứu hợp đồng động lực Holmström và hợp đồng không đầy đủ Hart. Cả hai là nền tảng lý thuyết có ứng dụng cần đánh giá thể chế và thực nghiệm.",
+      "application": "Assess risk allocation, measurable targets, renegotiation clauses and control rights in supplier or employment contracts.|Đánh giá phân bổ rủi ro, mục tiêu đo được, điều khoản đàm phán lại và quyền kiểm soát trong hợp đồng cung ứng hay lao động.",
+      "criticism": "Legal enforceability, fairness, repeated relationships and unforeseen contingencies constrain model implementation. A high-powered incentive is not universally best.|Khả năng thực thi pháp lý, công bằng, quan hệ lặp và tình huống không dự kiến hạn chế triển khai. Động lực mạnh không luôn tốt nhất.",
+      "publication": "Nobel Prize 2016 — Contract Theory",
+      "url": "https://www.nobelprize.org/prizes/economic-sciences/2016/press-release/",
+      "references": [
+        {
+          "title": "Holmström (1979), Moral Hazard and Observability",
+          "url": "https://ideas.repec.org/a/rje/bellje/v10y1979ispringp74-91.html",
+          "type": "Original research"
+        },
+        {
+          "title": "Hart & Moore (1990), Property Rights and the Nature of the Firm",
+          "url": "https://doi.org/10.1086/261729",
+          "type": "Original research"
+        }
+      ],
+      "related": [
+        "principal-agent",
+        "incomplete-contracts",
+        "agency",
+        "mechanism-design"
+      ],
+      "cat": "game",
+      "sourceType": "secondary",
+      "decision": ""
+    },
+    {
+      "id": "incomplete-contracts",
+      "title": "Incomplete Contracts & Residual Control|Hợp đồng không đầy đủ và quyền kiểm soát còn lại",
+      "author": "Oliver Hart; Sanford Grossman; John Moore",
+      "year": 1990,
+      "nobel": 2016,
+      "summary": "Ownership allocates control rights over decisions not settled by enforceable contracts, influencing investment incentives.|Sở hữu phân bổ quyền kiểm soát quyết định chưa được hợp đồng thực thi xác định, ảnh hưởng động lực đầu tư.",
+      "mechanism": "When future contingencies or investments cannot be fully contracted on, parties may renegotiate once investments are sunk. Ownership changes outside options and the division of ex post surplus. Anticipating that division affects noncontractible ex ante investment; integration may strengthen one party's incentives while weakening the other's.|Khi tình huống hoặc đầu tư tương lai không ghi hợp đồng đầy đủ, các bên có thể đàm phán lại khi đầu tư đã chìm. Sở hữu đổi phương án ngoài và chia thặng dư sau đó. Dự kiến cách chia ảnh hưởng đầu tư trước không ghi được hợp đồng; tích hợp có thể tăng động lực bên này nhưng giảm bên kia.",
+      "formula": "Illustration: private investment benefit=share of incremental surplus−investment cost",
+      "variables": "A noncontractible investment creates additional joint surplus 30 at private cost 20. With investor receiving half incremental surplus, private net=−5; at 80% share, net=4. Joint net surplus=10 in both. Shares are hypothetical and could change other parties' incentives.|Đầu tư không ghi hợp đồng tạo thặng dư chung thêm 30 với chi phí riêng 20. Nhà đầu tư nhận nửa cho ròng −5; nhận 80% cho ròng 4. Thặng dư chung ròng=10 cả hai. Tỷ lệ giả định và có thể đổi động lực bên khác.",
+      "evidence": "Hart–Moore formalize property-rights theory; the 2016 award materials discuss its contribution to ownership and firm boundaries. Empirical assessment requires controlling for endogenous organizational choices.|Hart–Moore hình thức hóa lý thuyết quyền tài sản; tài liệu giải 2016 bàn đóng góp về sở hữu và ranh giới doanh nghiệp. Đánh giá thực nghiệm cần kiểm soát lựa chọn tổ chức nội sinh.",
+      "application": "Evaluate make-or-buy, acquisitions and joint ventures in terms of asset control and investment incentives, not only transaction prices.|Đánh giá tự làm hay mua, mua lại và liên doanh theo kiểm soát tài sản và động lực đầu tư, không chỉ giá giao dịch.",
+      "criticism": "Renegotiation institutions, reputations, human capital and legal rights change outside options. Integration can introduce new agency costs.|Thể chế đàm phán lại, danh tiếng, vốn nhân lực và quyền pháp lý đổi phương án ngoài. Tích hợp có thể tạo chi phí đại diện mới.",
+      "publication": "Hart & Moore (1990), Property Rights and the Nature of the Firm",
+      "url": "https://doi.org/10.1086/261729",
+      "references": [
+        {
+          "title": "Nobel 2016 contract theory press release",
+          "url": "https://www.nobelprize.org/prizes/economic-sciences/2016/press-release/",
+          "type": "Official context"
+        }
+      ],
+      "related": [
+        "coase",
+        "contract-theory",
+        "nash-bargaining",
+        "agency"
+      ],
+      "cat": "game",
+      "sourceType": "original",
+      "decision": ""
+    },
+    {
+      "id": "incentive-compatibility",
+      "title": "Incentive Compatibility & Revelation Principle|Tương thích động lực và nguyên lý tiết lộ",
+      "author": "Leonid Hurwicz; Roger Myerson",
+      "year": 1981,
+      "nobel": 2007,
+      "summary": "An incentive-compatible rule makes intended reporting or behavior optimal under a specified equilibrium and information structure.|Quy tắc tương thích động lực làm báo cáo hoặc hành vi dự kiến tối ưu dưới cấu trúc thông tin và cân bằng xác định.",
+      "mechanism": "Dominant-strategy IC requires truthful reporting for every other report; Bayesian IC requires truthfulness in conditional expected utility given others' equilibrium behavior. Participation is a separate constraint. The revelation principle links outcomes implementable in an equilibrium to a direct truthful mechanism under corresponding assumptions, not to every practical communication system.|IC chiến lược trội yêu cầu khai thật với mọi báo cáo khác; IC Bayes yêu cầu khai thật theo lợi ích kỳ vọng có điều kiện khi bên khác chơi cân bằng. Tham gia là ràng buộc riêng. Nguyên lý tiết lộ nối kết quả triển khai được trong cân bằng với cơ chế trực tiếp khai thật dưới giả định tương ứng, không phải mọi hệ truyền thông thực tế.",
+      "formula": "DSIC: Uᵢ(θᵢ,θᵢ,θ₋ᵢ)≥Uᵢ(θᵢ,tᵢ,θ₋ᵢ); BIC takes conditional expectation over θ₋ᵢ",
+      "variables": "An agent gets net utility 8 from truthful reporting, 6 from misreport A and 9 from misreport B. IC fails because deviation B improves utility by 1. Raising truthful utility to 9 makes these three options weakly compatible, but does not establish IC over untested reports or types.|Chủ thể có lợi ích ròng 8 khi khai thật, 6 khi khai sai A và 9 khi khai sai B. IC thất bại vì B tăng 1. Tăng lợi ích khai thật lên 9 làm ba phương án tương thích yếu, nhưng không xác lập IC với báo cáo hoặc kiểu chưa kiểm tra.",
+      "evidence": "Myerson's 1981 auction-design paper uses incentive constraints; his Nobel biography explains extensions to incomplete information and moral hazard. These formal results are not evidence that agents always report truthfully in the field.|Bài thiết kế đấu giá Myerson 1981 dùng ràng buộc động lực; tiểu sử Nobel giải thích mở rộng sang thông tin không đầy đủ và rủi ro đạo đức. Kết quả hình thức không phải bằng chứng chủ thể luôn khai thật thực địa.",
+      "application": "Audit procurement, compensation and reporting rules for profitable deviations and separate participation checks.|Rà quy tắc mua sắm, thưởng và báo cáo tìm sai lệch có lợi và kiểm tra tham gia riêng.",
+      "criticism": "Collusion, bounded rationality, unmodeled types and costly communication can defeat a mechanism's intended incentives. The revelation principle depends on equilibrium and commitment assumptions.|Thông đồng, lý tính giới hạn, kiểu chưa mô hình hóa và truyền thông tốn kém có thể phá động lực. Nguyên lý tiết lộ phụ thuộc giả định cân bằng và cam kết.",
+      "publication": "Myerson (1981), Optimal Auction Design",
+      "url": "https://doi.org/10.1287/moor.6.1.58",
+      "references": [
+        {
+          "title": "Myerson — Nobel biography",
+          "url": "https://www.nobelprize.org/prizes/economic-sciences/2007/myerson/biographical/",
+          "type": "Research history"
+        }
+      ],
+      "related": [
+        "mechanism-design",
+        "bayesian-games",
+        "screening",
+        "principal-agent"
+      ],
+      "cat": "game",
+      "sourceType": "original",
+      "decision": ""
     }
   ],
   "prizes": [
@@ -3258,6 +3634,13 @@ window.CFA_RESEARCH_DATA={
       "url": "https://www.nobelprize.org/prizes/economic-sciences/1995/summary/"
     },
     {
+      "year": 1996,
+      "authors": "James A. Mirrlees; William Vickrey",
+      "title": "Economic theory of incentives under asymmetric information|Lý thuyết động lực kinh tế dưới thông tin bất cân xứng",
+      "topic": "incentive-compatibility",
+      "url": "https://www.nobelprize.org/prizes/economic-sciences/1996/summary/"
+    },
+    {
       "year": 1997,
       "authors": "Robert C. Merton; Myron S. Scholes",
       "title": "A new method to determine the value of derivatives|Phương pháp mới xác định giá trị công cụ phái sinh",
@@ -3321,6 +3704,13 @@ window.CFA_RESEARCH_DATA={
       "url": "https://www.nobelprize.org/prizes/economic-sciences/2011/summary/"
     },
     {
+      "year": 2012,
+      "authors": "Alvin E. Roth; Lloyd S. Shapley",
+      "title": "Stable allocations and the practice of market design|Phân bổ ổn định và thực hành thiết kế thị trường",
+      "topic": "matching",
+      "url": "https://www.nobelprize.org/prizes/economic-sciences/2012/summary/"
+    },
+    {
       "year": 2013,
       "authors": "Eugene F. Fama; Lars Peter Hansen; Robert J. Shiller",
       "title": "Empirical analysis of asset prices|Phân tích thực nghiệm giá tài sản",
@@ -3331,7 +3721,7 @@ window.CFA_RESEARCH_DATA={
       "year": 2016,
       "authors": "Oliver Hart; Bengt Holmström",
       "title": "Contributions to contract theory|Đóng góp vào lý thuyết hợp đồng",
-      "topic": "agency",
+      "topic": "contract-theory",
       "url": "https://www.nobelprize.org/prizes/economic-sciences/2016/summary/"
     },
     {
