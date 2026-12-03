@@ -935,9 +935,247 @@ window.CFA_RESEARCH_DATA={
         }
       ],
       "decision": ""
+    },
+    {
+      "id": "invisible-hand",
+      "cat": "micro",
+      "title": "Invisible Hand|Bàn tay vô hình",
+      "author": "Adam Smith",
+      "year": 1776,
+      "nobel": null,
+      "summary": "Decentralized choices motivated by private objectives can produce unintended coordination outcomes.|Lựa chọn phi tập trung vì mục tiêu riêng có thể tạo kết quả điều phối ngoài dự định.",
+      "mechanism": "Smith's Wealth of Nations passage concerns capital allocation and domestic versus foreign investment. Later competitive-price theory formalizes a related but narrower coordination result under price-taking, enforceable property rights and absence of relevant market failures. The metaphor is not a universal efficiency theorem.|Đoạn trong Của cải của các quốc gia của Smith bàn phân bổ vốn và đầu tư nội địa so với nước ngoài. Lý thuyết giá cạnh tranh về sau hình thức hóa kết quả điều phối liên quan nhưng hẹp hơn dưới giả định chấp nhận giá, quyền sở hữu thực thi được và không có thất bại thị trường liên quan. Ẩn dụ không phải định lý hiệu quả phổ quát.",
+      "formula": "Illustration: market clearing Qd(P*)=Qs(P*)",
+      "variables": "Qd=100−2P, Qs=20+2P: P*=20, Q*=60. A shortage at P=15 is 20 units; flexible competitive pricing may encourage adjustment. This is a later illustrative market model, not Smith's original mathematical formula.|Qd=100−2P, Qs=20+2P: P*=20, Q*=60. Tại P=15, thiếu hụt 20 đơn vị; giá cạnh tranh linh hoạt có thể thúc đẩy điều chỉnh. Đây là mô hình minh họa về sau, không phải công thức gốc của Smith.",
+      "evidence": "Smith's original passage establishes historical context, not empirical proof. Modern evaluations must test entry, information and externalities in a specified market; no single study can establish universal efficiency.|Đoạn gốc Smith xác lập bối cảnh lịch sử, không phải chứng minh thực nghiệm. Đánh giá hiện đại phải kiểm tra gia nhập, thông tin và ngoại tác trong thị trường cụ thể; không nghiên cứu đơn lẻ nào chứng minh hiệu quả phổ quát.",
+      "application": "Analyze price signals and resource reallocation; test whether externalities or entry barriers undermine competitive adjustment.|Phân tích tín hiệu giá và tái phân bổ nguồn lực; kiểm tra ngoại tác hoặc rào cản gia nhập làm suy yếu điều chỉnh cạnh tranh không.",
+      "criticism": "Private incentives can cause pollution, adverse selection, public-good underprovision and monopoly. Efficiency and fairness are distinct.|Động lực riêng có thể gây ô nhiễm, lựa chọn bất lợi, thiếu hàng hóa công và độc quyền. Hiệu quả khác công bằng.",
+      "publication": "Wealth of Nations, Book IV, Chapter II",
+      "url": "https://en.wikisource.org/wiki/The_Wealth_of_Nations/Book_IV/Chapter_2",
+      "sourceType": "original",
+      "references": [
+        {
+          "title": "Econlib — Invisible Hand",
+          "url": "https://www.econlib.org/library/Topics/Details/invisiblehand.html?to_print=true",
+          "type": "Historical reading"
+        }
+      ],
+      "related": [
+        "classical",
+        "demand",
+        "welfare",
+        "pigou"
+      ],
+      "decision": ""
+    },
+    {
+      "id": "firm-theory",
+      "cat": "micro",
+      "title": "Neoclassical Theory of the Firm|Lý thuyết tân cổ điển về doanh nghiệp",
+      "author": "Alfred Marshall; later microeconomic theory",
+      "year": 1890,
+      "nobel": null,
+      "summary": "A firm is modeled as choosing feasible inputs and outputs to optimize its objective, commonly economic profit.|Doanh nghiệp được mô hình hóa như chủ thể chọn đầu vào và đầu ra khả thi để tối ưu mục tiêu, thường là lợi nhuận kinh tế.",
+      "mechanism": "The production set defines feasible output for input bundles. At an interior cost-minimizing input mix, marginal product per currency unit is equal across inputs. Profit maximization selects output where marginal revenue equals marginal cost if second-order and boundary conditions hold. Coase's separate transaction-cost theory explains firm boundaries rather than assuming them.|Tập sản xuất xác định đầu ra khả thi cho các tổ hợp đầu vào. Tại phối hợp đầu vào tối thiểu chi phí nghiệm nội, sản phẩm cận biên trên đơn vị tiền bằng nhau. Tối đa hóa lợi nhuận chọn sản lượng khi doanh thu cận biên bằng chi phí cận biên nếu thỏa điều kiện bậc hai và biên. Lý thuyết chi phí giao dịch riêng của Coase giải thích ranh giới doanh nghiệp thay vì giả định sẵn.",
+      "formula": "max π=R(Q)−C(Q); interior MR=MC; interior MP_L/w=MP_K/r",
+      "variables": "For Q=√(LK), target Q=10, wage w=2 and capital rental r=8, cost minimization requires L/K=4 and LK=100. Hence L=20,K=5, cost=80. This is a continuous-input, constant-price illustration.|Với Q=√(LK), mục tiêu Q=10, lương w=2 và giá thuê vốn r=8, tối thiểu chi phí cần L/K=4 và LK=100. Do đó L=20,K=5, chi phí=80. Đây là minh họa đầu vào liên tục và giá cố định.",
+      "evidence": "Coase (1937) identifies an explanatory gap in treating allocation solely through prices; his Nobel lecture discusses the transaction-cost alternative. These are theoretical and historical foundations; production-function estimation requires independent firm data.|Coase (1937) xác định khoảng trống khi giải thích phân bổ chỉ qua giá; bài giảng Nobel bàn phương án chi phí giao dịch. Đây là nền tảng lý thuyết và lịch sử; ước lượng hàm sản xuất cần dữ liệu doanh nghiệp riêng.",
+      "application": "Evaluate outsourcing versus internal capacity, labor-capital substitution and incremental investment, separating technical efficiency from organizational costs.|Đánh giá thuê ngoài so với công suất nội bộ, thay thế lao động-vốn và đầu tư tăng thêm; tách hiệu quả kỹ thuật khỏi chi phí tổ chức.",
+      "criticism": "Firms may pursue multiple objectives; agency, finance constraints, adjustment costs and uncertain demand can invalidate simple profit-maximization predictions.|Doanh nghiệp có thể có nhiều mục tiêu; đại diện, hạn chế tài chính, chi phí điều chỉnh và cầu bất định làm dự đoán tối đa hóa đơn giản không phù hợp.",
+      "publication": "OpenStax — Production, Costs and Industry Structure",
+      "url": "https://openstax.org/books/principles-economics-3e/pages/7-key-concepts-and-summary",
+      "sourceType": "secondary",
+      "references": [
+        {
+          "title": "Coase (1937), The Nature of the Firm",
+          "url": "https://doi.org/10.1111/j.1468-0335.1937.tb00002.x",
+          "type": "Original alternative framework"
+        },
+        {
+          "title": "Coase — Nobel lecture",
+          "url": "https://www.nobelprize.org/prizes/economic-sciences/1991/coase/lecture/",
+          "type": "Official lecture"
+        }
+      ],
+      "related": [
+        "coase",
+        "production-cost",
+        "scale"
+      ],
+      "decision": ""
+    },
+    {
+      "id": "multiplier",
+      "cat": "macro",
+      "title": "Keynesian Expenditure Multiplier|Số nhân chi tiêu Keynes",
+      "author": "Richard Kahn; John Maynard Keynes",
+      "year": 1936,
+      "nobel": null,
+      "summary": "Autonomous spending changes may trigger successive rounds of income and expenditure.|Thay đổi chi tiêu tự định có thể tạo các vòng thu nhập và chi tiêu nối tiếp.",
+      "mechanism": "In a fixed-price closed economy with idle capacity, constant marginal propensity to consume c, lump-sum taxes and exogenous investment, a rise in government purchases increases equilibrium income. With proportional taxes and imports, leakages reduce the simple multiplier. This is a static equilibrium result, not a guaranteed realized fiscal multiplier.|Trong nền kinh tế đóng giá cố định có công suất dư, xu hướng tiêu dùng cận biên c không đổi, thuế trọn gói và đầu tư ngoại sinh, tăng mua sắm chính phủ làm tăng thu nhập cân bằng. Với thuế tỷ lệ và nhập khẩu, rò rỉ giảm số nhân. Đây là kết quả cân bằng tĩnh, không đảm bảo số nhân tài khóa thực tế.",
+      "formula": "kG=1/(1−c); with proportional tax τ and marginal imports m: kG=1/[1−c(1−τ)+m]",
+      "variables": "c=0.8, τ=0.25, m=0.1 imply denominator=0.5, kG=2. A government spending increase of 10 raises modeled equilibrium output by 20 (same monetary units). Closed-economy lump-sum-tax benchmark kG=5.|c=0,8, τ=0,25, m=0,1 cho mẫu số=0,5, kG=2. Chi tiêu chính phủ tăng 10 làm sản lượng cân bằng mô hình tăng 20 (cùng đơn vị tiền). Chuẩn đóng, thuế trọn gói có kG=5.",
+      "evidence": "Blanchard and Leigh (2013) find that stronger planned fiscal consolidation was associated with larger growth forecast shortfalls in advanced economies early in the crisis. Their result suggests underestimated multipliers in that context, not a fixed universal value.|Blanchard và Leigh (2013) ghi nhận thắt chặt tài khóa dự kiến mạnh hơn đi kèm hụt dự báo tăng trưởng lớn hơn ở các nền kinh tế phát triển giai đoạn đầu khủng hoảng. Kết quả gợi ý số nhân bị đánh giá thấp trong bối cảnh đó, không phải giá trị phổ quát cố định.",
+      "application": "Translate fiscal scenarios into demand and cyclical revenue assumptions; distinguish direct government contract exposure from induced demand.|Chuyển kịch bản tài khóa thành giả định cầu và doanh thu chu kỳ; phân biệt hợp đồng chính phủ trực tiếp với cầu phát sinh.",
+      "criticism": "Monetary offsets, financing, capacity, imports, expectations and debt sustainability affect the realized multiplier; a fixed-price model does not predict inflation.|Bù trừ tiền tệ, tài trợ, công suất, nhập khẩu, kỳ vọng và bền vững nợ ảnh hưởng số nhân thực; mô hình giá cố định không dự báo lạm phát.",
+      "publication": "OpenStax — Keynesian Perspective",
+      "url": "https://openstax.org/books/principles-macroeconomics-3e/pages/12-key-concepts-and-summary",
+      "sourceType": "secondary",
+      "references": [
+        {
+          "title": "Blanchard & Leigh (2013), Growth Forecast Errors and Fiscal Multipliers",
+          "url": "https://www.imf.org/en/publications/wp/issues/2016/12/31/growth-forecast-errors-and-fiscal-multipliers-40200",
+          "type": "Empirical working paper"
+        }
+      ],
+      "related": [
+        "keynes",
+        "is-lm",
+        "ad-as"
+      ],
+      "decision": ""
+    },
+    {
+      "id": "is-lm",
+      "cat": "macro",
+      "title": "IS–LM Model|Mô hình IS–LM",
+      "author": "John Hicks; Alvin Hansen",
+      "year": 1937,
+      "nobel": 1972,
+      "summary": "The IS–LM framework jointly determines output and interest rates from goods-market and money-market equilibrium at a given price level.|Khung IS–LM đồng thời xác định sản lượng và lãi suất từ cân bằng hàng hóa và tiền tệ tại mức giá cho trước.",
+      "mechanism": "In a closed fixed-price economy with C=C0+c(Y−T), I=I0−bi and G exogenous, the IS curve slopes downward for b>0 and 0<c<1. Real money demand L=kY−hi (k,h>0) yields an upward-sloping LM for fixed M/P. Fiscal expansion shifts IS; a rise in real balances shifts LM. Modern interest-rate-targeting central banks need modified representations.|Trong kinh tế đóng giá cố định với C=C0+c(Y−T), I=I0−bi và G ngoại sinh, IS dốc xuống khi b>0 và 0<c<1. Cầu tiền thực L=kY−hi (k,h>0) cho LM dốc lên với M/P cố định. Mở rộng tài khóa dịch IS; tăng tiền thực dịch LM. Ngân hàng trung ương nhắm lãi suất cần biểu diễn sửa đổi.",
+      "formula": "Y=(A−bi)/(1−c), A=C0−cT+I0+G; M/P=kY−hi",
+      "variables": "Example: IS Y=200−20i; LM i=0.05Y−4 (i in percentage points). Equilibrium Y=140,i=3. If autonomous spending rises enough to shift IS to Y=240−20i, new Y=160,i=4. Output rises 20, less than the horizontal IS shift of 40 because interest rises.|Ví dụ IS Y=200−20i; LM i=0,05Y−4 (i tính điểm phần trăm). Cân bằng Y=140,i=3. Nếu chi tiêu tự định tăng đủ dịch IS thành Y=240−20i, Y mới=160,i=4. Sản lượng tăng 20, nhỏ hơn dịch ngang IS 40 vì lãi suất tăng.",
+      "evidence": "Hicks (1937) is a theoretical interpretation, not an empirical estimate. IMF multiplier research illustrates why actual fiscal effects depend on monetary and cyclical conditions; the linear coefficients here are illustrative.|Hicks (1937) là diễn giải lý thuyết, không phải ước lượng thực nghiệm. Nghiên cứu số nhân IMF minh họa tác động tài khóa tùy điều kiện tiền tệ và chu kỳ; hệ số tuyến tính ở đây chỉ minh họa.",
+      "application": "Analyze joint effects of fiscal and monetary shocks on revenue, interest-sensitive investment, bond yields and funding costs.|Phân tích tác động đồng thời của cú sốc tài khóa và tiền tệ đến doanh thu, đầu tư nhạy lãi suất, lợi suất trái phiếu và chi phí tài trợ.",
+      "criticism": "Fixed prices, a single interest rate, no financial frictions and static expectations limit interpretation. It is not a full account of monetary policy at the effective lower bound or under modern policy-rate targeting.|Giá cố định, một lãi suất, không ma sát tài chính và kỳ vọng tĩnh hạn chế diễn giải. Không giải thích đầy đủ chính sách ở cận dưới hiệu lực hay khi nhắm lãi suất hiện đại.",
+      "publication": "Hicks (1937), Mr. Keynes and the Classics",
+      "url": "https://doi.org/10.2307/1907242",
+      "sourceType": "original",
+      "references": [
+        {
+          "title": "Blanchard & Leigh (2013)",
+          "url": "https://www.imf.org/en/publications/wp/issues/2016/12/31/growth-forecast-errors-and-fiscal-multipliers-40200",
+          "type": "Empirical fiscal context"
+        }
+      ],
+      "related": [
+        "keynes",
+        "multiplier",
+        "ad-as",
+        "monetarism"
+      ],
+      "decision": ""
+    },
+    {
+      "id": "ad-as",
+      "cat": "macro",
+      "title": "Aggregate Demand–Aggregate Supply|Tổng cầu – Tổng cung",
+      "author": "Keynesian and neoclassical macroeconomics",
+      "year": 1950,
+      "nobel": null,
+      "summary": "AD–AS analyzes the joint behavior of aggregate output and the price level under demand and supply shocks.|AD–AS phân tích đồng thời sản lượng tổng hợp và mức giá dưới cú sốc cầu và cung.",
+      "mechanism": "A downward-sloping AD schedule relates the price level to demanded real output under a specified policy regime. Short-run aggregate supply may slope upward because nominal adjustment is incomplete; long-run productive capacity depends on technology, resources and institutions. Demand shifts differ from supply shifts, and price level is not inflation.|AD dốc xuống liên hệ mức giá với cầu sản lượng thực dưới chế độ chính sách xác định. Tổng cung ngắn hạn có thể dốc lên do điều chỉnh danh nghĩa chưa đầy đủ; công suất dài hạn phụ thuộc công nghệ, nguồn lực và thể chế. Dịch cầu khác dịch cung, và mức giá không phải lạm phát.",
+      "formula": "Illustration: AD Y=A−bP; SRAS Y=C+dP, b,d>0; P*=(A−C)/(b+d)",
+      "variables": "A=200,b=2,C=50,d=1: P*=50,Y*=100. Adverse supply shift C=20 gives P*=60,Y*=80. The price level rises 20%, while output falls 20%; this is a comparative-static example, not an inflation forecast.|A=200,b=2,C=50,d=1: P*=50,Y*=100. Cú sốc cung bất lợi C=20 cho P*=60,Y*=80. Mức giá tăng 20%, sản lượng giảm 20%; đây là so sánh tĩnh, không phải dự báo lạm phát.",
+      "evidence": "OpenStax develops the graphical framework and uses macroeconomic episodes for illustration. Identifying real demand and supply shocks from simultaneous price and quantity changes needs structural assumptions and additional data.|OpenStax xây dựng khung đồ thị và dùng các giai đoạn vĩ mô minh họa. Nhận dạng cú sốc cầu và cung thực từ biến động giá và lượng đồng thời cần giả định cấu trúc và dữ liệu thêm.",
+      "application": "Separate sales-volume pressure from input-cost inflation; stress-test margins, rate-sensitive valuation and sector exposures under demand versus supply shocks.|Tách áp lực lượng bán khỏi lạm phát chi phí; kiểm tra biên lợi nhuận, định giá nhạy lãi suất và rủi ro ngành theo cú sốc cầu hoặc cung.",
+      "criticism": "Simple slopes are regime-dependent; expectations, nonlinear capacity constraints and financial conditions can shift both curves simultaneously.|Độ dốc đơn giản phụ thuộc chế độ; kỳ vọng, giới hạn công suất phi tuyến và điều kiện tài chính có thể đồng thời dịch cả hai đường.",
+      "publication": "OpenStax — Aggregate Supply and Aggregate Demand",
+      "url": "https://openstax.org/books/principles-macroeconomics-3e/pages/11-key-concepts-and-summary",
+      "sourceType": "secondary",
+      "references": [
+        {
+          "title": "OpenStax — Aggregate Demand in Keynesian Analysis",
+          "url": "https://openstax.org/books/principles-economics-3e/pages/25-1-aggregate-demand-in-keynesian-analysis",
+          "type": "Teaching reference"
+        }
+      ],
+      "related": [
+        "is-lm",
+        "multiplier",
+        "phillips",
+        "new-keynesian"
+      ],
+      "decision": ""
+    },
+    {
+      "id": "phillips",
+      "cat": "macro",
+      "title": "Phillips Curve|Đường Phillips",
+      "author": "A. W. Phillips",
+      "year": 1958,
+      "nobel": null,
+      "summary": "The original Phillips curve describes an empirical relationship between unemployment and nominal wage growth.|Đường Phillips gốc mô tả quan hệ thực nghiệm giữa thất nghiệp và tăng lương danh nghĩa.",
+      "mechanism": "Phillips used UK historical wage and unemployment observations. Tighter labor markets can intensify wage pressure; later models study price inflation and expectations. Wage inflation and consumer-price inflation differ when productivity and markups change.|Phillips dùng quan sát lịch sử lương và thất nghiệp Anh. Thị trường lao động chặt có thể tăng áp lực lương; mô hình về sau nghiên cứu lạm phát giá và kỳ vọng. Lạm phát lương khác lạm phát giá tiêu dùng khi năng suất và biên cộng giá đổi.",
+      "formula": "Illustrative local wage-growth relationship: g_w=a−bu, b>0",
+      "variables": "With g_w=6−0.5u (percentage points), unemployment 4% gives wage growth 4%; unemployment 6% gives 3%. With labor productivity growing 2% and constant markups, approximate price inflation would be 2% or 1%, respectively. These coefficients are illustrative, not Phillips's original fitted curve.|Với g_w=6−0,5u (điểm phần trăm), thất nghiệp 4% cho tăng lương 4%; thất nghiệp 6% cho 3%. Nếu năng suất tăng 2% và cộng giá cố định, lạm phát giá xấp xỉ 2% hoặc 1%. Hệ số chỉ minh họa, không phải đường ước lượng gốc.",
+      "evidence": "Phillips (1958) examines UK nominal wage changes and unemployment from 1861–1957, including variation across cycles. A Federal Reserve research review (2024) revisits identification and evidence on changing slope and nonlinearities.|Phillips (1958) nghiên cứu thay đổi lương danh nghĩa và thất nghiệp Anh 1861–1957, kể cả biến thiên theo chu kỳ. Tổng quan Fed (2024) xem lại nhận dạng, bằng chứng độ dốc thay đổi và phi tuyến.",
+      "application": "Compare wage cost growth with productivity and pricing power in labor-intensive industries; evaluate rate risk through inflation scenarios rather than a fixed trade-off.|So sánh tăng chi phí lương với năng suất và quyền định giá ở ngành thâm dụng lao động; đánh giá rủi ro lãi suất qua kịch bản lạm phát thay vì đánh đổi cố định.",
+      "criticism": "The relationship shifts with expectations, labor-market structure, supply shocks and policy. Historical correlation does not imply a permanent exploitable causal trade-off.|Quan hệ dịch theo kỳ vọng, cấu trúc lao động, cú sốc cung và chính sách. Tương quan lịch sử không hàm ý đánh đổi nhân quả vĩnh viễn có thể khai thác.",
+      "publication": "Phillips (1958), The Relation Between Unemployment and the Rate of Change of Money Wage Rates",
+      "url": "https://doi.org/10.1111/j.1468-0335.1958.tb00003.x",
+      "sourceType": "original",
+      "references": [
+        {
+          "title": "Federal Reserve (2024), The Slope of the Phillips Curve",
+          "url": "https://www.federalreserve.gov/econres/feds/the-slope-of-the-phillips-curve.htm",
+          "type": "Research review"
+        }
+      ],
+      "related": [
+        "expectations-phillips",
+        "ad-as",
+        "new-keynesian"
+      ],
+      "decision": ""
+    },
+    {
+      "id": "expectations-phillips",
+      "cat": "macro",
+      "title": "Expectations-Augmented Phillips Curve|Đường Phillips có điều chỉnh kỳ vọng",
+      "author": "Milton Friedman; Edmund Phelps",
+      "year": 1968,
+      "nobel": 1976,
+      "summary": "Inflation depends on expected inflation, labor-market slack and supply shocks; the simple long-run trade-off disappears when expectations adjust.|Lạm phát phụ thuộc kỳ vọng lạm phát, độ dư thừa lao động và cú sốc cung; đánh đổi dài hạn đơn giản biến mất khi kỳ vọng điều chỉnh.",
+      "mechanism": "In the stylized accelerationist framework, unemployment below a model-dependent natural rate raises inflation relative to expectations. If expectations adapt to past inflation, keeping unemployment persistently below that rate causes accelerating inflation absent offsetting shocks. Natural rates and slope are uncertain and can vary.|Trong khung gia tốc đơn giản, thất nghiệp dưới tỷ lệ tự nhiên phụ thuộc mô hình làm lạm phát cao hơn kỳ vọng. Nếu kỳ vọng thích nghi với lạm phát quá khứ, duy trì thất nghiệp dưới tỷ lệ đó gây lạm phát gia tốc nếu không có cú sốc bù trừ. Tỷ lệ tự nhiên và độ dốc bất định, có thể thay đổi.",
+      "formula": "πt=πᵉt−α(ut−u*)+vt; α>0",
+      "variables": "πᵉ=2%, u=3%, u*=5%, α=0.5, v=0.3 pp: π=3.3%. With expectations adapting to 3.3% next period and v=0, same gap yields 4.3%. This is an illustrative model, not a forecast.|πᵉ=2%, u=3%, u*=5%, α=0,5, v=0,3 điểm %: π=3,3%. Nếu kỳ vọng thích nghi lên 3,3% kỳ sau và v=0, cùng khoảng cách cho 4,3%. Đây là minh họa mô hình, không phải dự báo.",
+      "evidence": "The Kansas City Fed research on anchored expectations examines how better anchoring can weaken the reduced-form relationship between unemployment and inflation; other Fed research examines identification and changing slopes. These studies caution against treating a historical coefficient as structural and constant.|Nghiên cứu Fed Kansas City về kỳ vọng neo xem xét việc neo tốt hơn làm yếu quan hệ dạng rút gọn giữa thất nghiệp và lạm phát; nghiên cứu Fed khác bàn nhận dạng và độ dốc thay đổi. Không nên coi hệ số lịch sử là cấu trúc bất biến.",
+      "application": "Build inflation and bond-duration scenarios that vary expectations, slack and supply shocks independently.|Xây dựng kịch bản lạm phát và duration trái phiếu thay đổi độc lập kỳ vọng, dư thừa và cú sốc cung.",
+      "criticism": "Natural unemployment is unobservable, expectations are imperfectly measured, and alternative models can imply nonlinear or state-dependent responses.|Thất nghiệp tự nhiên không quan sát trực tiếp, kỳ vọng đo không hoàn hảo, mô hình khác có phản ứng phi tuyến hoặc phụ thuộc trạng thái.",
+      "publication": "Friedman — Nobel lecture, Inflation and Unemployment",
+      "url": "https://www.nobelprize.org/prizes/economic-sciences/1976/friedman/lecture/",
+      "sourceType": "original",
+      "references": [
+        {
+          "title": "Kansas City Fed — Did the Federal Reserve Break the Phillips Curve?",
+          "url": "https://www.kansascityfed.org/research/research-working-papers/did-federal-reserve-break-phillips-curve/",
+          "type": "Empirical/theoretical research"
+        },
+        {
+          "title": "Federal Reserve — The Slope of the Phillips Curve",
+          "url": "https://www.federalreserve.gov/econres/feds/the-slope-of-the-phillips-curve.htm",
+          "type": "Research review"
+        }
+      ],
+      "related": [
+        "phillips",
+        "new-classical",
+        "new-keynesian",
+        "monetarism"
+      ],
+      "decision": ""
     }
   ],
   "prizes": [
+    {
+      "year": 1969,
+      "authors": "Ragnar Frisch; Jan Tinbergen",
+      "title": "Dynamic models for economic analysis|Mô hình động phân tích kinh tế",
+      "topic": null,
+      "url": "https://www.nobelprize.org/prizes/economic-sciences/1969/summary/"
+    },
     {
       "year": 1970,
       "authors": "Paul A. Samuelson",
@@ -960,11 +1198,25 @@ window.CFA_RESEARCH_DATA={
       "url": "https://www.nobelprize.org/prizes/economic-sciences/1976/summary/"
     },
     {
+      "year": 1981,
+      "authors": "James Tobin",
+      "title": "Financial markets and economic activity|Thị trường tài chính và hoạt động kinh tế",
+      "topic": null,
+      "url": "https://www.nobelprize.org/prizes/economic-sciences/1981/summary/"
+    },
+    {
       "year": 1983,
       "authors": "Gérard Debreu",
       "title": "Rigorous formulation of general equilibrium|Xây dựng chặt chẽ lý thuyết cân bằng tổng thể",
       "topic": "general-equilibrium",
       "url": "https://www.nobelprize.org/prizes/economic-sciences/1983/summary/"
+    },
+    {
+      "year": 1985,
+      "authors": "Franco Modigliani",
+      "title": "Saving and financial markets|Tiết kiệm và thị trường tài chính",
+      "topic": null,
+      "url": "https://www.nobelprize.org/prizes/economic-sciences/1985/summary/"
     },
     {
       "year": 1987,
