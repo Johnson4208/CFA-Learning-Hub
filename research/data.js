@@ -5029,7 +5029,8 @@ window.CFA_RESEARCH_DATA={
         "lucas-critique",
         "macro-stabilization",
         "cointegration",
-        "structural-macro"
+        "structural-macro",
+        "frisch-tinbergen"
       ],
       "references": [
         {
@@ -5545,7 +5546,8 @@ window.CFA_RESEARCH_DATA={
         "var",
         "multiplier",
         "lucas-critique",
-        "ols"
+        "ols",
+        "frisch-tinbergen"
       ],
       "references": [],
       "decision": ""
@@ -5622,7 +5624,8 @@ window.CFA_RESEARCH_DATA={
         "ols",
         "instrumental-variables",
         "gmm",
-        "structural-macro"
+        "structural-macro",
+        "frisch-tinbergen"
       ],
       "references": [],
       "decision": ""
@@ -5678,6 +5681,38 @@ window.CFA_RESEARCH_DATA={
       ],
       "references": [],
       "decision": ""
+    },
+    {
+      "id": "frisch-tinbergen",
+      "cat": "methods",
+      "title": "Dynamic Econometric Model Building|Xây dựng mô hình kinh tế lượng động",
+      "author": "Ragnar Frisch; Jan Tinbergen",
+      "year": 1969,
+      "nobel": 1969,
+      "summary": "Dynamic economic models distinguish external impulses from internal propagation and use observations to investigate economic relationships.|Mô hình kinh tế động phân biệt xung lực bên ngoài với lan truyền nội tại và dùng quan sát để nghiên cứu quan hệ kinh tế.",
+      "mechanism": "Frisch developed general dynamic and econometric methods; Tinbergen pioneered empirical applications. Lagged relationships allow an initial disturbance to persist after the impulse ends. Statistical estimation, identification and economic restrictions are separate tasks. A modern one-equation illustration below is not their original system.|Frisch phát triển phương pháp động và kinh tế lượng tổng quát; Tinbergen tiên phong ứng dụng thực nghiệm. Quan hệ trễ cho phép nhiễu ban đầu kéo dài sau khi xung lực kết thúc. Ước lượng thống kê, nhận dạng và hạn chế kinh tế là các nhiệm vụ riêng. Ví dụ một phương trình hiện đại bên dưới không phải hệ gốc của họ.",
+      "formula": "Illustrative AR(1): y_t=ρy_(t−1)+ε_t; with |ρ|<1, a unit impulse decays as ρ^h",
+      "variables": "Let ρ=.6, initial state zero, shock ε_0=10 and later shocks zero. Responses at h=0,1,2,3 are 10,6,3.6,2.16; cumulative response is 10/(1−.6)=25 in outcome-period units. If shocks are not structurally identified, a fitted residual need not represent a causal policy shock.|Cho ρ=0,6, trạng thái đầu bằng không, cú sốc ε_0=10 và các cú sốc sau bằng không. Phản ứng h=0,1,2,3 là 10;6;3,6;2,16; phản ứng tích lũy=10/(1−0,6)=25 đơn vị kết quả-kỳ. Nếu cú sốc chưa nhận dạng cấu trúc, phần dư ước lượng không nhất thiết đại diện cú sốc chính sách nhân quả.",
+      "evidence": "The Nobel historical survey attributes methodological advances to Frisch and empirical application to Tinbergen. Tinbergen's 1969 lecture discusses the role and limitations of model building. The numerical illustration has no estimated parameters.|Tổng quan Nobel ghi nhận tiến bộ phương pháp của Frisch và ứng dụng thực nghiệm của Tinbergen. Bài giảng 1969 của Tinbergen bàn vai trò và giới hạn xây dựng mô hình. Minh họa số không có tham số ước lượng.",
+      "application": "Build transparent economic scenarios, distinguish the immediate shock from persistence, and validate forecast errors with historical or held-out observations.|Xây kịch bản kinh tế minh bạch, phân biệt cú sốc tức thời và độ dai dẳng, kiểm chứng sai số dự báo bằng quan sát lịch sử hoặc ngoài mẫu.",
+      "criticism": "Stationarity, structural breaks, simultaneous causality and data limitations can undermine models. A stable fitted recursion alone does not justify a policy intervention.|Tính dừng, đứt gãy cấu trúc, nhân quả đồng thời và giới hạn dữ liệu có thể làm suy yếu mô hình. Truy hồi khớp ổn định riêng lẻ không biện minh can thiệp chính sách.",
+      "publication": "Nobel Prize — Jan Tinbergen, 1969 Prize Lecture",
+      "url": "https://www.nobelprize.org/prizes/economic-sciences/1969/tinbergen/lecture/",
+      "sourceType": "primary",
+      "references": [
+        {
+          "title": "Nobel Prize — historical survey of economics awards 1969–2007",
+          "url": "https://www.nobelprize.org/prizes/themes/the-sveriges-riksbank-prize-in-economic-sciences-in-memory-of-alfred-nobel-1969-2007/",
+          "type": "Official historical context"
+        }
+      ],
+      "related": [
+        "var",
+        "structural-macro",
+        "probability-econometrics",
+        "ols"
+      ],
+      "decision": ""
     }
   ],
   "prizes": [
@@ -5685,407 +5720,691 @@ window.CFA_RESEARCH_DATA={
       "year": 1969,
       "authors": "Ragnar Frisch; Jan Tinbergen",
       "title": "Dynamic models for economic analysis|Mô hình động phân tích kinh tế",
-      "topic": null,
-      "url": "https://www.nobelprize.org/prizes/economic-sciences/1969/summary/"
+      "topic": "frisch-tinbergen",
+      "url": "https://www.nobelprize.org/prizes/economic-sciences/1969/summary/",
+      "relatedTopics": [
+        "frisch-tinbergen",
+        "structural-macro",
+        "var",
+        "probability-econometrics"
+      ]
     },
     {
       "year": 1970,
       "authors": "Paul A. Samuelson",
       "title": "Development of static and dynamic economic theory|Phát triển lý thuyết kinh tế tĩnh và động",
       "topic": "revealed-preference",
-      "url": "https://www.nobelprize.org/prizes/economic-sciences/1970/summary/"
+      "url": "https://www.nobelprize.org/prizes/economic-sciences/1970/summary/",
+      "relatedTopics": [
+        "revealed-preference",
+        "consumer-choice",
+        "general-equilibrium",
+        "welfare"
+      ]
     },
     {
       "year": 1971,
       "authors": "Simon Kuznets",
       "title": "Empirically grounded interpretation of economic growth|Diễn giải tăng trưởng kinh tế dựa trên thực nghiệm",
       "topic": "kuznets",
-      "url": "https://www.nobelprize.org/prizes/economic-sciences/1971/summary/"
+      "url": "https://www.nobelprize.org/prizes/economic-sciences/1971/summary/",
+      "relatedTopics": [
+        "kuznets"
+      ]
     },
     {
       "year": 1972,
       "authors": "Kenneth J. Arrow; John R. Hicks",
       "title": "General equilibrium and welfare theory|Cân bằng tổng thể và lý thuyết phúc lợi",
       "topic": "general-equilibrium",
-      "url": "https://www.nobelprize.org/prizes/economic-sciences/1972/summary/"
+      "url": "https://www.nobelprize.org/prizes/economic-sciences/1972/summary/",
+      "relatedTopics": [
+        "general-equilibrium",
+        "is-lm",
+        "welfare",
+        "pareto"
+      ]
     },
     {
       "year": 1973,
       "authors": "Wassily Leontief",
       "title": "Development and application of input-output analysis|Phát triển và ứng dụng phân tích đầu vào–đầu ra",
       "topic": "input-output",
-      "url": "https://www.nobelprize.org/prizes/economic-sciences/1973/summary/"
+      "url": "https://www.nobelprize.org/prizes/economic-sciences/1973/summary/",
+      "relatedTopics": [
+        "input-output"
+      ]
     },
     {
       "year": 1974,
       "authors": "Gunnar Myrdal; Friedrich August von Hayek",
       "title": "Money, economic fluctuations and economic, social and institutional interdependence|Tiền tệ, biến động kinh tế và phụ thuộc kinh tế–xã hội–thể chế",
       "topic": "austrian",
-      "url": "https://www.nobelprize.org/prizes/economic-sciences/1974/summary/"
+      "url": "https://www.nobelprize.org/prizes/economic-sciences/1974/summary/",
+      "relatedTopics": [
+        "austrian",
+        "institutions-development",
+        "north-institutions"
+      ]
     },
     {
       "year": 1975,
       "authors": "Leonid V. Kantorovich; Tjalling C. Koopmans",
       "title": "Optimal allocation of resources|Phân bổ nguồn lực tối ưu",
       "topic": "linear-programming",
-      "url": "https://www.nobelprize.org/prizes/economic-sciences/1975/summary/"
+      "url": "https://www.nobelprize.org/prizes/economic-sciences/1975/summary/",
+      "relatedTopics": [
+        "linear-programming",
+        "ramsey",
+        "input-output"
+      ]
     },
     {
       "year": 1976,
       "authors": "Milton Friedman",
       "title": "Consumption, monetary history and stabilization|Tiêu dùng, lịch sử tiền tệ và ổn định",
       "topic": "monetarism",
-      "url": "https://www.nobelprize.org/prizes/economic-sciences/1976/summary/"
+      "url": "https://www.nobelprize.org/prizes/economic-sciences/1976/summary/",
+      "relatedTopics": [
+        "monetarism",
+        "permanent-income",
+        "quantity-money"
+      ]
     },
     {
       "year": 1977,
       "authors": "Bertil Ohlin; James E. Meade",
       "title": "Theory of international trade and international capital movements|Lý thuyết thương mại quốc tế và lưu chuyển vốn quốc tế",
       "topic": "heckscher-ohlin",
-      "url": "https://www.nobelprize.org/prizes/economic-sciences/1977/summary/"
+      "url": "https://www.nobelprize.org/prizes/economic-sciences/1977/summary/",
+      "relatedTopics": [
+        "heckscher-ohlin",
+        "comparative",
+        "stolper-samuelson",
+        "cip"
+      ]
     },
     {
       "year": 1978,
       "authors": "Herbert A. Simon",
       "title": "Decision-making within economic organizations|Ra quyết định trong tổ chức kinh tế",
       "topic": "bounded-rationality",
-      "url": "https://www.nobelprize.org/prizes/economic-sciences/1978/summary/"
+      "url": "https://www.nobelprize.org/prizes/economic-sciences/1978/summary/",
+      "relatedTopics": [
+        "bounded-rationality",
+        "firm-theory"
+      ]
     },
     {
       "year": 1979,
       "authors": "Theodore W. Schultz; Sir Arthur Lewis",
       "title": "Economic development with particular attention to developing countries|Phát triển kinh tế, đặc biệt các nước đang phát triển",
       "topic": "lewis",
-      "url": "https://www.nobelprize.org/prizes/economic-sciences/1979/summary/"
+      "url": "https://www.nobelprize.org/prizes/economic-sciences/1979/summary/",
+      "relatedTopics": [
+        "lewis",
+        "human-capital"
+      ]
     },
     {
       "year": 1980,
       "authors": "Lawrence R. Klein",
       "title": "Econometric models of economic fluctuations and policies|Mô hình kinh tế lượng về biến động và chính sách kinh tế",
       "topic": "structural-macro",
-      "url": "https://www.nobelprize.org/prizes/economic-sciences/1980/summary/"
+      "url": "https://www.nobelprize.org/prizes/economic-sciences/1980/summary/",
+      "relatedTopics": [
+        "structural-macro",
+        "frisch-tinbergen"
+      ]
     },
     {
       "year": 1981,
       "authors": "James Tobin",
       "title": "Financial markets and economic activity|Thị trường tài chính và hoạt động kinh tế",
       "topic": "tobin-q",
-      "url": "https://www.nobelprize.org/prizes/economic-sciences/1981/summary/"
+      "url": "https://www.nobelprize.org/prizes/economic-sciences/1981/summary/",
+      "relatedTopics": [
+        "tobin-q",
+        "portfolio",
+        "liquidity-preference"
+      ]
     },
     {
       "year": 1982,
       "authors": "George J. Stigler",
       "title": "Industrial structure, market functioning, and public regulation|Cấu trúc ngành, vận hành thị trường và điều tiết công",
       "topic": "regulatory-capture",
-      "url": "https://www.nobelprize.org/prizes/economic-sciences/1982/summary/"
+      "url": "https://www.nobelprize.org/prizes/economic-sciences/1982/summary/",
+      "relatedTopics": [
+        "regulatory-capture",
+        "market-power-regulation",
+        "monopoly"
+      ]
     },
     {
       "year": 1983,
       "authors": "Gérard Debreu",
       "title": "Rigorous formulation of general equilibrium|Xây dựng chặt chẽ lý thuyết cân bằng tổng thể",
       "topic": "general-equilibrium",
-      "url": "https://www.nobelprize.org/prizes/economic-sciences/1983/summary/"
+      "url": "https://www.nobelprize.org/prizes/economic-sciences/1983/summary/",
+      "relatedTopics": [
+        "general-equilibrium",
+        "welfare"
+      ]
     },
     {
       "year": 1984,
       "authors": "Richard Stone",
       "title": "Development of national accounting systems|Phát triển hệ thống tài khoản quốc gia",
       "topic": "national-accounts",
-      "url": "https://www.nobelprize.org/prizes/economic-sciences/1984/summary/"
+      "url": "https://www.nobelprize.org/prizes/economic-sciences/1984/summary/",
+      "relatedTopics": [
+        "national-accounts",
+        "input-output"
+      ]
     },
     {
       "year": 1985,
       "authors": "Franco Modigliani",
       "title": "Saving and financial markets|Tiết kiệm và thị trường tài chính",
       "topic": "life-cycle",
-      "url": "https://www.nobelprize.org/prizes/economic-sciences/1985/summary/"
+      "url": "https://www.nobelprize.org/prizes/economic-sciences/1985/summary/",
+      "relatedTopics": [
+        "life-cycle",
+        "modigliani-miller"
+      ]
     },
     {
       "year": 1986,
       "authors": "James M. Buchanan Jr.",
       "title": "Contractual and constitutional foundations of economic and political decision-making|Nền tảng hợp đồng và hiến định của quyết định kinh tế và chính trị",
       "topic": "public-choice",
-      "url": "https://www.nobelprize.org/prizes/economic-sciences/1986/summary/"
+      "url": "https://www.nobelprize.org/prizes/economic-sciences/1986/summary/",
+      "relatedTopics": [
+        "public-choice",
+        "collective-action",
+        "rent-seeking"
+      ]
     },
     {
       "year": 1987,
       "authors": "Robert Solow",
       "title": "Economic growth theory|Lý thuyết tăng trưởng",
       "topic": "solow",
-      "url": "https://www.nobelprize.org/prizes/economic-sciences/1987/summary/"
+      "url": "https://www.nobelprize.org/prizes/economic-sciences/1987/summary/",
+      "relatedTopics": [
+        "solow",
+        "endogenous-growth"
+      ]
     },
     {
       "year": 1988,
       "authors": "Maurice Allais",
       "title": "Theory of markets and efficient resource use|Lý thuyết thị trường và sử dụng nguồn lực hiệu quả",
       "topic": "allais-paradox",
-      "url": "https://www.nobelprize.org/prizes/economic-sciences/1988/summary/"
+      "url": "https://www.nobelprize.org/prizes/economic-sciences/1988/summary/",
+      "relatedTopics": [
+        "allais-paradox",
+        "general-equilibrium",
+        "welfare",
+        "prospect"
+      ]
     },
     {
       "year": 1989,
       "authors": "Trygve Haavelmo",
       "title": "Probability foundations of econometrics and simultaneous economic structures|Nền tảng xác suất kinh tế lượng và cấu trúc kinh tế đồng thời",
       "topic": "probability-econometrics",
-      "url": "https://www.nobelprize.org/prizes/economic-sciences/1989/summary/"
+      "url": "https://www.nobelprize.org/prizes/economic-sciences/1989/summary/",
+      "relatedTopics": [
+        "probability-econometrics",
+        "instrumental-variables",
+        "structural-macro"
+      ]
     },
     {
       "year": 1990,
       "authors": "Harry Markowitz; Merton Miller; William Sharpe",
       "title": "Financial economics|Kinh tế tài chính",
       "topic": "portfolio",
-      "url": "https://www.nobelprize.org/prizes/economic-sciences/1990/summary/"
+      "url": "https://www.nobelprize.org/prizes/economic-sciences/1990/summary/",
+      "relatedTopics": [
+        "portfolio",
+        "efficient-frontier",
+        "capm",
+        "modigliani-miller"
+      ]
     },
     {
       "year": 1991,
       "authors": "Ronald Coase",
       "title": "Transaction costs and property rights|Chi phí giao dịch và quyền sở hữu",
       "topic": "coase",
-      "url": "https://www.nobelprize.org/prizes/economic-sciences/1991/summary/"
+      "url": "https://www.nobelprize.org/prizes/economic-sciences/1991/summary/",
+      "relatedTopics": [
+        "coase",
+        "coase-theorem",
+        "property-rights"
+      ]
     },
     {
       "year": 1992,
       "authors": "Gary S. Becker",
       "title": "Economic analysis of human behavior and interaction beyond markets|Phân tích kinh tế hành vi và tương tác con người ngoài thị trường",
       "topic": "labor-discrimination",
-      "url": "https://www.nobelprize.org/prizes/economic-sciences/1992/summary/"
+      "url": "https://www.nobelprize.org/prizes/economic-sciences/1992/summary/",
+      "relatedTopics": [
+        "labor-discrimination",
+        "human-capital",
+        "labor-supply"
+      ]
     },
     {
       "year": 1993,
       "authors": "Robert W. Fogel; Douglass C. North",
       "title": "Economic history using economic theory and quantitative methods|Lịch sử kinh tế sử dụng lý thuyết và phương pháp định lượng",
       "topic": "north-institutions",
-      "url": "https://www.nobelprize.org/prizes/economic-sciences/1993/summary/"
+      "url": "https://www.nobelprize.org/prizes/economic-sciences/1993/summary/",
+      "relatedTopics": [
+        "north-institutions",
+        "institutions-development",
+        "path-dependence"
+      ]
     },
     {
       "year": 1994,
       "authors": "John Nash; John Harsanyi; Reinhard Selten",
       "title": "Non-cooperative game theory|Lý thuyết trò chơi không hợp tác",
       "topic": "nash",
-      "url": "https://www.nobelprize.org/prizes/economic-sciences/1994/summary/"
+      "url": "https://www.nobelprize.org/prizes/economic-sciences/1994/summary/",
+      "relatedTopics": [
+        "nash",
+        "bayesian-games",
+        "subgame-perfect"
+      ]
     },
     {
       "year": 1995,
       "authors": "Robert E. Lucas Jr.",
       "title": "Rational expectations and macroeconomic policy analysis|Kỳ vọng hợp lý và phân tích chính sách vĩ mô",
       "topic": "new-classical",
-      "url": "https://www.nobelprize.org/prizes/economic-sciences/1995/summary/"
+      "url": "https://www.nobelprize.org/prizes/economic-sciences/1995/summary/",
+      "relatedTopics": [
+        "new-classical",
+        "rational-expectations",
+        "lucas-critique"
+      ]
     },
     {
       "year": 1996,
       "authors": "James A. Mirrlees; William Vickrey",
       "title": "Economic theory of incentives under asymmetric information|Lý thuyết động lực kinh tế dưới thông tin bất cân xứng",
       "topic": "incentive-compatibility",
-      "url": "https://www.nobelprize.org/prizes/economic-sciences/1996/summary/"
+      "url": "https://www.nobelprize.org/prizes/economic-sciences/1996/summary/",
+      "relatedTopics": [
+        "incentive-compatibility",
+        "auction-theory",
+        "mechanism-design"
+      ]
     },
     {
       "year": 1997,
       "authors": "Robert C. Merton; Myron S. Scholes",
       "title": "A new method to determine the value of derivatives|Phương pháp mới xác định giá trị công cụ phái sinh",
       "topic": "bsm",
-      "url": "https://www.nobelprize.org/prizes/economic-sciences/1997/summary/"
+      "url": "https://www.nobelprize.org/prizes/economic-sciences/1997/summary/",
+      "relatedTopics": [
+        "bsm",
+        "merton-credit"
+      ]
     },
     {
       "year": 1998,
       "authors": "Amartya Sen",
       "title": "Contributions to welfare economics|Đóng góp cho kinh tế học phúc lợi",
       "topic": "capability-approach",
-      "url": "https://www.nobelprize.org/prizes/economic-sciences/1998/summary/"
+      "url": "https://www.nobelprize.org/prizes/economic-sciences/1998/summary/",
+      "relatedTopics": [
+        "capability-approach",
+        "welfare",
+        "consumption-poverty"
+      ]
     },
     {
       "year": 1999,
       "authors": "Robert A. Mundell",
       "title": "Monetary and fiscal policy under different exchange rate regimes and optimum currency areas|Chính sách tiền tệ và tài khóa dưới các chế độ tỷ giá và khu vực tiền tệ tối ưu",
       "topic": "mundell-fleming",
-      "url": "https://www.nobelprize.org/prizes/economic-sciences/1999/summary/"
+      "url": "https://www.nobelprize.org/prizes/economic-sciences/1999/summary/",
+      "relatedTopics": [
+        "mundell-fleming",
+        "optimal-currency-area",
+        "trilemma"
+      ]
     },
     {
       "year": 2000,
       "authors": "James J. Heckman; Daniel L. McFadden",
       "title": "Methods for selective samples and discrete choice|Phương pháp phân tích mẫu chọn lọc và lựa chọn rời rạc",
       "topic": "heckman-selection",
-      "url": "https://www.nobelprize.org/prizes/economic-sciences/2000/summary/"
+      "url": "https://www.nobelprize.org/prizes/economic-sciences/2000/summary/",
+      "relatedTopics": [
+        "heckman-selection",
+        "discrete-choice"
+      ]
     },
     {
       "year": 2001,
       "authors": "George Akerlof; Michael Spence; Joseph Stiglitz",
       "title": "Markets with asymmetric information|Thị trường bất cân xứng thông tin",
       "topic": "lemons",
-      "url": "https://www.nobelprize.org/prizes/economic-sciences/2001/summary/"
+      "url": "https://www.nobelprize.org/prizes/economic-sciences/2001/summary/",
+      "relatedTopics": [
+        "lemons",
+        "signaling",
+        "credit-rationing",
+        "screening",
+        "asymmetric-information"
+      ]
     },
     {
       "year": 2002,
       "authors": "Daniel Kahneman; Vernon Smith",
       "title": "Psychological insights and experimental economics|Tâm lý học và kinh tế thực nghiệm",
       "topic": "prospect",
-      "url": "https://www.nobelprize.org/prizes/economic-sciences/2002/summary/"
+      "url": "https://www.nobelprize.org/prizes/economic-sciences/2002/summary/",
+      "relatedTopics": [
+        "prospect",
+        "framing",
+        "loss-aversion"
+      ]
     },
     {
       "year": 2003,
       "authors": "Robert F. Engle III; Clive W. J. Granger",
       "title": "Time-varying volatility and common trends in economic time series|Biến động thay đổi theo thời gian và xu hướng chung trong chuỗi kinh tế",
       "topic": "cointegration",
-      "url": "https://www.nobelprize.org/prizes/economic-sciences/2003/summary/"
+      "url": "https://www.nobelprize.org/prizes/economic-sciences/2003/summary/",
+      "relatedTopics": [
+        "cointegration",
+        "arch-garch"
+      ]
     },
     {
       "year": 2004,
       "authors": "Finn E. Kydland; Edward C. Prescott",
       "title": "Dynamic macroeconomics: time consistency and business-cycle forces|Kinh tế vĩ mô động: nhất quán theo thời gian và động lực chu kỳ",
       "topic": "rbc",
-      "url": "https://www.nobelprize.org/prizes/economic-sciences/2004/summary/"
+      "url": "https://www.nobelprize.org/prizes/economic-sciences/2004/summary/",
+      "relatedTopics": [
+        "rbc",
+        "macro-stabilization"
+      ]
     },
     {
       "year": 2005,
       "authors": "Robert J. Aumann; Thomas C. Schelling",
       "title": "Understanding conflict and cooperation through game theory|Hiểu xung đột và hợp tác qua lý thuyết trò chơi",
       "topic": "repeated-games",
-      "url": "https://www.nobelprize.org/prizes/economic-sciences/2005/summary/"
+      "url": "https://www.nobelprize.org/prizes/economic-sciences/2005/summary/",
+      "relatedTopics": [
+        "repeated-games",
+        "nash-bargaining",
+        "prisoners-dilemma"
+      ]
     },
     {
       "year": 2006,
       "authors": "Edmund S. Phelps",
       "title": "Intertemporal tradeoffs in macroeconomic policy|Đánh đổi liên thời gian trong chính sách vĩ mô",
       "topic": "expectations-phillips",
-      "url": "https://www.nobelprize.org/prizes/economic-sciences/2006/summary/"
+      "url": "https://www.nobelprize.org/prizes/economic-sciences/2006/summary/",
+      "relatedTopics": [
+        "expectations-phillips",
+        "phillips"
+      ]
     },
     {
       "year": 2007,
       "authors": "Leonid Hurwicz; Eric S. Maskin; Roger B. Myerson",
       "title": "Foundations of mechanism design theory|Nền tảng lý thuyết thiết kế cơ chế",
       "topic": "mechanism-design",
-      "url": "https://www.nobelprize.org/prizes/economic-sciences/2007/summary/"
+      "url": "https://www.nobelprize.org/prizes/economic-sciences/2007/summary/",
+      "relatedTopics": [
+        "mechanism-design",
+        "incentive-compatibility",
+        "auction-theory"
+      ]
     },
     {
       "year": 2008,
       "authors": "Paul Krugman",
       "title": "Analysis of trade patterns and location of economic activity|Phân tích mô hình thương mại và vị trí hoạt động kinh tế",
       "topic": "new-trade",
-      "url": "https://www.nobelprize.org/prizes/economic-sciences/2008/summary/"
+      "url": "https://www.nobelprize.org/prizes/economic-sciences/2008/summary/",
+      "relatedTopics": [
+        "new-trade",
+        "economic-geography"
+      ]
     },
     {
       "year": 2009,
       "authors": "Elinor Ostrom; Oliver Williamson",
       "title": "Economic governance|Quản trị kinh tế",
       "topic": "commons",
-      "url": "https://www.nobelprize.org/prizes/economic-sciences/2009/summary/"
+      "url": "https://www.nobelprize.org/prizes/economic-sciences/2009/summary/",
+      "relatedTopics": [
+        "commons",
+        "coase",
+        "collective-action"
+      ]
     },
     {
       "year": 2010,
       "authors": "Peter A. Diamond; Dale T. Mortensen; Christopher A. Pissarides",
       "title": "Analysis of markets with search frictions|Phân tích thị trường có ma sát tìm kiếm",
       "topic": "labor-search",
-      "url": "https://www.nobelprize.org/prizes/economic-sciences/2010/summary/"
+      "url": "https://www.nobelprize.org/prizes/economic-sciences/2010/summary/",
+      "relatedTopics": [
+        "labor-search",
+        "labor-monopsony"
+      ]
     },
     {
       "year": 2011,
       "authors": "Thomas J. Sargent; Christopher A. Sims",
       "title": "Empirical cause and effect in macroeconomics|Nghiên cứu thực nghiệm nhân quả kinh tế vĩ mô",
       "topic": "var",
-      "url": "https://www.nobelprize.org/prizes/economic-sciences/2011/summary/"
+      "url": "https://www.nobelprize.org/prizes/economic-sciences/2011/summary/",
+      "relatedTopics": [
+        "var",
+        "structural-macro",
+        "rational-expectations"
+      ]
     },
     {
       "year": 2012,
       "authors": "Alvin E. Roth; Lloyd S. Shapley",
       "title": "Stable allocations and the practice of market design|Phân bổ ổn định và thực hành thiết kế thị trường",
       "topic": "matching",
-      "url": "https://www.nobelprize.org/prizes/economic-sciences/2012/summary/"
+      "url": "https://www.nobelprize.org/prizes/economic-sciences/2012/summary/",
+      "relatedTopics": [
+        "matching",
+        "mechanism-design"
+      ]
     },
     {
       "year": 2013,
       "authors": "Eugene F. Fama; Lars Peter Hansen; Robert J. Shiller",
       "title": "Empirical analysis of asset prices|Phân tích thực nghiệm giá tài sản",
       "topic": "emh",
-      "url": "https://www.nobelprize.org/prizes/economic-sciences/2013/summary/"
+      "url": "https://www.nobelprize.org/prizes/economic-sciences/2013/summary/",
+      "relatedTopics": [
+        "emh",
+        "gmm",
+        "behavioral-pricing",
+        "fama-french"
+      ]
     },
     {
       "year": 2014,
       "authors": "Jean Tirole",
       "title": "Market power and regulation|Quyền lực thị trường và điều tiết",
       "topic": "market-power-regulation",
-      "url": "https://www.nobelprize.org/prizes/economic-sciences/2014/summary/"
+      "url": "https://www.nobelprize.org/prizes/economic-sciences/2014/summary/",
+      "relatedTopics": [
+        "market-power-regulation",
+        "principal-agent",
+        "regulatory-capture"
+      ]
     },
     {
       "year": 2015,
       "authors": "Angus Deaton",
       "title": "Consumption, poverty and welfare|Tiêu dùng, nghèo đói và phúc lợi",
       "topic": "consumption-poverty",
-      "url": "https://www.nobelprize.org/prizes/economic-sciences/2015/summary/"
+      "url": "https://www.nobelprize.org/prizes/economic-sciences/2015/summary/",
+      "relatedTopics": [
+        "consumption-poverty",
+        "consumer-choice",
+        "poverty-trap"
+      ]
     },
     {
       "year": 2016,
       "authors": "Oliver Hart; Bengt Holmström",
       "title": "Contributions to contract theory|Đóng góp vào lý thuyết hợp đồng",
       "topic": "contract-theory",
-      "url": "https://www.nobelprize.org/prizes/economic-sciences/2016/summary/"
+      "url": "https://www.nobelprize.org/prizes/economic-sciences/2016/summary/",
+      "relatedTopics": [
+        "contract-theory",
+        "incomplete-contracts",
+        "moral-hazard",
+        "principal-agent"
+      ]
     },
     {
       "year": 2017,
       "authors": "Richard H. Thaler",
       "title": "Contributions to behavioural economics|Đóng góp vào kinh tế học hành vi",
       "topic": "mental-accounting",
-      "url": "https://www.nobelprize.org/prizes/economic-sciences/2017/summary/"
+      "url": "https://www.nobelprize.org/prizes/economic-sciences/2017/summary/",
+      "relatedTopics": [
+        "mental-accounting",
+        "nudge",
+        "endowment-effect"
+      ]
     },
     {
       "year": 2018,
       "authors": "William D. Nordhaus; Paul M. Romer",
       "title": "Climate change and technological innovation in long-run macroeconomic analysis|Biến đổi khí hậu và đổi mới công nghệ trong phân tích vĩ mô dài hạn",
       "topic": "endogenous-growth",
-      "url": "https://www.nobelprize.org/prizes/economic-sciences/2018/summary/"
+      "url": "https://www.nobelprize.org/prizes/economic-sciences/2018/summary/",
+      "relatedTopics": [
+        "endogenous-growth",
+        "climate-iam",
+        "carbon-tax"
+      ]
     },
     {
       "year": 2019,
       "authors": "Abhijit Banerjee; Esther Duflo; Michael Kremer",
       "title": "Experimental approach to alleviating global poverty|Cách tiếp cận thực nghiệm nhằm giảm nghèo toàn cầu",
       "topic": "rct",
-      "url": "https://www.nobelprize.org/prizes/economic-sciences/2019/summary/"
+      "url": "https://www.nobelprize.org/prizes/economic-sciences/2019/summary/",
+      "relatedTopics": [
+        "rct",
+        "poverty-trap",
+        "consumption-poverty"
+      ]
     },
     {
       "year": 2020,
       "authors": "Paul R. Milgrom; Robert B. Wilson",
       "title": "Improvements to auction theory and invention of auction formats|Cải tiến lý thuyết đấu giá và phát minh hình thức đấu giá",
       "topic": "auction-theory",
-      "url": "https://www.nobelprize.org/prizes/economic-sciences/2020/summary/"
+      "url": "https://www.nobelprize.org/prizes/economic-sciences/2020/summary/",
+      "relatedTopics": [
+        "auction-theory",
+        "winners-curse",
+        "mechanism-design"
+      ]
     },
     {
       "year": 2021,
       "authors": "David Card; Joshua D. Angrist; Guido W. Imbens",
       "title": "Empirical labor economics and causal inference methodology|Kinh tế lao động thực nghiệm và phương pháp suy luận nhân quả",
       "topic": "instrumental-variables",
-      "url": "https://www.nobelprize.org/prizes/economic-sciences/2021/summary/"
+      "url": "https://www.nobelprize.org/prizes/economic-sciences/2021/summary/",
+      "relatedTopics": [
+        "instrumental-variables",
+        "minimum-wage",
+        "difference-in-differences"
+      ]
     },
     {
       "year": 2022,
       "authors": "Ben Bernanke; Douglas Diamond; Philip Dybvig",
       "title": "Banks and financial crises|Ngân hàng và khủng hoảng tài chính",
       "topic": "bankrun",
-      "url": "https://www.nobelprize.org/prizes/economic-sciences/2022/summary/"
+      "url": "https://www.nobelprize.org/prizes/economic-sciences/2022/summary/",
+      "relatedTopics": [
+        "bankrun",
+        "financial-intermediation",
+        "financial-accelerator",
+        "debt-deflation"
+      ]
     },
     {
       "year": 2023,
       "authors": "Claudia Goldin",
       "title": "Understanding women's labor market outcomes|Hiểu kết quả thị trường lao động của phụ nữ",
       "topic": "gender-earnings-gap",
-      "url": "https://www.nobelprize.org/prizes/economic-sciences/2023/summary/"
+      "url": "https://www.nobelprize.org/prizes/economic-sciences/2023/summary/",
+      "relatedTopics": [
+        "gender-earnings-gap",
+        "labor-supply",
+        "heckman-selection"
+      ]
     },
     {
       "year": 2024,
       "authors": "Daron Acemoglu; Simon Johnson; James A. Robinson",
       "title": "Institutions and prosperity|Thể chế và thịnh vượng",
       "topic": "institutions-development",
-      "url": "https://www.nobelprize.org/prizes/economic-sciences/2024/summary/"
+      "url": "https://www.nobelprize.org/prizes/economic-sciences/2024/summary/",
+      "relatedTopics": [
+        "institutions-development",
+        "property-rights",
+        "north-institutions"
+      ]
     },
     {
       "year": 2025,
       "authors": "Joel Mokyr; Philippe Aghion; Peter Howitt",
       "title": "Innovation-driven growth|Tăng trưởng dựa trên đổi mới",
       "topic": "schumpeterian",
-      "url": "https://www.nobelprize.org/prizes/economic-sciences/2025/summary/"
+      "url": "https://www.nobelprize.org/prizes/economic-sciences/2025/summary/",
+      "relatedTopics": [
+        "schumpeterian",
+        "creative-destruction",
+        "aghion-howitt",
+        "endogenous-growth"
+      ]
     },
     {
       "year": 2026,
       "authors": "Robert E. Hall; Michael Woodford",
       "title": "Microeconomic foundations of macroeconomic stabilisation|Nền tảng vi mô của ổn định kinh tế vĩ mô",
       "topic": "nk-dsge",
-      "url": "https://www.kva.se/en/news/the-prize-in-economic-sciences-2026/"
+      "url": "https://www.kva.se/en/news/the-prize-in-economic-sciences-2026/",
+      "relatedTopics": [
+        "nk-dsge",
+        "macro-stabilization",
+        "new-keynesian",
+        "taylor-rule"
+      ]
     }
   ]
 };
