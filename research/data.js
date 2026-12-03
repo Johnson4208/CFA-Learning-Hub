@@ -2460,6 +2460,219 @@ window.CFA_RESEARCH_DATA={
       "cat": "finance",
       "sourceType": "original",
       "decision": ""
+    },
+    {
+      "id": "bounded-rationality",
+      "title": "Bounded Rationality|Lý tính giới hạn",
+      "author": "Herbert A. Simon",
+      "year": 1955,
+      "nobel": 1978,
+      "summary": "Decision makers face limited information, time and cognitive resources; satisfactory choices may replace exhaustive optimization.|Người ra quyết định có giới hạn thông tin, thời gian và năng lực nhận thức; lựa chọn đủ tốt có thể thay thế tối ưu hóa toàn diện.",
+      "mechanism": "A satisficing agent searches sequentially until an option reaches an aspiration threshold. Search order, information cost and threshold matter. Bounded rationality is a family of procedural models, not a claim that every heuristic is inferior to optimization.|Chủ thể tìm tuần tự đến khi phương án đạt ngưỡng kỳ vọng. Thứ tự tìm kiếm, chi phí thông tin và ngưỡng có ý nghĩa. Lý tính giới hạn là họ mô hình quá trình, không khẳng định mọi quy tắc kinh nghiệm kém tối ưu.",
+      "formula": "Illustrative stopping rule: choose first feasible j with score Uⱼ≥A; A=aspiration level",
+      "variables": "Candidate scores in search order are 65, 82, 90, threshold=80. Stop at 82 after two evaluations; exhaustive search finds 90 after three. If each evaluation costs 10 comparable score units, net values are 62 and 60. This hypothetical comparison does not establish a universal threshold.|Điểm theo thứ tự 65, 82, 90, ngưỡng=80. Dừng tại 82 sau hai lượt; tìm toàn bộ đạt 90 sau ba lượt. Nếu mỗi lượt tốn 10 đơn vị điểm tương đương, giá trị ròng là 62 và 60. Ví dụ không xác lập ngưỡng phổ quát.",
+      "evidence": "Simon (1955) formalizes a behavioral decision procedure. The Stanford Encyclopedia review discusses alternative accounts of cognitive constraints and heuristics; procedural predictions require evidence on actual search behavior, not merely final choices.|Simon (1955) hình thức hóa quá trình quyết định hành vi. Tổng quan Stanford bàn các cách giải thích giới hạn nhận thức và quy tắc kinh nghiệm; dự đoán quá trình cần bằng chứng hành vi tìm kiếm, không chỉ lựa chọn cuối.",
+      "application": "Design screening checklists with explicit minimum criteria and a review of missed alternatives; compare information acquisition costs with decision stakes.|Thiết kế danh sách sàng lọc có tiêu chí tối thiểu và rà phương án bỏ sót; so chi phí thu thập thông tin với tầm quan trọng quyết định.",
+      "criticism": "Aspiration thresholds can be endogenous; flexible heuristics may overfit. Some shortcuts perform well in stable environments, and costly search can also be modeled as rational optimization.|Ngưỡng kỳ vọng có thể nội sinh; quy tắc linh hoạt có thể quá khớp. Một số lối tắt hiệu quả trong môi trường ổn định, và tìm kiếm tốn kém cũng có thể mô hình hóa bằng tối ưu hợp lý.",
+      "publication": "Simon (1955), A Behavioral Model of Rational Choice",
+      "url": "https://doi.org/10.2307/1884852",
+      "references": [
+        {
+          "title": "Stanford Encyclopedia of Philosophy — Bounded Rationality",
+          "url": "https://plato.stanford.edu/entries/bounded-rationality/",
+          "type": "Scholarly review"
+        }
+      ],
+      "related": [
+        "rational-expectations",
+        "consumer-choice"
+      ],
+      "cat": "behavior",
+      "sourceType": "original",
+      "decision": ""
+    },
+    {
+      "id": "loss-aversion",
+      "title": "Loss Aversion|Ác cảm mất mát",
+      "author": "Daniel Kahneman; Amos Tversky",
+      "year": 1979,
+      "nobel": 2002,
+      "summary": "A reference-dependent value function may assign greater subjective weight to losses than equally sized gains near a reference point.|Hàm giá trị phụ thuộc tham chiếu có thể gán trọng số chủ quan cho mất mát lớn hơn khoản được bằng nhau gần điểm tham chiếu.",
+      "mechanism": "Separate loss aversion (asymmetry across the reference point) from risk aversion (curvature over outcomes) and probability weighting. A simplified piecewise linear function uses a larger slope on the loss side. Reference points and the estimated loss coefficient vary with tasks and context.|Tách ác cảm mất mát (bất đối xứng qua tham chiếu) khỏi ngại rủi ro (độ cong) và trọng số xác suất. Hàm tuyến tính từng đoạn giản lược có độ dốc lớn hơn phía mất. Tham chiếu và hệ số ước lượng thay đổi theo nhiệm vụ và bối cảnh.",
+      "formula": "Illustration: v(x)=x if x≥0; v(x)=λx if x<0; λ>1",
+      "variables": "Equal-probability gain 120 or loss 100 has expected money gain 10. With λ=2 and linear value and unweighted probabilities, expected subjective value=.5×120−.5×200=−40. Break-even gain is 200 under these assumptions, not a universal required gain.|Được 120 hoặc mất 100 cùng xác suất có tiền kỳ vọng tăng 10. Với λ=2, giá trị tuyến tính và xác suất không điều chỉnh, giá trị chủ quan kỳ vọng=−40. Khoản được hòa giá trị là 200 theo giả định, không phải mức phổ quát.",
+      "evidence": "Prospect theory describes systematic risky-choice patterns. Gal and Rucker (2018) challenge generalizing loss aversion across settings; evidence depends on elicitation, reference point and stakes. Treat λ as a parameter to test rather than a psychological constant.|Lý thuyết triển vọng mô tả mẫu lựa chọn rủi ro. Gal và Rucker (2018) phản biện việc khái quát ác cảm mất mát qua bối cảnh; bằng chứng phụ thuộc cách đo, tham chiếu và giá trị đặt cược. Coi λ là tham số cần kiểm định, không phải hằng số tâm lý.",
+      "application": "Separate purchase-price references from prospective asset value and document downside/upside scenarios symmetrically in investment reviews.|Tách tham chiếu giá mua khỏi giá trị tương lai và ghi kịch bản giảm/tăng đối xứng trong đánh giá đầu tư.",
+      "criticism": "Observed rejection of a gamble may also reflect risk preferences, liquidity constraints or ambiguity. Loss aversion is not synonymous with never accepting risk.|Từ chối cược có thể do sở thích rủi ro, hạn chế thanh khoản hoặc mơ hồ. Ác cảm mất mát không đồng nghĩa không bao giờ chấp nhận rủi ro.",
+      "publication": "Kahneman & Tversky (1979), Prospect Theory",
+      "url": "https://doi.org/10.2307/1914185",
+      "references": [
+        {
+          "title": "Gal & Rucker (2018), The Loss of Loss Aversion",
+          "url": "https://myscp.onlinelibrary.wiley.com/doi/10.1002/jcpy.1047",
+          "type": "Critical review"
+        }
+      ],
+      "related": [
+        "prospect",
+        "behavioral-pricing"
+      ],
+      "cat": "behavior",
+      "sourceType": "original",
+      "decision": ""
+    },
+    {
+      "id": "mental-accounting",
+      "title": "Mental Accounting|Kế toán tinh thần",
+      "author": "Richard H. Thaler",
+      "year": 1999,
+      "nobel": 2017,
+      "summary": "People may categorize economically fungible resources into separate mental budgets and evaluate them differently.|Con người có thể phân loại nguồn lực có thể thay thế về kinh tế thành các ngân sách tinh thần riêng và đánh giá khác nhau.",
+      "mechanism": "Labeling, transaction utility and narrow evaluation windows affect spending and perceived outcomes. A household may treat a windfall as spendable while protecting savings, or hold costly debt alongside restricted savings. Some earmarking can provide useful self-control rather than simply being an error.|Gắn nhãn, lợi ích giao dịch và cửa sổ đánh giá hẹp ảnh hưởng chi tiêu và kết quả cảm nhận. Hộ có thể tiêu khoản bất ngờ nhưng bảo vệ tiết kiệm, hoặc giữ nợ đắt cùng tiền tiết kiệm có mục đích. Một số dành riêng ngân sách giúp tự kiểm soát thay vì chỉ là sai lệch.",
+      "formula": "Illustrative net annual interest = interest earned − interest paid",
+      "variables": "A person keeps 1,000 in an unrestricted account earning 2% while owing 1,000 at 12%. Net annual interest is 20−120=−100 before taxes and fees. Paying debt with that cash would avoid the 100 net cost if liquidity needs and contract terms permit.|Một người giữ 1.000 trong tài khoản không hạn chế hưởng 2% trong khi nợ 1.000 lãi 12%. Lãi ròng năm=20−120=−100 trước thuế và phí. Dùng tiền trả nợ tránh chi phí ròng 100 nếu nhu cầu thanh khoản và hợp đồng cho phép.",
+      "evidence": "Thaler (1999) organizes evidence about categorization and evaluation. A registered replication report revisits classic tasks, including ticket-loss and sunk-cost scenarios. Replication across individual tasks is more informative than assuming one uniform effect.|Thaler (1999) hệ thống bằng chứng phân loại và đánh giá. Báo cáo tái lập đăng ký trước xem lại các nhiệm vụ kinh điển như mất vé và chi phí chìm. Tái lập từng nhiệm vụ có ý nghĩa hơn giả định hiệu ứng đồng nhất.",
+      "application": "Reconcile portfolio subaccounts into total exposure and check whether earmarking serves a genuine liquidity or commitment need.|Đối chiếu tiểu danh mục thành phơi nhiễm tổng và kiểm tra việc dành riêng có phục vụ nhu cầu thanh khoản hoặc cam kết thực không.",
+      "criticism": "Account separation may be optimal with transaction costs, restricted funds, legal obligations or self-control goals. A labeled account is not automatically irrational.|Tách tài khoản có thể tối ưu khi có chi phí giao dịch, vốn hạn chế, nghĩa vụ pháp lý hay mục tiêu tự kiểm soát. Tài khoản gắn nhãn không tự động phi lý.",
+      "publication": "Thaler (1999), Mental Accounting Matters",
+      "url": "https://doi.org/10.1002/%28SICI%291099-0771%28199909%2912%3A3%3C183%3A%3AAID-BDM318%3E3.0.CO%3B2-F",
+      "references": [
+        {
+          "title": "Revisiting mental accounting classic paradigms — registered replication",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12445221/",
+          "type": "Replication research"
+        }
+      ],
+      "related": [
+        "prospect",
+        "loss-aversion",
+        "opportunity-cost"
+      ],
+      "cat": "behavior",
+      "sourceType": "original",
+      "decision": ""
+    },
+    {
+      "id": "endowment-effect",
+      "title": "Endowment Effect|Hiệu ứng sở hữu",
+      "author": "Daniel Kahneman; Jack Knetsch; Richard Thaler",
+      "year": 1990,
+      "nobel": 2017,
+      "summary": "Ownership or a reference entitlement may increase the value a person assigns to keeping an item relative to acquiring it.|Sở hữu hoặc quyền tham chiếu có thể tăng giá trị cá nhân gán cho việc giữ vật so với mua vật đó.",
+      "mechanism": "A reference-dependent interpretation treats giving up an owned item as a loss and acquiring it as a gain. Experiments compare willingness to accept (WTA) and willingness to pay (WTP), sometimes randomizing ownership. Income effects, substitutes, strategic answers and elicitation procedures can also produce gaps.|Diễn giải phụ thuộc tham chiếu coi từ bỏ vật sở hữu là mất và mua vật là được. Thí nghiệm so mức sẵn lòng nhận (WTA) với mức sẵn lòng trả (WTP), đôi khi phân sở hữu ngẫu nhiên. Hiệu ứng thu nhập, hàng thay thế, trả lời chiến lược và quy trình đo cũng có thể tạo chênh lệch.",
+      "formula": "WTA/WTP (when WTP>0); gap=WTA−WTP",
+      "variables": "Hypothetical seller WTA=15 and buyer WTP=10: ratio=1.5, gap=5. The gap alone cannot identify an ownership effect without comparable goods, conditions and a suitable experimental design.|Người bán giả định WTA=15, người mua WTP=10: tỷ số=1,5, chênh=5. Chỉ chênh lệch không nhận dạng hiệu ứng sở hữu nếu thiếu hàng, điều kiện so sánh và thiết kế thí nghiệm phù hợp.",
+      "evidence": "Kahneman, Knetsch and Thaler (1990) report valuation gaps in experimental markets. Later work by Plott and Zeiler (2005) emphasizes subject misconceptions and elicitation procedures as alternative explanations.|Kahneman, Knetsch và Thaler (1990) ghi nhận chênh định giá ở thị trường thí nghiệm. Plott và Zeiler (2005) nhấn mạnh hiểu nhầm của người tham gia và quy trình đo là giải thích thay thế.",
+      "application": "Reassess an existing holding using the same prospective valuation criteria as a new purchase; separate actual selling costs and tax consequences.|Đánh giá lại khoản nắm giữ theo cùng tiêu chí giá trị tương lai như mua mới; tách chi phí bán và hệ quả thuế thực.",
+      "criticism": "WTA/WTP differences are not a unique measure of loss aversion and can arise in standard utility models. Effects may change with market experience and experimental procedures.|Chênh WTA/WTP không đo riêng ác cảm mất mát và có thể phát sinh trong mô hình lợi ích chuẩn. Hiệu ứng có thể đổi theo kinh nghiệm thị trường và quy trình thí nghiệm.",
+      "publication": "Kahneman, Knetsch & Thaler (1990), Experimental Tests of the Endowment Effect and the Coase Theorem",
+      "url": "https://doi.org/10.1086/261737",
+      "references": [
+        {
+          "title": "Plott & Zeiler (2005), The Willingness to Pay–Willingness to Accept Gap",
+          "url": "https://doi.org/10.1257/0002828054201387",
+          "type": "Methodological critique"
+        }
+      ],
+      "related": [
+        "loss-aversion",
+        "prospect",
+        "coase"
+      ],
+      "cat": "behavior",
+      "sourceType": "original",
+      "decision": ""
+    },
+    {
+      "id": "nudge",
+      "title": "Nudge & Choice Architecture|Thúc đẩy hành vi và kiến trúc lựa chọn",
+      "author": "Richard Thaler; Cass Sunstein",
+      "year": 2008,
+      "nobel": 2017,
+      "summary": "Choice architecture may influence decisions while preserving meaningful freedom to choose and without substantially changing economic incentives.|Kiến trúc lựa chọn có thể ảnh hưởng quyết định trong khi giữ quyền lựa chọn thực chất và không thay đổi đáng kể động lực kinh tế.",
+      "mechanism": "Defaults, salience, simplification and timely reminders can reduce friction or change attention. Default effects may arise from inertia, switching effort, perceived recommendations or preferences. Ethical designs are transparent, easy to opt out of and aligned with the chooser's interests.|Mặc định, làm nổi bật, đơn giản hóa và nhắc đúng lúc có thể giảm ma sát hoặc đổi chú ý. Hiệu ứng mặc định có thể do quán tính, nỗ lực chuyển đổi, khuyến nghị cảm nhận hay sở thích. Thiết kế có đạo đức minh bạch, dễ từ chối và phù hợp lợi ích người chọn.",
+      "formula": "Illustrative participation effect Δp=p(treatment)−p(control)",
+      "variables": "Suppose randomized groups of 100 people show 70 participants under automatic enrollment and 45 under opt-in. Difference=25 percentage points; relative increase=55.56%. This is hypothetical, not a measured Madrian–Shea result.|Giả sử hai nhóm ngẫu nhiên 100 người có 70 tham gia khi tự ghi danh và 45 khi chủ động đăng ký. Chênh=25 điểm %, tăng tương đối=55,56%. Đây là giả định, không phải kết quả đo của Madrian–Shea.",
+      "evidence": "Madrian and Shea's employer-plan study finds automatic enrollment and defaults strongly influence participation and allocations. Meta-analysis by Mertens et al. (2022) and a critical reanalysis by Maier et al. dispute the overall magnitude after accounting for publication bias.|Nghiên cứu chương trình hưu trí doanh nghiệp của Madrian và Shea thấy tự ghi danh và mặc định ảnh hưởng mạnh tham gia, phân bổ. Phân tích tổng hợp Mertens và cộng sự (2022) cùng tái phân tích Maier và cộng sự tranh luận độ lớn tổng thể sau xét thiên lệch công bố.",
+      "application": "Evaluate transparent opt-out savings defaults, risk reminders and simpler disclosures using participation, welfare and subgroup outcomes rather than clicks alone.|Đánh giá mặc định tiết kiệm minh bạch có quyền từ chối, nhắc rủi ro và công bố đơn giản bằng tham gia, phúc lợi và kết quả nhóm thay vì chỉ lượt bấm.",
+      "criticism": "Effects differ across settings, may fade and can benefit the designer rather than the chooser. Publication bias and ethical trade-offs require explicit evaluation.|Hiệu ứng khác bối cảnh, có thể phai và có lợi người thiết kế thay vì người chọn. Thiên lệch công bố và đánh đổi đạo đức cần đánh giá rõ.",
+      "publication": "Madrian & Shea (2001), The Power of Suggestion",
+      "url": "https://www.nber.org/papers/w7682",
+      "sourceType": "original",
+      "references": [
+        {
+          "title": "Mertens et al. (2022), The effectiveness of nudging",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/34983836/",
+          "type": "Meta-analysis"
+        },
+        {
+          "title": "Maier et al. (2022), No evidence for nudging after adjusting for publication bias",
+          "url": "https://doi.org/10.1073/pnas.2200300119",
+          "type": "Critical reanalysis"
+        }
+      ],
+      "related": [
+        "bounded-rationality",
+        "mental-accounting"
+      ],
+      "cat": "behavior",
+      "decision": ""
+    },
+    {
+      "id": "anchoring",
+      "title": "Anchoring Bias|Thiên lệch neo",
+      "author": "Amos Tversky; Daniel Kahneman",
+      "year": 1974,
+      "nobel": 2002,
+      "summary": "A starting value may influence subsequent numerical judgments even when the starting value has limited relevance.|Giá trị khởi đầu có thể ảnh hưởng phán đoán số sau đó dù ít liên quan.",
+      "mechanism": "Anchoring can operate through insufficient adjustment, selective accessibility or conversational inference. A relevant anchor can also be legitimate information; identifying bias requires comparison against an appropriate information benchmark. Randomly varying anchors helps isolate their effects.|Neo có thể hoạt động qua điều chỉnh thiếu, khả năng tiếp cận thông tin có chọn lọc hoặc suy luận hội thoại. Neo liên quan cũng có thể là thông tin hợp lệ; nhận dạng thiên lệch cần chuẩn thông tin phù hợp. Thay đổi neo ngẫu nhiên giúp tách tác động.",
+      "formula": "Illustrative adjustment J=A+w(B−A), 0≤w≤1",
+      "variables": "Initial anchor A=150, independent benchmark B=100, adjustment w=.6. Judgment J=120, still 20 above benchmark. With A=50 and same w, J=80. The linear rule is a teaching device, not a universal psychological law.|Neo A=150, chuẩn độc lập B=100, điều chỉnh w=0,6. Phán đoán J=120, vẫn cao hơn chuẩn 20. Với A=50 cùng w, J=80. Quy tắc tuyến tính là công cụ giảng dạy, không phải quy luật tâm lý phổ quát.",
+      "evidence": "Tversky and Kahneman (1974) describe adjustment from starting values in numerical judgment tasks. Such experiments support investigating anchor effects, but their magnitude and persistence depend on the task and information available.|Tversky và Kahneman (1974) mô tả điều chỉnh từ giá trị khởi đầu trong phán đoán số. Thí nghiệm hỗ trợ nghiên cứu hiệu ứng neo, nhưng độ lớn và độ bền tùy nhiệm vụ và thông tin.",
+      "application": "Build independent valuation scenarios before reviewing prior target prices or management guidance; document justified changes in assumptions.|Xây kịch bản định giá độc lập trước khi xem giá mục tiêu cũ hay hướng dẫn quản lý; ghi thay đổi giả định có căn cứ.",
+      "criticism": "An anchor may convey useful information. Expertise and incentives can change effects; not all persistence in forecasts is anchoring.|Neo có thể chứa thông tin hữu ích. Chuyên môn và động lực có thể đổi hiệu ứng; không phải mọi dự báo bền bỉ đều do neo.",
+      "publication": "Tversky & Kahneman (1974), Judgment under Uncertainty: Heuristics and Biases",
+      "url": "https://doi.org/10.1126/science.185.4157.1124",
+      "references": [],
+      "related": [
+        "bounded-rationality",
+        "behavioral-pricing",
+        "loss-aversion"
+      ],
+      "cat": "behavior",
+      "sourceType": "original",
+      "decision": ""
+    },
+    {
+      "id": "overconfidence",
+      "title": "Overconfidence|Tự tin quá mức",
+      "author": "Brad Barber; Terrance Odean; behavioral decision research",
+      "year": 2001,
+      "nobel": null,
+      "summary": "People may overestimate performance, rank themselves too highly or express excessive precision in forecasts.|Con người có thể đánh giá quá cao năng lực, xếp bản thân quá cao hoặc thể hiện độ chính xác dự báo quá mức.",
+      "mechanism": "Overestimation, overplacement and overprecision are distinct. In asset markets, overly precise private signals can encourage excessive trading and concentration. Observed turnover is not itself proof of overconfidence because liquidity needs, rebalancing and information can justify trading.|Đánh giá quá cao, xếp hạng quá cao và quá chính xác là khác nhau. Trong thị trường tài sản, tín hiệu riêng được coi quá chính xác có thể thúc đẩy giao dịch và tập trung quá mức. Chỉ vòng quay không chứng minh tự tin quá mức vì thanh khoản, tái cân bằng và thông tin có thể biện minh giao dịch.",
+      "formula": "Illustrative calibration gap=stated confidence−observed success frequency; net return≈gross return−trading cost",
+      "variables": "For 100 comparable predictions stated at 80% confidence, 60 successes imply a calibration gap of 20 pp. If annual turnover is 200% and all-in cost is .5% per unit of the defined turnover, cost drag≈1% of portfolio value before compounding. Both examples use hypothetical data.|Với 100 dự báo tương đương tự tin 80%, 60 đúng cho chênh hiệu chuẩn 20 điểm %. Nếu vòng quay năm 200% và chi phí toàn bộ 0,5% trên mỗi đơn vị vòng quay định nghĩa, lực cản≈1% danh mục trước ghép lãi. Cả hai dùng dữ liệu giả định.",
+      "evidence": "Barber and Odean (2001) find trading costs reduce returns in their brokerage-account sample and use a group comparison to examine an overconfidence hypothesis. The observational design and proxy do not establish every trader's individual psychological mechanism.|Barber và Odean (2001) thấy chi phí giao dịch giảm lợi suất trong mẫu tài khoản môi giới và dùng so sánh nhóm để nghiên cứu giả thuyết tự tin quá mức. Thiết kế quan sát và biến đại diện không xác lập cơ chế tâm lý từng người.",
+      "application": "Track forecast calibration, turnover, costs and decision journals; distinguish skill evidence from favorable outcomes due to chance.|Theo dõi hiệu chuẩn dự báo, vòng quay, chi phí và nhật ký quyết định; tách bằng chứng kỹ năng khỏi kết quả thuận lợi do ngẫu nhiên.",
+      "criticism": "Confidence measures depend on question difficulty and feedback. Trading activity may reflect legitimate objectives, and group-level associations do not justify individual stereotypes.|Đo tự tin phụ thuộc độ khó và phản hồi. Giao dịch có thể do mục tiêu hợp lệ; liên hệ cấp nhóm không biện minh định kiến cá nhân.",
+      "publication": "Barber & Odean (2001), Boys Will Be Boys: Gender, Overconfidence, and Common Stock Investment",
+      "url": "https://www.jstor.org/stable/2696449",
+      "references": [
+        {
+          "title": "Barber & Odean (1999), The Courage of Misguided Convictions",
+          "url": "https://www.tandfonline.com/doi/abs/10.2469/faj.v55.n6.2313",
+          "type": "Empirical research"
+        }
+      ],
+      "related": [
+        "anchoring",
+        "behavioral-pricing",
+        "emh"
+      ],
+      "cat": "behavior",
+      "sourceType": "original",
+      "decision": ""
     }
   ],
   "prizes": [
@@ -2502,7 +2715,7 @@ window.CFA_RESEARCH_DATA={
       "year": 1978,
       "authors": "Herbert A. Simon",
       "title": "Decision-making within economic organizations|Ra quyết định trong tổ chức kinh tế",
-      "topic": null,
+      "topic": "bounded-rationality",
       "url": "https://www.nobelprize.org/prizes/economic-sciences/1978/summary/"
     },
     {
@@ -2630,6 +2843,13 @@ window.CFA_RESEARCH_DATA={
       "title": "Contributions to contract theory|Đóng góp vào lý thuyết hợp đồng",
       "topic": "agency",
       "url": "https://www.nobelprize.org/prizes/economic-sciences/2016/summary/"
+    },
+    {
+      "year": 2017,
+      "authors": "Richard H. Thaler",
+      "title": "Contributions to behavioural economics|Đóng góp vào kinh tế học hành vi",
+      "topic": "mental-accounting",
+      "url": "https://www.nobelprize.org/prizes/economic-sciences/2017/summary/"
     },
     {
       "year": 2022,
