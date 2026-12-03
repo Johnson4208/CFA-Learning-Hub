@@ -505,13 +505,20 @@ window.CFA_RESEARCH_DATA={
       "mechanism": "The Tableau économique links advances, output, spending and land rent, anticipating later circular-flow analysis. It treats other activities as sterile in its historical terminology, not useless.|Tableau économique liên kết ứng vốn, sản lượng, chi tiêu và địa tô, báo trước phân tích tuần hoàn. Thuật ngữ lịch sử coi ngành khác không tạo thặng dư, không phải vô ích.",
       "formula": "Net product = gross agricultural output − advances used",
       "variables": "If output is 150 and advances consumed are 100, illustrative net product is 50; this is not a modern GDP definition.|Nếu sản lượng 150 và ứng vốn tiêu hao 100, sản phẩm ròng minh họa là 50; không phải định nghĩa GDP hiện đại.",
-      "evidence": "The framework reflects an agrarian economy; later national accounting uses broader concepts of productive activity.|Khung phản ánh nền kinh tế nông nghiệp; kế toán quốc gia về sau dùng khái niệm hoạt động sản xuất rộng hơn.",
+      "evidence": "The framework reflects an agrarian economy; later national accounting uses broader concepts of productive activity. Historical scholarship on the Tableau identifies its contribution to circular-flow and accounting concepts; its agricultural surplus doctrine is not a modern empirical measure of value added.|Khung phản ánh nền kinh tế nông nghiệp; kế toán quốc gia về sau dùng khái niệm hoạt động sản xuất rộng hơn. Nghiên cứu lịch sử về Tableau xác định đóng góp cho khái niệm tuần hoàn và kế toán; học thuyết thặng dư nông nghiệp không phải thước đo giá trị gia tăng thực nghiệm hiện đại.",
       "application": "Map cash and resource flows among suppliers, producers and asset owners.|Lập bản đồ dòng tiền và nguồn lực giữa nhà cung cấp, nhà sản xuất và chủ tài sản.",
       "criticism": "Its restriction of net productivity to agriculture is not supported as a general modern account of value creation.|Giới hạn năng suất ròng ở nông nghiệp không phù hợp như lý giải phổ quát hiện đại về tạo giá trị.",
       "publication": "François Quesnay — historical overview",
       "url": "https://www.econlib.org/library/Enc/bios/Quesnay.html?to_print=true",
       "sourceType": "secondary",
-      "decision": ""
+      "decision": "",
+      "references": [
+        {
+          "title": "INED (1958), Le bicentenaire du Tableau économique",
+          "url": "https://www.persee.fr/doc/pop_0032-4663_1958_num_13_2_5619",
+          "type": "Historical scholarship"
+        }
+      ]
     },
     {
       "id": "elasticity",
@@ -880,13 +887,19 @@ window.CFA_RESEARCH_DATA={
       "mechanism": "In Marx's value framework, constant capital transfers existing value; variable capital purchases labor-power; surplus value arises from labor beyond the value attributed to labor-power. Accumulation reinvests surplus and changes production relations. This is a particular theoretical account, not a definition of modern accounting earnings.|Trong khung giá trị của Marx, tư bản bất biến chuyển giá trị sẵn có; tư bản khả biến mua sức lao động; giá trị thặng dư phát sinh từ lao động vượt giá trị quy cho sức lao động. Tích lũy tái đầu tư thặng dư và thay đổi quan hệ sản xuất. Đây là lý giải riêng, không phải định nghĩa lợi nhuận kế toán hiện đại.",
       "formula": "Marxian value accounting: W = c + v + s; surplus-value rate = s/v",
       "variables": "If c=60, v=20, s=20 in consistent value units, W=100, s/v=100%. The surplus share s/W is 20%, not the same rate. Neither is automatically EBITDA margin or ROIC.|Nếu c=60, v=20, s=20 cùng đơn vị giá trị, W=100, s/v=100%. Tỷ trọng s/W=20%, khác tỷ suất thặng dư. Không tự động bằng biên EBITDA hay ROIC.",
-      "evidence": "Capital volume I discusses historical factory conditions and accumulation. These historical observations do not independently establish every claim of the labor theory of value.|Tư bản quyển I bàn điều kiện nhà máy và tích lũy lịch sử. Quan sát lịch sử không tự chứng minh mọi mệnh đề của lý thuyết giá trị lao động.",
+      "evidence": "Capital volume I discusses historical factory conditions and accumulation. These historical observations do not independently establish every claim of the labor theory of value. The Stanford Encyclopedia distinguishes Marx's surplus-value account from later Marx-inspired accounts of exploitation that do not require the labor theory of value. Historical factory evidence and the validity of a price theory must be evaluated separately.|Tư bản quyển I bàn điều kiện nhà máy và tích lũy lịch sử. Quan sát lịch sử không tự chứng minh mọi mệnh đề của lý thuyết giá trị lao động. Stanford Encyclopedia phân biệt lý thuyết giá trị thặng dư của Marx với các cách giải thích bóc lột chịu ảnh hưởng Marx nhưng không cần lý thuyết giá trị lao động. Bằng chứng lịch sử nhà máy và tính hợp lệ của lý thuyết giá phải được đánh giá riêng.",
       "application": "Compare labor bargaining power, automation and distributional effects with alternative models when assessing long-term operating risks.|So sánh quyền thương lượng lao động, tự động hóa và phân phối với mô hình khác khi đánh giá rủi ro vận hành dài hạn.",
       "criticism": "The relationship between labor values and market prices is contested. Marginalist, institutional and other approaches provide competing explanations of value and income distribution.|Quan hệ giữa giá trị lao động và giá thị trường còn tranh luận. Trường phái cận biên, thể chế và các cách tiếp cận khác đưa ra lý giải cạnh tranh về giá trị và phân phối thu nhập.",
       "publication": "Capital, Volume I (1867)",
       "url": "https://www.marxists.org/archive/marx/works/1867-c1/",
       "sourceType": "original",
-      "references": [],
+      "references": [
+        {
+          "title": "Stanford Encyclopedia of Philosophy — Karl Marx",
+          "url": "https://plato.stanford.edu/entries/marx/",
+          "type": "Critical conceptual review"
+        }
+      ],
       "decision": ""
     },
     {
@@ -1044,13 +1057,19 @@ window.CFA_RESEARCH_DATA={
       "mechanism": "For a differentiable utility representation, partial derivatives describe local trade-offs. Diminishing marginal utility holds for some representations and preferences; unlike the marginal rate of substitution, its magnitude is not invariant under arbitrary increasing transformations. At a smooth interior optimum with positive prices, marginal utility per unit of spending is equal across goods.|Với biểu diễn lợi ích khả vi, đạo hàm riêng mô tả đánh đổi cục bộ. Lợi ích cận biên giảm dần đúng với một số biểu diễn và sở thích; khác tỷ lệ thay thế cận biên, độ lớn của nó không bất biến dưới mọi phép biến đổi tăng. Ở nghiệm nội trơn với giá dương, lợi ích cận biên trên một đơn vị chi tiêu bằng nhau giữa các hàng hóa.",
       "formula": "MUx = ∂U/∂x; interior optimum MUx/px = MUy/py",
       "variables": "With U=ln(x)+ln(y), x=4,y=2, px=2,py=4 and I=16, MUx/px=1/8 and MUy/py=1/8. Strict concavity ensures the interior solution is optimal.|Với U=ln(x)+ln(y), x=4,y=2, px=2,py=4 và I=16, MUx/px=1/8 và MUy/py=1/8. Tính lõm nghiêm ngặt đảm bảo nghiệm nội tối ưu.",
-      "evidence": "OpenStax presents the marginal-utility-per-dollar rule as a teaching model. Utility is latent; observed choices and demand responses, not self-reported utility units alone, are needed for empirical testing.|OpenStax trình bày quy tắc lợi ích cận biên trên mỗi đơn vị tiền như mô hình giảng dạy. Lợi ích là biến ẩn; kiểm định cần lựa chọn quan sát được và phản ứng cầu, không chỉ đơn vị lợi ích tự khai báo.",
+      "evidence": "OpenStax presents the marginal-utility-per-dollar rule as a teaching model. Utility is latent; observed choices and demand responses, not self-reported utility units alone, are needed for empirical testing. Varian (1982) discusses nonparametric demand methods that test consistency of observed choices with utility maximization without specifying a parametric utility function. Passing a consistency test does not identify cardinal utility or interpersonal utility comparisons.|OpenStax trình bày quy tắc lợi ích cận biên trên mỗi đơn vị tiền như mô hình giảng dạy. Lợi ích là biến ẩn; kiểm định cần lựa chọn quan sát được và phản ứng cầu, không chỉ đơn vị lợi ích tự khai báo. Varian (1982) thảo luận phương pháp cầu phi tham số kiểm tra tính nhất quán của lựa chọn quan sát với tối đa hóa hữu dụng mà không ấn định hàm hữu dụng tham số. Vượt kiểm tra nhất quán không nhận dạng hữu dụng bản số hay so sánh hữu dụng giữa cá nhân.",
       "application": "Analyze saturation in product demand, marginal value of additional features and spending allocation.|Phân tích bão hòa nhu cầu, giá trị tăng thêm của tính năng và phân bổ chi tiêu.",
       "criticism": "Indivisibilities, behavioral effects and budget uncertainty complicate marginal reasoning; ordinal utility levels cannot generally be compared across people.|Tính không chia nhỏ, hành vi và bất định ngân sách làm phân tích cận biên phức tạp; mức lợi ích thứ tự không thường so sánh được giữa người.",
       "publication": "OpenStax — Consumer Choices",
       "url": "https://openstax.org/books/principles-microeconomics-3e/pages/6-key-concepts-and-summary",
       "sourceType": "secondary",
-      "references": [],
+      "references": [
+        {
+          "title": "Varian (1982), Non-parametric methods in demand analysis",
+          "url": "https://www.sciencedirect.com/science/article/pii/0165176582900921",
+          "type": "Methods research"
+        }
+      ],
       "decision": ""
     },
     {
@@ -1064,13 +1083,19 @@ window.CFA_RESEARCH_DATA={
       "mechanism": "Resource scarcity makes alternatives mutually exclusive at the margin. Financial analysis must measure incremental benefits and costs on a consistent time and risk basis; a sunk cost is not a forgone future alternative.|Khan hiếm nguồn lực khiến các phương án loại trừ nhau ở cận biên. Phân tích tài chính cần đo lợi ích và chi phí tăng thêm trên cùng cơ sở thời gian và rủi ro; chi phí chìm không phải phương án tương lai bị từ bỏ.",
       "formula": "Economic profit = revenue − explicit costs − implicit opportunity costs",
       "variables": "Owner's revenue=150, explicit costs=100, foregone comparable wage=30; economic profit=20, accounting profit=50 before other adjustments. If an asset can be rented for 8 instead of used, forgone rent is relevant even without cash payment.|Doanh thu chủ doanh nghiệp=150, chi phí hiện=100, lương thay thế=30; lợi nhuận kinh tế=20, kế toán=50 trước điều chỉnh khác. Tài sản có thể cho thuê 8 thay vì sử dụng thì tiền thuê bỏ lỡ là chi phí liên quan dù không chi tiền.",
-      "evidence": "OpenStax uses budget constraints to illustrate forgone alternatives. Opportunity costs in practice are estimated using counterfactual wages, market rental rates or comparable projects, not directly observed in every decision.|OpenStax dùng ràng buộc ngân sách minh họa phương án bị bỏ. Chi phí cơ hội thực tế ước lượng qua lương phản thực tế, giá thuê thị trường hoặc dự án tương đương, không trực tiếp quan sát trong mọi quyết định.",
+      "evidence": "OpenStax uses budget constraints to illustrate forgone alternatives. Opportunity costs in practice are estimated using counterfactual wages, market rental rates or comparable projects, not directly observed in every decision. The St. Louis Fed's applied examples emphasize the next-best feasible alternative, not the sum of all rejected alternatives. Comparing investments requires matching time, risk and constraints; the foregone alternative is a counterfactual, not necessarily a cash payment.|OpenStax dùng ràng buộc ngân sách minh họa phương án bị bỏ. Chi phí cơ hội thực tế ước lượng qua lương phản thực tế, giá thuê thị trường hoặc dự án tương đương, không trực tiếp quan sát trong mọi quyết định. Ví dụ ứng dụng của St. Louis Fed nhấn mạnh phương án khả thi tốt thứ nhì, không phải tổng mọi phương án bị loại. So đầu tư cần thống nhất thời gian, rủi ro và ràng buộc; phương án bỏ qua là phản thực tế, không nhất thiết là khoản chi tiền.",
       "application": "Include foregone rent, alternative project NPV and scarce capacity in capital budgeting; avoid double counting an opportunity cost already captured in cash flows or discount rates.|Tính tiền thuê bỏ lỡ, NPV dự án thay thế và công suất khan hiếm khi lập ngân sách vốn; tránh tính hai lần khoản đã phản ánh trong dòng tiền hoặc lãi suất chiết khấu.",
       "criticism": "Alternatives may have different risks, timing and irreversibility; use risk-adjusted valuations rather than raw returns when necessary.|Phương án có thể khác rủi ro, thời gian và khả năng đảo ngược; dùng định giá điều chỉnh rủi ro khi cần.",
       "publication": "OpenStax — Budget Constraints",
       "url": "https://openstax.org/books/principles-microeconomics-3e/pages/2-1-how-individuals-make-choices-based-on-their-budget-constraint",
       "sourceType": "secondary",
-      "references": [],
+      "references": [
+        {
+          "title": "St. Louis Fed — Real-Life Examples of Opportunity Cost",
+          "url": "https://www.stlouisfed.org/open-vault/2020/january/real-life-examples-opportunity-cost/",
+          "type": "Teaching reference"
+        }
+      ],
       "decision": ""
     },
     {
@@ -4348,13 +4373,19 @@ window.CFA_RESEARCH_DATA={
       "mechanism": "With domestic currency per foreign currency S, assume exports priced in domestic currency and imports in foreign currency. A depreciation raises domestic import costs immediately when quantities are fixed. Over time, quantities may respond to relative prices, improving the balance if demand responses are sufficient. Invoice currency and pass-through affect the initial sign.|Với S nội tệ trên ngoại tệ, giả định xuất khẩu định giá nội tệ, nhập khẩu định giá ngoại tệ. Mất giá tăng chi phí nhập nội tệ ngay khi lượng cố định. Theo thời gian, lượng có thể phản ứng giá tương đối, cải thiện cán cân nếu cầu đủ nhạy. Tiền lập hóa đơn và truyền dẫn ảnh hưởng dấu ban đầu.",
       "formula": "TB=p_x X−S p_m* M (domestic currency)",
       "variables": "Initially S=1, p_x=p_m*=1, X=M=100: TB=0. S rises to 1.1 with quantities fixed: TB=−10. Later X=112,M=90 at unchanged prices and S=1.1: TB=13. This sequence is hypothetical, not a predicted adjustment timeline.|Ban đầu S=1, p_x=p_m*=1, X=M=100: TB=0. S tăng 1,1 giữ lượng: TB=−10. Sau X=112,M=90 giữ giá và S=1,1: TB=13. Chuỗi giả định, không dự báo thời gian điều chỉnh.",
-      "evidence": "IMF (2016) reviews mixed evidence: Bayoumi and Faruqee find results consistent with delayed adjustment, whereas Rose and Yellen do not find support for a J-curve in their study. The pattern is not universal.|IMF 2016 tổng quan bằng chứng hỗn hợp: Bayoumi và Faruqee thấy phù hợp điều chỉnh trễ, còn Rose và Yellen không tìm hỗ trợ đường J trong nghiên cứu. Mẫu không phổ quát.",
+      "evidence": "IMF (2016) reviews mixed evidence: Bayoumi and Faruqee find results consistent with delayed adjustment, whereas Rose and Yellen do not find support for a J-curve in their study. The pattern is not universal. The IMF's October 2015 WEO chapter estimates trade-price and volume responses using historical data. Its average net-export improvement following depreciation is not itself evidence of an initial deterioration followed by recovery; identifying a J-curve requires a time profile of responses.|IMF 2016 tổng quan bằng chứng hỗn hợp: Bayoumi và Faruqee thấy phù hợp điều chỉnh trễ, còn Rose và Yellen không tìm hỗ trợ đường J trong nghiên cứu. Mẫu không phổ quát. Chương WEO tháng 10/2015 của IMF ước lượng phản ứng giá và lượng thương mại từ dữ liệu lịch sử. Mức cải thiện xuất khẩu ròng bình quân sau mất giá không tự chứng minh suy giảm ban đầu rồi phục hồi; nhận dạng đường J cần quỹ đạo phản ứng theo thời gian.",
       "application": "Model contract repricing, imported input costs and volume elasticity separately when forecasting exporter and importer cash flows.|Mô hình định giá lại hợp đồng, chi phí đầu vào nhập và co giãn lượng riêng khi dự báo dòng tiền xuất nhập.",
       "criticism": "Pass-through, pricing currency, initial balance, supply capacity and global value chains can change the path or prevent improvement.|Truyền dẫn, tiền định giá, cán cân ban đầu, năng lực cung và chuỗi giá trị có thể đổi quỹ đạo hoặc ngăn cải thiện.",
       "publication": "IMF (2016), External Adjustment in Oil Exporters",
       "url": "https://www.elibrary.imf.org/view/journals/001/2016/107/article-A001-en.xml",
       "sourceType": "secondary",
-      "references": [],
+      "references": [
+        {
+          "title": "IMF (2015), Exchange Rates and Trade Flows: Disconnected?",
+          "url": "https://www.elibrary.imf.org/display/book/9781513520735/ch003.xml",
+          "type": "Empirical policy research"
+        }
+      ],
       "related": [
         "marshall-lerner",
         "ppp",
@@ -4373,13 +4404,19 @@ window.CFA_RESEARCH_DATA={
       "mechanism": "Assume export prices fixed in domestic currency, import prices fixed in foreign currency, full pass-through to buyers, initial balanced trade and sufficient supply. A small depreciation raises export volume and reduces import volume but increases domestic unit import price. The volume effects must exceed the price effect.|Giả định giá xuất cố định nội tệ, giá nhập cố định ngoại tệ, truyền dẫn đầy đủ đến người mua, thương mại ban đầu cân bằng và cung đủ. Mất giá nhỏ tăng lượng xuất và giảm lượng nhập nhưng tăng giá nhập đơn vị nội tệ. Tác động lượng phải vượt tác động giá.",
       "formula": "At balanced trade: dTB≈V(η_x+η_m−1)dS/S; η_x,η_m≥0",
       "variables": "Initial export/import value V=100 each, small depreciation 2%, elasticities .7 and .6: first-order dTB≈100×(.7+.6−1)×.02=.6. If elasticities .2 and .3, dTB≈−1. These are local approximations, not exact large-shock predictions.|Giá trị xuất/nhập ban đầu V=100 mỗi bên, mất giá nhỏ 2%, co giãn 0,7 và 0,6: dTB bậc nhất≈0,6. Nếu co giãn 0,2 và 0,3, dTB≈−1. Đây là xấp xỉ cục bộ, không dự báo chính xác cú sốc lớn.",
-      "evidence": "IMF (2016) reports Leigh et al. (2015) find conditions consistent with improvement for much but not all of a broad country sample. Elasticities differ by product and adjustment horizon.|IMF 2016 nêu Leigh và cộng sự 2015 thấy điều kiện phù hợp cải thiện ở phần lớn nhưng không toàn bộ mẫu nhiều nước. Co giãn khác theo sản phẩm và kỳ điều chỉnh.",
+      "evidence": "IMF (2016) reports Leigh et al. (2015) find conditions consistent with improvement for much but not all of a broad country sample. Elasticities differ by product and adjustment horizon. The IMF's 2015 WEO estimates that a 10% real effective depreciation is associated on average with higher real net exports equal to 1.5% of GDP, with considerable country variation. This is an estimated aggregate response, not the elasticity sum itself; price pass-through, trade balance and global value chains complicate the textbook condition.|IMF 2016 nêu Leigh và cộng sự 2015 thấy điều kiện phù hợp cải thiện ở phần lớn nhưng không toàn bộ mẫu nhiều nước. Co giãn khác theo sản phẩm và kỳ điều chỉnh. WEO 2015 của IMF ước lượng mất giá hiệu lực thực 10% đi cùng xuất khẩu ròng thực tăng bình quân tương đương 1,5% GDP, khác biệt đáng kể giữa nước. Đây là phản ứng tổng hợp ước lượng, không phải tổng độ co giãn; truyền dẫn giá, cán cân thương mại và chuỗi giá trị làm phức tạp điều kiện sách giáo khoa.",
       "application": "Stress-test trade balance and sector revenues using short- and long-run volume sensitivities, not depreciation alone.|Kiểm tra cán cân và doanh thu ngành bằng độ nhạy lượng ngắn, dài hạn, không chỉ mất giá.",
       "criticism": "Initial imbalance, partial pass-through, endogenous prices, supply constraints and income responses change the formula. Do not apply the balanced-trade threshold mechanically.|Mất cân đối ban đầu, truyền dẫn một phần, giá nội sinh, giới hạn cung và phản ứng thu nhập đổi công thức. Không áp ngưỡng cân bằng máy móc.",
       "publication": "IMF (2016), External Adjustment in Oil Exporters",
       "url": "https://www.elibrary.imf.org/view/journals/001/2016/107/article-A001-en.xml",
       "sourceType": "secondary",
-      "references": [],
+      "references": [
+        {
+          "title": "IMF (2015), Exchange Rates Still Matter For Trade",
+          "url": "https://www.imf.org/en/news/articles/2015/09/28/04/53/sores092815b",
+          "type": "Empirical policy research"
+        }
+      ],
       "related": [
         "j-curve",
         "elasticity",
@@ -4503,13 +4540,19 @@ window.CFA_RESEARCH_DATA={
       "mechanism": "In a continuous-time representative-household benchmark with CRRA utility, perfect foresight and no population or technology growth, maximize discounted lifetime utility subject to capital accumulation. The consumption Euler equation links growth to net return relative to impatience. A transversality condition and feasibility select the optimal path; the Euler equation alone does not solve it.|Trong chuẩn hộ đại diện thời gian liên tục, lợi ích CRRA, dự báo hoàn hảo và không tăng dân số/công nghệ, tối đa lợi ích đời chiết khấu dưới tích lũy vốn. Phương trình Euler nối tăng tiêu dùng với lợi tức ròng so với mức thiếu kiên nhẫn. Điều kiện ngang và khả thi chọn quỹ đạo tối ưu; chỉ Euler không giải toàn bộ.",
       "formula": "dk/dt=f(k)−c−δk; (dc/dt)/c=[f′(k)−δ−ρ]/θ",
       "variables": "If marginal product=.12, depreciation=.04, time preference ρ=.03 and curvature θ=2, instantaneous consumption growth=(.12−.04−.03)/2=.025, or 2.5% per year. At a stationary interior point f′(k)=δ+ρ=.07. This is a local condition, not the full transition.|Nếu sản phẩm cận biên=0,12, khấu hao=0,04, ρ=0,03 và độ cong θ=2, tăng tiêu dùng tức thời=(0,12−0,04−0,03)/2=0,025, hay 2,5%/năm. Tại điểm dừng nội f′(k)=δ+ρ=0,07. Đây là điều kiện cục bộ, không toàn bộ chuyển tiếp.",
-      "evidence": "Carroll's Johns Hopkins notes derive the optimal-growth Euler condition. This is a theoretical teaching benchmark; measuring preferences and identifying the aggregate consumption response require empirical evidence separate from the derivation.|Ghi chú Johns Hopkins của Carroll suy ra Euler tăng trưởng tối ưu. Đây là chuẩn giảng dạy lý thuyết; đo sở thích và nhận dạng phản ứng tiêu dùng tổng hợp cần bằng chứng riêng với suy luận.",
+      "evidence": "Carroll's Johns Hopkins notes derive the optimal-growth Euler condition. This is a theoretical teaching benchmark; measuring preferences and identifying the aggregate consumption response require empirical evidence separate from the derivation. A 2015 Economic Journal review situates Ramsey's original 1928 saving problem in later optimal-growth and household-consumption theory. Its historical and mathematical analysis does not estimate a universal rate of time preference or intertemporal elasticity.|Ghi chú Johns Hopkins của Carroll suy ra Euler tăng trưởng tối ưu. Đây là chuẩn giảng dạy lý thuyết; đo sở thích và nhận dạng phản ứng tiêu dùng tổng hợp cần bằng chứng riêng với suy luận. Tổng quan Economic Journal 2015 đặt bài toán tiết kiệm 1928 của Ramsey trong lý thuyết tăng trưởng tối ưu và tiêu dùng hộ về sau. Phân tích lịch sử và toán học không ước lượng tỷ lệ ưu tiên thời gian hay độ co giãn liên thời gian phổ quát.",
       "application": "Compare reinvestment and consumption paths, distinguishing social or household optimization from corporate capital-budgeting rules.|So quỹ đạo tái đầu tư và tiêu dùng, tách tối ưu xã hội/hộ khỏi quy tắc ngân sách vốn doanh nghiệp.",
       "criticism": "Representative agents, perfect foresight and complete markets omit heterogeneity, borrowing constraints and shocks. Parameter calibration affects results.|Tác nhân đại diện, dự báo hoàn hảo và thị trường đầy đủ bỏ khác biệt, hạn chế vay và cú sốc. Hiệu chỉnh tham số ảnh hưởng kết quả.",
       "publication": "Carroll — Ramsey/Cass–Koopmans Model lecture notes",
       "url": "https://www.econ2.jhu.edu/people/ccarroll/Public/LectureNotes/Growth/RamseyCassKoopmans/",
       "sourceType": "secondary",
-      "references": [],
+      "references": [
+        {
+          "title": "Frank Ramsey's A Mathematical Theory of Saving (2015 review)",
+          "url": "https://academic.oup.com/ej/article/125/583/269/5077211",
+          "type": "Theoretical review"
+        }
+      ],
       "related": [
         "solow",
         "harrod-domar",
@@ -4785,7 +4828,7 @@ window.CFA_RESEARCH_DATA={
       "mechanism": "Resources are converted into feasible functionings through personal, social and environmental conditions. Capabilities are available choices; functionings are achieved states. Two people with equal income may have very different access to mobility, education or health.|Nguồn lực chuyển thành các trạng thái hoạt động khả thi qua điều kiện cá nhân, xã hội và môi trường. Năng lực là lựa chọn sẵn có; functioning là trạng thái đạt được. Hai người cùng thu nhập có thể khác xa về tiếp cận đi lại, giáo dục hoặc sức khỏe.",
       "formula": "No universal scalar formula; illustrative accessible options ratio = feasible valued options / assessed options",
       "variables": "If two households each have 4 assessed transport options and can genuinely use 3 versus 1, illustrative access is 75% versus 25%. This is a local indicator, not Sen's capability index or a complete welfare ranking.|Nếu hai hộ cùng có 4 phương án đi lại được đánh giá và thực sự dùng được 3 so với 1, tiếp cận minh họa 75% so với 25%. Đây là chỉ báo cục bộ, không phải chỉ số năng lực của Sen hay xếp hạng phúc lợi đầy đủ.",
-      "evidence": "The Stanford Encyclopedia explains the distinction between capabilities and functionings and the framework's normative role. Sen's 1998 award covers wider welfare economics contributions.|Stanford Encyclopedia giải thích khác biệt năng lực và functioning cùng vai trò chuẩn tắc. Nobel 1998 của Sen ghi nhận đóng góp rộng hơn cho kinh tế học phúc lợi.",
+      "evidence": "The Stanford Encyclopedia explains the distinction between capabilities and functionings and the framework's normative role. Sen's 1998 award covers wider welfare economics contributions. UNDP's HDI combines indicators of health, education and income as a development measure beyond output alone. HDI is an operational composite, not a complete measure of individual capabilities, freedom or inequality.|Stanford Encyclopedia giải thích khác biệt năng lực và functioning cùng vai trò chuẩn tắc. Nobel 1998 của Sen ghi nhận đóng góp rộng hơn cho kinh tế học phúc lợi. HDI của UNDP kết hợp chỉ báo sức khỏe, giáo dục và thu nhập để đo phát triển ngoài sản lượng. HDI là chỉ số tổng hợp vận hành được, không phải thước đo đầy đủ năng lực thực chất, tự do hoặc bất bình đẳng cá nhân.",
       "application": "Evaluate affordability, accessibility and agency alongside income; do not infer equal opportunity from equal spending.|Đánh giá khả năng chi trả, tiếp cận và quyền tự quyết cùng thu nhập; không suy ra cơ hội ngang nhau từ chi tiêu ngang nhau.",
       "criticism": "Choosing dimensions, weights and measurement thresholds is ethically and empirically difficult; a single composite index may conceal trade-offs.|Chọn chiều đo, trọng số và ngưỡng khó về đạo đức lẫn thực nghiệm; một chỉ số tổng hợp có thể che khuất đánh đổi.",
       "publication": "Sen (1999), Development as Freedom — scholarly overview",
@@ -4796,7 +4839,13 @@ window.CFA_RESEARCH_DATA={
         "poverty-trap",
         "kuznets"
       ],
-      "references": [],
+      "references": [
+        {
+          "title": "UNDP — Human Development Index",
+          "url": "https://hdr.undp.org/data-center/human-development-index",
+          "type": "Official statistical framework"
+        }
+      ],
       "decision": ""
     },
     {
@@ -4845,7 +4894,7 @@ window.CFA_RESEARCH_DATA={
       "mechanism": "Capital accumulation faces diminishing returns; adopting foreign technologies and building local innovation capacity may become more important. The World Bank's 2024 report discusses investment, infusion and innovation as evolving strategies, not a mechanical threshold rule.|Tích lũy vốn có lợi suất giảm dần; tiếp nhận công nghệ nước ngoài và năng lực đổi mới nội địa có thể quan trọng hơn. Báo cáo World Bank 2024 bàn đầu tư, tiếp nhận và đổi mới như chiến lược tiến hóa, không phải quy tắc ngưỡng cơ học.",
       "formula": "Relative income R=y_home/y_frontier; Rₜ=R₀[(1+g_home)/(1+g_frontier)]ᵗ",
       "variables": "Starting R=.30, growth per capita 4% at home and 2% at frontier gives R after 10 years ≈.364. If both grow 2%, R stays .30. Use comparable real per-capita income measures.|Bắt đầu R=0,30, tăng trưởng đầu người 4% nội địa và 2% biên công nghệ cho R sau 10 năm ≈0,364. Nếu cả hai tăng 2%, R vẫn 0,30. Dùng thu nhập thực đầu người có thể so sánh.",
-      "evidence": "The World Development Report 2024 examines growth slowdowns and policy transitions using international development experience. Classification and causal identification are distinct from the illustrative catch-up calculation.|World Development Report 2024 xem giảm tốc và chuyển đổi chính sách dựa trên kinh nghiệm quốc tế. Phân loại và nhận dạng nhân quả khác phép tính bắt kịp minh họa.",
+      "evidence": "The World Development Report 2024 examines growth slowdowns and policy transitions using international development experience. Classification and causal identification are distinct from the illustrative catch-up calculation. Gill and Kharas (2015) review the literature a decade after introducing the term. A descriptive income category or growth slowdown does not by itself demonstrate a distinct trap mechanism; define comparison groups, time horizons and thresholds before testing one.|World Development Report 2024 xem giảm tốc và chuyển đổi chính sách dựa trên kinh nghiệm quốc tế. Phân loại và nhận dạng nhân quả khác phép tính bắt kịp minh họa. Gill và Kharas (2015) tổng quan văn liệu một thập kỷ sau khi đưa ra thuật ngữ. Nhóm thu nhập mô tả hay giảm tốc tăng trưởng không tự chứng minh cơ chế bẫy riêng; xác định nhóm so sánh, kỳ hạn và ngưỡng trước khi kiểm định.",
       "application": "Analyze whether a country's firms move from assembly toward higher-value tasks, with skills, competition, technology diffusion and innovation metrics.|Phân tích doanh nghiệp có chuyển từ lắp ráp sang nhiệm vụ giá trị cao hơn không, qua kỹ năng, cạnh tranh, khuếch tán công nghệ và đổi mới.",
       "criticism": "No universally agreed income cutoff defines a trap; demographic shifts, commodity shocks and global demand can slow growth without structural stagnation.|Không có ngưỡng thu nhập phổ quát xác định bẫy; nhân khẩu, cú sốc hàng hóa và cầu toàn cầu có thể giảm tốc mà không đình trệ cơ cấu.",
       "publication": "World Bank, World Development Report 2024: The Middle-Income Trap",
@@ -4857,7 +4906,13 @@ window.CFA_RESEARCH_DATA={
         "institutions-development",
         "human-capital"
       ],
-      "references": [],
+      "references": [
+        {
+          "title": "Gill & Kharas (2015), The middle-income trap turns ten",
+          "url": "https://documents.worldbank.org/en/publication/documents-reports/documentdetail/291521468179640202",
+          "type": "Literature review"
+        }
+      ],
       "decision": ""
     },
     {
@@ -4871,7 +4926,7 @@ window.CFA_RESEARCH_DATA={
       "mechanism": "Commodity revenues fluctuate and may encourage procyclical spending or competition for rents. Weak accountability can reduce productive investment. Resource dependence differs from physical abundance, and Dutch disease is only one possible channel.|Thu tài nguyên biến động, có thể khuyến khích chi tiêu thuận chu kỳ hoặc tranh địa tô. Trách nhiệm giải trình yếu có thể giảm đầu tư hiệu quả. Phụ thuộc tài nguyên khác trữ lượng vật chất, và bệnh Hà Lan chỉ là một kênh.",
       "formula": "Illustrative fiscal revenue shock ΔT/T₀ = s_R × ΔR/R₀, holding other revenues fixed",
       "variables": "If resource receipts are 40% of baseline revenue and fall 30%, total receipts fall 12%. A stabilization fund may smooth spending but does not eliminate underlying exposure.|Nếu thu tài nguyên chiếm 40% thu cơ sở và giảm 30%, tổng thu giảm 12%. Quỹ bình ổn có thể làm mượt chi tiêu nhưng không loại bỏ phơi nhiễm cơ bản.",
-      "evidence": "Sachs and Warner document a negative cross-country relationship between resource-export intensity and subsequent growth in their sample. Later work debates resource measures, institutions and endogeneity; association is not proof of an unavoidable curse.|Sachs và Warner ghi nhận quan hệ âm giữa cường độ xuất khẩu tài nguyên và tăng trưởng sau đó trong mẫu. Nghiên cứu sau tranh luận cách đo, thể chế và nội sinh; liên hệ không chứng minh lời nguyền tất yếu.",
+      "evidence": "Sachs and Warner document a negative cross-country relationship between resource-export intensity and subsequent growth in their sample. Later work debates resource measures, institutions and endogeneity; association is not proof of an unavoidable curse. Van der Ploeg (2011) surveys competing mechanisms, including volatility, institutions and Dutch disease, and the difficulty of converting exhaustible resources into other productive assets. Different resource measures and institutional contexts can yield different results; resource abundance need not cause low growth.|Sachs và Warner ghi nhận quan hệ âm giữa cường độ xuất khẩu tài nguyên và tăng trưởng sau đó trong mẫu. Nghiên cứu sau tranh luận cách đo, thể chế và nội sinh; liên hệ không chứng minh lời nguyền tất yếu. Van der Ploeg (2011) tổng quan các cơ chế cạnh tranh, gồm biến động, thể chế và bệnh Hà Lan, cùng khó khăn chuyển tài nguyên cạn kiệt thành tài sản sản xuất khác. Thước đo tài nguyên và bối cảnh thể chế khác có thể cho kết quả khác; tài nguyên dồi dào không tất yếu gây tăng trưởng thấp.",
       "application": "Stress-test sovereign revenue and debt under commodity scenarios; examine fiscal rules, savings funds and non-resource tax bases.|Kiểm tra sức chịu đựng thu ngân sách và nợ theo kịch bản hàng hóa; xem quy tắc tài khóa, quỹ tiết kiệm và cơ sở thuế phi tài nguyên.",
       "criticism": "Resource exports can reflect poor diversification rather than cause it; strong governance, investment and hedging may change outcomes substantially.|Xuất khẩu tài nguyên có thể phản ánh đa dạng hóa kém thay vì gây ra nó; quản trị tốt, đầu tư và phòng ngừa có thể thay đổi mạnh kết quả.",
       "publication": "Sachs & Warner (1995), Natural Resource Abundance and Economic Growth",
@@ -4882,7 +4937,13 @@ window.CFA_RESEARCH_DATA={
         "middle-income-trap",
         "rent-seeking"
       ],
-      "references": [],
+      "references": [
+        {
+          "title": "Van der Ploeg (2011), Natural Resources: Curse or Blessing?",
+          "url": "https://ideas.repec.org/a/aea/jeclit/v49y2011i2p366-420.html",
+          "type": "Research review"
+        }
+      ],
       "decision": ""
     },
     {
@@ -4896,7 +4957,7 @@ window.CFA_RESEARCH_DATA={
       "mechanism": "A spending effect raises demand for nontradables; a resource-movement effect draws labor or capital toward the booming sector. Real appreciation can occur through nominal appreciation or higher domestic prices. A shrinking manufacturing sector is not automatically a welfare loss.|Hiệu ứng chi tiêu tăng cầu hàng phi thương mại; hiệu ứng dịch chuyển nguồn lực hút lao động hoặc vốn vào ngành bùng nổ. Lên giá thực có thể qua lên giá danh nghĩa hoặc giá nội địa cao hơn. Công nghiệp chế biến thu hẹp không tự động là tổn thất phúc lợi.",
       "formula": "q=P_N/P_T; illustrative export margin = foreign-currency revenue × E − domestic costs, E=domestic currency per foreign currency",
       "variables": "An exporter earns 100 foreign units at E=10 and has domestic costs 800: margin 200. At E=9, unchanged costs and foreign prices yield margin 100, a 50% decline. This is a nominal exchange-rate channel, not the full general equilibrium model.|Nhà xuất khẩu thu 100 ngoại tệ tại E=10, chi phí nội tệ 800: biên 200. E=9, giá ngoại tệ và chi phí không đổi cho biên 100, giảm 50%. Đây là kênh tỷ giá danh nghĩa, không phải mô hình cân bằng tổng thể.",
-      "evidence": "Bruno and Sachs develop a dynamic resource-boom allocation model. The literature distinguishes price and sector reallocation effects from the broader resource curse; measuring productivity and counterfactual growth is essential.|Bruno và Sachs xây mô hình phân bổ động khi tài nguyên bùng nổ. Văn liệu phân biệt hiệu ứng giá và tái phân bổ ngành với lời nguyền tài nguyên rộng hơn; đo năng suất và tăng trưởng phản thực tế là thiết yếu.",
+      "evidence": "Bruno and Sachs develop a dynamic resource-boom allocation model. The literature distinguishes price and sector reallocation effects from the broader resource curse; measuring productivity and counterfactual growth is essential. Corden and Neary (1982) formalize sectoral adjustment in a small open economy, distinguishing resource movement and spending effects. The model predicts changes under specified assumptions; a contraction in manufacturing alone is not enough to identify a resource-boom causal effect.|Bruno và Sachs xây mô hình phân bổ động khi tài nguyên bùng nổ. Văn liệu phân biệt hiệu ứng giá và tái phân bổ ngành với lời nguyền tài nguyên rộng hơn; đo năng suất và tăng trưởng phản thực tế là thiết yếu. Corden và Neary (1982) mô hình hóa điều chỉnh ngành trong kinh tế mở nhỏ, phân biệt dịch chuyển nguồn lực và hiệu ứng chi tiêu. Mô hình dự đoán thay đổi theo giả định; riêng suy giảm chế tạo không đủ nhận dạng tác động nhân quả bùng nổ tài nguyên.",
       "application": "Stress-test non-resource exporters under appreciation and wage inflation; compare imported-input savings with domestic cost exposure.|Kiểm tra nhà xuất khẩu phi tài nguyên khi nội tệ lên giá và lương tăng; so tiết kiệm đầu vào nhập khẩu với phơi nhiễm chi phí nội địa.",
       "criticism": "Imported inputs, capital mobility, productivity spillovers and sovereign saving can offset effects. Real exchange-rate appreciation alone does not establish a harmful disease.|Đầu vào nhập khẩu, di chuyển vốn, lan tỏa năng suất và tiết kiệm quốc gia có thể bù tác động. Lên giá thực riêng lẻ không chứng minh căn bệnh có hại.",
       "publication": "Bruno & Sachs (1982), Energy and Resource Allocation: A Dynamic Model of the Dutch Disease",
@@ -4907,7 +4968,13 @@ window.CFA_RESEARCH_DATA={
         "lewis",
         "middle-income-trap"
       ],
-      "references": [],
+      "references": [
+        {
+          "title": "Corden & Neary (1982), Booming Sector and De-Industrialisation in a Small Open Economy",
+          "url": "https://academic.oup.com/ej/article/92/368/825/5220457",
+          "type": "Theoretical research"
+        }
+      ],
       "decision": ""
     },
     {
@@ -5178,7 +5245,7 @@ window.CFA_RESEARCH_DATA={
       "mechanism": "For a simple regression with an intercept, the slope is sample covariance divided by sample variance of X. Causal interpretation requires a credible identification strategy; zero conditional mean of the structural error is one sufficient assumption in a correctly specified linear model. Robust standard errors address certain inference issues, not confounding.|Hồi quy đơn có hệ số chặn: hệ số góc là hiệp phương sai mẫu chia phương sai mẫu của X. Diễn giải nhân quả cần chiến lược nhận dạng đáng tin; kỳ vọng có điều kiện bằng không của sai số cấu trúc là một giả định đủ trong mô hình tuyến tính đúng. Sai số chuẩn robust xử lý một số vấn đề suy luận, không loại nhiễu.",
       "formula": "β̂=Σ(xᵢ−x̄)(yᵢ−ȳ)/Σ(xᵢ−x̄)²; α̂=ȳ−β̂x̄",
       "variables": "For x=(1,2,3), y=(2,3,7), slope 2.5 and intercept −1; fitted values 1.5,4,6.5. Residual sum of squares=1.5. Three observations do not support a reliable causal conclusion.|Với x=(1,2,3), y=(2,3,7), hệ số góc 2,5 và chặn −1; giá trị khớp 1,5;4;6,5. Tổng bình phương phần dư=1,5. Ba quan sát không đủ kết luận nhân quả đáng tin.",
-      "evidence": "MIT's introductory econometrics course covers regression, inference and policy evaluation. Regression is a statistical tool whose credibility depends on assumptions and design.|Khóa kinh tế lượng MIT gồm hồi quy, suy luận và đánh giá chính sách. Hồi quy là công cụ thống kê có độ tin cậy phụ thuộc giả định và thiết kế.",
+      "evidence": "MIT's introductory econometrics course covers regression, inference and policy evaluation. Regression is a statistical tool whose credibility depends on assumptions and design. Angrist and Pischke's applied econometrics text emphasizes research design and inference. A regression coefficient can be a useful descriptive projection even if the causal model is unidentified; heteroskedasticity-robust uncertainty does not remove omitted-variable bias.|Khóa kinh tế lượng MIT gồm hồi quy, suy luận và đánh giá chính sách. Hồi quy là công cụ thống kê có độ tin cậy phụ thuộc giả định và thiết kế. Giáo trình kinh tế lượng ứng dụng của Angrist và Pischke nhấn mạnh thiết kế và suy luận. Hệ số hồi quy có thể là phép chiếu mô tả hữu ích dù mô hình nhân quả chưa nhận dạng; bất định robust với phương sai thay đổi không loại chệch biến bỏ sót.",
       "application": "Estimate conditional revenue relationships and test out-of-sample forecasting performance; avoid interpreting coefficients as policy effects without identification.|Ước lượng quan hệ doanh thu có điều kiện và kiểm tra dự báo ngoài mẫu; tránh diễn giải hệ số thành tác động chính sách khi chưa nhận dạng.",
       "criticism": "Omitted variables, simultaneity, measurement error and functional-form misspecification can bias estimates; serial or clustered dependence affects uncertainty.|Biến bỏ sót, đồng thời, sai số đo và sai dạng hàm có thể gây chệch; phụ thuộc chuỗi hoặc cụm ảnh hưởng bất định.",
       "publication": "MIT OpenCourseWare — Econometrics (2007)",
@@ -5193,7 +5260,13 @@ window.CFA_RESEARCH_DATA={
         "discrete-choice",
         "probability-econometrics"
       ],
-      "references": [],
+      "references": [
+        {
+          "title": "Angrist & Pischke, Mostly Harmless Econometrics",
+          "url": "https://press.princeton.edu/books/paperback/9780691120355/mostly-harmless-econometrics",
+          "type": "Methods textbook"
+        }
+      ],
       "decision": ""
     },
     {
@@ -5465,7 +5538,7 @@ window.CFA_RESEARCH_DATA={
       "mechanism": "With uniform wages and differentiable upward-sloping labor supply, hiring an additional worker raises the wage bill by more than the worker's wage. A profit-maximizing firm equates marginal expenditure on labor with marginal revenue product. Search costs and differentiated job amenities can create this power without a literal single buyer.|Với lương đồng nhất và cung lao động dốc lên khả vi, tuyển thêm một người làm quỹ lương tăng nhiều hơn lương người đó. Doanh nghiệp tối đa hóa lợi nhuận cân bằng chi tiêu cận biên lao động với sản phẩm doanh thu cận biên. Chi phí tìm việc và tiện ích công việc khác biệt tạo quyền lực này dù không chỉ một bên mua.",
       "formula": "ME_L=w(1+1/ε); at interior optimum w=MRPL·ε/(1+ε)",
       "variables": "At firm-specific wage elasticity ε=4 and MRPL=25, illustrative wage=20 and marginal labor expenditure=25. The markdown relative to MRPL is 20%, not the same denominator as MRPL/w−1=25%.|Với độ co giãn cung lao động riêng ε=4 và MRPL=25, lương minh họa=20 và chi tiêu cận biên=25. Mức giảm so MRPL là 20%, khác mẫu số của MRPL/w−1=25%.",
-      "evidence": "NBER's review of monopsony discusses firm-level supply elasticity, amenities and wage markdowns; markdowns alone do not establish the magnitude of welfare loss.|Tổng quan NBER về monopsony bàn độ co giãn cung cấp doanh nghiệp, tiện ích và mức giảm lương; mức giảm riêng lẻ không xác định quy mô tổn thất phúc lợi.",
+      "evidence": "NBER's review of monopsony discusses firm-level supply elasticity, amenities and wage markdowns; markdowns alone do not establish the magnitude of welfare loss. Azar, Marinescu and Steinbaum study employer concentration using online vacancy data by geography and occupation. Their empirical market definitions matter; vacancy concentration is not identical to firm-level labor-supply elasticity or a causal measure of wage markdown.|Tổng quan NBER về monopsony bàn độ co giãn cung cấp doanh nghiệp, tiện ích và mức giảm lương; mức giảm riêng lẻ không xác định quy mô tổn thất phúc lợi. Azar, Marinescu và Steinbaum nghiên cứu tập trung nhà tuyển dụng bằng dữ liệu tuyển trực tuyến theo địa lý và nghề. Định nghĩa thị trường thực nghiệm có ý nghĩa; tập trung vị trí trống không đồng nhất độ co giãn cung lao động riêng doanh nghiệp hay thước đo nhân quả giảm lương.",
       "application": "Analyze worker mobility, employer competition, recruitment costs and wage sensitivity rather than assuming concentration alone proves market power.|Phân tích di chuyển lao động, cạnh tranh tuyển dụng, chi phí tuyển và độ nhạy lương thay vì giả định tập trung tự chứng minh quyền lực thị trường.",
       "criticism": "Uniform-wage and static assumptions may fail; bargaining, amenities, productivity differences and labor-market dynamics alter the simple formula.|Giả định lương đồng nhất và tĩnh có thể sai; thương lượng, tiện ích, khác biệt năng suất và động lực thị trường làm đổi công thức giản lược.",
       "publication": "NBER — Labor Market Monopsony: Fundamentals and Frontiers",
@@ -5477,7 +5550,13 @@ window.CFA_RESEARCH_DATA={
         "monopoly",
         "elasticity"
       ],
-      "references": [],
+      "references": [
+        {
+          "title": "Azar, Marinescu & Steinbaum, Labor Market Concentration",
+          "url": "https://www.nber.org/papers/w24147",
+          "type": "Empirical research"
+        }
+      ],
       "decision": ""
     },
     {
@@ -5556,7 +5635,7 @@ window.CFA_RESEARCH_DATA={
       "mechanism": "Taste-based models represent an employer's discriminatory preference as a perceived additional cost. Statistical-discrimination models analyze reliance on group information when individual signals are noisy; explanation does not justify discriminatory treatment. Randomized correspondence studies can isolate differential callbacks caused by a manipulated signal.|Mô hình định kiến biểu diễn sở thích phân biệt của nhà tuyển dụng như chi phí cảm nhận bổ sung. Mô hình phân biệt thống kê phân tích dựa trên thông tin nhóm khi tín hiệu cá nhân nhiễu; giải thích không biện minh đối xử phân biệt. Thử nghiệm hồ sơ ngẫu nhiên có thể cô lập chênh lệch gọi lại do tín hiệu được thay đổi.",
       "formula": "Toy perceived cost=w+d; callback gap=p_A−p_B",
       "variables": "At equal wage 20 and hypothetical bias cost d=3, perceived cost becomes 23. In a separate illustrative audit with 1000 applications per group and 120 versus 80 callbacks, rates are 12% and 8%; gap 4 percentage points, relative ratio 1.5. These are not measured study counts.|Cùng lương 20 và chi phí định kiến giả định d=3, chi phí cảm nhận thành 23. Trong kiểm tra minh họa riêng với 1000 hồ sơ mỗi nhóm và 120 so 80 lượt gọi, tỷ lệ 12% và 8%; chênh 4 điểm phần trăm, tỷ số 1,5. Đây không phải số liệu nghiên cứu đo được.",
-      "evidence": "Bertrand and Mullainathan randomized perceived racial-name signals on fictitious applications and reported differential callbacks in their study setting. The result concerns hiring callbacks, not all stages of employment; Becker's 1992 award covered wider economic analysis of human behavior.|Bertrand và Mullainathan ngẫu nhiên hóa tín hiệu tên gợi chủng tộc trên hồ sơ giả và ghi nhận khác biệt gọi lại trong bối cảnh nghiên cứu. Kết quả nói về gọi tuyển, không phải mọi giai đoạn việc làm; Nobel 1992 của Becker ghi nhận phân tích kinh tế rộng hơn về hành vi con người.",
+      "evidence": "Bertrand and Mullainathan randomized perceived racial-name signals on fictitious applications and reported differential callbacks in their study setting. The result concerns hiring callbacks, not all stages of employment; Becker's 1992 award covered wider economic analysis of human behavior. Kline, Rose and Walters (2022) report that randomly assigned distinctively Black rather than white names reduced employer contact probability by 2.1 percentage points in their large-US-employer correspondence experiment. This identifies a contact-stage response to the assigned name signal in that sample, not all hiring, wage or promotion discrimination.|Bertrand và Mullainathan ngẫu nhiên hóa tín hiệu tên gợi chủng tộc trên hồ sơ giả và ghi nhận khác biệt gọi lại trong bối cảnh nghiên cứu. Kết quả nói về gọi tuyển, không phải mọi giai đoạn việc làm; Nobel 1992 của Becker ghi nhận phân tích kinh tế rộng hơn về hành vi con người. Kline, Rose và Walters (2022) báo rằng tên gợi người da đen thay vì da trắng được phân bổ ngẫu nhiên làm giảm xác suất liên hệ của nhà tuyển dụng 2,1 điểm phần trăm trong thí nghiệm hồ sơ ở doanh nghiệp lớn Mỹ. Đây là phản ứng ở giai đoạn liên hệ với tín hiệu tên trong mẫu, không phải toàn bộ phân biệt tuyển dụng, lương hay thăng tiến.",
       "application": "Use structured job criteria, consistent assessments and appropriately designed audits to identify barriers in recruitment and promotion.|Dùng tiêu chí công việc có cấu trúc, đánh giá nhất quán và kiểm tra thiết kế phù hợp để xác định rào cản tuyển dụng và thăng tiến.",
       "criticism": "Unexplained regression residuals are not pure measures of discrimination; audit signals can carry multiple meanings, and a callback experiment does not identify every underlying mechanism.|Phần dư hồi quy chưa giải thích không phải thước đo thuần phân biệt; tín hiệu kiểm tra có thể mang nhiều nghĩa và thử nghiệm gọi lại không nhận dạng mọi cơ chế.",
       "publication": "Bertrand & Mullainathan — Are Emily and Greg More Employable than Lakisha and Jamal? (working paper 2003)",
@@ -5568,7 +5647,13 @@ window.CFA_RESEARCH_DATA={
         "signaling",
         "gender-earnings-gap"
       ],
-      "references": [],
+      "references": [
+        {
+          "title": "Kline, Rose & Walters (2022), Systemic Discrimination Among Large U.S. Employers",
+          "url": "https://www.nber.org/papers/w29053",
+          "type": "Correspondence experiment"
+        }
+      ],
       "decision": ""
     },
     {
@@ -5582,7 +5667,7 @@ window.CFA_RESEARCH_DATA={
       "mechanism": "Historical changes in education, family roles and employment alter participation and careers. Some jobs reward continuous availability or long hours disproportionately, making flexibility costly. Compare hourly versus annual earnings and distinguish raw gaps from conditional regression gaps.|Biến đổi lịch sử giáo dục, vai trò gia đình và việc làm ảnh hưởng tham gia và nghề nghiệp. Một số việc thưởng khả dụng liên tục hoặc giờ dài không tỷ lệ thuận, làm linh hoạt tốn kém. So thu nhập giờ với năm và phân biệt chênh thô với chênh hồi quy có điều kiện.",
       "formula": "Raw relative gap=1−median earnings_B/median earnings_A",
       "variables": "Comparable annual medians 48,000 and 60,000 yield a 20% gap relative to group A. Group A earns 25% more than group B. Neither calculation identifies discrimination or controls for hours and selection into work.|Trung vị năm có thể so sánh 48.000 và 60.000 cho chênh 20% so nhóm A. Nhóm A thu cao hơn nhóm B 25%. Cả hai phép tính không nhận dạng phân biệt hoặc kiểm soát giờ và lựa chọn tham gia.",
-      "evidence": "Goldin's 2023 prize recognized advances in understanding women's labor-market outcomes. Her historical research documents changes in participation and careers; raw cross-sectional gaps do not establish a single causal explanation.|Nobel 2023 Goldin ghi nhận tiến bộ hiểu kết quả thị trường lao động của phụ nữ. Nghiên cứu lịch sử ghi nhận thay đổi tham gia và nghề nghiệp; chênh cắt ngang thô không xác định một giải thích nhân quả duy nhất.",
+      "evidence": "Goldin's 2023 prize recognized advances in understanding women's labor-market outcomes. Her historical research documents changes in participation and careers; raw cross-sectional gaps do not establish a single causal explanation. Goldin (2014) analyzes the remaining earnings gap after substantial historical convergence and emphasizes how jobs reward long or inflexible hours. Occupational pay patterns motivate mechanisms but do not establish that a single intervention eliminates the entire gap.|Nobel 2023 Goldin ghi nhận tiến bộ hiểu kết quả thị trường lao động của phụ nữ. Nghiên cứu lịch sử ghi nhận thay đổi tham gia và nghề nghiệp; chênh cắt ngang thô không xác định một giải thích nhân quả duy nhất. Goldin (2014) phân tích chênh thu nhập còn lại sau hội tụ lịch sử đáng kể và nhấn mạnh cách công việc thưởng giờ dài hoặc thiếu linh hoạt. Mẫu trả lương theo nghề gợi cơ chế nhưng không xác lập một can thiệp duy nhất xóa toàn bộ chênh lệch.",
       "application": "Compare pay within clearly defined job categories, promotion patterns, retention and scheduling; examine how workplace design affects career continuity.|So lương trong nhóm công việc xác định rõ, thăng tiến, giữ chân và lịch làm; xem thiết kế nơi làm ảnh hưởng tính liên tục nghề nghiệp.",
       "criticism": "Selection into employment, omitted variables and differences in hours complicate comparisons. Controlling for variables that are themselves affected by discrimination may conceal relevant channels.|Lựa chọn tham gia, biến bỏ sót và khác biệt giờ làm gây khó so sánh. Kiểm soát biến tự chịu ảnh hưởng phân biệt có thể che kênh liên quan.",
       "publication": "Goldin — Nobel Prize biographical account",
@@ -5595,7 +5680,13 @@ window.CFA_RESEARCH_DATA={
         "ols",
         "heckman-selection"
       ],
-      "references": [],
+      "references": [
+        {
+          "title": "Goldin (2014), A Grand Gender Convergence: Its Last Chapter",
+          "url": "https://www.aeaweb.org/articles?id=10.1257%2Faer.104.4.1091&os=f",
+          "type": "Historical and empirical research"
+        }
+      ],
       "decision": ""
     },
     {
@@ -5609,7 +5700,7 @@ window.CFA_RESEARCH_DATA={
       "mechanism": "In an idealized first-best setting, an emissions tax equals marginal external damage at the efficient emissions level. The social cost of carbon is a modeled discounted marginal damage from an extra tonne of CO₂, not necessarily a market allowance price or the actual tax. Tax incidence depends on supply and demand.|Trong bối cảnh tối ưu bậc nhất lý tưởng, thuế phát thải bằng thiệt hại ngoại tác cận biên tại mức phát thải hiệu quả. Chi phí xã hội carbon là thiệt hại cận biên chiết khấu mô hình hóa từ một tấn CO₂ thêm, không nhất thiết giá hạn ngạch hoặc thuế thực. Gánh thuế tùy cung cầu.",
       "formula": "Tax liability=τ·E; choose abatement where MAC≤τ (interior optimum MAC=τ)",
       "variables": "At tax 50 per tonne and emissions 1000 tonnes, gross tax=50,000. Cutting 100 tonnes saves 5,000 tax; if total abatement cost=3,000, net private savings=2,000, ignoring exemptions and other costs.|Thuế 50 mỗi tấn và phát thải 1000 tấn cho thuế gộp=50.000. Giảm 100 tấn tiết kiệm 5.000 thuế; chi phí giảm thải tổng 3.000 cho tiết kiệm riêng ròng=2.000, bỏ miễn trừ và chi phí khác.",
-      "evidence": "World Bank tracks real carbon-tax and emissions-trading instruments and their different coverage and designs. Nordhaus's 2018 prize includes climate change in long-run macroeconomic analysis, not a particular universal tax value.|World Bank theo dõi công cụ thuế carbon và giao dịch phát thải thực tế với phạm vi và thiết kế khác nhau. Nobel 2018 của Nordhaus gồm biến đổi khí hậu trong phân tích vĩ mô dài hạn, không phải mức thuế phổ quát cụ thể.",
+      "evidence": "World Bank tracks real carbon-tax and emissions-trading instruments and their different coverage and designs. Nordhaus's 2018 prize includes climate change in long-run macroeconomic analysis, not a particular universal tax value. Andersson (2019) studies Sweden's carbon and value-added taxes on transport fuel using a quasi-experimental comparison. The estimated emissions reductions support a policy effect in that setting, not a universal tax elasticity; policy overlap and counterfactual construction matter.|World Bank theo dõi công cụ thuế carbon và giao dịch phát thải thực tế với phạm vi và thiết kế khác nhau. Nobel 2018 của Nordhaus gồm biến đổi khí hậu trong phân tích vĩ mô dài hạn, không phải mức thuế phổ quát cụ thể. Andersson (2019) nghiên cứu thuế carbon và VAT nhiên liệu vận tải Thụy Điển bằng so sánh bán thực nghiệm. Giảm phát thải ước lượng hỗ trợ tác động chính sách trong bối cảnh đó, không phải độ co giãn thuế phổ quát; chính sách chồng lấn và xây phản thực tế đều quan trọng.",
       "application": "Model covered emissions, pass-through, abatement investments and policy scenarios when estimating operating costs and asset values.|Mô hình hóa phát thải thuộc phạm vi, chuyển chi phí, đầu tư giảm thải và kịch bản chính sách khi ước lượng chi phí hoạt động và giá trị tài sản.",
       "criticism": "Damage uncertainty, discounting, leakage, distributional impacts and measurement constraints affect optimal policy. Actual tax rates may differ from modeled marginal damages.|Bất định thiệt hại, chiết khấu, rò rỉ, phân phối và ràng buộc đo lường ảnh hưởng chính sách tối ưu. Thuế thực có thể khác thiệt hại cận biên mô hình.",
       "publication": "World Bank — Carbon Pricing Dashboard",
@@ -5621,7 +5712,13 @@ window.CFA_RESEARCH_DATA={
         "cap-and-trade",
         "climate-iam"
       ],
-      "references": [],
+      "references": [
+        {
+          "title": "Andersson (2019), Carbon Taxes and CO2 Emissions: Sweden as a Case Study",
+          "url": "https://www.aeaweb.org/articles?=&id=10.1257%2Fpol.20170144",
+          "type": "Quasi-experimental research"
+        }
+      ],
       "decision": ""
     },
     {
@@ -5635,7 +5732,7 @@ window.CFA_RESEARCH_DATA={
       "mechanism": "With competitive trading, monitoring and enforceable surrender obligations, firms with lower marginal abatement costs reduce more and sell or buy fewer allowances. An interior efficient allocation equalizes marginal abatement costs across firms. Banking, offsets, reserves and intensity-based designs complicate the textbook fixed cap.|Với giao dịch cạnh tranh, giám sát và nghĩa vụ nộp quyền thực thi được, doanh nghiệp có chi phí giảm thải cận biên thấp giảm nhiều hơn và bán hoặc mua ít quyền. Phân bổ hiệu quả nội cân bằng chi phí giảm thải cận biên giữa doanh nghiệp. Tích trữ, bù trừ, dự trữ và thiết kế theo cường độ làm phức tạp trần cố định sách giáo khoa.",
       "formula": "Toy MAC_A=2a_A, MAC_B=4a_B; a_A+a_B=60; set MAC_A=MAC_B",
       "variables": "Optimal illustrative abatement A=40,B=20, price=80 per tonne. Total cost integrates MAC: 40²+2·20²=2400. Equal cuts 30 each cost 30²+2·30²=2700; trading saves 300 under these curves.|Giảm thải tối ưu minh họa A=40,B=20, giá=80 mỗi tấn. Chi phí tổng tích phân MAC: 40²+2·20²=2400. Giảm đều 30 mỗi bên tốn 30²+2·30²=2700; giao dịch tiết kiệm 300 theo các đường này.",
-      "evidence": "World Bank distinguishes direct carbon taxes and emissions trading and tracks institutional features. The toy cost savings require the specified curves and do not represent observed market performance.|World Bank phân biệt thuế carbon trực tiếp và giao dịch phát thải, theo dõi đặc điểm thể chế. Tiết kiệm chi phí minh họa cần các đường đã cho và không đại diện hiệu quả thị trường quan sát.",
+      "evidence": "World Bank distinguishes direct carbon taxes and emissions trading and tracks institutional features. The toy cost savings require the specified curves and do not represent observed market performance. Bayer and Aklin (2020) estimate emissions effects of the EU ETS relative to a counterfactual and find reductions despite low allowance prices during their study period. The finding does not imply a zero price is sufficient or that all future schemes share the same effect; counterfactual validity and overlapping policies matter.|World Bank phân biệt thuế carbon trực tiếp và giao dịch phát thải, theo dõi đặc điểm thể chế. Tiết kiệm chi phí minh họa cần các đường đã cho và không đại diện hiệu quả thị trường quan sát. Bayer và Aklin (2020) ước lượng tác động phát thải của EU ETS so phản thực tế và tìm thấy giảm dù giá hạn ngạch thấp trong kỳ nghiên cứu. Kết quả không ngụ ý giá bằng không là đủ hay mọi hệ tương lai có cùng tác động; tính hợp lệ phản thực tế và chính sách chồng lấn quan trọng.",
       "application": "Compare allowance needs, marginal abatement investments and exposure to price volatility; distinguish compliance allowances from project-based carbon credits.|So nhu cầu quyền phát thải, đầu tư giảm thải cận biên và phơi nhiễm biến động giá; phân biệt hạn ngạch tuân thủ với tín chỉ carbon theo dự án.",
       "criticism": "Market power, weak monitoring, leakage, over-allocation, volatile prices and offset quality may weaken outcomes. An intensity-based scheme need not cap absolute emissions.|Quyền lực thị trường, giám sát yếu, rò rỉ, phân bổ dư, giá biến động và chất lượng bù trừ có thể giảm hiệu quả. Hệ dựa cường độ không nhất thiết giới hạn phát thải tuyệt đối.",
       "publication": "World Bank — Carbon Pricing Dashboard, instrument factsheets",
@@ -5647,7 +5744,13 @@ window.CFA_RESEARCH_DATA={
         "regulatory-capture",
         "climate-iam"
       ],
-      "references": [],
+      "references": [
+        {
+          "title": "Bayer & Aklin (2020), The European Union Emissions Trading System reduced CO2 emissions despite low prices",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/32253304/",
+          "type": "Empirical policy research"
+        }
+      ],
       "decision": ""
     },
     {
@@ -5661,7 +5764,7 @@ window.CFA_RESEARCH_DATA={
       "mechanism": "In models such as DICE, output and investment affect emissions, emissions affect climate states, and warming affects economic damages. A welfare objective balances consumption over time with mitigation and climate outcomes. Model structure, damage assumptions and ethical discounting choices materially influence results.|Trong mô hình như DICE, sản lượng và đầu tư ảnh hưởng phát thải, phát thải ảnh hưởng trạng thái khí hậu, và ấm lên ảnh hưởng thiệt hại kinh tế. Mục tiêu phúc lợi cân bằng tiêu dùng theo thời gian với giảm thiểu và kết quả khí hậu. Cấu trúc, giả định thiệt hại và lựa chọn chiết khấu đạo đức ảnh hưởng mạnh kết quả.",
       "formula": "Toy discounted marginal damages PV=Σ ΔDₜ/(1+r)ᵗ",
       "variables": "If one incremental tonne causes hypothetical marginal damages of 30 in year 1 and 50 in year 2, PV at 3%=30/1.03+50/1.03²≈76.26; at 5%≈73.92. This is a two-period illustration, not an estimated social cost of carbon or DICE calibration.|Nếu một tấn thêm gây thiệt hại cận biên giả định 30 năm 1 và 50 năm 2, PV tại 3%=30/1,03+50/1,03²≈76,26; tại 5%≈73,92. Đây là minh họa hai kỳ, không phải ước lượng chi phí xã hội carbon hay hiệu chỉnh DICE.",
-      "evidence": "Nordhaus's Nobel biography describes the development of early climate-economy integrated assessment models. Model comparisons and scenario analysis reveal sensitivity to assumptions; no single illustrative discount calculation validates a full IAM.|Tiểu sử Nobel Nordhaus mô tả phát triển mô hình đánh giá tích hợp khí hậu-kinh tế ban đầu. So mô hình và phân tích kịch bản cho thấy độ nhạy giả định; phép tính chiết khấu minh họa không xác nhận IAM đầy đủ.",
+      "evidence": "Nordhaus's Nobel biography describes the development of early climate-economy integrated assessment models. Model comparisons and scenario analysis reveal sensitivity to assumptions; no single illustrative discount calculation validates a full IAM. Nordhaus (2017) revisits social-cost-of-carbon estimates using an integrated model. Such estimates are conditional on modeled climate response, damages, economic trajectories and discounting. They are not observed market prices or directly measured future damages.|Tiểu sử Nobel Nordhaus mô tả phát triển mô hình đánh giá tích hợp khí hậu-kinh tế ban đầu. So mô hình và phân tích kịch bản cho thấy độ nhạy giả định; phép tính chiết khấu minh họa không xác nhận IAM đầy đủ. Nordhaus (2017) xem lại ước lượng chi phí xã hội carbon bằng mô hình tích hợp. Ước lượng phụ thuộc phản ứng khí hậu, thiệt hại, quỹ đạo kinh tế và chiết khấu trong mô hình. Chúng không phải giá thị trường quan sát hay thiệt hại tương lai đo trực tiếp.",
       "application": "Use multiple climate, damage and transition scenarios for long-term infrastructure and risk assessment; report sensitivity to discount rates and model scope.|Dùng nhiều kịch bản khí hậu, thiệt hại và chuyển đổi cho hạ tầng dài hạn và đánh giá rủi ro; báo độ nhạy lãi chiết khấu và phạm vi mô hình.",
       "criticism": "Nonmarket losses, tipping risks, regional distribution, uncertainty and irreversible damages are difficult to represent; monetization and welfare weights involve value judgments.|Tổn thất phi thị trường, rủi ro điểm tới hạn, phân phối vùng, bất định và thiệt hại không đảo ngược khó biểu diễn; tiền tệ hóa và trọng số phúc lợi chứa phán đoán giá trị.",
       "publication": "Nordhaus — Nobel Prize biographical account of integrated assessment",
@@ -5673,7 +5776,13 @@ window.CFA_RESEARCH_DATA={
         "ramsey",
         "solow"
       ],
-      "references": [],
+      "references": [
+        {
+          "title": "Nordhaus (2017), Revisiting the social cost of carbon",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5321009/",
+          "type": "Integrated model research"
+        }
+      ],
       "decision": ""
     },
     {
@@ -5781,7 +5890,7 @@ window.CFA_RESEARCH_DATA={
       "mechanism": "For moment restrictions E[g_i(θ₀)]=0, minimize a quadratic form in average sample moments with a positive-definite weighting matrix. Identification requires sufficient independent restrictions and rank conditions. In overidentified models the choice of weighting matters; under regularity conditions an optimal inverse covariance weighting improves asymptotic efficiency. The J test assesses joint moment restrictions, not the validity of each instrument separately.|Với hạn chế moment E[g_i(θ₀)]=0, tối thiểu dạng toàn phương của moment mẫu trung bình bằng ma trận trọng số xác định dương. Nhận dạng cần đủ hạn chế độc lập và điều kiện hạng. Khi thừa nhận dạng, trọng số quan trọng; dưới điều kiện chính quy, trọng số nghịch đảo hiệp phương sai tối ưu cải thiện hiệu quả tiệm cận. Kiểm định J đánh giá chung các hạn chế, không xác nhận riêng từng công cụ.",
       "formula": "ḡ(θ)=n⁻¹Σg_i(θ); θ̂=argmin ḡ(θ)′Wḡ(θ)",
       "variables": "Toy moments ḡ₁=θ−2 and ḡ₂=θ−4 with W=diag(1,3). Minimize (θ−2)²+3(θ−4)²: θ̂=3.5 and objective=3. This is a specified quadratic example, not an empirical GMM test statistic.|Moment minh họa ḡ₁=θ−2 và ḡ₂=θ−4 với W=diag(1;3). Tối thiểu (θ−2)²+3(θ−4)²: θ̂=3,5 và mục tiêu=3. Đây là ví dụ bậc hai cho trước, không phải thống kê kiểm định GMM thực nghiệm.",
-      "evidence": "Hansen's 1982 paper establishes large-sample theory for a broad class of moment-based estimators; the 2013 Nobel honored wider empirical asset-pricing contributions of Hansen, Fama and Shiller.|Bài năm 1982 của Hansen xây lý thuyết mẫu lớn cho lớp ước lượng dựa moment rộng; Nobel 2013 ghi nhận đóng góp thực nghiệm định giá tài sản rộng hơn của Hansen, Fama và Shiller.",
+      "evidence": "Hansen's 1982 paper establishes large-sample theory for a broad class of moment-based estimators; the 2013 Nobel honored wider empirical asset-pricing contributions of Hansen, Fama and Shiller. Hansen and Singleton (1982) apply generalized instrumental-variable estimation to nonlinear rational-expectations models. Their work demonstrates a way to estimate and test model-implied moment restrictions; those restrictions must be justified separately from the numerical minimization algorithm.|Bài năm 1982 của Hansen xây lý thuyết mẫu lớn cho lớp ước lượng dựa moment rộng; Nobel 2013 ghi nhận đóng góp thực nghiệm định giá tài sản rộng hơn của Hansen, Fama và Shiller. Hansen và Singleton (1982) áp dụng ước lượng biến công cụ tổng quát cho mô hình kỳ vọng hợp lý phi tuyến. Công trình minh họa cách ước lượng và kiểm định hạn chế moment suy từ mô hình; hạn chế phải được biện minh riêng với thuật toán tối thiểu số.",
       "application": "Estimate Euler-equation or asset-pricing restrictions; document moment conditions, instrument strength, weighting and robust covariance assumptions.|Ước lượng hạn chế phương trình Euler hoặc định giá tài sản; trình bày điều kiện moment, độ mạnh công cụ, trọng số và giả định hiệp phương sai robust.",
       "criticism": "Invalid moments, weak identification, too many instruments and small samples can undermine estimates and tests. Overidentification tests may lack power.|Moment không hợp lệ, nhận dạng yếu, quá nhiều công cụ và mẫu nhỏ có thể làm suy yếu ước lượng và kiểm định. Kiểm định thừa nhận dạng có thể có lực kiểm định thấp.",
       "publication": "Hansen (1982), Large Sample Properties of Generalized Method of Moments Estimators",
@@ -5793,7 +5902,13 @@ window.CFA_RESEARCH_DATA={
         "consumption-capm",
         "ols"
       ],
-      "references": [],
+      "references": [
+        {
+          "title": "Hansen & Singleton (1982), Generalized Instrumental Variables Estimation of Nonlinear Rational Expectations Models",
+          "url": "https://larspeterhansen.org/lph_research/generalized-instrumental-variables-estimation-of-nonlinear-rational-expectations-models/",
+          "type": "Methods and application"
+        }
+      ],
       "decision": ""
     },
     {
@@ -5807,7 +5922,7 @@ window.CFA_RESEARCH_DATA={
       "mechanism": "Let A_ij be input from industry i per unit output of industry j. Gross output x supplies intermediate use Ax and final demand d. With nonnegative technical coefficients and spectral radius below one, (I−A)⁻¹ exists and is nonnegative. Fixed input coefficients ignore substitution and capacity constraints.|A_ij là đầu vào ngành i trên mỗi đơn vị sản lượng ngành j. Sản lượng gộp x đáp ứng sử dụng trung gian Ax và cầu cuối d. Với hệ số không âm và bán kính phổ dưới một, (I−A)⁻¹ tồn tại và không âm. Hệ số đầu vào cố định bỏ qua thay thế và giới hạn công suất.",
       "formula": "x=Ax+d; x=(I−A)⁻¹d",
       "variables": "For A=[[.2,.1],[.3,.2]], d=(70,50), determinant of I−A=.61. Output x=(100,100); Ax=(30,50) and x−Ax=(70,50). Gross output 200 is not GDP because intermediate production is included.|Với A=[[0,2;0,1],[0,3;0,2]], d=(70;50), định thức I−A=0,61. Sản lượng x=(100;100); Ax=(30;50) và x−Ax=(70;50). Tổng sản lượng gộp 200 không phải GDP vì gồm sản xuất trung gian.",
-      "evidence": "Leontief's 1973 award recognized development and application of the input–output method. The framework uses empirical interindustry tables, but the two-sector coefficients here are hypothetical.|Nobel 1973 ghi nhận phát triển và ứng dụng phương pháp đầu vào–đầu ra của Leontief. Khung dùng bảng liên ngành thực nghiệm nhưng hệ số hai ngành ở đây giả định.",
+      "evidence": "Leontief's 1973 award recognized development and application of the input–output method. The framework uses empirical interindustry tables, but the two-sector coefficients here are hypothetical. OECD inter-country input-output tables organize production and trade flows by country and industry for empirical supply-chain analysis. Results depend on aggregation, valuation, import treatment and coefficient stability; gross output requirements must not be interpreted as net value added.|Nobel 1973 ghi nhận phát triển và ứng dụng phương pháp đầu vào–đầu ra của Leontief. Khung dùng bảng liên ngành thực nghiệm nhưng hệ số hai ngành ở đây giả định. Bảng đầu vào–đầu ra liên quốc gia OECD tổ chức dòng sản xuất và thương mại theo quốc gia và ngành để phân tích chuỗi cung ứng thực nghiệm. Kết quả tùy gộp ngành, định giá, xử lý nhập khẩu và ổn định hệ số; yêu cầu sản lượng gộp không được diễn giải là giá trị gia tăng ròng.",
       "application": "Trace supplier requirements after a demand shock; distinguish direct from indirect output, value added and emissions using compatible coefficients.|Theo dõi nhu cầu nhà cung cấp sau cú sốc cầu; phân biệt sản lượng trực tiếp, gián tiếp, giá trị gia tăng và phát thải bằng hệ số tương thích.",
       "criticism": "Fixed proportions, aggregation, imports and capacity limits restrict interpretation. A demand-driven Leontief model is not a general-equilibrium price or welfare model.|Tỷ lệ cố định, gộp ngành, nhập khẩu và giới hạn công suất hạn chế diễn giải. Mô hình Leontief theo cầu không phải mô hình cân bằng tổng thể về giá hoặc phúc lợi.",
       "publication": "Leontief — Nobel lecture (1973), Structure of the World Economy",
@@ -5821,7 +5936,13 @@ window.CFA_RESEARCH_DATA={
         "linear-programming",
         "national-accounts"
       ],
-      "references": [],
+      "references": [
+        {
+          "title": "OECD — Inter-Country Input-Output tables",
+          "url": "https://www.oecd.org/en/data/datasets/inter-country-input-output-tables.html",
+          "type": "Official statistical dataset"
+        }
+      ],
       "decision": ""
     },
     {
@@ -5835,7 +5956,7 @@ window.CFA_RESEARCH_DATA={
       "mechanism": "The primal chooses activity levels; the dual values scarce constraints. Under strong duality for a feasible bounded linear program, optimal primal and dual values coincide. A shadow price measures the local marginal value of relaxing a constraint within its sensitivity range, not necessarily a market price.|Bài toán gốc chọn mức hoạt động; đối ngẫu định giá ràng buộc khan hiếm. Với bài toán khả thi có tối ưu hữu hạn, đối ngẫu mạnh cho giá trị tối ưu bằng nhau. Giá bóng đo giá trị cận biên nới ràng buộc trong miền độ nhạy, không nhất thiết là giá thị trường.",
       "formula": "max 3x+2y; x+y≤4, x≤2, x,y≥0",
       "variables": "Optimal x=2,y=2, objective=10. Increasing total capacity from 4 to 5 raises objective to 12, holding the other bound fixed; local shadow price=2. Raising x bound to 3 at original capacity raises objective to 11; local shadow price=1.|Tối ưu x=2,y=2, mục tiêu=10. Tăng tổng công suất từ 4 lên 5 cho mục tiêu 12, giữ giới hạn kia; giá bóng cục bộ=2. Tăng giới hạn x lên 3 tại công suất gốc cho mục tiêu 11; giá bóng cục bộ=1.",
-      "evidence": "The official historical survey describes the 1975 award for optimal resource allocation. The toy program illustrates dual valuation, not a historical empirical estimate.|Tổng quan chính thức mô tả Nobel 1975 về phân bổ nguồn lực tối ưu. Bài toán minh họa định giá đối ngẫu, không phải ước lượng lịch sử.",
+      "evidence": "The official historical survey describes the 1975 award for optimal resource allocation. The toy program illustrates dual valuation, not a historical empirical estimate. Kantorovich's Nobel lecture discusses mathematical economics and resource allocation. The theory provides a conditional optimum given objectives and constraints, not evidence that every organization's objective or technical coefficients are accurately measured.|Tổng quan chính thức mô tả Nobel 1975 về phân bổ nguồn lực tối ưu. Bài toán minh họa định giá đối ngẫu, không phải ước lượng lịch sử. Bài giảng Nobel của Kantorovich bàn toán kinh tế và phân bổ nguồn lực. Lý thuyết cho tối ưu có điều kiện theo mục tiêu và ràng buộc, không chứng minh mục tiêu hay hệ số kỹ thuật của mọi tổ chức được đo chính xác.",
       "application": "Optimize product mix, capital budgeting under divisible activities, or capacity allocation; test sensitivity to resource costs.|Tối ưu cơ cấu sản phẩm, ngân sách vốn với hoạt động chia được hoặc phân bổ công suất; kiểm tra độ nhạy chi phí nguồn lực.",
       "criticism": "Indivisibilities, nonlinear payoffs, uncertainty and changing constraints may require integer, nonlinear or stochastic optimization.|Tính không chia được, lợi ích phi tuyến, bất định và ràng buộc thay đổi có thể cần tối ưu nguyên, phi tuyến hoặc ngẫu nhiên.",
       "publication": "Nobel Prize — historical survey, optimum allocation",
@@ -5846,7 +5967,13 @@ window.CFA_RESEARCH_DATA={
         "opportunity-cost",
         "general-equilibrium"
       ],
-      "references": [],
+      "references": [
+        {
+          "title": "Kantorovich (1975), Mathematics in Economics: Achievements, Difficulties, Perspectives",
+          "url": "https://ideas.repec.org/p/ris/nobelp/1975_001.html",
+          "type": "Prize lecture record"
+        }
+      ],
       "decision": ""
     },
     {
@@ -5898,7 +6025,7 @@ window.CFA_RESEARCH_DATA={
       "mechanism": "GDP measures domestic production of final goods and services, or sum of gross value added plus taxes less subsidies on products. Expenditure counts consumption, investment, government final expenditure and net exports; transfers alone are not final purchases. Gross differs from net after consumption of fixed capital.|GDP đo sản xuất nội địa hàng hóa dịch vụ cuối cùng, hoặc tổng giá trị gia tăng gộp cộng thuế trừ trợ cấp sản phẩm. Chi tiêu gồm tiêu dùng, đầu tư, chi cuối cùng chính phủ và xuất khẩu ròng; chuyển giao đơn thuần không là mua cuối cùng. Gộp khác ròng sau tiêu hao vốn cố định.",
       "formula": "GDP=C+I+G+X−M; GVA=output−intermediate consumption",
       "variables": "A producer sells intermediate goods worth 40; another uses them to produce final goods worth 100. With no other inputs or product taxes, GVA=40+(100−40)=100, not gross sales 140. If fixed capital consumption=10, net domestic product=90.|Nhà sản xuất bán hàng trung gian 40; nhà khác dùng để tạo hàng cuối 100. Không đầu vào khác hoặc thuế sản phẩm, GVA=40+(100−40)=100, không phải doanh số gộp 140. Nếu tiêu hao vốn cố định=10, sản phẩm nội địa ròng=90.",
-      "evidence": "The Nobel historical survey credits Stone's work integrating macroeconomic accounting and models. Reconciliation of accounts is a measurement framework, not causal proof.|Tổng quan Nobel ghi nhận Stone kết hợp kế toán vĩ mô và mô hình. Đối chiếu tài khoản là khung đo lường, không chứng minh nhân quả.",
+      "evidence": "The Nobel historical survey credits Stone's work integrating macroeconomic accounting and models. Reconciliation of accounts is a measurement framework, not causal proof. The UN's 2008 SNA documentation specifies a coherent statistical framework for production and income accounts. It is a measurement standard rather than a behavioral model; users should check the accounting vintage and revisions of any dataset rather than presume identical definitions across releases.|Tổng quan Nobel ghi nhận Stone kết hợp kế toán vĩ mô và mô hình. Đối chiếu tài khoản là khung đo lường, không chứng minh nhân quả. Tài liệu SNA 2008 của Liên Hợp Quốc xác định khung thống kê nhất quán cho tài khoản sản xuất và thu nhập. Đây là chuẩn đo lường thay vì mô hình hành vi; người dùng cần kiểm tra phiên bản chuẩn và điều chỉnh dữ liệu thay vì giả định định nghĩa giống nhau giữa kỳ công bố.",
       "application": "Interpret GDP releases, sector value added, real versus nominal growth and income flows; avoid double-counting intermediate sales.|Diễn giải GDP, giá trị gia tăng ngành, tăng trưởng thực và danh nghĩa, dòng thu nhập; tránh đếm hai lần bán trung gian.",
       "criticism": "GDP is not comprehensive welfare: unpaid work, distribution, environmental depletion and measurement error matter. Statistical discrepancies and revisions occur.|GDP không là phúc lợi toàn diện: lao động không lương, phân phối, suy giảm môi trường và sai số đo quan trọng. Có chênh lệch thống kê và điều chỉnh.",
       "publication": "Nobel Prize — historical survey, Stone and national accounts",
@@ -5910,7 +6037,13 @@ window.CFA_RESEARCH_DATA={
         "kuznets",
         "capability-approach"
       ],
-      "references": [],
+      "references": [
+        {
+          "title": "United Nations — System of National Accounts 2008",
+          "url": "https://unstats.un.org/unsd/econstats/national-accounts/sna2008/",
+          "type": "Official statistical standard (2008 edition)"
+        }
+      ],
       "decision": ""
     },
     {
@@ -5924,7 +6057,7 @@ window.CFA_RESEARCH_DATA={
       "mechanism": "Expected utility is linear in probabilities of fixed outcomes. If a common outcome component is removed from two lotteries, independence preserves their preference ranking. The Allais pattern reverses that ranking when a certainty component is present in one comparison. His 1988 award covered wider market and resource-use theory, not solely this paradox.|Tiện ích kỳ vọng tuyến tính theo xác suất kết quả cố định. Khi bỏ thành phần kết quả chung từ hai xổ số, độc lập giữ thứ tự ưa thích. Mẫu Allais đảo thứ tự khi có thành phần chắc chắn trong một so sánh. Nobel 1988 ghi nhận lý thuyết thị trường và sử dụng nguồn lực rộng hơn, không chỉ nghịch lý.",
       "formula": "EU(A)−EU(B)=EU(C)−EU(D) for the paired lotteries below",
       "variables": "A: sure 1; B: .89 of 1,.10 of 5,.01 of 0. C: .11 of 1,.89 of 0; D: .10 of 5,.90 of 0. In both comparisons the utility difference equals .11u(1)−.10u(5)−.01u(0). Choosing A over B and D over C contradicts independence for strict preferences.|A: chắc chắn 1; B: 0,89 nhận 1;0,10 nhận 5;0,01 nhận 0. C: 0,11 nhận 1;0,89 nhận 0; D: 0,10 nhận 5;0,90 nhận 0. Cả hai hiệu tiện ích bằng 0,11u(1)−0,10u(5)−0,01u(0). Chọn A hơn B và D hơn C mâu thuẫn độc lập với ưu tiên nghiêm ngặt.",
-      "evidence": "Kahneman's Nobel biography discusses Allais among the challenges to utility theory that motivated judgment and decision research. The example is a theoretical consistency test, not a reported experimental frequency.|Tiểu sử Nobel Kahneman bàn Allais trong các thách thức lý thuyết tiện ích thúc đẩy nghiên cứu phán đoán và quyết định. Ví dụ là kiểm tra nhất quán lý thuyết, không phải tần suất thực nghiệm.",
+      "evidence": "Kahneman's Nobel biography discusses Allais among the challenges to utility theory that motivated judgment and decision research. The example is a theoretical consistency test, not a reported experimental frequency. A 2021 Experimental Economics study examines whether aversion to receiving zero, rather than certainty alone, can account for violations of expected-utility independence. Competing explanations illustrate why a choice reversal does not identify a unique psychological mechanism.|Tiểu sử Nobel Kahneman bàn Allais trong các thách thức lý thuyết tiện ích thúc đẩy nghiên cứu phán đoán và quyết định. Ví dụ là kiểm tra nhất quán lý thuyết, không phải tần suất thực nghiệm. Nghiên cứu Experimental Economics 2021 xem liệu ngại nhận kết quả bằng không, thay vì chỉ ưa chắc chắn, có thể giải thích vi phạm độc lập của hữu dụng kỳ vọng. Các giải thích cạnh tranh cho thấy đảo lựa chọn không nhận dạng duy nhất cơ chế tâm lý.",
       "application": "Test whether risk preference elicitation changes with certainty and framing; compare expected-utility predictions with descriptive alternatives.|Kiểm tra cách đo sở thích rủi ro có thay đổi theo chắc chắn và khung hay không; so dự đoán tiện ích kỳ vọng với mô hình mô tả khác.",
       "criticism": "A single choice pattern does not identify probability weighting, reference dependence or individual parameters. Noise and misunderstanding can affect experimental results.|Một mẫu lựa chọn không nhận dạng trọng số xác suất, phụ thuộc tham chiếu hoặc tham số cá nhân. Nhiễu và hiểu sai có thể ảnh hưởng thực nghiệm.",
       "publication": "Kahneman — Nobel biographical discussion of Allais and decision research",
@@ -5935,7 +6068,13 @@ window.CFA_RESEARCH_DATA={
         "framing",
         "consumer-choice"
       ],
-      "references": [],
+      "references": [
+        {
+          "title": "Is the Allais paradox due to appeal of certainty or aversion to zero? (2021)",
+          "url": "https://www.cambridge.org/core/journals/experimental-economics/article/abs/is-the-allais-paradox-due-to-appeal-of-certainty-or-aversion-to-zero/E5DCC3E1D53C05A8193955AED919A3BC",
+          "type": "Experimental research"
+        }
+      ],
       "decision": ""
     },
     {
@@ -5949,7 +6088,7 @@ window.CFA_RESEARCH_DATA={
       "mechanism": "A probabilistic model specifies a joint distribution or conditional distributions for observables. Simultaneous structural equations require restrictions to distinguish causal parameters from observational associations. A likelihood describes data conditional on parameters; it is not automatically a probability distribution over parameters.|Mô hình xác suất xác định phân phối chung hoặc có điều kiện cho biến quan sát. Phương trình cấu trúc đồng thời cần hạn chế để phân biệt tham số nhân quả với liên hệ quan sát. Hàm hợp lý mô tả dữ liệu theo tham số, không tự là phân phối xác suất của tham số.",
       "formula": "Toy likelihood L(p)=p^k(1−p)^(n−k) for a fixed independent Bernoulli sequence",
       "variables": "With k=3 successes in n=4, L(.75)=.10546875 and L(.5)=.0625; maximum likelihood p̂=.75. These assume independent identical trials; four outcomes do not establish an economic causal model.|Với k=3 thành công trong n=4, L(0,75)=0,10546875 và L(0,5)=0,0625; cực đại hợp lý p̂=0,75. Giả định thử độc lập cùng phân phối; bốn kết quả không xác lập mô hình nhân quả kinh tế.",
-      "evidence": "The 1989 prize recognized Haavelmo's probability-based foundations of econometrics and simultaneous-equation analysis. The likelihood example is a pedagogical illustration, not Haavelmo's original empirical application.|Nobel 1989 ghi nhận nền tảng xác suất kinh tế lượng và phân tích phương trình đồng thời của Haavelmo. Ví dụ hợp lý là minh họa giáo dục, không phải ứng dụng thực nghiệm gốc.",
+      "evidence": "The 1989 prize recognized Haavelmo's probability-based foundations of econometrics and simultaneous-equation analysis. The likelihood example is a pedagogical illustration, not Haavelmo's original empirical application. Haavelmo's 1944 Econometrica supplement develops the probability approach to econometric theory. A specified stochastic model permits statistical inference, but neither probability assumptions alone nor a good fit establishes structural causal identification.|Nobel 1989 ghi nhận nền tảng xác suất kinh tế lượng và phân tích phương trình đồng thời của Haavelmo. Ví dụ hợp lý là minh họa giáo dục, không phải ứng dụng thực nghiệm gốc. Chuyên san Econometrica 1944 của Haavelmo phát triển tiếp cận xác suất cho lý thuyết kinh tế lượng. Mô hình ngẫu nhiên xác định cho phép suy luận thống kê, nhưng riêng giả định xác suất hay độ khớp tốt không xác lập nhận dạng nhân quả cấu trúc.",
       "application": "Separate a data-generating process, parameter identification and uncertainty estimation when evaluating economic regressions.|Tách quá trình sinh dữ liệu, nhận dạng tham số và ước lượng bất định khi đánh giá hồi quy kinh tế.",
       "criticism": "Misspecified distributions, dependence and unidentified structural parameters can make inference unreliable even with large samples.|Sai đặc tả phân phối, phụ thuộc và tham số cấu trúc không nhận dạng có thể làm suy luận không đáng tin ngay cả với mẫu lớn.",
       "publication": "Nobel Prize — historical survey, probability approach to econometrics",
@@ -5962,7 +6101,13 @@ window.CFA_RESEARCH_DATA={
         "structural-macro",
         "frisch-tinbergen"
       ],
-      "references": [],
+      "references": [
+        {
+          "title": "Haavelmo (1944), The Probability Approach in Econometrics",
+          "url": "https://www.jstor.org/stable/i332581",
+          "type": "Original supplement record"
+        }
+      ],
       "decision": ""
     },
     {
@@ -5976,7 +6121,7 @@ window.CFA_RESEARCH_DATA={
       "mechanism": "Cost reimbursement weakens cost-reduction incentives when the firm retains little of the savings. Fixed-price or price-cap arrangements can strengthen incentives but may create rents, quality problems or financial risk. Optimal design depends on private costs, monitoring and sector-specific competition; this differs from regulatory capture.|Hoàn trả chi phí làm yếu động lực giảm chi phí khi doanh nghiệp giữ ít khoản tiết kiệm. Giá cố định hoặc trần giá có thể tăng động lực nhưng tạo địa tô, vấn đề chất lượng hoặc rủi ro tài chính. Thiết kế tối ưu phụ thuộc chi phí riêng, giám sát và cạnh tranh ngành; khác chi phối cơ quan quản lý.",
       "formula": "Toy profit π=R−C−e, where e is a real cost of cost-reduction effort",
       "variables": "Under fixed revenue R=120, initial cost C=100, profit=20. Effort costing 5 reduces C to 85, profit=30; gain=10. Under full reimbursement of C plus a fixed fee of 20, if effort cost is not reimbursed, profit falls to 15. Contracts are illustrative, not general regulatory solutions.|Với doanh thu cố định R=120, chi phí đầu C=100, lợi nhuận=20. Nỗ lực tốn 5 giảm C xuống 85, lợi nhuận=30; tăng 10. Nếu hoàn trả toàn bộ C cộng phí cố định 20, không hoàn trả nỗ lực, lợi nhuận giảm còn 15. Hợp đồng minh họa, không phải giải pháp điều tiết phổ quát.",
-      "evidence": "The 2014 Nobel recognized Tirole's work on market power and regulation, emphasizing how policy must be tailored to particular industries.|Nobel 2014 ghi nhận Tirole về quyền lực thị trường và điều tiết, nhấn mạnh chính sách phải phù hợp từng ngành.",
+      "evidence": "The 2014 Nobel recognized Tirole's work on market power and regulation, emphasizing how policy must be tailored to particular industries. Tirole's prize lecture reviews market failures and the policy challenge of accounting for industry-specific incentives and information. The regulatory framework is theoretical guidance; actual welfare effects require evidence on costs, quality, investment and behavior under the implemented contract.|Nobel 2014 ghi nhận Tirole về quyền lực thị trường và điều tiết, nhấn mạnh chính sách phải phù hợp từng ngành. Bài giảng Nobel của Tirole tổng quan thất bại thị trường và thách thức chính sách xét động lực, thông tin riêng ngành. Khung điều tiết là hướng dẫn lý thuyết; tác động phúc lợi thực cần bằng chứng về chi phí, chất lượng, đầu tư và hành vi theo hợp đồng thực thi.",
       "application": "Compare regulated utility price caps, cost-plus reimbursement and quality commitments; assess investment incentives and customer welfare together.|So trần giá tiện ích, hoàn trả chi phí cộng phí và cam kết chất lượng; đánh giá động lực đầu tư cùng phúc lợi khách hàng.",
       "criticism": "Unknown costs, incomplete contracts, dynamic investment and measurement of service quality complicate incentive regulation; stronger incentives can shift risk.|Chi phí không biết, hợp đồng không hoàn chỉnh, đầu tư động và đo chất lượng làm điều tiết phức tạp; động lực mạnh hơn có thể chuyển rủi ro.",
       "publication": "Nobel Prize — 2014 prize announcement",
@@ -5988,7 +6133,13 @@ window.CFA_RESEARCH_DATA={
         "principal-agent",
         "incentive-compatibility"
       ],
-      "references": [],
+      "references": [
+        {
+          "title": "Tirole (2014), Market Failures and Public Policy",
+          "url": "https://ideas.repec.org/p/ris/nobelp/2014_003.html",
+          "type": "Prize lecture record"
+        }
+      ],
       "decision": ""
     },
     {
@@ -6002,7 +6153,7 @@ window.CFA_RESEARCH_DATA={
       "mechanism": "Consumption surveys require comparable prices, household composition and measurement periods. A poverty headcount measures incidence; a normalized poverty gap captures depth relative to the poverty line. Neither is a complete measure of welfare, and consumption and income poverty can differ.|Khảo sát tiêu dùng cần giá, thành phần hộ và kỳ đo có thể so sánh. Tỷ lệ nghèo đo mức phổ biến; khoảng cách nghèo chuẩn hóa đo độ sâu so chuẩn nghèo. Cả hai không là thước đo phúc lợi đầy đủ, và nghèo tiêu dùng có thể khác nghèo thu nhập.",
       "formula": "H=q/n; PG=(1/n)Σ max(0,(z−c_i)/z), for poverty line z>0",
       "variables": "For comparable individual consumption (60,90,110,140) and line z=100, H=2/4=.5; PG=(.4+.1+0+0)/4=.125. The mean shortfall among poor individuals is .25 of the line, distinct from population PG.|Với tiêu dùng cá nhân so sánh được (60;90;110;140) và chuẩn z=100, H=2/4=0,5; PG=(0,4+0,1+0+0)/4=0,125. Thiếu hụt trung bình trong nhóm nghèo là 0,25 chuẩn, khác PG toàn dân.",
-      "evidence": "The 2015 award recognized Deaton's research on consumption, poverty and welfare. His biographical account describes the importance of careful measurement and economic modeling.|Nobel 2015 ghi nhận nghiên cứu Deaton về tiêu dùng, nghèo và phúc lợi. Tiểu sử mô tả tầm quan trọng đo lường thận trọng và mô hình hóa kinh tế.",
+      "evidence": "The 2015 award recognized Deaton's research on consumption, poverty and welfare. His biographical account describes the importance of careful measurement and economic modeling. Deaton's 1997 household-survey text explains the use of microdata for development policy. Survey design, price adjustment and household composition matter for estimating consumption distributions; aggregated poverty measures cannot substitute for understanding sampling and measurement errors.|Nobel 2015 ghi nhận nghiên cứu Deaton về tiêu dùng, nghèo và phúc lợi. Tiểu sử mô tả tầm quan trọng đo lường thận trọng và mô hình hóa kinh tế. Giáo trình khảo sát hộ 1997 của Deaton giải thích dùng vi dữ liệu cho chính sách phát triển. Thiết kế khảo sát, điều chỉnh giá và thành phần hộ quan trọng khi ước lượng phân phối tiêu dùng; chỉ số nghèo tổng hợp không thay thế hiểu sai số mẫu và đo lường.",
       "application": "Evaluate household affordability and poverty policy with distributional measures rather than national averages alone.|Đánh giá khả năng chi trả hộ và chính sách giảm nghèo với thước đo phân phối thay vì chỉ trung bình quốc gia.",
       "criticism": "Survey nonresponse, recall errors, price differences, household equivalence scales and missing nonmarket services affect comparisons. A poverty line entails normative choices.|Không phản hồi, sai số nhớ lại, khác giá, thang tương đương hộ và dịch vụ phi thị trường thiếu ảnh hưởng so sánh. Chuẩn nghèo chứa lựa chọn chuẩn tắc.",
       "publication": "Deaton — Nobel Prize biographical account",
@@ -6014,7 +6165,13 @@ window.CFA_RESEARCH_DATA={
         "consumer-choice",
         "rct"
       ],
-      "references": [],
+      "references": [
+        {
+          "title": "Deaton (1997), The Analysis of Household Surveys",
+          "url": "https://documents.worldbank.org/en/publication/documents-reports/documentdetail/593871468777303124",
+          "type": "Methods textbook"
+        }
+      ],
       "decision": ""
     },
     {
