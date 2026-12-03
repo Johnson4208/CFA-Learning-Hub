@@ -2910,6 +2910,245 @@ window.CFA_RESEARCH_DATA={
       "cat": "behavior",
       "sourceType": "original",
       "decision": ""
+    },
+    {
+      "id": "prisoners-dilemma",
+      "title": "Prisoner's Dilemma|Thế tiến thoái lưỡng nan của tù nhân",
+      "author": "Merrill Flood; Melvin Dresher; Albert Tucker",
+      "year": 1950,
+      "nobel": null,
+      "summary": "Individual incentives can lead to a Nash equilibrium that is Pareto dominated by mutual cooperation.|Động lực cá nhân có thể dẫn tới cân bằng Nash bị hợp tác chung chi phối Pareto.",
+      "mechanism": "Two players each choose cooperate or defect. If temptation T exceeds mutual cooperation R, which exceeds mutual defection P, which exceeds the sucker payoff S, defection strictly dominates cooperation for each player in the one-shot symmetric game. The equilibrium (D,D) is not jointly efficient compared with (C,C). This does not mean cooperation is impossible with repetition or different preferences.|Hai người chọn hợp tác hoặc phản bội. Nếu lợi ích cám dỗ T lớn hơn hợp tác chung R, lớn hơn phản bội chung P, lớn hơn lợi ích người bị lợi dụng S, phản bội chi phối nghiêm ngặt hợp tác trong trò chơi đối xứng một lượt. Cân bằng (D,D) kém hiệu quả chung so với (C,C). Không hàm ý hợp tác bất khả thi khi lặp lại hoặc sở thích khác.",
+      "formula": "Payoffs (C,C)=(R,R), (D,C)=(T,S), (C,D)=(S,T), (D,D)=(P,P); T>R>P>S",
+      "variables": "Take T=5,R=3,P=1,S=0. If the other cooperates, defecting yields 5 versus 3; if the other defects, defecting yields 1 versus 0. Mutual defection yields 2 total versus 6 from mutual cooperation. The numbers are hypothetical utility units.|Chọn T=5,R=3,P=1,S=0. Nếu bên kia hợp tác, phản bội cho 5 so với 3; nếu bên kia phản bội, phản bội cho 1 so với 0. Tổng khi cùng phản bội=2 so với 6 khi cùng hợp tác. Số là đơn vị lợi ích giả định.",
+      "evidence": "Yale ECON 159 demonstrates dominance and the prisoner's dilemma in teaching games. Laboratory research on repetition by Dal Bó and Fréchette (2011) finds cooperation can emerge, but theoretical equilibrium feasibility alone does not guarantee high cooperation.|Yale ECON 159 minh họa chiến lược trội và thế lưỡng nan trong trò chơi giảng dạy. Nghiên cứu thí nghiệm lặp lại của Dal Bó và Fréchette (2011) cho thấy hợp tác có thể xuất hiện nhưng khả thi cân bằng lý thuyết không bảo đảm hợp tác cao.",
+      "application": "Analyze incentives in supplier relationships, joint investment and shared resources; consider lawful contractual commitment and monitoring rather than assuming joint gains imply individual willingness.|Phân tích động lực trong quan hệ nhà cung cấp, đầu tư chung và tài nguyên chung; xét cam kết hợp đồng hợp pháp và giám sát thay vì mặc định lợi ích chung bảo đảm thiện chí cá nhân.",
+      "criticism": "Actual games may have asymmetric payoffs, social preferences, incomplete information or future interactions. A numerical payoff matrix must be supported by evidence before using it predictively.|Trò chơi thực có thể bất đối xứng, có sở thích xã hội, thông tin không đầy đủ hoặc tương tác tương lai. Ma trận số cần bằng chứng trước khi dự báo.",
+      "publication": "Open Yale Courses — Game Theory, Lecture 2",
+      "url": "https://oyc.yale.edu/economics/econ-159/lecture-2",
+      "sourceType": "secondary",
+      "references": [
+        {
+          "title": "Dal Bó & Fréchette (2011), Evolution of Cooperation",
+          "url": "https://doi.org/10.1257/aer.101.1.411",
+          "type": "Experimental study"
+        }
+      ],
+      "related": [
+        "nash",
+        "repeated-games",
+        "commons"
+      ],
+      "cat": "game",
+      "decision": ""
+    },
+    {
+      "id": "nash-bargaining",
+      "title": "Nash Bargaining Solution|Nghiệm thương lượng Nash",
+      "author": "John F. Nash Jr.",
+      "year": 1950,
+      "nobel": 1994,
+      "summary": "An axiomatic bargaining solution selects a feasible utility allocation relative to disagreement payoffs.|Nghiệm thương lượng tiên đề chọn phân bổ lợi ích khả thi so với lợi ích khi bất đồng.",
+      "mechanism": "For a compact convex feasible utility set with a jointly beneficial agreement, Nash's symmetric solution maximizes the product of utility gains over disagreement, subject to individual rationality. The axioms include Pareto efficiency, symmetry, invariance to positive affine utility transformations and independence of irrelevant alternatives. Weighted variants model asymmetric bargaining power; they are not the original symmetric axiom set.|Với tập lợi ích khả thi lồi compact và có thỏa thuận cùng có lợi, nghiệm đối xứng Nash tối đa tích lợi ích tăng thêm so với bất đồng, dưới ràng buộc hợp lý cá nhân. Tiên đề gồm hiệu quả Pareto, đối xứng, bất biến biến đổi affine dương và độc lập phương án không liên quan. Biến thể trọng số mô hình hóa quyền thương lượng bất đối xứng, không phải bộ tiên đề đối xứng gốc.",
+      "formula": "max (u₁−d₁)(u₂−d₂), uᵢ≥dᵢ; weighted variant exponents α and 1−α",
+      "variables": "A transferable surplus of 100 is divided; disagreement payoffs are 20 and 10. Incremental surplus=70. Symmetric Nash gives 35 each above disagreement: u₁=55,u₂=45. With player 1 weight .6, weighted gains are 42 and 28, giving 62 and 38.|Thặng dư chuyển nhượng 100 được chia; lợi ích bất đồng 20 và 10. Thặng dư tăng thêm=70. Nash đối xứng cho mỗi bên thêm 35: u₁=55,u₂=45. Với trọng số bên 1 là 0,6, phần tăng 42 và 28, cho 62 và 38.",
+      "evidence": "Experimental comparisons of bargaining solutions test how actual allocations respond to the feasible set and disagreement point. Ultimatum experiments such as Güth et al. (1982) examine a different strategic protocol and illustrate why fairness and rejection behavior matter; they are not direct tests of every Nash axiom.|So sánh nghiệm thương lượng thực nghiệm kiểm tra phân bổ phản ứng với tập khả thi và điểm bất đồng. Thí nghiệm tối hậu thư của Güth và cộng sự (1982) xét giao thức chiến lược khác và minh họa vai trò công bằng, từ chối; không kiểm định trực tiếp mọi tiên đề Nash.",
+      "application": "Structure negotiations by estimating credible outside options, total incremental surplus and feasible allocations; perform sensitivity analysis on bargaining weights.|Cấu trúc đàm phán bằng ước lượng phương án ngoài đáng tin, thặng dư tăng thêm và phân bổ khả thi; kiểm tra độ nhạy trọng số.",
+      "criticism": "Utilities, outside options and feasible sets are hard to estimate. Nonconvexity, asymmetric information, deadlines and fairness can alter observed bargaining outcomes.|Lợi ích, phương án ngoài và tập khả thi khó ước lượng. Không lồi, bất cân xứng thông tin, hạn chót và công bằng có thể đổi kết quả.",
+      "publication": "Nash (1950), The Bargaining Problem",
+      "url": "https://doi.org/10.2307/1907266",
+      "sourceType": "original",
+      "references": [
+        {
+          "title": "Experimental comparison of bargaining solutions",
+          "url": "https://onlinelibrary.wiley.com/doi/abs/10.1002/bs.3830330202",
+          "type": "Experimental study"
+        },
+        {
+          "title": "Güth et al. (1982), An experimental analysis of ultimatum bargaining",
+          "url": "https://doi.org/10.1016/0167-2681(82)90011-7",
+          "type": "Related experimental protocol"
+        }
+      ],
+      "related": [
+        "nash",
+        "pareto",
+        "subgame-perfect"
+      ],
+      "cat": "game",
+      "decision": ""
+    },
+    {
+      "id": "repeated-games",
+      "title": "Repeated Games|Trò chơi lặp lại",
+      "author": "Robert Aumann; later repeated-game researchers",
+      "year": 1959,
+      "nobel": 2005,
+      "summary": "Future interactions can change current incentives by making rewards and punishments contingent on past behavior.|Tương tác tương lai có thể đổi động lực hiện tại bằng thưởng phạt phụ thuộc hành vi trước.",
+      "mechanism": "In an infinitely repeated perfectly monitored prisoner's dilemma, grim trigger cooperates until any deviation, then defects forever. The continuation punishment is credible if mutual defection is a stage-game Nash equilibrium. Compare the discounted cooperative stream with a one-time deviation followed by punishment. A known finite horizon with unique stage-game equilibrium instead unravels by backward induction under standard assumptions.|Trong thế lưỡng nan lặp vô hạn giám sát hoàn hảo, chiến lược grim trigger hợp tác đến khi có sai lệch rồi phản bội mãi. Hình phạt tiếp diễn đáng tin nếu cùng phản bội là cân bằng Nash trò chơi giai đoạn. So dòng hợp tác chiết khấu với sai lệch một lần rồi chịu phạt. Kỳ hạn hữu hạn biết trước với cân bằng giai đoạn duy nhất thì suy ngược dưới giả định chuẩn.",
+      "formula": "R/(1−δ)≥T+δP/(1−δ) ⇔ δ≥(T−R)/(T−P), 0≤δ<1",
+      "variables": "With T=5,R=3,P=1, threshold δ=.5. At δ=.75, cooperation PV=12 and deviation PV=8. At δ=.25, cooperation PV=4 and deviation PV≈5.33. These conditions concern this strategy profile, not equilibrium selection or guaranteed cooperation.|Với T=5,R=3,P=1, ngưỡng δ=0,5. Khi δ=0,75, PV hợp tác=12 và PV sai lệch=8. Khi δ=0,25, PV hợp tác=4 và PV sai lệch≈5,33. Điều kiện xét cấu hình chiến lược này, không phải lựa chọn cân bằng hay bảo đảm hợp tác.",
+      "evidence": "Dal Bó (2005) studies the impact of future interactions experimentally. Dal Bó and Fréchette (2011) find that conditions for widespread cooperation are more demanding than mere subgame-perfect sustainability. Their survey (2018) discusses strategic uncertainty.|Dal Bó (2005) nghiên cứu tác động tương tác tương lai bằng thí nghiệm. Dal Bó và Fréchette (2011) thấy điều kiện hợp tác rộng rãi chặt hơn chỉ khả thi hoàn hảo trò chơi con. Tổng quan 2018 bàn bất định chiến lược.",
+      "application": "Assess the value of reputation, repeat contracting and credible safeguards when evaluating long-term partnerships.|Đánh giá giá trị danh tiếng, hợp đồng lặp và bảo đảm đáng tin khi phân tích đối tác dài hạn.",
+      "criticism": "Imperfect monitoring, renegotiation, changing partners, unknown preferences and multiple equilibria complicate predictions. Punishment may be costly or unlawful in a real market.|Giám sát không hoàn hảo, đàm phán lại, đổi đối tác, sở thích chưa biết và đa cân bằng làm dự báo khó. Hình phạt có thể tốn kém hoặc trái luật trong thị trường thực.",
+      "publication": "Open Yale Courses — Repeated Games, Lecture 22",
+      "url": "https://oyc.yale.edu/economics/econ-159/lecture-22",
+      "sourceType": "secondary",
+      "references": [
+        {
+          "title": "Dal Bó (2005), Cooperation under the Shadow of the Future",
+          "url": "https://doi.org/10.1257/000282805775014434",
+          "type": "Experimental study"
+        },
+        {
+          "title": "Dal Bó & Fréchette (2011), Evolution of Cooperation",
+          "url": "https://doi.org/10.1257/aer.101.1.411",
+          "type": "Experimental study"
+        },
+        {
+          "title": "Dal Bó & Fréchette (2018), Survey",
+          "url": "https://doi.org/10.1257/jel.20160980",
+          "type": "Research review"
+        }
+      ],
+      "related": [
+        "prisoners-dilemma",
+        "nash",
+        "subgame-perfect"
+      ],
+      "cat": "game",
+      "decision": ""
+    },
+    {
+      "id": "bayesian-games",
+      "title": "Bayesian Games & Bayesian Nash Equilibrium|Trò chơi Bayes và cân bằng Nash Bayes",
+      "author": "John C. Harsanyi",
+      "year": 1967,
+      "nobel": 1994,
+      "summary": "Strategic choices depend on private types and beliefs about other players' unknown information.|Lựa chọn chiến lược phụ thuộc kiểu riêng và niềm tin về thông tin chưa biết của đối thủ.",
+      "mechanism": "Nature draws a profile of payoff-relevant types from a prior. Each player knows their own type and chooses a strategy mapping types to actions. In a Bayesian Nash equilibrium each type's action maximizes expected payoff given its conditional beliefs and the other strategies. This differs from observing realized opponent types.|Tự nhiên rút cấu hình kiểu liên quan lợi ích từ tiên nghiệm. Mỗi người biết kiểu mình và chọn chiến lược ánh xạ kiểu sang hành động. Trong cân bằng Nash Bayes, hành động mỗi kiểu tối đa lợi ích kỳ vọng theo niềm tin có điều kiện và chiến lược bên khác. Khác quan sát kiểu thực của đối thủ.",
+      "formula": "sᵢ*(θᵢ) ∈ argmaxₐ E[uᵢ(a,s₋ᵢ*(θ₋ᵢ),θ) | θᵢ]",
+      "variables": "A firm chooses enter or stay out. Given a specified rival strategy, entry pays 8 if rival type is weak and −4 if strong; outside payoff=0. With weak-type probability .6, expected entry payoff=3.2; break-even probability=1/3. This is one conditional best response, not a solved two-player equilibrium.|Doanh nghiệp chọn gia nhập hay đứng ngoài. Với chiến lược đối thủ cho trước, gia nhập cho 8 nếu kiểu yếu và −4 nếu mạnh; ngoài=0. Xác suất yếu 0,6 cho lợi ích kỳ vọng=3,2; ngưỡng hòa=1/3. Đây là phản ứng tối ưu có điều kiện, không phải nghiệm cân bằng hai người đầy đủ.",
+      "evidence": "Harsanyi's 1967–68 papers develop a formal transformation of incomplete-information games under consistency assumptions. The result is theoretical; empirical validation requires observing or estimating types, beliefs and strategic responses, for example in auction data.|Bài Harsanyi 1967–68 phát triển chuyển đổi hình thức trò chơi thông tin không đầy đủ dưới giả định nhất quán. Đây là lý thuyết; kiểm định cần quan sát hoặc ước lượng kiểu, niềm tin và phản ứng chiến lược, chẳng hạn dữ liệu đấu giá.",
+      "application": "Model competitors' costs or counterparties' willingness to trade as uncertain types and test alternative probability distributions.|Mô hình hóa chi phí đối thủ hoặc mức sẵn lòng giao dịch của đối tác thành kiểu bất định và kiểm tra phân phối thay thế.",
+      "criticism": "Common-prior assumptions, incorrect beliefs, type dimensionality and equilibrium multiplicity limit precision. Dynamic signaling games may require stronger equilibrium refinements.|Giả định tiên nghiệm chung, niềm tin sai, chiều kiểu và đa cân bằng giới hạn độ chính xác. Trò chơi tín hiệu động có thể cần tinh chỉnh cân bằng mạnh hơn.",
+      "publication": "Harsanyi (1967), Games with Incomplete Information Played by Bayesian Players, Part I",
+      "url": "https://doi.org/10.1287/mnsc.14.3.159",
+      "sourceType": "original",
+      "references": [
+        {
+          "title": "Harsanyi (1968), Part II: Bayesian Equilibrium Points",
+          "url": "https://doi.org/10.1287/mnsc.14.5.320",
+          "type": "Original continuation"
+        }
+      ],
+      "related": [
+        "nash",
+        "information-cascades",
+        "lemons",
+        "auction-theory"
+      ],
+      "cat": "game",
+      "decision": ""
+    },
+    {
+      "id": "subgame-perfect",
+      "title": "Subgame Perfect Equilibrium|Cân bằng hoàn hảo trong trò chơi con",
+      "author": "Reinhard Selten",
+      "year": 1965,
+      "nobel": 1994,
+      "summary": "A strategy profile must constitute a Nash equilibrium in every subgame, including those not reached on its equilibrium path.|Cấu hình chiến lược phải là cân bằng Nash trong mọi trò chơi con, kể cả trò chơi con không diễn ra trên đường cân bằng.",
+      "mechanism": "A strategy specifies actions at all relevant decision points. Subgame perfection eliminates noncredible threats that would not be optimal if the threatened history occurred. In finite perfect-information games, backward induction solves from terminal choices toward the root. With imperfect information, a proper subgame cannot cut across information sets; stronger refinements may be needed.|Chiến lược chỉ rõ hành động tại mọi điểm quyết định liên quan. Hoàn hảo trò chơi con loại đe dọa không đáng tin sẽ không tối ưu nếu lịch sử bị đe dọa xảy ra. Trò chơi hữu hạn thông tin hoàn hảo giải bằng suy ngược từ lựa chọn cuối về gốc. Với thông tin không hoàn hảo, trò chơi con đúng không được cắt tập thông tin; có thể cần tinh chỉnh mạnh hơn.",
+      "formula": "s* restricted to every subgame G′ is a Nash equilibrium of G′",
+      "variables": "Entrant chooses Out giving (0,5), or In. Incumbent then chooses Fight giving (−2,−1) or Accommodate giving (2,3), entrant payoff first. Incumbent prefers 3 to −1 after In, so entrant chooses In because 2>0. Out/Fight is a Nash profile with a noncredible off-path threat; In/Accommodate is subgame perfect.|Bên gia nhập chọn Out cho (0,5) hoặc In. Đương nhiệm sau đó chọn Fight cho (−2,−1) hoặc Accommodate cho (2,3), lợi ích bên gia nhập trước. Đương nhiệm thích 3 hơn −1 sau In, nên bên gia nhập chọn In vì 2>0. Out/Fight là cấu hình Nash với đe dọa ngoài đường không đáng tin; In/Accommodate hoàn hảo trò chơi con.",
+      "evidence": "Yale ECON 159 lectures 15 and 18 demonstrate how backward induction and information sets refine strategic analysis. These are teaching demonstrations rather than empirical confirmation; ultimatum-game experiments also highlight behavioral departures from particular backward-induction predictions.|Yale ECON 159 bài 15 và 18 minh họa suy ngược và tập thông tin tinh chỉnh phân tích chiến lược. Đây là minh họa giảng dạy chứ không xác nhận thực nghiệm; thí nghiệm tối hậu thư còn nêu sai lệch hành vi khỏi dự đoán suy ngược cụ thể.",
+      "application": "Evaluate whether threatened competitive responses or contract actions remain attractive after the relevant event, and distinguish credible commitments from announcements.|Đánh giá phản ứng cạnh tranh hoặc hành động hợp đồng bị đe dọa có còn hấp dẫn sau sự kiện không; tách cam kết đáng tin khỏi công bố.",
+      "criticism": "Multiple equilibria, information sets without proper subgames, bounded reasoning and uncertain payoffs may weaken predictions. Backward induction assumes rational choices at subsequent nodes.|Đa cân bằng, tập thông tin không có trò chơi con đúng, suy luận giới hạn và lợi ích bất định làm yếu dự đoán. Suy ngược giả định lựa chọn hợp lý tại nút sau.",
+      "publication": "Open Yale Courses — Backward Induction, Lecture 15",
+      "url": "https://oyc.yale.edu/economics/econ-159/lecture-15",
+      "sourceType": "secondary",
+      "references": [
+        {
+          "title": "Yale ECON 159 — Lecture 18",
+          "url": "https://oyc.yale.edu/economics/econ-159/lecture-18",
+          "type": "Teaching reference"
+        }
+      ],
+      "related": [
+        "nash",
+        "repeated-games",
+        "stackelberg",
+        "nash-bargaining"
+      ],
+      "cat": "game",
+      "decision": ""
+    },
+    {
+      "id": "mechanism-design",
+      "title": "Mechanism Design|Thiết kế cơ chế",
+      "author": "Leonid Hurwicz; Eric Maskin; Roger Myerson",
+      "year": 1972,
+      "nobel": 2007,
+      "summary": "Mechanism design works backward from a social or institutional objective to rules that align decentralized strategic behavior with that objective.|Thiết kế cơ chế đi ngược từ mục tiêu xã hội hay thể chế đến quy tắc làm hành vi chiến lược phi tập trung phù hợp mục tiêu.",
+      "mechanism": "A designer specifies messages, outcomes and transfers when agents hold private information. A direct mechanism asks for types; incentive compatibility requires truth-telling to be optimal under the specified equilibrium concept, and participation constraints require acceptable expected or realized utility. The revelation principle reduces certain design searches to direct truthful mechanisms, conditional on the environment and solution concept.|Nhà thiết kế xác định thông điệp, kết quả và chuyển giao khi chủ thể giữ thông tin riêng. Cơ chế trực tiếp hỏi kiểu; tương thích động lực yêu cầu khai thật tối ưu theo khái niệm cân bằng xác định, và ràng buộc tham gia yêu cầu lợi ích kỳ vọng hoặc thực đủ chấp nhận. Nguyên lý tiết lộ thu hẹp một số tìm kiếm thiết kế về cơ chế trực tiếp khai thật, tùy môi trường và khái niệm nghiệm.",
+      "formula": "Direct mechanism DSIC: uᵢ(g(θᵢ,θ₋ᵢ),θᵢ)≥uᵢ(g(tᵢ,θ₋ᵢ),θᵢ) for all reports tᵢ and θ₋ᵢ",
+      "variables": "One item, independent private valuations, second-price auction with no reserve: true value 80 and highest rival bid 60. Winning at payment 60 yields utility 20. Any bid above 60 wins at same price; below 60 loses and yields 0. If rival bid is 90, truthful bidding loses and avoids a negative surplus. Truthful bidding is weakly dominant under these assumptions.|Một vật, định giá riêng độc lập, đấu giá giá thứ hai không giá sàn: giá trị thật 80, giá đối thủ cao nhất 60. Thắng trả 60 cho lợi ích 20. Mọi giá trên 60 thắng cùng mức trả; dưới 60 thua cho 0. Nếu đối thủ đặt 90, khai thật thua và tránh thặng dư âm. Khai thật trội yếu theo giả định.",
+      "evidence": "The Nobel historical survey documents the theoretical contributions of Hurwicz, Maskin and Myerson. Myerson's auction-design work examines incentive-constrained revenue optimization. Real-world implementations require testing strategic participation and constraints; no general theorem guarantees all objectives can be achieved together.|Tổng quan lịch sử Nobel ghi đóng góp lý thuyết Hurwicz, Maskin và Myerson. Công trình thiết kế đấu giá Myerson xét tối ưu doanh thu với ràng buộc động lực. Triển khai thực cần kiểm tra tham gia chiến lược và ràng buộc; không định lý chung bảo đảm mọi mục tiêu cùng đạt.",
+      "application": "Design transparent procurement, internal resource allocation and compensation rules that account for private information and strategic reporting.|Thiết kế mua sắm, phân bổ nguồn lực nội bộ và lương thưởng minh bạch có xét thông tin riêng và báo cáo chiến lược.",
+      "criticism": "Budget balance, efficiency, incentive compatibility and participation may conflict. Collusion, multidimensional types and limited commitment constrain implementation.|Cân đối ngân sách, hiệu quả, tương thích động lực và tham gia có thể xung đột. Thông đồng, kiểu đa chiều và cam kết giới hạn làm hạn chế triển khai.",
+      "publication": "Nobel Prize — Historical survey of mechanism design foundations",
+      "url": "https://www.nobelprize.org/prizes/themes/the-sveriges-riksbank-prize-in-economic-sciences-in-memory-of-alfred-nobel-1969-2007/",
+      "sourceType": "secondary",
+      "references": [
+        {
+          "title": "Myerson — official Nobel biography and auction design background",
+          "url": "https://www.nobelprize.org/prizes/economic-sciences/2007/myerson/biographical/",
+          "type": "Historical research context"
+        }
+      ],
+      "related": [
+        "bayesian-games",
+        "auction-theory",
+        "agency"
+      ],
+      "cat": "game",
+      "decision": ""
+    },
+    {
+      "id": "auction-theory",
+      "title": "Auction Theory|Lý thuyết đấu giá",
+      "author": "William Vickrey; Paul Milgrom; Robert Wilson",
+      "year": 1961,
+      "nobel": 2020,
+      "summary": "Auction rules determine allocation, payments and bidding incentives under private or common-value information structures.|Quy tắc đấu giá xác định phân bổ, thanh toán và động lực đặt giá dưới cấu trúc thông tin giá trị riêng hoặc chung.",
+      "mechanism": "In a single-item sealed-bid second-price auction, the highest bidder wins and pays the second-highest bid; truthful bidding is weakly dominant for private quasilinear values without externalities or binding budget constraints. First-price bidding instead trades off surplus against winning probability. Common-value uncertainty requires conditioning on winning to address the winner's curse; the private-value result does not carry over automatically.|Đấu giá kín một vật giá thứ hai cho người giá cao nhất thắng và trả giá thứ hai; khai thật trội yếu với giá trị riêng lợi ích tựa tuyến tính không ngoại tác hay ngân sách ràng buộc. Giá thứ nhất đánh đổi thặng dư với xác suất thắng. Bất định giá trị chung cần xét điều kiện thắng để xử lý lời nguyền người thắng; kết quả giá trị riêng không tự chuyển sang.",
+      "formula": "Second-price private-value winner utility=v−b₂; first-price winner utility=v−b₁; losers receive 0",
+      "variables": "Values 100,80,60 and truthful bids in a second-price auction imply winner value 100, payment 80, surplus 20. In a first-price auction, if bids happen to be 90,80,60, payment is 90 and winner surplus 10. These specified bids do not claim first-price equilibrium or contradict revenue equivalence under its restrictive assumptions.|Giá trị 100,80,60 và đặt thật trong đấu giá giá thứ hai cho người thắng giá trị 100, trả 80, thặng dư 20. Trong giá thứ nhất, nếu giá đặt là 90,80,60, trả 90 và thặng dư 10. Giá đặt giả định không khẳng định cân bằng giá thứ nhất hay bác bỏ tương đương doanh thu dưới giả định chặt.",
+      "evidence": "Vickrey (1961) derives benchmark bidding properties. The 2020 Nobel recognition of Milgrom and Wilson includes new auction formats for interrelated items such as spectrum licenses. Practical use supports relevance, not universal optimality for every objective or information structure.|Vickrey (1961) suy ra tính chất đặt giá chuẩn. Giải Nobel 2020 của Milgrom và Wilson gồm hình thức đấu giá mới cho vật liên quan như giấy phép phổ tần. Ứng dụng thực cho thấy tính liên quan, không phải tối ưu phổ quát mọi mục tiêu hay thông tin.",
+      "application": "Compare procurement or asset-sale formats by allocation efficiency, incentives, participation, competition and revenue; examine correlated valuations and bid preparation costs.|So hình thức mua sắm hay bán tài sản theo hiệu quả phân bổ, động lực, tham gia, cạnh tranh và doanh thu; xét định giá tương quan và chi phí chuẩn bị hồ sơ.",
+      "criticism": "Common values, multi-item complementarities, budgets, risk aversion and collusion change bidding incentives. Revenue equivalence requires strong conditions and is not an equality for every realized auction.|Giá trị chung, bổ sung nhiều vật, ngân sách, ngại rủi ro và thông đồng đổi động lực đặt giá. Tương đương doanh thu cần điều kiện chặt và không bằng nhau mỗi phiên thực.",
+      "publication": "Vickrey (1961), Counterspeculation, Auctions, and Competitive Sealed Tenders",
+      "url": "https://doi.org/10.1111/j.1540-6261.1961.tb02789.x",
+      "sourceType": "original",
+      "references": [
+        {
+          "title": "Nobel Prize — Milgrom's biography",
+          "url": "https://www.nobelprize.org/prizes/economic-sciences/2020/milgrom/biographical/",
+          "type": "Official historical context"
+        },
+        {
+          "title": "Yale Game Theory — Lecture 24",
+          "url": "https://oyc.yale.edu/economics/econ-159/lecture-24",
+          "type": "Teaching reference"
+        }
+      ],
+      "related": [
+        "mechanism-design",
+        "bayesian-games",
+        "nash-bargaining"
+      ],
+      "cat": "game",
+      "decision": ""
     }
   ],
   "prizes": [
@@ -3047,11 +3286,25 @@ window.CFA_RESEARCH_DATA={
       "url": "https://www.nobelprize.org/prizes/economic-sciences/2004/summary/"
     },
     {
+      "year": 2005,
+      "authors": "Robert J. Aumann; Thomas C. Schelling",
+      "title": "Understanding conflict and cooperation through game theory|Hiểu xung đột và hợp tác qua lý thuyết trò chơi",
+      "topic": "repeated-games",
+      "url": "https://www.nobelprize.org/prizes/economic-sciences/2005/summary/"
+    },
+    {
       "year": 2006,
       "authors": "Edmund S. Phelps",
       "title": "Intertemporal tradeoffs in macroeconomic policy|Đánh đổi liên thời gian trong chính sách vĩ mô",
       "topic": "expectations-phillips",
       "url": "https://www.nobelprize.org/prizes/economic-sciences/2006/summary/"
+    },
+    {
+      "year": 2007,
+      "authors": "Leonid Hurwicz; Eric S. Maskin; Roger B. Myerson",
+      "title": "Foundations of mechanism design theory|Nền tảng lý thuyết thiết kế cơ chế",
+      "topic": "mechanism-design",
+      "url": "https://www.nobelprize.org/prizes/economic-sciences/2007/summary/"
     },
     {
       "year": 2009,
@@ -3087,6 +3340,13 @@ window.CFA_RESEARCH_DATA={
       "title": "Contributions to behavioural economics|Đóng góp vào kinh tế học hành vi",
       "topic": "mental-accounting",
       "url": "https://www.nobelprize.org/prizes/economic-sciences/2017/summary/"
+    },
+    {
+      "year": 2020,
+      "authors": "Paul R. Milgrom; Robert B. Wilson",
+      "title": "Improvements to auction theory and invention of auction formats|Cải tiến lý thuyết đấu giá và phát minh hình thức đấu giá",
+      "topic": "auction-theory",
+      "url": "https://www.nobelprize.org/prizes/economic-sciences/2020/summary/"
     },
     {
       "year": 2022,
