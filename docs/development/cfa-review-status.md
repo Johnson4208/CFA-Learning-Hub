@@ -1,6 +1,6 @@
 # CFA curriculum review status
 
-Batch 102 · 2026-12-05
+Batch 103 · 2026-12-05
 
 Internal development inventory and unresolved-source register. Not an exam-readiness score, independent academic validation, or a complete official LOS map.
 
@@ -109,6 +109,8 @@ open · I–III · validation
 
 Run curriculum-scoped desktop/mobile interaction checks and inspect current baseline navigation workflow; coordinate shared-code issues without modifying other modules.
 
+Batch103 reorganizes Library resources into a centered dialog and routes Quant/Ethics cumulative assessments to Practice Quiz. Targeted live Vietnamese/English browser checks and attempt-node preservation checks passed. This is partial interaction QA; the pre-existing navigation-fit failure remains open.
+
 Evidence: [docs/development/cfa-curriculum.md](../../docs/development/cfa-curriculum.md)
 
 ## Source access limits
@@ -119,7 +121,7 @@ Evidence: [docs/development/cfa-curriculum.md](../../docs/development/cfa-curric
 
 ## Next batch
 
-Batch 103: Begin original LevelII time-series development: stationarity, trend and forecasting diagnostics; verify current official scope before counting outcomes.
+Batch 104: Begin original LevelII time-series development: stationarity, trend and forecasting diagnostics; verify current official scope before counting outcomes.
 
 Keep unresolved LevelI source issues tracked; count current-year official outcomes only after verified source mapping.
 
