@@ -2,7 +2,7 @@
 (function(){'use strict';if(window.CFA_LEVEL2_REGRESSION)return;const D={
   "id": "l2-multiple-regression-foundations",
   "level": "II",
-  "batch": 100,
+  "batch": 101,
   "scopeStatus": "2027-official-outcome-mapping-pending",
   "title": "Level II · Hồi quy nhiều biến và đọc kết quả|Level II · Multiple regression and interpreting results",
   "sections": [
@@ -35,6 +35,36 @@
       "id": "l2mr-s6",
       "title": "Quy trình chẩn đoán và quyết định dùng|Diagnostics and a deployment decision",
       "text": "Residual hình quạt gợi ý phương sai không đồng nhất; residual theo thời gian có cấu trúc gợi ý phụ thuộc; quan hệ cong gợi ý functional form cần xem lại. Collinearity có thể làm hệ số kém ổn định mà dự báo vẫn tương đối ổn. Robust SE không sửa omitted-variable bias hoặc look-ahead leakage. Giữ holdout theo thời gian, kiểm economic plausibility, sai số ngoài mẫu và sensitivity; ghi rõ điều kiện dừng dùng mô hình.|A residual fan suggests heteroskedasticity, temporal structure suggests dependence and curvature suggests functional-form problems. Collinearity can destabilize coefficients even with usable predictions. Robust SE does not cure omitted-variable bias or look-ahead leakage. Keep chronological holdouts; examine plausibility, out-of-sample errors and sensitivity, with explicit conditions for stopping model use."
+    },
+    {
+      "id": "l2mr-s7",
+      "title": "Phương sai thay đổi: sửa suy luận nào?|Changing variance: which inference needs repair?",
+      "text": "Bạn so sánh lợi suất các công ty lớn và nhỏ, thấy residual phân tán rộng ở nhóm nhỏ. Đây là tín hiệu cần kiểm tra heteroskedasticity, chưa đủ chứng minh một nguyên nhân. Với conditional mean đúng và ngoại sinh phù hợp, OLS có thể vẫn ước lượng slope nhất quán; SE cổ điển có thể sai. HC thay covariance dùng cho SE, khoảng tin cậy và Wald test; giữ nguyên coefficients và fitted values của cùng phép fit. SE robust có thể lớn hơn hoặc nhỏ hơn SE cổ điển. Báo rõ HC variant, cỡ mẫu và quy tắc suy luận; không thay đổi phương pháp chỉ để p-value đẹp. Nếu target sai, bỏ sót biến gây bias hoặc dữ liệu tương lai lọt vào mẫu, thay SE chưa giải quyết vấn đề đó.|You compare returns across large and small firms and see wider residual dispersion among small firms. This prompts a heteroskedasticity check, without proving a cause. With a correct conditional mean and suitable exogeneity, OLS slopes can remain consistent while classical SE are invalid. HC changes the covariance used for SE, intervals and Wald tests; coefficients and fitted values from the same fit stay unchanged. Robust SE may be larger or smaller. Report the HC variant, sample size and inference rule; do not select it to obtain a preferred p-value. Wrong targets, confounding omitted variables and future-data leakage need separate repairs."
+    },
+    {
+      "id": "l2mr-s8",
+      "title": "HC, HAC và cấu trúc dữ liệu|HC, HAC and the data structure",
+      "text": "Ví dụ chuỗi lợi suất tháng có sai số kéo dài qua nhiều tháng: HC chỉ chịu được phương sai thay đổi, không tự xử lý phụ thuộc theo thời gian. Xem residual theo thứ tự, cấu trúc kỳ chồng lấn và kiểm định BG phù hợp trước chọn HAC. HAC cần chọn lag/bandwidth, kernel và quy tắc hữu hạn mẫu; kiểm độ nhạy khi thay các lựa chọn hợp lý. Nó không bảo đảm kết quả tốt với mẫu quá ngắn hoặc mô hình động sai. Serial correlation tự nó không nhất thiết làm OLS biased nếu còn ngoại sinh phù hợp; hồi quy có lagged dependent variable và error tương quan có thể vi phạm điều kiện đó. Với panel nhiều công ty, cần xét phụ thuộc trong nhóm thay vì coi mọi hàng độc lập. Ghi cấu trúc lấy mẫu trước chọn covariance.|For monthly returns with persistent errors, HC tolerates changing variance but does not by itself handle serial dependence. Inspect time-ordered residuals, overlapping horizons and an appropriate BG diagnostic before choosing HAC. HAC needs lag/bandwidth, kernel and finite-sample choices; test sensitivity to reasonable alternatives. It cannot guarantee reliable inference in very short samples or a misspecified dynamic model. Serial correlation alone need not bias OLS under suitable exogeneity; a lagged dependent variable with correlated errors may violate that condition. In firm panels, consider within-group dependence instead of treating every row as independent. Specify the sampling structure before selecting covariance."
+    },
+    {
+      "id": "l2mr-s9",
+      "title": "Đa cộng tuyến: tách dự báo và giải thích|Collinearity: separate prediction from attribution",
+      "text": "Mô hình dùng doanh thu và quy mô tài sản để giải thích margin; hai biến cùng đo quy mô nên khó tách riêng ảnh hưởng. VIF của một biến dùng R² từ hồi quy biến đó trên tất cả biến giải thích còn lại, không phải R² của mô hình target. Auxiliary R² bằng 0,9 cho VIF 10: precision từng slope giảm trong điều kiện so sánh thích hợp; đây không phải xác suất mô hình sai 90%. Không có ngưỡng cơ học bắt buộc xóa biến. Nếu mục tiêu là giải thích độc lập, xem lại đo lường, thiết kế mẫu và kiểm định chung; bỏ biến có cơ sở kinh tế có thể tạo omitted-variable bias. Nếu mục tiêu dự báo, có thể giữ mô hình làm benchmark nhưng kiểm chronological holdout và sự thay đổi quan hệ giữa predictors. Perfect collinearity khác high collinearity: trường hợp hoàn hảo không nhận dạng riêng các slope.|Revenue and asset size both proxy for scale in a margin model, making separate effects hard to identify precisely. A regressor’s VIF uses R² from regressing that regressor on all the other predictors, not the target model’s R². Auxiliary R² of 0.9 gives VIF 10: individual slope precision deteriorates under the relevant comparison, not a 90% probability the model is wrong. No mechanical threshold mandates deletion. For attribution, reconsider measurement, sampling and joint tests; dropping an economically relevant predictor can introduce omitted-variable bias. For prediction, retain a benchmark if justified but check chronological holdouts and changes in predictor relationships. Perfect collinearity prevents separate identification; high collinearity is different."
+    },
+    {
+      "id": "l2mr-s10",
+      "title": "Chọn dạng hàm và đưa dự báo về đơn vị gốc|Functional form and retransformation",
+      "text": "Level–level mô tả mức thay đổi Y khi X tăng một đơn vị; log–level mô tả thay đổi theo tỷ lệ của Y; level–log mô tả thay đổi mức Y khi X thay đổi theo tỷ lệ; log–log cho elasticity cục bộ. Log cần dữ liệu dương và chọn theo cơ chế kinh tế, không chỉ để tăng R². Trong log–level, b bằng 0,08 và X tăng một đơn vị cho tỷ lệ tăng chính xác khoảng 8,3287%, còn 8% chỉ gần đúng. Với log error có conditional median 0, exponentiate fitted log cho conditional median Y, chưa tự là mean tiền tệ. Nếu error log normal, mean 0 và variance cố định σ² thì conditional mean có thêm hệ số exp(σ²/2); với variance thay đổi hoặc phân phối khác phải có cách retransformation phù hợp. Đánh giá dự báo trên cùng target gốc và cùng holdout để so mô hình.|Level–level describes a change in Y units per unit X; log–level describes proportional Y changes; level–log describes Y-unit changes for proportional X changes; log–log gives local elasticity. Logs require positive data and an economic rationale, not just a higher R². In log–level, b=0.08 and a one-unit X increase imply approximately 8.3287% exactly, versus the 8% approximation. With log errors having conditional median zero, exponentiating fitted logs gives conditional median Y, not automatically its monetary mean. For normal log errors with mean zero and constant variance σ², the conditional mean includes exp(σ²/2); changing variance or a different distribution needs appropriate retransformation. Compare predictions on the same original target and holdout."
+    },
+    {
+      "id": "l2mr-s11",
+      "title": "Biến giả và interaction: đọc đúng nhóm|Indicators and interactions: read the group",
+      "text": "Khi có intercept và ba ngành, dùng hai dummy để chọn một ngành tham chiếu; thêm đủ ba dummy tạo perfect collinearity. Intercept dummy dịch mức, còn interaction D×X cho phép slope khác theo nhóm. Với dự báo Y = 1 + 0,5X + 1D + 1(D×X), nhóm D=0 có intercept 1, slope 0,5; nhóm D=1 có intercept 2, slope 1,5. Tại X=3, hai fitted values là 2,5 và 6,5; chênh lệch nhóm là 4 chứ không chỉ coefficient dummy 1. Không gọi đây là tác động nhân quả của chuyển ngành. Trước dùng, hỏi hai nhóm có vùng X chồng nhau không, mẫu từng nhóm có đủ và quan hệ có ổn định qua thời gian không.|With an intercept and three sectors, use two indicators with a reference sector; all three indicators create perfect collinearity. An intercept indicator shifts the level, whereas D×X permits a different group slope. For fitted Y = 1 + 0.5X + 1D + 1(D×X), group D=0 has intercept 1 and slope 0.5; D=1 has intercept 2 and slope 1.5. At X=3, fitted values are 2.5 and 6.5: the group difference is 4, not just dummy coefficient 1. This is not a causal effect of changing sector. Check overlapping X support, adequate group samples and temporal stability before use."
+    },
+    {
+      "id": "l2mr-s12",
+      "title": "Điểm ảnh hưởng và memo phê duyệt mô hình|Influential observations and the approval memo",
+      "text": "Một công ty rất lớn có X cực đoan là high leverage; một residual lớn là điều khác. Một điểm có thể thay slope mạnh khi kết hợp vị trí X và độ lệch Y. Kiểm dữ liệu gốc và lý do kinh tế, so kết quả giữ/bỏ điểm trong sensitivity, không xóa chỉ vì làm p-value xấu. Memo nên có: mục tiêu quyết định, đơn vị và thời điểm dữ liệu; bằng chứng chẩn đoán cùng giới hạn; phương án sửa và chi phí của từng phương án; kiểm định chung phù hợp covariance; lỗi holdout bằng đơn vị kinh tế; điều kiện dừng sử dụng. Trong bài tập, viết cả vì sao phương án thứ hai hợp lý trong hoàn cảnh khác, rồi chỉ ra dữ kiện nào khiến bạn chọn phương án hiện tại.|An extremely large firm may have high leverage in X, which differs from a large residual. Influence on slopes depends on both predictor location and Y deviation. Check source data and economic meaning, then report sensitivity with and without the observation; do not delete it merely for worsening a p-value. An approval memo needs the decision target, units and information dates; diagnostic evidence and limits; alternative repairs and their costs; covariance-appropriate joint inference; holdout error in economic units; and stop conditions. In exercises, explain when the runner-up plan would be reasonable and which present fact changes your choice."
     }
   ],
   "cases": [
@@ -55,6 +85,30 @@
       "title": "Fit đẹp nhưng có thông tin tương lai|Good fit with future information",
       "facts": "Mô hình dùng dữ liệu lợi nhuận được sửa lại cuối năm để dự báo đầu năm; residual còn có hình quạt. Analyst đề nghị chỉ đổi sang robust SE rồi triển khai. Viết kế hoạch kiểm tra.|A model uses year-end revised earnings to predict at the year start; residuals also fan out. The analyst proposes robust SE alone before launch. Write a validation plan.",
       "answer": "Dừng kết luận từ backtest hiện tại. Tái dựng point-in-time dataset và ngày công bố, fit trên train, đánh giá holdout theo thời gian và sensitivity. Kiểm heteroskedasticity/functional form rồi chọn inference phù hợp. Robust SE không loại leakage; có thể model phải thiết kế lại. Ghi owner, tiêu chí chấp nhận và trigger giám sát.|Stop relying on this backtest. Reconstruct point-in-time data/publication dates, train and evaluate chronological holdouts and sensitivity. Examine heteroskedasticity/form before selecting inference. Robust SE does not remove leakage; redesign may be needed. Record ownership, acceptance criteria and monitoring triggers."
+    },
+    {
+      "id": "l2mr-case4",
+      "title": "Có nên công bố tín hiệu đầu tư?|Should the investment signal be published?",
+      "facts": "Case mô phỏng: 120 công ty độc lập cùng thời điểm, b=0,6; SE cổ điển0,2 và HC0,3; residual hình quạt, chưa thấy lỗi conditional mean sau kiểm tra ban đầu. Cho quy tắc bài tập reject H0:b=0 nếu trị tuyệt đối statistic>2,1. Phương án A dùng classical do hiệu quả khi homoskedastic; B dùng HC và giữ ước lượng; C fit WLS theo mô hình variance có cơ sở. Tính, chọn kế hoạch hôm nay và nêu bằng chứng để đổi kế hoạch.|Simulation:120 independent firms at one date, b=0.6; classical SE0.2 and HC0.3; a residual fan, no mean-specification defect found in initial checks. Exercise rule:reject H0:b=0 if absolute statistic>2.1. A retains classical inference for efficiency under homoskedasticity; B retains OLS with HC; C fits WLS using a justified variance model. Compute, choose today and specify evidence that could change the plan.",
+      "answer": "Classical statistic3 reject; HC statistic2 không reject theo quy tắc đã cho, không chứng minh slope bằng0. Chọn B cho suy luận tạm thời nếu độc lập và các điều kiện HC phù hợp; chưa quảng bá tín hiệu chắc chắn. A hợp lý nếu variance structure cổ điển được hỗ trợ, C có thể tăng hiệu quả nếu variance model đúng nhưng weights sai tạo rủi ro. Cần sensitivity finite sample, kiểm omitted variables, dữ liệu và holdout trước giao dịch. HC không đổi b=0,6; không kết luận HC luôn tăng SE.|Classical statistic3 rejects; HC statistic2 does not under the supplied rule, without proving a zero slope. Choose B provisionally if independence and HC conditions hold; do not advertise certainty. A is defensible with supported classical variance assumptions; C may improve efficiency with a valid variance model but wrong weights add risk. Review finite-sample sensitivity, omitted variables, source data and holdouts before trading. HC leaves b=0.6 unchanged and need not always increase SE."
+    },
+    {
+      "id": "l2mr-case5",
+      "title": "Hai biến quy mô và một quyết định dự báo|Two size proxies and a forecast decision",
+      "facts": "Auxiliary R² của revenue trên các regressors còn lại là0,9; target R²0,82. Kế hoạch A giữ cả revenue và assets, dùng kiểm định chung và holdout; B chọn một proxy theo economic measurement rồi refit; C thu thập thêm firm-years và kiểm cấu trúc panel. Hội đồng cần dự báo margin quý tới, không cần quy trách nhiệm riêng cho mỗi slope. Lập kế hoạch và chỉ rõ điều kiện nào làm B tốt hơn A.|Revenue auxiliary R² against the remaining regressors is0.9; target R² is0.82. A keeps revenue/assets with joint tests and holdouts; B chooses one proxy on measurement grounds and refits; C collects more firm-years with panel dependence checks. The committee needs next-quarter margin forecasts rather than separate slope attribution. Propose a plan and state when B would beat A.",
+      "answer": "VIF10 từ auxiliary0,9, không phải từ target0,82. A là benchmark hợp lý nếu holdout ổn định; so B trên cùng chronological holdout, cùng đơn vị target và chi phí dữ liệu. Chọn B nếu proxy còn lại đo cơ chế rõ hơn và forecast loss/rủi ro dữ liệu tốt hơn, không chỉ vì t-stat lớn. C tốn thời gian; nhiều hàng tương quan chưa tương đương nhiều thông tin độc lập. Không có dữ liệu holdout nên chưa xác định được mô hình thắng. Báo slope sensitivity khi quan hệ revenue/assets thay đổi.|VIF10 uses auxiliary0.9, not target0.82. A is a reasonable benchmark if holdouts are stable; compare B on identical chronological holdouts, target units and data costs. Prefer B if the retained proxy measures the mechanism better and improves forecast loss/data risk, not merely its t-statistic. C costs time; correlated rows do not equal independent information. With no holdout data supplied, no forecasting winner is established. Report slope sensitivity to changing revenue/asset relationships."
+    },
+    {
+      "id": "l2mr-case6",
+      "title": "Dự báo doanh thu: median khác ngân sách mean|Revenue forecasts: median versus budget mean",
+      "facts": "Doanh thu dương. Log–level slope của một đơn vị marketing là0,08, giữ biến khác cố định. Tại budget hiện tại, exp(fitted log)=100 triệu. Giả sử log error normal, mean0, conditional variance cố định0,08. Tính thay đổi tỷ lệ chính xác và conditional arithmetic mean. So kế hoạch dùng median cho typical outcome với dùng mean cho expected cash planning; cần bổ sung gì cho liquidity buffer?|Positive revenue. The log–level slope per marketing unit is0.08, holding other inputs fixed. At the current budget, exp(fitted log)=100 million. Assume normal log errors with mean0 and constant conditional variance0.08. Compute the exact proportional change and conditional arithmetic mean. Compare the median for a typical outcome with the mean for expected-cash planning; what else is needed for a liquidity buffer?",
+      "answer": "Exact change≈8,3287068%, không đúng8%; median100 triệu, mean≈104,0810774 triệu theo giả định normal đã cho. Median phù hợp câu hỏi typical, mean phù hợp expected arithmetic revenue; cả hai chưa cho cash khi chưa biết collection và expenses. Buffer cần phân phối downside, horizon, collection delay và stress test, không chỉ mean. Nếu log variance thay đổi theo marketing, tỷ lệ median không tự bằng tỷ lệ mean; fit và validate correction trước dùng. So level/log model trên cùng holdout ở đơn vị triệu, không so hai R² khác target.|Exact change≈8.3287068%, not exactly8%; median100 million, mean≈104.0810774 million under the stated normal assumptions. Median answers a typical-outcome question; mean answers expected arithmetic revenue. Neither equals cash without collection and expense data. Buffers need downside distributions, horizon, collection delays and stress tests. If log variance changes with marketing, median and mean ratios need not coincide; fit and validate the correction. Compare level/log models on one holdout in millions, not R² across different targets."
+    },
+    {
+      "id": "l2mr-case7",
+      "title": "Exposure theo nhóm ngành|Sector-specific exposure",
+      "facts": "Fitted Y points =1+0,5X+1D+1D×X; D1 là nhóm cyclicals, D0 nhóm tham chiếu. X=3. Analyst đề xuất cộng đúng1 point cho mọi X vì coefficient dummy bằng1. Tính hai dự báo, slope của D1 và chênh lệch nhóm. Khi nào nên cân nhắc mô hình intercept-only dummy đơn giản hơn?|Fitted Y points=1+0.5X+1D+1D×X; D1 indicates cyclicals and D0 the reference group. X=3. An analyst adds exactly1 point at every X because the dummy coefficient is1. Compute both fitted values, the D1 slope and the group difference. When might a simpler intercept-only indicator model be preferable?",
+      "answer": "D0 dự báo2,5; D1 dự báo6,5; slope D1=1,5; group gap4 points tại X3. Interaction làm group gap thay đổi theo X. Mô hình đơn giản có thể hợp lý nếu cơ chế slope chung được hỗ trợ, covariance-appropriate joint tests và holdout không ủng hộ thêm interaction, nhất là mẫu nhóm nhỏ. Không tự bỏ interaction chỉ vì một t-stat riêng yếu; xét joint restrictions, economic cost và support. Đây là conditional fit, không phải causal sector premium.|D0 predicts2.5; D1 predicts6.5; D1 slope1.5; gap4 points at X3. The interaction makes the gap depend on X. A simpler model may be reasonable when a common-slope mechanism is supported and covariance-appropriate joint tests/holdouts do not justify an interaction, especially with small group samples. Do not delete it solely for one weak t-stat; examine joint restrictions, economic cost and support. These are conditional fits, not a causal sector premium."
     }
   ],
   "formulas": [
@@ -115,6 +169,56 @@
       "vars": "R: restricted; U: unrestricted; q: số ràng buộc độc lập; kU slope U; n cùng mẫu. Cùng target, lồng nhau, classic assumptions.|R restricted; U unrestricted; q independent restrictions; kU unrestricted slopes; n same sample. Same target, nested models, classical assumptions.",
       "example": "SSE_R60,SSE_U50,q1,n40,kU2: F7,4, df(1,37).|SSE_R60,SSE_U50,q1,n40,kU2: F7.4, df(1,37).",
       "trap": "SSE không so trực tiếp giữa mẫu khác; robust inference có quy trình riêng.|Do not compare SSE from different samples; robust inference uses an appropriate separate procedure.",
+      "c": "quantitative",
+      "u": "l2-multiple-regression-foundations"
+    },
+    {
+      "id": "l2mr-robust-t",
+      "name": "Thống kê hệ số với SE đã chọn|Coefficient statistic with the chosen SE",
+      "eq": "t=frac(b_j−β_0;SE_j)",
+      "vars": "bj: slope ước lượng; β0: giá trị theo H0; SEj: SE theo covariance đã chọn. Reference distribution phải phù hợp estimator và sample.|bj estimated slope; β0 hypothesized value; SEj from the selected covariance. Use a reference distribution suitable for estimator and sample.",
+      "example": "b=0,6, H0=0: SE cổ điển 0,2 cho 3; HC 0,3 cho 2. Với quy tắc bài tập reject khi trị tuyệt đối lớn hơn 2,1, hai quyết định khác nhau.|b=0.6, H0=0: classical SE0.2 gives3; HC SE0.3 gives2. Under the exercise rule reject for absolute statistic above2.1, decisions differ.",
+      "trap": "2,1 là ngưỡng cung cấp của bài, không phải critical value HC dùng chung mọi mẫu.|2.1 is a supplied exercise threshold, not a universal HC critical value.",
+      "c": "quantitative",
+      "u": "l2-multiple-regression-foundations"
+    },
+    {
+      "id": "l2mr-vif",
+      "name": "Variance inflation factor|Variance inflation factor",
+      "eq": "VIF_j=frac(1;1−R_j²)",
+      "vars": "Rj²: fit hồi quy Xj trên các predictors còn lại, có intercept; Rj²<1. VIF: inflation variance, không phải SE.|Rj² from an intercept auxiliary regression of Xj on remaining predictors; Rj²<1. VIF measures variance inflation, not SE.",
+      "example": "Auxiliary R²=0,9 cho VIF=10; SE scale tương ứng √10 nếu giữ các thành phần khác cố định.|Auxiliary R²=0.9 gives VIF10; corresponding SE scale is √10 with other components fixed.",
+      "trap": "Không thay bằng R² của target model hoặc suy rằng phải xóa Xj ngay.|Do not insert the target regression R² or infer immediate mandatory deletion.",
+      "c": "quantitative",
+      "u": "l2-multiple-regression-foundations"
+    },
+    {
+      "id": "l2mr-log-change",
+      "name": "Thay đổi chính xác trong log–level|Exact log–level proportional change",
+      "eq": "ChangePercent=100×(e^{b×ΔX}−1)",
+      "vars": "e: cơ số log tự nhiên; b: slope trong log Y theo X; ΔX: thay đổi X. Các biến khác cố định và cơ chế error không đổi.|e natural-log base; b slope of log Y on X; ΔX change in X. Other predictors and error mechanism held fixed.",
+      "example": "b=0,08 và ΔX=1 cho 8,3287068%; gần đúng 8% chỉ tốt với thay đổi nhỏ.|b=0.08 and ΔX=1 give8.3287068%; the8% approximation is useful for small changes.",
+      "trap": "Không gọi tỷ lệ này là thay đổi mean tiền tệ nếu chưa xử lý retransformation.|Do not label this a monetary-mean change without handling retransformation.",
+      "c": "quantitative",
+      "u": "l2-multiple-regression-foundations"
+    },
+    {
+      "id": "l2mr-interaction",
+      "name": "Dự báo với dummy và interaction|Prediction with indicator and interaction",
+      "eq": "Yhat=b_0+b_1×X+b_2×D+b_3×D×X",
+      "vars": "D:0 hoặc1; b0,b1: intercept/slope nhóm tham chiếu; b2,b3: thay đổi intercept/slope. X cùng đơn vị ở hai nhóm.|D zero or one; b0,b1 reference intercept/slope; b2,b3 intercept/slope differences. X uses comparable units across groups.",
+      "example": "b0=1,b1=0,5,b2=1,b3=1; X=3,D=1 cho6,5; D=0 cho2,5.|b0=1,b1=0.5,b2=1,b3=1; X=3,D=1 gives6.5; D=0 gives2.5.",
+      "trap": "Chênh lệch nhóm phụ thuộc X khi có interaction.|The group difference depends on X with an interaction.",
+      "c": "quantitative",
+      "u": "l2-multiple-regression-foundations"
+    },
+    {
+      "id": "l2mr-log-mean",
+      "name": "Conditional mean khi log error normal|Conditional mean under normal log errors",
+      "eq": "M_mean=M_median×e^{frac(σ²;2)}",
+      "vars": "Mmedian=exp(m), m: fitted conditional log mean; σ²: variance log error normal, mean0, constant conditional variance. Mmean: conditional arithmetic mean Y.|Mmedian=exp(m), m fitted conditional log mean; σ² variance of a mean-zero normal log error with constant conditional variance. Mmean conditional arithmetic mean Y.",
+      "example": "Median100, variance log0,08 cho mean104,0810774 cùng đơn vị tiền.|Median100, log variance0.08 give mean104.0810774 in the same currency units.",
+      "trap": "Không áp dụng correction normal cho mọi phân phối hoặc variance thay đổi; chưa phải prediction interval.|Do not apply the normal correction to every distribution or changing variance; it is not a prediction interval.",
       "c": "quantitative",
       "u": "l2-multiple-regression-foundations"
     }
@@ -263,6 +367,150 @@
       "correct": 1,
       "explanation": "Goodness-of-fit chưa là forecast performance.|Fit is not forecast performance.",
       "type": "application"
+    },
+    {
+      "id": "l2mr-q13",
+      "question": "b0,6; H0=0; classicalSE0,2. Statistic?|b0.6; H0=0; classicalSE0.2. Statistic?",
+      "options": [
+        "3|3",
+        "2|2",
+        "0,12|0.12"
+      ],
+      "correct": 0,
+      "explanation": "Lấy chênh lệch hệ số chia SE:3.|Coefficient minus null divided by SE gives3.",
+      "type": "numerical"
+    },
+    {
+      "id": "l2mr-q14",
+      "question": "Cùng b0,6 nhưng HCSE0,3. Statistic?|Same b0.6 but HCSE0.3. Statistic?",
+      "options": [
+        "3|3",
+        "2|2",
+        "0,18|0.18"
+      ],
+      "correct": 1,
+      "explanation": "Đổi covariance giữ b, thay SE; statistic2.|Covariance changes SE, not b; statistic2.",
+      "type": "numerical"
+    },
+    {
+      "id": "l2mr-q15",
+      "question": "Auxiliary R²0,9, target R²0,82. VIF của biến?|Auxiliary R²0.9, target R²0.82. Regressor VIF?",
+      "options": [
+        "5,555556|5.555556",
+        "0,9|0.9",
+        "10|10"
+      ],
+      "correct": 2,
+      "explanation": "Dùng auxiliary fit:1/(1−0,9)=10.|Use auxiliary fit:1/(1−0.9)=10.",
+      "type": "numerical"
+    },
+    {
+      "id": "l2mr-q16",
+      "question": "Log–level b0,08, ΔX1: exact change% khi error mechanism không đổi?|Log–level b0.08, ΔX1: exact change% with unchanged error mechanism?",
+      "options": [
+        "8,3287068|8.3287068",
+        "0,08|0.08",
+        "8|8"
+      ],
+      "correct": 0,
+      "explanation": "Exponentiate log difference rồi trừ1 và nhân100.|Exponentiate log difference, subtract1 and multiply100.",
+      "type": "numerical"
+    },
+    {
+      "id": "l2mr-q17",
+      "question": "b1=0,5 và interaction b3=1: slope khi D1?|b1=0.5 and interaction b3=1: slope when D1?",
+      "options": [
+        "1|1",
+        "1,5|1.5",
+        "0,5|0.5"
+      ],
+      "correct": 1,
+      "explanation": "Slope nhóm bằng b1+b3.|Group slope equals b1+b3.",
+      "type": "numerical"
+    },
+    {
+      "id": "l2mr-q18",
+      "question": "Fitted Y=1+0,5X+D+D×X; X3,D1. Giá trị?|Fitted Y=1+0.5X+D+D×X; X3,D1. Value?",
+      "options": [
+        "3,5|3.5",
+        "2,5|2.5",
+        "6,5|6.5"
+      ],
+      "correct": 2,
+      "explanation": "1+1,5+1+3=6,5; nhớ interaction.|1+1.5+1+3=6.5; include the interaction.",
+      "type": "numerical"
+    },
+    {
+      "id": "l2mr-q19",
+      "question": "Ba ngành mutually exclusive/exhaustive và intercept: bao nhiêu dummy để giữ full rank?|Three mutually exclusive/exhaustive sectors and intercept: how many indicators retain full rank?",
+      "options": [
+        "2|2",
+        "1|1",
+        "3|3"
+      ],
+      "correct": 0,
+      "explanation": "Chọn một reference category, dùng hai dummy.|Choose one reference category and two indicators.",
+      "type": "numerical"
+    },
+    {
+      "id": "l2mr-q20",
+      "question": "Conditional median100, normal log error mean0, constant variance0,08: mean Y?|Conditional median100, normal log error mean0, constant variance0.08: mean Y?",
+      "options": [
+        "108|108",
+        "104,0810774|104.0810774",
+        "100|100"
+      ],
+      "correct": 1,
+      "explanation": "Theo giả định normal,100×exp(0,08/2).|Under normal assumptions,100×exp(0.08/2).",
+      "type": "numerical"
+    },
+    {
+      "id": "l2mr-q21",
+      "question": "Dữ liệu tháng có error serial dependence. Chọn suy luận tạm thời nào sau khi kiểm mean specification?|Monthly data have serially dependent errors. Which provisional inference follows mean-specification checks?",
+      "options": [
+        "HC, giữ mọi giả định độc lập như cross-section|HC retaining independent-cross-section assumptions",
+        "Classical, chọn sample window có t lớn nhất|Classical using the window with the largest t",
+        "HAC, công bố lag/kernel và sensitivity|HAC with disclosed lag/kernel and sensitivity"
+      ],
+      "correct": 2,
+      "explanation": "HC alone không bảo vệ serial dependence; HAC vẫn cần điều kiện thích hợp và không sửa mean sai.|HC alone does not protect against serial dependence; HAC still needs suitable conditions and does not fix a wrong mean.",
+      "type": "application"
+    },
+    {
+      "id": "l2mr-q22",
+      "question": "VIF10; yêu cầu dự báo, chưa có holdout. Kế hoạch có căn cứ nhất?|VIF10; forecasting goal, no holdout evidence yet. Best-supported plan?",
+      "options": [
+        "Giữ benchmark, so proxy alternatives trên cùng holdout|Keep a benchmark and compare proxy alternatives on one holdout",
+        "Giữ tất cả rồi coi R² cao chứng minh forecast|Retain all and treat high R² as forecast proof",
+        "Loại revenue rồi công bố thắng vì t tăng|Drop revenue and declare victory because t rises"
+      ],
+      "correct": 0,
+      "explanation": "Chưa có forecast winner; tránh xóa biến theo ngưỡng cơ học.|No forecasting winner yet; avoid mechanical threshold deletion.",
+      "type": "application"
+    },
+    {
+      "id": "l2mr-q23",
+      "question": "Một điểm high leverage nhưng data đúng. Xử lý nào bảo toàn tính minh bạch?|One high-leverage observation has correct source data. Which action preserves transparency?",
+      "options": [
+        "Giữ và coi không thể ảnh hưởng vì residual nhỏ|Retain and assume no influence because the residual is small",
+        "Kiểm influence, so sensitivity và báo lý do giữ/bỏ|Check influence, compare sensitivity and report retention/exclusion reasons",
+        "Xóa vì predictors cực đoan bất kể mục tiêu|Delete for extreme predictors regardless of target"
+      ],
+      "correct": 1,
+      "explanation": "Leverage khác residual; xem tác động tới estimates, đừng chọn mẫu để làm p-value.|Leverage differs from residual size; inspect estimate sensitivity rather than selecting observations for p-values.",
+      "type": "application"
+    },
+    {
+      "id": "l2mr-q24",
+      "question": "Case HC statistic2, quy tắc reject nếu trị tuyệt đối>2,1. Kết luận?|HC case statistic2, supplied rule rejects for absolute value>2.1. Conclusion?",
+      "options": [
+        "Reject vì classical statistic3 vẫn dùng được|Reject because classical statistic3 remains decisive",
+        "Không reject nên đảm bảo không có investment signal|Do not reject, guaranteeing there is no investment signal",
+        "Không reject; chưa chứng minh slope bằng0|Do not reject; a zero slope is not proved"
+      ],
+      "correct": 2,
+      "explanation": "Quy tắc suy luận đã chọn cho kết luận có điều kiện; không reject khác chứng minh null.|The chosen rule gives a conditional conclusion; non-rejection is not proof of the null.",
+      "type": "application"
     }
   ],
   "refs": [
@@ -277,6 +525,18 @@
     [
       "CFA · 2026 misspecification background",
       "https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/model-misspecification"
+    ],
+    [
+      "CFA · 2026 extensions background; not 2027 mapping",
+      "https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/extensions-multiple-regression"
+    ],
+    [
+      "statsmodels · HC/HAC covariance and inference documentation",
+      "https://www.statsmodels.org/stable/generated/statsmodels.regression.linear_model.OLSResults.get_robustcov_results.html"
+    ],
+    [
+      "Penn State STAT501 · transformations; statistical background",
+      "https://online.stat.psu.edu/stat501/Lesson09"
     ]
   ]
 };
