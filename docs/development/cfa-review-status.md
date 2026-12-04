@@ -1,0 +1,124 @@
+# CFA curriculum review status
+
+Batch 99 · 2026-12-04
+
+Internal development inventory and unresolved-source register. Not an exam-readiness score, independent academic validation, or a complete official LOS map.
+
+Dedicated LevelI inventory: 67 modules / 216 original internally mapped outcome paraphrases. Independently academically reviewed outcomes:0. Open work items:11. These are development counts, not an exam score.
+
+| Topic | Dedicated modules | Internal outcome mappings | Review |
+| --- | ---: | ---: | --- |
+| ethics | 0 | 0 | partial; not independently reviewed |
+| quantitative | 0 | 0 | partial; not independently reviewed |
+| economics | 6 | 22 | partial; not independently reviewed |
+| fsa | 0 | 0 | partial; not independently reviewed |
+| corporate-finance | 7 | 22 | partial; not independently reviewed |
+| equity | 12 | 37 | partial; not independently reviewed |
+| fixed-income | 19 | 51 | partial; not independently reviewed |
+| derivatives | 10 | 22 | partial; not independently reviewed |
+| alternatives | 7 | 22 | partial; not independently reviewed |
+| portfolio | 6 | 40 | partial; not independently reviewed |
+
+A zero in this dedicated artifact does not mean no teaching exists. Quantitative, FSA and Ethics already have legacy lessons, assessments and supplements; their exhaustive official-outcome mapping is still open.
+
+## quant-external-case
+
+open · I · source-retrieval
+
+Retrieve and inspect the full official replacement Modeling Asset Prices case before claiming it applied; no reproduction of official exercises.
+
+Evidence: [curriculum/errata-review-2027.json](../../curriculum/errata-review-2027.json)
+
+## quant-drift-wording
+
+open · I · source-ambiguity
+
+Recheck current LES/official correction; retain explicit log-drift versus proportional-price-drift conventions in original examples.
+
+Evidence: [curriculum/errata-review-2027.json](../../curriculum/errata-review-2027.json)
+
+## fi-inserted-graphic
+
+open · I · source-verification
+
+Visually inspect the inserted yield Exhibit4 line at bookp169/errata physicalp32; text extraction alone is insufficient.
+
+Evidence: [curriculum/fixed-income-source-map-2027.json](../../curriculum/fixed-income-source-map-2027.json)
+
+## fi-quote-wording
+
+open · I · source-ambiguity
+
+Verify the official bookp372 quote/solution inconsistency; original internally consistent execution examples do not resolve the source.
+
+Evidence: [curriculum/fixed-income-execution-review-2027.json](../../curriculum/fixed-income-execution-review-2027.json)
+
+## level-i-full-year-reconciliation
+
+open · I · coverage
+
+Complete an outcome-by-outcome inventory for legacy Quant/FSA/Ethics and remaining prerequisite/glossary/year changes; selected errata checks are not an exhaustive reconciliation.
+
+Evidence: [curriculum/coverage-2027.json](../../curriculum/coverage-2027.json)
+
+## level-ii-dedicated-map
+
+open · II · development
+
+Build a verified 2027 module/outcome source map and dedicated case-based teaching. Start with Quantitative regression/model diagnostics; do not count LevelI modules or legacy II labels as dedicated II coverage.
+
+Evidence: [docs/development/cfa-curriculum.md](../../docs/development/cfa-curriculum.md)
+
+## level-iii-common-pathways
+
+open · III · development
+
+Map common core and each pathway separately. Preserve the full-course objective while distinguishing common and pathway-specific work; never multiply the common core count by three.
+
+Evidence: [docs/development/cfa-curriculum.md](../../docs/development/cfa-curriculum.md)
+
+## psm-official-completion
+
+open · I–III · exam-process
+
+Provide guided original practice and clear official PSM pointers. Hub exercises cannot certify completion in the official candidate system.
+
+Evidence: [docs/development/cfa-curriculum.md](../../docs/development/cfa-curriculum.md)
+
+## timed-assessment
+
+open · I–III · assessment
+
+Develop original timed level-appropriate assessments and scoring rubrics after source mapping; avoid a predicted pass probability from lesson completion.
+
+Evidence: [docs/development/cfa-curriculum.md](../../docs/development/cfa-curriculum.md)
+
+## academic-validation
+
+open · I–III · validation
+
+Obtain independent academic review; author arithmetic/schema checks are distinct evidence.
+
+Evidence: [curriculum/coverage-2027.json](../../curriculum/coverage-2027.json)
+
+## responsive-interaction-qa
+
+open · I–III · validation
+
+Run curriculum-scoped desktop/mobile interaction checks and inspect current baseline navigation workflow; coordinate shared-code issues without modifying other modules.
+
+Evidence: [docs/development/cfa-curriculum.md](../../docs/development/cfa-curriculum.md)
+
+## Source access limits
+
+- [level-ii](https://www.cfainstitute.org/programs/cfa-program/candidate-resources/level-ii-exam): Official parent page inspected; 2027 outline link present. Target media/65186/edit could not be retrieved in this review. Full outcome mapping not verified.
+- [level-iii](https://www.cfainstitute.org/programs/cfa-program/candidate-resources/level-iii-exam): Official parent page inspected; three 2027 pathway outline links present. Targets media/63216/edit, media/63221/edit and media/63226/edit could not be retrieved. Full outcome mapping not verified.
+- [errata](https://www.cfainstitute.org/programs/candidate-resources/submit-errata): Official level/year source index inspected. No claim to have applied every linked notice.
+
+## Next batch
+
+Batch 100: Begin dedicated LevelII Quantitative source mapping and regression/model-diagnostic case development, with explicit limits if the current official outline remains inaccessible.
+
+Carry unresolved LevelI source items as visible tracked work; do not repeatedly delay all LevelII development or mark those source issues closed without evidence.
+
+Research/Decision Lab updates and their independent QA are outside this curriculum inventory. See the dedicated curriculum checkpoint for actual commit, PR, merge and deployment state.
