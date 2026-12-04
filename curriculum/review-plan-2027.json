@@ -1,0 +1,37 @@
+{
+  "batch": 99,
+  "checkedOn": "2026-12-04",
+  "year": 2027,
+  "scope": "Internal development inventory and unresolved-source register. Not an exam-readiness score, independent academic validation, or a complete official LOS map.",
+  "topics": [
+    {"id":"ethics","review":"curriculum/ethics-errata-review-2027.json","architecture":"legacy-assessment-and-supplement"},
+    {"id":"quantitative","review":"curriculum/errata-review-2027.json","architecture":"legacy-assessment-and-supplement"},
+    {"id":"economics","review":"curriculum/economics-corporate-errata-review-2027.json","architecture":"dedicated-and-legacy"},
+    {"id":"fsa","review":"curriculum/fsa-errata-review-2027.json","architecture":"legacy-assessment-and-supplement"},
+    {"id":"corporate-finance","review":"curriculum/economics-corporate-errata-review-2027.json","architecture":"dedicated-and-legacy"},
+    {"id":"equity","review":"curriculum/equity-source-map-2027.json","architecture":"dedicated-and-legacy"},
+    {"id":"fixed-income","review":"curriculum/fixed-income-source-map-2027.json","architecture":"dedicated-and-legacy"},
+    {"id":"derivatives","review":"curriculum/derivatives-source-map-2027.json","architecture":"dedicated-and-legacy"},
+    {"id":"alternatives","review":"curriculum/alternatives-source-map-2027.json","architecture":"dedicated-and-legacy"},
+    {"id":"portfolio","review":"curriculum/portfolio-source-map-2027.json","architecture":"dedicated-and-legacy"}
+  ],
+  "openItems": [
+    {"id":"quant-external-case","type":"source-retrieval","level":"I","evidence":"curriculum/errata-review-2027.json","status":"open","next":"Retrieve and inspect the full official replacement Modeling Asset Prices case before claiming it applied; no reproduction of official exercises."},
+    {"id":"quant-drift-wording","type":"source-ambiguity","level":"I","evidence":"curriculum/errata-review-2027.json","status":"open","next":"Recheck current LES/official correction; retain explicit log-drift versus proportional-price-drift conventions in original examples."},
+    {"id":"fi-inserted-graphic","type":"source-verification","level":"I","evidence":"curriculum/fixed-income-source-map-2027.json","status":"open","next":"Visually inspect the inserted yield Exhibit4 line at bookp169/errata physicalp32; text extraction alone is insufficient."},
+    {"id":"fi-quote-wording","type":"source-ambiguity","level":"I","evidence":"curriculum/fixed-income-execution-review-2027.json","status":"open","next":"Verify the official bookp372 quote/solution inconsistency; original internally consistent execution examples do not resolve the source."},
+    {"id":"level-i-full-year-reconciliation","type":"coverage","level":"I","evidence":"curriculum/coverage-2027.json","status":"open","next":"Complete an outcome-by-outcome inventory for legacy Quant/FSA/Ethics and remaining prerequisite/glossary/year changes; selected errata checks are not an exhaustive reconciliation."},
+    {"id":"level-ii-dedicated-map","type":"development","level":"II","evidence":"docs/development/cfa-curriculum.md","status":"open","next":"Build a verified 2027 module/outcome source map and dedicated case-based teaching. Start with Quantitative regression/model diagnostics; do not count LevelI modules or legacy II labels as dedicated II coverage."},
+    {"id":"level-iii-common-pathways","type":"development","level":"III","evidence":"docs/development/cfa-curriculum.md","status":"open","next":"Map common core and each pathway separately. Preserve the full-course objective while distinguishing common and pathway-specific work; never multiply the common core count by three."},
+    {"id":"psm-official-completion","type":"exam-process","level":"I–III","evidence":"docs/development/cfa-curriculum.md","status":"open","next":"Provide guided original practice and clear official PSM pointers. Hub exercises cannot certify completion in the official candidate system."},
+    {"id":"timed-assessment","type":"assessment","level":"I–III","evidence":"docs/development/cfa-curriculum.md","status":"open","next":"Develop original timed level-appropriate assessments and scoring rubrics after source mapping; avoid a predicted pass probability from lesson completion."},
+    {"id":"academic-validation","type":"validation","level":"I–III","evidence":"curriculum/coverage-2027.json","status":"open","next":"Obtain independent academic review; author arithmetic/schema checks are distinct evidence."},
+    {"id":"responsive-interaction-qa","type":"validation","level":"I–III","evidence":"docs/development/cfa-curriculum.md","status":"open","next":"Run curriculum-scoped desktop/mobile interaction checks and inspect current baseline navigation workflow; coordinate shared-code issues without modifying other modules."}
+  ],
+  "officialSources": [
+    {"id":"level-ii","url":"https://www.cfainstitute.org/programs/cfa-program/candidate-resources/level-ii-exam","inspection":"Official parent page inspected; 2027 outline link present. Target media/65186/edit could not be retrieved in this review. Full outcome mapping not verified."},
+    {"id":"level-iii","url":"https://www.cfainstitute.org/programs/cfa-program/candidate-resources/level-iii-exam","inspection":"Official parent page inspected; three 2027 pathway outline links present. Targets media/63216/edit, media/63221/edit and media/63226/edit could not be retrieved. Full outcome mapping not verified."},
+    {"id":"errata","url":"https://www.cfainstitute.org/programs/candidate-resources/submit-errata","inspection":"Official level/year source index inspected. No claim to have applied every linked notice."}
+  ],
+  "nextBatch": {"number":100,"focus":"Begin dedicated LevelII Quantitative source mapping and regression/model-diagnostic case development, with explicit limits if the current official outline remains inaccessible.","policy":"Carry unresolved LevelI source items as visible tracked work; do not repeatedly delay all LevelII development or mark those source issues closed without evidence."}
+}
