@@ -1,6 +1,6 @@
 /* Research is scoped to its view, without changing course pages. */
 #view-research{font-family:Inter,system-ui,sans-serif;color:#202124}
-main:has(#view-research:not(.hidden)){max-width:1120px!important}
+main:has(#view-research:not(.hidden)){max-width:1240px!important;margin-inline:auto}
 #view-research .er-card{border:1px solid #dedfe0;background:#fff;border-radius:12px;padding:16px;min-width:0}
 #view-research .er-hero{display:flex;align-items:center;justify-content:space-between;gap:20px;padding:24px 28px;border-radius:12px;background:#181818 url('architecture.svg') right center/auto 100% no-repeat;color:white;position:relative;isolation:isolate;overflow:hidden}
 #view-research .er-hero:before{content:'';position:absolute;inset:0;background:linear-gradient(90deg,#181818 38%,#181818ee 62%,#18181844);z-index:-1}
@@ -100,8 +100,8 @@ main:has(#view-research:not(.hidden)){max-width:1120px!important}
 @media(min-width:1200px) and (pointer:fine){
  body:has(#view-research:not(.hidden)){height:100dvh;min-height:0;overflow:hidden}
  body:has(#view-research:not(.hidden))>header,body:has(#view-research:not(.hidden))>.cfa-mobile-nav{flex-shrink:0}
- body>main:has(#view-research:not(.hidden)){max-width:1600px!important;width:100%;padding:14px 24px!important;min-height:0;flex:1 1 0%;display:flex;flex-direction:column;overflow:hidden}
- #view-research:not(.hidden){display:grid;grid-template-rows:auto minmax(0,1fr);gap:12px;flex:1 1 0%;min-height:0}
+ body>main:has(#view-research:not(.hidden)){max-width:1240px!important;width:100%;padding:28px 24px 20px!important;min-height:0;flex:1 1 0%;display:flex;flex-direction:column;overflow:hidden}
+ #view-research:not(.hidden){display:grid;grid-template-rows:minmax(0,1fr);gap:0;flex:1 1 0%;min-height:0}
  #view-research .er-hero{padding:14px 22px}
  #view-research .er-hero h1{font-size:26px}
  #view-research .er-hero p{margin:4px 0}
@@ -473,3 +473,32 @@ body:has(#view-research dialog.er-theory-modal[open]){overflow:hidden}
 
 /* Fill the entire portrait frame without letterboxing or stretching. */
 #view-research .er-author-images .er-author-photo img,#view-research .er-portrait .er-author-photo img{width:100%;height:100%;max-width:none;max-height:none;object-fit:cover;object-position:50% 35%;margin:0;padding:0;border:0;display:block}
+
+/* Approved centered Research library — no visible hero or duplicate heading. */
+#view-research .er-page-title{position:absolute;width:1px;height:1px;margin:-1px;padding:0;border:0;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+#view-research .er-sidebar{border-color:#e0e0e3;padding:14px;gap:10px}
+#view-research .er-sidebar button[aria-pressed=true]{background:#ededee;color:#242426;border-color:transparent;font-weight:600}
+#view-research .er-sidebar .er-compare-action{flex:none;display:flex;align-items:center;justify-content:space-between;border:1px solid #d8d8dc;background:#fafafa;color:#252527;border-radius:7px;min-height:36px;padding:9px 10px;font-size:12px}
+#view-research .er-sidebar .er-compare-action:hover{background:#eee}
+#view-research .er-sidebar .er-compare-action[aria-pressed=true]{background:#ececef;border-color:#b9b9bf}
+#view-research .er-sidebar .er-compare-action span{font-size:14px}
+#view-research .er-content>.er-browse{padding:14px;border-color:#e0e0e3}
+#view-research .er-browse-intro{padding:18px 18px 16px;margin-bottom:16px;background:#f7f7f8;border-color:#e6e6e9}
+#view-research .er-browse-intro .er-kicker{color:#626268}
+#view-research .er-browse-intro h2{margin:8px 0 6px;font-size:23px}
+#view-research .er-browse-intro p{margin:5px 0 0;color:#55555c;max-width:72ch}
+#view-research .er-browse-grid .er-result{padding:14px;border-color:#e0e0e3;min-height:156px}
+#view-research .er-browse-grid .er-result:hover{border-color:#99999f}
+#view-research .er-browse-grid .er-result>span:first-child{background:#f0f0f1;color:#53535b;border-radius:4px;padding:2px 5px}
+#view-research .er-title-row{margin:16px 0 8px}
+@media(min-width:1200px) and (pointer:fine){
+ #view-research .er-grid{grid-template-columns:250px minmax(0,1fr);gap:16px}
+ #view-research .er-browse-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+ #view-research .er-left-empty .er-sidebar{max-height:100%;width:100%}
+}
+@media(max-width:650px){
+ #view-research .er-content>.er-browse{padding:12px}
+ #view-research .er-browse-intro{padding:14px}
+ #view-research .er-browse-intro h2{font-size:21px}
+ #view-research .er-browse-grid .er-result{min-height:0}
+}
