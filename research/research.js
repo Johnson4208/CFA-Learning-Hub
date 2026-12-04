@@ -247,7 +247,17 @@ const additionalPortraits=[
  ["Lawrence Summers",["Lawrence Summers","Lawrence H. Summers","Larry Summers"],"Lawrence Summers Treasury portrait.jpg","United States Department of the Treasury","Public domain (US federal government)","https://creativecommons.org/publicdomain/mark/1.0/"],
  ["Stanley Fischer",["Stanley Fischer","Stan Fischer"],"Stanley Fischer, Governor of the Central Bank of Israel.jpg","World Economic Forum / swiss-image.ch / Remy Steinegger","CC BY-SA 2.0","https://creativecommons.org/licenses/by-sa/2.0/"],
  ["Gordon Tullock",["Gordon Tullock"],"Gordon tullock.jpg","Joshua Paquin","CC BY-SA 3.0","https://creativecommons.org/licenses/by-sa/3.0/"],
- ["Tjalling Koopmans",["Tjalling Koopmans","Tjalling C. Koopmans"],"TjallingKoopmans1967 (cropped).jpg","Eric Koch for Anefo / Nationaal Archief; existing Commons crop","CC0 1.0","https://creativecommons.org/publicdomain/zero/1.0/"]
+ ["Tjalling Koopmans",["Tjalling Koopmans","Tjalling C. Koopmans"],"TjallingKoopmans1967 (cropped).jpg","Eric Koch for Anefo / Nationaal Archief; existing Commons crop","CC0 1.0","https://creativecommons.org/publicdomain/zero/1.0/"],
+ ["Daron Acemoglu",["Daron Acemoglu","Daron Acemoğlu"],"Daron Acemoglu.jpg","M. Weitzel","CC BY-SA 3.0","https://creativecommons.org/licenses/by-sa/3.0/"],
+ ["Simon Johnson",["Simon Johnson"],"Simon Johnson, 2024 Nobel Prize Laureate in Economics 4 (cropped).jpg","John Sears; existing Commons crop","CC BY-SA 4.0","https://creativecommons.org/licenses/by-sa/4.0/"],
+ ["Claudia Goldin",["Claudia Goldin"],"Claudia Goldin Headshot.jpg","Editing1088","CC BY-SA 4.0","https://creativecommons.org/licenses/by-sa/4.0/"],
+ ["Alan Krueger",["Alan Krueger","Alan B. Krueger"],"Alan Krueger official portrait.jpg","United States Department of the Treasury","Public domain (US federal government)","https://creativecommons.org/publicdomain/mark/1.0/"],
+ ["Esther Duflo",["Esther Duflo"],"Nobel 9 Dec 2019 Esther Duflo.jpg","US Embassy Sweden","CC BY 2.0","https://creativecommons.org/licenses/by/2.0/"],
+ ["Michael Kremer",["Michael Kremer"],"Nobel 9 Dec 2019 Michael Kremer.jpg","US Embassy Sweden; existing Commons crop","CC BY 2.0","https://creativecommons.org/licenses/by/2.0/"],
+ ["Angus Deaton",["Angus Deaton"],"Angus Deaton 5289-2015.jpg","Bengt Nyman","CC BY-SA 4.0","https://creativecommons.org/licenses/by-sa/4.0/"],
+ ["Paul Romer",["Paul Romer","Paul M. Romer"],"Paul Romer in 2005.jpg","Doerrb at English Wikipedia","CC BY-SA 3.0","https://creativecommons.org/licenses/by-sa/3.0/"],
+ ["Joshua Angrist",["Joshua Angrist","Joshua D. Angrist"],"Joshua Angrist close-up (cropped).jpg","MeJudice; existing Commons crop","CC BY 3.0","https://creativecommons.org/licenses/by/3.0/"],
+ ["Christopher Pissarides",["Christopher Pissarides","Christopher A. Pissarides"],"Christopher Pissarides Wiki MR2013.jpg","Magnus Rew; existing Commons crop","CC BY-SA 3.0","https://creativecommons.org/licenses/by-sa/3.0/"]
 ].map(([name,aliases,file,credit,license,licenseUrl])=>({id:name.toLowerCase().replace(/ /g,'-'),name,aliases,file,credit,license,licenseUrl,source:'https://commons.wikimedia.org/wiki/File:'+encodeURIComponent(file),local:'https://commons.wikimedia.org/wiki/Special:FilePath/'+encodeURIComponent(file)+'?width=240',status:'remote'}));
 const rosterOverrides={
  'ad-as':[],
