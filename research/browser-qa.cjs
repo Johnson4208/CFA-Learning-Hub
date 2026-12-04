@@ -51,7 +51,7 @@ async function main(){
   await research.locator('.er-result[data-topic="prospect"]').click();
   const modal=research.locator('.er-theory-modal[open]');
   await modal.waitFor({state:'visible'});
-  const closeTheory=async()=>{await modal.locator('[data-back-browse]').click();await modal.waitFor({state:'detached'});};
+  const closeTheory=async()=>{await modal.locator('[data-back-browse]').click();await research.locator('.er-theory-modal').waitFor({state:'detached'});};
   await modal.locator('.er-paper-tabs [data-tab="source"]').click();
   const portrait=modal.locator('[data-portrait="kahneman"] img');
   await portrait.scrollIntoViewIfNeeded();
@@ -90,7 +90,7 @@ async function main(){
   assert.equal(await modal.locator('[data-save="cournot"]').count(),1,'related topic stays in modal');
   assert.equal(await modal.locator('.er-paper-tabs [data-tab="overview"]').getAttribute('aria-pressed'),'true');
   await page.keyboard.press('Escape');
-  await modal.waitFor({state:'detached'});
+  await research.locator('.er-theory-modal').waitFor({state:'detached'});
   await page.evaluate(()=>window.setLanguage('vi'));
   await research.locator('h1').waitFor();
   assert.match(await research.locator('h1').textContent(),/Nghiên cứu kinh tế/);
@@ -118,7 +118,7 @@ async function main(){
   await nobelModal.locator('[data-nobel-tab="sources"]').click();
   assert.ok((await nobelModal.innerText()).includes('Amartya Sen'));
   await nobelModal.locator('[data-nobel-close]').click();
-  await nobelModal.waitFor({state:'detached'});
+  await research.locator('.er-nobel-modal').waitFor({state:'detached'});
   await chooseCategory('all');
   for(const [id,topic] of [['sen','capability-approach'],['stiglitz','credit-rationing']]){await research.locator('.er-result[data-topic="'+topic+'"]').click();await modal.locator('.er-paper-tabs [data-tab="source"]').click();const im=modal.locator('[data-portrait="'+id+'"] img');await im.scrollIntoViewIfNeeded();await page.waitForFunction(id=>{const im=document.querySelector('#view-research .er-theory-modal[open] [data-portrait="'+id+'"] img');return im?.complete&&im.naturalWidth>0},id);assert.ok(await modal.locator('[data-portrait="'+id+'"] a[href*="creativecommons.org"]').count());await closeTheory();}
   await research.locator('[data-mode="compare"]').click();
