@@ -417,3 +417,12 @@ body:has(#view-research dialog.er-nobel-modal[open]){overflow:hidden}
 #view-research .er-nobel-modal-nav{gap:8px}
 #view-research .er-nobel-modal-nav .er-nobel-modal-tab{padding:8px 16px}
 @media(max-width:650px){#view-research .er-nobel-continuous>.er-paper-section>.er-section-title h3{font-size:15px}#view-research .er-nobel-continuous-part{padding-top:10px;margin-top:10px}}
+
+/* Portrait balance: compact, uniform author thumbnails without expanding the header. */
+#view-research .er-paper-identity{align-items:center;gap:15px}
+#view-research .er-author-images{flex:0 0 auto;max-width:216px;gap:6px;align-items:center}
+#view-research .er-author-images button{display:flex;align-items:center;justify-content:center;width:60px;height:70px;padding:3px;box-sizing:border-box;border:1px solid #d9d9df;border-radius:6px;background:#efeff1}
+#view-research .er-author-images img{width:100%;height:100%;object-fit:contain;object-position:center;filter:grayscale(100%);border-radius:3px}
+#view-research .er-author-images button:hover{border-color:#92929b;background:#e5e5e8}
+#view-research .er-paper-title h2{margin-bottom:7px}
+@media(max-width:650px){#view-research .er-paper-identity{gap:10px;align-items:center}#view-research .er-author-images{max-width:104px;gap:4px}#view-research .er-author-images button{width:48px;height:58px;padding:2px}}
