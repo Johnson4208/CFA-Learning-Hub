@@ -264,7 +264,11 @@ const additionalPortraits=[
  ["Peter Diamond",["Peter Diamond","Peter A. Diamond"],"Peter Diamond close-up (cropped).jpg","Pete Souza / White House; crop by JB Hoang Tam 2","Public domain (US federal government)","https://creativecommons.org/publicdomain/mark/1.0/"],
  ["Eric Maskin",["Eric Maskin","Eric S. Maskin"],"Eric Maskin at UCI.jpg","Janet Phelps / UCI Institute for Mathematical Behavioral Sciences","CC BY-SA 3.0","https://creativecommons.org/licenses/by-sa/3.0/"],
  ["Guido Imbens",["Guido Imbens","Guido W. Imbens"],"Guido Imbens 2025 Reprocessed.jpg","Cmichel67","CC BY-SA 4.0","https://creativecommons.org/licenses/by-sa/4.0/"],
- ["Jean Tirole",["Jean Tirole"],"Jean TIROLE 2020 (cropped).jpg","Jennyelle31; existing Commons crop","CC BY-SA 4.0","https://creativecommons.org/licenses/by-sa/4.0/"]
+ ["Jean Tirole",["Jean Tirole"],"Jean TIROLE 2020 (cropped).jpg","Jennyelle31; existing Commons crop","CC BY-SA 4.0","https://creativecommons.org/licenses/by-sa/4.0/"],
+ ["Andrei Shleifer",["Andrei Shleifer"],"Andrei Shleifer.jpg","Manuel Castells / Universidad de Navarra; Flickr license reviewed on Commons","CC BY-SA 2.0","https://creativecommons.org/licenses/by-sa/2.0/"],
+ ["Simon Kuznets",["Simon Kuznets","Simon Smith Kuznets"],"Simon Kuznets 1971.jpg","Unknown photographer (Associated Press), 1971","Public domain in the US (published without notice; territorial caveats in source)","https://creativecommons.org/publicdomain/mark/1.0/"],
+ ["Thomas Robert Malthus",["Thomas Robert Malthus","Thomas Malthus"],"Thomas Robert Malthus. Photograph after an engraving. Wellcome V0028742.jpg","Wellcome Library, London; Wellcome Images V0028742","CC BY 4.0","https://creativecommons.org/licenses/by/4.0/"],
+ ["William Nordhaus",["William Nordhaus","William D. Nordhaus"],"William Nordhaus EM1B6043 (46234132921).jpg","Bengt Nyman","CC BY 2.0","https://creativecommons.org/licenses/by/2.0/"]
 ].map(([name,aliases,file,credit,license,licenseUrl])=>({id:name.toLowerCase().replace(/ /g,'-'),name,aliases,file,credit,license,licenseUrl,source:'https://commons.wikimedia.org/wiki/File:'+encodeURIComponent(file),local:'https://commons.wikimedia.org/wiki/Special:FilePath/'+encodeURIComponent(file)+'?width=240',status:'remote'}));
 const rosterOverrides={
  'ad-as':[],
