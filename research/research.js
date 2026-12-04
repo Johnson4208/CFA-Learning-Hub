@@ -204,7 +204,19 @@ const additionalPortraits=[
  ["Irving Fisher",["Irving Fisher"],"Prof._Irving_Fisher_of_Yale_-_photo._by_Bain_News_Service,_New_York._LCCN90711701.jpg","Bain News Service / Library of Congress","Public domain in the US","https://creativecommons.org/publicdomain/mark/1.0/"],
  ["J. S. Mill",["J. S. Mill","John Stuart Mill"],"John_Stuart_Mill_by_John_Watkins,_1865.jpg","John Watkins, 1865","Public domain / PDM","https://creativecommons.org/publicdomain/mark/1.0/"],
  ["Abhijit Banerjee",["Abhijit Banerjee","Abhijit V. Banerjee"],"Abhijit_Banerjee_at_the_2025_Jaipur_Literature_Festival.jpg","Jalapenopopperz4lyfe","CC BY 4.0","https://creativecommons.org/licenses/by/4.0/"],
- ["Jeffrey Sachs",["Jeffrey Sachs","Jeffrey D. Sachs"],"Jeffrey_Sachs.jpg","Elekes Andor","CC BY-SA 4.0","https://creativecommons.org/licenses/by-sa/4.0/"]
+ ["Jeffrey Sachs",["Jeffrey Sachs","Jeffrey D. Sachs"],"Jeffrey_Sachs.jpg","Elekes Andor","CC BY-SA 4.0","https://creativecommons.org/licenses/by-sa/4.0/"],
+ ["William Sharpe",["William Sharpe","William F. Sharpe","William Forsyth Sharpe"],"William_sharpe_2007.jpg","Larry D. Moore","CC BY 4.0","https://creativecommons.org/licenses/by/4.0/"],
+ ["George Akerlof",["George Akerlof","George A. Akerlof"],"George_Akerlof.jpg","Yan Chi Vinci Chow","CC BY 3.0","https://creativecommons.org/licenses/by/3.0/"],
+ ["Michael Spence",["Michael Spence","A. Michael Spence"],"A_Michael_Spence.jpg","Robert Scoble","CC BY 2.0","https://creativecommons.org/licenses/by/2.0/"],
+ ["James Tobin",["James Tobin"],"James_Tobin_close-up_(cropped).jpg","Landesarchiv Baden-Württemberg, Fotograf: Marlis Decker; existing Commons crop","CC BY 3.0 DE","https://creativecommons.org/licenses/by/3.0/de/"],
+ ["Edmund Phelps",["Edmund Phelps","Edmund S. Phelps"],"Edmund_Phelps_2008-01-23.jpg","Robert Scoble; existing Commons crop","CC BY 2.0","https://creativecommons.org/licenses/by/2.0/"],
+ ["Paul Krugman",["Paul Krugman"],"Paul_Krugman_close-up_(cropped).jpg","David Shankbone; existing Commons crop","CC BY 3.0","https://creativecommons.org/licenses/by/3.0/"],
+ ["Robert Mundell",["Robert Mundell","Robert A. Mundell"],"Robert_Mundell_(headshot).jpg","Economicforum; existing Commons crop","CC BY-SA 3.0","https://creativecommons.org/licenses/by-sa/3.0/"],
+ ["Gary Becker",["Gary Becker","Gary S. Becker"],"37._St.Gallen_Symposium-Gary_S._Becker-HSGN_028-01898.JPG","Universitätsarchiv St.Gallen | HSGN 028/01898","CC BY-SA 4.0","https://creativecommons.org/licenses/by-sa/4.0/"],
+ ["Oliver Hart",["Oliver Hart","Oliver D. Hart"],"Prof._Oliver_Hart_close-up_(cropped).jpg","Bengt Nyman; existing Commons crop","CC BY 2.0","https://creativecommons.org/licenses/by/2.0/"],
+ ["Paul Milgrom",["Paul Milgrom","Paul R. Milgrom"],"Paul_Milgrom_close-up_(cropped).jpg","Eva Meyersson Milgrom; existing Commons crop","Public domain (author release)","https://creativecommons.org/publicdomain/mark/1.0/"],
+ ["Robert Lucas",["Robert Lucas","Robert E. Lucas Jr.","Robert Lucas Jr."],"Robert_E._Lucas_Jr._close-up_(cropped).jpg","Centro de Estudios Públicos; existing Commons crop","CC BY 3.0","https://creativecommons.org/licenses/by/3.0/"],
+ ["David Card",["David Card"],"David_Card.jpg","David Card (as credited on Commons)","CC BY-SA 3.0","https://creativecommons.org/licenses/by-sa/3.0/"]
 ].map(([name,aliases,file,credit,license,licenseUrl])=>({id:name.toLowerCase().replace(/ /g,'-'),name,aliases,file,credit,license,licenseUrl,source:'https://commons.wikimedia.org/wiki/File:'+encodeURIComponent(file),local:'https://commons.wikimedia.org/wiki/Special:FilePath/'+encodeURIComponent(file)+'?width=240',status:'remote'}));
 const rosterOverrides={
  'ad-as':[],
