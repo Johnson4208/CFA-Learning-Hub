@@ -77,6 +77,47 @@ function audit(dataSource,jsSource,catalog,index,formulaSource){
  invariant(calc("auction-theory",{bidA:80,rivalBid:80})[0]===0,"explicit tie rule");
  invariant(calc("gravity",{newCost:1.2})[0]===1,"unchanged trade cost");
  invariant(Math.abs(calc("capm",{beta:0})[0]-3)<1e-7,"zero beta benchmark");
+ // Batch 65: exercise the actual slider lattice, not just min/max corners.
+ let sliderSamples=0, jointSamples=0, stressChecks=0;
+ const stress=(ok,label)=>{check(ok,"stress: "+label);stressChecks++};
+ const close=(a,b)=>Math.abs(a-b)<=1e-7*Math.max(1,Math.abs(a),Math.abs(b));
+ const gridValue=(f,j)=>Number((f[2]+j*f[4]).toFixed(10));
+ const steps=f=>Math.round((f[3]-f[2])/f[4]);
+ let seed=650196;
+ const next=()=>{seed=(Math.imul(1664525,seed)+1013904223)>>>0;return seed/4294967296};
+ function verify(id,v,a){
+  stress(a.every(Number.isFinite),id+" finite results");
+  switch(id){
+   case "monopoly": stress(close(a[2],2*a[0])&&close(a[3],(a[1]-v.marginalCost)*a[0]/2)&&a[3]>=0,id+" surplus");break;
+   case "carbon-tax": stress(close(a[0]+a[1],v.emissions*v.tax)&&close(a[2],a[1]-v.emissions*v.cut/100*v.cost),id+" liability and cost");break;
+   case "difference-in-differences": stress(close(a[0]+a[1],v.ta),id+" counterfactual reconstruction");break;
+   case "frisch-tinbergen": {let sum=0;for(let t=0;t<=v.horizon;t++)sum+=v.shock*v.rho**t;stress(close(a[1],sum)&&close(a[2]*(1-v.rho),v.shock),id+" finite and infinite impulse sums");break}
+   case "harrod-domar": stress(close((a[0]+v.depRate)*v.capitalOutput,v.saveShare)&&close(a[1]/v.capitalOutput-v.depRate,v.targetGrowth),id+" inverse saving equation");break;
+   case "cip": stress(close(a[0]*(1+v.forRate/100),v.spotFx*(1+v.domRate/100))&&close(a[2],a[1]-v.domRate),id+" covered parity");break;
+   case "ppp": stress(close(a[0]*a[1],v.marketFx)&&close((1+a[2]/100)*(1+v.forInfl/100),1+v.domInfl/100),id+" quotation and inflation identity");break;
+   case "moral-hazard": stress(close(a[0]*(v.highSuccess-v.lowSuccess)/100,v.effortCost)&&close(a[1],(v.bonus-a[0])*(v.highSuccess-v.lowSuccess)/100),id+" incentive threshold");break;
+   case "adverse-selection": stress(a[1]>=a[0]-1e-7&&a[1]<=v.highClaim+1e-7&&a[2]>=50&&a[2]<=100,id+" pool bounds");break;
+   case "information-cascades": stress(a[1]>0&&a[1]<100&&close(a[1]/(100-a[1]),a[0]),id+" odds-probability conversion");break;
+   case "loss-aversion": stress(a[1]<=a[0]+1e-7&&close(a[2]*v.prob,(100-v.prob)*v.lambdaLoss*v.loss),id+" break-even");break;
+   case "anchoring": stress(a[0]>=Math.min(v.anchor,v.benchmark)-1e-7&&a[0]<=Math.max(v.anchor,v.benchmark)+1e-7&&close(a[1],a[0]-v.benchmark),id+" convex combination");break;
+   case "bsm": {const A=v.spot*Math.exp(-v.yield/100*v.time),B=v.strike*Math.exp(-v.rate/100*v.time),tol=5e-5;stress(a[0]>=Math.max(0,A-B)-tol&&a[1]>=Math.max(0,B-A)-tol&&a[0]<=A+tol&&a[1]<=B+tol&&Math.abs(a[0]-a[1]-A+B)<tol,id+" no-arbitrage bounds");break}
+   case "merton-credit": stress(a[0]>=-1e-7&&a[1]>=-1e-7&&close(a[0]+a[1],v.assets)&&a[2]>=0&&a[2]<=100,id+" asset claims");break;
+   case "term-structure": stress(close((1+v.one/100)*(1+a[0]/100),(1+v.two/100)**2),id+" compound-return parity");break;
+   case "fama-french": stress(close(a[0],v.rf+a[1]+a[2]+a[3]),id+" factor attribution");break;
+   case "quantity-money": stress(close((1+a[0]/100)*(1+v.realGrowth/100),(1+v.moneyGrowth/100)*(1+v.velocityGrowth/100)),id+" nominal identity");break;
+  }
+ }
+ for(const [id,spec] of Object.entries(api.macroSpecs)){
+  const def=api.macroState[id];
+  stress(new Set(spec.fields.map(f=>f[0])).size===spec.fields.length,id+" unique controls");
+  for(const f of spec.fields){
+   const [key,label,min,max,step,dflt]=f,n=steps(f);
+   stress(label.split("|").length===2&&step>0&&max>min&&n>0&&close(gridValue(f,n),max),id+" valid slider "+key);
+   stress(dflt>=min&&dflt<=max&&close(gridValue(f,Math.round((dflt-min)/step)),dflt),id+" default on lattice "+key);
+   for(let j=0;j<=n;j++){const v={...def,[key]:gridValue(f,j)};verify(id,v,calc(id,v));sliderSamples++}
+  }
+  for(let j=0;j<128;j++){const v=Object.fromEntries(spec.fields.map(f=>[f[0],gridValue(f,Math.floor(next()*(steps(f)+1)))]));verify(id,v,calc(id,v));jointSamples++}
+ }
  // Both custom graph models: check rendered values and finite coordinates over boundary settings.
  let chartSamples=0;
  for(const lambda of [1,2.25,3]){api.S.lambda=lambda;api.S.tab="model";const html=api.details(D.topics.find(t=>t.id==="prospect"));check(!/NaN|Infinity/.test(html)&&html.includes(lambda.toFixed(2)),"prospect curve "+lambda);chartSamples++}
@@ -84,7 +125,7 @@ function audit(dataSource,jsSource,catalog,index,formulaSource){
  for(const saving of [5,25,50])for(const population of [0,2,5])for(const depreciation of [2,5,12]){Object.assign(api.S,{s:saving,n:population,d:depreciation,tab:"model"});const k=Math.pow(saving/(population+depreciation),1/.67),y=k**.33,html=api.details(D.topics.find(t=>t.id==="solow"));check(!/NaN|Infinity/.test(html)&&html.includes("k* = "+k.toFixed(2))&&html.includes("y* = "+y.toFixed(2)),"Solow graph "+saving+"/"+population+"/"+depreciation);near(saving/100*y,(population+depreciation)/100*k,"Solow steady state identity");chartSamples++}
  Object.assign(api.S,{s:25,n:2,d:5});
  check(index.includes("function setQuizMode(mode)")&&index.includes("function switchTab(tab)"),"navigation bridge");
- return {assertions,renderCount,boundarySamples:samples,benchmarkValues,invariantChecks,chartSamples,topics:ids.size,awards:years.size,awardTopicLinks:links,references:refs,uniqueSourceURLs:sources.size,models:Object.keys(api.macroSpecs).length+2,mappedTopics:mapped};
+ return {assertions,renderCount,boundarySamples:samples,benchmarkValues,invariantChecks,sliderSamples,jointSamples,stressChecks,chartSamples,topics:ids.size,awards:years.size,awardTopicLinks:links,references:refs,uniqueSourceURLs:sources.size,models:Object.keys(api.macroSpecs).length+2,mappedTopics:mapped};
 }
 const paths=['research/data.js','research/research.js','decision-lab-v2-cases.js','index.html','research/formulas.js'];console.log(JSON.stringify(audit(...paths.map(p=>fs.readFileSync(p,'utf8'))),null,2));
 
