@@ -191,6 +191,8 @@ const additionalPortraits=[
  ['John Nash',['John Nash','John F. Nash Jr.'],'John_Nash_headshot.png','Videesha','Public domain (author release)','https://creativecommons.org/publicdomain/mark/1.0/']
 ].map(([name,aliases,file,credit,license,licenseUrl])=>({id:name.toLowerCase().replace(/ /g,'-'),name,aliases,file,credit,license,licenseUrl,source:'https://commons.wikimedia.org/wiki/File:'+encodeURIComponent(file),local:'https://commons.wikimedia.org/wiki/Special:FilePath/'+encodeURIComponent(file)+'?width=240',status:'remote'}));
 const rosterOverrides={
+ 'ad-as':[],
+ 'moral-hazard':['Bengt Holmström'],
  'classical':['Adam Smith','David Ricardo','J. S. Mill'],
  'consumer-choice':['John Hicks','R. G. D. Allen','Paul Samuelson'],
  'marginal-utility':['W. S. Jevons','Carl Menger','Léon Walras'],
