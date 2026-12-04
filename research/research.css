@@ -333,3 +333,39 @@ main:has(#view-research:not(.hidden)){max-width:1120px!important}
 #view-research .er-paper .er-model.er-model-concept{font-family:Inter,system-ui,sans-serif;font-size:14px;line-height:1.65}
 #view-research .er-section-body p.er-formula-note{font-size:12px;color:#65656e;margin:-4px 0 14px;line-height:1.55}
 @media(max-width:650px){#view-research .er-paper .er-model.er-math{padding:12px 10px;font-size:15px}}
+
+/* Nobel reading library: compact summary cards and native expandable research notes. */
+#view-research .er-nobel-library{background:#f3f3f5}
+#view-research .er-nobel-card{padding:18px 20px;border-color:#dcdce1;background:#fff}
+#view-research .er-nobel-head{display:flex;align-items:center;gap:14px;flex-wrap:wrap}
+#view-research .er-nobel-year{font:600 25px/1.2 Inter,system-ui,sans-serif;color:#303036;padding:10px 12px;border:1px solid #dcdce1;border-radius:7px;background:#f0f0f2}
+#view-research .er-nobel-title{min-width:0;flex:1}
+#view-research .er-nobel-title h3{font-size:17px;margin:0;color:#25252b}
+#view-research .er-nobel-title p{font-size:13px;color:#62626b;margin:5px 0 0}
+#view-research .er-nobel-card a.er-primary-link{background:#35353c;color:#fff;font-size:12px;min-height:34px;padding:8px 12px}
+#view-research .er-nobel-card a.er-primary-link:hover{background:#55555e;color:#fff}
+#view-research .er-nobel-summary{margin:14px 0;padding:12px 14px;background:#f5f5f6;border-radius:6px;border-left:3px solid #85858d}
+#view-research .er-nobel-summary .er-kicker,#view-research .er-nobel-context .er-kicker{color:#62626b}
+#view-research .er-nobel-summary p{font-size:14px;line-height:1.7;margin:5px 0 0}
+#view-research .er-nobel-expand{border:1px solid #dcdce1;border-radius:7px;background:#fafafa}
+#view-research .er-nobel-expand>summary,#view-research .er-nobel-lesson>summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:10px;font-weight:600;font-size:13px;padding:11px 14px;color:#34343c}
+#view-research .er-nobel-expand>summary::-webkit-details-marker,#view-research .er-nobel-lesson>summary::-webkit-details-marker{display:none}
+#view-research .er-nobel-expand>summary:focus-visible,#view-research .er-nobel-lesson>summary:focus-visible{outline:2px solid #666;outline-offset:2px}
+#view-research .er-nobel-chevron{font-size:18px;line-height:1;transition:transform .15s}
+#view-research .er-nobel-expand[open]>summary .er-nobel-chevron{transform:rotate(180deg)}
+#view-research .er-nobel-reader{padding:15px;border-top:1px solid #dcdce1;background:#fff}
+#view-research .er-nobel-reader h4{font-weight:650;font-size:14px;margin:10px 0 5px}
+#view-research .er-nobel-reader p{font-size:14px;line-height:1.75;color:#414149}
+#view-research .er-nobel-context{background:#f0f0f2;border-radius:6px;padding:12px;margin:16px 0 10px}
+#view-research .er-nobel-context p{font-size:12px;margin:5px 0 0}
+#view-research .er-nobel-lesson{border:1px solid #dcdce1;border-radius:6px;margin:8px 0}
+#view-research .er-nobel-lesson>summary{flex-wrap:wrap;background:#f5f5f6}
+#view-research .er-nobel-lesson>summary:after{content:'+';margin-left:auto;font-size:16px}
+#view-research .er-nobel-lesson[open]>summary:after{content:'−'}
+#view-research .er-nobel-lesson-body{padding:14px;min-width:0}
+#view-research .er-nobel-lesson-body .er-publication{background:#f3f3f5;border-color:#dcdce1;margin:12px 0;padding:12px;flex-wrap:wrap}
+#view-research .er-nobel-lesson-body .er-pub-meta strong{color:#303036}
+#view-research .er-nobel-lesson-body .er-pub-meta p{color:#62626b;font-size:12px}
+#view-research .er-nobel-lesson-body .er-pub-icon{display:none}
+#view-research .er-nobel-lesson-body .er-model{overflow-x:auto;overflow-y:hidden;background:#f0f0f2;font-size:clamp(15px,1.25vw,20px)}
+@media(max-width:650px){#view-research .er-nobel-card{padding:12px}#view-research .er-nobel-head{gap:8px}#view-research .er-nobel-year{font-size:20px;padding:7px}#view-research .er-nobel-title h3{font-size:15px}#view-research .er-nobel-card a.er-primary-link{width:auto}#view-research .er-nobel-reader,#view-research .er-nobel-lesson-body{padding:10px}}
