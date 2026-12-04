@@ -1,5 +1,5 @@
 {
-  "batch": 105,
+  "batch": 106,
   "checkedOn": "2026-12-05",
   "level": "II",
   "official2027OutcomeMapping": "pending-source-verification",
@@ -7,11 +7,11 @@
   "lesson": "quantitative/l2-time-series-foundations",
   "file": "level2-time-series.js",
   "inventory": {
-    "explanatorySections": 8,
-    "formulas": 9,
-    "cases": 4,
-    "questions": 14,
-    "numericalQuestions": 10,
+    "explanatorySections": 14,
+    "formulas": 15,
+    "cases": 7,
+    "questions": 26,
+    "numericalQuestions": 18,
     "verified2027OfficialOutcomes": 0
   },
   "primaryBackground": [
@@ -19,7 +19,10 @@
     "https://otexts.com/fpp3/arima.html",
     "https://otexts.com/fpp3/toolbox.html",
     "https://www.statsmodels.org/stable/examples/notebooks/generated/autoregressions.html",
-    "https://www.statsmodels.org/stable/generated/statsmodels.tsa.stattools.adfuller.html"
+    "https://www.statsmodels.org/stable/generated/statsmodels.tsa.stattools.adfuller.html",
+    "https://www.statsmodels.org/stable/generated/statsmodels.stats.diagnostic.acorr_ljungbox.html",
+    "https://arch.readthedocs.io/en/latest/univariate/forecasting.html",
+    "https://www.statsmodels.org/stable/generated/statsmodels.tsa.stattools.coint.html"
   ],
   "numericAnchors": {
     "linearForecast": 112,
@@ -33,15 +36,25 @@
     "RMSEA": 1.5811388300841898,
     "RMSEB": 2.1213203435596424,
     "ADFStatistic": -2.3,
-    "suppliedADFCritical": -2.9
+    "suppliedADFCritical": -2.9,
+    "seasonalTwoStep": 9.9,
+    "ARCHOneVariance": 0.00034,
+    "ARCHOneVolatilityPercent": 1.8439088914585775,
+    "ARCHTwoVariance": 0.000304,
+    "ARCHUnconditionalVariance": 0.00025,
+    "cointegratingDeviation": 2,
+    "ECMScenarioChange": 1.6,
+    "LjungBoxDF": 6
   },
   "assumptions": [
     "Stable causal AR(1), absolute phi<1 for stationary moments; mean-zero innovations with appropriate conditional unpredictability, fixed forecast coefficients.",
     "Innovation variance differs from stationary variance and forecast-error variance. Log trend retransformation does not automatically produce arithmetic means.",
     "Chronological evaluation requires matching origins, horizons, dates and target units; no future actuals/revised data used at an earlier origin.",
-    "Supplied ADF threshold is case-specific; failure to reject is not proof. Cointegration, ARCH and advanced time-series inference remain subsequent work."
+    "Residual diagnostics, ARCH(1) second-moment forecasts and an illustrative cointegration/ECM scenario are now developed; these do not establish causality, joint-system stability, trading profit or complete2027 official scope.",
+    "ARCH uses decimal mean-model innovations;omega>0,0<=alpha<1 for finite unconditional second moment,standardized innovations conditional mean0 and conditional second moment1 given the past. Future-date innovation variance differs from cumulative-return variance.",
+    "Engle–Granger case assumes I(1) inputs and supplies a specification-specific p-value; residual tests require cointegration-specific reference values. ECM is scenario-conditional and one adjustment coefficient does not prove joint-system stability."
   ],
   "integration": "Existing additional-unit hook, explicit II metadata and Formula Library attachment. Existing lesson quiz discovery routes questions into Practice Quiz. No new Library section/card, no user-state migration.",
   "academic": "not-independently-reviewed",
-  "next": "Batch106: deepen time-series model diagnostics, seasonal forecasting and conditional volatility/cointegration boundaries before transitioning to the next planned LevelII topic."
+  "next": "Batch107: original LevelII machine-learning development on leakage, chronological validation, overfitting and evaluation; retain current-year source verification gate."
 }
