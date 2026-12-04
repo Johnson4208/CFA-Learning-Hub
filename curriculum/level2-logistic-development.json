@@ -1,0 +1,59 @@
+{
+  "batch": 102,
+  "checkedOn": "2026-12-05",
+  "level": "II",
+  "official2027OutcomeMapping": "pending-source-verification",
+  "scope": "One original LevelII development lesson; not a verified2027 official module/LOS or complete Quantitative course.",
+  "lesson": "quantitative/l2-influence-logistic-decisions",
+  "file": "level2-logistic-influence.js",
+  "prerequisite": "quantitative/l2-multiple-regression-foundations",
+  "backgroundYear": 2026,
+  "primaryBackground": [
+    "https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/extensions-multiple-regression",
+    "https://www.statsmodels.org/stable/generated/statsmodels.stats.outliers_influence.OLSInfluence.html",
+    "https://www.statsmodels.org/stable/generated/statsmodels.discrete.discrete_model.Logit.cdf.html",
+    "https://scikit-learn.org/stable/modules/classification_threshold.html",
+    "https://online.stat.psu.edu/stat501/Lesson11",
+    "https://online.stat.psu.edu/stat501/Lesson13"
+  ],
+  "sourceAccess": "CFA2026 extensions, statsmodels influence/logistic function and scikit-learn threshold pages retrieved. Penn State primary notes read in indexed search results; direct page opens failed. Official2027 LevelII parent rechecked; target media/65186/edit still inaccessible.",
+  "inventory": {
+    "explanatorySections": 8,
+    "formulas": 8,
+    "cases": 4,
+    "questions": 12,
+    "numericalQuestions": 8,
+    "verified2027OfficialOutcomes": 0
+  },
+  "numericAnchors": {
+    "simpleLeverage": 0.6,
+    "internalResidual": 2.581988897471611,
+    "Cook": 1.4814814814814816,
+    "leverageScreening": 0.09,
+    "baselineProbability": 0.2,
+    "baselineOdds": 0.25,
+    "oddsMultiplier": 2,
+    "updatedProbability": 0.3333333333333333,
+    "threshold": 0.1,
+    "flagExpectedLoss": 1.7,
+    "noFlagExpectedLoss": 2.7,
+    "testTP": 12,
+    "testFP": 28,
+    "testFN": 8,
+    "testTN": 952,
+    "candidateTestLoss": 200,
+    "baselineTestLoss": 360,
+    "candidateAccuracy": 0.964,
+    "candidateRecall": 0.6,
+    "candidatePrecision": 0.3
+  },
+  "assumptions": [
+    "Leverage/internal residual/Cook expressions here are OLS, full rank with intercept; P includes intercept; internal and external studentization are distinguished.",
+    "Logistic association is not causality; OR interpretations hold other features fixed and require correct interactions/units.",
+    "Threshold formula assumes calibrated probabilities, only FP/FN costs, zero correct-decision losses and no capacity constraint. Costs in cases are simulation loss units, not real lending advice.",
+    "Final chronological test is not used for fitting or threshold selection; rare-event uncertainty, calibration, separation and base-rate shifts remain relevant."
+  ],
+  "integration": "Separate additional-unit hook, II-only concept/formula lookup metadata; no LevelI registry entry or shared-level filtering redesign. Formula attachment precedes Formula Library initialization.",
+  "academic": "not-independently-reviewed",
+  "next": "Batch103: dedicated LevelII time-series development, stationarity/trend and forecasting diagnostics, with official-source mapping still required before counting outcomes."
+}
