@@ -1,0 +1,24 @@
+{
+  "batch": 98,
+  "checkedOn": "2026-12-04",
+  "scope": "Original execution and settlement cases in an existing Fixed Income lesson. No new official module or mapped outcome; no official question is reproduced.",
+  "primaryBackground": ["https://www.soa.org/globalassets/assets/Files/Edu/2016/edu-2016-fm-26-17-determinants-interest-rates.pdf", "https://www.schwab.com/fixed-income/faqs"],
+  "sourcesUse": "SOA educational background for quote side; broker's own FAQ for coupon, accrued interest and size-dependent execution. Neither source certifies CFA coverage or universal market conventions.",
+  "originalAnchors": {
+    "quote": "Bid99.20/ask99.80 per100 par; face200000; AI.60 per100; same settlement, no fees or intervening coupon.",
+    "buyCash": 200800,
+    "sellCash": 199600,
+    "roundTripLoss": 1200,
+    "midFullReference": 200200,
+    "budget": 200500,
+    "budgetShortfall": 300,
+    "coupon": "Face2000, annual6%, two equal payments, elapsed45/180, clean101%.",
+    "periodCoupon": 60,
+    "accruedInterest": 15,
+    "fullCash": 2035
+  },
+  "pendingOfficialAmbiguity": "The previously recorded December errata credit example at book p372 has inconsistent quote/solution wording. This batch does not silently repair or claim to resolve that source. Its consistent fictional quote teaches the mechanics independently.",
+  "inventory": {"sections": 2, "cases": 2, "questions": 7, "numericalQuestions": 6},
+  "academic": "not-independently-reviewed",
+  "limits": "Plain fixed-rate assumptions are explicit; default, ex-coupon, amortization, fees and execution failure need separate treatment. Remaining cross-topic checks, external Quant revision, dedicated II/III development, PSM, mocks and independent validation remain open."
+}
