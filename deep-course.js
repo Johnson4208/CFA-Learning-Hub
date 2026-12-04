@@ -1061,10 +1061,11 @@
     window.CFA_NOTE_PEN?.sync();
   };
 
-  const current={courseId:null,unitIndex:0};
+  const current={courseId:null,unitIndex:0,resources:false};
   const completionSet=()=>new Set(state.deepCourseCompleted||[]);
   const completionKey=(course,unit)=>'deep|'+course.id+'|'+unit.id;
-  const courseDone=course=>course.units.filter(unit=>completionSet().has(completionKey(course,unit))).length;
+  const unitEntries=course=>course.units.map((unit,index)=>({unit,index})).filter(({unit})=>(unit.levels||(unit.moduleYear?['I']:course.levels)).includes(studyLevel));
+  const courseDone=course=>unitEntries(course).filter(({unit})=>completionSet().has(completionKey(course,unit))).length;
   const bookmarkKey=course=>'course:'+course.id;
   const visibleCourses=()=>courses.filter(course=>course.levels.includes(studyLevel));
   const groupLabel={
@@ -1082,14 +1083,14 @@
     const haystack=[course.title,course.description,...course.units.flatMap(unit=>[unit.title,...(window.CFA_TEXTBOOK?.chapters[course.id]?.[unit.id]?.sections||[]).map(section=>section.title)])].join(' ').toLowerCase();
     if(currentSearch&&!haystack.includes(currentSearch))return false;
     const done=courseDone(course),saved=state.bookmarkedModules.includes(bookmarkKey(course));
-    if(currentFilter==='completed'&&done!==course.units.length)return false;
-    if(currentFilter==='studying'&&(!done||done===course.units.length))return false;
+    if(currentFilter==='completed'&&done!==unitEntries(course).length)return false;
+    if(currentFilter==='studying'&&(!done||done===unitEntries(course).length))return false;
     if(currentFilter==='bookmarked'&&!saved)return false;
     return true;
   }
 
   function courseCard(course){
-    const done=courseDone(course),pct=Math.round(done/course.units.length*100);
+    const done=courseDone(course),pct=Math.round(done/unitEntries(course).length*100);
     const saved=state.bookmarkedModules.includes(bookmarkKey(course));
     const ready=course.status==='ready';
     return '<article class="course-card '+(ready?'':'is-planned')+'">'+
@@ -1097,14 +1098,14 @@
       '<span class="course-status '+(ready?'ready':'')+'">'+esc(ready?tr('ĐÃ CÓ NỘI DUNG|CONTENT READY'):tr('ĐỢT |BATCH ')+course.batch)+'</span></div>'+
       '<h4>'+esc(tr(course.title))+'</h4><p>'+esc(tr(course.description))+'</p>'+
       '<div class="course-meta-row"><span>'+esc(depthLabel(course))+'</span><span>'+esc(tr('TRỌNG SỐ |WEIGHT '))+esc(tr(courseWeight(course)))+'</span></div>'+
-      '<div class="course-card-footer"><div class="course-progress"><span>'+done+'/'+course.units.length+' '+esc(tr('bài hoàn thành|units completed'))+'</span><span class="course-progress-track"><i style="width:'+pct+'%"></i></span></div>'+
+      '<div class="course-card-footer"><div class="course-progress"><span>'+done+'/'+unitEntries(course).length+' '+esc(tr('bài hoàn thành|units completed'))+'</span><span class="course-progress-track"><i style="width:'+pct+'%"></i></span></div>'+
       '<div class="flex items-center gap-3"><button aria-label="'+esc(tr('Đánh dấu khóa học|Bookmark course'))+'" aria-pressed="'+saved+'" onclick="toggleDeepCourseBookmark(\''+course.id+'\')">'+(saved?'★':'☆')+'</button>'+
       '<button class="course-open" '+(ready?'onclick="openDeepCourse(\''+course.id+'\',0)"':'disabled')+'>'+esc(tr(ready?'Mở khóa học →|Open course →':'Nội dung ở đợt |Content in batch ')+(!ready?course.batch:''))+'</button></div></div></article>';
   }
 
   function renderRoadmap(){
     const list=visibleCourses(),ready=list.filter(course=>course.status==='ready');
-    const totalUnits=ready.reduce((sum,course)=>sum+course.units.length,0);
+    const totalUnits=ready.reduce((sum,course)=>sum+unitEntries(course).length,0);
     const complete=ready.reduce((sum,course)=>sum+courseDone(course),0);
     byId('active-level-label').textContent='LVL '+studyLevel;
     document.querySelector('[data-i18n="libraryHeading"]').textContent=tr('Lộ trình CFA Level '+studyLevel+'|CFA Level '+studyLevel+' learning roadmap');
@@ -1116,7 +1117,6 @@
       '<div class="course-roadmap-summary"><strong>'+list.length+'</strong><span>'+esc(tr('khóa trong roadmap Level '+studyLevel+'|courses in the Level '+studyLevel+' roadmap'))+'</span><strong>'+totalUnits+'</strong><span>'+esc(tr('bài chuyên sâu đã sẵn sàng|deep units currently ready'))+'</span></div></section>';
     const guideBlueprint='<section class="exam-blueprint"><div class="exam-blueprint-main"><span class="lesson-kicker">'+esc(tr('BẢN ĐỒ KỲ THI · LEVEL '+studyLevel+'|EXAM BLUEPRINT · LEVEL '+studyLevel))+'</span><h3>'+esc(tr(blueprint.mode))+'</h3><p>'+esc(tr(blueprint.weights))+'</p></div><div class="exam-blueprint-facts"><span>'+esc(tr(blueprint.plan))+'</span><span>'+esc(tr(blueprint.psm))+'</span></div><div class="mastery-gates"><span>01 · '+esc(tr('HIỂU|EXPLAIN'))+'</span><span>02 · '+esc(tr('TÍNH|CALCULATE'))+'</span><span>03 · '+esc(tr('BẪY|DIAGNOSE'))+'</span><span>04 · '+esc(tr('ÁP DỤNG|APPLY'))+'</span></div></section>';
     window.CFA_STUDY_CONTEXT={level:studyLevel,lang:state.lang,unitMap:Object.fromEntries(courses.map(c=>[c.id,c.units.map(u=>u.id)])),blueprint:guideBlueprint};
-    html+='<div class="study-resource-bar"><div><strong>'+esc(tr('Tài nguyên học tập|Study resources'))+'</strong><span>'+esc(tr('Hướng dẫn kỳ thi và nguồn đối chiếu, mở khi cần.|Exam guidance and source references, available when needed.'))+'</span></div><div><button type="button" onclick="CFA_STUDY_ORGANIZER.openGuide(\'exam\')">'+esc(tr('Hướng dẫn kỳ thi|Exam guide'))+'</button><button type="button" onclick="CFA_STUDY_ORGANIZER.openGuide(\'coverage\')">'+esc(tr('Độ phủ & nguồn|Coverage & sources'))+'</button></div></div>';
     for(const group of ['foundation','core','advanced']){
       const items=list.filter(course=>course.group===group&&courseMatches(course));
       if(!items.length)continue;
@@ -1175,6 +1175,7 @@
   };
 
   function lessonHtml(course,unit,index){
+    const entries=unitEntries(course),position=entries.findIndex(e=>e.index===index),previous=entries[position-1]?.index,next=entries[position+1]?.index;
     const done=completionSet().has(completionKey(course,unit));
     const depth=foundationDepth[course.id]?.[unit.id];
     const extraFormula=window.CFA_TEXTBOOK?.formulas[course.id+'/'+unit.id];
@@ -1193,13 +1194,13 @@
     const situations=decisionCaseCount?'<section class="lesson-block decision-lab-link"><div><span class="lesson-section-kicker">DECISION LAB</span><h4>'+esc(tr('Thử quyết định trong phòng điều hành|Make decisions in the executive office'))+'</h4><p>'+esc(tr('Tình huống của bài này đã được chuyển vào chế độ game trong Quiz.|This lesson’s scenarios are now available in the Quiz game.'))+'</p></div><button type="button" onclick="openDecisionLabFromLesson(\''+esc(course.id)+'\',\''+esc(unit.id)+'\')">'+esc(tr('Chơi '+decisionCaseCount+' tình huống|Play '+decisionCaseCount+' scenarios'))+' →</button></section>':'';
     const textbook=textbookHtml(course,unit);
     const recall=depth&&!textbook?'<section class="lesson-recall"><h4>'+esc(tr('Tự kiểm tra|Self-check'))+'</h4><p>'+rich(depth.recall)+'</p></section>':'';
-    return '<article class="course-unit-detail" id="course-unit-detail" data-note-scope="'+esc([course.id,unit.id,state.lang].join('/'))+'" data-note-title="'+esc(tr(course.title)+' · '+tr(unit.title))+'"><span class="lesson-kicker">'+esc(course.code)+' · '+String(index+1).padStart(2,'0')+'/'+String(course.units.length).padStart(2,'0')+'</span>'+(unit.moduleYear?'<small class="lesson-kicker" style="display:block;margin-top:8px">CFA '+unit.moduleYear+' · LEVEL I</small>':'')+'<h3>'+esc(tr(unit.title))+'</h3><p class="lesson-lead">'+rich(unit.lead)+'</p>'+disclaimer+
+    return '<article class="course-unit-detail" id="course-unit-detail" data-note-scope="'+esc([course.id,unit.id,state.lang].join('/'))+'" data-note-title="'+esc(tr(course.title)+' · '+tr(unit.title))+'"><span class="lesson-kicker">'+esc(course.code)+' · '+String(position+1).padStart(2,'0')+'/'+String(entries.length).padStart(2,'0')+'</span>'+(unit.moduleYear?'<small class="lesson-kicker" style="display:block;margin-top:8px">CFA '+unit.moduleYear+' · LEVEL I</small>':'')+'<h3>'+esc(tr(unit.title))+'</h3><p class="lesson-lead">'+rich(unit.lead)+'</p>'+disclaimer+
       lens+objectives+formula+textbook+deepDive+theory+'<section class="lesson-block"><h4>'+esc(tr('Khung phân tích cần nhớ|Decision framework'))+'</h4><div class="lesson-points">'+unit.points.map(point=>'<div class="lesson-point">'+rich(point)+'</div>').join('')+'</div></section>'+checklist+situations+
       '<section class="lesson-case"><small>'+esc(tr('CASE STUDY · TÌNH HUỐNG GIẢ ĐỊNH|CASE STUDY · SIMULATION'))+'</small><h4>'+esc(tr(unit.caseTitle))+'</h4><p class="case-question">'+rich(unit.caseFacts)+'</p><p class="case-question"><strong>'+esc(tr('Câu hỏi quyết định: |Decision question: '))+'</strong>'+rich(unit.caseQuestion)+'</p><div class="case-solution"><strong>'+esc(tr('Lập luận và kết luận|Reasoning and conclusion'))+'</strong><br>'+rich(unit.solution)+'</div></section>'+recall+video+
-      '<div class="lesson-actions"><a class="lesson-source" href="'+esc(unit.source||course.source||officialCurriculum)+'" target="_blank" rel="noopener noreferrer">'+esc(tr('Nguồn nghiên cứu ↗|Research source ↗'))+'</a><div class="lesson-actions-group">'+
-      (index?'<button class="lesson-secondary" onclick="selectDeepUnit('+(index-1)+')">← '+esc(tr('Bài trước|Previous'))+'</button>':'')+
+      '<div class="lesson-actions">'+(window.CFA_TEXTBOOK?.chapters[course.id]?.[unit.id]?.practice?.length?'<button class="lesson-secondary" onclick="openCourseLessonQuiz(\''+course.id+'\',\''+unit.id+'\')">'+esc(tr('Quiz của bài này|Practice this lesson'))+'</button>':'')+'<a class="lesson-source" href="'+esc(unit.source||course.source||officialCurriculum)+'" target="_blank" rel="noopener noreferrer">'+esc(tr('Nguồn nghiên cứu ↗|Research source ↗'))+'</a><div class="lesson-actions-group">'+
+      (previous!==undefined?'<button class="lesson-secondary" onclick="selectDeepUnit('+previous+')">← '+esc(tr('Bài trước|Previous'))+'</button>':'')+
       '<button class="lesson-complete '+(done?'done':'')+'" onclick="toggleDeepUnitComplete()">'+esc(tr(done?'✓ Đã hoàn thành|✓ Completed':'Đánh dấu hoàn thành|Mark complete'))+'</button>'+
-      (index<course.units.length-1?'<button class="lesson-secondary" onclick="selectDeepUnit('+(index+1)+')">'+esc(tr('Bài tiếp|Next'))+' →</button>':'')+'</div></div></article>';
+      (next!==undefined?'<button class="lesson-secondary" onclick="selectDeepUnit('+next+')">'+esc(tr('Bài tiếp|Next'))+' →</button>':'')+'</div></div></article>';
   }
 
   const businessMapTitles={"business-model":"Cơ cấu & sở hữu|Business structure & ownership","unit-economics":"Mô hình & doanh thu|Business models & revenue","industry-moat":"Chuỗi giá trị & lợi thế|Value chain & competitive advantage","operating-leverage":"Đòn bẩy & hòa vốn|Operating leverage & break-even","business-memo":"Phân tích & luận điểm đầu tư|Analysis & investment thesis"};
@@ -1207,6 +1208,8 @@
   function renderCourseModal(){
     const course=courses.find(item=>item.id===current.courseId);
     if(!course||course.status!=='ready')return;
+    const entries=unitEntries(course);if(!entries.length)return;
+    if(!entries.some(e=>e.index===current.unitIndex))current.unitIndex=entries[0].index;
     const unit=course.units[current.unitIndex];
     const drawer=byId('drawer-los-list');
     const oldNav=renderedCourseMapId===course.id?drawer.querySelector?.('.course-unit-nav'):null;
@@ -1215,20 +1218,22 @@
     const complete=completionSet();
     byId('drawer-module-code').textContent=course.code+' · LEVEL '+course.levels.join('/');
     byId('drawer-module-title').textContent=tr(course.title);
-    byId('drawer-los-counter').textContent=courseDone(course)+'/'+course.units.length;
+    byId('drawer-los-counter').textContent=courseDone(course)+'/'+unitEntries(course).length;
     const sourceButton=byId('drawer-course-source');
-    if(sourceButton){sourceButton.removeAttribute('onclick');sourceButton.textContent=tr('Nguồn khóa học|Course sources');sourceButton.onclick=()=>window.open(course.source||officialCurriculum,'_blank','noopener')}
+    if(sourceButton){sourceButton.removeAttribute('onclick');sourceButton.textContent=tr('Nguồn khóa học|Course sources');sourceButton.onclick=()=>{current.resources=!current.resources;renderCourseModal()};sourceButton.textContent=tr('Nguồn & mục tiêu học phần|Course sources & outcomes');sourceButton.setAttribute?.('aria-pressed',String(current.resources))}
     const phaseDefs=course.units.length===5?[
       {label:'01 · '+tr('HIỂU CƠ CHẾ|UNDERSTAND'),indexes:[0,1]},
       {label:'02 · '+tr('PHÂN TÍCH|ANALYZE'),indexes:[2,3]},
       {label:'03 · '+tr('RA QUYẾT ĐỊNH|DECIDE'),indexes:[4]}
     ]:[{label:tr('NỀN TẢNG VÀ TỔNG QUAN|FOUNDATIONS AND OVERVIEW'),indexes:[0,1,2,3,4]},
-       {label:tr('CÁC MODULE CHÍNH THỨC · 2027|OFFICIAL MODULES · 2027'),indexes:course.units.map((_,i)=>i).filter(i=>i>=5)}];
-    const nav='<nav class="course-unit-nav" aria-label="'+esc(tr('Các bài trong khóa học|Course units'))+'"><div class="course-map-head"><span>'+esc(tr('BẢN ĐỒ KHÓA HỌC|COURSE MAP'))+'</span><strong>'+courseDone(course)+' / '+course.units.length+'</strong><div><i style="width:'+(courseDone(course)/course.units.length*100)+'%"></i></div></div>'+phaseDefs.map((phase,phaseIndex)=>'<section class="course-nav-phase" data-phase="'+phaseIndex+'"><h4>'+esc(phase.label)+'</h4>'+phase.indexes.map(index=>{const item=course.units[index],shortTitle=course.id==='business-foundations'?businessMapTitles[item.id]||item.title:item.title,finished=complete.has(completionKey(course,item));return '<button class="course-unit-button" title="'+esc(tr(item.title))+'" aria-label="'+esc(tr(item.title))+'" aria-current="'+(index===current.unitIndex)+'" onclick="selectDeepUnit('+index+')"><span class="course-unit-number">'+String(index+1).padStart(2,'0')+'</span><span class="course-unit-copy"><span class="course-unit-name">'+esc(tr(shortTitle))+'</span></span><span class="course-unit-check">'+(finished?'✓':'')+'</span></button>'}).join('')+'</section>').join('')+'</nav>';
-    const mobilePicker='<div class="mobile-unit-picker"><label for="mobile-unit-select">'+esc(tr('Bài học|Lesson'))+' · '+(current.unitIndex+1)+'/'+course.units.length+'</label><select id="mobile-unit-select" onchange="selectDeepUnit(Number(this.value))">'+course.units.map((item,index)=>'<option value="'+index+'" '+(index===current.unitIndex?'selected':'')+'>'+esc(String(index+1).padStart(2,'0')+' · '+tr(item.title))+'</option>').join('')+'</select></div>';
+       {label:tr('CÁC MODULE CHÍNH THỨC · 2027|OFFICIAL MODULES · 2027'),indexes:course.units.map((_,i)=>i).filter(i=>i>=5&&course.units[i].moduleYear)}];
+    if(course.units.length!==5)phaseDefs.push({label:tr('BÀI CHUYÊN SÂU · LEVEL '+studyLevel+'|DEEP LESSONS · LEVEL '+studyLevel),indexes:entries.filter(e=>e.index>=5&&!e.unit.moduleYear).map(e=>e.index)});
+    const visiblePhases=phaseDefs.map(p=>({...p,indexes:p.indexes.filter(i=>entries.some(e=>e.index===i))})).filter(p=>p.indexes.length);
+    const nav='<nav class="course-unit-nav" aria-label="'+esc(tr('Các bài trong khóa học|Course units'))+'"><div class="course-map-head"><span>'+esc(tr('BẢN ĐỒ KHÓA HỌC|COURSE MAP'))+'</span><strong>'+courseDone(course)+' / '+entries.length+'</strong><div><i style="width:'+(courseDone(course)/entries.length*100)+'%"></i></div></div>'+visiblePhases.map((phase,phaseIndex)=>'<section class="course-nav-phase" data-phase="'+phaseIndex+'"><h4>'+esc(phase.label)+'</h4>'+phase.indexes.map(index=>{const item=course.units[index],shortTitle=course.id==='business-foundations'?businessMapTitles[item.id]||item.title:item.title,finished=complete.has(completionKey(course,item));return '<button class="course-unit-button" title="'+esc(tr(item.title))+'" aria-label="'+esc(tr(item.title))+'" aria-current="'+(index===current.unitIndex)+'" onclick="selectDeepUnit('+index+')"><span class="course-unit-number">'+String(entries.findIndex(e=>e.index===index)+1).padStart(2,'0')+'</span><span class="course-unit-copy"><span class="course-unit-name">'+esc(tr(shortTitle))+'</span></span><span class="course-unit-check">'+(finished?'✓':'')+'</span></button>'}).join('')+'</section>').join('')+'</nav>';
+    const mobilePicker='<div class="mobile-unit-picker"><label for="mobile-unit-select">'+esc(tr('Bài học|Lesson'))+' · '+(entries.findIndex(e=>e.index===current.unitIndex)+1)+'/'+entries.length+'</label><select id="mobile-unit-select" onchange="selectDeepUnit(Number(this.value))">'+entries.map(({unit:item,index},position)=>'<option value="'+index+'" '+(index===current.unitIndex?'selected':'')+'>'+esc(String(position+1).padStart(2,'0')+' · '+tr(item.title))+'</option>').join('')+'</select></div>';
     if(businessModelState.trigger)window.closeBusinessModel();
     window.CFA_CONCEPT_PREVIEW?.hide();
-    drawer.innerHTML='<div class="course-modal-layout">'+nav+mobilePicker+lessonHtml(course,unit,current.unitIndex)+'</div>';
+    drawer.innerHTML='<div class="course-modal-layout">'+nav+mobilePicker+(current.resources?window.CFA_STUDY_ORGANIZER.renderCourseResources({...course,weight:tr(courseWeight(course)),mode:tr(levelBlueprints[studyLevel].mode),plan:tr(levelBlueprints[studyLevel].plan),psm:tr(levelBlueprints[studyLevel].psm),units:entries.map(e=>({...e.unit,index:e.index}))}):lessonHtml(course,unit,current.unitIndex))+'</div>';
     renderedCourseMapId=course.id;
     window.CFA_NOTE_PEN?.sync();
     const newNav=drawer.querySelector?.('.course-unit-nav');
@@ -1247,12 +1252,12 @@
 
   window.openDeepCourse=(courseId,unitIndex=0)=>{
     const selected=courses.find(item=>item.id===courseId);if(!selected)return;
-    current.courseId=courseId;current.unitIndex=Math.min(Math.max(0,Number(unitIndex)||0),selected.units.length-1);rememberCurrentUnit();renderCourseModal();
+    current.resources=false;current.courseId=courseId;current.unitIndex=Math.min(Math.max(0,Number(unitIndex)||0),selected.units.length-1);renderCourseModal();rememberCurrentUnit();
     byId('los-drawer').classList.remove('hidden');byId('los-drawer').classList.add('flex');
     window.CFA_NOTE_PEN?.sync();
   };
   window.selectDeepUnit=index=>{
-    current.unitIndex=index;rememberCurrentUnit();renderCourseModal();
+    current.resources=false;current.unitIndex=index;renderCourseModal();rememberCurrentUnit();
     byId('course-unit-detail')?.scrollTo?.(0,0);
   };
   window.openQuickAccess=()=>{
@@ -1263,8 +1268,8 @@
     }
     if(!course||!course.levels.includes(studyLevel)){
       const ready=visibleCourses().filter(item=>item.status==='ready');
-      course=ready.find(item=>{const done=courseDone(item);return done>0&&done<item.units.length})||
-        ready.find(item=>courseDone(item)<item.units.length)||ready[0];
+      course=ready.find(item=>{const done=courseDone(item);return done>0&&done<unitEntries(item).length})||
+        ready.find(item=>courseDone(item)<unitEntries(item).length)||ready[0];
       saved=null;
     }
     if(!course){showToast(tr('Chưa có bài học khả dụng.|No lesson is available yet.'));return}
