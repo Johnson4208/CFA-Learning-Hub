@@ -1,0 +1,23 @@
+name: Navigation layout QA
+on:
+  push:
+    branches: [master]
+    paths: ['index.html','mobile-layout.css','research/research.css','research/research.js','research/browser-qa.cjs','tests/navigation-fit.browser.cjs','.github/workflows/navigation-layout-qa.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  navigation:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: node tests/mobile-layout.test.cjs
+      - run: node research/qa.test.cjs
+      - run: npm install --no-save --no-package-lock playwright@1.56.1
+      - run: npx playwright install --with-deps chromium
+      - run: node research/browser-qa.cjs
+      - run: node tests/navigation-fit.browser.cjs

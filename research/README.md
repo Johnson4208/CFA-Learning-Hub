@@ -126,3 +126,33 @@ CI run 47150370106 passed 10,275 Research checks, all 54 existing CFA test files
 
 ## Phase 19 — Complete initial licensed portrait set
 Run 47152097755 passed all 54 CFA regression files, the 10,275 Research checks, SHA-256 integrity for six JPEGs and actual Chromium at three viewport sizes including portrait load and attribution. Retry run 47152097799 successfully fetched Amartya Sen and Joseph Stiglitz; both now stored locally with SHA-256 metadata and existing per-file license records. Initial curated set complete: 8 portraits, appearing in 25 topic articles and 6 award years. This is selected coverage, not a portrait of every laureate. Added real-browser checks for both new files. Full-text academic verification remains limited by publisher access. No changes to master or production deployment in this commit; new CI result pending.
+
+
+## Phase 20–24 — Production release and maintenance handoff (2026-12-04 JST)
+**Released:** Pull Request #1 merged the tested feature commit `46857c81e36e03974831fccc14a4bd86a181bb34` into master at `88d66ab9eb13713b316fe63db395784d216d3348`. The merge tree matched the tested feature tree exactly (zero differing files). Public route: https://johnson4208.github.io/CFA-Learning-Hub/#research.
+
+**Verified evidence**
+- Release candidate CI: https://github.com/Johnson4208/CFA-Learning-Hub/actions/runs/47153355225 — 10,275 Research assertions, 2,744 mock bilingual renders, 602 model corner samples, 54 existing CFA test files, all 8 local portrait hashes, and Chromium at 1440×900, 390×844 and 320×700 passed.
+- Live Pages verification: https://github.com/Johnson4208/CFA-Learning-Hub/actions/runs/47155837230 — 13 public files byte-identical to the merged release, plus live Chromium Research route/search/portrait checks at 1440×900 and 390×844 passed.
+- Source audit: 432 unique destinations, 310 reachable, 121 restricted/rate-limited, one network error, zero observed 404 after repairs. This is an HTTP access audit, not independent full-text or empirical validation.
+- Release inventory: 196 bilingual topics, 58 award-year entries (1969–2026), 34 interactive models, 70 topics with suggested Decision Lab cases, 8 selected licensed portraits (25 topic articles and 6 award years). Coverage is selective, not a complete archive of economist portraits.
+
+**Maintenance contract for CFA curriculum work**
+1. Fetch the current master before editing. Preserve all `research/` files and independent changes. Do not restore an earlier repository snapshot or force-push.
+2. Preserve the desktop `tab-btn-research`, mobile `m-tab-research`, `view-research`, `navResearch` translations, lazy `openEconomicResearch()` loader, Research entry in `allTabs`, language refresh hook and `#research` routing in `index.html`. Keep the original six CFA navigation items.
+3. Preserve the existing `switchTab('quiz')` and `setQuizMode('decision')` integration and case IDs used by Research; links must open the Decision Lab lobby, not reset or auto-start a saved case.
+4. Preserve the reading-list key `cfa_research_saved_v1`, topic IDs, bilingual EN|VI fields, portrait attribution/manifest and source-audit disclosure. Bump Research asset cache versions whenever those assets change.
+5. Run `node research/qa.test.cjs` from the repository root and all existing `tests/*.test.cjs`. With Playwright 1.56.1 and Chromium installed on a supported OS, run `node research/browser-qa.cjs`. Recheck the public route after deployments affecting shared navigation or Research.
+6. The original read-only production verification workflow is archived at `research/production-check.workflow.yml` for reproducibility. It is a historical template, not an active workflow in that location; it pins the original release SHA and must be adapted for a future release.
+
+**Branch cleanup**
+The feature branch's only post-merge file change was the production verification workflow; this documentation commit archives its contents so the branch can be retired without losing that template. The branch is not deleted by this handoff. Keep `backup/valuation-batches-94-95` until the CFA maintainer explicitly confirms those preserved batches are not needed. The connector does not expose branch deletion.
+
+**Remaining non-release-blocking limitations:** full-text academic validation of access-restricted references and expanded licensed portrait coverage. Future Research enhancements should be separately scoped and tested; this release is not a claim of exhaustive academic coverage.
+
+
+## Portrait batch 40 — coverage inventory (4 December 2026)
+
+Audited the actual `authorRoster` / `rosterWithPortraits` matching logic at master `39d588f4bc6efe66115b09744da2be02c19ae8c5`: 196 theory articles, 128 distinct registered portraits (8 local, 120 remote), 343 author occurrences and 225 matched occurrences. Topic coverage: 109 all named authors, 50 partial, 31 none, 6 empty rosters. At least one registered portrait: 159/196 (81.1%). These counts describe configured links, not successful image loads or independent validation of attribution or roster accuracy. No count of Nobel portrait coverage is implied.
+
+Batch 40 adds Marc Lavoie to post-Keynesian economics using https://commons.wikimedia.org/wiki/File:A_picture_of_Marc_Lavoie_(cropped).jpg (Javier López Bernardo; CC BY-SA 3.0; existing Commons crop). After addition: 129 registered portraits, 226/343 matched author occurrences; topic coverage categories unchanged. Deferred Cassel, Frisch, Haavelmo and Leontief sources because international copyright status needs further review. Next prioritize zero-image articles and high-frequency missing authors, then check remote image availability, attribution, and browser rendering. No CFA content changes or full browser suite claimed.

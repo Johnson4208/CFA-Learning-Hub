@@ -1,0 +1,21 @@
+{
+  "batch": 96,
+  "checkedOn": "2026-12-04",
+  "baseCommit": "352736f4dbdee080cae5b441cf4200e7ad75db27",
+  "backupPreserved": "backup/valuation-batches-94-95",
+  "scope": "Selected III(C) and VII(A) decision practice in existing lessons; not comprehensive Ethics validation or official questions. No actual exam content is supplied or solicited.",
+  "errataSource": "https://www.cfainstitute.org/sites/default/files/2027-cfa-program-level-1-errata-notice.pdf",
+  "physicalPage": 46,
+  "checks": [
+    {"dated": "2026-06-24", "bookPage": 116, "standard": "III(C)", "finding": "Completed mandate sentence concerns portfolio objectives and constraints.", "development": "Existing theory retained; new original issuer-limit case distinguishes mandate compliance, individual advisory suitability and full pre-trade approval."},
+    {"dated": "2026-09-16", "bookPage": 277, "standard": "VII(A)", "finding": "Official solution answer letter corrected. Do not transfer the letter to independent questions with different options.", "development": "Existing theory retained; original study-group moderation case uses independently written choices, with sitting-specific disclosure versus public curriculum distinguished."}
+  ],
+  "primaryGuidance": [
+    "https://www.cfainstitute.org/standards/professionals/code-ethics-standards/standards-of-practice-iii-c",
+    "https://www.cfainstitute.org/standards/professionals/code-ethics-standards/standards-of-practice-vii-a"
+  ],
+  "inventory": {"newSections": 2, "originalCases": 2, "questions": 6, "numericalQuestions": 2, "newOfficialModules": 0, "newMappedOutcomes": 0},
+  "academic": "not-independently-reviewed",
+  "knownIndependentIssue": "Research QA previously failed formula rational-expectations en on this base. Research files are unchanged and that issue is not claimed fixed by this release.",
+  "pending": "Remaining cross-topic errata/year changes, externally linked Quant replacement, dedicated Level II/III mapping/depth, PSM, timed mocks, narrow-device QA and independent academic validation."
+}

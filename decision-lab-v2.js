@@ -105,11 +105,12 @@ function choiceAvailable(ch,c){return typeof ch.availableIf==='function'?!!ch.av
 function nextOf(round,c){return typeof round.next==='function'?round.next(c):round.next}
 function choose(def,run,round,ch){
  const c=ctx(def,run),before=clone(run.state),grade=gradeOf(ch,c),effects=effectsValue(ch.effects,c);
+ const reviewOptions=round.choices.filter(o=>choiceAvailable(o,c)).map(o=>({id:o.id,title:o.title,grade:gradeOf(o,c),reason:o.reason}));
  applyEffects(def,run,effects);Object.assign(run.flags,ch.flags||{});
  for(const e of ch.unlock||[])if(!run.evidenceUnlocked.includes(e))run.evidenceUnlocked.push(e);
  for(const h of ch.hidden||[])run.hiddenQueue.push({...clone(h),applied:false});
  for(const [k,v] of Object.entries(ch.judgment||{}))run.judgment[k]=clamp((run.judgment[k]??50)+v);
- const item={roundId:run.currentRound,roundOrder:round.order,roundTitle:tr(round.title),choiceId:ch.id,choiceTitle:tr(ch.title),grade,reason:tr(ch.reason),before,after:clone(run.state),effects,ts:now()};
+ const item={roundId:run.currentRound,roundOrder:round.order,roundTitle:tr(round.title),choiceId:ch.id,choiceTitle:tr(ch.title),grade,reason:tr(ch.reason),before,after:clone(run.state),effects,reviewOptions,ts:now()};
  run.history.push(item);run.timeline.push({type:'decision',at:run.currentRound,label:tr(ch.title),grade,ts:item.ts});run.pending={item,next:nextOf(round,ctx(def,run))};run.lastPlayedAt=now();persist(run);return item;
 }
 function advance(def,run){
@@ -375,13 +376,49 @@ function debriefLabel(run){
  if(avg>=56)return tr('Nhà điều hành thiên về cơ hội|Opportunity-driven executive');
  return tr('Quyết định cần thêm kỷ luật bằng chứng|Evidence discipline needs work');
 }
+function debriefChange(def,m,initial,final){
+ const a=get(initial,m.path),b=get(final,m.path);
+ if(a==null||b==null||!Number.isFinite(Number(a))||!Number.isFinite(Number(b)))return {label:'—',note:tr('Không có dữ liệu gốc|No baseline available')};
+ const x=Number(a),y=Number(b),d=y-x,sign=d>0?'+':d<0?'−':'';
+ if(x===0)return {label:d===0?'0':deltaText(def,m.path,initial,final),note:tr('Gốc bằng 0 · thay đổi tuyệt đối|Zero baseline · absolute change')};
+ if(x<0)return {label:d===0?'0':deltaText(def,m.path,initial,final),note:tr('Gốc âm · thay đổi tuyệt đối|Negative baseline · absolute change')};
+ const p=d/x*100;
+ return {label:sign+Math.abs(p).toFixed(1)+'%',note:tr('So với ban đầu|vs. start')};
+}
+function debriefMetrics(def,run){
+ const universal=[{path:'universal.cash',label:'Tiền mặt|Cash',format:'money'},{path:'universal.debt',label:'Nợ|Debt',format:'money'},{path:'universal.trust',label:'Niềm tin|Trust',format:'score'},{path:'universal.risk',label:'Rủi ro|Risk',format:'score'}];
+ const metrics=[...new Map([...universal,...(def.finalMetrics||[])].map(m=>[m.path,m])).values()];
+ const initial=run.history?.[0]?.before||def.initialState;
+ return metrics.map(m=>{
+  const value=get(run.state,m.path),change=debriefChange(def,m,initial,run.state);
+  return '<div class="dl2-final-metric"><div class="dl2-final-copy"><small>'+esc(tr(m.label))+'</small><strong>'+esc(value==null?'—':fmt(value,m.format||metricFormat(def,m.path)))+'</strong></div><div class="dl2-final-change" title="'+esc(change.note)+'"><b>'+esc(change.label)+'</b><small>'+esc(change.note)+'</small></div></div>';
+ }).join('');
+}
+const debriefGradeRank={STRONG:4,DEFENSIBLE:3,WEAK:2,CRITICAL:1};
+function debriefOptions(def,h){
+ if(Array.isArray(h.reviewOptions))return h.reviewOptions;
+ // Older saves lack historical flags; never evaluate a conditional grade using final state.
+ const choices=def.rounds[h.roundId]?.choices||[];
+ return choices.filter(o=>o.id===h.choiceId||o.availableIf!==false&&typeof o.availableIf!=='function').map(o=>({id:o.id,title:o.title,reason:o.reason,grade:o.id===h.choiceId?h.grade:typeof o.grade==='string'?o.grade:'UNRESOLVED'}));
+}
+function debriefDecision(def,h){
+ const round=def.rounds[h.roundId],chosen=round?.choices?.find(o=>o.id===h.choiceId);
+ const options=debriefOptions(def,h),rank=Math.max(0,...options.map(o=>debriefGradeRank[o.grade]||0));
+ const strongest=options.filter(o=>rank>0&&debriefGradeRank[o.grade]===rank);
+ const uncertain=options.some(o=>!debriefGradeRank[o.grade])||(!h.reviewOptions&&(round?.choices||[]).some(o=>typeof o.availableIf==='function'));
+ const selectedStrong=strongest.some(o=>o.id===h.choiceId);
+ const assessment=uncertain?tr('So sánh theo dữ liệu đã lưu|Comparison based on saved evidence'):selectedStrong?tr('Thuộc nhóm được đánh giá cao nhất ở lượt này.|Among the highest-rated choices in this round.'):strongest.length?tr('Có lựa chọn được đánh giá cao hơn trong lượt này.|A higher-rated choice was available in this round.'):tr('Chưa đủ dữ liệu xếp hạng.|Insufficient ranking data.');
+ const list=options.map(o=>'<div class="dl2-review-option"><div><b>'+esc(tr(o.title))+'</b>'+(o.id===h.choiceId?' <span>'+esc(tr('· Bạn chọn|· Your choice'))+'</span>':'')+(strongest.includes(o)&&!uncertain?' <span>'+esc(tr('· Đánh giá cao nhất|· Highest rated'))+'</span>':'')+'</div>'+badgeGrade(o.grade)+'<p>'+esc(tr(o.reason)||tr('Chưa có giải thích.|No explanation recorded.'))+'</p></div>').join('');
+ const impact=impactRows(def,h);
+ const title=round?.title?tr(round.title):h.roundTitle;
+ const choice=chosen?.title?tr(chosen.title):h.choiceTitle;
+ return '<details class="dl2-review-round"><summary><span class="dl2-review-round-id">R'+esc(h.roundOrder)+'</span><div class="dl2-review-choice"><b>'+esc(title)+'</b><p>'+esc(choice)+'</p></div>'+badgeGrade(h.grade)+'<span class="dl2-review-chevron" aria-hidden="true"></span></summary><div class="dl2-review-body"><h3>'+esc(tr('Phân tích chiến lược|Strategic analysis'))+'</h3><p>'+esc(tr(chosen?.reason)||h.reason||'—')+'</p>'+(impact?'<h3>'+esc(tr('Tác động trực tiếp|Immediate impact'))+'</h3><div class="dl2-review-impacts">'+impact+'</div>':'')+'<h3>'+esc(tr('Đối chiếu các lựa chọn|Alternative choices'))+'</h3><p class="dl2-review-assessment">'+esc(assessment)+'</p>'+list+(uncertain?'<p class="dl2-review-note">'+esc(tr('Một số lựa chọn phụ thuộc trạng thái lúc chơi; phiên cũ không lưu đủ dữ liệu để xếp hạng chắc chắn.|Some choices depend on historical state; older sessions may not contain enough data for a definitive ranking.'))+'</p>':'')+'<p class="dl2-review-note">'+esc(tr('Xếp hạng theo tình huống tại lượt này, không phải tối ưu toàn bộ hành trình.|Ratings apply to this round, not a proven optimal path for the entire case.'))+'</p></div></details>';
+}
 function renderDebrief(host,def,run){
  host.className='dl2-root dl2-active';
  lockViewportTop();
- const outcome=typeof def.outcome==='function'?def.outcome(ctx(def,run)):null;
- const finals=(def.finalMetrics||[]).map(m=>'<div><small>'+esc(tr(m.label))+'</small><strong>'+esc(fmt(get(run.state,m.path),m.format))+'</strong></div>').join('');
- const labels={financialDiscipline:'Financial Discipline',strategicJudgment:'Strategic Judgment',riskAwareness:'Risk Awareness',evidenceQuality:'Evidence Quality',governanceIntegrity:'Governance & Integrity'};
- host.innerHTML='<section class="dl2-debrief"><div class="dl2-debrief-head"><span class="dl2-kicker">EXECUTIVE DEBRIEF</span><h1>'+esc(tr(def.title))+'</h1><p>'+esc(debriefLabel(run))+'</p>'+(outcome?'<div class="dl2-company-outcome"><span>'+esc(tr('KẾT QUẢ CÔNG TY|COMPANY OUTCOME'))+'</span><h2>'+esc(tr(outcome.label))+'</h2><p>'+esc(tr(outcome.summary))+'</p></div>':'')+'</div><div class="dl2-final-state"><div><small>Cash</small><strong>'+esc(money(run.state.universal.cash))+'</strong></div><div><small>Debt</small><strong>'+esc(money(run.state.universal.debt))+'</strong></div><div><small>Trust</small><strong>'+esc(fmt(run.state.universal.trust,'score'))+'</strong></div><div><small>Risk</small><strong>'+esc(fmt(run.state.universal.risk,'score'))+'</strong></div></div>'+(finals?'<div class="dl2-final-case-metrics">'+finals+'</div>':'')+'<div class="dl2-debrief-grid"><section><h2>'+esc(tr('Hồ sơ điều hành|Executive Profile'))+'</h2>'+Object.entries(run.judgment).map(([k,v])=>'<div class="dl2-profile-row"><span>'+esc(labels[k]||k)+'</span><div><i style="width:'+v+'%"></i></div><b>'+Math.round(v)+'</b></div>').join('')+'</section><section><h2>'+esc(tr('Dòng quyết định|Decision Timeline'))+'</h2>'+run.history.map(h=>'<article class="dl2-history">'+badgeGrade(h.grade)+'<div><b>R'+h.roundOrder+' · '+esc(h.roundTitle)+'</b><p>'+esc(h.choiceTitle)+'</p></div></article>').join('')+'</section></div><div class="dl2-debrief-actions"><button class="dl2-primary" data-library>'+esc(tr('Về Case Library|Back to Case Library'))+'</button><button class="dl2-secondary" data-replay>'+esc(tr('Chơi lại từ đầu|Replay from beginning'))+'</button></div></section>';
+ const labels={financialDiscipline:'Kỷ luật tài chính|Financial Discipline',strategicJudgment:'Phán đoán chiến lược|Strategic Judgment',riskAwareness:'Nhận thức rủi ro|Risk Awareness',evidenceQuality:'Chất lượng bằng chứng|Evidence Quality',governanceIntegrity:'Quản trị và chính trực|Governance & Integrity'};
+ host.innerHTML='<section class="dl2-debrief dl2-debrief-compact"><div class="dl2-debrief-head"><span class="dl2-kicker">EXECUTIVE DEBRIEF</span><h1>'+esc(tr(def.title))+'</h1><p>'+esc(debriefLabel(run))+'</p></div><section class="dl2-final-section"><h2>'+esc(tr('Chỉ số cuối kỳ|Final Metrics'))+'</h2><div class="dl2-final-state">'+debriefMetrics(def,run)+'</div></section><div class="dl2-debrief-grid"><section><h2>'+esc(tr('Hồ sơ điều hành|Executive Profile'))+'</h2>'+Object.entries(run.judgment||{}).map(([k,v])=>'<div class="dl2-profile-row"><span>'+esc(tr(labels[k]||k))+'</span><div><i style="width:'+clamp(Number(v)||0)+'%"></i></div><b>'+Math.round(v)+'</b></div>').join('')+'</section><section><h2>'+esc(tr('Dòng quyết định|Decision Timeline'))+'</h2>'+run.history.map(h=>debriefDecision(def,h)).join('')+'</section></div><div class="dl2-debrief-actions"><button class="dl2-primary" data-library>'+esc(tr('Về Case Library|Back to Case Library'))+'</button><button class="dl2-secondary" data-replay>'+esc(tr('Chơi lại từ đầu|Replay from beginning'))+'</button></div></section>';
  host.querySelector('[data-library]').onclick=()=>renderLibrary(host);
  host.querySelector('[data-replay]').onclick=()=>{clearRun(def.id);startOrResume(host,def,true)};
 }

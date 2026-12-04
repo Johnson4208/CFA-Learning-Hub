@@ -174,7 +174,7 @@
  .cfa-mobile-nav{display:flex!important}
 }
 </style>
-<link href="mobile-layout.css?v=20261129-mobile3" rel="stylesheet">
+<link href="mobile-layout.css?v=20261204-navfit1" rel="stylesheet">
 <style id="cfa-mobile-critical">/* Dedicated narrow-screen experience; the desktop layout stays unchanged. */
 .mobile-unit-picker,.cfa-pen-touch-apply{display:none}
 .cd-touch-actions[hidden]{display:none!important}
@@ -192,7 +192,7 @@
  .cfa-header-row #lang-btn-vi,.cfa-header-row #lang-btn-en{min-height:34px;min-width:34px}
  #quick-access-button{min-height:38px;min-width:42px;justify-content:center;padding:8px}
  .cfa-desktop-nav,.cfa-header-search{display:none!important}
- .cfa-mobile-nav{position:fixed!important;bottom:0;left:0;right:0;z-index:35;display:grid!important;grid-template-columns:repeat(6,minmax(0,1fr));gap:2px;padding:5px max(4px,env(safe-area-inset-right,0px)) calc(5px + env(safe-area-inset-bottom,0px)) max(4px,env(safe-area-inset-left,0px));border:0;border-top:1px solid #e4e4e7;box-shadow:0 -3px 14px #18181b0b;overflow:visible;background:#fff}
+ .cfa-mobile-nav{position:fixed!important;bottom:0;left:0;right:0;z-index:35;display:grid!important;grid-template-columns:repeat(7,minmax(0,1fr));gap:2px;padding:5px max(4px,env(safe-area-inset-right,0px)) calc(5px + env(safe-area-inset-bottom,0px)) max(4px,env(safe-area-inset-left,0px));border:0;border-top:1px solid #e4e4e7;box-shadow:0 -3px 14px #18181b0b;overflow:visible;background:#fff}
  .cfa-mobile-nav .m-nav-btn{display:flex;flex-direction:column;align-items:center;justify-content:center;min-width:0;min-height:54px;gap:4px;padding:4px 1px;border-radius:8px;font-size:10px;line-height:1.15;text-align:center;font-weight:550;white-space:normal;overflow-wrap:normal}
  .cfa-mobile-nav svg{width:22px;height:22px;flex:none}
  .cfa-mobile-nav .m-nav-btn[aria-current="page"]{background:#e9eff7;color:#1e4268}
@@ -281,7 +281,7 @@
  body>header{position:sticky;top:0;z-index:30;width:100%;max-width:100%;background:white!important;backdrop-filter:none!important;-webkit-backdrop-filter:none!important;filter:none!important}
  .cfa-header-row{width:100%;max-width:100%;box-sizing:border-box}
  .cfa-header-row>*{min-width:0}
- body>.cfa-mobile-nav{position:fixed!important;inset:auto 0 0!important;display:grid!important;grid-template-columns:repeat(6,minmax(0,1fr))!important;width:100%;max-width:100%;box-sizing:border-box;z-index:35;padding:5px 4px calc(5px + env(safe-area-inset-bottom,0px));gap:2px;overflow:visible!important;background:white;border-top:1px solid #e4e4e7}
+ body>.cfa-mobile-nav{position:fixed!important;inset:auto 0 0!important;display:grid!important;grid-template-columns:repeat(7,minmax(0,1fr))!important;width:100%;max-width:100%;box-sizing:border-box;z-index:35;padding:5px 4px calc(5px + env(safe-area-inset-bottom,0px));gap:2px;overflow:visible!important;background:white;border-top:1px solid #e4e4e7}
  body>.cfa-mobile-nav .m-nav-btn{min-width:0;width:100%;display:flex!important;align-items:center;justify-content:center;flex-direction:column;min-height:54px;padding:4px 1px;white-space:normal;font-size:10px;line-height:1.2}
  body>.cfa-mobile-nav svg{display:block!important;width:22px;height:22px}
  body>.cfa-mobile-nav .mobile-nav-label{display:block!important}
@@ -310,7 +310,39 @@
 </style>
 <link rel="stylesheet" href="curriculum-audit.css?v=20261203-alt07">
 <link rel="stylesheet" href="quant-review.css?v=20261129-quant5">
-<style>@media(min-width:1200px) and (max-width:1500px){.cfa-header-row .cfa-desktop-nav .top-nav-btn{padding-inline:7px!important}.cfa-header-row .cfa-header-search{width:115px!important}.cfa-header-row .cfa-header-search kbd{display:none}}</style>
+<style id="cfa-navigation-fit">
+/* Keep all seven tabs in their own layout area; never overlap search. */
+@media(min-width:1400px){
+ body>header .cfa-header-row{width:calc(100% - 96px);max-width:1600px;box-sizing:border-box;padding-inline:0;gap:20px}
+ body>header .cfa-header-row>div:first-child,body>header .cfa-header-row>div:last-child{flex:0 0 auto;min-width:max-content}
+ body>header .cfa-desktop-nav{flex:1 1 auto;min-width:0;justify-content:safe center;gap:14px;overflow-x:auto;overflow-y:hidden;scrollbar-width:none}
+ body>header .cfa-desktop-nav::-webkit-scrollbar{display:none}
+ body>header .cfa-desktop-nav .top-nav-btn{flex:0 0 auto;padding-inline:12px;white-space:nowrap}
+ body>header .cfa-header-search,body>header .cfa-header-search:focus-within{width:160px;flex:0 0 160px;min-width:0;transition:border-color .15s}
+ body>header .cfa-header-search input{min-width:0;flex:1 1 auto}
+ body>header .cfa-header-search kbd{flex:none}
+ body>header .cfa-header-row>div:first-child{gap:14px}
+ body>header .cfa-header-row>div:last-child{gap:12px}
+}
+@media(min-width:1400px) and (max-width:1599px){
+ body>header .cfa-header-row{width:calc(100% - 48px);gap:14px}
+ body>header .cfa-desktop-nav{gap:8px}
+ body>header .cfa-desktop-nav .top-nav-btn{padding-inline:10px}
+ body>header .cfa-header-search,body>header .cfa-header-search:focus-within{width:132px;flex-basis:132px}
+ body>header .cfa-header-search kbd{display:none}
+}
+@media(min-width:1200px) and (max-width:1399px){
+ body>header .cfa-header-row{max-width:100%;padding-inline:18px;gap:12px}
+ body>header .cfa-desktop-nav{display:none!important}
+ body>.cfa-mobile-nav{display:flex!important;position:sticky;top:56px;z-index:29;justify-content:center;gap:12px;padding:6px 16px}
+ body>header .cfa-header-search,body>header .cfa-header-search:focus-within{width:200px}
+}
+@media (max-width:767px), (max-device-width:767px) and (any-pointer:coarse), (max-width:1199px) and (pointer:coarse){
+ body>.cfa-mobile-nav{grid-template-columns:repeat(7,minmax(0,1fr))!important}
+ body>.cfa-mobile-nav .m-nav-btn{overflow-wrap:anywhere}
+ body>.cfa-mobile-nav .mobile-nav-label{max-width:100%;overflow-wrap:anywhere}
+}
+</style>
 </head>
 <body class="bg-base-white text-ink-primary font-sans min-h-screen flex flex-col">
 
@@ -1346,15 +1378,15 @@
     // ==================== NAVIGATION, SEARCH & I18N ====================
 
 let economicResearchLoading;
-function openEconomicResearch(){
+function openEconomicResearch(reset=false){
  const el=document.getElementById('view-research');
  if(!el||el.classList.contains('hidden'))return;
- const render=()=>{if(!el.classList.contains('hidden'))window.CFA_ECONOMIC_RESEARCH.render(el,state.lang)};
+ const render=()=>{if(!el.classList.contains('hidden'))window.CFA_ECONOMIC_RESEARCH.render(el,state.lang,reset)};
  if(window.CFA_ECONOMIC_RESEARCH){render();return}
  if(!economicResearchLoading){
- if(!document.getElementById('economic-research-css')){const css=document.createElement('link');css.id='economic-research-css';css.rel='stylesheet';css.href='research/research.css?v=20261204-erqa';css.onerror=()=>css.remove();document.head.appendChild(css)}
+ if(!document.getElementById('economic-research-css')){const css=document.createElement('link');css.id='economic-research-css';css.rel='stylesheet';css.href='research/research.css?v=20261204-portraitfill22';css.onerror=()=>css.remove();document.head.appendChild(css)}
  const script=src=>new Promise((resolve,reject)=>{const s=document.createElement('script');s.src=src;s.onload=resolve;s.onerror=()=>{s.remove();reject(new Error(src))};document.head.appendChild(s)});
- economicResearchLoading=script('research/data.js?v=20261204-erqa').then(()=>script('research/research.js?v=20261204-erqa')).catch(err=>{economicResearchLoading=null;throw err});
+ economicResearchLoading=script('research/data.js?v=20261204-cases69').then(()=>script('research/formulas.js?v=20261204-math14')).then(()=>script('research/nobel-reading.js?v=20261204-nobel15')).then(()=>script('research/research.js?v=20261204-final70')).catch(err=>{economicResearchLoading=null;throw err});
  }
  el.textContent=state.lang==='vi'?'Đang mở thư viện nghiên cứu…':'Opening research library…';
  economicResearchLoading.then(render).catch(()=>{el.textContent=state.lang==='vi'?'Không tải được nghiên cứu. Hãy mở lại tab.':'Research could not load. Reopen the tab to retry.'});
@@ -1368,6 +1400,7 @@ function openEconomicResearch(){
         quizView.querySelectorAll('dialog[open]').forEach(dialog=>dialog.close());
         quizView.querySelectorAll('.dl2-active').forEach(el=>el.classList.remove('dl2-active'));
       }
+      const enteringResearch=tab==='research'&&document.getElementById('view-research').classList.contains('hidden');
       const allTabs = ['library', 'quiz', 'flashcards', 'notes', 'formulas', 'concepts', 'research'];
       allTabs.forEach(t => {
         document.getElementById(`view-${t}`).classList.add('hidden');
@@ -1404,7 +1437,7 @@ function openEconomicResearch(){
       if (tab === 'notes') renderNotesList();
       if (tab === 'formulas') renderFormulaList();
       if (tab === 'concepts') window.CFA_CONCEPT_LIBRARY?.render();
-      if (tab === 'research') openEconomicResearch();
+      if (tab === 'research') openEconomicResearch(enteringResearch);
     }
 
     function handleGlobalSearch(query) {
@@ -2309,6 +2342,8 @@ function setLevel(value){studyLevel=value.split(' ').pop();state.level='LVL '+st
   <script src="curriculum/introduction-risk-management.js?v=20261203-pc06"></script>
   <script src="quant-distribution-update.js?v=20261203-quant-delta1"></script>
   <script src="fsa-tax-evidence-update.js?v=20261203-tax93"></script>
+  <script src="ethics-decisions-update.js?v=20261204-eth96"></script>
+  <script src="economics-corporate-decisions-update.js?v=20261204-ec97"></script>
   <script src="deep-course.js?v=20261203-alt07"></script>
   <script src="curriculum/practice.js?v=20261203-alt07"></script>
   <script src="concept-library.js?v=20261203-alt07"></script>
