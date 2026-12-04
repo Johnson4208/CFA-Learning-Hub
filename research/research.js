@@ -305,7 +305,8 @@ const additionalPortraits=[
  ["Dale Mortensen",["Dale Mortensen","Dale T. Mortensen","Dale Thomas Mortensen"],"Dale Mortensen.jpg","Pete Souza / Official White House photograph, 30 November 2010; existing Commons crop by Chaser","Public domain (US federal government; no endorsement implied)","https://creativecommons.org/publicdomain/mark/1.0/"],
  ["Daniel McFadden",["Daniel McFadden","Daniel L. McFadden","Daniel Little McFadden"],"Daniel McFadden 01.JPG","Bengt Oberger (Boberger), 9 December 2014","CC BY-SA 4.0","https://creativecommons.org/licenses/by-sa/4.0/"],
  ["Clive Granger",["Clive Granger","Clive W. J. Granger","Sir Clive Granger","Clive William John Granger"],"Clive Granger by Olaf Storbeck (3x4 cropped).jpg","Olaf Storbeck (redfalo), 22 August 2008; existing Commons crop","CC BY-SA 2.0","https://creativecommons.org/licenses/by-sa/2.0/"],
- ["Marc Lavoie",["Marc Lavoie"],"A picture of Marc Lavoie (cropped).jpg","Javier López Bernardo, 26 May 2011; existing Commons crop by Sfcler","CC BY-SA 3.0","https://creativecommons.org/licenses/by-sa/3.0/"]
+ ["Marc Lavoie",["Marc Lavoie"],"A picture of Marc Lavoie (cropped).jpg","Javier López Bernardo, 26 May 2011; existing Commons crop by Sfcler","CC BY-SA 3.0","https://creativecommons.org/licenses/by-sa/3.0/"],
+ ["Robert W. Fogel",["Robert W. Fogel","Robert Fogel","Robert William Fogel"],"Robert William Fogel close-up (cropped).jpg","Michael Fogel; existing Commons crop by JB Hoang Tam 2 (30 March 2025)","CC BY-SA 3.0","https://creativecommons.org/licenses/by-sa/3.0/"]
 ].map(([name,aliases,file,credit,license,licenseUrl])=>({id:name.toLowerCase().replace(/ /g,'-'),name,aliases,file,credit,license,licenseUrl,source:'https://commons.wikimedia.org/wiki/File:'+encodeURIComponent(file),local:'https://commons.wikimedia.org/wiki/Special:FilePath/'+encodeURIComponent(file)+'?width=240',status:'remote'}));
 const rosterOverrides={
  'ad-as':[],
@@ -329,7 +330,7 @@ function rosterWithPortraits(author,id){
  const pool=[...(D.portraits||[]),...additionalPortraits];
  return authorRoster(author,id).map(name=>{
   const p=pool.find(p=>p.aliases.some(a=>normalize(a)===normalize(name)));
-  return p?{...p,displayName:name}:{name,displayName:name,status:'pending',source:normalize(name)==='amos tversky'?'https://www.macfound.org/fellows/class-of-november-1984/amos-tversky':''};
+  return p?{...p,displayName:name}:{name,displayName:name,status:'pending',source:({'amos tversky':'https://www.macfound.org/fellows/class-of-november-1984/amos-tversky','marc melitz':'https://www.economics.harvard.edu/people/marc-melitz','william baumol':'https://www.stern.nyu.edu/experience-stern/about/departments-centers-initiatives/academic-departments/economics/people/memoriam/william-j-baumol'})[normalize(name)]||''};
  });
 }
 function initials(name){return name.split(/\s+/).filter(Boolean).map(x=>x.replace(/[^\p{L}]/gu,'')[0]||'').filter(Boolean).slice(0,3).join('').toUpperCase()}
