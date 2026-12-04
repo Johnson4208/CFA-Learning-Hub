@@ -28,13 +28,19 @@ async function main(){
   assert.equal(await research.locator('.er-category-list button[data-cat]').count(),13);
   assert.equal(await research.locator('.er-browse').count(),1);
   assert.equal(await research.locator('[data-save]').count(),0);
-  assert.equal(await research.locator('.er-browse-grid .er-result').count(),6);
+  assert.equal(await research.locator('.er-browse-grid .er-result').count(),196,'all topics before search interaction');
   if(viewport.width>=1200){
     const scrollbars=await research.locator('.er-category-list,.er-results-list,.er-content,.er-side-stack').evaluateAll(els=>els.map(el=>({width:getComputedStyle(el,'::-webkit-scrollbar').width,button:getComputedStyle(el,'::-webkit-scrollbar-button').display,track:getComputedStyle(el,'::-webkit-scrollbar-track').backgroundColor,overflow:getComputedStyle(el).overflowY})));
     assert.equal(scrollbars.length,3);
     for(const bar of scrollbars){assert.equal(bar.width,'6px');assert.equal(bar.button,'none');assert.equal(bar.track,'rgba(0, 0, 0, 0)');assert.ok(['auto','scroll'].includes(bar.overflow))}
   }
   const chooseCategory=async id=>{const target=research.locator('.er-category-list [data-cat="'+id+'"]');if(!await target.isVisible())await research.locator('[data-toggle-categories]').click();await target.click()};
+  await search.focus();
+  assert.equal(await research.locator('.er-browse-grid .er-result').count(),196,'focus does not change results');
+  await chooseCategory('micro');
+  assert.equal(await research.locator('.er-browse-grid .er-result').count(),23);
+  await chooseCategory('all');
+  assert.equal(await research.locator('.er-browse-grid .er-result').count(),196);
   await search.fill('ly thuyet trien vong');
   assert.equal(await research.locator('[data-save]').count(),0);
   await research.locator('.er-result[data-topic="prospect"]').click();
@@ -53,6 +59,10 @@ async function main(){
   await research.locator('[data-save="prospect"]').click();
   assert.ok(!(await research.locator('[data-save="prospect"]').count()));
   await chooseCategory('all');
+  await search.fill('monopoly');
+  assert.ok(await research.locator('.er-browse-grid .er-result').count()<196);
+  await search.fill('');
+  assert.equal(await research.locator('.er-browse-grid .er-result').count(),196,'clearing search restores all');
   await search.fill('monopoly');
   await research.locator('.er-result[data-topic="monopoly"]').click();
   if(viewport.width>=1200)assert.equal(await research.locator('.er-content').evaluate(el=>el.scrollTop),0,'selected topic starts at top');
@@ -103,6 +113,7 @@ async function main(){
   await nav.click();
   await research.locator('.er-browse').waitFor({state:'visible'});
   assert.equal(await research.locator('[data-save]').count(),0,'return to Research chooser');
+  assert.equal(await research.locator('.er-browse-grid .er-result').count(),196,'all topics on reentry');
   assert.deepEqual(errors,[],'browser page errors at '+viewport.width);
   console.log('PASS real Chromium '+viewport.width+' × '+viewport.height);
   await page.close();
