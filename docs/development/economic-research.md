@@ -50,6 +50,7 @@ Status: development roadmap 70/70 completed; final module logic and browser test
 - Prior batch activation commits: 65 c217094f37e9983cfa79e91f65ff97551c30557f (tests only); 66 775bc2371ac108e73d6fc95e865a692d8f124ac4; 67 ed3b75b1ad694e4eeccf8e28223d89e7824893fb; 68 cfd92f607aa2950465fd6e50cc72a506ec0006be; 69 e2362f6933904012b60918a75042bdd939dc8cbb.
 - Branch sync: PR #4 (master -> feature/economic-research, not production), merged as 1da9bc7d52888c7488e4ec7b0b534c8551fa9efd. Verified behind_by=0 before checkpoint creation; retained branch-only .github/workflows/economic-research-production-check.yml.
 - That existing read-only verification workflow pins old release 88d66ab; it is not evidence of Batch 70 deployment. Do not merge it into production automatically.
+- Additional concurrent sync: PR #5 merged as 94497f685b109cef7ebc9b0ddb0c4a11fbd28d05, incorporating master 17e33003a8b56f49c2453171ce0817c7c60920e8 (Curriculum Batch 98). The Research release remains Batch 70; no other module was edited by this checkpoint.
 - No production merge or deployment was performed by this checkpoint. Latest checkpoint commit can be obtained from this file's Git history.
 
 ## Next Action / Acceptance
