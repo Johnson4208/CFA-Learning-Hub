@@ -2,7 +2,7 @@
 (function(){'use strict';if(window.CFA_LEVEL2_TIMESERIES)return;const D={
   "id": "l2-time-series-foundations",
   "level": "II",
-  "batch": 105,
+  "batch": 106,
   "scopeStatus": "2027-official-outcome-mapping-pending",
   "title": "Level II · Chuỗi thời gian, tính dừng và dự báo|Level II · Time series, stationarity and forecasting",
   "sections": [
@@ -45,6 +45,36 @@
       "id": "l2ts-s8",
       "title": "Residual, holdout và lựa chọn có trách nhiệm|Residuals, holdouts and a defensible choice",
       "text": "Đánh giá phần residual còn dự đoán được qua thời gian, không chỉ fit cao. Residual autocorrelation gợi ý dynamics còn thiếu; không reject một kiểm định không chứng minh model đúng. Chia dữ liệu theo thời gian và dùng expanding/rolling origins phù hợp quyết định. Mỗi lần refit chỉ dùng thông tin đã có ở origin; preprocessing như chuẩn hóa cũng phải fit trên training. So RMSE trên cùng target, cùng horizon và cùng tập ngày đánh giá; RMSE có đơn vị target, nhạy với errors lớn. Một model thắng bốn forecasts là bằng chứng rất hạn chế: xét downside, uncertainty, structural breaks và chi phí vận hành. Nếu tối ưu mean cash budget khác quantile thanh khoản, phải chọn loss phù hợp mục đích.|Check remaining time-predictable residual structure rather than fit alone. Residual autocorrelation suggests missing dynamics; failure to reject a test does not validate a model. Use chronological splits and expanding or rolling origins suited to the decision. Every refit and preprocessing step must use only information available at its origin. Compare RMSE on identical targets, horizons and evaluation dates; it has target units and emphasizes large errors. Winning on four forecasts is limited evidence: examine downside, uncertainty, structural breaks and operating costs. Mean cash budgeting and liquidity quantiles require losses aligned with their distinct decisions."
+    },
+    {
+      "id": "l2ts-s9",
+      "title": "Tách kiểm tra mean khỏi kiểm tra variance|Separate mean and variance diagnostics",
+      "text": "Residual autocorrelation hỏi còn cấu trúc tuyến tính theo thời gian sau khi fit mean model hay không. Ljung–Box xét một nhóm lags; khi tính p-value phải dùng điều chỉnh degrees of freedom phù hợp model đã fit. Ví dụ ARMA với p1,q1 và8 lags thường dùng6 bậc tự do trong cách triển khai chuẩn, không phải8. Kiểm nhiều lag riêng rồi chọn p-value nhỏ nhất làm tăng nguy cơ kết luận sai. Không reject nhóm lag đã chọn không chứng minh residual độc lập, normal hoặc variance không đổi. Xem cả squared residuals: mean có thể khó dự đoán trong khi cường độ biến động có persistence. Chẩn đoán mean và variance phục vụ hai quyết định khác nhau: forecast giá trị và đánh giá độ bất định.|Residual autocorrelation asks whether linear time structure remains after fitting the mean. Ljung–Box examines a group of lags; its p-value needs a degrees-of-freedom adjustment appropriate to the fitted model. For ARMA p1,q1 and8 tested lags, the usual implementation uses6 degrees of freedom rather than8. Searching many individual lags for the smallest p-value raises false-positive risk. Non-rejection at selected lags proves neither independence, normality nor constant variance. Inspect squared residuals too: the mean may be difficult to predict while volatility remains persistent. Mean and variance diagnostics support distinct decisions: forecasting a value and assessing uncertainty."
+    },
+    {
+      "id": "l2ts-s10",
+      "title": "Mùa vụ: hai bước không dùng tương lai|Seasonality: two steps without future actuals",
+      "text": "Dùng model quý đã học, origin t biết Yt20,Yt−3=10,Yt−2=12. Forecast bước1 là13. Forecast bước2 tại cùng origin dùng13 làm lag gần nhất nhưng seasonal input là Yt−2 bằng12, vẫn đã biết: kết quả9,9. Không giữ seasonal input10 cho cả hai bước và không dùng actual t+1 chưa xuất hiện. Dự báo xa hơn có thể cần dùng một seasonal value cũng là forecast; ghi rõ lịch thời gian trước recursion. So với seasonal-naive benchmark và kiểm residual lag4, lag8; thêm lag4 không tự chứng minh seasonality đã xử lý hết. Structural break như mở chuỗi cửa hàng mới có thể cần model mới hoặc điều chỉnh judgement có ghi căn cứ.|For the quarterly model, origin t knows Yt20,Yt−3=10 and Yt−2=12. Step1 forecasts13. Step2 from the same origin uses13 for the recent lag and the available seasonal input Yt−2=12, giving9.9. Do not reuse seasonal input10 at both steps or insert the unknown actual at t+1. Longer forecasts may eventually need forecast seasonal inputs; draw the time calendar before recursion. Compare a seasonal-naive benchmark and inspect residual lag4/lag8; adding lag4 does not prove all seasonality resolved. A structural break such as opening a new store network may require a new model or a documented judgment adjustment."
+    },
+    {
+      "id": "l2ts-s11",
+      "title": "ARCH: dự báo độ bất định, không phải alpha|ARCH forecasts uncertainty rather than alpha",
+      "text": "Viết return bằng conditional mean cộng innovation e. ARCH(1) mô hình hóa variance innovation kỳ tới h bằng một mức nền dương ω cộng α nhân squared innovation gần nhất; e không phải raw return nếu mean model có giá trị khác0. Với returns dạng decimal, e0,02 là shock2%, bình phương bằng0,0004. Cho ω0,0001 và α0,6, forecast variance0,00034, forecast standard deviation khoảng1,8439%. Không gọi0,00034 là volatility0,034% mà bỏ bước căn. Hai shocks trái dấu cùng độ lớn có cùng forecast theo ARCH đối xứng; model này chưa mô tả leverage asymmetry. Volatility dự báo tăng không cho biết hướng return tăng hay giảm và chưa tự tạo tín hiệu alpha.|Write a return as a conditional mean plus innovation e. ARCH(1) models next-period innovation variance h as a positive baseline ω plus α times the latest squared innovation; e is not the raw return when the mean forecast is nonzero. With decimal returns, e0.02 is a2% shock, whose square is0.0004. Given ω0.0001 and α0.6, forecast variance is0.00034 and standard deviation about1.8439%. Do not label0.00034 a0.034% volatility and omit the square root. Equal-size opposite-sign shocks produce identical forecasts in symmetric ARCH; leverage asymmetry is not modeled here. Higher forecast volatility identifies neither return direction nor alpha."
+    },
+    {
+      "id": "l2ts-s12",
+      "title": "Variance nhiều kỳ và giới hạn dùng cho risk|Multi-step variance and risk limits",
+      "text": "Để dự báo h ở t+2 tại origin t, innovation t+1 chưa biết; thay squared innovation tương lai bằng conditional expectation của nó, là h forecast t+1 theo model. Với ω0,0001,α0,6 và h bước1 là0,00034, bước2 bằng0,000304. Nếu ω>0,0≤α<1 và innovation chuẩn hóa có conditional mean0 và conditional second moment1 theo quá khứ, unconditional variance hữu hạn là0,00025; đây là giới hạn dài hạn, không phải variance hai kỳ. Forecast innovation variance ở một ngày tương lai khác variance cumulative return nhiều ngày. Muốn cộng daily variances phải xét covariance, mean dynamics và target; không máy móc nhân một daily volatility với căn horizon khi volatility thay đổi. VaR/expected shortfall còn cần phân phối tail và giả định; ARCH không tự cung cấp chúng.|At origin t, the t+1 innovation is unknown when forecasting h at t+2. Replace its square with its model-implied conditional expectation, the step1 variance forecast. With ω0.0001,α0.6 and step1 h0.00034, step2 h is0.000304. Under ω>0,0≤α<1 and standardized innovations with conditional mean0 and conditional second moment1 given the past, finite unconditional variance is0.00025: a long-run limit rather than the two-step variance. Future-date innovation variance differs from variance of a multi-day cumulative return. Adding daily variances requires attention to covariance, mean dynamics and the target; do not mechanically scale one daily volatility by the square root of horizon under changing volatility. VaR/expected shortfall also need tail-distribution assumptions, not supplied by ARCH alone."
+    },
+    {
+      "id": "l2ts-s13",
+      "title": "Cointegration: kiểm quan hệ mức đúng cách|Cointegration: assess a level relationship properly",
+      "text": "Trong thiết lập hai chuỗi I(1), cointegration nghĩa là có một tổ hợp tuyến tính không tầm thường dừng. Correlation cao, R² đẹp hoặc hai chuỗi cùng trend chưa chứng minh điều này. Engle–Granger hai bước ước lượng quan hệ mức rồi kiểm tính dừng residual; null của kiểm cointegration là không có cointegration. Residual từ quan hệ đã ước lượng cần reference distribution phù hợp, không dùng critical value ADF univariate thông thường như thể coefficients đã biết. Kiểm deterministic terms, lag selection, integration order và structural breaks. Không reject không chứng minh không tồn tại quan hệ; reject cũng chưa chứng minh quan hệ causal, coefficients ổn định hoặc có trading profit. Phải giữ data/hedge ratio point-in-time khi backtest.|For two I(1) series, cointegration means a nontrivial linear combination is stationary. High correlation, strong R² or a shared trend does not establish it. Two-step Engle–Granger estimates a level relationship and tests the residual for stationarity; its null is no cointegration. Residuals from an estimated relationship require an appropriate reference distribution, rather than ordinary univariate ADF critical values as though coefficients were known. Check deterministic terms, lag selection, integration order and breaks. Non-rejection does not prove no relationship exists; rejection establishes neither causality, stable coefficients nor trading profit. Keep data and hedge-ratio estimates point-in-time in backtests."
+    },
+    {
+      "id": "l2ts-s14",
+      "title": "Error correction và memo quyết định|Error correction and the decision memo",
+      "text": "Một model error-correction nối biến động ngắn hạn với độ lệch khỏi quan hệ dài hạn. Ví dụ spread S=Y−2−1,5X, quan sát Y154,X100 cho S2. Với conditional mean thay đổi Y là−0,2×S cộng0,5×thay đổi X, scenario ΔX4 cho1,6. Thành phần correction bằng−0,4, không phải−2 hoặc toàn thay đổi1,6. λ âm ở phương trình Y minh họa điều chỉnh khi Y đang cao tương đối, nhưng stability của hệ hai biến còn phụ thuộc phương trình X và các dynamics khác. Một λ âm riêng chưa chứng minh cointegration hoặc thời gian đóng spread. Memo phải phân biệt: diagnostics mean, diagnostics variance, unit-root/cointegration evidence, forecast scenario, execution costs và các trigger dừng model. Chưa đủ evidence thì ghi rõ chưa chọn được winner.|An error-correction model links short-run changes to deviation from a long-run relationship. For spread S=Y−2−1.5X, Y154 and X100 give S2. A conditional mean change in Y of−0.2×S plus0.5×change in X gives1.6 when scenario ΔX4. The correction component is−0.4, neither−2 nor the full1.6 change. Negative λ in the Y equation illustrates adjustment when Y is relatively high, but joint-system stability also depends on the X equation and other dynamics. One negative λ establishes neither cointegration nor a spread-closing time. Separate mean/variance diagnostics, unit-root/cointegration evidence, scenario forecasts, execution costs and stop triggers in the memo. State when the evidence cannot select a winner."
     }
   ],
   "formulas": [
@@ -137,6 +167,66 @@
       "trap": "Không chia H trừ số tham số như residual variance fit trong mẫu.|Do not use H minus fitted parameters as for in-sample residual variance.",
       "c": "quantitative",
       "u": "l2-time-series-foundations"
+    },
+    {
+      "id": "l2ts-season-two",
+      "name": "Seasonal forecast hai kỳ cùng origin|Two-step seasonal forecast at one origin",
+      "eq": "Yhat_{t+2}=c+φ×Yhat_{t+1}+θ×Y_{t−2}",
+      "vars": "Model Yt có lag1 và lag4; c intercept, φ lag1 slope, θ lag4 slope. Tại origin t, Yt−2 đã biết; innovations mean0 có điều kiện.|The Yt model has lags1/4; c intercept, φ lag1 slope, θ lag4 slope. Yt−2 is available at origin t; innovations have zero conditional mean.",
+      "example": "1+0,5×13+0,2×12=9,9.|1+0.5×13+0.2×12=9.9.",
+      "trap": "Không dùng Yt−3 lần nữa hoặc actual t+1 chưa biết.|Do not reuse Yt−3 or use an unknown t+1 actual.",
+      "c": "quantitative",
+      "u": "l2-time-series-foundations"
+    },
+    {
+      "id": "l2ts-arch-one",
+      "name": "Variance ARCH(1) một bước|One-step ARCH(1) variance",
+      "eq": "h_{t+1}=ω+α×e_t²",
+      "vars": "h: conditional innovation variance; ω>0 baseline; α≥0 shock coefficient; et innovation đã quan sát từ mean model. Return dùng decimal.|h conditional innovation variance; ω>0 baseline; α≥0 shock coefficient; et observed innovation from the mean model. Returns use decimals.",
+      "example": "ω0,0001,α0,6,et0,02 cho h0,00034; căn h≈0,0184391.|ω0.0001,α0.6,et0.02 give h0.00034; its square root≈0.0184391.",
+      "trap": "Variance có đơn vị return bình phương; volatility cần căn, rồi nhân100 để ra%.|Variance has squared-return units; volatility needs the square root, then multiply100 for percent.",
+      "c": "quantitative",
+      "u": "l2-time-series-foundations"
+    },
+    {
+      "id": "l2ts-arch-two",
+      "name": "Variance ARCH hai bước tại origin t|Two-step ARCH variance at origin t",
+      "eq": "hhat_{t+2}=ω+α×hhat_{t+1}",
+      "vars": "hhat: conditional forecasts tại cùng origin; ω,α từ ARCH(1). Kỳ vọng squared future innovation bằng future conditional variance theo mean/variance model phù hợp.|hhat conditional forecasts at the same origin; ω,α from ARCH(1). Expected squared future innovation equals its variance forecast under the maintained mean/variance model.",
+      "example": "0,0001+0,6×0,00034=0,000304.|0.0001+0.6×0.00034=0.000304.",
+      "trap": "Đây là variance innovation tại ngày t+2, không phải variance tổng return hai ngày.|This is innovation variance at t+2, not variance of a cumulative two-day return.",
+      "c": "quantitative",
+      "u": "l2-time-series-foundations"
+    },
+    {
+      "id": "l2ts-arch-mean",
+      "name": "Unconditional variance ARCH(1)|ARCH(1) unconditional variance",
+      "eq": "hbar=frac(ω;1−α)",
+      "vars": "hbar: unconditional variance hữu hạn khi model ổn định second moment; ω>0,0≤α<1, innovation chuẩn hóa conditional mean0 và conditional second moment1 theo quá khứ.|hbar finite unconditional variance under second-moment stability; ω>0,0≤α<1, standardized innovations have conditional mean0 and conditional second moment1 given the past.",
+      "example": "0,0001/(1−0,6)=0,00025.|0.0001/(1−0.6)=0.00025.",
+      "trap": "Không bảo đảm fourth moment hữu hạn hoặc mean model đúng; α≥1 không dùng stationary variance này.|This guarantees neither a finite fourth moment nor a valid mean model; do not use this stationary variance for α≥1.",
+      "c": "quantitative",
+      "u": "l2-time-series-foundations"
+    },
+    {
+      "id": "l2ts-spread",
+      "name": "Độ lệch quan hệ dài hạn giả định|Deviation from an assumed long-run relationship",
+      "eq": "S_t=Y_t−a−b×X_t",
+      "vars": "a intercept,b coefficient của quan hệ mức; St độ lệch. Cointegration phải được xác minh riêng, không suy từ phép tính này.|a intercept,b coefficient of the level relationship; St deviation. Cointegration needs separate evidence, not merely this calculation.",
+      "example": "Y154,a2,b1,5,X100 cho S2.|Y154,a2,b1.5,X100 give S2.",
+      "trap": "Residual/spread nhỏ trong mẫu chưa chứng minh stationary hay tradable.|A small in-sample residual/spread does not establish stationarity or tradability.",
+      "c": "quantitative",
+      "u": "l2-time-series-foundations"
+    },
+    {
+      "id": "l2ts-ecm",
+      "name": "Conditional mean change trong ECM minh họa|Conditional mean change in an illustrative ECM",
+      "eq": "ΔYhat_t=λ×S_{t−1}+γ×ΔX_t",
+      "vars": "λ: adjustment coefficient trong phương trình Y; St−1: prior spread, đã biết; γ: short-run slope; ΔXt là scenario đầu vào, không tự biết trước. Ví dụ bỏ intercept/lags khác theo giả định.|λ adjustment coefficient in the Y equation; St−1 prior known spread; γ short-run slope; ΔXt is a scenario input, not automatically known in advance. The example assumes no other intercept/lags.",
+      "example": "λ−0,2,S2,γ0,5,scenarioΔX4 cho1,6; correction riêng−0,4.|λ−0.2,S2,γ0.5,scenarioΔX4 give1.6; correction alone is−0.4.",
+      "trap": "Một coefficient âm không chứng minh hệ ổn định hoặc causal; ΔX chưa biết thì forecast có điều kiện theo scenario.|One negative coefficient does not establish joint-system stability or causality; unknown ΔX makes this scenario-conditional.",
+      "c": "quantitative",
+      "u": "l2-time-series-foundations"
     }
   ],
   "cases": [
@@ -163,6 +253,24 @@
       "title": "Seasonal model hay benchmark đơn giản?|Seasonal model or simpler benchmark?",
       "facts": "Doanh thu quý: model B có c1,lag1 coefficient0,5,lag4 coefficient0,2; tại origin t biết Yt20 và Yt−3=10. Bốn errors ngoài mẫu cùng target/horizon/dates: A=[1,−1,2,−2],B=[0,0,3,−3]. Cả hai được fit/chọn trước test. Tính forecast B và RMSE, chọn cách trình bày kết quả cho CFO.|Quarterly revenue:model B has c1,lag1 coefficient0.5,lag4 coefficient0.2; origin t has Yt20 and Yt−3=10. Four out-of-sample errors on identical target/horizon/dates:A=[1,−1,2,−2],B=[0,0,3,−3]. Both were fitted/selected before the test. Compute B forecast/RMSE and present findings to the CFO.",
       "answer": "Forecast B13; RMSE A≈1,58114, B≈2,12132 nên A có squared forecast loss nhỏ hơn trên test nhỏ này. B có hai dự báo đúng hẳn nhưng hai errors lớn làm RMSE xấu hơn. Chưa suy ra A thắng mọi quý: chỉ bốn điểm, có seasonality/regime risk và chi phí nghiệp vụ. Giữ A làm benchmark, khảo sát nhiều rolling origins và tail errors; không sửa B sau xem test rồi gọi test ấy độc lập. Nếu CFO quan tâm downside liquidity, so thêm loss phù hợp cash buffer.|B forecasts13; A RMSE≈1.58114 versus B≈2.12132, so A has lower squared forecast loss on this small test. B has two exact forecasts but larger other errors. This is not an all-quarter guarantee: four observations leave seasonal/regime and operating-cost uncertainty. Retain A as a benchmark, examine more rolling origins and tail errors; modifying B after viewing this test forfeits independence. Downside-liquidity decisions need a cash-buffer-appropriate loss as well."
+    },
+    {
+      "id": "l2ts-case5",
+      "title": "Mean ổn nhưng risk budget tăng?|Stable mean but a higher risk budget?",
+      "facts": "Model daily return có residual Ljung–Box p0,40 ở lags đã chọn; kiểm ARCH p0,02, alpha0,05. Cho mean model đúng, shock cuối2% dạng decimal0,02; ARCH ω0,0001,α0,6. A giữ variance cố định để đơn giản; B forecast ARCH và validate; C thêm AR lag để tăng expected return. Tính variance/volatility một bước, variance hai bước và dài hạn rồi đề xuất kế hoạch.|Daily-return model residual Ljung–Box p0.40 at selected lags; ARCH-test p0.02, alpha0.05. Assume a valid mean model, latest2% shock as decimal0.02; ARCH ω0.0001,α0.6. A retains constant variance for simplicity; B forecasts ARCH with validation; C adds an AR lag to increase expected return. Compute one-step variance/volatility, two-step and long-run variance, then propose a plan.",
+      "answer": "Không reject null không có residual autocorrelation tại các lags đã chọn; reject no-ARCH null theo p được cho. h1=0,00034, sigma≈1,8439089%; h2=0,000304; unconditional0,00025. Chọn B làm candidate kiểm ngoài mẫu về variance/risk; chưa đủ forecast errors để tuyên bố B tốt nhất. A có thể là benchmark hữu ích và thắng khi estimates ARCH không ổn định. C cần evidence về mean, không suy từ squared residuals. Forecast volatility tăng chưa định hướng return hoặc tự quyết position size; còn constraints, tails, costs và uncertainty.|Do not reject the null of no residual autocorrelation at tested lags; reject the no-ARCH null using the supplied p-value. h1=0.00034,sigma≈1.8439089%;h2=0.000304;unconditional0.00025. B is a candidate for out-of-sample variance/risk validation, not a proven winner without forecast errors. A remains a useful benchmark and may win with unstable ARCH estimates. C needs mean evidence, not squared-residual dependence. Higher volatility identifies neither return direction nor automatic position size; consider constraints, tails, costs and uncertainty."
+    },
+    {
+      "id": "l2ts-case6",
+      "title": "Bản kế hoạch forecast quý đã khóa|A frozen quarterly forecast plan",
+      "facts": "Dùng c1,φ0,5,θ0,2,origin t biết Yt20,Yt−3=10,Yt−2=12. Báo cáo A tính bước1=13 rồi dùng seasonal10 tiếp cho bước2; B dùng seasonal12; C chờ actual t+1 rồi tính bước2 nhưng ghi cùng origin t. Chọn kế hoạch phù hợp yêu cầu phải ra hai forecast ngay hôm nay; sau đó đặt kiểm tra bổ sung.|Use c1,φ0.5,θ0.2,with origin t observations Yt20,Yt−3=10,Yt−2=12. A forecasts step1=13 and reuses seasonal10 for step2; B uses seasonal12; C waits for the t+1 actual but labels the forecast as origin t. Choose a plan when both forecasts are required today and specify further checks.",
+      "answer": "B cho hai forecast13 và9,9. A cho9,5 do dùng sai seasonal date; C là updated-origin forecast hợp lệ nếu ghi đúng origin nhưng không đáp ứng yêu cầu ban đầu. Ghi bảng ngày của từng input, backtest cùng origin/horizon và so seasonal naive. Chưa biết coefficients estimated uncertainty, residual autocorrelation hoặc structural break nên chưa phê duyệt toàn bộ model chỉ từ phép tính đúng.|B gives forecasts13 and9.9. A gives9.5 from the wrong seasonal date. C can be a valid updated-origin forecast when labeled correctly, but does not meet the original requirement. Record dates for every input, backtest matched origins/horizons and compare seasonal naive. Correct arithmetic alone does not approve the model without coefficient uncertainty, residual and structural-break checks."
+    },
+    {
+      "id": "l2ts-case7",
+      "title": "Spread nhỏ có đủ để giao dịch?|Is a small spread enough to trade?",
+      "facts": "Hai chuỗi được giả định I(1), quan hệ estimate Y=2+1,5X+S. Latest Y154,X100; Engle–Granger p0,04 trong specification được cung cấp, alpha0,05. ECM scenario ΔYhat=−0,2Sprev+0,5ΔX; prior spread2,scenarioΔX4. A trade ngay vì correlation cao; B kiểm point-in-time relationship, stability và execution; C difference hai series và bỏ hoàn toàn long-run term. Hãy tính và cân nhắc.|Assume two I(1) series with estimated relationship Y=2+1.5X+S. Latest Y154,X100; supplied Engle–Granger p0.04 for the chosen specification, alpha0.05. ECM scenario ΔYhat=−0.2Sprev+0.5ΔX,with prior spread2 and scenarioΔX4. A trades immediately for high correlation; B checks point-in-time stability/execution; C differences both and drops the long-run term. Compute and assess.",
+      "answer": "S2; conditional ΔY1,6 gồm correction−0,4 và short-run2. Reject no-cointegration null trong specification đã cho, không xác nhận causal hoặc profit. B là quy trình có căn cứ; cần holdout, costs, borrow availability, hedge ratio và breaks. C có thể phù hợp nếu cointegration không được hỗ trợ hoặc model levels không đáng tin, nhưng nếu cointegration có cơ sở thì bỏ long-run term có thể mất thông tin. ScenarioΔX4 không phải forecastX đã chứng minh. Một λ âm không xác nhận hệ hai phương trình ổn định.|S2;conditional ΔY1.6 combines correction−0.4 and short-run2. Reject the no-cointegration null in the supplied specification, without establishing causality/profit. B is a defensible process requiring holdouts,costs,borrow availability,hedge ratios and breaks. C can suit unsupported cointegration or unreliable levels, but dropping a supported long-run term may discard information. ScenarioΔX4 is not a validated X forecast. One negative λ does not establish joint-system stability."
     }
   ],
   "questions": [
@@ -333,6 +441,150 @@
       "correct": 1,
       "explanation": "Không biến bằng chứng test nhỏ thành guarantee.|Do not turn a small test into a guarantee.",
       "type": "application"
+    },
+    {
+      "id": "l2ts-q15",
+      "question": "c1,φ0,5,θ0,2,Yhat1=13,Yt−2=12. Seasonal two-step?|c1,φ0.5,θ0.2,Yhat1=13,Yt−2=12. Seasonal two-step?",
+      "options": [
+        "9,5|9.5",
+        "13|13",
+        "9,9|9.9"
+      ],
+      "correct": 2,
+      "explanation": "1+0,5×13+0,2×12.|1+0.5×13+0.2×12.",
+      "type": "numerical"
+    },
+    {
+      "id": "l2ts-q16",
+      "question": "ARCH ω0,0001,α0,6,e0,02. One-step variance?|ARCH ω0.0001,α0.6,e0.02. One-step variance?",
+      "options": [
+        "0,00034|0.00034",
+        "0,00025|0.00025",
+        "0,0121|0.0121"
+      ],
+      "correct": 0,
+      "explanation": "Bình phương decimal shock trước nhânα.|Square the decimal shock before multiplying by α.",
+      "type": "numerical"
+    },
+    {
+      "id": "l2ts-q17",
+      "question": "h0,00034. Volatility ở đơn vị phần trăm?|h0.00034. Volatility in percent?",
+      "options": [
+        "0,0184391|0.0184391",
+        "1,8439088915|1.8439088915",
+        "0,034|0.034"
+      ],
+      "correct": 1,
+      "explanation": "Căn variance rồi nhân100.|Take square root of variance,then multiply100.",
+      "type": "numerical"
+    },
+    {
+      "id": "l2ts-q18",
+      "question": "ARCH ω0,0001,α0,6,hhat1=0,00034. hhat2?|ARCH ω0.0001,α0.6,hhat1=0.00034. hhat2?",
+      "options": [
+        "0,00034|0.00034",
+        "0,00068|0.00068",
+        "0,000304|0.000304"
+      ],
+      "correct": 2,
+      "explanation": "Future squared innovation được thay bằng conditional variance forecast.|Replace the future squared innovation with its conditional variance forecast.",
+      "type": "numerical"
+    },
+    {
+      "id": "l2ts-q19",
+      "question": "ARCH ω0,0001,α0,6,stable second moment. Unconditional variance?|ARCH ω0.0001,α0.6,stable second moment. Unconditional variance?",
+      "options": [
+        "0,00025|0.00025",
+        "0,0001|0.0001",
+        "0,00034|0.00034"
+      ],
+      "correct": 0,
+      "explanation": "ω chia1−α.|ω divided by1−α.",
+      "type": "numerical"
+    },
+    {
+      "id": "l2ts-q20",
+      "question": "Spread Y−2−1,5X;Y154,X100. S?|Spread Y−2−1.5X;Y154,X100. S?",
+      "options": [
+        "−2|-2",
+        "2|2",
+        "4|4"
+      ],
+      "correct": 1,
+      "explanation": "154−2−150.|154−2−150.",
+      "type": "numerical"
+    },
+    {
+      "id": "l2ts-q21",
+      "question": "ECM conditional ΔY=−0,2×S+0,5×ΔX;S2,scenarioΔX4. ΔY?|ECM conditional ΔY=−0.2×S+0.5×ΔX;S2,scenarioΔX4. ΔY?",
+      "options": [
+        "−0,4|-0.4",
+        "2|2",
+        "1,6|1.6"
+      ],
+      "correct": 2,
+      "explanation": "Correction−0,4 cộng short-run2.|Correction−0.4 plus short-run2.",
+      "type": "numerical"
+    },
+    {
+      "id": "l2ts-q22",
+      "question": "Ljung–Box ở8 lags,ARMA p1,q1,usual model_df=p+q. Test df?|Ljung–Box8 lags,ARMA p1,q1,usual model_df=p+q. Test df?",
+      "options": [
+        "6|6",
+        "2|2",
+        "8|8"
+      ],
+      "correct": 0,
+      "explanation": "8 trừ2 model degrees of freedom.|8 minus2 model degrees of freedom.",
+      "type": "numerical"
+    },
+    {
+      "id": "l2ts-q23",
+      "question": "Residual LB p0,40 và ARCH p0,02,alpha0,05. Diễn giải?|Residual LB p0.40 and ARCH p0.02,alpha0.05. Interpretation?",
+      "options": [
+        "ARCH chứng minh expected return tăng|ARCH proves expected returns rise",
+        "Chưa reject null không có residual autocorrelation; variance dynamics cần xem lại|Do not reject the null of no residual autocorrelation; reconsider variance dynamics",
+        "Mean/variance đều đã được chứng minh đúng|Both mean and variance are proved correct"
+      ],
+      "correct": 1,
+      "explanation": "Hai test hỏi hai cấu trúc khác nhau; non-rejection không chứng minh model.|The tests address different structures; non-rejection does not validate the model.",
+      "type": "application"
+    },
+    {
+      "id": "l2ts-q24",
+      "question": "Trong ARCH(1) đối xứng, shock+2% so với−2% cùng mean model?|In symmetric ARCH(1),compare+2% versus−2% shocks under the same mean model?",
+      "options": [
+        "Shock dương luôn tăng expected return|Positive shocks always raise expected return",
+        "Shock âm luôn cho variance thấp hơn|Negative shocks always imply lower variance",
+        "Cùng forecast variance do cùng squared shock|Same variance forecast because squared shocks match"
+      ],
+      "correct": 2,
+      "explanation": "Mô hình này không có sign asymmetry.|This model has no sign asymmetry.",
+      "type": "application"
+    },
+    {
+      "id": "l2ts-q25",
+      "question": "Kiểm residual từ estimated cointegrating equation cần gì?|What is needed when testing residuals of an estimated cointegrating equation?",
+      "options": [
+        "Cointegration-specific reference và kiểm I(1)/deterministic terms|Cointegration-specific reference and I(1)/deterministic-term checks",
+        "Chỉ Pearson correlation cao|Only high Pearson correlation",
+        "OLS t critical chuẩn thay cho mọi test|Ordinary OLS t critical values for every test"
+      ],
+      "correct": 0,
+      "explanation": "Estimation ở bước đầu thay distribution của residual-based test.|First-stage estimation changes the residual-test reference distribution.",
+      "type": "application"
+    },
+    {
+      "id": "l2ts-q26",
+      "question": "Engle–Granger p0,04,alpha0,05 trong specification đã cho. Kết luận?|Engle–Granger p0.04,alpha0.05 under the supplied specification. Conclusion?",
+      "options": [
+        "Chứng minh X gây Y|Prove X causes Y",
+        "Reject no-cointegration null; vẫn cần stability và execution checks|Reject no-cointegration null; still check stability and execution",
+        "Bảo đảm profit nếu spread khác0|Profit is guaranteed for nonzero spreads"
+      ],
+      "correct": 1,
+      "explanation": "Cointegration evidence không đồng nghĩa causal hay tradable profit.|Cointegration evidence is not causality or tradable profit.",
+      "type": "application"
     }
   ],
   "refs": [
@@ -355,6 +607,18 @@
     [
       "statsmodels ·ADF specification and unit-root inference",
       "https://www.statsmodels.org/stable/generated/statsmodels.tsa.stattools.adfuller.html"
+    ],
+    [
+      "statsmodels ·residual Ljung–Box and model degrees of freedom",
+      "https://www.statsmodels.org/stable/generated/statsmodels.stats.diagnostic.acorr_ljungbox.html"
+    ],
+    [
+      "arch ·conditional variance forecasting",
+      "https://arch.readthedocs.io/en/latest/univariate/forecasting.html"
+    ],
+    [
+      "statsmodels ·Engle–Granger assumptions/null/reference distribution",
+      "https://www.statsmodels.org/stable/generated/statsmodels.tsa.stattools.coint.html"
     ]
   ]
 };
