@@ -244,23 +244,24 @@ function details(x){
 function prizeTopics(p){return [...new Set([p.topic,...(Array.isArray(p.relatedTopics)?p.relatedTopics:[])])].map(topic).filter(Boolean)}
 
 
+
 function nobelTabs(p,active){
- return [['overview',L('Research overview|Tổng quan nghiên cứu')],...prizeTopics(p).map(x=>[x.id,L(x.title)]),['sources',L('Sources & credits|Nguồn và ghi công')]].map(([id,label])=>'<button type="button" class="er-nobel-modal-tab" data-nobel-tab="'+e(id)+'" aria-pressed="'+(id===active)+'">'+label+'</button>').join('');
+ return [['overview',L('Research overview|Tổng quan nghiên cứu')],['sources',L('Sources & credits|Nguồn và ghi công')]].map(([id,label])=>'<button type="button" class="er-nobel-modal-tab" data-nobel-tab="'+e(id)+'" aria-pressed="'+(id===active)+'">'+label+'</button>').join('');
 }
 function nobelStudy(p,active='overview'){
- const n=window.CFA_NOBEL_READING?.[p.year],topics=prizeTopics(p),x=topics.find(x=>x.id===active);
+ const n=window.CFA_NOBEL_READING?.[p.year],topics=prizeTopics(p);
  const context='<div class="er-nobel-context"><span class="er-kicker">'+L('Learning companion|Nội dung học tập bổ trợ')+'</span><p>'+L('Related theory lessons are educational interpretations, not a transcription of the prize lectures or a claim that every linked theory was awarded the prize.|Các bài học liên quan là diễn giải học tập, không phải bản chép bài giảng Nobel hoặc khẳng định mọi học thuyết liên kết đều được trao giải.')+'</p></div>';
  const para=v=>'<p>'+L(v)+'</p>';
  if(active==='sources')return paperSection('01','Official award source|Nguồn giải thưởng chính thức','<p>'+e(p.authors)+'</p><a class="er-primary-link" href="'+e(p.url)+'" target="_blank" rel="noopener noreferrer">'+L('Official Nobel source|Nguồn Nobel chính thức')+' ↗</a>')+topics.map((x,i)=>paperSection(String(i+2).padStart(2,'0'),x.title,sourceAction(x)+references(x))).join('')+portraitStrip(p.authors);
- if(x)return context+paperSection('01','Overview|Tổng quan',para(x.summary))+paperSection('02','Mechanism|Cơ chế',para(x.mechanism))+paperSection('03','Model and interpretation|Mô hình và diễn giải',formulaBlock(x)+para(x.variables))+paperSection('04','Evidence|Bằng chứng',para(x.evidence))+paperSection('05','Applications|Ứng dụng',para(x.application))+paperSection('06','Limitations|Giới hạn',para(x.criticism))+paperSection('07','Sources|Nguồn tài liệu',sourceAction(x)+references(x))+'<button type="button" class="er-save" data-topic="'+e(x.id)+'">'+L('Open full theory|Mở toàn bộ học thuyết')+' →</button>';
- return paperSection('01','Research contribution|Đóng góp nghiên cứu',para(n?.summary||p.title))+paperSection('02','How the ideas work|Cơ chế và ý nghĩa',para(n?.mechanism||''))+context+paperSection('03','Explore related research|Khám phá nghiên cứu liên quan','<div class="er-nobel-topic-grid">'+topics.map(x=>'<button type="button" class="er-nobel-topic" data-nobel-tab="'+e(x.id)+'"><strong>'+L(x.title)+'</strong><span class="er-small">'+e(x.author)+'</span><p>'+L(x.summary)+'</p><span class="er-nobel-topic-action">'+L('Read research|Đọc nghiên cứu')+'</span></button>').join('')+'</div>');
+ const part=(label,content)=>'<div class="er-nobel-continuous-part"><h4>'+L(label)+'</h4>'+content+'</div>';
+ return paperSection('01','Research contribution|Đóng góp nghiên cứu',para(n?.summary||p.title))+paperSection('02','How the ideas work|Cơ chế và ý nghĩa',para(n?.mechanism||''))+context+topics.map((x,i)=>'<div class="er-nobel-continuous" id="er-nobel-topic-'+e(x.id)+'" data-nobel-section="'+e(x.id)+'">'+paperSection(String(i+3).padStart(2,'0'),x.title,'<p class="er-small">'+e(x.author)+'</p>'+part('Overview|Tổng quan',para(x.summary))+part('Mechanism|Cơ chế',para(x.mechanism))+part('Model and interpretation|Mô hình và diễn giải',formulaBlock(x)+para(x.variables))+part('Evidence|Bằng chứng',para(x.evidence))+part('Applications|Ứng dụng',para(x.application))+part('Limitations|Giới hạn',para(x.criticism)))+'</div>').join('');
 }
 function closeNobelModal(){
  const dialog=host?.querySelector?.('.er-nobel-modal[open]');
  if(dialog)dialog.close();
 }
 function showNobelTab(dialog,p,active){
- if(!['overview','sources',...prizeTopics(p).map(x=>x.id)].includes(active))active='overview';
+ if(!['overview','sources'].includes(active))active='overview';
  dialog.dataset.nobelActive=active;
  dialog.querySelector('.er-nobel-modal-nav').innerHTML=nobelTabs(p,active);
  const body=dialog.querySelector('.er-nobel-modal-body');
@@ -274,7 +275,7 @@ function openNobelModal(year,active,trigger){
  dialog.innerHTML='<div class="er-nobel-modal-frame"><header class="er-nobel-modal-head"><div><span class="er-kicker">'+L('Nobel Research|Nghiên cứu Nobel')+' / '+e(p.year)+'</span><h2 id="er-nobel-modal-title">'+L(p.title)+'</h2><p>'+e(p.authors)+'</p></div><div class="er-nobel-modal-actions"><a class="er-primary-link" href="'+e(p.url)+'" target="_blank" rel="noopener noreferrer">'+L('Official Nobel source|Nguồn Nobel chính thức')+' ↗</a><button type="button" class="er-nobel-close" data-nobel-close aria-label="'+L('Close research|Đóng nghiên cứu')+'" autofocus>×</button></div></header><nav class="er-nobel-modal-nav" aria-label="'+L('Research sections|Các phần nghiên cứu')+'"></nav><div class="er-nobel-modal-body" tabindex="0" aria-label="'+L('Research reading area|Khu vực đọc nghiên cứu')+'"></div></div>';
  dialog.addEventListener('close',()=>{dialog.remove();if(trigger?.isConnected)trigger.focus({preventScroll:true})},{once:true});
  dialog.addEventListener('click',ev=>{if(ev.target===dialog){const r=dialog.getBoundingClientRect();if(ev.clientX<r.left||ev.clientX>r.right||ev.clientY<r.top||ev.clientY>r.bottom)dialog.close()}});
- host.appendChild(dialog);showNobelTab(dialog,p,active||'overview');dialog.showModal();
+ host.appendChild(dialog);showNobelTab(dialog,p,active==='sources'?'sources':'overview');dialog.showModal();if(active&&active!=='overview'&&active!=='sources'){const section=Array.from(dialog.querySelectorAll('[data-nobel-section]')).find(el=>el.dataset.nobelSection===active);section?.scrollIntoView({block:'start',behavior:'instant'})}
 }
 function prizeView(){
  const q=normalize(S.query);const all=D.prizes;const found=all.filter(p=>(S.prizeYear==='all'||String(p.year)===S.prizeYear)&&(!q||nameMatch(p.authors,q)||normalize([p.year,p.authors,p.title,window.CFA_NOBEL_READING?.[p.year]?.summary,...prizeTopics(p).map(x=>x.title)].join(' ')).includes(q))).slice().sort((a,b)=>b.year-a.year);
