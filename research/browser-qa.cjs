@@ -121,10 +121,43 @@ async function main(){
   await research.locator('.er-nobel-modal').waitFor({state:'detached'});
   await chooseCategory('all');
   for(const [id,topic] of [['sen','capability-approach'],['stiglitz','credit-rationing']]){await research.locator('.er-result[data-topic="'+topic+'"]').click();await modal.locator('.er-paper-tabs [data-tab="source"]').click();const im=modal.locator('[data-portrait="'+id+'"] img');await im.scrollIntoViewIfNeeded();await page.waitForFunction(id=>{const im=document.querySelector('#view-research .er-theory-modal[open] [data-portrait="'+id+'"] img');return im?.complete&&im.naturalWidth>0},id);assert.ok(await modal.locator('[data-portrait="'+id+'"] a[href*="creativecommons.org"]').count());await closeTheory();}
+  // Final audit: test the new case and method interactions on each viewport.
+  for(const language of ['en','vi']){
+   await page.evaluate(l=>window.setLanguage(l),language);
+   await research.locator('.er-browse').waitFor({state:'visible'});
+   await chooseCategory('all');
+   await search.fill('');
+   await research.locator('.er-result[data-topic="minimum-wage"]').click();
+   await modal.locator('.er-paper-tabs [data-tab="application"]').click();
+   const real=modal.locator('[data-real-case="nj-wage"]');
+   await real.waitFor({state:'visible'});
+   assert.match(await real.innerText(),language==='en'?/New Jersey minimum wage/:/Lương tối thiểu New Jersey/);
+   assert.equal(await real.locator('details').getAttribute('open'),null);
+   await real.locator('summary').click();
+   assert.ok(await real.locator('details').evaluate(el=>el.open));
+   assert.match(await real.locator('details').innerText(),language==='en'?/No\. It estimates a policy effect/:/Không\. Nó ước lượng tác động/);
+   assert.equal(await real.locator('a[href="https://www.nber.org/papers/w4509"]').count(),1);
+   await real.locator('[data-topic="difference-in-differences"]').click();
+   assert.equal(await modal.locator('[data-save="difference-in-differences"]').count(),1);
+   await modal.locator('.er-paper-tabs [data-tab="evidence"]').click();
+   assert.match(await modal.innerText(),language==='en'?/Research protocol:/:/Quy trình nghiên cứu:/);
+   await closeTheory();
+   await research.locator('.er-result[data-topic="solow"]').click();
+   await modal.locator('.er-paper-tabs [data-tab="related"]').click();
+   const contrast=modal.locator('[data-cross-theory="solow:endogenous-growth"]');
+   await contrast.waitFor({state:'visible'});
+   await contrast.locator('[data-topic="endogenous-growth"]').click();
+   assert.equal(await modal.locator('[data-save="endogenous-growth"]').count(),1);
+   await closeTheory();
+  }
   await research.locator('[data-mode="compare"]').click();
   assert.equal(await research.locator('select[data-compare]').count(),2);
   await research.locator('select[data-compare="compareA"]').selectOption('solow');
   assert.equal(await research.locator('select[data-compare="compareA"]').inputValue(),'solow');
+  await research.locator('select[data-compare="compareB"]').selectOption('endogenous-growth');
+  assert.equal(await research.locator('[data-cross-theory="solow:endogenous-growth"]').count(),1);
+  await research.locator('select[data-compare="compareB"]').selectOption('solow');
+  assert.equal(await research.locator('[data-cross-theory]').count(),0);
   const overflow=await research.evaluate(el=>Math.max(0,el.scrollWidth-el.clientWidth));
   assert.ok(overflow<=2,'Research horizontal overflow '+overflow+' at '+viewport.width);
   await chooseCategory('all');
