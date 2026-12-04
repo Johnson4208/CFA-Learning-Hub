@@ -26,7 +26,7 @@ function audit(dataSource,jsSource,catalog,index,formulaSource){
   for(const x of D.topics){
    for(const [tab,field] of [["overview","summary"],["model","variables"],["evidence","evidence"],["application","application"],["criticism","criticism"]]){
     api.S.tab=tab;const html=api.details(x);check(html.includes(esc(local(x[field],lang))),x.id+" "+lang+" "+tab);renderCount++;
-    if(tab==="model"){const f=window.CFA_RESEARCH_LATEX[x.id]?x.formula:(api.conceptualFormula[x.id]||x.formula);const p=f.split('|');check(html.includes(esc(lang==='vi'?(p[1]||p[0]):p[0])),"formula "+x.id+" "+lang);}
+    if(tab==="model"){const latex=window.CFA_RESEARCH_LATEX[x.id];const f=latex?x.formula:(api.conceptualFormula[x.id]||x.formula);const p=f.split('|');check(html.includes(esc(latex?f:lang==='vi'?(p[1]||p[0]):p[0])),"complete formula fallback "+x.id+" "+lang);}
    }
    api.S.tab="source";const html=api.details(x);check(html.includes(esc(x.url)),"main source "+x.id);for(const r of x.references)check(html.includes(esc(r.url)),"supplement render "+x.id);renderCount++;
    api.S.tab="related";const related=api.details(x);for(const id of x.related||[])if(id!==x.id)check(related.includes('data-topic="'+id+'"'),"crosslink render "+x.id+" "+id);renderCount++;
@@ -39,9 +39,52 @@ function audit(dataSource,jsSource,catalog,index,formulaSource){
  for(const [title,[id]] of Object.entries(api.caseMap)){check(catalog.includes("'"+id+"'")&&catalog.includes("'"+title+"'"),"case mapping "+id);}
  for(const x of D.topics)if(x.decision){check(Object.prototype.hasOwnProperty.call(api.caseMap,x.decision),"mapped "+x.id);mapped++;}
  let samples=0;for(const [id,spec] of Object.entries(api.macroSpecs)){check(ids.has(id),"model topic "+id);for(let mask=0;mask<2**spec.fields.length;mask++){const v=Object.fromEntries(spec.fields.map((f,i)=>[f[0],f[(mask>>i)&1?3:2]]));check(spec.calc(v).every(x=>Number.isFinite(x[1])),"model corner "+id);samples++;}check(spec.calc(api.macroState[id]).every(x=>Number.isFinite(x[1])),"model defaults "+id);}
- for(const [id,values] of [["monopoly",[40,60,80,800]],["arch-garch",[100*Math.sqrt(.000177),100*Math.sqrt(.00004),.95]],["instrumental-variables",[4,40,10]]])api.macroSpecs[id].calc(api.macroState[id]).forEach((r,i)=>near(r[1],values[i],id+" default"));
+ // Independent benchmark cases from the written examples (option prices use a numerical CDF tolerance).
+ const expected={
+ monopoly:[40,60,80,800],"arch-garch":[Math.sqrt(.000177)*100,Math.sqrt(.00004)*100,.95],"instrumental-variables":[4,40,10],
+ "difference-in-differences":[110,10],"carbon-tax":[45000,5000,2000],"frisch-tinbergen":[2.16,21.76,25],"harrod-domar":[4,30],
+ "aghion-howitt":[5.4696467038,6,25.9181779318],cip:[154.4117647059,5.4,.4],ppp:[1.5,1.2,3.92156862745],
+ "marshall-lerner":[1.3,.6],"absolute-advantage":[.5,.75,.5,1/6],rybczynski:[30,30],gravity:[.512,-48.8],
+ "moral-hazard":[30,3],"adverse-selection":[50,50,50],"nash-bargaining":[70,55,45],"repeated-games":[12,8,4,.5],
+ "auction-theory":[1,80,20,0],"information-cascades":[1.5,60],"hyperbolic-discounting":[100,79.8,66.5,75.81],
+ "loss-aversion":[10,-40,200],anchoring:[120,20],"merton-credit":[24.58884,75.41116,10.28071,1.26571776],
+ "term-structure":[5.00970873786],bsm:[10.45058,5.57352,.35,.15],"modigliani-miller":[110,70,85/7,100/11],
+ capm:[10.2],"fama-french":[9.8,6.6,.8,-.6],"is-lm":[140,3],"quantity-money":[1.45631067961,2],"taylor-rule":[6]
+ };
+ eq(Object.keys(expected).length,Object.keys(api.macroSpecs).length,"all numeric models have independent default benchmarks");
+ let benchmarkValues=0,invariantChecks=0;
+ for(const [id,values] of Object.entries(expected)){const actual=api.macroSpecs[id].calc(api.macroState[id]).map(r=>r[1]);eq(actual.length,values.length,id+" metric count");actual.forEach((value,i)=>{check(Math.abs(value-values[i])<(id==="bsm"||id==="merton-credit"?0.0001:1e-7),id+" default metric "+i+": "+value+" vs "+values[i]);benchmarkValues++})}
+ const calc=(id,v)=>api.macroSpecs[id].calc({...api.macroState[id],...v}).map(r=>r[1]);
+ const invariant=(ok,label)=>{check(ok,label);invariantChecks++};
+ for(const id of ["bsm","merton-credit","is-lm","rybczynski","nash-bargaining","modigliani-miller","instrumental-variables","arch-garch"]){const spec=api.macroSpecs[id];for(let mask=0;mask<2**spec.fields.length;mask++){const v=Object.fromEntries(spec.fields.map((f,i)=>[f[0],f[(mask>>i)&1?3:2]])),a=calc(id,v);
+ if(id==="bsm"){const A=v.spot*Math.exp(-v.yield/100*v.time),B=v.strike*Math.exp(-v.rate/100*v.time);invariant(a[0]>=0&&a[1]>=0&&a[0]<=A+1e-8&&a[1]<=B+1e-8&&Math.abs(a[0]-a[1]-A+B)<1e-7,"option bounds and parity")}
+ if(id==="merton-credit")invariant(a[0]>=0&&a[1]>=0&&Math.abs(a[0]+a[1]-v.assets)<1e-7&&a[2]>=0&&a[2]<=100,"credit balance and probability");
+ if(id==="is-lm")invariant(Math.abs(a[0]-(200+v.isShift-20*a[1]))<1e-7&&Math.abs(a[1]-(.05*a[0]-4-v.lmShift))<1e-7,"IS and LM clearing");
+ if(id==="rybczynski")invariant(a[0]>=0&&a[1]>=0&&Math.abs(2*a[0]+a[1]-v.labor)<1e-7&&Math.abs(a[0]+2*a[1]-v.capital)<1e-7,"factor feasibility");
+ if(id==="nash-bargaining")invariant(a[1]>=v.outsideA&&a[2]>=v.outsideB&&Math.abs(a[1]+a[2]-v.surplus)<1e-7,"bargaining participation and surplus");
+ if(id==="modigliani-miller")invariant(Math.abs(a[0]-a[1]-v.debt)<1e-7&&a[1]>0&&Math.abs(a[3]-v.ru*v.vu/a[0])<1e-7,"MM balance and WACC");
+ if(id==="instrumental-variables")invariant(a[1]>0&&Math.abs(a[2]*a[1]/100-a[0])<1e-7,"Wald reconstruction");
+ if(id==="arch-garch")invariant(a[0]>0&&a[1]>0&&a[2]<1,"GARCH variance and stationarity");
+ }}
+ // Additional comparative statics, rather than only finite corner values.
+ invariant(calc("is-lm",{isShift:40,lmShift:2})[0]===180&&calc("is-lm",{isShift:40,lmShift:2})[1]===3,"joint policy scenario");
+ invariant(calc("adverse-selection",{lowRetention:20})[1]===70,"adverse selection partial participation");
+ invariant(calc("repeated-games",{deltaRep:.5})[2]===0,"grim-trigger threshold");
+ invariant(calc("moral-hazard",{bonus:30})[1]===0,"weak effort IC");
+ invariant(calc("loss-aversion",{gain:200})[1]===0,"subjective break-even");
+ invariant(calc("taylor-rule",{inflationRate:2})[0]===3,"Taylor disinflation scenario");
+ invariant(calc("carbon-tax",{cut:100})[0]===0,"zero remaining emissions");
+ invariant(calc("auction-theory",{bidA:80,rivalBid:80})[0]===0,"explicit tie rule");
+ invariant(calc("gravity",{newCost:1.2})[0]===1,"unchanged trade cost");
+ invariant(Math.abs(calc("capm",{beta:0})[0]-3)<1e-7,"zero beta benchmark");
+ // Both custom graph models: check rendered values and finite coordinates over boundary settings.
+ let chartSamples=0;
+ for(const lambda of [1,2.25,3]){api.S.lambda=lambda;api.S.tab="model";const html=api.details(D.topics.find(t=>t.id==="prospect"));check(!/NaN|Infinity/.test(html)&&html.includes(lambda.toFixed(2)),"prospect curve "+lambda);chartSamples++}
+ api.S.lambda=2.25;
+ for(const saving of [5,25,50])for(const population of [0,2,5])for(const depreciation of [2,5,12]){Object.assign(api.S,{s:saving,n:population,d:depreciation,tab:"model"});const k=Math.pow(saving/(population+depreciation),1/.67),y=k**.33,html=api.details(D.topics.find(t=>t.id==="solow"));check(!/NaN|Infinity/.test(html)&&html.includes("k* = "+k.toFixed(2))&&html.includes("y* = "+y.toFixed(2)),"Solow graph "+saving+"/"+population+"/"+depreciation);near(saving/100*y,(population+depreciation)/100*k,"Solow steady state identity");chartSamples++}
+ Object.assign(api.S,{s:25,n:2,d:5});
  check(index.includes("function setQuizMode(mode)")&&index.includes("function switchTab(tab)"),"navigation bridge");
- return {assertions,renderCount,boundarySamples:samples,topics:ids.size,awards:years.size,awardTopicLinks:links,references:refs,uniqueSourceURLs:sources.size,models:Object.keys(api.macroSpecs).length+2,mappedTopics:mapped};
+ return {assertions,renderCount,boundarySamples:samples,benchmarkValues,invariantChecks,chartSamples,topics:ids.size,awards:years.size,awardTopicLinks:links,references:refs,uniqueSourceURLs:sources.size,models:Object.keys(api.macroSpecs).length+2,mappedTopics:mapped};
 }
 const paths=['research/data.js','research/research.js','decision-lab-v2-cases.js','index.html','research/formulas.js'];console.log(JSON.stringify(audit(...paths.map(p=>fs.readFileSync(p,'utf8'))),null,2));
 
