@@ -1,0 +1,47 @@
+{
+  "batch": 105,
+  "checkedOn": "2026-12-05",
+  "level": "II",
+  "official2027OutcomeMapping": "pending-source-verification",
+  "scope": "Original time-series foundations lesson within the existing Quantitative LevelII tile, not a complete official time-series/2027 LOS mapping.",
+  "lesson": "quantitative/l2-time-series-foundations",
+  "file": "level2-time-series.js",
+  "inventory": {
+    "explanatorySections": 8,
+    "formulas": 9,
+    "cases": 4,
+    "questions": 14,
+    "numericalQuestions": 10,
+    "verified2027OfficialOutcomes": 0
+  },
+  "primaryBackground": [
+    "https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/time-series-analysis",
+    "https://otexts.com/fpp3/arima.html",
+    "https://otexts.com/fpp3/toolbox.html",
+    "https://www.statsmodels.org/stable/examples/notebooks/generated/autoregressions.html",
+    "https://www.statsmodels.org/stable/generated/statsmodels.tsa.stattools.adfuller.html"
+  ],
+  "numericAnchors": {
+    "linearForecast": 112,
+    "logTrendGrowth": 0.05,
+    "AROne": 14,
+    "ARTwo": 13.2,
+    "ARMean": 10,
+    "ARVariance": 25,
+    "randomWalkTwoStep": 101,
+    "seasonalForecast": 13,
+    "RMSEA": 1.5811388300841898,
+    "RMSEB": 2.1213203435596424,
+    "ADFStatistic": -2.3,
+    "suppliedADFCritical": -2.9
+  },
+  "assumptions": [
+    "Stable causal AR(1), absolute phi<1 for stationary moments; mean-zero innovations with appropriate conditional unpredictability, fixed forecast coefficients.",
+    "Innovation variance differs from stationary variance and forecast-error variance. Log trend retransformation does not automatically produce arithmetic means.",
+    "Chronological evaluation requires matching origins, horizons, dates and target units; no future actuals/revised data used at an earlier origin.",
+    "Supplied ADF threshold is case-specific; failure to reject is not proof. Cointegration, ARCH and advanced time-series inference remain subsequent work."
+  ],
+  "integration": "Existing additional-unit hook, explicit II metadata and Formula Library attachment. Existing lesson quiz discovery routes questions into Practice Quiz. No new Library section/card, no user-state migration.",
+  "academic": "not-independently-reviewed",
+  "next": "Batch106: deepen time-series model diagnostics, seasonal forecasting and conditional volatility/cointegration boundaries before transitioning to the next planned LevelII topic."
+}
