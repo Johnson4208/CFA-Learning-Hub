@@ -387,6 +387,12 @@ function compactAuthorImages(author,id){
  const people=rosterWithPortraits(author,id);
  return people.length?'<div class="er-author-images" aria-label="'+L('Research authors|Các tác giả nghiên cứu')+'">'+people.map(p=>'<button type="button" data-tab="source" aria-label="'+e(p.displayName)+' · '+L(p.local?'Image credits|Ghi công ảnh':'Portrait not yet verified|Chưa xác minh ảnh')+'" title="'+e(p.displayName)+'">'+portraitImage(p,true)+'<span class="er-author-name">'+e(p.displayName)+'</span></button>').join('')+'</div>':'';
 }
+function realCaseStudies(x){
+ const cases=(D.realCases||[]).filter(c=>c.topics.includes(x.id));
+ if(!cases.length)return '';
+ const field=(label,value)=>'<h4>'+L(label)+'</h4><p>'+L(value)+'</p>';
+ return paperSection('05A','Real-world economic case studies|Tình huống kinh tế thực tế',cases.map(c=>'<section class="er-example" data-real-case="'+e(c.id)+'"><h3>'+L(c.title)+'</h3><span class="er-small">'+e(c.period)+'</span>'+field('Historical evidence|Dữ kiện lịch sử',c.facts)+field('Economic mechanisms|Cơ chế kinh tế',c.analysis)+field('Worked example — see assumptions|Ví dụ tính toán — xem giả định',c.example)+'<details><summary>'+L('Research question & analysis|Câu hỏi nghiên cứu và phân tích')+'</summary>'+field('Question|Câu hỏi',c.question)+field('Analysis|Phân tích',c.answer)+'</details><h4>'+L('Connected theories|Học thuyết liên quan')+'</h4><div class="er-related-grid">'+c.topics.filter(id=>id!==x.id).map(id=>'<button type="button" class="er-related-item" data-topic="'+e(id)+'"><strong>'+L(topic(id).title)+' →</strong></button>').join('')+'</div><p><a href="'+e(c.url)+'" target="_blank" rel="noopener noreferrer">'+e(c.sourceTitle)+' ↗</a></p></section>').join(''));
+}
 function details(x){
  if(!x)return '<div class="er-card"><p>'+L('No matching research yet.|Chưa có nghiên cứu phù hợp.')+'</p></div>';
  const para=v=>'<p>'+L(v)+'</p>';
@@ -394,7 +400,7 @@ function details(x){
  overview:()=>'<div class="er-reading-intro">'+paperSection('01','Abstract & research question|Tóm tắt và vấn đề nghiên cứu',para(x.summary)+productionConcepts(x),'er-abstract')+paperSection('02','Economic mechanism|Cơ chế kinh tế',para(x.mechanism))+'</div>'+(x.id==='production-cost'?paperSection('02A','Cost curves & production horizons|Đường chi phí và thời hạn sản xuất',productionMechanism(x)):'')+paperSection('03','Model & quantitative interpretation|Mô hình và diễn giải định lượng',model(x)+productionExtra(x))+ '<div class="er-paper-split">'+paperSection('04','Empirical evidence|Bằng chứng thực nghiệm',para(x.evidence))+paperSection('05','Applications|Ứng dụng thực tiễn',para(x.application))+ '</div>'+paperSection('06','Limitations & criticism|Giới hạn và phản biện',para(x.criticism),'er-limitations')+paperSection('07','References & further reading|Tài liệu tham khảo và đọc thêm',references(x)),
  model:()=>paperSection('03','Model & quantitative interpretation|Mô hình và diễn giải định lượng',model(x)+productionExtra(x)),
  evidence:()=>paperSection('04','Empirical evidence|Bằng chứng thực nghiệm',para(x.evidence))+paperSection('07','References|Tài liệu tham khảo',references(x)),
- application:()=>paperSection('05','Applications|Ứng dụng thực tiễn',para(x.application)+caseAction(x)),
+ application:()=>paperSection('05','Applications|Ứng dụng thực tiễn',para(x.application)+caseAction(x))+realCaseStudies(x),
  criticism:()=>paperSection('06','Limitations & criticism|Giới hạn và phản biện',para(x.criticism),'er-limitations'),
  related:()=>paperSection('08','Related theories|Học thuyết liên quan',crossTheoryCards(x.id)+relatedCards(x)),
  source:()=>paperSection('07','References & further reading|Tài liệu tham khảo và đọc thêm',references(x)+portraitStrip(x.author,x.id))
