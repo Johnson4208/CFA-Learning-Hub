@@ -14,13 +14,25 @@ async function main(){
  for(const viewport of [{width:1440,height:900},{width:390,height:844},{width:320,height:700}]){
   const page=await browser.newPage({viewport,deviceScaleFactor:1});const errors=[];
   page.on('pageerror',e=>errors.push(e.message));
+  let releaseResearch;const pendingResearch=new Promise(resolve=>{releaseResearch=resolve});
+  await page.route('**/research/data.js?*',async route=>{await pendingResearch;await route.continue()});
   await page.goto(url,{waitUntil:'domcontentloaded',timeout:60000});
   await page.waitForFunction(()=>typeof window.switchTab==='function'&&typeof window.setLanguage==='function');
   await page.evaluate(()=>window.setLanguage('en'));
   const nav=page.locator(viewport.width<=650?'#m-tab-research':'#tab-btn-research');
   await nav.click({timeout:20000});
   const research=page.locator('#view-research');
+  const opening=research.locator('.er-opening[role="status"]');
+  try{
+    await opening.waitFor({state:'visible',timeout:10000});
+    assert.match(await opening.innerText(),/Opening research library/);
+    const center=await opening.locator('.er-opening-inner').evaluate(el=>{const r=el.getBoundingClientRect();return {x:r.left+r.width/2,y:r.top+r.height/2,w:innerWidth,h:innerHeight}});
+    assert.ok(Math.abs(center.x-center.w/2)<=12,'opening horizontally centered');
+    assert.ok(Math.abs(center.y-center.h/2)<=100,'opening vertically centered');
+    assert.equal(await opening.locator('.er-opening-track').count(),1);
+  }finally{releaseResearch()}
   await research.locator('.er-browse').waitFor({state:'visible',timeout:30000});
+  assert.equal(await opening.count(),0,'loading screen removed when research is ready');
   assert.equal(await research.locator('.er-hero').count(),0,'no Research banner');
   assert.equal(await research.locator('h1').textContent(),'Economic Research');
   const search=research.locator('.er-sidebar .er-search');
