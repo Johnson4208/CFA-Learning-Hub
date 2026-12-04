@@ -1,6 +1,6 @@
 {
-  "batch": 100,
-  "checkedOn": "2026-12-04",
+  "batch": 101,
+  "checkedOn": "2026-12-05",
   "year": 2027,
   "scope": "Internal development inventory and unresolved-source register. Not an exam-readiness score, independent academic validation, or a complete official LOS map.",
   "counts": {
@@ -173,7 +173,7 @@
       "evidence": "docs/development/cfa-curriculum.md",
       "status": "open",
       "next": "Build a verified 2027 module/outcome source map and dedicated case-based teaching. Start with Quantitative regression/model diagnostics; do not count LevelI modules or legacy II labels as dedicated II coverage.",
-      "progress": "Batch100 adds one original LevelII regression development lesson, six sections/formulas, three cases and twelve questions; official2027 mapping remains pending. See curriculum/level2-quantitative-development.json."
+      "progress": "Batches100–101 develop one original LevelII regression lesson:12 sections,11 formulas,7 cases and24 questions, including16 numerical. Robust/classical inference, HC/HAC, VIF, log retransformation and indicator interactions are covered in original teaching; official2027 mapping remains pending. See curriculum/level2-quantitative-development.json."
     },
     {
       "id": "level-iii-common-pathways",
@@ -234,8 +234,8 @@
     }
   ],
   "nextBatch": {
-    "number": 101,
-    "focus": "Validate LevelII official scope and deepen regression diagnostics, functional form and robust-versus-classical inference with original comparative cases.",
+    "number": 102,
+    "focus": "Develop LevelII influence analysis and logistic probability/odds interpretation with original decision cases; verify current official scope before counting outcomes.",
     "policy": "Keep unresolved LevelI source issues tracked; count current-year official outcomes only after verified source mapping."
   }
 }
