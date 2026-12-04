@@ -398,6 +398,25 @@ const caseBatch4_4={"id":"novacura-pipeline","version":1,"currency":"USD","money
   rationale:B('Giải thích lựa chọn, đánh đổi NPV/risks và điều kiện đổi quyết định (ví dụ ngưỡng đơn hàng để mở phase 2).','Explain your choice, NPV/risk trade-off and the condition that would change your decision (e.g., order threshold for phase 2).'),
   feedback:B('NPV = tổng PV dòng tiền tăng thêm − capex. NPV kỳ vọng = tổng NPV từng kịch bản nhân xác suất. Ở upside, full plant tạo nhiều giá trị hơn; ở downside, tổn thất lớn hơn. Giá trị quyền chọn phase 2 chưa được định lượng: không cộng một khoản tùy ý.','NPV = PV of incremental cash flows minus capex. Expected NPV = probability-weighted scenario NPVs. Full plant creates more value in upside but loses more in downside. Phase-2 option value is unquantified: do not add an arbitrary amount.')
  };
+ // A second memo stress-tests the same operating forecasts under a new hurdle rate.
+ r.rates.analysisPlan={
+  ...r.scale.analysisPlan,
+  title:B('Funding stress test · Repricing the project','Funding stress test · Repricing the project'),
+  assumptions:B('Lãi vay tăng từ 6% lên 7.5%. Để stress-test, hội đồng giả định WACC tăng riêng từ 10% lên 11.5% (không suy ra trực tiếp từ lãi vay). Dòng tiền, capex, xác suất và kỳ hạn 5 năm giữ nguyên để cô lập ảnh hưởng của suất chiết khấu. Đây là định giá toàn bộ dự án từ t=0, không phải quyết định bỏ vốn đã chi.','Debt costs rise from 6% to 7.5%. For the stress test, the board separately assumes WACC rises from 10% to 11.5% (not mechanically inferred from the debt rate). Cash flows, capex, probabilities and five-year horizon remain unchanged to isolate discount-rate effects. This is a whole-project t=0 valuation, not an abandonment analysis of sunk expenditure.'),
+  fields:[
+   {id:'fullBase',label:B('Full plant · NPV cơ sở tại 11.5% ($M)','Full plant · base NPV at 11.5% ($M)')},
+   {id:'stagedBase',label:B('Phase 1 · NPV cơ sở tại 11.5% ($M)','Phase 1 · base NPV at 11.5% ($M)')},
+   {id:'fullExpected',label:B('Full plant · NPV kỳ vọng tại 11.5% ($M)','Full plant · expected NPV at 11.5% ($M)')},
+   {id:'stagedExpected',label:B('Phase 1 · NPV kỳ vọng tại 11.5% ($M)','Phase 1 · expected NPV at 11.5% ($M)')},
+   {id:'fullLoss',label:B('Full plant · NPV kỳ vọng giảm bao nhiêu ($M, số dương)','Full plant · fall in expected NPV ($M, positive)')},
+   {id:'stagedLoss',label:B('Phase 1 · NPV kỳ vọng giảm bao nhiêu ($M, số dương)','Phase 1 · fall in expected NPV ($M, positive)')}
+  ],
+  expected(){const a=annuity(.115,5),a0=annuity(.10,5),s=this.scenarios,mean=k=>s.reduce((t,v)=>t+v.p/100*v[k],0);return {fullBase:s[1].full*a-900,stagedBase:s[1].staged*a-480,fullExpected:mean('full')*a-900,stagedExpected:mean('staged')*a-480,fullLoss:mean('full')*(a0-a),stagedLoss:mean('staged')*(a0-a)}},
+  rationale:B('Nêu tác động lãi suất lên NPV và khả năng tài trợ; phân biệt vốn đã cam kết với vốn chưa cam kết, đề xuất điều kiện giữ hoặc thay đổi kế hoạch.','Explain rate sensitivity and funding implications; distinguish committed from uncommitted capital and specify when to retain or change scope.'),
+  feedback:B('Giữ dòng tiền không đổi, suất chiết khấu cao hơn làm PV thấp hơn. Full plant nhạy hơn về giá trị tuyệt đối. NPV toàn dự án không phải phép thử để hủy phần đã cam kết: cần dòng tiền và chi phí tăng thêm còn lại.','Holding cash flows constant, a higher discount rate lowers PV. Full plant is more sensitive in dollar terms. Whole-project NPV is not a cancellation test for committed work: remaining incremental cash flows and costs are required.')
+ };
+ r.rates.choices.find(c=>c.id==='ignore').grade=c=>c.flags.staged&&c.state.universal.risk<45?'DEFENSIBLE':'WEAK';
+ r.rates.choices.find(c=>c.id==='cancel').grade=c=>c.state.universal.risk>=60?'STRONG':'DEFENSIBLE';
  r.scale.choices.find(c=>c.id==='staged').reason=B('Phase 1 có NPV kỳ vọng cao hơn theo trọng số mô hình và giảm tổn thất downside; giữ quyền xem xét $420M sau. Đánh đổi là công suất ít hơn và khả năng chậm đáp ứng nhu cầu cao.','Phase 1 has higher expected NPV under the modeled weights and a smaller downside loss; it preserves discretion over $420M. The trade-off is less capacity and possible delay in meeting high demand.');
  r.scale.choices.find(c=>c.id==='full').reason=B('Full plant có NPV upside cao hơn và thêm 45k đơn vị/tháng, nhưng cần $900M không thể dễ dàng đảo ngược. Cần bằng chứng đơn hàng mạnh hoặc lợi thế thời điểm để biện minh cho rủi ro downside.','Full plant has higher upside NPV and adds 45k units/month, but requires a hard-to-reverse $900M commitment. Strong order evidence or timing advantage is needed to justify the downside exposure.');
  r.scale.choices.find(c=>c.id==='none').reason=B('Hoãn giữ tiền và tránh NPV âm trong downside, nhưng bỏ NPV kỳ vọng dương của phase 1 và có thể mất khách hàng. Hợp lý hơn nếu có ràng buộc thanh khoản thực sự.','Deferral preserves cash and avoids negative downside NPV, but gives up positive expected phase-1 NPV and may lose customers. More defensible under a binding liquidity constraint.');
