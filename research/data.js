@@ -114,7 +114,9 @@ window.CFA_RESEARCH_DATA={
       ],
       "related": [
         "multiplier",
-        "var"
+        "var",
+        "new-classical",
+        "monetarism"
       ]
     },
     {
@@ -144,7 +146,8 @@ window.CFA_RESEARCH_DATA={
       "related": [
         "quantity-money",
         "var",
-        "lucas-critique"
+        "lucas-critique",
+        "keynes"
       ]
     },
     {
@@ -173,7 +176,9 @@ window.CFA_RESEARCH_DATA={
       ],
       "related": [
         "human-capital",
-        "institutions-development"
+        "institutions-development",
+        "endogenous-growth",
+        "harrod-domar"
       ]
     },
     {
@@ -237,7 +242,8 @@ window.CFA_RESEARCH_DATA={
       "related": [
         "financial-intermediation",
         "focal-points",
-        "market-funding-liquidity"
+        "market-funding-liquidity",
+        "minsky"
       ]
     },
     {
@@ -662,7 +668,8 @@ window.CFA_RESEARCH_DATA={
       ],
       "related": [
         "experimental-economics",
-        "demand"
+        "demand",
+        "monopoly"
       ]
     },
     {
@@ -686,7 +693,8 @@ window.CFA_RESEARCH_DATA={
       "related": [
         "market-power-regulation",
         "elasticity",
-        "discrete-choice"
+        "discrete-choice",
+        "perfect-competition"
       ],
       "references": [
         {
@@ -861,7 +869,8 @@ window.CFA_RESEARCH_DATA={
       "decision": "",
       "related": [
         "stackelberg",
-        "experimental-economics"
+        "experimental-economics",
+        "bertrand"
       ]
     },
     {
@@ -1290,7 +1299,8 @@ window.CFA_RESEARCH_DATA={
         "rational-expectations",
         "lucas-critique",
         "rbc",
-        "new-keynesian"
+        "new-keynesian",
+        "keynes"
       ]
     },
     {
@@ -1484,7 +1494,8 @@ window.CFA_RESEARCH_DATA={
       "related": [
         "keynes",
         "is-lm",
-        "ad-as"
+        "ad-as",
+        "ricardian-equivalence"
       ],
       "decision": "The Capacity Bet"
     },
@@ -2362,7 +2373,8 @@ window.CFA_RESEARCH_DATA={
         "capm",
         "apt",
         "fama-french",
-        "prospect"
+        "prospect",
+        "behavioral-pricing"
       ],
       "cat": "finance",
       "sourceType": "original",
@@ -4972,7 +4984,8 @@ window.CFA_RESEARCH_DATA={
       "related": [
         "human-capital",
         "poverty-trap",
-        "kuznets"
+        "kuznets",
+        "pareto"
       ],
       "references": [
         {
@@ -5393,7 +5406,8 @@ window.CFA_RESEARCH_DATA={
         "panel-fixed-effects",
         "gmm",
         "discrete-choice",
-        "probability-econometrics"
+        "probability-econometrics",
+        "instrumental-variables"
       ],
       "references": [
         {
@@ -5456,7 +5470,8 @@ window.CFA_RESEARCH_DATA={
         "ols",
         "rct",
         "instrumental-variables",
-        "minimum-wage"
+        "minimum-wage",
+        "regression-discontinuity"
       ],
       "references": [
         {
@@ -5521,7 +5536,8 @@ window.CFA_RESEARCH_DATA={
       "related": [
         "instrumental-variables",
         "rct",
-        "ols"
+        "ols",
+        "difference-in-differences"
       ],
       "references": [
         {
@@ -7340,5 +7356,175 @@ window.CFA_RESEARCH_DATA={
     "network": 1,
     "notFound": 0,
     "report": "https://github.com/Johnson4208/CFA-Learning-Hub/actions/runs/47150220880/artifacts/15749030214"
-  }
+  },
+  "crossTheory": [
+    {
+      "a": "keynes",
+      "b": "new-classical",
+      "title": "Demand stabilization versus expectations|Ổn định tổng cầu và kỳ vọng",
+      "mechanism": "With idle resources and sticky prices, higher spending can raise real output. In a flexible-price rational-expectations benchmark, anticipated nominal expansion need not have the same real effect. The conflict concerns adjustment and information, not whether accounting identities hold.|Khi nguồn lực nhàn rỗi và giá cứng, tăng chi tiêu có thể nâng sản lượng thực. Trong chuẩn giá linh hoạt và kỳ vọng hợp lý, mở rộng danh nghĩa được dự đoán trước không nhất thiết có cùng tác động thực. Khác biệt nằm ở điều chỉnh và thông tin, không phải đồng nhất thức kế toán.",
+      "diagnostic": "Compare responses to anticipated versus unexpected policy, wage rigidity and spare capacity; avoid treating either result as universal.|So phản ứng với chính sách dự kiến và bất ngờ, độ cứng tiền lương và công suất dư; không coi kết quả nào là phổ quát."
+    },
+    {
+      "a": "monetarism",
+      "b": "keynes",
+      "title": "Money, demand and the horizon|Tiền, tổng cầu và kỳ hạn",
+      "mechanism": "Monetarism emphasizes nominal spending and monetary stability; Keynesian mechanisms emphasize demand shortfalls and liquidity conditions. Both can allow short-run real effects of money, while sustained inflation requires a nominal explanation.|Trọng tiền nhấn mạnh chi tiêu danh nghĩa và ổn định tiền tệ; Keynes nhấn mạnh thiếu hụt cầu và thanh khoản. Cả hai có thể thừa nhận tác động thực ngắn hạn của tiền, còn lạm phát kéo dài cần giải thích danh nghĩa.",
+      "diagnostic": "Inspect money demand, velocity, interest-rate constraints and the time horizon before inferring a policy multiplier.|Xem cầu tiền, tốc độ lưu thông, ràng buộc lãi suất và kỳ hạn trước khi suy ra số nhân chính sách."
+    },
+    {
+      "a": "rbc",
+      "b": "nk-dsge",
+      "title": "Productivity shocks versus nominal rigidities|Cú sốc năng suất và độ cứng danh nghĩa",
+      "mechanism": "RBC explains fluctuations using real shocks and optimizing decisions in a flexible-price benchmark. New Keynesian DSGE adds nominal rigidities and imperfect competition, allowing demand and monetary shocks to affect real activity. The models share dynamic optimization but differ in transmission.|RBC giải thích dao động bằng cú sốc thực và quyết định tối ưu trong chuẩn giá linh hoạt. DSGE Keynes mới thêm độ cứng danh nghĩa và cạnh tranh không hoàn hảo, cho cú sốc cầu và tiền tệ tác động hoạt động thực. Hai mô hình cùng tối ưu động nhưng khác truyền dẫn.",
+      "diagnostic": "Use identified technology and monetary shocks, inflation dynamics and labor-market responses to assess which mechanism matters; neither model identifies shocks by itself.|Dùng cú sốc công nghệ và tiền tệ được nhận dạng, động lực lạm phát và phản ứng lao động để đánh giá cơ chế; riêng mô hình không tự nhận dạng cú sốc."
+    },
+    {
+      "a": "multiplier",
+      "b": "ricardian-equivalence",
+      "title": "Fiscal stimulus and financing|Kích thích tài khóa và tài trợ",
+      "mechanism": "A fixed-price expenditure multiplier predicts output responses to autonomous spending. Ricardian equivalence concerns debt versus tax financing for a given spending path under restrictive assumptions; it does not imply all government purchases have zero effect.|Số nhân chi tiêu giá cố định dự báo sản lượng phản ứng với chi tiêu tự định. Tương đương Ricardo nói về tài trợ nợ so với thuế cho cùng đường chi tiêu dưới giả định chặt; không hàm ý mọi mua sắm chính phủ vô tác dụng.",
+      "diagnostic": "Distinguish transfers from purchases, debt financing from spending changes, and liquidity-constrained households from unconstrained households.|Phân biệt chuyển giao với mua sắm, tài trợ nợ với đổi chi tiêu, và hộ bị hạn chế thanh khoản với hộ không bị hạn chế."
+    },
+    {
+      "a": "phillips",
+      "b": "expectations-phillips",
+      "title": "Inflation and unemployment trade-off|Đánh đổi lạm phát và thất nghiệp",
+      "mechanism": "A reduced-form Phillips curve can show an empirical short-run trade-off. The expectations-augmented model shifts that relationship as expected inflation changes; under its natural-rate assumptions, there is no permanent exploitable trade-off.|Đường Phillips dạng rút gọn có thể cho đánh đổi thực nghiệm ngắn hạn. Mô hình bổ sung kỳ vọng dịch quan hệ khi lạm phát kỳ vọng đổi; dưới giả định tỷ lệ tự nhiên, không có đánh đổi vĩnh viễn khai thác được.",
+      "diagnostic": "Compare wage versus price inflation, supply shocks, expectation measures and the sample regime; do not extrapolate a fitted slope indefinitely.|So lạm phát lương và giá, cú sốc cung, thước đo kỳ vọng và chế độ mẫu; không ngoại suy độ dốc ước lượng vô hạn."
+    },
+    {
+      "a": "solow",
+      "b": "endogenous-growth",
+      "title": "Level versus sustained growth|Mức sản lượng và tăng trưởng bền vững",
+      "mechanism": "Solow with diminishing capital returns and exogenous technical progress distinguishes transitional level effects from long-run productivity growth. Endogenous growth models can make knowledge creation or human capital accumulation respond to incentives and policy.|Solow với lợi suất vốn giảm dần và tiến bộ kỹ thuật ngoại sinh phân biệt tác động mức trong chuyển tiếp với tăng năng suất dài hạn. Mô hình tăng trưởng nội sinh có thể cho tạo tri thức hay tích lũy vốn người phản ứng với động lực và chính sách.",
+      "diagnostic": "Separate capital deepening, labor-force growth and total factor productivity; evidence of temporary faster growth does not establish a permanent growth-rate effect.|Tách tăng vốn trên lao động, tăng lực lượng lao động và năng suất nhân tố tổng hợp; tăng trưởng nhanh tạm thời không chứng minh tác động dài hạn lên tốc độ."
+    },
+    {
+      "a": "solow",
+      "b": "harrod-domar",
+      "title": "Substitution and capital requirements|Thay thế và nhu cầu vốn",
+      "mechanism": "Harrod–Domar planning arithmetic uses a fixed capital-output ratio, whereas Solow permits capital-labor substitution and diminishing returns. The former can approximate capacity needs, but the latter explains why indefinitely raising investment need not sustain proportional growth.|Số học kế hoạch Harrod–Domar dùng tỷ lệ vốn–sản lượng cố định, còn Solow cho thay thế vốn–lao động và lợi suất giảm dần. Mô hình trước có thể xấp xỉ nhu cầu công suất; mô hình sau giải thích vì sao tăng đầu tư mãi không duy trì tăng trưởng tỷ lệ thuận.",
+      "diagnostic": "Check capacity utilization, capital productivity and horizon before applying an incremental capital-output ratio.|Kiểm tra sử dụng công suất, năng suất vốn và kỳ hạn trước khi áp tỷ lệ vốn–sản lượng tăng thêm."
+    },
+    {
+      "a": "perfect-competition",
+      "b": "monopoly",
+      "title": "Market structure and welfare|Cấu trúc thị trường và phúc lợi",
+      "mechanism": "Price-taking firms equate price and marginal cost at an interior optimum; a single-price monopolist equates marginal revenue and marginal cost instead. A markup can create allocative loss relative to the competitive benchmark, but fixed costs and innovation can complicate total welfare comparisons.|Hãng chấp nhận giá đặt giá bằng chi phí cận biên tại nghiệm nội; hãng độc quyền một giá đặt doanh thu cận biên bằng chi phí cận biên. Markup có thể tạo tổn thất phân bổ so chuẩn cạnh tranh, nhưng chi phí cố định và đổi mới làm so phúc lợi tổng phức tạp.",
+      "diagnostic": "Assess entry, demand elasticity, marginal versus average cost and product quality before interpreting observed markups.|Đánh giá gia nhập, co giãn cầu, chi phí cận biên so bình quân và chất lượng sản phẩm trước khi diễn giải markup."
+    },
+    {
+      "a": "cournot",
+      "b": "bertrand",
+      "title": "Quantity versus price competition|Cạnh tranh sản lượng và giá",
+      "mechanism": "Cournot firms choose quantities; Bertrand firms choose prices. With homogeneous goods, identical constant marginal cost and sufficient capacity, the Bertrand benchmark gives price at marginal cost even with two firms; Cournot generally permits positive markups.|Hãng Cournot chọn sản lượng; hãng Bertrand chọn giá. Với hàng đồng nhất, chi phí cận biên cố định giống nhau và đủ công suất, chuẩn Bertrand cho giá bằng chi phí cận biên ngay cả hai hãng; Cournot thường cho markup dương.",
+      "diagnostic": "Observe the strategic decision variable, capacity commitments, product differentiation and timing rather than inferring conduct from firm count.|Quan sát biến quyết định chiến lược, cam kết công suất, khác biệt sản phẩm và thời điểm thay vì suy hành vi từ số hãng."
+    },
+    {
+      "a": "pigou",
+      "b": "coase-theorem",
+      "title": "Externality taxation versus bargaining|Thuế ngoại tác và thương lượng",
+      "mechanism": "Pigouvian taxation can align private incentives with marginal external harm. Coasean bargaining can achieve efficient allocation under well-defined rights and sufficiently frictionless bargaining, but distribution depends on rights; costly negotiation and many affected parties limit the benchmark.|Thuế Pigou có thể đồng bộ động lực riêng với thiệt hại ngoại tác cận biên. Thương lượng Coase có thể đạt phân bổ hiệu quả khi quyền rõ và thương lượng đủ ít ma sát, nhưng phân phối phụ thuộc quyền; đàm phán tốn kém và nhiều bên hạn chế chuẩn.",
+      "diagnostic": "Compare measurability of damages, transaction costs, enforcement and distributional consequences before choosing an instrument.|So khả năng đo thiệt hại, chi phí giao dịch, thực thi và hệ quả phân phối trước khi chọn công cụ."
+    },
+    {
+      "a": "carbon-tax",
+      "b": "cap-and-trade",
+      "title": "Price certainty versus emissions certainty|Chắc chắn giá và lượng phát thải",
+      "mechanism": "A fixed tax specifies the marginal emissions price while emissions respond; a binding cap fixes covered aggregate quantity while permit prices respond. With certainty and equivalent coverage both can yield the same allocation, but uncertain abatement costs and price controls change outcomes.|Thuế cố định xác định giá phát thải cận biên còn lượng phản ứng; hạn ngạch ràng buộc cố định tổng lượng thuộc phạm vi còn giá giấy phép phản ứng. Với chắc chắn và phạm vi tương đương, cả hai có thể cho cùng phân bổ, nhưng bất định chi phí giảm thải và kiểm soát giá đổi kết quả.",
+      "diagnostic": "Examine monitoring, enforcement, banking rules, allowance allocation and slopes of marginal damages and abatement costs.|Xem giám sát, thực thi, quy tắc tích trữ, phân bổ giấy phép và độ dốc thiệt hại cận biên cùng chi phí giảm thải."
+    },
+    {
+      "a": "comparative",
+      "b": "new-trade",
+      "title": "Relative costs versus increasing returns|Chi phí tương đối và lợi suất tăng",
+      "mechanism": "Ricardian comparative advantage emphasizes relative productivity differences. New trade theory can generate intra-industry trade even between similar economies through scale economies and differentiated varieties; the channels can coexist.|Lợi thế so sánh Ricardo nhấn mạnh khác biệt năng suất tương đối. Lý thuyết thương mại mới có thể tạo thương mại nội ngành ngay giữa nền kinh tế giống nhau nhờ kinh tế quy mô và chủng loại khác biệt; các kênh có thể cùng tồn tại.",
+      "diagnostic": "Inspect sectoral productivity, trade within industries, market size and firm scale rather than interpreting all trade as cost differences.|Xem năng suất theo ngành, thương mại nội ngành, quy mô thị trường và hãng thay vì diễn giải mọi thương mại là chênh chi phí."
+    },
+    {
+      "a": "cip",
+      "b": "uip",
+      "title": "Hedged parity versus expected returns|Ngang giá phòng hộ và lợi suất kỳ vọng",
+      "mechanism": "CIP uses a contracted forward rate to compare matched hedged payoffs. UIP uses expected future spot rates and restrictive risk-premium assumptions; an uncovered currency position remains exposed to exchange-rate risk.|CIP dùng tỷ giá kỳ hạn đã ký để so khoản thu phòng hộ tương ứng. UIP dùng tỷ giá giao ngay tương lai kỳ vọng và giả định chặt về phần bù rủi ro; vị thế không phòng hộ vẫn chịu rủi ro tỷ giá.",
+      "diagnostic": "Match currency quotation, maturity and funding terms; use forward quotes for CIP and expectations or risk-premium estimates for UIP.|Khớp quy ước tỷ giá, kỳ hạn và điều kiện vốn; dùng báo giá kỳ hạn cho CIP và kỳ vọng hay ước lượng phần bù cho UIP."
+    },
+    {
+      "a": "capm",
+      "b": "fama-french",
+      "title": "Single factor versus multiple exposures|Một nhân tố và nhiều phơi nhiễm",
+      "mechanism": "CAPM prices market covariance in its equilibrium benchmark. Fama–French adds size and value factors to explain return patterns; better fit alone does not determine whether premiums reflect risk or mispricing.|CAPM định giá hiệp phương sai thị trường trong chuẩn cân bằng. Fama–French thêm nhân tố quy mô và giá trị để giải thích mẫu lợi suất; riêng độ khớp tốt hơn không xác định phần bù do rủi ro hay định giá sai.",
+      "diagnostic": "Compare out-of-sample errors with aligned factor definitions, test alpha jointly, and account for estimation and trading costs.|So sai số ngoài mẫu với định nghĩa nhân tố đồng nhất, kiểm định alpha đồng thời và tính chi phí ước lượng, giao dịch."
+    },
+    {
+      "a": "emh",
+      "b": "behavioral-pricing",
+      "title": "Information efficiency versus behavioral mechanisms|Hiệu quả thông tin và cơ chế hành vi",
+      "mechanism": "EMH links prices to an information set and a return benchmark; behavioral pricing allows biased beliefs or preferences and limits to arbitrage. Abnormal returns alone are a joint test of efficiency and the benchmark, not definitive rejection of one theory.|EMH liên hệ giá với tập thông tin và chuẩn lợi suất; định giá hành vi cho phép niềm tin hay sở thích thiên lệch và giới hạn arbitrage. Riêng lợi suất bất thường là kiểm định đồng thời hiệu quả và chuẩn, không bác bỏ dứt khoát một lý thuyết.",
+      "diagnostic": "Require a pre-specified benchmark, out-of-sample replication, trading-cost adjustment and evidence of the proposed behavioral channel.|Cần chuẩn xác định trước, lặp lại ngoài mẫu, điều chỉnh chi phí giao dịch và bằng chứng kênh hành vi đề xuất."
+    },
+    {
+      "a": "modigliani-miller",
+      "b": "tradeoff",
+      "title": "Irrelevance benchmark versus optimal leverage|Chuẩn bất liên quan và đòn bẩy tối ưu",
+      "mechanism": "MM isolates financing irrelevance without frictions, then allows a corporate tax shield under a special debt policy. Trade-off theory adds expected distress costs, so marginal benefits and costs can generate an interior leverage target.|MM cô lập tính bất liên quan của tài trợ khi không ma sát, rồi cho lá chắn thuế doanh nghiệp dưới chính sách nợ đặc biệt. Lý thuyết đánh đổi thêm chi phí kiệt quệ kỳ vọng, nên lợi ích và chi phí cận biên có thể tạo mục tiêu đòn bẩy nội.",
+      "diagnostic": "Measure debt policy, usable tax shields, cash-flow risk and distress exposure; do not infer optimal debt from the tax-only MM expression.|Đo chính sách nợ, lá chắn thuế sử dụng được, rủi ro dòng tiền và kiệt quệ; không suy nợ tối ưu từ biểu thức MM chỉ thuế."
+    },
+    {
+      "a": "tradeoff",
+      "b": "pecking-order",
+      "title": "Target leverage versus financing hierarchy|Đòn bẩy mục tiêu và thứ tự tài trợ",
+      "mechanism": "Trade-off theory emphasizes balancing financing benefits and costs. Pecking order emphasizes information asymmetry and a preference for internal funds, then debt, then equity in its stylized form. A firm can exhibit both mechanisms.|Lý thuyết đánh đổi nhấn mạnh cân bằng lợi ích và chi phí tài trợ. Trật tự phân hạng nhấn mạnh bất cân xứng thông tin và ưu tiên vốn nội bộ, rồi nợ, rồi cổ phần trong dạng giản lược. Một hãng có thể có cả hai cơ chế.",
+      "diagnostic": "Examine adjustment after leverage shocks versus responses to financing deficits, while controlling for profitability, collateral and investment opportunities.|Xem điều chỉnh sau cú sốc đòn bẩy so phản ứng với thiếu hụt tài trợ, đồng thời kiểm soát lợi nhuận, tài sản bảo đảm và cơ hội đầu tư."
+    },
+    {
+      "a": "allais-paradox",
+      "b": "prospect",
+      "title": "Expected utility versus reference dependence|Lợi ích kỳ vọng và phụ thuộc tham chiếu",
+      "mechanism": "The Allais paradox challenges the independence axiom of expected utility in observed choices. Prospect theory offers a descriptive alternative with reference-dependent value and nonlinear decision weights; one violation does not identify all of its parameters.|Nghịch lý Allais thách thức tiên đề độc lập của lợi ích kỳ vọng trong lựa chọn quan sát. Lý thuyết triển vọng đưa ra thay thế mô tả với giá trị phụ thuộc tham chiếu và trọng số quyết định phi tuyến; một vi phạm không nhận dạng mọi tham số.",
+      "diagnostic": "Use multiple controlled lotteries and vary reference frames; distinguish curvature, weighting and loss aversion.|Dùng nhiều xổ số kiểm soát và thay khung tham chiếu; phân biệt độ cong, trọng số và ác cảm mất mát."
+    },
+    {
+      "a": "adverse-selection",
+      "b": "moral-hazard",
+      "title": "Hidden type versus hidden action|Loại ẩn và hành động ẩn",
+      "mechanism": "Adverse selection arises when private characteristics affect participation or contract choice. Moral hazard concerns unobserved or imperfectly monitored actions influenced by contract terms. Both can produce high observed claims, but imply different interventions.|Lựa chọn bất lợi phát sinh khi đặc điểm riêng ảnh hưởng tham gia hay chọn hợp đồng. Rủi ro đạo đức nói về hành động không quan sát hoặc giám sát không hoàn hảo bị điều khoản hợp đồng tác động. Cả hai có thể tạo bồi thường cao nhưng hàm ý can thiệp khác.",
+      "diagnostic": "Separate pre-contract selection from post-contract behavioral changes using credible variation in enrollment or incentives.|Tách lựa chọn trước hợp đồng khỏi đổi hành vi sau hợp đồng bằng biến thiên đáng tin về tham gia hay động lực."
+    },
+    {
+      "a": "ols",
+      "b": "instrumental-variables",
+      "title": "Conditional association versus instrument-based identification|Liên hệ có điều kiện và nhận dạng bằng công cụ",
+      "mechanism": "OLS can identify a causal coefficient under appropriate conditional exogeneity. IV replaces that requirement with instrument relevance and valid exclusion/independence assumptions; with heterogeneous effects, binary IV may identify a local effect rather than a population average.|OLS có thể nhận dạng hệ số nhân quả dưới ngoại sinh có điều kiện phù hợp. IV thay yêu cầu đó bằng tính liên quan và giả định loại trừ/độc lập hợp lệ; khi tác động khác nhau, IV nhị phân có thể nhận dạng tác động cục bộ thay vì trung bình dân số.",
+      "diagnostic": "Check the causal estimand, first stage, covariate balance and exclusion argument; do not choose IV solely because coefficients differ.|Kiểm tra đại lượng nhân quả, giai đoạn một, cân bằng biến kiểm soát và lập luận loại trừ; không chọn IV chỉ vì hệ số khác."
+    },
+    {
+      "a": "difference-in-differences",
+      "b": "regression-discontinuity",
+      "title": "Time-based versus cutoff-based identification|Nhận dạng theo thời gian và ngưỡng",
+      "mechanism": "DiD uses changes in treated and comparison outcomes under parallel counterfactual trends. RDD uses local discontinuity around an assignment threshold under continuity and no precise manipulation assumptions; they may estimate different populations and horizons.|DiD dùng thay đổi kết quả nhóm điều trị và đối chứng dưới xu hướng phản thực tế song song. RDD dùng gián đoạn cục bộ quanh ngưỡng phân bổ dưới giả định liên tục và không thao túng chính xác; chúng có thể ước lượng dân số và kỳ hạn khác nhau.",
+      "diagnostic": "Choose based on the actual assignment process, inspect pre-trends or cutoff diagnostics, and report the target population.|Chọn theo quá trình phân bổ thực, xem xu hướng trước hoặc chẩn đoán ngưỡng và báo cáo dân số mục tiêu."
+    },
+    {
+      "a": "labor-monopsony",
+      "b": "minimum-wage",
+      "title": "Why employment responses can differ|Vì sao phản ứng việc làm có thể khác",
+      "mechanism": "In a competitive benchmark a binding wage floor above equilibrium reduces labor demanded. A monopsonist facing upward-sloping labor supply may increase employment when a moderate floor constrains its wage-setting power; a sufficiently high floor can still reduce employment.|Trong chuẩn cạnh tranh, sàn lương ràng buộc trên cân bằng giảm cầu lao động. Hãng độc quyền mua lao động đối diện cung dốc lên có thể tăng việc làm khi sàn vừa phải hạn chế quyền đặt lương; sàn đủ cao vẫn có thể giảm việc làm.",
+      "diagnostic": "Measure employer concentration, worker mobility, hours and employment, and use credible policy variation rather than assuming one sign everywhere.|Đo tập trung chủ sử dụng, di động lao động, giờ và việc làm, dùng biến thiên chính sách đáng tin thay vì giả định một dấu ở mọi nơi."
+    },
+    {
+      "a": "pareto",
+      "b": "capability-approach",
+      "title": "Efficiency versus substantive freedoms|Hiệu quả và tự do thực chất",
+      "mechanism": "Pareto efficiency rules out feasible improvements that hurt nobody; it does not select a fair distribution. The capability approach evaluates substantive opportunities to achieve valued functionings, so equal resources or an efficient allocation can coexist with unequal freedoms.|Hiệu quả Pareto loại cải thiện khả thi không làm ai thiệt; không chọn phân phối công bằng. Tiếp cận năng lực đánh giá cơ hội thực chất đạt chức năng có giá trị, nên tài nguyên bằng nhau hay phân bổ hiệu quả có thể cùng tồn tại với tự do bất bình đẳng.",
+      "diagnostic": "Report efficiency and distributional indicators separately, including barriers that affect conversion of resources into capabilities.|Báo cáo riêng chỉ tiêu hiệu quả và phân phối, gồm rào cản tác động chuyển tài nguyên thành năng lực."
+    },
+    {
+      "a": "bankrun",
+      "b": "minsky",
+      "title": "Coordination failure versus accumulated fragility|Thất bại phối hợp và tích lũy mong manh",
+      "mechanism": "Diamond–Dybvig emphasizes liquidity transformation and self-fulfilling withdrawals in a stylized bank. Minsky emphasizes evolving balance-sheet fragility through financing patterns during expansions. Fragility can amplify coordination failures but the mechanisms are not identical.|Diamond–Dybvig nhấn mạnh chuyển đổi thanh khoản và rút tiền tự hoàn thành trong ngân hàng giản lược. Minsky nhấn mạnh mong manh bảng cân đối tiến hóa qua tài trợ trong mở rộng. Mong manh có thể khuếch đại thất bại phối hợp nhưng hai cơ chế không đồng nhất.",
+      "diagnostic": "Distinguish insolvency from liquidity pressure, inspect maturity mismatch and refinancing dependence, and assess deposit guarantees and lender-of-last-resort arrangements.|Phân biệt mất khả năng thanh toán với áp lực thanh khoản, xem lệch kỳ hạn và phụ thuộc tái tài trợ, đánh giá bảo hiểm tiền gửi và cho vay cuối cùng."
+    }
+  ]
 };
