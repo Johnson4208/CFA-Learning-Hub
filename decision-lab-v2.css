@@ -1723,3 +1723,7 @@
 .dl2-plan-feedback h3{font-weight:600;margin:0 0 8px}
 .dl2-plan-feedback p{margin:8px 0}
 @media(max-width:520px){.dl2-analysis-form .dl2-plan-fields{grid-template-columns:1fr}}
+
+.dl2-report-dialog[open]:has(.dl2-analysis-form){grid-template-rows:auto minmax(0,1fr)}
+.dl2-analysis-form .dl2-analysis-content{flex:1;min-height:0}
+.dl2-analysis-form .dl2-report-footer{flex:none}
