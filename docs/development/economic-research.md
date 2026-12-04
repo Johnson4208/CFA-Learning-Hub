@@ -62,3 +62,7 @@ Status: development roadmap 70/70 completed; final module logic and browser test
 6. Do not restart or extend the initial 70-batch roadmap without a new user request.
 
 Coordination protocol: preserve all other developers' work; read latest SHA before writing, use non-destructive merges, and keep status distinctions (edited, committed, pushed, merged, deployed, verified).
+
+## Maintenance — centered Research layout (2026-12-04)
+- User approved removing the entire visible Economic Research hero and centering the workspace to match CFA Library/Practice Quiz. Max width 1240px, neutral gray/white cards, three desktop theory columns and one mobile column; sidebar search and category counts preserved, comparison moved to sidebar. No additional shortcut features added in this layout-only change.
+- Working branch synchronized via PR #9 (master 453a73255aa09524b2bc9a5296e373ba3b93ac9d); UI commits 4f7af395, 9f308a60, aad029a4, e0bbecc7. Logic audit 31,849 assertions passed in mock render; new browser layout assertions added. Dedicated feature-only QA workflow added (3303d1ca), pending results at checkpoint. Production not yet verified. Keep branch-only workflows out of production integration.
