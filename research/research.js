@@ -106,7 +106,7 @@ const legacyPrimary=new Set(['prospect','keynes','monetarism','solow','portfolio
 function sourceInfo(x){
  if(historicalSources[x.id])return {...historicalSources[x.id],primary:true};
  const primary=['original','primary'].includes(x.sourceType)||legacyPrimary.has(x.id);
- const kind=/lecture/i.test(x.publication)?'lecture':primary?'primary':'reference';
+ const kind=primary?(/lecture/i.test(x.publication)?'lecture':'primary'):'reference';
  return {title:x.publication,author:'',url:x.url,kind,primary};
 }
 function sourceAction(x){
