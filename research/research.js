@@ -216,7 +216,18 @@ const additionalPortraits=[
  ["Oliver Hart",["Oliver Hart","Oliver D. Hart"],"Prof._Oliver_Hart_close-up_(cropped).jpg","Bengt Nyman; existing Commons crop","CC BY 2.0","https://creativecommons.org/licenses/by/2.0/"],
  ["Paul Milgrom",["Paul Milgrom","Paul R. Milgrom"],"Paul_Milgrom_close-up_(cropped).jpg","Eva Meyersson Milgrom; existing Commons crop","Public domain (author release)","https://creativecommons.org/publicdomain/mark/1.0/"],
  ["Robert Lucas",["Robert Lucas","Robert E. Lucas Jr.","Robert Lucas Jr."],"Robert_E._Lucas_Jr._close-up_(cropped).jpg","Centro de Estudios Públicos; existing Commons crop","CC BY 3.0","https://creativecommons.org/licenses/by/3.0/"],
- ["David Card",["David Card"],"David_Card.jpg","David Card (as credited on Commons)","CC BY-SA 3.0","https://creativecommons.org/licenses/by-sa/3.0/"]
+ ["David Card",["David Card"],"David_Card.jpg","David Card (as credited on Commons)","CC BY-SA 3.0","https://creativecommons.org/licenses/by-sa/3.0/"],
+ ["Joan Robinson",["Joan Robinson"],"Joan_Robinson_(1973)_(cropped).jpg","W. Punt / Anefo / Nationaal Archief; existing Commons crop by JB Hoang Tam","CC0 1.0","https://creativecommons.org/publicdomain/zero/1.0/"],
+ ["Léon Walras",["Léon Walras","Leon Walras"],"Portrait_of_Léon_Walras_1862_extract.png","Philippe-Félix Dupuis (painter); photographic reproduction by Claude Bornand; Commons extract","CC BY-SA 4.0","https://creativecommons.org/licenses/by-sa/4.0/"],
+ ["Joseph Schumpeter",["Joseph Schumpeter","Joseph Alois Schumpeter"],"Joseph_Schumpeter_c1910.png","Unknown photographer; Harvard University Archives HUGBS 276.90p (2); existing retouch","Public domain in the US","https://creativecommons.org/publicdomain/mark/1.0/"],
+ ["Philippe Aghion",["Philippe Aghion"],"Philippe_Aghion,_2025_Nobel_laureate_at_2025_Nobel_lecture.jpg","Karen Zhou","CC BY-SA 4.0","https://creativecommons.org/licenses/by-sa/4.0/"],
+ ["Peter Howitt",["Peter Howitt","Peter Wilkinson Howitt"],"Peter_Howitt,_2025_Nobel_laureate_in_economic_sciences_at_2025_Nobel_lecture.jpg","Karen Zhou","CC BY-SA 4.0","https://creativecommons.org/licenses/by-sa/4.0/"],
+ ["Leonid Hurwicz",["Leonid Hurwicz"],"Leonid_Hurwicz_(square).jpg","Dong Oh; square crop by Juan Pablo Arancibia Medina","CC BY 3.0","https://creativecommons.org/licenses/by/3.0/"],
+ ["Robert Aumann",["Robert Aumann","Robert J. Aumann"],"Robert_Aumann_2010.jpg","DMY","Attribution-only permission","https://commons.wikimedia.org/wiki/File:Robert_Aumann_2010.jpg"],
+ ["Cass Sunstein",["Cass Sunstein","Cass R. Sunstein"],"Cass_Sunstein_in_2008_(3x4_cropped).jpg","Matthew W. Hutchins / Harvard Law Record; existing Commons crop","CC BY 3.0","https://creativecommons.org/licenses/by/3.0/"],
+ ["Herbert A. Simon",["Herbert A. Simon","Herbert Simon","Herbert Alexander Simon"],"Herbert_simon_red_cropped.jpg","Richard Rappaport (painted portrait); crop by Jochen Burghardt","CC BY 3.0","https://creativecommons.org/licenses/by/3.0/"],
+ ["Jan Tinbergen",["Jan Tinbergen"],"Jan_Tinbergen_1986_(cropped).jpg","R. C. Croes / Anefo / Nationaal Archief; crop by JB Hoang Tam","CC0 1.0","https://creativecommons.org/publicdomain/zero/1.0/"],
+ ["Roger Myerson",["Roger Myerson","Roger B. Myerson"],"Roger_Myerson_close-up_(cropped).jpg","University of Chicago photo; original uploader MS!Mit8rd; existing Commons crop (per source)","CC BY-SA 3.0","https://creativecommons.org/licenses/by-sa/3.0/"]
 ].map(([name,aliases,file,credit,license,licenseUrl])=>({id:name.toLowerCase().replace(/ /g,'-'),name,aliases,file,credit,license,licenseUrl,source:'https://commons.wikimedia.org/wiki/File:'+encodeURIComponent(file),local:'https://commons.wikimedia.org/wiki/Special:FilePath/'+encodeURIComponent(file)+'?width=240',status:'remote'}));
 const rosterOverrides={
  'ad-as':[],
