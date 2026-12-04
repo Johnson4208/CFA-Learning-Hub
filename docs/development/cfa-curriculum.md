@@ -68,3 +68,9 @@ User's latest clarification: keep the assigned role and operate in sync with the
 - Next content batch99: reconcile the remaining review inventory and source ambiguities before starting dedicated LevelII/III mapping/depth. Avoid repeated re-teaching of completed foundations; retain explicit unresolved-source statuses. Run current shared/research checks read-only when relevant and report scope-specific failures without modifying other modules.
 
 - Pre-integration refresh: master advanced to24a49a4213a668a694a611d7b1f362b504f32fc5 during development; safely merged the independent Research updates. Protected-path diff against this refreshed master is empty.
+
+### Batch 98 verified release state
+
+- Content head:1ca1ee744b0dea8c2d9aec564fa2d9a1208d0d24 on feature/cfa-curriculum. PR#3 merged successfully; production merge17e33003a8b56f49c2453171ce0817c7c60920e8 has the exact tested tree. Pages run47356611746 completed successfully. Public index, new supplement/source ledger, Research JS/CSS and Decision Lab JS bytes matched local tested files after deployment.
+- Baseline master869fa88 Navigation layout QA run47356045119 failed its navigation-fit.browser.cjs step before this content integration; do not confuse that shared browser limitation with the passing57-file CFA suite or passing Research data QA. This batch makes no claim to repair that baseline UI issue.
+- This release-state documentation is pushed on the CFA feature branch for recovery and the next PR; it does not require or imply another website deployment. Next batch remains99. Read fresh GitHub refs and create/update the next PR because PR#3 is now closed/merged.
