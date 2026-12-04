@@ -1,0 +1,15 @@
+{
+  "batch": 97,
+  "checkedOn": "2026-12-04",
+  "source": "https://www.cfainstitute.org/sites/default/files/2027-cfa-program-level-1-errata-notice.pdf",
+  "scope": "Selected Economics/Corporate corrections; existing theory already states the mechanisms. Adds original application cases rather than asserting prior errors or comprehensive validation.",
+  "checks": [
+    {"dated": "2026-03-09", "physicalPage": 22, "bookPage": 64, "topic": "Inventory-sales ratio across recovery/expansion", "development": "Original quantity stock-flow case, corroborating evidence and denominator limitations; no deterministic cycle label from a single firm."},
+    {"dated": "2026-01-15", "physicalPage": 22, "bookPage": 102, "topic": "Larger deficit is not always discretionary expansion", "development": "Original fixed-reference-GDP additive decomposition distinguishes headline, cyclical and structural changes, without forecasting guaranteed market returns."},
+    {"dated": "2026-02-02", "physicalPage": 24, "bookPages": [98,99], "topic": "Longer payable days reduce CCC, other components unchanged", "development": "Original matched-day supplier-credit/bank-loan comparison separates shorter CCC from lower economic cost and funding feasibility."}
+  ],
+  "inventory": {"sections": 3, "cases": 3, "questions": 9, "numericalQuestions": 7, "newOfficialModules": 0, "newMappedOutcomes": 0},
+  "academic": "not-independently-reviewed",
+  "unapplied": "Issuer-specific postal-company naming correction inspected in the source but not used as a current ownership claim or copied into cases.",
+  "limits": "Partial cross-topic review. Does not resolve the external Quant replacement case, other remaining errata, Research QA, Level II/III depth, PSM, mocks or independent academic validation."
+}
