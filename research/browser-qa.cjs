@@ -49,7 +49,11 @@ async function main(){
   await search.fill('ly thuyet trien vong');
   assert.equal(await research.locator('[data-save]').count(),0);
   await research.locator('.er-result[data-topic="prospect"]').click();
-  const portrait=research.locator('[data-portrait="kahneman"] img');
+  const modal=research.locator('.er-theory-modal[open]');
+  await modal.waitFor({state:'visible'});
+  const closeTheory=async()=>{await modal.locator('[data-back-browse]').click();await modal.waitFor({state:'detached'});};
+  await modal.locator('.er-paper-tabs [data-tab="source"]').click();
+  const portrait=modal.locator('[data-portrait="kahneman"] img');
   await portrait.scrollIntoViewIfNeeded();
   await page.waitForFunction(()=>{const im=document.querySelector('#view-research [data-portrait="kahneman"] img');return im?.complete&&im.naturalWidth>0});
   assert.equal(await portrait.getAttribute('src'),'research/portraits/kahneman.jpg');
@@ -57,12 +61,16 @@ async function main(){
   assert.ok(await research.locator('[data-portrait="kahneman"] a[href*="creativecommons.org"]').count());
   await research.locator('[data-save="prospect"]').click();
   assert.ok(await page.evaluate(()=>JSON.parse(localStorage.getItem('cfa_research_saved_v1')).includes('prospect')));
+  await closeTheory();
   await search.fill('');
   await chooseCategory('saved');
   assert.equal(await research.locator('[data-save]').count(),0);
   await research.locator('.er-result[data-topic="prospect"]').click();
   await research.locator('[data-save="prospect"]').click();
-  assert.ok(!(await research.locator('[data-save="prospect"]').count()));
+  assert.equal(await modal.locator('[data-save="prospect"]').getAttribute('aria-pressed'),'false','unsave remains in reading modal');
+  await closeTheory();
+  await research.locator('.er-browse-grid .er-result').waitFor({state:'detached'});
+  assert.equal(await research.locator('.er-browse-grid .er-result').count(),0,'empty saved list after closing');
   await chooseCategory('all');
   await search.fill('monopoly');
   assert.ok(await research.locator('.er-browse-grid .er-result').count()<196);
@@ -70,13 +78,19 @@ async function main(){
   assert.equal(await research.locator('.er-browse-grid .er-result').count(),196,'clearing search restores all');
   await search.fill('monopoly');
   await research.locator('.er-result[data-topic="monopoly"]').click();
-  if(viewport.width>=1200)assert.equal(await research.locator('.er-content').evaluate(el=>el.scrollTop),0,'selected topic starts at top');
+  assert.equal(await modal.locator('.er-paper-body').evaluate(el=>el.scrollTop),0,'selected topic starts at top');
   await research.locator('[data-tab="model"]').click();
   const initial=await research.locator('[data-macro-result]').innerText();
   await research.locator('[data-macro="marginalCost"]').fill('30');
   assert.notEqual(await research.locator('[data-macro-result]').innerText(),initial);
   await research.locator('[data-macro-reset]').click();
   assert.equal(await research.locator('[data-macro-result]').innerText(),initial);
+  await modal.locator('.er-paper-tabs [data-tab="related"]').click();
+  await modal.locator('.er-related-item[data-topic="cournot"]').click();
+  assert.equal(await modal.locator('[data-save="cournot"]').count(),1,'related topic stays in modal');
+  assert.equal(await modal.locator('.er-paper-tabs [data-tab="overview"]').getAttribute('aria-pressed'),'true');
+  await page.keyboard.press('Escape');
+  await modal.waitFor({state:'detached'});
   await page.evaluate(()=>window.setLanguage('vi'));
   await research.locator('h1').waitFor();
   assert.match(await research.locator('h1').textContent(),/Nghiên cứu kinh tế/);
@@ -97,7 +111,16 @@ async function main(){
     const count=await research.locator('.er-category-count').evaluateAll(els=>els.every(el=>getComputedStyle(el).whiteSpace==='nowrap'));
     assert.ok(count,'category counts must stay on one line');
   }
-  for(const id of ['sen','stiglitz']){const im=research.locator('[data-portrait="'+id+'"] img');await im.scrollIntoViewIfNeeded();await page.waitForFunction(id=>{const im=document.querySelector('#view-research [data-portrait="'+id+'"] img');return im?.complete&&im.naturalWidth>0},id);assert.ok(await research.locator('[data-portrait="'+id+'"] a[href*="creativecommons.org"]').count());}
+  await year.selectOption('1998');
+  await research.locator('.er-nobel-open[data-nobel-open="1998"]').click();
+  const nobelModal=research.locator('.er-nobel-modal[open]');
+  await nobelModal.waitFor({state:'visible'});
+  await nobelModal.locator('[data-nobel-tab="sources"]').click();
+  assert.ok((await nobelModal.innerText()).includes('Amartya Sen'));
+  await nobelModal.locator('[data-nobel-close]').click();
+  await nobelModal.waitFor({state:'detached'});
+  await chooseCategory('all');
+  for(const [id,topic] of [['sen','capability-approach'],['stiglitz','credit-rationing']]){await research.locator('.er-result[data-topic="'+topic+'"]').click();await modal.locator('.er-paper-tabs [data-tab="source"]').click();const im=modal.locator('[data-portrait="'+id+'"] img');await im.scrollIntoViewIfNeeded();await page.waitForFunction(id=>{const im=document.querySelector('#view-research .er-theory-modal[open] [data-portrait="'+id+'"] img');return im?.complete&&im.naturalWidth>0},id);assert.ok(await modal.locator('[data-portrait="'+id+'"] a[href*="creativecommons.org"]').count());await closeTheory();}
   await research.locator('[data-mode="compare"]').click();
   assert.equal(await research.locator('select[data-compare]').count(),2);
   await research.locator('select[data-compare="compareA"]').selectOption('solow');
@@ -108,7 +131,7 @@ async function main(){
   await search.fill('prospect theory');
   await research.locator('.er-result[data-topic="prospect"]').click();
   assert.equal(await research.locator('[data-quiz]').getAttribute('data-case-target'),'northriver-vytaleaf');
-  await research.locator('[data-back-browse]').click();
+  await closeTheory();
   assert.equal(await research.locator('[data-save]').count(),0);
   await research.locator('.er-result[data-topic="prospect"]').click();
   await research.locator('[data-quiz]').click();
