@@ -1,6 +1,6 @@
 # CFA curriculum review status
 
-Batch 106 · 2026-12-05
+Batch 107 · 2026-12-05
 
 Internal development inventory and unresolved-source register. Not an exam-readiness score, independent academic validation, or a complete official LOS map.
 
@@ -67,7 +67,7 @@ open · II · development
 
 Build a verified 2027 module/outcome source map and dedicated case-based teaching. Start with Quantitative regression/model diagnostics; do not count LevelI modules or legacy II labels as dedicated II coverage.
 
-Batches100–106 develop three original LevelII Quantitative units within the existing course:34 sections,34 formulas,18 cases and62 questions including42 numerical. Regression, logistic/influence and expanded time-series diagnostics/ARCH/cointegration teaching; official2027 mapping remains pending. See the three LevelII development ledgers.
+Batches100–107 develop four original LevelII Quantitative units inside the existing course:43 sections,43 formulas,22 cases and76 questions including52 numerical. Regression,logistic/influence,time-series and ML selection/evaluation foundations;official2027 mapping remains pending. See the four LevelII development ledgers.
 
 Evidence: [docs/development/cfa-curriculum.md](../../docs/development/cfa-curriculum.md)
 
@@ -121,7 +121,7 @@ Evidence: [docs/development/cfa-curriculum.md](../../docs/development/cfa-curric
 
 ## Next batch
 
-Batch 107: Develop LevelII machine-learning decision cases: leakage, chronological validation, overfitting and evaluation, with current-year official mapping still pending.
+Batch 108: Deepen LevelII ML algorithm mechanics and model trade-offs with original cases;continue current-year source mapping before claiming official coverage.
 
 Keep unresolved LevelI source issues tracked; count current-year official outcomes only after verified source mapping.
 

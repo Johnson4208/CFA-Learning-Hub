@@ -1,0 +1,54 @@
+{
+  "batch": 107,
+  "checkedOn": "2026-12-05",
+  "level": "II",
+  "official2027OutcomeMapping": "pending-source-verification",
+  "scope": "Original machine-learning selection/evaluation foundations,not complete algorithm mechanics or verified2027 module/LOS mapping.",
+  "lesson": "quantitative/l2-machine-learning-evaluation",
+  "file": "level2-machine-learning.js",
+  "inventory": {
+    "explanatorySections": 9,
+    "formulas": 9,
+    "cases": 4,
+    "questions": 14,
+    "numericalQuestions": 10,
+    "verified2027OfficialOutcomes": 0
+  },
+  "primaryBackground": [
+    "https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/machine-learning",
+    "https://scikit-learn.org/stable/common_pitfalls.html",
+    "https://scikit-learn.org/stable/modules/model_evaluation.html",
+    "https://scikit-learn.org/stable/modules/cross_validation.html",
+    "https://scikit-learn.org/stable/modules/linear_model.html"
+  ],
+  "numericAnchors": {
+    "TP": 12,
+    "FP": 8,
+    "FN": 18,
+    "TN": 162,
+    "N": 200,
+    "accuracy": 0.87,
+    "precision": 0.6,
+    "recall": 0.4,
+    "F1": 0.48,
+    "balancedAccuracy": 0.6764705882352942,
+    "candidateLoss": 196,
+    "baselineLoss": 300,
+    "BrierA": 0.085,
+    "BrierB": 0.1201,
+    "ridgeObjective": 0.07125,
+    "trainingMean": 20,
+    "trainingPopulationVariance": 66.66666666666667,
+    "validationZ": 2.449489742783178
+  },
+  "assumptions": [
+    "Positive class=default;one supplied threshold/common test;correct predictions cost0;cost units are simulated,not investment profits.",
+    "Binary positive-class Brier is mean(p−y)^2 on0–1 scale;not proof of calibration alone.",
+    "Illustrative ridge objective uses mean squared error plus lambda sum squared slopes,unpenalized intercept;not a library-universal lambda normalization.",
+    "Preprocessing fit within training folds only;chronology alone does not guarantee label maturity/availability or remove overlapping-horizon leakage.",
+    "Population SD ddof0 used for the scaler example;simple algorithm overview is not full algorithm mastery or independent academic review."
+  ],
+  "integration": "Existing Quantitative LevelII additional-unit hook,existing lesson-quiz discovery and Formula Library attachment;no new Library block/card or state migration.",
+  "academic": "not-independently-reviewed",
+  "next": "Batch108: deepen algorithm mechanics/model trade-offs with original penalization,nearest-neighbor/tree/ensemble and unsupervised examples before moving onward in the LevelII roadmap."
+}
