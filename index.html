@@ -309,6 +309,7 @@
 @media(min-width:1200px) and (pointer:fine){body>.cfa-mobile-nav{display:none!important}}
 </style>
 <link rel="stylesheet" href="curriculum-audit.css?v=20261203-alt07">
+<link rel="stylesheet" href="study-organizer.css?v=20261205-organize103">
 <link rel="stylesheet" href="quant-review.css?v=20261129-quant5">
 <style id="cfa-navigation-fit">
 /* Keep all seven tabs in their own layout area; never overlap search. */
@@ -2105,7 +2106,7 @@ const lessonOptions={
     "Huy động 2 triệu, bán 20 hợp đồng|Raise 2 million and sell 20 contracts"
   ]
 };
-const quizModes=['lesson','level','decision'];
+const quizModes=['lesson','level','assessment','decision'];
 const validQuizMode=mode=>quizModes.includes(mode)?mode:'lesson';
 let quizMode='lesson';
 function setQuizMode(mode){
@@ -2120,9 +2121,10 @@ function renderQuizView(){
   const modeIcons={
     lesson:'<path d="M12 7v14M3 4h5a4 4 0 0 1 4 4 4 4 0 0 1 4-4h5v15h-5a4 4 0 0 0-4 2 4 4 0 0 0-4-2H3z"/>',
     level:'<path d="M4 20h16M6 16v-5M12 16V8M18 16V4"/>',
+    assessment:'<path d="M9 4h6M9 3h6v3H9zM7 4H5v17h14V4h-2M8 11h8M8 15h8"/>',
     decision:'<rect x="3" y="5" width="18" height="12" rx="2"/><path d="M8 21h8M12 17v4M7 11l3 3 6-6"/>'
   };
-  for(const [mode,label,caption] of [['lesson','Ôn theo bài|Lesson review','Củng cố kiến thức|Review a lesson'],['level','Luyện theo Level|Level practice','Thử sức theo cấp độ|Practice by level'],['decision','Decision Lab|Decision Lab','Mô phỏng tài chính|Financial simulation']]){
+  for(const [mode,label,caption] of [['lesson','Ôn theo bài|Lesson review','Củng cố kiến thức|Review a lesson'],['level','Luyện theo Level|Level practice','Thử sức theo cấp độ|Practice by level'],['assessment','Đánh giá học phần|Topic assessments','Tổng hợp kiến thức|Cumulative review'],['decision','Decision Lab|Decision Lab','Mô phỏng tài chính|Financial simulation']]){
     const button=document.createElement('button');
     button.type='button';
     const icon=document.createElement('span');
@@ -2143,6 +2145,7 @@ function renderQuizView(){
     button.onclick=()=>{if(quizMode===mode)return;setQuizMode(mode);renderQuizView()};
     group.append(button);
   }
+  if(quizMode==='assessment'){window.CFA_STUDY_ORGANIZER?.renderAssessments(byId('quiz-body'));return}
   if(quizMode==='decision'){window.CFA_DECISION_LAB?.render(byId('quiz-body'));return}
   if(quizMode==='level'){renderCasePractice('quiz');return}
   const rows=levelRows();
@@ -2284,7 +2287,7 @@ function setLevel(value){studyLevel=value.split(' ').pop();state.level='LVL '+st
   <script src="quant-review.js?v=20261130-ethics5"></script>
   <script src="ethics-review-data.js?v=20261130-ethics5"></script>
   <script src="ethics-review.js?v=20261130-ethics5"></script>
-  <script src="curriculum-audit.js?v=20261203-alt07"></script>
+  <script src="curriculum-audit.js?v=20261205-organize103"></script>
   <script src="curriculum/registry.js?v=20261203-alt07"></script>
   <script src="curriculum/fiscal-policy.js?v=20261203-alt07"></script>
   <script src="curriculum/monetary-policy.js?v=20261203-alt07"></script>
@@ -2360,7 +2363,8 @@ function setLevel(value){studyLevel=value.split(' ').pop();state.level='LVL '+st
   <script src="fixed-income-execution-update.js?v=20261204-fi98"></script>
   <script src="level2-regression-foundations.js?v=20261205-l2mr101"></script>
   <script src="level2-logistic-influence.js?v=20261205-l2log102"></script>
-  <script src="deep-course.js?v=20261204-l2mr100"></script>
+  <script src="study-organizer.js?v=20261205-organize103"></script>
+  <script src="deep-course.js?v=20261205-organize103"></script>
   <script src="curriculum/practice.js?v=20261203-alt07"></script>
   <script src="concept-library.js?v=20261203-alt07"></script>
   <script src="concept-preview.js?v=20261129-mobile3"></script>
