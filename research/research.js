@@ -280,6 +280,10 @@ const additionalPortraits=[
  ["James A. Robinson",["James A. Robinson"],"James A. Robinson at 2024 Nobel Prize Conference 5 (cropped).jpg","Jennifer 8. Lee / WikiPortraits; crop by Phibeatrice","CC BY-SA 4.0","https://creativecommons.org/licenses/by-sa/4.0/"],
  ["Thomas C. Schelling",["Thomas C. Schelling","Thomas Schelling"],"Thomas C. Schelling.jpg","New America; Flickr license reviewed on Commons","CC BY 2.0","https://creativecommons.org/licenses/by/2.0/"],
  ["Gunnar Myrdal",["Gunnar Myrdal"],"Gunnar Myrdal close-up (cropped).jpg","Bernard Gotfryd / Library of Congress; existing Commons crop","Public domain (Commons designation; LOC reports no known copyright restrictions)","https://www.loc.gov/item/2020732300/"]
+,
+ ["Antoine Augustin Cournot",["Antoine Augustin Cournot","Antoine-Augustin Cournot","Augustin Cournot"],"Antoine Augustin Cournot.jpg","Unknown photographer; nineteenth-century photograph","Public domain in the US (Commons designation; territorial caveats apply)","https://creativecommons.org/publicdomain/mark/1.0/"],
+ ["Joseph Bertrand",["Joseph Bertrand","Joseph Louis François Bertrand"],"Bertrand - Les Fondateurs de l astronomie moderne, 1865.jpg","Les Fondateurs de l’astronomie moderne (1865); historical reproduction","Public domain / PD-Art","https://creativecommons.org/publicdomain/mark/1.0/"],
+ ["Friedrich von Wieser",["Friedrich von Wieser","Friedrich Freiherr von Wieser"],"Friedrich Freiherr von Wieser (1851–1926) by Ferdinand Schmutzer (1870–1928) 3832923.jpg","Ferdinand Schmutzer, circa 1910; Austrian National Library, PORT_00016004_01","Public domain / PDM","https://creativecommons.org/publicdomain/mark/1.0/"]
 ].map(([name,aliases,file,credit,license,licenseUrl])=>({id:name.toLowerCase().replace(/ /g,'-'),name,aliases,file,credit,license,licenseUrl,source:'https://commons.wikimedia.org/wiki/File:'+encodeURIComponent(file),local:'https://commons.wikimedia.org/wiki/Special:FilePath/'+encodeURIComponent(file)+'?width=240',status:'remote'}));
 const rosterOverrides={
  'ad-as':[],
