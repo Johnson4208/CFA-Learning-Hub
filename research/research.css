@@ -406,3 +406,14 @@ main:has(#view-research:not(.hidden)){max-width:1120px!important}
 body:has(#view-research dialog.er-nobel-modal[open]){overflow:hidden}
 @media(max-width:650px){#view-research dialog.er-nobel-modal{width:calc(100vw - 16px);height:calc(100dvh - 16px);border-radius:9px}#view-research .er-nobel-modal-head{padding:12px;gap:8px;flex-wrap:wrap}#view-research .er-nobel-modal-head>div:first-child{flex:1;min-width:0}#view-research .er-nobel-modal-actions{gap:6px;flex-wrap:wrap}#view-research .er-nobel-modal-actions a{max-width:100%}#view-research .er-nobel-modal-nav{padding:8px 12px;flex-wrap:nowrap;overflow-x:auto}#view-research .er-nobel-modal-tab{flex:none}#view-research .er-nobel-modal-body{padding:12px}#view-research .er-nobel-topic-grid{grid-template-columns:1fr}}
 @media(max-height:500px){#view-research .er-nobel-modal-head{padding:8px 12px}#view-research .er-nobel-modal-nav{padding:6px 12px;flex-wrap:nowrap;overflow-x:auto}#view-research .er-nobel-modal-tab{flex:none}}
+
+/* Nobel overview: continuous reading, with sources kept in the second tab. */
+#view-research .er-nobel-continuous{min-width:0;scroll-margin-top:12px}
+#view-research .er-nobel-continuous>.er-paper-section>.er-section-title{padding:14px 16px;background:#f8f8f9}
+#view-research .er-nobel-continuous>.er-paper-section>.er-section-title h3{font-size:17px;line-height:1.4}
+#view-research .er-nobel-continuous-part{padding:13px 0 0;margin:13px 0 0;border-top:1px solid #e8e8eb;min-width:0}
+#view-research .er-nobel-continuous-part h4{font-size:14px;font-weight:650;color:#303037;margin:0 0 7px}
+#view-research .er-nobel-continuous-part p{line-height:1.75;overflow-wrap:anywhere}
+#view-research .er-nobel-modal-nav{gap:8px}
+#view-research .er-nobel-modal-nav .er-nobel-modal-tab{padding:8px 16px}
+@media(max-width:650px){#view-research .er-nobel-continuous>.er-paper-section>.er-section-title h3{font-size:15px}#view-research .er-nobel-continuous-part{padding-top:10px;margin-top:10px}}
