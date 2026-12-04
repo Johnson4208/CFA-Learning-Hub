@@ -1,6 +1,6 @@
 # CFA curriculum review status
 
-Batch 99 · 2026-12-04
+Batch 100 · 2026-12-04
 
 Internal development inventory and unresolved-source register. Not an exam-readiness score, independent academic validation, or a complete official LOS map.
 
@@ -67,6 +67,8 @@ open · II · development
 
 Build a verified 2027 module/outcome source map and dedicated case-based teaching. Start with Quantitative regression/model diagnostics; do not count LevelI modules or legacy II labels as dedicated II coverage.
 
+Batch100 adds one original LevelII regression development lesson, six sections/formulas, three cases and twelve questions; official2027 mapping remains pending. See curriculum/level2-quantitative-development.json.
+
 Evidence: [docs/development/cfa-curriculum.md](../../docs/development/cfa-curriculum.md)
 
 ## level-iii-common-pathways
@@ -117,8 +119,8 @@ Evidence: [docs/development/cfa-curriculum.md](../../docs/development/cfa-curric
 
 ## Next batch
 
-Batch 100: Begin dedicated LevelII Quantitative source mapping and regression/model-diagnostic case development, with explicit limits if the current official outline remains inaccessible.
+Batch 101: Validate LevelII official scope and deepen regression diagnostics, functional form and robust-versus-classical inference with original comparative cases.
 
-Carry unresolved LevelI source items as visible tracked work; do not repeatedly delay all LevelII development or mark those source issues closed without evidence.
+Keep unresolved LevelI source issues tracked; count current-year official outcomes only after verified source mapping.
 
 Research/Decision Lab updates and their independent QA are outside this curriculum inventory. See the dedicated curriculum checkpoint for actual commit, PR, merge and deployment state.

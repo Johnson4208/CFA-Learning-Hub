@@ -1,0 +1,22 @@
+{
+  "batch": 100,
+  "checkedOn": "2026-12-04",
+  "level": "II",
+  "official2027OutcomeMapping": "pending-source-verification",
+  "scope": "One original Level II development lesson; not a verified 2027 official module/LOS mapping or complete Quantitative course.",
+  "lesson": "quantitative/l2-multiple-regression-foundations",
+  "file": "level2-regression-foundations.js",
+  "backgroundYear": 2026,
+  "primaryBackground": [
+    "https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/multiple-regression",
+    "https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/evaluating-regression-model-fit",
+    "https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/model-misspecification"
+  ],
+  "originalTeachingObjectives": ["Specify a conditional investment regression with explicit units and information dates.", "Distinguish errors, residuals and the assumptions needed for inference.", "Calculate and qualify in-sample fit, residual scale and joint/nested test statistics.", "Write a diagnostic and out-of-sample validation plan before relying on a model."],
+  "inventory": {"explanatorySections": 6, "formulas": 6, "cases": 3, "questions": 12, "numericalQuestions": 8, "verified2027OfficialOutcomes": 0},
+  "numericAnchors": {"predictionPoints": 2.6, "n": 40, "slopesExcludingIntercept": 2, "SSE": 50, "SST": 200, "residualDF": 37, "rSquared": 0.75, "adjustedRSquared": 0.7364864864864864, "SEE": 1.1624763874381927, "overallF": 55.5, "restrictedSSE": 60, "independentRestrictions": 1, "partialF": 7.4},
+  "assumptions": "Intercept model, identical samples/targets for nested comparison, classical inference assumptions where F formulas are used. No rejection decision without alpha/critical value/p-value; no causal claim or future-performance guarantee from fit.",
+  "integration": "Additive separate lesson, not registered as a verified current-year Level I module. Lookup metadata is II-only. Existing course map shares I/II units; this lesson explicitly labels Level II in its title and does not silently relabel legacy lessons. Existing LevelI inventory remains67/216.",
+  "academic": "not-independently-reviewed",
+  "next": "Validate current official LevelII scope, then deepen functional form, robust versus classical inference, multicollinearity and diagnostics. Add level-specific source mappings before counting official outcomes; no exam-readiness claim."
+}

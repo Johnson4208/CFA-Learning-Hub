@@ -1,5 +1,5 @@
 {
-  "batch": 99,
+  "batch": 100,
   "checkedOn": "2026-12-04",
   "year": 2027,
   "scope": "Internal development inventory and unresolved-source register. Not an exam-readiness score, independent academic validation, or a complete official LOS map.",
@@ -16,7 +16,7 @@
     },
     {
       "level": "II",
-      "status": "dedicated-mapping-and-depth-pending"
+      "status": "development-started-official-mapping-pending"
     },
     {
       "level": "III",
@@ -172,7 +172,8 @@
       "level": "II",
       "evidence": "docs/development/cfa-curriculum.md",
       "status": "open",
-      "next": "Build a verified 2027 module/outcome source map and dedicated case-based teaching. Start with Quantitative regression/model diagnostics; do not count LevelI modules or legacy II labels as dedicated II coverage."
+      "next": "Build a verified 2027 module/outcome source map and dedicated case-based teaching. Start with Quantitative regression/model diagnostics; do not count LevelI modules or legacy II labels as dedicated II coverage.",
+      "progress": "Batch100 adds one original LevelII regression development lesson, six sections/formulas, three cases and twelve questions; official2027 mapping remains pending. See curriculum/level2-quantitative-development.json."
     },
     {
       "id": "level-iii-common-pathways",
@@ -233,8 +234,8 @@
     }
   ],
   "nextBatch": {
-    "number": 100,
-    "focus": "Begin dedicated LevelII Quantitative source mapping and regression/model-diagnostic case development, with explicit limits if the current official outline remains inaccessible.",
-    "policy": "Carry unresolved LevelI source items as visible tracked work; do not repeatedly delay all LevelII development or mark those source issues closed without evidence."
+    "number": 101,
+    "focus": "Validate LevelII official scope and deepen regression diagnostics, functional form and robust-versus-classical inference with original comparative cases.",
+    "policy": "Keep unresolved LevelI source issues tracked; count current-year official outcomes only after verified source mapping."
   }
 }
