@@ -25,13 +25,18 @@ async function main(){
   const search=research.locator('.er-sidebar .er-search');
   assert.equal(await research.locator('.er-search').count(),1);
   assert.equal(await research.locator('.er-filter').count(),0);
+  assert.equal(await research.locator('.er-side-stack').count(),0);
+  assert.equal(await research.locator('.er-hero [data-mode="compare"]').count(),1);
+  assert.equal(await research.locator('[data-quiz]').count(),0);
   assert.equal(await research.locator('.er-category-list button[data-cat]').count(),13);
   assert.equal(await research.locator('.er-browse').count(),1);
   assert.equal(await research.locator('[data-save]').count(),0);
   assert.equal(await research.locator('.er-browse-grid .er-result').count(),196,'all topics before search interaction');
   if(viewport.width>=1200){
-    const scrollbars=await research.locator('.er-category-list,.er-results-list,.er-content,.er-side-stack').evaluateAll(els=>els.map(el=>({width:getComputedStyle(el,'::-webkit-scrollbar').width,button:getComputedStyle(el,'::-webkit-scrollbar-button').display,track:getComputedStyle(el,'::-webkit-scrollbar-track').backgroundColor,overflow:getComputedStyle(el).overflowY})));
-    assert.equal(scrollbars.length,3);
+    const scrollbars=await research.locator('.er-category-list,.er-results-list,.er-content').evaluateAll(els=>els.map(el=>({width:getComputedStyle(el,'::-webkit-scrollbar').width,button:getComputedStyle(el,'::-webkit-scrollbar-button').display,track:getComputedStyle(el,'::-webkit-scrollbar-track').backgroundColor,overflow:getComputedStyle(el).overflowY})));
+    assert.equal(scrollbars.length,2);
+    const grid=await research.locator('.er-grid').evaluate(el=>({columns:getComputedStyle(el).gridTemplateColumns.trim().split(/\s+/).length,remaining:el.getBoundingClientRect().right-el.querySelector('.er-content').getBoundingClientRect().right}));
+    assert.equal(grid.columns,2,'two-column workspace');assert.ok(Math.abs(grid.remaining)<=2,'reading region fills former tools rail');
     for(const bar of scrollbars){assert.equal(bar.width,'6px');assert.equal(bar.button,'none');assert.equal(bar.track,'rgba(0, 0, 0, 0)');assert.ok(['auto','scroll'].includes(bar.overflow))}
   }
   const chooseCategory=async id=>{const target=research.locator('.er-category-list [data-cat="'+id+'"]');if(!await target.isVisible())await research.locator('[data-toggle-categories]').click();await target.click()};
