@@ -257,7 +257,14 @@ const additionalPortraits=[
  ["Angus Deaton",["Angus Deaton"],"Angus Deaton 5289-2015.jpg","Bengt Nyman","CC BY-SA 4.0","https://creativecommons.org/licenses/by-sa/4.0/"],
  ["Paul Romer",["Paul Romer","Paul M. Romer"],"Paul Romer in 2005.jpg","Doerrb at English Wikipedia","CC BY-SA 3.0","https://creativecommons.org/licenses/by-sa/3.0/"],
  ["Joshua Angrist",["Joshua Angrist","Joshua D. Angrist"],"Joshua Angrist close-up (cropped).jpg","MeJudice; existing Commons crop","CC BY 3.0","https://creativecommons.org/licenses/by/3.0/"],
- ["Christopher Pissarides",["Christopher Pissarides","Christopher A. Pissarides"],"Christopher Pissarides Wiki MR2013.jpg","Magnus Rew; existing Commons crop","CC BY-SA 3.0","https://creativecommons.org/licenses/by-sa/3.0/"]
+ ["Christopher Pissarides",["Christopher Pissarides","Christopher A. Pissarides"],"Christopher Pissarides Wiki MR2013.jpg","Magnus Rew; existing Commons crop","CC BY-SA 3.0","https://creativecommons.org/licenses/by-sa/3.0/"],
+ ["Reinhard Selten",["Reinhard Selten"],"Reinhard Selten.jpg","Tohma","CC BY-SA 4.0","https://creativecommons.org/licenses/by-sa/4.0/"],
+ ["Alvin Roth",["Alvin Roth","Alvin E. Roth"],"Alvin E. Roth 1 2012.jpg","Bengt Nyman","CC BY 2.0","https://creativecommons.org/licenses/by/2.0/"],
+ ["Lloyd Shapley",["Lloyd Shapley","Lloyd S. Shapley"],"Lloyd Shapley close-up (cropped).jpg","Bengt Nyman; crop by JB Hoang Tam 2","CC BY 2.0","https://creativecommons.org/licenses/by/2.0/"],
+ ["Peter Diamond",["Peter Diamond","Peter A. Diamond"],"Peter Diamond close-up (cropped).jpg","Pete Souza / White House; crop by JB Hoang Tam 2","Public domain (US federal government)","https://creativecommons.org/publicdomain/mark/1.0/"],
+ ["Eric Maskin",["Eric Maskin","Eric S. Maskin"],"Eric Maskin at UCI.jpg","Janet Phelps / UCI Institute for Mathematical Behavioral Sciences","CC BY-SA 3.0","https://creativecommons.org/licenses/by-sa/3.0/"],
+ ["Guido Imbens",["Guido Imbens","Guido W. Imbens"],"Guido Imbens 2025 Reprocessed.jpg","Cmichel67","CC BY-SA 4.0","https://creativecommons.org/licenses/by-sa/4.0/"],
+ ["Jean Tirole",["Jean Tirole"],"Jean TIROLE 2020 (cropped).jpg","Jennyelle31; existing Commons crop","CC BY-SA 4.0","https://creativecommons.org/licenses/by-sa/4.0/"]
 ].map(([name,aliases,file,credit,license,licenseUrl])=>({id:name.toLowerCase().replace(/ /g,'-'),name,aliases,file,credit,license,licenseUrl,source:'https://commons.wikimedia.org/wiki/File:'+encodeURIComponent(file),local:'https://commons.wikimedia.org/wiki/Special:FilePath/'+encodeURIComponent(file)+'?width=240',status:'remote'}));
 const rosterOverrides={
  'ad-as':[],
