@@ -439,3 +439,19 @@ body:has(#view-research dialog.er-nobel-modal[open]){overflow:hidden}
  user-select:none!important;pointer-events:none!important;
 }
 #view-research .er-math[data-er-rendered="true"]>.er-math-fallback{display:none!important}
+
+/* Standalone Theory reader. Library remains mounted behind the native dialog. */
+#view-research dialog.er-theory-modal{position:fixed;inset:0;margin:auto;width:min(1320px,calc(100vw - 64px));height:min(980px,calc(100dvh - 56px));max-width:none;max-height:none;box-sizing:border-box;padding:0;border:1px solid #d2d2d7;border-radius:13px;background:#f0f0f2;color:#29292f;box-shadow:0 24px 80px #0005;overflow:hidden}
+#view-research dialog.er-theory-modal::backdrop{background:#18181e80;backdrop-filter:blur(2px)}
+#view-research .er-theory-modal>.er-paper{display:flex;flex-direction:column;min-height:0;height:100%;width:100%;max-width:none;padding:0;margin:0;border:0;border-radius:0;box-sizing:border-box;overflow:hidden;background:#f0f0f2}
+#view-research .er-theory-modal .er-paper-header{flex:0 0 auto}
+#view-research .er-theory-modal .er-paper-tabs{flex:0 0 auto;display:flex;flex-wrap:nowrap;overflow-x:auto;scrollbar-width:thin}
+#view-research .er-theory-modal .er-paper-tabs>.er-tab{flex:none;white-space:nowrap}
+#view-research .er-theory-modal .er-paper-body{display:flex;flex-direction:column;flex:1 1 auto;min-height:0;overflow:auto;overscroll-behavior:contain;scrollbar-width:thin}
+#view-research .er-theory-modal .er-paper-body>*{flex-shrink:0;min-width:0}
+#view-research .er-theory-modal .er-theory-close{order:10;display:grid;place-items:center;width:36px;height:36px;padding:0;background:#f5f5f6;color:#38383f;border:1px solid #d8d8dd;border-radius:6px;font:24px/1 system-ui;cursor:pointer}
+#view-research .er-theory-modal .er-theory-close:hover{background:#e5e5e8}
+#view-research .er-theory-modal :is(button,a,input,select):focus-visible{outline:2px solid #777780;outline-offset:2px}
+body:has(#view-research dialog.er-theory-modal[open]){overflow:hidden}
+@media(max-width:650px){#view-research dialog.er-theory-modal{width:calc(100vw - 12px);height:calc(100dvh - 12px);border-radius:9px}#view-research .er-theory-modal .er-paper-top{flex-wrap:wrap;align-items:center}#view-research .er-theory-modal .er-detail-actions{gap:4px}#view-research .er-theory-modal .er-paper-header{padding:10px 12px}#view-research .er-theory-modal .er-paper-header .er-pub-meta p{font-size:10px}#view-research .er-theory-modal .er-paper-tabs{margin:8px 8px 0}#view-research .er-theory-modal .er-paper-body{padding:10px 8px 18px}}
+@media(max-height:560px){#view-research .er-theory-modal>.er-paper{overflow:auto;overscroll-behavior:contain}#view-research .er-theory-modal .er-paper-header,#view-research .er-theory-modal .er-paper-tabs{flex-shrink:0}#view-research .er-theory-modal .er-paper-body{flex:0 0 auto;overflow:visible}}
