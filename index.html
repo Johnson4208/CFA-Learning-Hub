@@ -309,7 +309,7 @@
 @media(min-width:1200px) and (pointer:fine){body>.cfa-mobile-nav{display:none!important}}
 </style>
 <link rel="stylesheet" href="curriculum-audit.css?v=20261203-alt07">
-<link rel="stylesheet" href="study-organizer.css?v=20261205-organize103">
+<link rel="stylesheet" href="study-organizer.css?v=20261205-place104">
 <link rel="stylesheet" href="quant-review.css?v=20261129-quant5">
 <style id="cfa-navigation-fit">
 /* Keep all seven tabs in their own layout area; never overlap search. */
@@ -2112,6 +2112,7 @@ let quizMode='lesson';
 function setQuizMode(mode){
   quizMode=validQuizMode(mode);
 }
+window.openCourseLessonQuiz=(courseId,unitId)=>{closeLosDrawer();setQuizMode('lesson');selectedLessons.set(studyLevel,(window.CFA_CURRICULUM_MODULES||[]).some(m=>m.id===unitId)?'module:'+unitId:'deep:'+courseId+'/'+unitId);switchTab('quiz')};
 const lessonReviews=new Map();
 const selectedLessons=new Map();
 function renderQuizView(){
@@ -2155,11 +2156,14 @@ function renderQuizView(){
   const trigger=picker.querySelector('summary');
   const menu=picker.querySelector('.lesson-picker-menu');
   const reviewModules=studyLevel==='I'?(window.CFA_CURRICULUM_MODULES||[]):[];
+  const deepQuizzes=window.CFA_STUDY_ORGANIZER?.lessonQuizzes(studyLevel)||[];
   let selected=selectedLessons.get(studyLevel)??'';
-  if(selected!==''&&!selected.startsWith('module:')&&!rows[Number(selected)])selected='';
+  if(selected!==''&&!selected.startsWith('module:')&&!selected.startsWith('deep:')&&!rows[Number(selected)])selected='';
   const selectedModule=selected.startsWith('module:')?reviewModules.find(x=>x.id===selected.slice(7)):null;
   if(selected.startsWith('module:')&&!selectedModule)selected='';
-  trigger.querySelector('.lesson-picker-value').textContent=selected===''?translated('Chọn một bài để bắt đầu|Select a lesson to begin'):selectedModule?translated(selectedModule.title):translated(rows[Number(selected)][1]);
+  const selectedDeep=selected.startsWith('deep:')?deepQuizzes.find(b=>b.id===selected.slice(5)):null;
+  if(selected.startsWith('deep:')&&!selectedDeep)selected='';
+  trigger.querySelector('.lesson-picker-value').textContent=selected===''?translated('Chọn một bài để bắt đầu|Select a lesson to begin'):selectedDeep?translated(selectedDeep.title):selectedModule?translated(selectedModule.title):translated(rows[Number(selected)][1]);
   for(const [name,,indices] of stages[studyLevel]){
     const section=document.createElement('section');
     section.className='lesson-picker-group';
@@ -2200,6 +2204,7 @@ function renderQuizView(){
     const heading=document.createElement('h4');heading.textContent=translated('Các module 2027 mới|New 2027 modules');section.append(heading);
     for(const m of reviewModules){const b=document.createElement('button');b.type='button';b.className='lesson-picker-option';b.textContent=translated(m.title);b.setAttribute('aria-pressed',String(selected==='module:'+m.id));b.onclick=()=>{selectedLessons.set(studyLevel,'module:'+m.id);renderQuizView()};section.append(b)}menu.append(section);
   }
+  for(const bank of deepQuizzes){const b=document.createElement('button');b.type='button';b.className='lesson-picker-option';b.textContent=translated(bank.course)+' · '+translated(bank.title);b.setAttribute('aria-pressed',String(selected==='deep:'+bank.id));b.onclick=()=>{selectedLessons.set(studyLevel,'deep:'+bank.id);renderQuizView()};menu.append(b)}
   picker.addEventListener('keydown',event=>{
     if(event.key==='Escape'&&picker.open){
       event.preventDefault();
@@ -2209,6 +2214,7 @@ function renderQuizView(){
     }
   });
   if(selected==='')return;
+  if(selectedDeep){window.CFA_STUDY_ORGANIZER.renderLessonQuiz(body,selectedDeep.id);return;}
   if(selectedModule){window.CFA_MODULE_PRACTICE?.render(body,selectedModule.id);return;}
   const row=rows[Number(selected)],key=lessonKey(row);
   const options=lessonOptions[row[1].split('|')[1]];
@@ -2287,7 +2293,7 @@ function setLevel(value){studyLevel=value.split(' ').pop();state.level='LVL '+st
   <script src="quant-review.js?v=20261130-ethics5"></script>
   <script src="ethics-review-data.js?v=20261130-ethics5"></script>
   <script src="ethics-review.js?v=20261130-ethics5"></script>
-  <script src="curriculum-audit.js?v=20261205-organize103"></script>
+  <script src="curriculum-audit.js?v=20261205-place104"></script>
   <script src="curriculum/registry.js?v=20261203-alt07"></script>
   <script src="curriculum/fiscal-policy.js?v=20261203-alt07"></script>
   <script src="curriculum/monetary-policy.js?v=20261203-alt07"></script>
@@ -2363,8 +2369,8 @@ function setLevel(value){studyLevel=value.split(' ').pop();state.level='LVL '+st
   <script src="fixed-income-execution-update.js?v=20261204-fi98"></script>
   <script src="level2-regression-foundations.js?v=20261205-l2mr101"></script>
   <script src="level2-logistic-influence.js?v=20261205-l2log102"></script>
-  <script src="study-organizer.js?v=20261205-organize103"></script>
-  <script src="deep-course.js?v=20261205-organize103"></script>
+  <script src="study-organizer.js?v=20261205-place104"></script>
+  <script src="deep-course.js?v=20261205-place104"></script>
   <script src="curriculum/practice.js?v=20261203-alt07"></script>
   <script src="concept-library.js?v=20261203-alt07"></script>
   <script src="concept-preview.js?v=20261129-mobile3"></script>

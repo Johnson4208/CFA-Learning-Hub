@@ -34,7 +34,7 @@ for(const course of courseList){
     for(const section of chapter.sections){bilingual(section.title,'section title');bilingual(section.text,'section text')}
     for(const text of [chapter.worked.facts,chapter.worked.answer,chapter.question,chapter.answer])bilingual(text,'worked/self-check');
     for(const lang of ['vi','en']){
-      ctx.state.lang=lang;ctx.openDeepCourse(course.id,i);
+      ctx.state.lang=lang;ctx.studyLevel=(unit.levels||(unit.moduleYear?['I']:course.levels))[0];ctx.openDeepCourse(course.id,i);
       const raw=node('drawer-los-list').innerHTML;
       assert.ok(raw.includes('<mark class="inline-study-keyword">'),'missing inline emphasis '+course.id+'/'+unit.id+'/'+lang);
       assert.ok(!raw.includes('lesson-keywords'));
@@ -83,7 +83,7 @@ assert.ok(ctx.state.deepCourseCompleted.includes('deep|business-foundations|busi
 ctx.openQuickAccess();
 assert.equal(ctx.state.deepCourseLast.courseId,'business-foundations');
 assert.equal(ctx.state.deepCourseLast.unitIndex,0);
-ctx.state.lang='vi';ctx.openDeepCourse('quantitative',1);
+ctx.studyLevel='I';ctx.state.lang='vi';ctx.openDeepCourse('quantitative',1);
 ctx.saveDeepCoreDraft('<img src=x onerror=alert(1)>');ctx.selectDeepUnit(1);
 assert.ok(node('drawer-los-list').innerHTML.includes('&lt;img src=x onerror=alert(1)&gt;'));
 ctx.selectDeepUnit(0);
