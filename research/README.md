@@ -149,3 +149,10 @@ Run 47152097755 passed all 54 CFA regression files, the 10,275 Research checks, 
 The feature branch's only post-merge file change was the production verification workflow; this documentation commit archives its contents so the branch can be retired without losing that template. The branch is not deleted by this handoff. Keep `backup/valuation-batches-94-95` until the CFA maintainer explicitly confirms those preserved batches are not needed. The connector does not expose branch deletion.
 
 **Remaining non-release-blocking limitations:** full-text academic validation of access-restricted references and expanded licensed portrait coverage. Future Research enhancements should be separately scoped and tested; this release is not a claim of exhaustive academic coverage.
+
+
+## Portrait batch 40 — coverage inventory (4 December 2026)
+
+Audited the actual `authorRoster` / `rosterWithPortraits` matching logic at master `39d588f4bc6efe66115b09744da2be02c19ae8c5`: 196 theory articles, 128 distinct registered portraits (8 local, 120 remote), 343 author occurrences and 225 matched occurrences. Topic coverage: 109 all named authors, 50 partial, 31 none, 6 empty rosters. At least one registered portrait: 159/196 (81.1%). These counts describe configured links, not successful image loads or independent validation of attribution or roster accuracy. No count of Nobel portrait coverage is implied.
+
+Batch 40 adds Marc Lavoie to post-Keynesian economics using https://commons.wikimedia.org/wiki/File:A_picture_of_Marc_Lavoie_(cropped).jpg (Javier López Bernardo; CC BY-SA 3.0; existing Commons crop). After addition: 129 registered portraits, 226/343 matched author occurrences; topic coverage categories unchanged. Deferred Cassel, Frisch, Haavelmo and Leontief sources because international copyright status needs further review. Next prioritize zero-image articles and high-frequency missing authors, then check remote image availability, attribution, and browser rendering. No CFA content changes or full browser suite claimed.
