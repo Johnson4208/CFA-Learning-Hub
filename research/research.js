@@ -238,7 +238,16 @@ const additionalPortraits=[
  ["Vilfredo Pareto",["Vilfredo Pareto"],"Vilfredo Pareto 1870s.jpg","Unknown photographer, 1870s; source popso.it","Public domain (anonymous historical work)","https://creativecommons.org/publicdomain/mark/1.0/"],
  ["François Quesnay",["François Quesnay","Francois Quesnay"],"Quesnay Portrait.jpg","Unknown painter, after 1743; historical portrait reproduction","Public domain / PD-Art","https://creativecommons.org/publicdomain/mark/1.0/"],
  ["Jean-Baptiste Say",["Jean-Baptiste Say"],"Jean-Baptiste Say by Achille Devéria.jpg","Achille Devéria; historical portrait reproduction","Public domain","https://creativecommons.org/publicdomain/mark/1.0/"],
- ["Ben Bernanke",["Ben Bernanke","Ben S. Bernanke"],"Ben Bernanke official portrait.jpg","Federal Reserve official portrait","Public domain (US Federal Reserve)","https://creativecommons.org/publicdomain/mark/1.0/"]
+ ["Ben Bernanke",["Ben Bernanke","Ben S. Bernanke"],"Ben Bernanke official portrait.jpg","Federal Reserve official portrait","Public domain (US Federal Reserve)","https://creativecommons.org/publicdomain/mark/1.0/"],
+ ["Finn Kydland",["Finn Kydland","Finn E. Kydland","Finn Erling Kydland"],"Finn E Kydland 2015 (cropped).jpg","Narodowy Bank Polski; existing Commons crop","CC BY-SA 2.0","https://creativecommons.org/licenses/by-sa/2.0/"],
+ ["Edward Prescott",["Edward Prescott","Edward C. Prescott"],"Edward C. Prescott.jpg","White House photo by Tina Hager","Public domain (US federal government)","https://creativecommons.org/publicdomain/mark/1.0/"],
+ ["John Taylor",["John Taylor","John B. Taylor"],"JohnBTaylor.jpg","U.S. Department of the Treasury","Public domain (US federal government)","https://creativecommons.org/publicdomain/mark/1.0/"],
+ ["Bertil Ohlin",["Bertil Ohlin"],"BertilOhlin.jpg","Jan de Meyere / Stockholms stadsmuseum","CC BY-SA 3.0","https://creativecommons.org/licenses/by-sa/3.0/"],
+ ["Douglass C. North",["Douglass C. North","Douglass North"],"Douglass North 1979.jpg","James O. Sneddon (University of Washington)","Public domain in the US (1978–1989 publication without notice; see territorial caveat on source)","https://creativecommons.org/publicdomain/mark/1.0/"],
+ ["Lawrence Summers",["Lawrence Summers","Lawrence H. Summers","Larry Summers"],"Lawrence Summers Treasury portrait.jpg","United States Department of the Treasury","Public domain (US federal government)","https://creativecommons.org/publicdomain/mark/1.0/"],
+ ["Stanley Fischer",["Stanley Fischer","Stan Fischer"],"Stanley Fischer, Governor of the Central Bank of Israel.jpg","World Economic Forum / swiss-image.ch / Remy Steinegger","CC BY-SA 2.0","https://creativecommons.org/licenses/by-sa/2.0/"],
+ ["Gordon Tullock",["Gordon Tullock"],"Gordon tullock.jpg","Joshua Paquin","CC BY-SA 3.0","https://creativecommons.org/licenses/by-sa/3.0/"],
+ ["Tjalling Koopmans",["Tjalling Koopmans","Tjalling C. Koopmans"],"TjallingKoopmans1967 (cropped).jpg","Eric Koch for Anefo / Nationaal Archief; existing Commons crop","CC0 1.0","https://creativecommons.org/publicdomain/zero/1.0/"]
 ].map(([name,aliases,file,credit,license,licenseUrl])=>({id:name.toLowerCase().replace(/ /g,'-'),name,aliases,file,credit,license,licenseUrl,source:'https://commons.wikimedia.org/wiki/File:'+encodeURIComponent(file),local:'https://commons.wikimedia.org/wiki/Special:FilePath/'+encodeURIComponent(file)+'?width=240',status:'remote'}));
 const rosterOverrides={
  'ad-as':[],
