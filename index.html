@@ -1384,9 +1384,9 @@ function openEconomicResearch(reset=false){
  const render=()=>{if(!el.classList.contains('hidden'))window.CFA_ECONOMIC_RESEARCH.render(el,state.lang,reset)};
  if(window.CFA_ECONOMIC_RESEARCH){render();return}
  if(!economicResearchLoading){
- if(!document.getElementById('economic-research-css')){const css=document.createElement('link');css.id='economic-research-css';css.rel='stylesheet';css.href='research/research.css?v=20261204-scroll8';css.onerror=()=>css.remove();document.head.appendChild(css)}
+ if(!document.getElementById('economic-research-css')){const css=document.createElement('link');css.id='economic-research-css';css.rel='stylesheet';css.href='research/research.css?v=20261204-dossier10';css.onerror=()=>css.remove();document.head.appendChild(css)}
  const script=src=>new Promise((resolve,reject)=>{const s=document.createElement('script');s.src=src;s.onload=resolve;s.onerror=()=>{s.remove();reject(new Error(src))};document.head.appendChild(s)});
- economicResearchLoading=script('research/data.js?v=20261204-erqa').then(()=>script('research/research.js?v=20261204-author9')).catch(err=>{economicResearchLoading=null;throw err});
+ economicResearchLoading=script('research/data.js?v=20261204-erqa').then(()=>script('research/research.js?v=20261204-dossier10')).catch(err=>{economicResearchLoading=null;throw err});
  }
  el.textContent=state.lang==='vi'?'Đang mở thư viện nghiên cứu…':'Opening research library…';
  economicResearchLoading.then(render).catch(()=>{el.textContent=state.lang==='vi'?'Không tải được nghiên cứu. Hãy mở lại tab.':'Research could not load. Reopen the tab to retry.'});
