@@ -98,21 +98,21 @@ main:has(#view-research:not(.hidden)){max-width:1120px!important}
 #view-research .er-award h3{font-size:15px;line-height:1.4}
 
 @media(min-width:1200px) and (pointer:fine){
- body:has(#view-research:not(.hidden)){height:100dvh;overflow:hidden}
+ body:has(#view-research:not(.hidden)){height:100dvh;min-height:0;overflow:hidden}
  body:has(#view-research:not(.hidden))>header,body:has(#view-research:not(.hidden))>.cfa-mobile-nav{flex-shrink:0}
  body>main:has(#view-research:not(.hidden)){max-width:1600px!important;width:100%;padding:14px 24px!important;min-height:0;flex:1 1 0%;display:flex;flex-direction:column;overflow:hidden}
  #view-research:not(.hidden){display:grid;grid-template-rows:auto minmax(0,1fr);gap:12px;flex:1 1 0%;min-height:0}
  #view-research .er-hero{padding:14px 22px}
  #view-research .er-hero h1{font-size:26px}
  #view-research .er-hero p{margin:4px 0}
- #view-research .er-grid{height:100%;min-height:0;align-items:stretch}
+ #view-research .er-grid{height:100%;min-height:0;grid-template-rows:minmax(0,1fr);align-items:stretch}
  #view-research .er-left{min-height:0;overflow:hidden}
  #view-research .er-sidebar{flex:0 1 auto;max-height:58%;min-height:0;overflow:hidden}
  #view-research .er-left-empty .er-sidebar{max-height:100%}
  #view-research .er-results-panel{flex:1 1 0%;overflow:hidden}
  #view-research .er-results-list{flex:1 1 0%}
- #view-research .er-content,
- #view-research .er-content{overflow-anchor:none}
+ /* The page itself is locked on desktop; the reading pane owns vertical scrolling. */
+ #view-research .er-content{min-height:0;min-width:0;overflow-y:auto;overflow-x:hidden;overscroll-behavior-y:contain;overflow-anchor:none;scrollbar-gutter:stable;scroll-padding-block:12px}
  #view-research .er-content>.er-card{min-height:100%}
 }
 @media(max-width:1199px),(pointer:coarse){
