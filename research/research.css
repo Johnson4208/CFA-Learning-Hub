@@ -426,3 +426,16 @@ body:has(#view-research dialog.er-nobel-modal[open]){overflow:hidden}
 #view-research .er-author-images button:hover{border-color:#92929b;background:#e5e5e8}
 #view-research .er-paper-title h2{margin-bottom:7px}
 @media(max-width:650px){#view-research .er-paper-identity{gap:10px;align-items:center}#view-research .er-author-images{max-width:104px;gap:4px}#view-research .er-author-images button{width:48px;height:58px;padding:2px}}
+
+/* MathJax standalone tex2svg output includes assistive MathML. Keep it available
+   to screen readers but out of the visible layout even before its own CSS loads. */
+#view-research .er-math mjx-container{position:relative}
+#view-research .er-math mjx-assistive-mml{
+ position:absolute!important;top:0!important;left:0!important;
+ width:1px!important;height:1px!important;max-width:1px!important;max-height:1px!important;
+ padding:0!important;margin:-1px!important;border:0!important;
+ overflow:hidden!important;clip:rect(0,0,0,0)!important;
+ clip-path:inset(50%)!important;white-space:nowrap!important;
+ user-select:none!important;pointer-events:none!important;
+}
+#view-research .er-math[data-er-rendered="true"]>.er-math-fallback{display:none!important}
