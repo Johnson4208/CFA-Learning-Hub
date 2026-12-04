@@ -89,7 +89,98 @@ const macroState={};for(const [id,spec] of Object.entries(macroSpecs))macroState
 function macroResults(id){const spec=macroSpecs[id],v=macroState[id];let plot='';if(id==='is-lm'){const X=Y=>38+Y/250*245,Y=i=>165-(i+5)/20*145;const [a,b]=spec.calc(v);const line=(fn,color)=>'<path d="M'+X(0)+' '+Y(fn(0))+' L'+X(250)+' '+Y(fn(250))+'" stroke="'+color+'" stroke-width="2" fill="none"/>';plot='<svg class="er-plot" viewBox="0 0 310 190" role="img" aria-label="IS LM equilibrium"><defs><clipPath id="er-is-clip"><rect x="38" y="20" width="245" height="145"/></clipPath></defs><path d="M38 20 V165 H283" stroke="#999" fill="none"/><g clip-path="url(#er-is-clip)">'+line(y=>(200+v.isShift-y)/20,'#315b49')+line(y=>.05*y-4-v.lmShift,'#777')+'<circle cx="'+X(a[1])+'" cy="'+Y(b[1])+'" r="4" fill="#222"/></g><text x="4" y="14" font-size="10">i (%)</text><text x="280" y="182" font-size="10">Y</text><text x="250" y="14" font-size="10">IS / LM</text></svg>'}return plot+'<div class="er-macro-results">'+spec.calc(v).map(([label,val])=>'<div><span class="er-small">'+L(label)+'</span><strong>'+val.toFixed(2)+'</strong></div>').join('')+'</div>'}
 function macroModel(id){const spec=macroSpecs[id],v=macroState[id];return '<div class="er-macro-model"><h3>'+L('Interactive illustration|Mô phỏng tương tác')+'</h3><div data-macro-result aria-live="polite" aria-atomic="true">'+macroResults(id)+'</div>'+spec.fields.map(([key,label,min,max,step])=>'<label class="er-slider">'+L(label)+'<b>'+v[key]+'</b><input type="range" data-macro="'+e(key)+'" min="'+min+'" max="'+max+'" step="'+step+'" value="'+v[key]+'"></label>').join('')+'<button class="er-save" data-macro-reset>'+L('Reset|Đặt lại')+'</button><p class="er-small">'+L('Illustrative assumptions only, not a forecast or actual policy recommendation.|Giả định minh họa, không phải dự báo hay khuyến nghị chính sách thực tế.')+'</p></div>'}
 
-function model(x){return '<div class="er-model">'+e(x.id==='commons'?t(x.formula):x.formula)+'</div><p>'+L(x.variables)+'</p><div data-model-chart>'+(x.id==='prospect'?chartProspect():x.id==='solow'?chartSolow():macroSpecs[x.id]?macroModel(x.id):'')+'</div>'}
+const formulaNotes={
+ 'prospect':'Common later power-function parameterization; not the full 1979 prospect theory model.|Dạng hàm lũy thừa phổ biến về sau; không phải toàn bộ mô hình lý thuyết triển vọng năm 1979.',
+ 'scale':'Long-run minimum cost at output Q.|Chi phí tối thiểu dài hạn tại sản lượng Q.',
+ 'schumpeterian':'Illustrative Poisson innovation process over one unit of time.|Quá trình đổi mới Poisson minh họa trong một đơn vị thời gian.',
+ 'firm-theory':'First-order conditions for an interior solution.|Điều kiện bậc nhất tại nghiệm nội.',
+ 'multiplier':'First equation: basic fixed-price model. Second: proportional tax and marginal imports.|Công thức đầu: mô hình giá cố định cơ bản. Công thức sau: thuế tỷ lệ và nhập khẩu cận biên.',
+ 'say-law':'Closed economy without government, realized quantities; an accounting identity.|Nền kinh tế đóng không có chính phủ, các đại lượng thực hiện; đồng nhất thức kế toán.',
+ 'permanent-income':'Constant real consumption over T periods.|Tiêu dùng thực không đổi trong T kỳ.',
+ 'life-cycle':'Zero interest rate, no bequest, equal consumption across periods.|Lãi suất bằng 0, không để lại thừa kế, tiêu dùng bằng nhau giữa các kỳ.',
+ 'lucas-critique':'Illustration only; reduced-form effects depend on expectation formation.|Chỉ minh họa; tác động dạng rút gọn phụ thuộc cách hình thành kỳ vọng.',
+ 'nk-dsge':'Variables expressed in consistent deviations.|Các biến được biểu diễn bằng độ lệch nhất quán.',
+ 'fiscal-price-level':'Simplified nominal-debt valuation.|Định giá nợ danh nghĩa dạng đơn giản.',
+ 'efficient-frontier':'Other portfolio constraints can be added as needed.|Có thể bổ sung các ràng buộc danh mục khi cần.',
+ 'cml':'Applies to efficient portfolios.|Áp dụng cho danh mục hiệu quả.',
+ 'consumption-capm':'Returns in gross form (1 + net return).|Lợi suất gộp (1 + lợi suất ròng).',
+ 'intertemporal-capm':'Illustrative factor representation.|Biểu diễn nhân tố minh họa.',
+ 'dividend-irrelevance':'Fixed investment and equivalent financing.|Đầu tư cố định và tài trợ tương đương.',
+ 'agency':'All amounts expressed in consistent present values.|Mọi khoản được quy về giá trị hiện tại nhất quán.',
+ 'term-structure':'Annual compounding; the yield decomposition is approximate.|Ghép lãi hằng năm; phân rã lợi suất mang tính xấp xỉ.',
+ 'herd-behavior':'s(a) is the observed share choosing action a.|s(a) là tỷ lệ quan sát được chọn hành động a.',
+ 'information-cascades':'Only for independently observed signals.|Chỉ áp dụng cho các tín hiệu quan sát độc lập.',
+ 'adaptive-markets':'Capacity can affect both gross alpha and implementation costs.|Quy mô có thể ảnh hưởng cả alpha gộp và chi phí triển khai.',
+ 'narrative-economics':'Compare normalized shares over time.|So sánh tỷ lệ đã chuẩn hóa qua thời gian.',
+ 'adverse-selection':'Excludes expense and profit loading.|Chưa tính phần phụ phí chi phí và lợi nhuận.',
+ 'contract-theory':'Illustrative CARA-normal risk-sharing compensation.|Thù lao chia sẻ rủi ro CARA–chuẩn minh họa.',
+ 'incentive-compatibility':'BIC applies the conditional expectation over other agents’ types to both sides.|BIC lấy kỳ vọng có điều kiện theo kiểu của các tác nhân khác cho hai vế.',
+ 'absolute-advantage':'The inequality gives A an absolute advantage in product X.|Bất đẳng thức cho thấy A có lợi thế tuyệt đối ở sản phẩm X.',
+ 'heckscher-ohlin':'First: capital abundance. Second: capital intensity of X.|Đầu tiên: độ dồi dào vốn. Tiếp theo: cường độ vốn của X.',
+ 'stolper-samuelson':'Fixed unit inputs; X is labor-intensive.|Hệ số đầu vào cố định; X thâm dụng lao động.',
+ 'rybczynski':'Fixed coefficients; X is labor-intensive.|Hệ số cố định; X thâm dụng lao động.',
+ 'economic-geography':'Market-access illustration, not a full spatial equilibrium.|Minh họa tiếp cận thị trường, không phải cân bằng không gian đầy đủ.',
+ 'ppp':'Last equation assumes relative purchasing power parity.|Phương trình cuối giả định ngang giá sức mua tương đối.',
+ 'mundell-fleming':'Illustrative system; a higher q denotes real depreciation.|Hệ minh họa; q tăng biểu thị mất giá thực.',
+ 'j-curve':'Trade balance measured in domestic currency.|Cán cân thương mại đo bằng nội tệ.',
+ 'marshall-lerner':'First-order approximation at initially balanced trade.|Xấp xỉ bậc nhất tại cán cân thương mại ban đầu cân bằng.',
+ 'lewis':'Holding marginal products fixed.|Giữ nguyên sản phẩm cận biên.',
+ 'capability-approach':'No universal scalar formula; this ratio is an illustration only.|Không có công thức vô hướng phổ quát; tỷ lệ này chỉ là minh họa.',
+ 'institutions-development':'Assumes zero recovery upon expropriation.|Giả định không thu hồi được vốn khi bị tước đoạt.',
+ 'resource-curse':'Other fiscal revenues held constant.|Giữ nguyên các nguồn thu ngân sách khác.',
+ 'dutch-disease':'E is domestic currency per unit of foreign currency.|E là số đơn vị nội tệ trên một đơn vị ngoại tệ.',
+ 'rct':'Z is randomized assignment.|Z là chỉ định ngẫu nhiên.',
+ 'labor-search':'Two-state steady-state flow model.|Mô hình dòng hai trạng thái ở cân bằng dừng.',
+ 'labor-monopsony':'Second equation applies to the interior optimum.|Phương trình thứ hai áp dụng tại nghiệm nội.',
+ 'allais-paradox':'Expected-utility equality for the paired lotteries in the example.|Đẳng thức lợi ích kỳ vọng cho các cặp xổ số trong ví dụ.',
+ 'probability-econometrics':'Fixed independent Bernoulli sequence.|Chuỗi Bernoulli độc lập cố định.',
+ 'market-power-regulation':'e denotes the real cost of cost-reduction effort.|e là chi phí thực của nỗ lực giảm chi phí.',
+ 'frisch-tinbergen':'Impulse response for a unit shock.|Phản ứng xung lực với cú sốc đơn vị.'
+};
+const conceptualFormula={
+ 'coase':'Make or buy: compare total relevant governance costs.|Tự sản xuất hay mua ngoài: so sánh tổng chi phí quản trị liên quan.',
+ 'commons':'No universal closed-form equation|Không có phương trình dạng đóng phổ quát',
+ 'framing':'Frame-invariance benchmark: the same distribution of final outcomes implies the same expected utility under fixed preferences.|Chuẩn bất biến theo cách trình bày: cùng phân phối kết quả cuối cùng dẫn đến cùng lợi ích kỳ vọng khi sở thích không đổi.',
+ 'subgame-perfect':'The restriction of the strategy profile to every subgame must be a Nash equilibrium of that subgame.|Chiến lược giới hạn trong mọi trò chơi con phải là cân bằng Nash của trò chơi con đó.'
+};
+function formulaBlock(x){
+ const latex=window.CFA_RESEARCH_LATEX?.[x.id];
+ if(!latex)return '<div class="er-model er-model-concept">'+L(conceptualFormula[x.id]||x.formula)+'</div>';
+ const note=formulaNotes[x.id];
+ return '<div class="er-model er-math" tabindex="0" data-er-tex="'+e(latex)+'"><span class="er-math-fallback">'+e(t(x.formula))+'</span></div>'+(note?'<p class="er-formula-note">'+L(note)+'</p>':'');
+}
+let erMathLoading;
+function erMathEngine(){
+ if(window.MathJax?.tex2svgPromise)return Promise.resolve(window.MathJax);
+ if(erMathLoading)return erMathLoading;
+ erMathLoading=new Promise((resolve,reject)=>{
+  const urls=['https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-svg.js','https://cdnjs.cloudflare.com/ajax/libs/mathjax/3.2.2/es5/tex-svg.js'];
+  const attempt=i=>{
+   if(i>=urls.length){reject(new Error('Math renderer unavailable'));return}
+   window.MathJax={startup:{typeset:false},svg:{fontCache:'none'},tex:{packages:{'[+]':['ams']}}};
+   const script=document.createElement('script');script.src=urls[i];script.async=true;
+   script.onload=()=>{const mj=window.MathJax;Promise.resolve(mj.startup?.promise).then(()=>{if(typeof mj.tex2svgPromise!=='function')throw Error('Math renderer not initialized');resolve(mj)}).catch(()=>{script.remove();attempt(i+1)})};
+   script.onerror=()=>{script.remove();attempt(i+1)};
+   document.head.appendChild(script);
+  };attempt(0);
+ }).catch(err=>{erMathLoading=null;throw err});
+ return erMathLoading;
+}
+function renderMath(root){
+ const nodes=Array.from(root.querySelectorAll?.('[data-er-tex]')||[]);
+ if(!nodes.length)return;
+ erMathEngine().then(async mj=>{
+  for(const node of nodes){
+   if(!node.isConnected||node.dataset.erRendered==='true')continue;
+   try{
+    const result=await mj.tex2svgPromise(node.dataset.erTex,{display:true});
+    if(!node.isConnected||result.querySelector?.('[data-mml-node="merror"]'))continue;
+    node.replaceChildren(result);node.dataset.erRendered='true';
+   }catch(_){/* Keep the accessible original notation as a fallback. */}
+  }
+ }).catch(()=>{});
+}
+function model(x){return formulaBlock(x)+'<p>'+L(x.variables)+'</p><div data-model-chart>'+(x.id==='prospect'?chartProspect():x.id==='solow'?chartSolow():macroSpecs[x.id]?macroModel(x.id):'')+'</div>'}
 const tabs=[['overview','Overview|Tổng quan'],['model','Model & Formula|Mô hình'],['evidence','Evidence|Bằng chứng'],['application','Applications|Ứng dụng'],['criticism','Criticism|Phản biện'],['related','Related Theories|Liên quan'],['source','Sources|Nguồn tài liệu']];
 function portraitStrip(author){
  const people=(D.portraits||[]).filter(p=>p.aliases.some(a=>normalize(author).includes(normalize(a))));
@@ -166,6 +257,7 @@ function paint(opts={}){
  const sidebar='<aside class="er-card er-sidebar" aria-label="'+L('Research categories|Danh mục nghiên cứu')+'"><div class="er-sidebar-head"><h3 class="er-kicker">'+L('Explore theories|Khám phá học thuyết')+'</h3><input class="er-search" type="search" aria-label="'+L('Search theories, authors or papers|Tìm học thuyết, tác giả hoặc bài báo')+'" placeholder="'+L('Theory, author, paper…|Học thuyết, tác giả, bài báo…')+'" value="'+e(S.query)+'"><button type="button" class="er-category-toggle" data-toggle-categories aria-expanded="'+S.categoriesOpen+'" aria-controls="er-category-list">'+L('Categories|Danh mục')+' · '+L(options.find(o=>o[0]===S.cat)?.[1]||'All topics|Tất cả chủ đề')+' <span aria-hidden="true">'+(S.categoriesOpen?'−':'+')+'</span></button></div><div id="er-category-list" class="er-category-list'+(S.categoriesOpen?' er-categories-open':'')+'">'+options.map(([id,label])=>'<button type="button" data-cat="'+id+'" aria-pressed="'+(S.cat===id&&S.mode!=='compare')+'"><span>'+L(label)+'</span><span class="er-category-count">'+count(id)+'</span></button>').join('')+'</div></aside>';
  const results=S.mode==='theory'&&x?'<section class="er-card er-results-panel"><div class="er-title-row"><h3>'+L('Research results|Kết quả nghiên cứu')+' <span class="er-small">'+chosen.length+'</span></h3><button data-all>'+L('View all|Xem tất cả')+' →</button></div><div class="er-results-list" tabindex="0" aria-label="'+L('Research results|Kết quả nghiên cứu')+'"><div class="er-result-grid">'+(chosen.map(y=>'<button class="er-card er-result" data-topic="'+e(y.id)+'" aria-pressed="'+(S.id===y.id)+'"><span class="er-small">'+L(cat(y.cat))+'</span><strong>'+L(y.title)+'</strong><span class="er-small">'+e(y.author)+' · '+y.year+'</span></button>').join('')||'<p>'+L('No entries match the current filter.|Không có mục phù hợp.')+'</p>')+'</div></div></section>':'';
  host.innerHTML='<div class="er-hero"><div><span class="er-kicker">RESEARCH</span><h1>'+L('Economic Research|Nghiên cứu kinh tế')+'</h1><p>'+L('Economic theories, Nobel Prize research and real-world applications.|Học thuyết kinh tế, nghiên cứu Nobel và ứng dụng thực tiễn.')+'</p></div><div class="er-hero-actions"><button type="button" class="er-hero-compare" data-mode="compare" aria-pressed="'+(S.mode==='compare')+'">'+L('Compare theories|So sánh học thuyết')+' →</button><div class="er-counts"><div><strong>'+D.topics.length+'</strong><span class="er-small">'+L('Research topics|Chủ đề')+'</span></div><div><strong>'+D.prizes.length+'</strong><span class="er-small">'+L('Nobel entries|Kỳ Nobel')+'</span></div></div></div></div><div class="er-grid"><div class="er-left'+(results?'':' er-left-empty')+'">'+sidebar+results+'</div><div class="er-content" tabindex="0" aria-label="'+L('Research reading area|Khu vực đọc nghiên cứu')+'">'+(S.mode==='nobel'?prizeView():S.mode==='compare'?compareView():x?details(x):browseView(chosen))+'</div></div>';
+ renderMath(host);
  for(const [sel,top,left] of oldRegions){const el=host.querySelector?.(sel);if(el){el.scrollTop=(sel==='.er-content'&&opts.resetContent)||(sel==='.er-results-list'&&opts.resetResults)?0:top;el.scrollLeft=left}}
  if(focusData){const keys=Object.keys(focusData);const target=keys.length?Array.from(host.querySelectorAll?.('button')||[]).find(b=>keys.every(k=>b.dataset[k]===focusData[k])&&(!b.getClientRects||b.getClientRects().length)):null;(target||host.querySelector?.('.er-search'))?.focus?.({preventScroll:true})}
  if(opts.revealContent&&typeof window.matchMedia==='function'&&!window.matchMedia('(min-width:1200px) and (pointer:fine)').matches)host.querySelector?.('.er-content')?.scrollIntoView?.({block:'start',behavior:'instant'});
