@@ -268,7 +268,18 @@ const additionalPortraits=[
  ["Andrei Shleifer",["Andrei Shleifer"],"Andrei Shleifer.jpg","Manuel Castells / Universidad de Navarra; Flickr license reviewed on Commons","CC BY-SA 2.0","https://creativecommons.org/licenses/by-sa/2.0/"],
  ["Simon Kuznets",["Simon Kuznets","Simon Smith Kuznets"],"Simon Kuznets 1971.jpg","Unknown photographer (Associated Press), 1971","Public domain in the US (published without notice; territorial caveats in source)","https://creativecommons.org/publicdomain/mark/1.0/"],
  ["Thomas Robert Malthus",["Thomas Robert Malthus","Thomas Malthus"],"Thomas Robert Malthus. Photograph after an engraving. Wellcome V0028742.jpg","Wellcome Library, London; Wellcome Images V0028742","CC BY 4.0","https://creativecommons.org/licenses/by/4.0/"],
- ["William Nordhaus",["William Nordhaus","William D. Nordhaus"],"William Nordhaus EM1B6043 (46234132921).jpg","Bengt Nyman","CC BY 2.0","https://creativecommons.org/licenses/by/2.0/"]
+ ["William Nordhaus",["William Nordhaus","William D. Nordhaus"],"William Nordhaus EM1B6043 (46234132921).jpg","Bengt Nyman","CC BY 2.0","https://creativecommons.org/licenses/by/2.0/"],
+ ["James J. Heckman",["James J. Heckman","James Heckman"],"James Heckman.jpg","Andreas Caranti (Trento Festival of Economics, 2009)","CC BY-SA 3.0","https://creativecommons.org/licenses/by-sa/3.0/"],
+ ["Andrew W. Lo",["Andrew W. Lo","Andrew Lo"],"ALo WhiteShirtTie 1.jpg","Massachusetts Institute of Technology Attribution; VRT ticket 2018012810003543","Attribution-only permission","https://commons.wikimedia.org/wiki/File:ALo_WhiteShirtTie_1.jpg"],
+ ["Anne O. Krueger",["Anne O. Krueger","Anne Krueger"],"Anne O. Krueger (2004).jpg","International Monetary Fund; VRT ticket 2007052110013541","Public domain (IMF release)","https://creativecommons.org/publicdomain/mark/1.0/"],
+ ["James M. Buchanan",["James M. Buchanan","James McGill Buchanan"],"James Buchanan close-up (cropped).jpg","Atlas Network; existing Commons crop","CC BY-SA 3.0","https://creativecommons.org/licenses/by-sa/3.0/"],
+ ["Vernon L. Smith",["Vernon L. Smith","Vernon Smith"],"Vernon L Smith.jpg","Universität Innsbruck","CC BY 4.0","https://creativecommons.org/licenses/by/4.0/"],
+ ["Andrew Weiss",["Andrew Weiss"],"Andrew Weiss bio.jpg","Weissassistant (own work, as credited on Commons)","CC BY-SA 3.0","https://creativecommons.org/licenses/by-sa/3.0/"],
+ ["Markus Brunnermeier",["Markus Brunnermeier","Markus K. Brunnermeier"],"ASSA 2025 - Markus Brunnermeier 01.jpg","Xuthoria / WikiPortraits","CC BY-SA 4.0","https://creativecommons.org/licenses/by-sa/4.0/"],
+ ["Martha Nussbaum",["Martha Nussbaum","Martha C. Nussbaum"],"Martha Nussbaum 2010 (cropped).jpg","Sally Ryan; existing Commons crop","CC BY-SA 3.0","https://creativecommons.org/licenses/by-sa/3.0/"],
+ ["James A. Robinson",["James A. Robinson"],"James A. Robinson at 2024 Nobel Prize Conference 5 (cropped).jpg","Jennifer 8. Lee / WikiPortraits; crop by Phibeatrice","CC BY-SA 4.0","https://creativecommons.org/licenses/by-sa/4.0/"],
+ ["Thomas C. Schelling",["Thomas C. Schelling","Thomas Schelling"],"Thomas C. Schelling.jpg","New America; Flickr license reviewed on Commons","CC BY 2.0","https://creativecommons.org/licenses/by/2.0/"],
+ ["Gunnar Myrdal",["Gunnar Myrdal"],"Gunnar Myrdal close-up (cropped).jpg","Bernard Gotfryd / Library of Congress; existing Commons crop","Public domain (Commons designation; LOC reports no known copyright restrictions)","https://www.loc.gov/item/2020732300/"]
 ].map(([name,aliases,file,credit,license,licenseUrl])=>({id:name.toLowerCase().replace(/ /g,'-'),name,aliases,file,credit,license,licenseUrl,source:'https://commons.wikimedia.org/wiki/File:'+encodeURIComponent(file),local:'https://commons.wikimedia.org/wiki/Special:FilePath/'+encodeURIComponent(file)+'?width=240',status:'remote'}));
 const rosterOverrides={
  'ad-as':[],
