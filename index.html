@@ -1388,7 +1388,20 @@ function openEconomicResearch(reset=false){
  const script=src=>new Promise((resolve,reject)=>{const s=document.createElement('script');s.src=src;s.onload=resolve;s.onerror=()=>{s.remove();reject(new Error(src))};document.head.appendChild(s)});
  economicResearchLoading=script('research/data.js?v=20261204-cases69').then(()=>script('research/formulas.js?v=20261204-math14')).then(()=>script('research/nobel-reading.js?v=20261204-nobel15')).then(()=>script('research/research.js?v=20261204-centered')).catch(err=>{economicResearchLoading=null;throw err});
  }
- el.textContent=state.lang==='vi'?'Đang mở thư viện nghiên cứu…':'Opening research library…';
+ const vi=state.lang==='vi';
+ el.innerHTML=`<style>
+ #view-research .er-opening{display:grid;place-items:center;width:100%;min-height:calc(100dvh - 180px);box-sizing:border-box;padding:32px 16px;text-align:center;color:#242426;font-family:Inter,system-ui,sans-serif}
+ #view-research .er-opening-inner{display:flex;flex-direction:column;align-items:center;gap:12px;max-width:320px}
+ #view-research .er-opening-icon{width:60px;height:60px;display:grid;place-items:center;background:#f4f4f5;border:1px solid #dedee1;border-radius:15px;color:#343438;box-shadow:0 4px 14px #00000008}
+ #view-research .er-opening-kicker{font-size:10px;letter-spacing:.16em;font-weight:600;color:#71717a}
+ #view-research .er-opening-title{font-size:21px;font-weight:650;letter-spacing:-.035em;line-height:1.3;margin:0}
+ #view-research .er-opening-caption{font-size:13px;line-height:1.5;color:#71717a;margin:0}
+ #view-research .er-opening-track{height:3px;width:144px;border-radius:999px;background:#e9e9eb;overflow:hidden;margin-top:6px}
+ #view-research .er-opening-track:after{content:'';display:block;width:45%;height:100%;border-radius:inherit;background:#343438;animation:er-opening-slide 1.15s ease-in-out infinite}
+ @keyframes er-opening-slide{0%{transform:translateX(-110%)}100%{transform:translateX(235%)}}
+ @media(max-width:650px){#view-research .er-opening{min-height:calc(100dvh - 220px)}}
+ @media(prefers-reduced-motion:reduce){#view-research .er-opening-track:after{animation:none;width:100%;opacity:.55}}
+ </style><div class="er-opening" role="status" aria-live="polite"><div class="er-opening-inner"><div class="er-opening-icon" aria-hidden="true"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10l9-6 9 6H3zM5 20h14M7 12v6m5-6v6m5-6v6"/></svg></div><span class="er-opening-kicker">ECONOMIC RESEARCH</span><p class="er-opening-title">${vi?'Đang mở thư viện nghiên cứu':'Opening research library'}</p><p class="er-opening-caption">${vi?'Đang chuẩn bị học thuyết và mô hình kinh tế…':'Preparing theories and economic models…'}</p><div class="er-opening-track" aria-hidden="true"></div></div></div>`;
  economicResearchLoading.then(render).catch(()=>{el.textContent=state.lang==='vi'?'Không tải được nghiên cứu. Hãy mở lại tab.':'Research could not load. Reopen the tab to retry.'});
 }
 
@@ -2346,13 +2359,14 @@ function setLevel(value){studyLevel=value.split(' ').pop();state.level='LVL '+st
   <script src="economics-corporate-decisions-update.js?v=20261204-ec97"></script>
   <script src="fixed-income-execution-update.js?v=20261204-fi98"></script>
   <script src="level2-regression-foundations.js?v=20261205-l2mr101"></script>
+  <script src="level2-logistic-influence.js?v=20261205-l2log102"></script>
   <script src="deep-course.js?v=20261204-l2mr100"></script>
   <script src="curriculum/practice.js?v=20261203-alt07"></script>
   <script src="concept-library.js?v=20261203-alt07"></script>
   <script src="concept-preview.js?v=20261129-mobile3"></script>
   <script src="formula-library-data.js?v=20261130-econ2"></script>
   <script src="formula-applications.js?v=20261128-accuracy3"></script>
-  <script>window.CFA_MODULE_REGISTRY?.attachFormulas();window.CFA_LEVEL2_REGRESSION?.attachFormulas();window.CFA_QUANT_DISTRIBUTION_UPDATE?.attachFormulas();</script>
+  <script>window.CFA_MODULE_REGISTRY?.attachFormulas();window.CFA_LEVEL2_REGRESSION?.attachFormulas();window.CFA_LEVEL2_LOGISTIC?.attachFormulas();window.CFA_QUANT_DISTRIBUTION_UPDATE?.attachFormulas();</script>
   <script src="formula-library.js?v=20261203-alt07"></script>
   <script src="note-pen.js?v=20261129-mobile3"></script>
   <script src="decision-lab-cases.js?v=20261129-numerics2"></script>
