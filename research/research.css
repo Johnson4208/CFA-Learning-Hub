@@ -369,3 +369,40 @@ main:has(#view-research:not(.hidden)){max-width:1120px!important}
 #view-research .er-nobel-lesson-body .er-pub-icon{display:none}
 #view-research .er-nobel-lesson-body .er-model{overflow-x:auto;overflow-y:hidden;background:#f0f0f2;font-size:clamp(15px,1.25vw,20px)}
 @media(max-width:650px){#view-research .er-nobel-card{padding:12px}#view-research .er-nobel-head{gap:8px}#view-research .er-nobel-year{font-size:20px;padding:7px}#view-research .er-nobel-title h3{font-size:15px}#view-research .er-nobel-card a.er-primary-link{width:auto}#view-research .er-nobel-reader,#view-research .er-nobel-lesson-body{padding:10px}}
+
+/* Nobel research modal: independent scroll, compact header and flat topic tabs. */
+#view-research .er-nobel-open{display:inline-flex;align-items:center;justify-content:center;min-height:38px;padding:9px 17px;border:1px solid #38383f;background:#38383f;color:#fff;border-radius:6px;font-size:13px;font-weight:600;margin:0 0 8px;cursor:pointer}
+#view-research .er-nobel-open:hover{background:#505059}
+#view-research dialog.er-nobel-modal{position:fixed;inset:0;margin:auto;width:min(1120px,calc(100vw - 48px));max-width:none;height:min(860px,calc(100dvh - 56px));max-height:none;padding:0;border:1px solid #d2d2d7;border-radius:13px;background:#f1f1f3;color:#29292f;box-shadow:0 24px 80px #0005;overflow:hidden;box-sizing:border-box}
+#view-research dialog.er-nobel-modal::backdrop{background:#18181e80;backdrop-filter:blur(2px)}
+#view-research .er-nobel-modal-frame{height:100%;display:flex;flex-direction:column;min-height:0}
+#view-research .er-nobel-modal-head{display:flex;justify-content:space-between;align-items:flex-start;gap:18px;padding:20px 24px 16px;background:#fff;border-bottom:1px solid #dedee3;flex:none}
+#view-research .er-nobel-modal-head>div:first-child{min-width:0}
+#view-research .er-nobel-modal-head .er-kicker{font-size:11px;color:#6a6a72}
+#view-research .er-nobel-modal-head h2{font-size:clamp(20px,2.2vw,28px);line-height:1.25;margin:6px 0;color:#28282f}
+#view-research .er-nobel-modal-head p{font-size:13px;color:#62626b;margin:0}
+#view-research .er-nobel-modal-actions{display:flex;align-items:center;gap:10px;flex:none}
+#view-research .er-nobel-modal a.er-primary-link{background:#38383f;color:#fff;min-height:36px;padding:8px 12px;font-size:12px}
+#view-research .er-nobel-modal a.er-primary-link:hover{background:#505059}
+#view-research .er-nobel-close{width:36px;height:36px;display:grid;place-items:center;border:1px solid #dedee3;border-radius:7px;background:#f5f5f6;color:#3b3b43;font-size:25px;line-height:1;cursor:pointer}
+#view-research .er-nobel-close:hover{background:#e5e5e8}
+#view-research .er-nobel-modal-nav{display:flex;flex-wrap:wrap;gap:6px;flex:none;padding:10px 24px;background:#fafafa;border-bottom:1px solid #dedee3}
+#view-research .er-nobel-modal-tab{background:#fff;border:1px solid #dedee3;border-radius:5px;padding:8px 11px;color:#45454d;font-size:12px;cursor:pointer;text-align:left}
+#view-research .er-nobel-modal-tab[aria-pressed=true]{background:#38383f;color:#fff;border-color:#38383f}
+#view-research .er-nobel-modal-body{min-height:0;flex:1 1 auto;overflow:auto;overscroll-behavior:contain;padding:20px 24px 28px;display:flex;flex-direction:column;gap:12px;scrollbar-width:thin}
+#view-research .er-nobel-modal-body>*{flex-shrink:0;min-width:0}
+#view-research .er-nobel-modal-body .er-nobel-context{margin:0}
+#view-research .er-nobel-modal-body .er-model{overflow-x:auto;overflow-y:hidden;background:#f0f0f2;color:#303037;font-size:clamp(15px,1.25vw,20px)}
+#view-research .er-nobel-modal-body .er-publication{margin:0 0 12px;background:#f3f3f5;border-color:#dcdce1;padding:12px;flex-wrap:wrap}
+#view-research .er-nobel-modal-body .er-pub-meta strong{color:#303036}
+#view-research .er-nobel-modal-body .er-pub-meta p{color:#62626b;font-size:12px}
+#view-research .er-nobel-modal-body .er-pub-icon{display:none}
+#view-research .er-nobel-topic-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+#view-research .er-nobel-topic{display:flex;flex-direction:column;align-items:flex-start;text-align:left;gap:7px;border:1px solid #dddde2;border-radius:7px;background:#fafafa;padding:14px;color:#303037;cursor:pointer}
+#view-research .er-nobel-topic:hover{border-color:#8b8b93;background:#f0f0f2}
+#view-research .er-nobel-topic p{font-size:13px;line-height:1.6;margin:0 0 5px}
+#view-research .er-nobel-topic-action{margin-top:auto;font-size:12px;font-weight:600;color:#45454d}
+#view-research .er-nobel-modal :is(button,a):focus-visible,#view-research .er-nobel-open:focus-visible{outline:2px solid #777780;outline-offset:2px}
+body:has(#view-research dialog.er-nobel-modal[open]){overflow:hidden}
+@media(max-width:650px){#view-research dialog.er-nobel-modal{width:calc(100vw - 16px);height:calc(100dvh - 16px);border-radius:9px}#view-research .er-nobel-modal-head{padding:12px;gap:8px;flex-wrap:wrap}#view-research .er-nobel-modal-head>div:first-child{flex:1;min-width:0}#view-research .er-nobel-modal-actions{gap:6px;flex-wrap:wrap}#view-research .er-nobel-modal-actions a{max-width:100%}#view-research .er-nobel-modal-nav{padding:8px 12px;flex-wrap:nowrap;overflow-x:auto}#view-research .er-nobel-modal-tab{flex:none}#view-research .er-nobel-modal-body{padding:12px}#view-research .er-nobel-topic-grid{grid-template-columns:1fr}}
+@media(max-height:500px){#view-research .er-nobel-modal-head{padding:8px 12px}#view-research .er-nobel-modal-nav{padding:6px 12px;flex-wrap:nowrap;overflow-x:auto}#view-research .er-nobel-modal-tab{flex:none}}
