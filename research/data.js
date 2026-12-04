@@ -518,6 +518,12 @@ window.CFA_RESEARCH_DATA={
           "url": "https://www.persee.fr/doc/pop_0032-4663_1958_num_13_2_5619",
           "type": "Historical scholarship"
         }
+      ],
+      "related": [
+        "classical",
+        "mercantilism",
+        "input-output",
+        "national-accounts"
       ]
     },
     {
@@ -714,7 +720,13 @@ window.CFA_RESEARCH_DATA={
           "type": "Primary lecture"
         }
       ],
-      "decision": ""
+      "decision": "",
+      "related": [
+        "invisible-hand",
+        "bounded-rationality",
+        "economic-geography",
+        "neoclassical"
+      ]
     },
     {
       "id": "consumer-choice",
@@ -740,7 +752,13 @@ window.CFA_RESEARCH_DATA={
           "type": "Empirical study"
         }
       ],
-      "decision": ""
+      "decision": "",
+      "related": [
+        "marginal-utility",
+        "revealed-preference",
+        "demand",
+        "opportunity-cost"
+      ]
     },
     {
       "id": "revealed-preference",
@@ -766,7 +784,13 @@ window.CFA_RESEARCH_DATA={
           "type": "Empirical study"
         }
       ],
-      "decision": ""
+      "decision": "",
+      "related": [
+        "consumer-choice",
+        "demand",
+        "marginal-utility",
+        "discrete-choice"
+      ]
     },
     {
       "id": "monopolistic-competition",
@@ -792,7 +816,13 @@ window.CFA_RESEARCH_DATA={
           "type": "Empirical research"
         }
       ],
-      "decision": ""
+      "decision": "",
+      "related": [
+        "perfect-competition",
+        "monopoly",
+        "new-trade",
+        "market-power-regulation"
+      ]
     },
     {
       "id": "cournot",
@@ -848,7 +878,13 @@ window.CFA_RESEARCH_DATA={
           "type": "Textbook"
         }
       ],
-      "decision": ""
+      "decision": "",
+      "related": [
+        "collective-action",
+        "commons",
+        "pigou",
+        "welfare"
+      ]
     },
     {
       "id": "neoclassical",
@@ -874,7 +910,13 @@ window.CFA_RESEARCH_DATA={
           "type": "Teaching reference"
         }
       ],
-      "decision": ""
+      "decision": "",
+      "related": [
+        "marginal-utility",
+        "consumer-choice",
+        "general-equilibrium",
+        "perfect-competition"
+      ]
     },
     {
       "id": "marxian",
@@ -900,7 +942,13 @@ window.CFA_RESEARCH_DATA={
           "type": "Critical conceptual review"
         }
       ],
-      "decision": ""
+      "decision": "",
+      "related": [
+        "classical",
+        "lewis",
+        "labor-supply",
+        "schumpeterian"
+      ]
     },
     {
       "id": "general-equilibrium",
@@ -926,7 +974,13 @@ window.CFA_RESEARCH_DATA={
           "type": "Official award background"
         }
       ],
-      "decision": ""
+      "decision": "",
+      "related": [
+        "pareto",
+        "welfare",
+        "consumer-choice",
+        "perfect-competition"
+      ]
     },
     {
       "id": "welfare",
@@ -957,7 +1011,14 @@ window.CFA_RESEARCH_DATA={
           "type": "Official award background"
         }
       ],
-      "decision": ""
+      "decision": "",
+      "related": [
+        "pareto",
+        "general-equilibrium",
+        "public-goods",
+        "pigou",
+        "capability-approach"
+      ]
     },
     {
       "id": "pareto",
@@ -983,7 +1044,13 @@ window.CFA_RESEARCH_DATA={
           "type": "Teaching reference"
         }
       ],
-      "decision": ""
+      "decision": "",
+      "related": [
+        "welfare",
+        "general-equilibrium",
+        "public-goods",
+        "capability-approach"
+      ]
     },
     {
       "id": "bertrand",
@@ -1009,7 +1076,13 @@ window.CFA_RESEARCH_DATA={
           "type": "Empirical context"
         }
       ],
-      "decision": ""
+      "decision": "",
+      "related": [
+        "cournot",
+        "stackelberg",
+        "nash",
+        "market-power-regulation"
+      ]
     },
     {
       "id": "stackelberg",
@@ -1070,7 +1143,13 @@ window.CFA_RESEARCH_DATA={
           "type": "Methods research"
         }
       ],
-      "decision": ""
+      "decision": "",
+      "related": [
+        "consumer-choice",
+        "demand",
+        "neoclassical",
+        "revealed-preference"
+      ]
     },
     {
       "id": "opportunity-cost",
@@ -1096,7 +1175,13 @@ window.CFA_RESEARCH_DATA={
           "type": "Teaching reference"
         }
       ],
-      "decision": "The Capital Allocation Divide"
+      "decision": "The Capital Allocation Divide",
+      "related": [
+        "comparative",
+        "consumer-choice",
+        "production-cost",
+        "absolute-advantage"
+      ]
     },
     {
       "id": "pigou",
@@ -1158,7 +1243,13 @@ window.CFA_RESEARCH_DATA={
           "type": "Empirical follow-up"
         }
       ],
-      "decision": ""
+      "decision": "",
+      "related": [
+        "monopoly",
+        "market-power-regulation",
+        "scale",
+        "perfect-competition"
+      ]
     },
     {
       "id": "new-classical",
@@ -1184,7 +1275,13 @@ window.CFA_RESEARCH_DATA={
           "type": "Scholarly reference"
         }
       ],
-      "decision": ""
+      "decision": "",
+      "related": [
+        "rational-expectations",
+        "lucas-critique",
+        "rbc",
+        "new-keynesian"
+      ]
     },
     {
       "id": "new-keynesian",
@@ -1210,7 +1307,13 @@ window.CFA_RESEARCH_DATA={
           "type": "Empirical study — indexed abstract"
         }
       ],
-      "decision": ""
+      "decision": "",
+      "related": [
+        "nk-dsge",
+        "taylor-rule",
+        "expectations-phillips",
+        "new-classical"
+      ]
     },
     {
       "id": "post-keynesian",
@@ -1236,7 +1339,13 @@ window.CFA_RESEARCH_DATA={
           "type": "Scholarly overview"
         }
       ],
-      "decision": ""
+      "decision": "",
+      "related": [
+        "keynes",
+        "minsky",
+        "liquidity-preference",
+        "debt-deflation"
+      ]
     },
     {
       "id": "schumpeterian",
@@ -1262,7 +1371,13 @@ window.CFA_RESEARCH_DATA={
           "type": "Research review"
         }
       ],
-      "decision": ""
+      "decision": "",
+      "related": [
+        "creative-destruction",
+        "aghion-howitt",
+        "endogenous-growth",
+        "market-power-regulation"
+      ]
     },
     {
       "id": "invisible-hand",
