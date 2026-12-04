@@ -7556,5 +7556,155 @@ window.CFA_RESEARCH_DATA={
       "mechanism": "Diamond–Dybvig emphasizes liquidity transformation and self-fulfilling withdrawals in a stylized bank. Minsky emphasizes evolving balance-sheet fragility through financing patterns during expansions. Fragility can amplify coordination failures but the mechanisms are not identical.|Diamond–Dybvig nhấn mạnh chuyển đổi thanh khoản và rút tiền tự hoàn thành trong ngân hàng giản lược. Minsky nhấn mạnh mong manh bảng cân đối tiến hóa qua tài trợ trong mở rộng. Mong manh có thể khuếch đại thất bại phối hợp nhưng hai cơ chế không đồng nhất.",
       "diagnostic": "Distinguish insolvency from liquidity pressure, inspect maturity mismatch and refinancing dependence, and assess deposit guarantees and lender-of-last-resort arrangements.|Phân biệt mất khả năng thanh toán với áp lực thanh khoản, xem lệch kỳ hạn và phụ thuộc tái tài trợ, đánh giá bảo hiểm tiền gửi và cho vay cuối cùng."
     }
+  ],
+  "realCases": [
+    {
+      "id": "depression",
+      "title": "The Great Depression — debt, money and bank failures|Đại suy thoái — nợ, tiền và ngân hàng sụp đổ",
+      "period": "1929–1933",
+      "topics": [
+        "debt-deflation",
+        "bankrun",
+        "monetarism",
+        "keynes",
+        "financial-accelerator"
+      ],
+      "facts": "Banking crises followed the 1929 crash and intensified through 1933; historical Federal Reserve accounts emphasize banking collapse, deflation and inadequate monetary response.|Khủng hoảng ngân hàng theo sau cú sụp đổ 1929 và nghiêm trọng hơn đến 1933; tổng quan lịch sử Fed nhấn mạnh hệ thống ngân hàng suy sụp, giảm phát và phản ứng tiền tệ chưa đủ.",
+      "analysis": "Debt-deflation raises the real burden of fixed nominal debt as prices fall; bank runs and reduced lending amplify the contraction; Keynesian demand weakness explains further pressure on output. These mechanisms reinforce each other rather than identify a single cause.|Giảm phát nợ nâng gánh nợ thực khi giá giảm; rút tiền hàng loạt và giảm cho vay khuếch đại suy thoái; thiếu tổng cầu theo Keynes tạo áp lực thêm lên sản lượng. Các cơ chế củng cố nhau chứ không nhận dạng một nguyên nhân duy nhất.",
+      "example": "Hypothetical: nominal debt 100 and price index 1.00 falling to 0.80 imply real debt 125, a 25% increase.|Giả định: nợ danh nghĩa 100 và chỉ số giá 1,00 giảm xuống 0,80 cho nợ thực 125, tăng 25%.",
+      "question": "Why can debt repayment by many borrowers simultaneously deepen recession?|Vì sao nhiều người vay cùng trả nợ có thể làm suy thoái sâu hơn?",
+      "answer": "Asset sales and spending cuts can depress prices and incomes, raising real leverage despite nominal repayment. Examine bank-level liquidity, prices and credit before attributing the entire episode to one mechanism.|Bán tài sản và cắt chi có thể làm giảm giá và thu nhập, nâng đòn bẩy thực dù trả nợ danh nghĩa. Xem thanh khoản từng ngân hàng, giá và tín dụng trước khi quy toàn bộ sự kiện cho một cơ chế.",
+      "sourceTitle": "Federal Reserve History — The Great Depression",
+      "url": "https://www.federalreservehistory.org/essays/great-depression"
+    },
+    {
+      "id": "svb",
+      "title": "Silicon Valley Bank — duration and funding fragility|Silicon Valley Bank — duration và mong manh nguồn vốn",
+      "period": "2023",
+      "topics": [
+        "bankrun",
+        "market-funding-liquidity",
+        "term-structure",
+        "financial-intermediation",
+        "financial-accelerator"
+      ],
+      "facts": "The Federal Reserve's April 2023 review highlighted concentrated customers, reliance on uninsured deposits, interest-rate exposure and risk-management and supervisory shortcomings.|Báo cáo Fed tháng 4/2023 nhấn mạnh khách hàng tập trung, phụ thuộc tiền gửi không bảo hiểm, phơi nhiễm lãi suất và thiếu sót quản trị rủi ro, giám sát.",
+      "analysis": "Rising yields reduce fixed-rate bond values; rapid withdrawals can turn valuation losses into realized losses through forced sales. The Diamond–Dybvig mechanism helps explain coordination pressure, while balance-sheet exposure explains underlying vulnerability.|Lợi suất tăng làm giảm giá trái phiếu lãi cố định; rút tiền nhanh có thể biến lỗ định giá thành lỗ thực qua bán bắt buộc. Diamond–Dybvig giúp giải thích áp lực phối hợp, còn phơi nhiễm bảng cân đối giải thích điểm yếu nền.",
+      "example": "Hypothetical: modified duration 5 and yield rise of 2 percentage points imply approximately −10% bond price change before convexity. A portfolio of 100 would lose about 10 in market value.|Giả định: duration điều chỉnh 5 và lợi suất tăng 2 điểm phần trăm cho giá trái phiếu giảm xấp xỉ 10% trước convexity. Danh mục 100 mất khoảng 10 giá trị thị trường.",
+      "question": "Why is a long-duration asset portfolio not automatically evidence of insolvency?|Vì sao danh mục tài sản duration dài không tự chứng minh mất khả năng thanh toán?",
+      "answer": "Solvency depends on total asset and liability values; liquidity depends on timing, available cash and funding. Test withdrawals, hedges and capital jointly; the example is not SVB's actual balance sheet.|Khả năng thanh toán phụ thuộc tổng giá trị tài sản và nghĩa vụ; thanh khoản phụ thuộc thời điểm, tiền sẵn và nguồn vốn. Kiểm tra rút tiền, phòng hộ và vốn đồng thời; ví dụ không phải bảng cân đối thực của SVB.",
+      "sourceTitle": "Federal Reserve — Review of SVB supervision and regulation",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20230428a.htm"
+    },
+    {
+      "id": "asia1997",
+      "title": "Asian financial crisis — the Thai baht|Khủng hoảng tài chính châu Á — đồng baht Thái",
+      "period": "1997–1998",
+      "topics": [
+        "currency-crisis",
+        "trilemma",
+        "mundell-fleming",
+        "cip",
+        "debt-deflation"
+      ],
+      "facts": "Thailand abandoned its exchange-rate peg on 2 July 1997 after reserve pressure; the IMF's subsequent consultation describes a severe recession and adjustment program.|Thái Lan bỏ neo tỷ giá ngày 2/7/1997 sau áp lực dự trữ; tham vấn IMF sau đó mô tả suy thoái nghiêm trọng và chương trình điều chỉnh.",
+      "analysis": "The trilemma explains constraints on independent policy under a peg and mobile capital. Depreciation can improve competitiveness over time, but unhedged foreign-currency debt raises domestic liabilities immediately; balance-sheet effects may dominate in the short run.|Bộ ba bất khả thi giải thích ràng buộc chính sách độc lập khi neo tỷ giá và vốn di động. Mất giá có thể cải thiện cạnh tranh theo thời gian, nhưng nợ ngoại tệ không phòng hộ nâng nghĩa vụ nội tệ ngay; hiệu ứng bảng cân đối có thể chi phối ngắn hạn.",
+      "example": "Hypothetical: USD debt of 10 million at 25 baht per dollar equals 250 million baht; at 40 it equals 400 million, up 60%, before repayment or hedging.|Giả định: nợ 10 triệu USD tại 25 baht/USD bằng 250 triệu baht; tại 40 bằng 400 triệu, tăng 60%, trước trả nợ hay phòng hộ.",
+      "question": "Why can a weaker currency coincide with a recession instead of an export boom?|Vì sao đồng tiền yếu có thể đi cùng suy thoái thay vì bùng nổ xuất khẩu?",
+      "answer": "Debt mismatches, financing disruptions, imported input prices and slow export-volume adjustment can offset competitiveness gains. Compare gross and net currency exposure, not merely exports.|Lệch tiền tệ, gián đoạn tài trợ, giá đầu vào nhập và điều chỉnh lượng xuất chậm có thể bù mất lợi thế cạnh tranh. So phơi nhiễm tiền tệ gộp và ròng, không chỉ xuất khẩu.",
+      "sourceTitle": "IMF — Article IV consultation with Thailand, crisis chronology",
+      "url": "https://www.imf.org/en/news/articles/2015/09/28/04/53/pn0005"
+    },
+    {
+      "id": "nj-wage",
+      "title": "New Jersey minimum wage — competing labor models|Lương tối thiểu New Jersey — các mô hình lao động cạnh tranh",
+      "period": "1992",
+      "topics": [
+        "minimum-wage",
+        "labor-monopsony",
+        "difference-in-differences",
+        "labor-search"
+      ],
+      "facts": "New Jersey raised its hourly minimum from USD 4.25 to 5.05 on 1 April 1992. Card and Krueger compared fast-food employment with Pennsylvania; the result is specific to the study setting.|New Jersey nâng lương giờ tối thiểu từ 4,25 lên 5,05 USD ngày 1/4/1992. Card và Krueger so việc làm thức ăn nhanh với Pennsylvania; kết quả gắn với bối cảnh nghiên cứu.",
+      "analysis": "Competitive labor demand predicts lower employment under a sufficiently binding floor; monopsony can permit an employment increase at moderate floors. DiD provides an empirical contrast, but only under credible counterfactual assumptions.|Cầu lao động cạnh tranh dự báo giảm việc làm khi sàn đủ ràng buộc; độc quyền mua có thể cho tăng việc làm ở sàn vừa phải. DiD tạo tương phản thực nghiệm, nhưng cần giả định phản thực đáng tin.",
+      "example": "Historical wage change: (5.05/4.25−1)×100 ≈18.82%. Separate synthetic employment example: treatment 100→102, control 100→99, DiD=3 units.|Thay đổi lương lịch sử: (5,05/4,25−1)×100 ≈18,82%. Ví dụ việc làm giả lập riêng: điều trị 100→102, đối chứng 100→99, DiD=3 đơn vị.",
+      "question": "Does a positive DiD estimate prove monopsony?|Ước lượng DiD dương có chứng minh độc quyền mua lao động không?",
+      "answer": "No. It estimates a policy effect under assumptions, not uniquely the mechanism. Examine mobility, recruitment, hours, prices, confidence intervals and comparison-group validity.|Không. Nó ước lượng tác động chính sách dưới giả định, không xác định duy nhất cơ chế. Xem di động, tuyển dụng, giờ, giá, khoảng tin cậy và tính hợp lệ đối chứng.",
+      "sourceTitle": "Card & Krueger — NBER Working Paper 4509",
+      "url": "https://www.nber.org/papers/w4509"
+    },
+    {
+      "id": "sweden-carbon",
+      "title": "Sweden — carbon taxation and transport emissions|Thụy Điển — thuế carbon và phát thải vận tải",
+      "period": "2019 study",
+      "topics": [
+        "carbon-tax",
+        "pigou",
+        "cap-and-trade",
+        "elasticity"
+      ],
+      "facts": "Andersson's 2019 quasi-experimental study investigates Swedish carbon and value-added taxation of transport fuel and reports emissions reductions attributed to the policy in that setting.|Nghiên cứu bán thực nghiệm năm 2019 của Andersson xem thuế carbon và VAT nhiên liệu vận tải Thụy Điển, ghi nhận giảm phát thải quy cho chính sách trong bối cảnh đó.",
+      "analysis": "A carbon tax raises the private marginal cost of emissions. Demand elasticity, technology substitution and pass-through govern the response. A cap-and-trade alternative targets covered quantity instead of setting a fixed tax price.|Thuế carbon nâng chi phí cận biên tư nhân của phát thải. Co giãn cầu, thay thế công nghệ và truyền dẫn giá quyết định phản ứng. Hạn ngạch giao dịch nhắm lượng thuộc phạm vi thay vì đặt giá thuế cố định.",
+      "example": "Hypothetical: tax 50 per tonne, avoided emissions 100 tonnes and abatement cost 30 per tonne imply 5,000 avoided tax and 2,000 net private savings.|Giả định: thuế 50 mỗi tấn, tránh 100 tấn và chi phí giảm thải 30 mỗi tấn cho tránh thuế 5.000 và tiết kiệm tư nhân ròng 2.000.",
+      "question": "Why is a lower territorial emissions estimate not enough to establish global welfare gains?|Vì sao ước lượng giảm phát thải lãnh thổ chưa đủ xác lập tăng phúc lợi toàn cầu?",
+      "answer": "Assess leakage, marginal damages, compliance costs and distribution; identify the counterfactual and overlapping fuel policies. Private savings do not equal net social benefits.|Đánh giá rò rỉ, thiệt hại cận biên, chi phí tuân thủ và phân phối; nhận dạng phản thực và chính sách nhiên liệu chồng lấn. Tiết kiệm tư nhân không bằng lợi ích xã hội ròng.",
+      "sourceTitle": "Andersson (2019) — Carbon Taxes and CO2 Emissions: Sweden as a Case Study",
+      "url": "https://www.aeaweb.org/articles?id=10.1257%2Fpol.20170144"
+    },
+    {
+      "id": "velocity2008",
+      "title": "Post-crisis monetary expansion and velocity|Mở rộng tiền tệ và tốc độ lưu thông sau khủng hoảng",
+      "period": "2008–2014",
+      "topics": [
+        "quantity-money",
+        "monetarism",
+        "liquidity-preference",
+        "is-lm"
+      ],
+      "facts": "A 2014 St. Louis Fed analysis documented a marked fall in monetary-base velocity after the financial crisis. This is a descriptive accounting observation, not a controlled causal experiment.|Phân tích Fed St. Louis năm 2014 ghi nhận tốc độ lưu thông tiền cơ sở giảm rõ sau khủng hoảng. Đây là quan sát hạch toán mô tả, không phải thực nghiệm nhân quả có kiểm soát.",
+      "analysis": "The quantity identity MV=PY holds for consistently defined variables. Liquidity preference and reserve demand help explain why velocity may change; interest-rate constraints and bank balance sheets affect monetary transmission.|Đồng nhất thức MV=PY đúng với biến định nghĩa nhất quán. Ưa thanh khoản và cầu dự trữ giúp giải thích vì sao tốc độ đổi; ràng buộc lãi suất và bảng cân đối ngân hàng ảnh hưởng truyền dẫn tiền tệ.",
+      "example": "Hypothetical: M rises 50%, V falls 30%, Y rises 5%. Then P changes by 1.5×0.7/1.05−1=0%. This is not historical US inflation.|Giả định: M tăng 50%, V giảm 30%, Y tăng 5%. P đổi 1,5×0,7/1,05−1=0%. Đây không phải lạm phát lịch sử Mỹ.",
+      "question": "Does rapid money-base expansion necessarily produce proportional CPI inflation?|Tiền cơ sở tăng nhanh có nhất thiết tạo lạm phát CPI tỷ lệ thuận không?",
+      "answer": "No. Velocity and real output can change, the base differs from broad money, and CPI differs from the GDP deflator. Causal claims require an identified policy shock and transmission model.|Không. Tốc độ và sản lượng thực có thể đổi, tiền cơ sở khác tiền rộng, CPI khác giảm phát GDP. Khẳng định nhân quả cần cú sốc chính sách được nhận dạng và mô hình truyền dẫn.",
+      "sourceTitle": "St. Louis Fed — What Does Money Velocity Tell Us about Low Inflation?",
+      "url": "https://www.stlouisfed.org/on-the-economy/2014/september/what-does-money-velocity-tell-us-about-low-inflation-in-the-us"
+    },
+    {
+      "id": "eu-ets",
+      "title": "EU emissions trading — price signals and expectations|Giao dịch phát thải EU — tín hiệu giá và kỳ vọng",
+      "period": "2020 study",
+      "topics": [
+        "cap-and-trade",
+        "carbon-tax",
+        "pigou",
+        "climate-iam"
+      ],
+      "facts": "Bayer and Aklin (2020) report that the EU ETS reduced emissions even during a period of comparatively low allowance prices. Their estimate is conditional on their empirical design.|Bayer và Aklin (2020) ghi nhận EU ETS giảm phát thải ngay trong giai đoạn giá hạn ngạch tương đối thấp. Ước lượng có điều kiện theo thiết kế thực nghiệm.",
+      "analysis": "Investment decisions reflect expected future allowance scarcity, not just today's permit price; banking and credible future tightening can influence long-lived capital. The cap sets covered aggregate quantity subject to its rules.|Quyết định đầu tư phản ánh khan hiếm hạn ngạch tương lai kỳ vọng, không chỉ giá hiện tại; tích trữ và thắt chặt tương lai đáng tin có thể tác động vốn dài hạn. Hạn ngạch đặt lượng gộp thuộc phạm vi theo quy tắc.",
+      "example": "Hypothetical: two firms can abate 10 tonnes each at 20 and 60 per tonne. A permit price of 40 induces the first to abate and the second to buy permits if all other conditions are equal.|Giả định: hai hãng có thể giảm 10 tấn mỗi hãng với chi phí 20 và 60 mỗi tấn. Giá giấy phép 40 khiến hãng đầu giảm và hãng sau mua nếu các điều kiện khác bằng nhau.",
+      "question": "Why can a low current permit price coexist with meaningful abatement?|Vì sao giá giấy phép hiện thấp có thể đi cùng giảm phát thải đáng kể?",
+      "answer": "Expectations, cap rules and low-cost opportunities can matter; distinguish policy effects from recession or overlapping regulation. Do not infer optimal cap stringency from a single price observation.|Kỳ vọng, quy tắc hạn ngạch và cơ hội chi phí thấp có thể quan trọng; tách tác động chính sách khỏi suy thoái hay điều tiết chồng lấn. Không suy độ chặt tối ưu từ một quan sát giá.",
+      "sourceTitle": "Bayer & Aklin (2020) — European Union Emissions Trading System",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7183178/"
+    },
+    {
+      "id": "microcredit",
+      "title": "Hyderabad microcredit — testing development claims|Tín dụng vi mô Hyderabad — kiểm chứng giả thuyết phát triển",
+      "period": "2005 experiment; 2015 paper",
+      "topics": [
+        "rct",
+        "poverty-trap",
+        "credit-rationing",
+        "instrumental-variables",
+        "consumption-poverty"
+      ],
+      "facts": "Banerjee and colleagues randomized access to a group-lending program in Hyderabad. They reported increases in some business outcomes but no statistically significant overall consumption increase in the published study.|Banerjee và cộng sự ngẫu nhiên hóa tiếp cận chương trình cho vay nhóm tại Hyderabad. Nghiên cứu công bố ghi nhận tăng một số kết quả kinh doanh nhưng không thấy tăng tiêu dùng tổng thể có ý nghĩa thống kê.",
+      "analysis": "Credit rationing can constrain productive investments, yet households differ in entrepreneurial opportunities and demand for credit. An RCT estimates effects of assigned access; actual borrowers are a selected subset.|Hạn chế tín dụng có thể bó đầu tư năng suất, nhưng hộ khác nhau về cơ hội kinh doanh và cầu tín dụng. RCT ước lượng tác động của tiếp cận được phân bổ; người thực vay là tập con được chọn.",
+      "example": "Hypothetical: consumption averages 105 and 100 in assigned treatment/control, giving ITT 5. Uptake difference of 25 percentage points implies Wald ratio 20 only if IV assumptions hold.|Giả định: tiêu dùng bình quân 105 và 100 ở nhóm phân bổ điều trị/đối chứng, cho ITT 5. Chênh thực nhận 25 điểm phần trăm cho Wald 20 chỉ nếu giả định IV đúng.",
+      "question": "Should a statistically insignificant average consumption effect imply that no household benefited?|Tác động tiêu dùng trung bình không có ý nghĩa thống kê có hàm ý không hộ nào hưởng lợi?",
+      "answer": "No. Average effects can conceal heterogeneity and uncertainty. Consider confidence intervals, business outcomes, debt costs and external validity before extrapolating.|Không. Tác động trung bình có thể che khác biệt và bất định. Xem khoảng tin cậy, kết quả kinh doanh, chi phí nợ và tính ngoại suy trước khái quát.",
+      "sourceTitle": "Banerjee et al. (2015) — The Miracle of Microfinance?",
+      "url": "https://www.aeaweb.org/articles?id=10.1257%2Fapp.20130533"
+    }
   ]
 };
