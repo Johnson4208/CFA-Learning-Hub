@@ -463,10 +463,13 @@ body:has(#view-research dialog.er-theory-modal[open]){overflow:hidden}
 #view-research .er-author-images button{display:flex;flex-direction:column;justify-content:flex-start;align-items:center;width:76px;height:auto;min-width:0;padding:0;background:transparent;border:0;overflow:visible;gap:4px;line-height:1.25}
 #view-research .er-author-photo{position:relative;display:grid;place-items:center;width:60px;height:70px;background:#e5e5e8;border:1px solid #d1d1d6;border-radius:6px;overflow:hidden;box-sizing:border-box;flex:none;color:#62626b}
 #view-research .er-author-initials{font:600 19px/1 system-ui;letter-spacing:.03em}
-#view-research .er-author-photo img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;object-position:center;display:block;background:#efeff1;filter:grayscale(100%);border-radius:0}
+#view-research .er-author-photo img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 35%;display:block;background:#efeff1;filter:grayscale(100%);border-radius:0}
 #view-research .er-author-name{font-size:10px;text-align:center;line-height:1.25;overflow-wrap:anywhere;color:#55555e}
 #view-research .er-author-images button:hover .er-author-photo{border-color:#92929b}
 #view-research .er-author-images button:hover{background:transparent}
 #view-research .er-portrait .er-author-photo{width:72px;height:92px}
 #view-research .er-portrait .er-author-photo img{width:100%;height:100%;border-radius:0}
 @media(max-width:650px){#view-research .er-author-images{max-width:100%;gap:6px}#view-research .er-author-images button{width:62px}#view-research .er-author-images .er-author-photo{width:48px;height:58px}#view-research .er-paper-title{flex-basis:200px}#view-research .er-author-name{font-size:9px}}
+
+/* Fill the entire portrait frame without letterboxing or stretching. */
+#view-research .er-author-images .er-author-photo img,#view-research .er-portrait .er-author-photo img{width:100%;height:100%;max-width:none;max-height:none;object-fit:cover;object-position:50% 35%;margin:0;padding:0;border:0;display:block}
