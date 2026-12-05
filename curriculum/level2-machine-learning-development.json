@@ -1,17 +1,17 @@
 {
-  "batch": 107,
+  "batch": 108,
   "checkedOn": "2026-12-05",
   "level": "II",
   "official2027OutcomeMapping": "pending-source-verification",
-  "scope": "Original machine-learning selection/evaluation foundations,not complete algorithm mechanics or verified2027 module/LOS mapping.",
+  "scope": "Original ML evaluation and algorithm-mechanics teaching with bounded hand-calculated examples; not complete ML/deep-learning teaching, independently reviewed material or verified2027 module/LOS mapping.",
   "lesson": "quantitative/l2-machine-learning-evaluation",
   "file": "level2-machine-learning.js",
   "inventory": {
-    "explanatorySections": 9,
-    "formulas": 9,
-    "cases": 4,
-    "questions": 14,
-    "numericalQuestions": 10,
+    "explanatorySections": 16,
+    "formulas": 19,
+    "cases": 9,
+    "questions": 34,
+    "numericalQuestions": 24,
     "verified2027OfficialOutcomes": 0
   },
   "primaryBackground": [
@@ -19,7 +19,15 @@
     "https://scikit-learn.org/stable/common_pitfalls.html",
     "https://scikit-learn.org/stable/modules/model_evaluation.html",
     "https://scikit-learn.org/stable/modules/cross_validation.html",
-    "https://scikit-learn.org/stable/modules/linear_model.html"
+    "https://scikit-learn.org/stable/modules/linear_model.html",
+    "https://scikit-learn.org/stable/modules/tree.html",
+    "https://scikit-learn.org/stable/modules/neighbors.html",
+    "https://scikit-learn.org/stable/modules/ensemble.html",
+    "https://scikit-learn.org/stable/modules/generated/sklearn.ensemble.GradientBoostingRegressor.html",
+    "https://scikit-learn.org/stable/modules/generated/sklearn.ensemble.RandomForestRegressor.html",
+    "https://scikit-learn.org/stable/modules/svm.html",
+    "https://scikit-learn.org/stable/modules/decomposition.html",
+    "https://scikit-learn.org/stable/modules/clustering.html"
   ],
   "numericAnchors": {
     "TP": 12,
@@ -39,16 +47,41 @@
     "ridgeObjective": 0.07125,
     "trainingMean": 20,
     "trainingPopulationVariance": 66.66666666666667,
-    "validationZ": 2.449489742783178
+    "validationZ": 2.449489742783178,
+    "ridgeLambda1": 0.5,
+    "ridgeLambda3": 0.25,
+    "lassoLambda1": 0.5,
+    "lassoLambda3": 0,
+    "rawNeighborDistance": 100.00499987500625,
+    "scaledNeighborDistance": 1.4142135623730951,
+    "parentGini": 0.48,
+    "splitAWeightedGini": 0.16,
+    "splitAGain": 0.32,
+    "splitBWeightedGini": 0.3,
+    "ensembleVariance10": 2.925,
+    "ensembleVarianceLimit": 2.25,
+    "boostFirstMSE": 0.64,
+    "boostSecondFirstPrediction": 2.64,
+    "boostSecondMSE": 0.4096,
+    "hingeLoss": 1.4,
+    "pcaFirstRatio": 0.9,
+    "kmeansSSE": 4
   },
   "assumptions": [
     "Positive class=default;one supplied threshold/common test;correct predictions cost0;cost units are simulated,not investment profits.",
     "Binary positive-class Brier is mean(p−y)^2 on0–1 scale;not proof of calibration alone.",
     "Illustrative ridge objective uses mean squared error plus lambda sum squared slopes,unpenalized intercept;not a library-universal lambda normalization.",
     "Preprocessing fit within training folds only;chronology alone does not guarantee label maturity/availability or remove overlapping-horizon leakage.",
-    "Population SD ddof0 used for the scaler example;simple algorithm overview is not full algorithm mastery or independent academic review."
+    "Population SD ddof0 used for the scaler example;simple algorithm overview is not full algorithm mastery or independent academic review.",
+    "One-observation ridge/lasso examples use x=y=1,no intercept and unhalved squared-error objectives; closed forms are not general multivariate formulas.",
+    "Neighbor scales1/100 are supplied from a larger training fit,not inferred from the two candidates or query.",
+    "Binary Gini uses unweighted rows; both children nonempty; example minimum leaf size3.",
+    "Ensemble average variance assumes equal prediction variance and equal pairwise correlation across repeated training samples; not total MSE,return variance or universal forest uncertainty.",
+    "Two-row squared-error boosting exactly fits current residuals at each step and uses learning rate0.2; values are training losses only.",
+    "Hinge uses signed labels−1/+1 and uncalibrated score; PCA eigenvalue lambda differs from regularization lambda.",
+    "PCA uses centered unstandardized training covariance diag(9,1); k-means one-dimensional fixture uses initial centers0/8 and exact nearest assignments with no ties."
   ],
   "integration": "Existing Quantitative LevelII additional-unit hook,existing lesson-quiz discovery and Formula Library attachment;no new Library block/card or state migration.",
   "academic": "not-independently-reviewed",
-  "next": "Batch108: deepen algorithm mechanics/model trade-offs with original penalization,nearest-neighbor/tree/ensemble and unsupervised examples before moving onward in the LevelII roadmap."
+  "next": "Batch109: deepen remaining neural/deep-learning and financial-data workflow boundaries within the existing ML unit, then return to LevelII source reconciliation; no claim that algorithm introductions finish official outcomes."
 }
