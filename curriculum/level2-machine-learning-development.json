@@ -1,17 +1,17 @@
 {
-  "batch": 108,
+  "batch": 109,
   "checkedOn": "2026-12-05",
   "level": "II",
   "official2027OutcomeMapping": "pending-source-verification",
-  "scope": "Original ML evaluation and algorithm-mechanics teaching with bounded hand-calculated examples; not complete ML/deep-learning teaching, independently reviewed material or verified2027 module/LOS mapping.",
+  "scope": "Original ML evaluation, algorithm mechanics, neural/backpropagation/RL foundations and financial-data/text workflow cases; not complete advanced ML, independent academic review or verified2027 module/LOS coverage.",
   "lesson": "quantitative/l2-machine-learning-evaluation",
   "file": "level2-machine-learning.js",
   "inventory": {
-    "explanatorySections": 16,
-    "formulas": 19,
-    "cases": 9,
-    "questions": 34,
-    "numericalQuestions": 24,
+    "explanatorySections": 24,
+    "formulas": 30,
+    "cases": 14,
+    "questions": 54,
+    "numericalQuestions": 38,
     "verified2027OfficialOutcomes": 0
   },
   "primaryBackground": [
@@ -27,7 +27,16 @@
     "https://scikit-learn.org/stable/modules/generated/sklearn.ensemble.RandomForestRegressor.html",
     "https://scikit-learn.org/stable/modules/svm.html",
     "https://scikit-learn.org/stable/modules/decomposition.html",
-    "https://scikit-learn.org/stable/modules/clustering.html"
+    "https://scikit-learn.org/stable/modules/clustering.html",
+    "https://scikit-learn.org/stable/modules/neural_networks_supervised.html",
+    "https://d2l.ai/chapter_multilayer-perceptrons/mlp.html",
+    "https://d2l.ai/chapter_multilayer-perceptrons/backprop.html",
+    "https://d2l.ai/chapter_linear-classification/softmax-regression.html",
+    "https://spinningup.openai.com/en/latest/spinningup/rl_intro.html",
+    "https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/big-data-projects",
+    "https://scikit-learn.org/stable/modules/feature_extraction.html",
+    "https://scikit-learn.org/stable/modules/generated/sklearn.model_selection.TimeSeriesSplit.html",
+    "https://fred.stlouisfed.org/docs/api/fred/realtime_period.html"
   ],
   "numericAnchors": {
     "TP": 12,
@@ -65,7 +74,28 @@
     "boostSecondMSE": 0.4096,
     "hingeLoss": 1.4,
     "pcaFirstRatio": 0.9,
-    "kmeansSSE": 4
+    "kmeansSSE": 4,
+    "neuronPreactivation": 0.5,
+    "inactiveReLU": 0,
+    "neuralScore": 0.4,
+    "neuralProbability": 0.598687660112452,
+    "networkParametersWidth2": 9,
+    "networkParametersWidth3": 13,
+    "firstHiddenWeightGradient": -0.192629923146023,
+    "scalarGradient": -1,
+    "updatedScalarWeight": 0.1,
+    "updatedProbability": 0.549833997312478,
+    "initialCrossEntropy": 0.693147180559945,
+    "updatedCrossEntropy": 0.598138869381592,
+    "profitDocumentFrequency": 2,
+    "profitIDF": 1.287682072451781,
+    "profitRawTFIDF": 2.575364144903562,
+    "leakedProfitIDF": 1.22314355131421,
+    "discountedUtility": 2.5,
+    "forestBaseNetBps": 7.5,
+    "forestStressNetBps": 5,
+    "neuralBaseNetBps": 7.5,
+    "neuralStressNetBps": 3
   },
   "assumptions": [
     "Positive class=default;one supplied threshold/common test;correct predictions cost0;cost units are simulated,not investment profits.",
@@ -79,9 +109,21 @@
     "Ensemble average variance assumes equal prediction variance and equal pairwise correlation across repeated training samples; not total MSE,return variance or universal forest uncertainty.",
     "Two-row squared-error boosting exactly fits current residuals at each step and uses learning rate0.2; values are training losses only.",
     "Hinge uses signed labels−1/+1 and uncalibrated score; PCA eigenvalue lambda differs from regularization lambda.",
-    "PCA uses centered unstandardized training covariance diag(9,1); k-means one-dimensional fixture uses initial centers0/8 and exact nearest assignments with no ties."
+    "PCA uses centered unstandardized training covariance diag(9,1); k-means one-dimensional fixture uses initial centers0/8 and exact nearest assignments with no ties.",
+    "Forward network has two supplied training-scale inputs,two ReLU hidden neurons and one sigmoid output;weights/biases illustrative,not real credit estimates. Chain-rule weight enters one path;sum contributions for shared/multiple paths.",
+    "Scalar SGD example is separate:no hidden layer,x2,y1,bias fixed0,no penalty,natural-log binary cross-entropy,plain SGD rate0.1;training-only loss is not generalization evidence.",
+    "TF-IDF uses lowercase whitespace tokenization,raw count TF,smoothed natural-log IDF,no L2 normalization,no sublinear TF/stopwords;vocabulary/IDF fit on three training documents only.",
+    "Fictional financial records use release/revision availability dates and label maturity;keeping eligible history differs from current tradeability. No calendar-row gap universally fixes timing leakage.",
+    "Two-step RL return is simulated utility with first reward undiscounted;one trajectory is not expected policy value or a percentage investment return.",
+    "Net-edge simulation uses bps on same-period capital,T=total one-way notional/capital,c=bps per notional;no extra factor2 or omitted funding/tax/impact silently added. Paired uncertainty/capacity and untouched test remain required."
   ],
   "integration": "Existing Quantitative LevelII additional-unit hook,existing lesson-quiz discovery and Formula Library attachment;no new Library block/card or state migration.",
   "academic": "not-independently-reviewed",
-  "next": "Batch109: deepen remaining neural/deep-learning and financial-data workflow boundaries within the existing ML unit, then return to LevelII source reconciliation; no claim that algorithm introductions finish official outcomes."
+  "next": "Batch110: reconcile official2027 LevelII Quantitative sources with the four developed units,record verified/unverified mappings and prioritize the next topic without treating background sources as exam-year coverage.",
+  "officialSourceCheck": {
+    "checkedOn": "2026-12-05",
+    "parent": "https://www.cfainstitute.org/programs/cfa-program/candidate-resources/level-ii-exam",
+    "target": "https://www.cfainstitute.org/media/65186/edit",
+    "result": "Parent confirms2027 outline link;target still not retrievable in this batch.2026 backgrounds do not verify2027 outcomes."
+  }
 }

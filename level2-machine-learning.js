@@ -2,7 +2,7 @@
 (function(){'use strict';if(window.CFA_LEVEL2_ML)return;const D={
   "id": "l2-machine-learning-evaluation",
   "level": "II",
-  "batch": 108,
+  "batch": 109,
   "scopeStatus": "2027-official-outcome-mapping-pending",
   "title": "Level II · Machine learning: lựa chọn và kiểm định mô hình|Level II · Machine learning: selection and validation",
   "sections": [
@@ -85,6 +85,46 @@
       "id": "l2ml-s16",
       "title": "PCA và k-means: nén dữ liệu khác tìm lợi suất|PCA and k-means: compressing data differs from finding returns",
       "text": "PCA trên dữ liệu centered tìm các hướng vuông góc giữ nhiều feature variance. Với covariance training đường chéo 9 và 1, PC đầu giữ 90% variance và đi theo feature đầu; nếu target chỉ phụ thuộc feature thứ hai, nén còn một PC có thể bỏ mất tín hiệu. Đổi đơn vị hay scale có thể đổi kết quả: PCA không mặc nhiên standardize mọi cột, và phần trăm variance không phải phần trăm lợi suất được giải thích. k-means bắt đầu từ centers, gán mỗi điểm vào center gần nhất, cập nhật center bằng trung bình rồi lặp lại. Bài một chiều 0, 2, 8, 10 với centers 0 và 8 cập nhật thành 1 và 9; tổng bình phương khoảng cách là 4. Initialization, outliers và lựa chọn số clusters có thể đổi nghiệm; một lần hội tụ không chứng minh global optimum. Fit toàn bộ biến đổi trong training, kiểm stability và giá trị của quyết định downstream; cluster số 1 không có nghĩa là nhóm đáng mua.|PCA on centered training features finds orthogonal high-variance directions. Diagonal training covariance 9 and 1 gives a first component retaining 90% of feature variance along the first axis. If the target depends only on the second feature, retaining one component can discard predictive information. Units/scaling matter; PCA does not automatically standardize every feature, and explained feature variance is not explained return. k-means alternates nearest-center assignments and mean-center updates. Points 0, 2, 8, 10 initialized at 0 and 8 update to 1 and 9, with squared-distance sum 4. Initialization, outliers and cluster count can change the solution; convergence need not be a global optimum. Fit transforms within training and assess stability/downstream value. Cluster 1 is not a buy recommendation."
+    },
+    {
+      "id": "l2ml-s17",
+      "title": "Từ một neuron đến một dự báo có thể kiểm lại|From a neuron to a forecast you can reconstruct",
+      "text": "Neuron nhận các features, nhân mỗi feature với một weight, cộng bias rồi áp dụng activation. Weight mô tả cách model kết hợp đầu vào; bias dịch điểm kích hoạt, không phải một chỉ báo tài chính mới. Trong ví dụ hai features đã được chuẩn hóa bằng training, x₁ = 0,4 và x₂ = 0,2; weights 2 và −1, bias −0,1 cho pre-activation 0,5. ReLU giữ phần dương nên hidden output vẫn là 0,5. Một neuron khác cho pre-activation −0,2 sẽ có output zero. Các hidden outputs tiếp tục vào lớp cuối. Score cuối 0,4 qua sigmoid cho khoảng 0,598688, nhưng con số nằm giữa zero và một chưa chứng minh model calibrated. Nếu mọi hidden activation đều identity, các phép biến đổi affine chồng nhau rút lại thành một phép affine; thêm lớp như vậy không tự tạo quan hệ phi tuyến. Hãy tự tính forward pass trước khi tin nhãn dự báo trên dashboard.|A neuron weights input features, adds a bias and applies an activation. Weights combine inputs; the bias shifts activation rather than adding a new financial indicator. With training-scaled inputs 0.4 and 0.2, weights 2 and −1 and bias −0.1, pre-activation is 0.5 and ReLU output remains 0.5. Another neuron at −0.2 outputs zero. Hidden outputs feed the final layer; score 0.4 through a sigmoid gives about 0.598688, without establishing calibration. Stacked affine transformations with identity hidden activations collapse into one affine map. Reconstruct the forward pass before relying on a dashboard label."
+    },
+    {
+      "id": "l2ml-s18",
+      "title": "Kiến trúc, số tham số và ý nghĩa của deep|Architecture, parameter counts and the meaning of deep",
+      "text": "Input layer biểu diễn dữ liệu; hidden layers học các representations trung gian; output layer phải khớp target. Binary classification có thể dùng một sigmoid output, còn regression thường dùng output không bị giới hạn vào khoảng zero–một. Một mạng fully connected với 2 inputs, 3 hidden neurons và 1 output có 6 hidden weights, 3 hidden biases, 3 output weights và 1 output bias: tổng 13 tham số. Đếm biases riêng; số neurons không phải số parameters. Nhiều hidden layers tạo chiều sâu, nhưng không tự là unsupervised learning: cách có target và loss mới xác định bài học. CNN dùng kết nối cục bộ/chia sẻ weights, mô hình tuần tự xử lý cấu trúc theo thứ tự, attention học cách kết hợp vị trí trong ngữ cảnh; chúng không phải các nhãn thay thế cho kiểm định tài chính. Với dữ liệu doanh nghiệp dạng bảng ít quan sát, hãy so mạng nhỏ với regression và tree benchmark trước khi tăng độ phức tạp. Parameter count không thay thế việc đánh giá effective sample size, dữ liệu tương quan và regime shift.|Inputs represent data, hidden layers learn intermediate representations and outputs must match the target. Binary classification can use one sigmoid output, while regression often has an unrestricted output. A fully connected 2-input, 3-hidden, 1-output network has 6 hidden weights, 3 hidden biases, 3 output weights and 1 output bias: 13 parameters. Neuron count is not parameter count. Multiple hidden layers add depth; supervision depends on targets/loss, not depth. CNNs share local weights, sequence models use order and attention combines context. These architectures still need financial validation. Compare a small network with regression/tree benchmarks before increasing complexity on limited tabular data; parameter count alone does not measure effective sample size."
+    },
+    {
+      "id": "l2ml-s19",
+      "title": "Forward, loss, backpropagation và bước cập nhật|Forward pass, loss, backpropagation and the update",
+      "text": "Forward pass tính prediction; loss đo sai lệch với target training; backpropagation truyền đạo hàm ngược qua computational graph bằng chain rule; optimizer mới dùng gradient để đổi weights. Đây là bốn vai trò khác nhau. Với binary cross-entropy và sigmoid output, gradient theo output score bằng probability trừ label. Muốn đi đến weight của neuron đầu, nhân tiếp với output weight, đạo hàm activation trên nhánh đó và input tương ứng; nếu weight đi vào nhiều nhánh thì phải cộng các đường đóng góp. Trong ví dụ ReLU đang dương, gradient theo weight đầu khoảng −0,1926299231 khi label bằng 1. Gradient âm không có nghĩa feature tốt về kinh tế: nó chỉ chỉ hướng giảm loss cục bộ của model này. Một bài riêng chỉ có sigmoid, x = 2, y = 1, w = 0 và bias cố định zero cho gradient −1. SGD learning rate 0,1 đưa w lên 0,1, probability lên 0,549834 và loss xuống khoảng 0,598139. Đây là một bước training mô phỏng, không phải bằng chứng generalization hay tín dụng thật.|The forward pass predicts; loss compares with training targets; backpropagation applies the chain rule backward; the optimizer updates weights. With sigmoid/binary cross-entropy, the output-score gradient is probability minus label. Follow the output weight, activation derivative and input to a hidden weight, summing paths when needed. The active-ReLU example has first-weight gradient about −0.1926299231 at label 1. Its sign describes local loss reduction, not economic value. In a separate sigmoid-only example, x = 2, y = 1, w = 0 and fixed zero bias give gradient −1. A 0.1 SGD step gives w = 0.1, probability 0.549834 and loss about 0.598139: a training illustration, not generalization evidence."
+    },
+    {
+      "id": "l2ml-s20",
+      "title": "Huấn luyện ổn định và dừng đúng chỗ|Stable training and stopping at the right point",
+      "text": "Learning rate, batch size, số lớp, số neurons và mức penalty là hyperparameters; weights và biases là parameters được fit. Một epoch là một lượt qua training, còn mini-batch là phần dữ liệu dùng trong một lần cập nhật. Backpropagation không tự chọn kiến trúc tốt nhất. Penalty, dropout hoặc early stopping có thể giảm overfitting, nhưng phải kiểm trên design phù hợp. Dropout thay đổi hoạt động neurons trong training; evaluation dùng quy ước inference của kiến trúc đã khóa, không ngẫu nhiên tắt neurons tùy ý khi chấm. Với dữ liệu theo thời gian, đừng dùng một random validation split mặc định nếu nó cho training nhìn thấy tương lai so với validation. Chọn epoch dừng bằng temporal validation trong development; final test chỉ đánh giá cấu hình đã khóa. Ghi seed và lặp lại các seed/split có lý do để đánh giá độ ổn định, không chọn riêng lần chạy đẹp nhất. Scaling, imputation và feature selection vẫn phải fit trong training fold. Một loss giảm đều không giải quyết labels sai, nguồn dữ liệu thay đổi hay thiếu event hiếm.|Architecture, learning rate, batch size and penalties are hyperparameters; fitted weights/biases are parameters. An epoch traverses training data; a mini-batch supports one update. Backpropagation does not choose architecture. Penalties, dropout and early stopping need suitable validation; inference must follow the frozen architecture rather than arbitrary random neuron removal. Avoid default random validation when future rows leak into training. Select stopping epochs within temporal development validation and reserve the final test. Record seeds and assess justified repetitions rather than cherry-picking the best run. Fit scaling, imputation and selection within training folds. Falling loss cannot repair incorrect labels, changing sources or too few rare events."
+    },
+    {
+      "id": "l2ml-s21",
+      "title": "Reinforcement learning: quyết định nối tiếp và reward|Reinforcement learning: sequential decisions and rewards",
+      "text": "Supervised learning thường học từ cặp features–target; reinforcement learning đặt một agent trong environment, quan sát state, chọn action theo policy, nhận reward và chuyển sang state tiếp theo. Trong mô phỏng thực thi, state có thể gồm inventory và thanh khoản, action là cách chia một lệnh giả định, reward phải phản ánh cả kết quả và chi phí. Một quyết định làm thay đổi state tương lai, nên không chỉ là đổi tên classification. Hai rewards đã cho −2 và +5 với discount factor 0,9 tạo discounted return 2,5; đây là tổng utility của một đường đi trong mô phỏng, không phải lãi suất đầu tư 250%. Reward không bao gồm rủi ro sẽ khuyến khích hành vi sai mục tiêu. Khả năng simulator khác thị trường, thiếu dữ liệu về các actions chưa từng thử và sự đánh đổi exploration–exploitation làm đánh giá policy khó hơn. Không dùng thành công trong simulator như quyền tự động triển khai hay giao dịch thật; cần đánh giá ngoài mẫu, risk limits và so baseline. Mục này giải thích framework, chưa triển khai thuật toán RL đầy đủ.|Supervised learning uses feature–target examples; reinforcement learning has an agent observe a state, choose an action under a policy, receive reward and transition. In an execution simulation, states can include inventory/liquidity and rewards must include costs. Actions affect future states, unlike merely relabeling classification. Rewards −2 and +5 at discount factor 0.9 give discounted return 2.5, a simulated utility total rather than a 250% investment return. Poor rewards encourage wrong behavior. Simulator mismatch, unsupported historical actions and exploration complicate policy evaluation. Simulation success does not justify live deployment; compare baselines, evaluate out of sample and impose risk limits. This is a framework introduction, not a complete RL algorithm."
+    },
+    {
+      "id": "l2ml-s22",
+      "title": "Dữ liệu tài chính: biết vào ngày nào mới quan trọng|Financial data: when information became known matters",
+      "text": "Bắt đầu từ quyết định, target, horizon và thời điểm prediction, rồi lập data dictionary: định nghĩa cột, đơn vị, entity ID, period end, release timestamp, revision/version và quyền sử dụng. Period end khác ngày thông tin công bố. Một báo cáo kết thúc 31/12 nhưng công bố tháng 2 không được dùng để dự báo tại 31/12. Đối với dữ liệu đã sửa, lấy vintage biết tại thời điểm đó; bản mới nhất hôm nay có thể chứa tương lai đối với backtest. Missing value không tự là zero; duplicate IDs, đổi đơn vị và joins nhiều–nhiều có thể tạo sai số trước cả fit model. Với training labels 12 tháng, kiểm ngày nhãn hoàn tất và ngày thực sự có thể biết, không chỉ ngày bắt đầu quan sát. Giữ các doanh nghiệp từng tồn tại trong mẫu lịch sử đúng thời điểm để tránh survivorship; điều đó không có nghĩa đưa một doanh nghiệp đã hủy niêm yết vào universe có thể giao dịch hôm nay. Lưu log các dòng loại và lý do; chỉ sau đó mới fit preprocessing trong fold.|Define the decision, target, horizon and prediction timestamp, then document units, entity IDs, period ends, release dates, revisions and usage rights. Period end differs from information availability. A December report released in February is unavailable for a December forecast. Use the vintage known then rather than today’s revised history. Missing is not automatically zero; duplicates, units and many-to-many joins can corrupt inputs before modeling. Twelve-month training labels need maturity and availability checks. Preserve historically eligible firms to avoid survivorship, without treating a delisted firm as currently tradeable. Log exclusions and reasons before fitting fold-specific preprocessing."
+    },
+    {
+      "id": "l2ml-s23",
+      "title": "Từ báo cáo văn bản đến feature có thể tái lập|From financial text to reproducible features",
+      "text": "Văn bản cần nguồn và timestamp của phiên bản thực sự có thể truy cập, không chỉ ngày tải file. Loại bản trùng và chia train/validation trước khi học vocabulary hay IDF. Với bài TF–IDF bên dưới, tokenizer chỉ lowercase rồi tách theo khoảng trắng; TF là số lần xuất hiện; IDF dùng smoothing; không chuẩn hóa vector L2, không sublinear TF và không tự bỏ stopwords. Tài liệu mới được transform bằng vocabulary/IDF training, không refit để làm score đẹp hơn. Bag-of-words có thể mất thứ tự và phủ định: risk và no risk không mang cùng nghĩa. N-grams, xử lý negation hoặc representations theo ngữ cảnh là candidates cần validation; stemming, lemmatization hay loại stopwords có thể làm mất thông tin kinh tế nếu áp máy móc. TF–IDF cao chỉ nói độ nổi bật của term theo corpus và quy ước; chưa là positive sentiment, expected return hay causal signal. Lưu tokenizer, vocabulary, IDF, dedup rules và phiên bản nguồn để tái lập. Tôn trọng quyền dùng dữ liệu và phân biệt thông tin công khai với thông tin không được phép sử dụng.|Text needs source/version availability timestamps. Deduplicate and split before learning vocabulary/IDF. The toy tokenizer lowercases and splits whitespace; TF is raw count, IDF smoothed, with no L2 normalization, sublinear TF or stopword removal. Transform new documents using training vocabulary/IDF. Bag-of-words can lose order and negation; risk differs from no risk. N-grams, negation handling and contextual representations require validation; automatic stemming or stopword removal can discard economic meaning. High TF–IDF means corpus-specific term prominence, not positive sentiment or returns. Preserve preprocessing/source versions for reproducibility and respect data-use rights and information restrictions."
+    },
+    {
+      "id": "l2ml-s24",
+      "title": "Từ metric sang quyết định: một memo triển khai có điều kiện|From metrics to a conditional deployment memo",
+      "text": "Chọn model theo cùng prediction dates, universe, target và evaluation design; accuracy của một bài phân loại không so trực tiếp với MSE của bài lợi suất khác. Với bài giao dịch mô phỏng, so gross edge, turnover và cost trên cùng đơn vị; ghi rõ turnover là tổng one-way notional đã giao dịch chia capital, không tự thêm hoặc bỏ hệ số hai. Kiểm cost stress, capacity và uncertainty, thay vì coi chênh lệch vài basis points trên validation là chắc chắn. Nếu forest và neural network có net edge bằng nhau trong base case nhưng khác độ nhạy cost và chi phí vận hành, cần một lý do chọn có điều kiện. Khóa model, preprocessing, threshold, position rules và stopping rule trước final test; mọi lần xem test để sửa model phải được khai báo. Memo cuối nêu nguồn/vintage, giới hạn labels, baseline, search budget, sample/event count, rủi ro nhóm nhỏ, khả năng giải thích, monitoring và fallback owner. Các case tự biên soạn là luyện reasoning; không thay cho complete official-year coverage, kiểm định độc lập hay yêu cầu PSM chính thức.|Compare models on matching dates, universe, targets and evaluation designs; classification accuracy and return MSE are not interchangeable. In the trading simulation, reconcile gross edge, turnover and costs; turnover is total one-way traded notional divided by capital, with no automatic factor two. Stress costs, capacity and uncertainty rather than treating small validation differences as certain. Equal base net edge can still imply different cost sensitivity and operating burdens. Freeze preprocessing, model, thresholds, position rules and stopping before final testing, disclosing test-driven revisions. Document vintages, label limitations, baselines, search budget, event counts, subgroup risk, monitoring and fallback ownership. Original cases do not establish complete exam-year coverage, independent validation or official PSM completion."
     }
   ],
   "formulas": [
@@ -277,6 +317,116 @@
       "trap": "SSE giảm khi thêm clusters không tự xác định số nhóm có ý nghĩa; không dùng nhãn cluster như rating.|Lower SSE with more clusters does not establish a meaningful cluster count; cluster labels are not ratings.",
       "c": "quantitative",
       "u": "l2-machine-learning-evaluation"
+    },
+    {
+      "id": "l2ml-neuron",
+      "name": "Pre-activation một neuron|One-neuron pre-activation",
+      "eq": "z=b+w_1×x_1+w_2×x_2",
+      "vars": "x₁, x₂: hai features trên scale training; w₁, w₂: weights; b: bias; z: tổng trước activation.|x₁, x₂ are training-scale features; w₁, w₂ weights; b bias; z the sum before activation.",
+      "example": "x = (0,4; 0,2), w = (2; −1), b = −0,1 cho z = 0,5.|x = (0.4; 0.2), w = (2; −1), b = −0.1 give z = 0.5.",
+      "trap": "z không phải probability; weights minh họa chưa được fit từ dữ liệu thật.|z is not a probability; illustrative weights were not fitted to real data.",
+      "c": "quantitative",
+      "u": "l2-machine-learning-evaluation"
+    },
+    {
+      "id": "l2ml-relu",
+      "name": "ReLU và nhánh hoạt động|ReLU and the active branch",
+      "eq": "h=max(0,z)",
+      "vars": "z: pre-activation; h: hidden output. Đạo hàm bằng 1 khi z dương, zero khi z âm; tại zero cần quy ước riêng.|z pre-activation; h hidden output. Derivative is 1 for positive z and zero for negative z; zero requires a convention.",
+      "example": "z = 0,5 cho h = 0,5; z = −0,2 cho h = 0.|z = 0.5 gives h = 0.5; z = −0.2 gives h = 0.",
+      "trap": "Không suy ra feature vô dụng chỉ vì một observation nằm ở nhánh inactive.|One inactive observation does not establish feature irrelevance.",
+      "c": "quantitative",
+      "u": "l2-machine-learning-evaluation"
+    },
+    {
+      "id": "l2ml-sigmoid",
+      "name": "Sigmoid của output score|Sigmoid of an output score",
+      "eq": "p=frac(1;1+exp(−s))",
+      "vars": "s: signed output score; p: model binary positive-class probability trong khoảng zero–một; exp: exponential tự nhiên.|s signed output score; p model binary positive-class probability between zero and one; exp is the natural exponential.",
+      "example": "s = 0,4 cho p ≈ 0,5986876601.|s = 0.4 gives p ≈ 0.5986876601.",
+      "trap": "Chặn output vào khoảng probability không chứng minh calibration hoặc đúng event/horizon.|A bounded output does not establish calibration or matching event/horizon.",
+      "c": "quantitative",
+      "u": "l2-machine-learning-evaluation"
+    },
+    {
+      "id": "l2ml-network-count",
+      "name": "Đếm parameters mạng một hidden layer|Count parameters in a one-hidden-layer network",
+      "eq": "P=(d+1)×h+(h+1)×o",
+      "vars": "d inputs; h hidden neurons; o outputs; fully connected với bias cho mỗi hidden/output neuron, không parameter sharing.|d inputs; h hidden neurons; o outputs; fully connected with one bias per hidden/output neuron and no parameter sharing.",
+      "example": "d = 2, h = 3, o = 1 cho P = 13; h = 2 cho P = 9.|d = 2, h = 3, o = 1 give P = 13; h = 2 gives P = 9.",
+      "trap": "Không dùng công thức này để đếm CNN, shared weights hay nhiều hidden layers mà không mở rộng cấu trúc.|Do not count CNN/shared weights or multiple hidden layers without adapting the architecture.",
+      "c": "quantitative",
+      "u": "l2-machine-learning-evaluation"
+    },
+    {
+      "id": "l2ml-binary-ce",
+      "name": "Binary cross-entropy một observation|One-observation binary cross-entropy",
+      "eq": "L=−(y×ln(p)+(1−y)×ln(1−p))",
+      "vars": "y là label 0/1; p là positive-class probability, 0 < p < 1; ln tự nhiên; L không gồm penalty hoặc class weights.|y is label 0/1; p positive-class probability with 0 < p < 1; ln is natural; L excludes penalties and class weights.",
+      "example": "y = 1, p = 0,5 cho ln(2) ≈ 0,69314718; p = sigmoid(0,2) cho khoảng 0,59813887.|y = 1, p = 0.5 give ln(2) ≈ 0.69314718; p = sigmoid(0.2) give about 0.59813887.",
+      "trap": "Không phải Brier score; forecast tự tin sai có loss lớn. Ở endpoints cần xử lý giới hạn/numerical stability.|Not Brier score; confident errors have large loss. Endpoints require limits/numerical stability.",
+      "c": "quantitative",
+      "u": "l2-machine-learning-evaluation"
+    },
+    {
+      "id": "l2ml-chain-rule",
+      "name": "Chain rule trên một đường qua hidden neuron|Chain rule along one hidden-neuron path",
+      "eq": "frac(∂L;∂w)=frac(∂L;∂s)×frac(∂s;∂h)×frac(∂h;∂z)×frac(∂z;∂w)",
+      "vars": "L loss; s output score; h hidden output; z pre-activation; w hidden weight chỉ đi vào đường đang xét. Nếu có nhiều đường phải cộng đóng góp.|L loss; s output score; h hidden output; z pre-activation; w hidden weight on this path. Sum contributions for multiple paths.",
+      "example": "Case forward: label 1, s = 0,4, output weight 1,2, active ReLU, input 0,4 cho gradient ≈ −0,1926299231.|Forward case: label 1, s = 0.4, output weight 1.2, active ReLU and input 0.4 give gradient ≈ −0.1926299231.",
+      "trap": "Gradient là sensitivity loss cục bộ, không phải causal effect của feature hay lợi nhuận.|A gradient is local loss sensitivity, not a feature causal effect or profit.",
+      "c": "quantitative",
+      "u": "l2-machine-learning-evaluation"
+    },
+    {
+      "id": "l2ml-scalar-gradient",
+      "name": "Gradient sigmoid–cross-entropy một weight|One-weight sigmoid–cross-entropy gradient",
+      "eq": "g=(p−y)×x",
+      "vars": "p = sigmoid(wx + b); x scalar input, y label 0/1; b cố định; g là đạo hàm loss theo w, một observation không penalty.|p = sigmoid(wx + b); x scalar input, y label 0/1; b fixed; g is the loss derivative with respect to w for one unpenalized observation.",
+      "example": "x = 2, y = 1, w = b = 0 cho p = 0,5, g = −1.|x = 2, y = 1, w = b = 0 give p = 0.5 and g = −1.",
+      "trap": "Mạng nhiều lớp cần chain rule; mini-batch averaging/penalty làm gradient khác.|Multilayer networks require the chain rule; mini-batch averaging/penalties change the gradient.",
+      "c": "quantitative",
+      "u": "l2-machine-learning-evaluation"
+    },
+    {
+      "id": "l2ml-sgd-step",
+      "name": "Một bước gradient descent|One gradient-descent step",
+      "eq": "w_new=w_old−η×g",
+      "vars": "wold: weight trước bước; g: gradient tại wold; η dương: learning rate; wnew: weight sau bước SGD đơn giản.|wold weight before the step; g gradient evaluated there; positive η learning rate; wnew after a plain SGD step.",
+      "example": "wold = 0, g = −1, η = 0,1 cho wnew = 0,1; không phải −0,1.|wold = 0, g = −1, η = 0.1 give wnew = 0.1, not −0.1.",
+      "trap": "Không mô tả đầy đủ momentum/Adam; một bước không đảm bảo global optimum hay test loss giảm.|Not the full momentum/Adam update; one step guarantees neither global optimality nor falling test loss.",
+      "c": "quantitative",
+      "u": "l2-machine-learning-evaluation"
+    },
+    {
+      "id": "l2ml-tfidf",
+      "name": "Raw TF nhân smoothed IDF|Raw TF times smoothed IDF",
+      "eq": "TFIDF(t,d)=TF(t,d)×(ln(frac(1+N;1+df_t))+1)",
+      "vars": "TF(t,d): count của term t trong document d; N: số training documents; dft: số documents chứa t ít nhất một lần. Natural log, không L2 normalization/sublinear TF.|TF(t,d) is term count in document d; N training-document count; dft documents containing t at least once. Natural log, no L2 normalization/sublinear TF.",
+      "example": "N = 3, dfprofit = 2 cho IDF ≈ 1,2876820725; count 2 cho raw TF–IDF ≈ 2,5753641449.|N = 3, dfprofit = 2 give IDF ≈ 1.2876820725; count 2 gives raw TF–IDF ≈ 2.5753641449.",
+      "trap": "Khác output thư viện có L2 normalization mặc định; không refit IDF bằng holdout documents.|Differs from library outputs with default L2 normalization; do not refit IDF with holdout documents.",
+      "c": "quantitative",
+      "u": "l2-machine-learning-evaluation"
+    },
+    {
+      "id": "l2ml-rl-return",
+      "name": "Discounted return hai rewards|Two-reward discounted return",
+      "eq": "G=r_1+γ×r_2",
+      "vars": "r₁ reward ngay bước đầu; r₂ reward bước kế; γ trong [0; 1] là discount factor của bài hai bước hữu hạn; G là utility theo reward đã định nghĩa.|r₁ first reward; r₂ next reward; γ in [0,1] is the discount factor in this finite two-step example; G is utility under the defined reward.",
+      "example": "r₁ = −2, r₂ = 5, γ = 0,9 cho G = 2,5.|r₁ = −2, r₂ = 5, γ = 0.9 give G = 2.5.",
+      "trap": "Không tự là suất sinh lời đầu tư; một trajectory không cho expected policy value.|Not automatically an investment return; one trajectory does not establish expected policy value.",
+      "c": "quantitative",
+      "u": "l2-machine-learning-evaluation"
+    },
+    {
+      "id": "l2ml-net-edge",
+      "name": "Gross edge trừ chi phí turnover trong mô phỏng|Gross edge less turnover cost in the simulation",
+      "eq": "NetEdge=GrossEdge−T×c",
+      "vars": "T: total one-way traded notional chia capital; c: basis-point cost trên một đơn vị notional; gross/net edge cùng bps trên capital, cùng kỳ. Case chỉ có chi phí này.|T total one-way traded notional divided by capital; c basis-point cost per unit notional; gross/net edge are same-period bps on capital. This case includes only this cost.",
+      "example": "Forest gross edge 10 bps, T = 0,5, c = 5 bps cho net 7,5 bps; c = 10 cho net 5 bps.|Forest gross edge 10 bps, T = 0.5, c = 5 bps give net 7.5 bps; c = 10 gives net 5 bps.",
+      "trap": "Không áp factor hai nếu T đã là total one-way trades; funding, impact và capacity cần mô hình riêng nếu chưa tính.|Do not add a factor two when T already counts total one-way trades; funding, impact and capacity need separate treatment if absent.",
+      "c": "quantitative",
+      "u": "l2-machine-learning-evaluation"
     }
   ],
   "cases": [
@@ -333,6 +483,36 @@
       "title": "Giữ 90% variance có đủ để mua cổ phiếu?|Does retaining 90% of variance justify buying a stock?",
       "facts": "PCA dùng covariance training đã centered, không standardize, đường chéo (9; 1), off-diagonal zero. Xét thêm tình huống target bằng feature thứ hai. Một bài segmentation khác có các điểm một chiều 0, 2, 8, 10, hai centers ban đầu 0 và 8. Thực hiện một vòng k-means, tính SSE rồi phản biện đề xuất gọi cluster có center cao hơn là nhóm lợi suất tốt.|PCA uses centered, unstandardized training covariance with diagonal (9; 1) and zero off-diagonal. Also consider a target equal to the second feature. A separate segmentation exercise has one-dimensional points 0, 2, 8, 10, initialized centers 0 and 8. Perform one k-means iteration, compute SSE, and assess calling the higher-center cluster a high-return group.",
       "answer": "PC đầu theo feature thứ nhất và giữ 90% feature variance; trong tình huống target đã cho, bỏ feature thứ hai có thể bỏ toàn bộ thông tin dự báo tuyến tính. k-means gán {0; 2} và {8; 10}, cập nhật centers 1 và 9; SSE giảm từ 8 xuống 4, assignments ổn định. Đây là một nghiệm của ví dụ, không bảo đảm mọi initialization cho global optimum. Center cao chỉ nói feature đang dùng, không chứng minh expected return. Cần kiểm nhãn kinh tế, stability và kết quả downstream ngoài mẫu; không fit PCA/clusters lên final test rồi coi kết quả còn độc lập.|The first PC follows the first feature and retains 90% of feature variance; under the specified target, dropping the second feature can discard all linear predictive information. k-means assigns {0; 2} and {8; 10}, updates centers to 1 and 9 and lowers SSE from 8 to 4 with stable assignments. This example does not guarantee a global optimum for every initialization. A high center describes the chosen feature, not expected returns. Assess economic interpretation, stability and out-of-sample downstream outcomes; fitting PCA/clusters on the final test forfeits its independence."
+    },
+    {
+      "id": "l2ml-case10",
+      "title": "Mở hộp đen của một mạng tín dụng nhỏ|Open the black box of a small credit network",
+      "facts": "Features đã ở training scale: x₁ = 0,4, x₂ = 0,2. Hidden neuron 1 có weights (2; −1), bias −0,1; neuron 2 có weights (−1; 0,5), bias 0,1. Cả hai dùng ReLU. Output weights (1,2; −0,8), bias −0,2, sigmoid binary output. Với label training y = 1, tính forward pass, số parameters của mạng này và gradient theo weight từ x₁ đến neuron 1. So parameter count nếu hidden width tăng lên 3.|Training-scale features are x₁ = 0.4, x₂ = 0.2. Hidden neuron 1 has weights (2; −1), bias −0.1; neuron 2 weights (−1; 0.5), bias 0.1. Both use ReLU. Output weights are (1.2; −0.8), bias −0.2, with a sigmoid binary output. At training label y = 1 compute the forward pass, parameter count and gradient of the x₁-to-first-neuron weight. Compare the count at hidden width 3.",
+      "answer": "Pre-activations 0,5 và −0,2; hidden outputs 0,5 và 0. Output score 0,4, probability 0,5986876601. Mạng 2→2→1 có 4 + 2 + 2 + 1 = 9 parameters; width 3 có 13. Gradient output-score là p − 1; nhân 1,2, ReLU derivative 1 và input 0,4 cho −0,1926299231. Nhánh neuron 2 inactive tại observation này; không suy ra luôn vô dụng. Đây là weights giả định, không cho phép kết luận credit risk thực. Cần training có labels đúng, kiểm calibration và validation/test độc lập trước ứng dụng.|Pre-activations are 0.5 and −0.2, hidden outputs 0.5 and 0. Output score is 0.4 and probability 0.5986876601. The 2→2→1 network has 4 + 2 + 2 + 1 = 9 parameters; width 3 gives 13. The output-score gradient p − 1 times 1.2, ReLU derivative 1 and input 0.4 gives −0.1926299231. Neuron 2 is inactive for this observation, not necessarily useless. Assumed weights establish no real credit risk; appropriate labels, calibration and independent validation remain necessary."
+    },
+    {
+      "id": "l2ml-case11",
+      "title": "Một bước học có thực sự giảm loss?|Does one learning step actually lower loss?",
+      "facts": "Bài riêng sigmoid-only, không hidden layer: một observation x = 2, y = 1; weight ban đầu zero, bias cố định zero, không penalty; dùng binary cross-entropy natural log và plain SGD η = 0,1. Tính gradient, weight mới, probability và loss trước/sau. Một analyst muốn dùng giảm loss trên observation này để chọn model cho toàn danh mục.|Separate sigmoid-only exercise without a hidden layer: one observation x = 2, y = 1; initial weight zero, fixed zero bias, no penalty; natural-log binary cross-entropy and plain SGD η = 0.1. Compute gradient, new weight, probabilities and losses. An analyst wants to use this one-row loss improvement to select the portfolio-wide model.",
+      "answer": "Ban đầu score 0, p = 0,5, loss ln(2) ≈ 0,6931471806. Gradient = −1, weight mới 0,1, score mới 0,2, p ≈ 0,5498339973, loss ≈ 0,5981388694. Dấu trừ trong update làm weight tăng khi gradient âm. Một positive observation không xác định mô hình population; nếu chỉ fit nó, optimum unpenalized còn đẩy score lên nữa mà chưa chứng minh generalization. So benchmark bằng temporal validation, kiểm event counts/seed stability rồi khóa pipeline trước final test. Gradient là phép tính training, không phải lãi tiền.|Initially score 0, p = 0.5 and loss ln(2) ≈ 0.6931471806. Gradient is −1; the new weight is 0.1, score 0.2, p ≈ 0.5498339973 and loss ≈ 0.5981388694. The update minus sign increases the weight for a negative gradient. One positive observation does not identify a population model; unpenalized fitting can keep increasing its score without proving generalization. Compare a benchmark through temporal validation, event counts and seed stability before freezing the pipeline for final testing. Training gradients are not profits."
+    },
+    {
+      "id": "l2ml-case12",
+      "title": "Ngày kết thúc báo cáo khác ngày biết thông tin|Report period end differs from information availability",
+      "facts": "Prediction cutoff 31/12/2024, model fit 01/01/2025. A: period end 30/09/2024, published 15/11/2024. B: period end 31/12/2024, published 20/02/2025. C: giá trị 100 công bố 20/11/2024, revised thành 80 ngày 15/02/2025. Một training row bắt đầu 30/06/2024 có default label 12 tháng kết thúc 30/06/2025. D hủy niêm yết 10/2024 nhưng có các historical prediction rows trước khi hủy. Bạn được dùng gì và phải giữ gì trong lịch sử?|Prediction cutoff is 31 December 2024; fit date 1 January 2025. A: period end 30 September, published 15 November 2024. B: period end 31 December 2024, published 20 February 2025. C: value 100 released 20 November 2024, revised to 80 on 15 February 2025. A training row originating 30 June 2024 has a 12-month default label ending 30 June 2025. D delisted in October 2024 but has earlier historical prediction rows. What is available and what history should be retained?",
+      "answer": "A có thể dùng nếu các điều kiện khác hợp lệ; B chưa công bố nên loại tại cutoff này. C dùng vintage 100 đã biết, không dùng revision 80 của tương lai. Training label 12 tháng chưa hoàn tất nên không coi là known non-default; kiểm availability thực ngay cả sau end date. Giữ historical rows của D nếu từng đủ điều kiện tại ngày prediction tương ứng để tránh chỉ chọn survivors; không đưa D vào tradeable universe tại cutoff sau delisting. Log nguồn/version, exclusions và ngày có thông tin. Gap theo số hàng chỉ hỗ trợ split, không tự chữa revision hay label leakage.|A may be used if other conditions hold; B is unavailable at this cutoff. C uses the known vintage 100, not future revision 80. The twelve-month training label is incomplete and cannot be called a known non-default; check actual availability even after horizon end. Retain D’s historically eligible rows to avoid survivor-only history, without making D tradeable after delisting. Log sources, versions, exclusions and availability. Row-count gaps can support splitting but do not automatically fix revisions or label leakage."
+    },
+    {
+      "id": "l2ml-case13",
+      "title": "Đếm từ trong báo cáo: fit trước hay sau split?|Counting report terms: fit before or after splitting?",
+      "facts": "Training documents: d₁ “profit growth profit”; d₂ “profit risk”; d₃ “risk”. Tokenizer lowercase và tách whitespace, không L2 normalization, không sublinear TF/stopwords. Tính df của profit, smoothed IDF và raw TF–IDF của profit trong d₁. Holdout có một document “profit loss”; team muốn thêm nó vào corpus để cập nhật vocabulary/IDF trước khi chấm. Hãy nêu ảnh hưởng và đề xuất pipeline.|Training documents: d₁ “profit growth profit”; d₂ “profit risk”; d₃ “risk”. Tokenize by lowercase/whitespace, without L2 normalization, sublinear TF or stopword removal. Compute profit document frequency, smoothed IDF and d₁ raw TF–IDF. A holdout document is “profit loss”; the team proposes adding it before scoring to refresh vocabulary/IDF. Explain the effect and propose a pipeline.",
+      "answer": "Profit xuất hiện ở 2 documents, dù có 3 occurrences toàn corpus. N = 3, df = 2 cho IDF ln(4/3) + 1 ≈ 1,2876820725; TF trong d₁ là 2 nên raw TF–IDF ≈ 2,5753641449. Fit cả holdout làm N = 4, dfprofit = 3 và IDF ln(5/4) + 1 ≈ 1,2231435513, đồng thời thêm term loss: đó là thay preprocessing bằng holdout information. Giữ vocabulary/IDF training rồi transform holdout; từ unseen không tự có coefficient. Ghi rõ quy ước norm vì output L2-normalized sẽ khác các giá trị raw này. Term prominence chưa là sentiment hoặc expected return; kiểm ngữ cảnh, negation, timestamp và downstream validation.|Profit occurs in two documents despite three corpus occurrences. N = 3 and df = 2 give IDF ln(4/3) + 1 ≈ 1.2876820725; d₁ count 2 gives raw TF–IDF ≈ 2.5753641449. Including holdout gives N = 4, dfprofit = 3, IDF ln(5/4) + 1 ≈ 1.2231435513 and adds loss to the vocabulary: preprocessing changed using holdout information. Freeze training vocabulary/IDF and transform holdout; unseen terms do not automatically acquire coefficients. Record normalization since L2-normalized values differ. Term prominence is not sentiment or expected returns; check context, negation, timestamps and downstream validation."
+    },
+    {
+      "id": "l2ml-case14",
+      "title": "Cùng net edge: chọn mạng sâu hay forest?|Equal net edge: choose the network or forest?",
+      "facts": "Cùng temporal validation, cùng universe và capital, một kỳ giả định: baseline gross 3 bps/T 0,2; forest gross 10 bps/T 0,5; neural gross 12 bps/T 0,9. T là total one-way notional/capital. Cost ban đầu 5 bps trên traded notional, stress 10 bps; không funding/tax/extra impact trong bài. Chưa xem final test. Tính net edge base/stress, so phương án và viết điều kiện pilot, thay vì chọn model có gross cao nhất.|On matching temporal validation, universe/capital and one simulated period: baseline gross 3 bps/T 0.2; forest gross 10 bps/T 0.5; neural gross 12 bps/T 0.9. T is total one-way notional/capital. Trading cost is initially 5 bps per traded notional, stressed to 10; no funding/tax/additional impact in the exercise. The final test is unseen. Compute base/stress net edges and propose conditional pilot criteria rather than choosing the highest gross edge.",
+      "answer": "Base net: baseline 2, forest 7,5, neural 7,5 bps. Stress: baseline 1, forest 5, neural 3 bps. Forest giữ net tốt hơn trong stress đã cho và có turnover thấp hơn; đây là lý do cân nhắc, không phải kết luận mọi future regime. Kiểm sự bất định/paired outcomes, capacity, cost realism và operating burden; không có dữ liệu để khẳng định statistical significance. Giữ neural như candidate nếu có thêm bằng chứng ổn định phù hợp. Khóa pipeline/position rules trước final test; pilot cần limits, monitoring, owner và fallback. Không biến validation numbers thành kết quả đầu tư thật; không gấp đôi cost khi T đã đếm tất cả one-way trades.|Base nets are baseline 2, forest 7.5 and neural 7.5 bps; stressed nets are 1, 5 and 3 bps. Forest has lower turnover and better supplied stressed net, supporting consideration rather than universal future superiority. Check uncertainty/paired outcomes, capacity, realistic costs and operating burden; significance cannot be established from these summaries. Retain neural as a candidate if justified by more stable evidence. Freeze pipeline/position rules before testing; a pilot needs limits, monitoring, ownership and fallback. These are validation simulations, not investment results; do not double costs when T already counts all one-way trades."
     }
   ],
   "questions": [
@@ -743,6 +923,246 @@
       "correct": 0,
       "explanation": "Cluster objective tối ưu feature geometry, không phải expected return hoặc decision utility.|The cluster objective optimizes feature geometry, not expected returns or decision utility.",
       "type": "application"
+    },
+    {
+      "id": "l2ml-q35",
+      "question": "x = (0,4; 0,2), weights (2; −1), bias −0,1. Pre-activation?|x = (0.4; 0.2), weights (2; −1), bias −0.1. Pre-activation?",
+      "options": [
+        "0.6|0.6",
+        "0.5|0.5",
+        "0.9|0.9"
+      ],
+      "correct": 1,
+      "explanation": "Tổng có weight rồi cộng bias cho 0,5.|The weighted sum plus bias gives 0.5.",
+      "type": "numerical"
+    },
+    {
+      "id": "l2ml-q36",
+      "question": "ReLU với pre-activation −0,2. Hidden output?|ReLU at pre-activation −0.2. Hidden output?",
+      "options": [
+        "-0.2|-0.2",
+        "0.2|0.2",
+        "0|0"
+      ],
+      "correct": 2,
+      "explanation": "ReLU lấy maximum giữa zero và pre-activation.|ReLU takes the maximum of zero and pre-activation.",
+      "type": "numerical"
+    },
+    {
+      "id": "l2ml-q37",
+      "question": "Output score 0,4 đi qua sigmoid. Probability?|Output score 0.4 through a sigmoid. Probability?",
+      "options": [
+        "0.598687660112|0.598687660112",
+        "0.4|0.4",
+        "0.401312339888|0.401312339888"
+      ],
+      "correct": 0,
+      "explanation": "Sigmoid khác chính score; output trong khoảng probability chưa chứng minh calibration.|The sigmoid differs from its score; a probability-range output does not establish calibration.",
+      "type": "numerical"
+    },
+    {
+      "id": "l2ml-q38",
+      "question": "Fully connected 2 inputs, 3 hidden neurons, 1 output, bias mỗi hidden/output. Parameters?|Fully connected 2 inputs, 3 hidden neurons, 1 output, bias per hidden/output. Parameters?",
+      "options": [
+        "9|9",
+        "13|13",
+        "10|10"
+      ],
+      "correct": 1,
+      "explanation": "Đếm 6 hidden weights, 3 biases, 3 output weights và 1 bias.|Count 6 hidden weights, 3 biases, 3 output weights and 1 bias.",
+      "type": "numerical"
+    },
+    {
+      "id": "l2ml-q39",
+      "question": "Case mạng: y = 1, score 0,4, output weight 1,2, active ReLU, input 0,4. Gradient theo hidden weight?|Network case: y = 1, score 0.4, output weight 1.2, active ReLU, input 0.4. Hidden-weight gradient?",
+      "options": [
+        "-0.401312339888|-0.401312339888",
+        "-0.200656169944|-0.200656169944",
+        "-0.192629923146|-0.192629923146"
+      ],
+      "correct": 2,
+      "explanation": "Chain rule nhân p − y với 1,2, 1 và 0,4 trên đường đang xét.|The chain rule multiplies p − y by 1.2, 1 and 0.4 along the specified path.",
+      "type": "numerical"
+    },
+    {
+      "id": "l2ml-q40",
+      "question": "Sigmoid-only, x = 2, y = 1, w = b = 0, cross-entropy không penalty. Gradient theo w?|Sigmoid-only, x = 2, y = 1, w = b = 0, unpenalized cross-entropy. Weight gradient?",
+      "options": [
+        "-1|-1",
+        "-0.5|-0.5",
+        "1|1"
+      ],
+      "correct": 0,
+      "explanation": "p = 0,5; nhân p − y với input 2.|p = 0.5; multiply p − y by input 2.",
+      "type": "numerical"
+    },
+    {
+      "id": "l2ml-q41",
+      "question": "w ban đầu 0, gradient −1, plain SGD learning rate 0,1. Weight mới?|Initial w 0, gradient −1, plain SGD learning rate 0.1. New weight?",
+      "options": [
+        "-0.1|-0.1",
+        "0.1|0.1",
+        "1|1"
+      ],
+      "correct": 1,
+      "explanation": "Trừ gradient âm làm weight tăng.|Subtracting a negative gradient increases the weight.",
+      "type": "numerical"
+    },
+    {
+      "id": "l2ml-q42",
+      "question": "Sau update w = 0,1, x = 2, bias 0. Sigmoid probability?|After updating w = 0.1, x = 2, bias 0. Sigmoid probability?",
+      "options": [
+        "0.524979187479|0.524979187479",
+        "0.598687660112|0.598687660112",
+        "0.549833997312|0.549833997312"
+      ],
+      "correct": 2,
+      "explanation": "Score bằng 0,2 trước khi áp sigmoid.|The score is 0.2 before applying the sigmoid.",
+      "type": "numerical"
+    },
+    {
+      "id": "l2ml-q43",
+      "question": "Với y = 1, p = sigmoid(0,2), binary cross-entropy natural log?|At y = 1, p = sigmoid(0.2), natural-log binary cross-entropy?",
+      "options": [
+        "0.598138869382|0.598138869382",
+        "0.69314718056|0.69314718056",
+        "0.450166002688|0.450166002688"
+      ],
+      "correct": 0,
+      "explanation": "Loss bằng âm log của p, khác 1 − p và Brier.|Loss is negative log p, unlike 1 − p or Brier.",
+      "type": "numerical"
+    },
+    {
+      "id": "l2ml-q44",
+      "question": "3 training documents, term có mặt trong 2. Smoothed IDF theo bài?|Three training documents, term present in two. Lesson smoothed IDF?",
+      "options": [
+        "1.405465108108|1.405465108108",
+        "1.287682072452|1.287682072452",
+        "2.098612288668|2.098612288668"
+      ],
+      "correct": 1,
+      "explanation": "Dùng ln(4/3) + 1, đếm documents chứ không occurrences.|Use ln(4/3) + 1, counting documents rather than occurrences.",
+      "type": "numerical"
+    },
+    {
+      "id": "l2ml-q45",
+      "question": "Term count 2, training IDF ln(4/3) + 1; không vector normalization. Raw TF–IDF?|Term count 2, training IDF ln(4/3) + 1, no vector normalization. Raw TF–IDF?",
+      "options": [
+        "1.287682072452|1.287682072452",
+        "0.575364144904|0.575364144904",
+        "2.575364144904|2.575364144904"
+      ],
+      "correct": 2,
+      "explanation": "Nhân raw count với IDF; L2-normalized output là quy ước khác.|Multiply raw count by IDF; L2-normalized output uses another convention.",
+      "type": "numerical"
+    },
+    {
+      "id": "l2ml-q46",
+      "question": "Hai rewards −2 và +5, discount factor 0,9. Discounted return hai bước?|Two rewards −2 and +5 at discount factor 0.9. Two-step discounted return?",
+      "options": [
+        "2.5|2.5",
+        "3|3",
+        "2.7|2.7"
+      ],
+      "correct": 0,
+      "explanation": "Reward đầu không discount; reward sau nhân 0,9. Utility này không tự là phần trăm đầu tư.|The first reward is undiscounted; the second is multiplied by 0.9. This utility is not an investment percentage.",
+      "type": "numerical"
+    },
+    {
+      "id": "l2ml-q47",
+      "question": "Forest gross 10 bps, total one-way turnover 0,5, cost 5 bps/notional. Net edge bps?|Forest gross 10 bps, total one-way turnover 0.5, cost 5 bps/notional. Net edge in bps?",
+      "options": [
+        "5|5",
+        "7.5|7.5",
+        "9.5|9.5"
+      ],
+      "correct": 1,
+      "explanation": "Trừ 0,5 lần 5 bps; không thêm factor hai.|Subtract 0.5 times 5 bps, without adding a factor two.",
+      "type": "numerical"
+    },
+    {
+      "id": "l2ml-q48",
+      "question": "Cùng forest, cost stress 10 bps/notional. Net edge bps?|Same forest at stressed cost 10 bps/notional. Net edge bps?",
+      "options": [
+        "0|0",
+        "7.5|7.5",
+        "5|5"
+      ],
+      "correct": 2,
+      "explanation": "Gross 10 trừ turnover 0,5 lần cost 10.|Gross 10 less turnover 0.5 times cost 10.",
+      "type": "numerical"
+    },
+    {
+      "id": "l2ml-q49",
+      "question": "Backtest tại 31/12/2024, báo cáo period end cùng ngày nhưng công bố 20/02/2025. Xử lý?|Backtest at 31 December 2024, same report period end but release 20 February 2025. Treatment?",
+      "options": [
+        "Chưa dùng report này tại cutoff; chỉ dùng vintage đã available|Exclude this report at the cutoff; use an available vintage",
+        "Dùng vì period end khớp ngày prediction và chỉ standardize trên train|Use it because period end matches prediction and scale only on training",
+        "Dùng giá trị latest nhưng thêm gap theo số hàng để chữa mọi leakage|Use the latest value and a row-count gap to cure all leakage"
+      ],
+      "correct": 0,
+      "explanation": "Publication availability khác period end; training-only scaling/gap không sửa việc dùng thông tin chưa công bố.|Release availability differs from period end; training-only scaling/gaps do not fix unavailable information.",
+      "type": "application"
+    },
+    {
+      "id": "l2ml-q50",
+      "question": "Neural network train loss còn giảm sau epoch validation tốt nhất. Cách chọn final model?|Training loss keeps falling after the best validation epoch. How should the final model be selected?",
+      "options": [
+        "Theo training minimum vì gradient cập nhật từ training nên objective là đủ|Use the training minimum because gradients optimize training",
+        "Theo stopping rule development đã định, sau đó test pipeline đã khóa|Follow the predefined development stopping rule, then test the frozen pipeline",
+        "Theo final test tốt nhất sau mỗi epoch rồi gọi đó là untouched test|Use the best final-test epoch and still call the test untouched"
+      ],
+      "correct": 1,
+      "explanation": "Early stopping là model selection trong development; final test không phải training monitor.|Early stopping is development model selection; the final test is not a training monitor.",
+      "type": "application"
+    },
+    {
+      "id": "l2ml-q51",
+      "question": "Mạng có nhiều hidden layers. Có thể suy ra unsupervised không?|A network has multiple hidden layers. Does that imply unsupervised learning?",
+      "options": [
+        "Có nếu số hidden layers lớn hơn số outputs|Yes if hidden layers outnumber outputs",
+        "Có nếu input là dữ liệu văn bản chưa chuẩn hóa|Yes if inputs are unscaled text",
+        "Không; cần xem targets và training objective|No; inspect targets and the training objective"
+      ],
+      "correct": 2,
+      "explanation": "Depth là kiến trúc, supervised/unsupervised là cách học theo mục tiêu/labels.|Depth is architecture; supervision depends on objectives/labels.",
+      "type": "application"
+    },
+    {
+      "id": "l2ml-q52",
+      "question": "TF–IDF term risk cao trong một báo cáo. Kết luận có căn cứ?|A report has a high risk TF–IDF weight. Supported interpretation?",
+      "options": [
+        "Term nổi bật theo corpus/quy ước; cần ngữ cảnh và validation để suy sentiment hoặc return|Term prominence under the corpus/convention; context and validation are needed for sentiment or returns",
+        "Công ty chắc default vì vocabulary đã fit bằng training|The company must default because vocabulary was fitted on training",
+        "Giá cổ phiếu phải giảm vì IDF loại được mọi negation|The stock must fall because IDF removes all negation"
+      ],
+      "correct": 0,
+      "explanation": "TF–IDF không tự hiểu no risk hoặc định giá tài sản; preprocessing đúng chưa đủ cho kết luận kinh tế.|TF–IDF does not automatically understand no risk or asset pricing; correct preprocessing is insufficient for an economic conclusion.",
+      "type": "application"
+    },
+    {
+      "id": "l2ml-q53",
+      "question": "RL policy tốt trong simulator nhưng lịch sử thiếu nhiều actions. Bước tiếp phù hợp?|An RL policy works in simulation but historical data omit many actions. Appropriate next step?",
+      "options": [
+        "Giữ reward hiện tại và tăng số episodes để bảo đảm live profit|Keep rewards and increase episodes to guarantee live profits",
+        "Kiểm simulator mismatch, support của actions và risk limits trước đánh giá ngoài mẫu/pilot|Assess simulator mismatch, action support and risk limits before out-of-sample evaluation or a pilot",
+        "Đổi tên simulator return thành forecast accuracy để so với classifier|Rename simulation return as forecast accuracy for classifier comparison"
+      ],
+      "correct": 1,
+      "explanation": "Sequential-policy evaluation cần assumptions về dynamics và dữ liệu; một trajectory reward không chứng minh expected live value.|Sequential policy evaluation needs dynamics/data assumptions; one trajectory does not establish expected live value.",
+      "type": "application"
+    },
+    {
+      "id": "l2ml-q54",
+      "question": "Forest và neural cùng base net 7,5 bps nhưng stress net 5 và 3. Có đủ khẳng định forest luôn thắng?|Forest/neural both have base net 7.5 bps but stressed net 5/3. Does forest always win?",
+      "options": [
+        "Có vì stress case duy nhất đã thay mọi future regime|Yes because one stress case replaces all future regimes",
+        "Chưa vì neural gross cao hơn nên neural phải thắng sau cost|No because higher neural gross requires it to win after cost",
+        "Chưa; forest bền cost hơn trong giả định đã cho, còn uncertainty/test/capacity cần kiểm|Not established; forest is more cost-robust under the supplied assumptions, with uncertainty/test/capacity still to check"
+      ],
+      "correct": 2,
+      "explanation": "So base/stress là decision evidence có điều kiện, không là thống kê đầy đủ hay future guarantee.|Base/stress comparisons are conditional decision evidence, not complete statistics or future guarantees.",
+      "type": "application"
     }
   ],
   "refs": [
@@ -797,10 +1217,47 @@
     [
       "scikit-learn · k-means",
       "https://scikit-learn.org/stable/modules/clustering.html"
+    ],
+    [
+      "scikit-learn · supervised neural networks",
+      "https://scikit-learn.org/stable/modules/neural_networks_supervised.html"
+    ],
+    [
+      "D2L · multilayer perceptrons",
+      "https://d2l.ai/chapter_multilayer-perceptrons/mlp.html"
+    ],
+    [
+      "D2L · backpropagation",
+      "https://d2l.ai/chapter_multilayer-perceptrons/backprop.html"
+    ],
+    [
+      "D2L · cross-entropy background",
+      "https://d2l.ai/chapter_linear-classification/softmax-regression.html"
+    ],
+    [
+      "OpenAI Spinning Up · RL concepts",
+      "https://spinningup.openai.com/en/latest/spinningup/rl_intro.html"
+    ],
+    [
+      "CFA ·2026 Big Data Projects background;not2027 mapping",
+      "https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/big-data-projects"
+    ],
+    [
+      "scikit-learn · text feature extraction conventions",
+      "https://scikit-learn.org/stable/modules/feature_extraction.html"
+    ],
+    [
+      "scikit-learn · temporal splits and gap",
+      "https://scikit-learn.org/stable/modules/generated/sklearn.model_selection.TimeSeriesSplit.html"
+    ],
+    [
+      "St. Louis Fed · real-time vintages",
+      "https://fred.stlouisfed.org/docs/api/fred/realtime_period.html"
     ]
-  ]
+  ],
+  "reviewAnswer": "Một memo đầy đủ xác định decision, universe, target/horizon và ngày có thể dự báo; kiểm publication/vintage và label maturity trước khi chia temporal train/validation/test. Fit scaler, imputer, vocabulary/IDF và feature selection chỉ trong training fold. So baseline và candidates trên cùng labels/dates bằng metric phù hợp; với probabilities kiểm calibration, với strategy mô phỏng đối chiếu turnover/cost/capacity và uncertainty. Ghi search budget, hyperparameters, stopping rule và seed checks; khóa toàn bộ pipeline/position rules trước untouched test. Nếu đã dùng test để sửa model, khai báo và cần bằng chứng độc lập mới. Kết luận pilot có điều kiện, owner, monitoring/fallback; không suy ra guaranteed profits, official PSM completion hay complete2027 coverage.|A complete memo defines the decision, universe, target/horizon and prediction date; checks publication vintages and label maturity before temporal training/validation/test splits; and fits scaling, imputation, vocabulary/IDF and selection only within training folds. Compare baselines/candidates on matching labels/dates with suitable metrics, calibration for probabilities and turnover/cost/capacity/uncertainty for simulated strategies. Document search budget, hyperparameters, stopping and seed checks, then freeze pipeline/position rules before untouched testing. Disclose test-driven revisions and obtain new independent evidence. Recommend a conditional pilot with ownership, monitoring and fallback, without claiming guaranteed profits, official PSM completion or complete2027 coverage."
 };
-const b=window.CFA_TEXTBOOK,keys=D.refs.map((r,i)=>{const key='l2ml-ref'+i;b.sources[key]=r;return key;});const first=D.cases[0];b.chapters.quantitative[D.id]={title:D.title,sections:D.sections,worked:{facts:first.facts,answer:first.answer},workedExamples:D.cases.slice(1),question:'Viết kế hoạch chọn model: target,ngày dữ liệu,pipeline,validation,metric và test độc lập.|Write a model-selection plan:target,data dates,pipeline,validation,metric and independent test.',answer:D.cases[3].answer,practice:D.questions,formulaRows:D.formulas,refs:keys};
+const b=window.CFA_TEXTBOOK,keys=D.refs.map((r,i)=>{const key='l2ml-ref'+i;b.sources[key]=r;return key;});const first=D.cases[0];b.chapters.quantitative[D.id]={title:D.title,sections:D.sections,worked:{facts:first.facts,answer:first.answer},workedExamples:D.cases.slice(1),question:'Viết kế hoạch chọn model: target,ngày dữ liệu,pipeline,validation,metric và test độc lập.|Write a model-selection plan:target,data dates,pipeline,validation,metric and independent test.',answer:D.reviewAnswer,practice:D.questions,formulaRows:D.formulas,refs:keys};
 (window.CFA_ADDITIONAL_UNITS??=[]).push({course:'quantitative',unit:{id:D.id,levels:['II'],title:D.title,lead:'Machine learning LevelII: phân loại/regression,overfitting,pipeline không leakage và kiểm định ngoài mẫu. LOS2027 còn chờ đối chiếu.|LevelII machine learning:classification/regression,overfitting,leakage-controlled pipelines and out-of-sample evaluation.2027 mapping remains pending.',points:D.sections.map(s=>s.title),caseTitle:first.title,caseFacts:first.facts,caseQuestion:b.chapters.quantitative[D.id].question,solution:first.answer,source:D.refs[0][1]}});
 function attachFormulas(){const rows=window.CFA_FORMULA_DATA?.rows;if(!rows)return;for(const f of D.formulas)if(!rows.some(r=>r.id===f.id))rows.push(f);}
 window.CFA_LEVEL2_ML={data:D,attachFormulas};})();
