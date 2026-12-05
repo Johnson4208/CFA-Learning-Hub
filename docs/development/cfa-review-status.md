@@ -1,6 +1,6 @@
 # CFA curriculum review status
 
-Batch 109 · 2026-12-05
+Batch 110 · 2026-12-05
 
 Internal development inventory and unresolved-source register. Not an exam-readiness score, independent academic validation, or a complete official LOS map.
 
@@ -67,7 +67,7 @@ open · II · development
 
 Build a verified 2027 module/outcome source map and dedicated case-based teaching. Start with Quantitative regression/model diagnostics; do not count LevelI modules or legacy II labels as dedicated II coverage.
 
-Batches100–109 develop four original LevelII Quantitative units inside the existing course:58 sections,64 formulas,32 cases and116 questions including80 numerical. Regression,logistic/influence,time-series and ML evaluation/algorithm/neural/data-workflow foundations;official2027 mapping remains pending. See the four LevelII development ledgers.
+Batches100–109 develop four original LevelII Quantitative units inside the existing course:58 sections,64 formulas,32 cases and116 questions including80 numerical. Regression,logistic/influence,time-series and ML evaluation/algorithm/neural/data-workflow foundations;official2027 mapping remains pending. See the four LevelII development ledgers. Batch110 reconciles28 internal competency groups against seven retrieved2026 refresher families,with evidence anchors and explicit depth gaps;zero verified2027 outcomes. The year-source gate remains open.
 
 Evidence: [docs/development/cfa-curriculum.md](../../docs/development/cfa-curriculum.md)
 
@@ -121,7 +121,7 @@ Evidence: [docs/development/cfa-curriculum.md](../../docs/development/cfa-curric
 
 ## Next batch
 
-Batch 110: reconcile official2027 LevelII Quantitative sources with the four developed units,record verified/unverified mappings and prioritize the next topic without treating background sources as exam-year coverage.
+Batch 111: Deepen the existing LevelII regression unit with original residual-plot,complete ANOVA and comparable model-selection cases;keep2027 source mapping pending until its document is retrievable.
 
 Keep unresolved LevelI source issues tracked; count current-year official outcomes only after verified source mapping.
 
