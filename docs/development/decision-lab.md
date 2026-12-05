@@ -1,6 +1,6 @@
 # Decision Lab development checkpoint
 
-Updated: 2026-12-04. Module: Decision Lab. Branch: feature/decision-lab. Production: master.
+Updated: 2026-12-05. Module: Decision Lab. Branch: feature/decision-lab-asteron-depth. Production: master.
 Scope: decision-lab*.js, decision-lab*.css, related case assets, this checkpoint. Do not modify navigation, curriculum, research/, shared index or other modules without explicit coordination.
 
 ## User-approved design
@@ -24,3 +24,11 @@ User tested Case 02 and objected to conspicuously correct answers, simplistic di
 2. Replace static STRONG/WEAK ratings with state- and assumption-dependent evaluation where justified, and make outcomes consistent with calculations. Keep options credible and avoid answer-order patterns.
 3. Test alternative branches, save/resume and actual desktop/mobile rendering. Then apply the approach to remaining cases in batches, without changing curriculum/navigation.
 4. Verify deployment independently from merge.
+
+## 2026-12-05 — Case 02 analytical depth
+- Asteron now has eight required bilingual analytical worksheets. R1 concentration and downside orders; R2/R3 existing valuation and WACC stress; R4 financing cash bridge and coverage; R5 segment demand and projected utilisation; R6 incremental delay economics; R7 guidance ranges and covenant sensitivity; R8 board investment gates and remaining-capital stress.
+- R2 tracks capex deposits; R3 reprices new borrowing only (existing debt remains fixed); R4 new cash = opening cash + actual borrowing − actual instalment, new interest = legacy interest + draw × 7.5%. Cash floor $100M, minimum coverage 3x. Outstanding original capex is not assumed paid. R5 forecast shock updates EBIT and coverage regardless of action. R6 equipment premium reduces cash and creates an overrun; incremental EBIT contribution depends on months saved and unmet demand. R7 guidance reflects modeled annual EBIT plus incremental contribution captured in five months, not realized results. R8 recommendations do not automatically commit further capital.
+- Supplemental figures are fictional learning assumptions and a simplified partial cash bridge, not complete financial statements or forecasts. Project-wide approval NPV is distinct from the remaining-funding test. Projected utilization at approved scope is not installed capacity; no actual realized ROIC or NPV is claimed.
+- Dynamic worksheets snapshot model answers and explanations at submission and grade numerical fields per tolerance; memo rationale remains qualitative and ungraded. Ratings and alternative explanations may depend on the pre-decision state; related profile deltas now follow those ratings. Case version/choice IDs retained. Old histories preserved, and legacy funding ledgers explicitly warned as incomplete when revisiting later new worksheets.
+- Regression: `node scripts/test-decision-lab-asteron.cjs`. 6,237 reachable complete choice paths / 9,372 Asteron decision transitions; all numeric worksheet fields finite, cash/interest/coverage reconciliation, all three execution responses can be STRONG, correct/incorrect worksheet feedback; one full route each for the other 19 cases. Tested calculations with missing legacy fields. Local browser launch unavailable (chromium executable missing); live integration and visual QA remain to verify.
+- Next batch: Case 03 VoltEdge (financing, dilution, runway, contingent funding, downside scenarios), then Case 01 NorthRiver (incremental acquisition valuation and integration). Preserve module boundary.

@@ -426,6 +426,155 @@ const caseBatch4_4={"id":"novacura-pipeline","version":1,"currency":"USD","money
  r.scale.choices.find(c=>c.id==='none').grade=c=>c.state.universal.cash<180?'STRONG':'DEFENSIBLE';
 })();
 
+// Asteron: linked analytical workbooks. All amounts are illustrative USD millions.
+(function deepenAsteron(){
+ const d=asteron,r=d.rounds,round=(n)=>Math.round(n*1000)/1000;
+ const f=(id,vi,en,unit='USD M',tolerance=0.1)=>({id,label:B(vi,en),unit,tolerance});
+ const t=(headers,rows)=>({headers,rows});
+ const memo=(title,fields,model,rationale)=>({title,fields,model,recommendation:B('Phương án đề xuất','Recommended action'),rationale});
+ const model=(assumptions,tables,answers,feedback,scenarioNote='')=>({assumptions,tables,expected:()=>answers,feedback,scenarioNote});
+ const pick=(q,id)=>q.choices.find(x=>x.id===id);
+ const number=(x,alt)=>Number.isFinite(x)?x:alt;
+ const committed=c=>c.state.operational.capexCommitted;
+ const paid=c=>number(c.state.operational.capexPaid,c.flags.full?120:c.flags.staged?80:0);
+ const cash=c=>c.state.universal.cash;
+ const debt=c=>c.state.universal.debt;
+ const interest=c=>c.state.financial.annualInterest;
+ const ebit=c=>number(c.state.operational.ebit,c.run.history.some(h=>h.roundId==='shock')?184.8:208.8);
+ const surplus=c=>cash(c)-100;
+ const capacity=c=>100+(c.flags.full?45:c.flags.staged?20:0);
+ const demand=c=>number(c.state.operational.forwardDemand,114);
+ const coverage=(e,i)=>e/i;
+ const cashEffects=(c,delta)=>({'universal.cash':delta,'financial.liquidityHeadroom':cash(c)+delta-100-c.state.financial.liquidityHeadroom});
+ const commonRationale=B('So sánh ít nhất hai phương án; nêu ràng buộc chính và điều kiện khiến bạn thay đổi quyết định.','Compare at least two alternatives; identify the binding constraint and what would change your decision.');
+ Object.assign(d.initialState.operational,{ebit:208.8,capexPaid:0,forwardDemand:120,projectedUtilization:100});
+ // Opening EBIT derived from disclosed 5.8x interest coverage and $36M interest.
+ // No actual capacity is commissioned merely by approving a project.
+ d.finalMetrics.push({path:'operational.capexPaid',label:B('Capex đã thanh toán','Capex paid'),format:'money'},{path:'financial.liquidityHeadroom',label:B('Tiền mặt vượt mức tối thiểu','Cash above minimum'),format:'money'},{path:'operational.projectedUtilization',label:B('Utilization nếu triển khai đủ scope','Utilization at approved scope'),format:'pct'});
+ d.nonNegativePaths.push('operational.capexPaid');
+ // R1: separate total orders from incremental-demand concentration.
+ r.demand.analysisPlan=memo(B('Demand diligence · chất lượng đơn hàng','Demand diligence · order quality'),[
+  f('increment','Đơn hàng tăng thêm','Incremental orders','k/month',.01),f('customer','Đơn hàng tăng thêm từ khách hàng AI lớn','Incremental orders from largest AI customer','k/month',.01),f('stress','Tổng đơn hàng stress-test','Total stressed orders','k/month',.01),f('growth','Tăng trưởng stress-test so với kỳ gốc','Stressed growth vs prior period','%',.05)
+ ],()=>model(B('Giả định bổ sung: đơn hàng kỳ trước 100k/tháng, tăng 18%; khách hàng AI lớn chiếm 27% phần tăng thêm. Stress-test giả định mất toàn bộ phần tăng thêm của khách hàng này, không phải toàn bộ doanh số khách hàng.','Supplemental assumptions: prior orders 100k/month, up 18%; largest AI customer represents 27% of the incremental orders. Stress assumes losing its entire incremental order volume, not all sales to that customer.'),[t([B('Khoản mục','Item'),B('Giả định','Assumption')],[[B('Đơn hàng kỳ trước','Prior orders'),'100k'],[B('Tăng trưởng','Growth'),'18%'],[B('Tỷ trọng trong tăng thêm','Share of increment'),'27%']])],{increment:18,customer:4.86,stress:113.14,growth:13.14},B('27% × 18 = 4.86k, không phải 27% × 118. Sau stress, tăng trưởng vẫn dương; cần kiểm tra hợp đồng và khả năng hủy, thời hạn và khách hàng khác trước khi sizing capex.','27% × 18 = 4.86k, not 27% × 118. Growth remains positive after stress; check cancellation rights, contract duration and other customers before sizing capex.')),commonRationale);
+ // Deposits at approval are not the whole commitment. Record them for later financing.
+ for(const id of ['full','staged','none']){
+  const ch=pick(r.scale,id),base=ch.effects;
+  ch.effects=c=>({...base,...cashEffects(c,base['universal.cash']||0),'operational.capexPaid':(id==='full'?120:id==='staged'?80:0)-paid(c),'operational.projectedUtilization':Math.min(100,120/(100+(id==='full'?45:id==='staged'?20:0))*100)-number(c.state.operational.projectedUtilization,100)});
+ }
+ // Rate shock is external, not caused by the player's decision. Existing debt is fixed.
+ for(const ch of r.rates.choices){
+  const base={...ch.effects};delete base['financial.interestCoverage'];
+  ch.effects=c=>({...base,'financial.borrowingCost':7.5-c.state.financial.borrowingCost,'financial.interestCoverage':coverage(ebit(c),interest(c))-c.state.financial.interestCoverage});
+ }
+ r.rates.context=B('Benchmark +100 bps, spread +50 bps: lãi vay mới 7.5%. Nợ hiện hữu $600M vẫn cố định 6%; dùng WACC 11.5% riêng trong stress-test.','Benchmark +100 bps, spread +50 bps: new money costs 7.5%. Existing $600M remains fixed at 6%; separately use 11.5% WACC for the stress test.');
+ // R4: actual draw, next instalment, cash and fixed/floating interest reconcile.
+ const due=c=>Math.min(Math.max(0,committed(c)-paid(c)),c.flags.full?300:c.flags.staged?150:0);
+ const credit=c=>{
+  const p=due(c),rate=.075,opening=cash(c),legacy=interest(c);
+  const draws={ 'staged-debt':Math.max(0,p+150-opening),'cash':0,'max':Math.max(200,committed(c)-paid(c))};
+  return Object.fromEntries(Object.entries(draws).map(([id,draw])=>{
+   const payment=Math.min(p,Math.max(0,opening+draw)),ending=opening+draw-payment,i=legacy+draw*rate;
+   return [id,{draw,payment,ending,i,cov:coverage(ebit(c),i),debt:debt(c)+draw,shortfall:p-payment}];
+  }));
+ };
+ r.credit.context=B('Ngân hàng yêu cầu coverage tối thiểu 3.0x và cash tối thiểu $100M. Khoản trả capex tiếp theo tùy thuộc scope đã chọn. Hãy so sánh ba mức rút vốn thực tế, không nhầm với hạn mức chưa rút.','The bank requires minimum coverage of 3.0x and cash of $100M. The next capex payment depends on approved scope. Compare three actual draw amounts rather than undrawn credit limits.');
+ pick(r.credit,'staged-debt').title=B('Rút đủ nợ để thanh toán kỳ này và duy trì mục tiêu cash $150M','Draw enough for this instalment and a $150M cash target');
+ pick(r.credit,'max').title=B('Rút trước nợ bằng vốn cam kết chưa trả (tối thiểu $200M)','Prefund unpaid committed capital (at least $200M)');
+ pick(r.credit,'cash').title=B('Thanh toán bằng tiền mặt hiện có, không rút thêm nợ','Use available cash for this instalment without new borrowing');
+ r.credit.analysisPlan=memo(B('Financing committee · covenant & cash bridge','Financing committee · covenant & cash bridge'),[
+  ...['staged-debt','cash','max'].flatMap((id,i)=>[f(id+'Cash','Cash cuối kỳ · '+['rút theo kỳ','tiền nội bộ','rút trước'][i],'Ending cash · '+['instalment draw','internal cash','prefunding'][i]),f(id+'Coverage','Coverage · '+['rút theo kỳ','tiền nội bộ','rút trước'][i],'Coverage · '+['instalment draw','internal cash','prefunding'][i],'x',.02)]),
+  f('draw','Nợ rút theo phương án $150M','Draw under the $150M target'),f('shortfall','Thiếu thanh toán theo tiền nội bộ','Payment shortfall under internal cash')
+ ],c=>{
+  const m=credit(c),ans={draw:m['staged-debt'].draw,shortfall:m.cash.shortfall};
+  for(const [id,x] of Object.entries(m)){ans[id+'Cash']=x.ending;ans[id+'Coverage']=x.cov}
+  return model(B('Nợ hiện hữu giữ nguyên chi phí lãi. Khoản rút mới chịu 7.5% cả năm. Cash cuối kỳ = cash đầu kỳ + nợ rút − khoản trả thực tế; nếu thiếu tiền, trả tối đa cash hiện có và ghi nhận khoản thiếu. Coverage = EBIT/lãi vay năm. Mọi số tiền là USD M.','Existing debt retains its interest expense. New draw costs 7.5% annualized. Ending cash = opening cash + draw − actual instalment; if cash is insufficient, pay up to available cash and record the shortfall. Coverage = EBIT/annual interest. All amounts USD M.'),[t([B('Dữ liệu đầu kỳ','Opening data'),'USD M'],[[B('Tiền mặt','Cash'),cash(c)],[B('Nợ','Debt'),debt(c)],[B('Lãi vay năm','Annual interest'),interest(c)],[B('EBIT mô hình','Modeled EBIT'),ebit(c)],[B('Cam kết chưa trả','Unpaid commitment'),committed(c)-paid(c)],[B('Kỳ thanh toán hiện tại','Current instalment'),due(c)]]),t([B('Phương án','Option'),B('Nợ rút mới','New draw')],[[B('Rút theo kỳ','Instalment draw'),B('max(0, kỳ trả + 150 − cash)','max(0, instalment + 150 − cash)')],[B('Tiền nội bộ','Internal cash'),0],[B('Rút trước','Prefunding'),round(m.max.draw)]])],ans,B('So sánh đồng thời giới hạn cash $100M, coverage 3x và phần thiếu thanh toán. Nợ rút trước tăng cash nhưng làm tăng lãi; vốn chưa rút không được tính là cash. Các dòng tiền khác trong kỳ được giả định bằng 0.','Compare the $100M cash floor, 3x coverage and payment shortfall together. Prefunding raises cash but adds interest; undrawn capacity is not cash. Other period cash flows are assumed zero.'));
+ },commonRationale);
+ function creditGrade(id,c){
+  const m=credit(c),x=m[id],ok=y=>y.ending>=100&&y.cov>=3&&y.shortfall===0;
+  const eligible=Object.values(m).filter(ok);
+  if(!ok(x))return eligible.length?'WEAK':'DEFENSIBLE';
+  const cheapest=Math.min(...eligible.map(y=>y.draw));
+  return x.draw===cheapest?'STRONG':'DEFENSIBLE';
+ }
+ for(const ch of r.credit.choices){
+  ch.grade=c=>creditGrade(ch.id,c);ch.reason=B('Phương án được đánh giá theo khả năng chi trả, cash floor và coverage. Nếu nhiều phương án đáp ứng cả ba, ưu tiên khoản nợ rút thấp hơn; dự phòng lớn vẫn có thể hợp lý khi có nghĩa vụ chưa mô hình hóa.','The option is assessed against payment, cash floor and coverage. When several pass all three, prefer the lower draw; a bigger buffer can still be justified by obligations outside this model.');
+  ch.effects=c=>{const x=credit(c)[ch.id],g=creditGrade(ch.id,c);return {...cashEffects(c,x.ending-cash(c)),'universal.debt':x.draw,'financial.annualInterest':x.i-interest(c),'financial.borrowingCost':7.5-c.state.financial.borrowingCost,'financial.interestCoverage':x.cov-c.state.financial.interestCoverage,'operational.capexPaid':paid(c)+x.payment-number(c.state.operational.capexPaid,0),'operational.paymentShortfall':x.shortfall-number(c.state.operational.paymentShortfall,0),'strategic.financialFlexibility':g==='STRONG'?4:g==='WEAK'?-10:-3,'universal.risk':g==='STRONG'?-3:g==='WEAK'?9:2};};
+ }
+ // R5: common demand shock, but scope means different utilization and excess capacity.
+ const shockedDemand=114,shockEbit=184.8;
+ r.shock.context=B('Forward order book: AI customer lớn 30k, AI khác 48k, automotive 42k/tháng. Khách hàng lớn cắt 20%; các phân khúc khác không đổi. Đây là forecast mới, khác với stress-test phần tăng thêm ở vòng 1.','Forward order book: major AI customer 30k, other AI 48k, automotive 42k/month. The major customer cuts 20%; other segments are unchanged. This is a new forecast, distinct from round 1’s incremental-order stress.');
+ r.shock.analysisPlan=memo(B('Demand shock · capacity absorption','Demand shock · capacity absorption'),[
+  f('total','Tổng nhu cầu mới','Revised total demand','k/month',.01),f('growth','Thay đổi tổng forecast','Change in total forecast','%',.05),f('util','Công suất sử dụng dự phóng theo scope của bạn','Projected utilization for your scope','%',.05),f('idle','Công suất nhàn rỗi sau khi triển khai','Idle capacity after deployment','k/month',.05),f('ebit','EBIT mới trước đóng góp dự án','Revised EBIT before project contribution'),f('coverage','Coverage sau shock','Post-shock coverage','x',.02)
+ ],c=>model(B('Công suất hiện hữu 100k/tháng; phase 1 thêm 20k, full thêm 45k. Sử dụng dự phóng = min(nhu cầu/công suất,100%); công suất nhàn rỗi = max(công suất − nhu cầu,0). Mỗi 1k/tháng forecast mất đi giảm EBIT năm $4M, từ EBIT $208.8M. Lãi vay không đổi.','Existing capacity 100k/month; phase 1 adds 20k, full adds 45k. Projected utilization = min(demand/capacity,100%); idle capacity = max(capacity − demand,0). Each lost 1k/month reduces annual EBIT by $4M from $208.8M. Interest unchanged.'),[t([B('Phân khúc','Segment'),B('Nhu cầu cũ (k/tháng)','Prior demand (k/month)'),B('Thay đổi','Change')],[[B('AI lớn','Major AI'),30,'−20%'],[B('AI khác','Other AI'),48,'0%'],['Automotive',42,'0%']]),t([B('Thông số của lượt chơi','Current run'),B('Giá trị','Value')],[[B('Công suất sau triển khai','Post-deployment capacity'),capacity(c)+'k'],[B('Lãi vay năm','Annual interest'),interest(c)]])],{total:114,growth:-5,util:Math.min(100,114/capacity(c)*100),idle:Math.max(0,capacity(c)-114),ebit:184.8,coverage:184.8/interest(c)},B('Mất 6k trên tổng 120k, tức −5%, không phải −20%. Phase 1 dự phóng 95%, full 78.62%; hoãn mở rộng có nguy cơ thiếu 14k công suất. EBIT và coverage thay đổi bất kể lựa chọn; không đánh đồng utilization dự phóng với công suất đang thực tế vận hành.','Loss is 6k out of 120k, or −5%, not −20%. Phase 1 projects 95%, full 78.62%; deferral risks a 14k capacity shortage. EBIT and coverage change regardless of choice; projected utilization is not actual installed utilization.')),commonRationale);
+ for(const ch of r.shock.choices){
+  const base=ch.effects;ch.effects=c=>({...((typeof base==='function'?base(c):base)||{}),'operational.forwardDemand':shockedDemand-number(c.state.operational.forwardDemand,120),'operational.ebit':shockEbit-number(c.state.operational.ebit,208.8),'operational.projectedUtilization':Math.min(100,shockedDemand/capacity(c)*100)-number(c.state.operational.projectedUtilization,100),'financial.interestCoverage':shockEbit/interest(c)-c.state.financial.interestCoverage});
+  ch.grade=c=>ch.id==='segment'?'STRONG':ch.id==='continue'?(capacity(c)<=120&&surplus(c)>=0&&shockEbit/interest(c)>=3?'DEFENSIBLE':'WEAK'):(surplus(c)<0||shockEbit/interest(c)<3?'STRONG':'DEFENSIBLE');
+ }
+ // R6: value of acceleration, measured against waiting; exclude sunk capex.
+ const delay=c=>{
+  const active=committed(c)>0&&!c.flags.stoppedAll,margin=active?Math.min(14,capacity(c)-100)*1.2:0;
+  const costs={freeze:0,resequence:active?(c.flags.full?45:18):0,emergency:active?(c.flags.full?90:35):0};
+  return Object.fromEntries(Object.entries(costs).map(([id,cost])=>{const months=active?({freeze:0,resequence:3,emergency:5}[id]):0;return [id,{cost,months,saved:margin*months,net:margin*months-cost,ending:cash(c)-cost,affordable:cash(c)-cost>=100,margin}]}));
+ };
+ r.delay.context=B('Thiết bị trọng yếu chậm 5 tháng. Nhà cung cấp đưa ra hai phương án giảm thời gian chậm. Chỉ đánh giá chi phí phát sinh và đóng góp EBIT tránh mất, không tính lại capex đã chi.','Critical equipment is five months late. Suppliers offer two acceleration options. Compare incremental cost and EBIT contribution preserved, not sunk capex.');
+ r.delay.analysisPlan=memo(B('Execution committee · incremental economics','Execution committee · incremental economics'),[
+  f('monthly','Đóng góp EBIT mỗi tháng có thể mất','Monthly EBIT contribution at risk'),f('resequence','Lợi ích ròng nếu đổi trình tự','Net benefit of resequencing'),f('emergency','Lợi ích ròng nếu giao nhanh','Net benefit of expediting'),f('resequenceCash','Cash sau chi phí đổi trình tự','Cash after resequencing'),f('emergencyCash','Cash sau chi phí giao nhanh','Cash after expediting'),f('waitLoss','Đóng góp EBIT mất nếu chờ','Contribution lost by waiting')
+ ],c=>{const m=delay(c),a=m.resequence,b=m.emergency,w=m.freeze;return model(B('Nếu chương trình vẫn hoạt động, mỗi 1k/tháng công suất mới phục vụ nhu cầu chưa đáp ứng tạo $1.2M EBIT/tháng, giới hạn bởi nhu cầu vượt công suất hiện hữu 14k. Nếu đã dừng toàn bộ hoặc không cam kết, không phát sinh lợi ích hay premium. So với chờ, giá trị ròng = số tháng tránh chậm × đóng góp tháng − premium. Giả định bỏ qua chiết khấu trong 5 tháng.','If the program remains active, each 1k/month of new capacity serving unmet demand generates $1.2M EBIT/month, limited by 14k unmet demand above existing capacity. If stopped or uncommitted, no benefit or premium arises. Relative to waiting, net benefit = months saved × monthly contribution − premium. Ignore discounting over five months.'),[t([B('Thông số','Input'),B('Giá trị','Value')],[[B('Cash hiện tại','Current cash'),cash(c)],[B('Công suất mới đang triển khai','Active added capacity'),(a.margin>0?capacity(c)-100:0)+'k'],[B('Cash floor','Cash floor'),100]]),t([B('Phương án','Option'),B('Tháng tránh chậm','Months saved'),B('Premium ($M)','Premium ($M)')],[[B('Chờ','Wait'),0,w.cost],[B('Đổi trình tự','Resequence'),a.months,a.cost],[B('Giao nhanh','Expedite'),b.months,b.cost]])],{monthly:a.margin,resequence:a.net,emergency:b.net,resequenceCash:a.ending,emergencyCash:b.ending,waitLoss:a.margin*5},B('Chỉ chi premium nếu lợi ích tăng thêm vượt chi phí và đáp ứng cash floor. Khi chương trình chưa cam kết hoặc đã dừng, các phương án không tạo lợi ích; không cần chi tiền giải quyết thiết bị không còn sử dụng.','Pay a premium only when incremental benefits exceed costs and cash meets its floor. If the program is uncommitted or stopped, options generate no benefit; do not spend to accelerate unused equipment.'));},commonRationale);
+ for(const ch of r.delay.choices){
+  const id=ch.id;
+  ch.grade=c=>{let m=delay(c),x=m[id],best=Math.max(0,...Object.values(m).filter(y=>y.affordable).map(y=>y.net));return x.margin===0?(id==='freeze'?'STRONG':'DEFENSIBLE'):!x.affordable?(id==='freeze'?'DEFENSIBLE':'WEAK'):x.net===best?'STRONG':x.net>=0?'DEFENSIBLE':'WEAK'};
+  ch.availableIf=c=>id==='freeze'||cash(c)>=delay(c)[id].cost;
+  ch.reason=B('Đánh giá premium theo EBIT tránh mất và khả năng tài trợ. Giữ thời điểm giao hàng không nhất thiết tối đa hóa giá trị; cash floor có thể khiến phương án giá trị dương không khả thi.','Assess the premium against avoided EBIT losses and funding feasibility. Preserving delivery time does not necessarily maximize value; the cash floor may make a positive-value option infeasible.');
+  ch.effects=c=>{const x=delay(c)[id],g=ch.grade(c);return {...cashEffects(c,-x.cost),'operational.projectOverrun':x.cost,'operational.delayLoss':(x.margin*(5-x.months))-number(c.state.operational.delayLoss,0),'operational.delayCaptured':x.saved-number(c.state.operational.delayCaptured,0),'universal.risk':g==='STRONG'?-3:g==='WEAK'?7:1,'strategic.financialFlexibility':g==='STRONG'?2:-3}};
+ }
+ // R7: cash and EBIT guidance range grounded in the selected execution branch.
+ const guidance=c=>{
+  const margin=delay(c).freeze.margin,loss=number(c.state.operational.delayLoss,c.flags.freezeCapex?margin*5:c.flags.emergencySuppliers?0:margin*2);
+  const captured=number(c.state.operational.delayCaptured,Math.max(0,margin*5-loss));
+  const mid=ebit(c)+captured,low=mid-18,high=mid+18;
+  return {mid,low,high,loss,captured,old:208.8,lowCov:low/interest(c),highCov:high/interest(c)};
+ };
+ r.guidance.analysisPlan=memo(B('Disclosure memo · range and covenant','Disclosure memo · range and covenant'),[
+  f('mid','EBIT forecast cơ sở','Base EBIT forecast'),f('low','EBIT forecast thấp','Low EBIT forecast'),f('high','EBIT forecast cao','High EBIT forecast'),f('lowCov','Coverage thấp','Low coverage','x',.02),f('highCov','Coverage cao','High coverage','x',.02),f('variance','EBIT cơ sở thay đổi so với $208.8M','Base EBIT change vs $208.8M')
+ ],c=>{const g=guidance(c);return model(B('EBIT dự phóng trung tâm = EBIT hiện hữu sau shock + EBIT tăng thêm thu được trong cửa sổ 5 tháng (những tháng tránh chậm). Ngoài cửa sổ này chưa giả định thêm đóng góp. Dải ±$18M là sensitivity minh họa, không phải khoảng tin cậy thống kê. Premium đã chi được xử lý là capex tăng thêm, không trừ lại vào EBIT; chi phí lãi không thuộc EBIT.','Central EBIT forecast = existing post-shock EBIT + incremental EBIT captured within the five-month window (months of delay avoided). No additional contribution is assumed outside this window. The ±$18M range is illustrative sensitivity, not a statistical confidence interval. The premium is modeled as incremental capex, not deducted again from EBIT; interest is not EBIT.'),[t([B('Thông số','Input'),'USD M'],[[B('EBIT sau shock','Post-shock EBIT'),ebit(c)],[B('Đóng góp thu được','Incremental contribution captured'),round(g.captured)],[B('Đóng góp mất so với đúng lịch','Contribution lost vs original schedule'),round(g.loss)],[B('Lãi vay năm','Annual interest'),interest(c)],[B('EBIT đầu kỳ','Opening EBIT'),208.8],[B('Sensitivity mỗi phía','Sensitivity each side'),18]])],{mid:g.mid,low:g.low,high:g.high,lowCov:g.lowCov,highCov:g.highCov,variance:g.mid-g.old},B('Dải EBIT kết nối giả định nhu cầu và lịch giao. Nếu coverage thấp hơn 3x, công bố rủi ro covenant cùng kế hoạch giảm thiểu. Không duy trì mục tiêu cũ nếu nằm ngoài dải có chứng cứ.','The EBIT range connects demand and delivery assumptions. If downside coverage is below 3x, disclose covenant risk and mitigating actions. Do not retain the old target if outside the supported range.'));},B('Viết thông điệp cho nhà đầu tư: dải dự báo, giả định, rủi ro và thời điểm cập nhật; tránh cam kết chắc chắn.','Draft an investor message: range, assumptions, risk and next update; avoid promises of certainty.'));
+ for(const ch of r.guidance.choices){
+  const base=ch.effects;ch.hidden=[];ch.effects=c=>{const g=guidance(c),supported=g.old>=g.low&&g.old<=g.high;return {...base,...(ch.id==='repeat'&&supported?{'universal.trust':0,'universal.risk':1}:{}),'financial.interestCoverage':g.mid/interest(c)-c.state.financial.interestCoverage,'operational.guidanceEbit':g.mid-number(c.state.operational.guidanceEbit,0)}};
+  ch.grade=c=>ch.id==='update'?'STRONG':ch.id==='withdraw'?(guidance(c).lowCov<3?'STRONG':'DEFENSIBLE'):(guidance(c).old>=guidance(c).low&&guidance(c).old<=guidance(c).high?'DEFENSIBLE':'WEAK');
+ }
+ // R8: board paper, distinguish forecasts from realized results; no fictitious project ROIC.
+ r.final.context=B('Hội đồng phải quyết định vốn chưa cam kết, dựa trên cash, nợ ròng, coverage downside và mức sử dụng công suất dự phóng. Chưa đủ dữ liệu dòng tiền thực tế để kết luận NPV hoặc ROIC đã thực hiện.','The board must decide on uncommitted capital using cash, net debt, downside coverage and projected utilization. Actual cash-flow data are insufficient to establish realized NPV or ROIC.');
+ pick(r.final,'synthesis').title=B('Giữ scope đã cam kết; áp dụng cổng kiểm soát trước khi duyệt vốn mới','Retain committed scope; gate any new capital approval');
+ pick(r.final,'capacity-only').title=B('Ưu tiên chuẩn bị phần công suất tùy chọn, chờ hợp đồng xác nhận nhu cầu','Prioritize optional capacity preparation pending confirmed contracts');
+ pick(r.final,'debt-only').title=B('Tạm dừng vốn tùy chọn; ưu tiên củng cố thanh khoản và tín dụng','Pause optional capital; prioritize liquidity and credit resilience');
+ r.final.analysisPlan=memo(B('Board review · investment gates','Board review · investment gates'),[
+  f('netDebt','Nợ ròng','Net debt'),f('headroom','Cash vượt mức tối thiểu','Cash above minimum'),f('unpaid','Cam kết gốc chưa trả','Unpaid original commitment'),f('lowCov','Coverage downside','Downside coverage','x',.02),f('util','Utilization dự phóng','Projected utilization','%',.05),f('gap','Cash cần bổ sung để đạt floor nếu trả hết cam kết còn lại ngay','Cash needed to meet floor if all remaining commitments paid now')
+ ],c=>{const g=guidance(c),unpaid=Math.max(0,committed(c)-paid(c));return model(B('Ngưỡng hội đồng: cash ≥ $100M, coverage downside ≥ 3x, utilization dự phóng ≥90% trước khi cân nhắc vốn tùy chọn. Đây là các cổng sàng lọc, không thay thế NPV tăng thêm. Stress liquidity giả định toàn bộ cam kết gốc chưa trả đến hạn ngay; premium đã trả không tính lại.','Board gates: cash ≥ $100M, downside coverage ≥ 3x, projected utilization ≥90% before considering optional capital. These are screening gates, not substitutes for incremental NPV. Liquidity stress assumes all unpaid original commitments come due immediately; paid premium is not counted again.'),[t([B('Dữ liệu cuối kỳ mô hình','Period-end model inputs'),B('Giá trị','Value')],[[B('Tiền mặt','Cash'),cash(c)],[B('Nợ','Debt'),debt(c)],[B('Cam kết gốc','Original commitment'),committed(c)],[B('Cam kết đã trả','Commitment paid'),paid(c)],[B('Lãi vay năm','Annual interest'),interest(c)],[B('EBIT downside','Downside EBIT'),round(g.low)],[B('Nhu cầu forward','Forward demand'),demand(c)+'k'],[B('Công suất sau triển khai','Post-deployment capacity'),capacity(c)+'k']])],{netDebt:debt(c)-cash(c),headroom:surplus(c),unpaid,lowCov:g.lowCov,util:Math.min(100,demand(c)/capacity(c)*100),gap:Math.max(0,unpaid+100-cash(c))},B('Cash và coverage phải vượt ngưỡng trước khi xem xét thêm capex. Nếu đạt, vẫn cần hợp đồng, NPV phần vốn tăng thêm và lịch tài trợ. Nếu thiếu thanh khoản khi stress, sắp xếp tài trợ theo kỳ; không kết luận vỡ nợ vì stress giả định toàn bộ đến hạn ngay.','Cash and coverage must pass gates before considering more capex. Even if passed, confirmed contracts, incremental NPV and funding schedule remain necessary. A liquidity stress gap calls for staged financing, not an automatic default conclusion, because the stress assumes immediate maturity.'));},commonRationale);
+ for(const ch of r.final.choices){
+  ch.grade=c=>{const fail=surplus(c)<0||guidance(c).lowCov<3,hasOptional=c.state.operational.capexOptional>0;return ch.id==='debt-only'?(fail?'STRONG':'DEFENSIBLE'):ch.id==='synthesis'?(fail?'DEFENSIBLE':'STRONG'):(!fail&&hasOptional&&demand(c)/capacity(c)>=.9?'DEFENSIBLE':'WEAK')};
+  ch.reason=B('Quyết định dựa trên các ngưỡng cash và coverage downside, cơ hội công suất và vốn tùy chọn. Cần kiểm tra NPV tăng thêm trước khi giải ngân mới; quyết định này là khuyến nghị quản trị, không tự động chi thêm capex.','The decision depends on cash and downside coverage gates, capacity opportunity and optional capital. Incremental NPV is required before new disbursement; this is a board recommendation, not an automatic capex payment.');
+ }
+ // Use grade-sensitive profile deltas and specific post-decision explanations.
+ const money=n=>'$'+round(n)+'M',multiple=n=>round(n)+'x';
+ for(const ch of r.credit.choices){
+  const original=ch.reason;
+  ch.reason=c=>{const x=credit(c)[ch.id];return B('Rút '+money(x.draw)+', cash cuối kỳ '+money(x.ending)+', thiếu thanh toán '+money(x.shortfall)+', coverage '+multiple(x.cov)+'. '+original.split('|')[0],'Draw '+money(x.draw)+', ending cash '+money(x.ending)+', payment shortfall '+money(x.shortfall)+', coverage '+multiple(x.cov)+'. '+original.split('|')[1])};
+ }
+ for(const ch of r.delay.choices){
+  const original=ch.reason;
+  ch.reason=c=>{const x=delay(c)[ch.id];return B('Premium '+money(x.cost)+', lợi ích tránh chậm '+money(x.saved)+', lợi ích ròng '+money(x.net)+', cash còn '+money(x.ending)+'. '+original.split('|')[0],'Premium '+money(x.cost)+', avoided-delay benefit '+money(x.saved)+', net benefit '+money(x.net)+', remaining cash '+money(x.ending)+'. '+original.split('|')[1])};
+ }
+ for(const id of ['credit','shock','delay','guidance','final']){
+  for(const ch of r[id].choices){
+   ch.judgment=c=>{const g=ch.grade(c),weight=g==='STRONG'?4:g==='DEFENSIBLE'?1:-4;return {financialDiscipline:weight,strategicJudgment:weight,riskAwareness:weight,evidenceQuality:id==='shock'||id==='guidance'?weight:Math.sign(weight),governanceIntegrity:id==='guidance'||id==='final'?weight:0}};
+  }
+ }
+ d.estimatedMinutes=45;
+ d.finalMetrics.push({path:'financial.annualInterest',label:B('Lãi vay năm','Annual interest'),format:'money'},{path:'operational.projectOverrun',label:B('Premium thiết bị','Equipment premium'),format:'money'},{path:'operational.paymentShortfall',label:B('Thiếu thanh toán kỳ vốn','Capex instalment shortfall'),format:'money'});
+ d.initialState.operational.paymentShortfall=0;
+ // No retroactive rewriting of historical decisions or fabricated cash ledger for legacy runs.
+
+})();
+
 window.CFA_DECISION_LAB_V2_CASES={catalog:catalog,cases:{'northriver-vytaleaf':northRiver,'asteron-capacity':asteron,'voltedge-financing':voltEdge,'harborlane-peak':harborLane,'verity-credibility':verity,'stonebridge-refi':caseBatch2_0,'meridian-run':caseBatch2_1,'northstar-duration':caseBatch2_2,'eastbridge-fx':caseBatch2_3,'ardent-crossborder':caseBatch2_4,'aurora-grid':caseBatch3_0,'helixcare-capacity':caseBatch3_1,'skybridge-fleet':caseBatch3_2,'atlas-hub':caseBatch3_3,'nimbus-growth':caseBatch3_4,'crestline-lending':caseBatch4_0,'redcanyon-mine':caseBatch4_1,'horizontel-network':caseBatch4_2,'valenforge-family':caseBatch4_3,'novacura-pipeline':caseBatch4_4}};
 
 // Case 02–20 cover art, selected by the course owner. Preserve other asset slots.
