@@ -1,0 +1,38 @@
+const assert=require('node:assert/strict'),fs=require('node:fs'),vm=require('node:vm');
+const c={console};c.window=c;vm.createContext(c);for(const p of ['course-textbook.js','level2-machine-learning.js'])vm.runInContext(fs.readFileSync(p,'utf8'),c);
+const d=c.CFA_LEVEL2_ML.data,near=(a,b,tol=1e-9)=>assert.ok(Math.abs(a-b)<tol,`${a} != ${b}`);
+const sigmoid=s=>1/(1+Math.exp(-s)),relu=z=>Math.max(0,z),dot=(a,b)=>a.reduce((v,x,i)=>v+x*b[i],0),x=[.4,.2],W=[[2,-1],[-1,.5]],bias=[-.1,.1],out=[1.2,-.8],outBias=-.2;
+function forward(firstWeight=2){const weights=[W[0].slice(),W[1].slice()];weights[0][0]=firstWeight;const z=weights.map((w,i)=>dot(w,x)+bias[i]),h=z.map(relu),score=dot(out,h)+outBias;return{z,h,score,p:sigmoid(score)};}
+const f=forward();near(f.z[0],.5);near(f.z[1],-.2);near(f.h[0],.5);near(f.h[1],0);near(f.score,.4);near(f.p,.598687660112452);
+const countNetwork=(inputs,width,outputs)=>{const parameters=[];for(let j=0;j<width;j++){for(let i=0;i<inputs;i++)parameters.push(`hidden-${j}-${i}`);parameters.push(`bias-hidden-${j}`);}for(let k=0;k<outputs;k++){for(let j=0;j<width;j++)parameters.push(`output-${k}-${j}`);parameters.push(`bias-output-${k}`);}assert.equal(new Set(parameters).size,parameters.length);return parameters.length;};
+assert.equal(countNetwork(2,2,1),9);assert.equal(countNetwork(2,3,1),13);
+const delta=1e-6,lossAtFirstWeight=w=>-Math.log(forward(w).p),numericHiddenGradient=(lossAtFirstWeight(2+delta)-lossAtFirstWeight(2-delta))/(2*delta),chainHiddenGradient=(f.p-1)*out[0]*x[0];near(numericHiddenGradient,chainHiddenGradient,1e-8);near(chainHiddenGradient,-.192629923146023);
+// Finite differences for an inactive ReLU branch remain zero away from its kink.
+const inactiveLoss=w=>-Math.log(sigmoid(out[0]*f.h[0]+out[1]*relu(w*x[0]+.5*x[1]+.1)+outBias));near((inactiveLoss(-1+delta)-inactiveLoss(-1-delta))/(2*delta),0);
+const scalarProbability=w=>sigmoid(2*w),scalarLoss=w=>Math.log1p(Math.exp(-2*w));
+const numericScalarGradient=(scalarLoss(delta)-scalarLoss(-delta))/(2*delta);near(numericScalarGradient,-1,1e-8);const analyticScalarGradient=(scalarProbability(0)-1)*2;near(analyticScalarGradient,numericScalarGradient,1e-8);
+const updated=0-.1*analyticScalarGradient;near(updated,.1);near(scalarProbability(updated),.549833997312478);near(scalarLoss(0),Math.log(2));near(scalarLoss(updated),.598138869381592);assert.ok(scalarLoss(updated)<scalarLoss(0));
+// Derive document frequencies from tokenized documents, not the pre-filled ledger counts.
+const tokenize=text=>text.toLowerCase().split(/\s+/),documents=['profit growth profit','profit risk','risk'].map(tokenize),vocabulary=[...new Set(documents.flat())].sort();assert.deepEqual(vocabulary,['growth','profit','risk']);
+const documentFrequency=(docs,term)=>docs.filter(tokens=>new Set(tokens).has(term)).length,df=documentFrequency(documents,'profit'),idf=Math.log((1+documents.length)/(1+df))+1,tf=documents[0].filter(t=>t==='profit').length,tfidf=tf*idf;
+assert.equal(df,2);assert.equal(documents.flat().filter(t=>t==='profit').length,3);near(idf,1.287682072451781);near(tfidf,2.575364144903562);
+const holdout=tokenize('profit loss'),leakedDocuments=[...documents,holdout],leakedIDF=Math.log((1+leakedDocuments.length)/(1+documentFrequency(leakedDocuments,'profit')))+1;near(leakedIDF,1.223143551314210);assert.notEqual(idf,leakedIDF);assert.ok(!vocabulary.includes('loss'));
+const frozenTransform=tokens=>vocabulary.map(term=>tokens.filter(t=>t===term).length*(Math.log(4/(1+documentFrequency(documents,term)))+1));const heldVector=frozenTransform(holdout);assert.equal(heldVector.length,3);near(heldVector[vocabulary.indexOf('profit')],idf);assert.equal(heldVector.filter(v=>v!==0).length,1);
+// Plain BoW loses negation when a token is outside the frozen vocabulary.
+assert.deepEqual(frozenTransform(tokenize('risk')),frozenTransform(tokenize('no risk')));
+const cutoff='2024-12-31',fit='2025-01-01',releases=[{id:'A',period:'2024-09-30',available:'2024-11-15',value:7},{id:'B',period:'2024-12-31',available:'2025-02-20',value:8}];assert.deepEqual(releases.filter(r=>r.available<=cutoff).map(r=>r.id),['A']);assert.equal(releases.filter(r=>r.period<=cutoff).length,2); // Period-only filtering leaks B.
+const vintages=[{available:'2024-11-20',value:100},{available:'2025-02-15',value:80}];const known=vintages.filter(v=>v.available<=cutoff).at(-1);assert.equal(known.value,100);assert.equal(vintages.at(-1).value,80);
+const labels=[{id:'incomplete',end:'2025-06-30',available:'2025-07-01'},{id:'finished-but-unreleased',end:'2024-12-31',available:'2025-01-02'},{id:'known',end:'2024-10-31',available:'2024-11-02'}];assert.deepEqual(labels.filter(l=>l.end<=fit&&l.available<=fit).map(l=>l.id),['known']);
+const delist='2024-10-01',historicalOrigins=['2024-06-30','2024-09-30'];assert.ok(historicalOrigins.every(t=>t<delist));assert.ok(delist<cutoff); // Eligible history and current tradeability are different questions.
+const rewards=[-2,5],gamma=.9;let discounted=0,discount=1;for(const reward of rewards){discounted+=discount*reward;discount*=gamma;}near(discounted,2.5);
+// Recompute basis-point net edges using individual traded cash notionals.
+const capital=1e6,tradeCost=(trades,bps)=>trades.reduce((a,n)=>a+Math.abs(n)*bps/10000,0),netBps=(gross,trades,cost)=>(gross/10000*capital-tradeCost(trades,cost))/capital*10000;
+const forest=[250000,-250000],neural=[450000,-450000],base=[100000,-100000];near(netBps(10,forest,5),7.5);near(netBps(10,forest,10),5);near(netBps(12,neural,5),7.5);near(netBps(12,neural,10),3);near(netBps(3,base,5),2);near(netBps(3,base,10),1);
+const expected=[f.z[0],f.h[1],f.p,countNetwork(2,3,1),numericHiddenGradient,numericScalarGradient,updated,scalarProbability(updated),scalarLoss(updated),idf,tfidf,discounted,netBps(10,forest,5),netBps(10,forest,10)];
+for(const [i,v]of expected.entries()){const q=d.questions.find(q=>q.id===`l2ml-q${i+35}`);assert.equal(q.type,'numerical');for(const side of q.options[q.correct].split('|'))near(Number(side),v,1e-8);}
+assert.equal(d.questions.filter(q=>Number(q.id.slice(-2))>34).length,20);assert.equal(d.questions.filter(q=>q.type==='numerical').length,38);for(let i=1;i<=54;i++)assert.ok(d.questions.some(q=>q.id===`l2ml-q${String(i).padStart(2,'0')}`));
+for(const f of d.formulas.slice(19)){const html=c.CFA_TEXTBOOK.formatEquation(f.eq);assert.ok(html.startsWith('<math'));assert.ok(!/frac\(|sqrt\(|\^\{|_[A-Za-z]/.test(html));}
+assert.ok(c.CFA_TEXTBOOK.formatEquation(d.formulas.find(f=>f.id==='l2ml-chain-rule').eq).includes('<mfrac>'));
+const ledger=JSON.parse(fs.readFileSync('curriculum/level2-machine-learning-development.json','utf8'));assert.equal(ledger.batch,109);assert.equal(ledger.inventory.verified2027OfficialOutcomes,0);assert.equal(ledger.inventory.numericalQuestions,38);assert.equal(ledger.academic,'not-independently-reviewed');
+assert.equal(d.sections.length,24);assert.equal(d.formulas.length,30);assert.equal(d.cases.length,14);assert.equal(d.questions.length,54);const book=c.CFA_TEXTBOOK.chapters.quantitative[d.id];assert.equal(book.workedExamples.length,13);assert.equal(book.practice.length,54);assert.equal(book.answer,d.reviewAnswer);assert.equal(d.reviewAnswer.split('|').length,2);assert.ok(book.answer.includes('label maturity'));assert.ok(book.answer.includes('search budget'));
+console.log('PASS fourteen new bilingual numerical answers, complete forward pass/parameter enumeration, finite-difference active and inactive gradients, separate scalar SGD/loss descent, raw-document TF-IDF/frozen vocabulary, availability/vintage/maturity fixtures, trajectory utility and explicit cash-notional transaction costs.');
