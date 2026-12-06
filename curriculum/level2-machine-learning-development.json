@@ -138,11 +138,17 @@
   ],
   "integration": "Existing Quantitative LevelII additional-unit hook,existing lesson-quiz discovery and Formula Library attachment;no new Library block/card or state migration.",
   "academic": "not-independently-reviewed",
-  "next": "Batch114: integrated structured/text raw-data cleaning,joins,EDA and chronological evaluation inside the existing LevelII ML lesson;official2027 mapping stays pending.",
+  "next": "Batch115: verify exam-year sources and map core gaps across LevelII/III;retain this unit and defer additional Quant/ML depth until broader core coverage is addressed.",
   "officialSourceCheck": {
     "checkedOn": "2026-12-05",
     "parent": "https://www.cfainstitute.org/programs/cfa-program/candidate-resources/level-ii-exam",
     "target": "https://www.cfainstitute.org/media/65186/edit",
     "result": "Parent confirms2027 outline link;target still not retrievable in this batch.2026 backgrounds do not verify2027 outcomes."
+  },
+  "planningUpdate": {
+    "batch": 114,
+    "checkedOn": "2026-12-06",
+    "priority": "coverage-first",
+    "preserveInventory": true
   }
 }

@@ -81,6 +81,12 @@
   "assumptions": "Intercept model, identical samples/targets for nested comparison, classical inference assumptions where F formulas are used. No rejection decision without alpha/critical value/p-value; no causal claim or future-performance guarantee from fit. HC/HAC changes covariance inference rather than repairing endogeneity; robust SE need not increase. Log-mean example explicitly assumes mean-zero normal log errors and constant conditional variance. Exercise critical value2.1 is supplied, not a universal robust cutoff. Batch111 plots are original synthetic teaching points,not diagnostic tests or real issuer data. Panels A/B/C satisfy intercept OLS residual zero-sum/orthogonality while patterns differ. ANOVA n12 example and selection n100 example are separate. Classical critical4.26 is exercise-supplied for2/9df,not universal. Gaussian selection uses natural-log likelihood with MLE variance SSE/n and p counting mean coefficients/intercept but not variance,matching documented convention;consistent variance inclusion shifts all scores without changing common-n ranks. Validation four-error case is development validation,not final testing.",
   "integration": "Additive separate lesson, not registered as a verified current-year Level I module. Lookup metadata is II-only. Existing course map shares I/II units; this lesson explicitly labels Level II in its title and does not silently relabel legacy lessons. Existing LevelI inventory remains67/216.",
   "academic": "not-independently-reviewed",
-  "next": "Batch112: multi-lag AR forecasting and dated coefficient-instability examples in the existing time-series lesson;2027 scope gate remains open.",
-  "sourceAccess": "2026 primary refresher summaries and covariance documentation inspected. Official LevelII parent rechecked 5 December 2026; 2027 outline target media/65186/edit still inaccessible through retrieval. Transformation teaching uses Penn State primary course notes; no verified2027 official outcome credit."
+  "next": "Batch115: verify exam-year sources and map core gaps across LevelII/III;retain this unit and defer additional Quant/ML depth until broader core coverage is addressed.",
+  "sourceAccess": "2026 primary refresher summaries and covariance documentation inspected. Official LevelII parent rechecked 5 December 2026; 2027 outline target media/65186/edit still inaccessible through retrieval. Transformation teaching uses Penn State primary course notes; no verified2027 official outcome credit.",
+  "planningUpdate": {
+    "batch": 114,
+    "checkedOn": "2026-12-06",
+    "priority": "coverage-first",
+    "preserveInventory": true
+  }
 }

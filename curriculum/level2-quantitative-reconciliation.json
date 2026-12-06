@@ -1,5 +1,5 @@
 {
-  "batch": 113,
+  "batch": 114,
   "checkedOn": "2026-12-06",
   "level": "II",
   "course": "quantitative",
@@ -73,7 +73,7 @@
       "id": "l2-multiple-regression-foundations",
       "title": "Hồi quy nhiều biến|Multiple regression",
       "present": "Đã có hệ số, joint F, HC/HAC, VIF; nay thêm residual plots, bảng ANOVA và so AIC/BIC cùng dữ liệu.|Includes coefficients,joint F,HC/HAC,VIF;now adds residual plots,full ANOVA and same-data AIC/BIC comparison.",
-      "next": "Tiếp tục củng cố output/inference và validation; ví dụ phát triển không xác nhận đủ LOS năm thi.|Continue output/inference and validation practice;development examples do not establish complete exam-year outcomes.",
+      "next": "Ưu tiên đối chiếu LOS năm thi và lấp phần cốt lõi còn thiếu ở các học phần khác. Giữ nội dung này;đào sâu thêm để sau.|Prioritize exam-year mapping and core gaps in other topics. Retain this teaching;further depth is deferred.",
       "sourceFamilies": [
         "basics",
         "fit",
@@ -85,7 +85,7 @@
       "id": "l2-influence-logistic-decisions",
       "title": "Điểm ảnh hưởng và logistic|Influence and logistic",
       "present": "Đã phân biệt leverage/outlier/influence, odds với probability và threshold theo chi phí.|Distinguishes leverage/outlier/influence, odds from probability and cost-based thresholds.",
-      "next": "Tiếp tục vignette kết hợp output, sensitivity và kiểm định; các ví dụ hiện có chưa phải kiểm định học thuật độc lập.|Continue combined output/sensitivity vignettes; current worked evidence is not independent academic validation.",
+      "next": "Ưu tiên đối chiếu LOS năm thi và lấp phần cốt lõi còn thiếu ở các học phần khác. Giữ nội dung này;đào sâu thêm để sau.|Prioritize exam-year mapping and core gaps in other topics. Retain this teaching;further depth is deferred.",
       "sourceFamilies": [
         "extensions"
       ]
@@ -94,7 +94,7 @@
       "id": "l2-time-series-foundations",
       "title": "Chuỗi thời gian|Time series",
       "present": "Có AR(1)/AR(2),forecast nhiều kỳ,shock propagation,ARCH,cointegration và dated windows/validation với40 câu.|AR(1)/AR(2),multi-step forecasts,shock propagation,ARCH,cointegration and dated windows/validation with40 questions.",
-      "next": "Bổ sung dữ liệu empirical và kiểm định stability phù hợp khi có;phạm vi LOS2027 còn chờ xác minh.|Empirical data and calibrated stability inference can extend practice;official2027 outcomes remain unverified.",
+      "next": "Ưu tiên đối chiếu LOS năm thi và lấp phần cốt lõi còn thiếu ở các học phần khác. Giữ nội dung này;đào sâu thêm để sau.|Prioritize exam-year mapping and core gaps in other topics. Retain this teaching;further depth is deferred.",
       "sourceFamilies": [
         "time-series"
       ]
@@ -103,7 +103,7 @@
       "id": "l2-machine-learning-evaluation",
       "title": "Machine learning và dữ liệu|Machine learning and data",
       "present": "Có algorithm mechanics,neural/text/RL và hierarchical clustering với distance tables,dendrograms,Ward/silhouette,68 câu.|Algorithm mechanics,neural/text/RL and hierarchical clustering with distance tables,dendrograms,Ward/silhouette and68 questions.",
-      "next": "Còn bài tích hợp raw structured/text data:joins,missing,duplicate repairs,EDA và đánh giá theo thời gian.|Integrated raw structured/text joins,missing/duplicate repairs,EDA and chronological evaluation remain.",
+      "next": "Ưu tiên đối chiếu LOS năm thi và lấp phần cốt lõi còn thiếu ở các học phần khác. Giữ nội dung này;đào sâu thêm để sau.|Prioritize exam-year mapping and core gaps in other topics. Retain this teaching;further depth is deferred.",
       "sourceFamilies": [
         "machine-learning",
         "big-data"
@@ -814,13 +814,18 @@
   },
   "priorities": [
     {
-      "id": "ml-data-depth",
-      "focus": "Integrated structured/text data cleaning,EDA and chronological evaluation",
-      "nextBatch": 114
+      "id": "coverage-first",
+      "focus": "Verify exam-year sources and prioritize core gaps across LevelII/III before more Quantitative depth",
+      "nextBatch": 115
+    },
+    {
+      "id": "deferred-quant-depth",
+      "focus": "Retain unresolved diagnostics/structured-text EDA gaps;resume after broader core coverage",
+      "status": "deferred-not-complete"
     },
     {
       "id": "official-source-gate",
-      "focus": "Revisit the official2027 outline when retrievable;CBOK and2026 refresher groups cannot close this gate."
+      "focus": "2026 background does not verify2027 outcomes;source verification remains open"
     }
   ]
 }

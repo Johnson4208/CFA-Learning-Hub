@@ -55,5 +55,11 @@
   ],
   "integration": "Separate additional-unit hook, II-only concept/formula lookup metadata; no LevelI registry entry or shared-level filtering redesign. Formula attachment precedes Formula Library initialization.",
   "academic": "not-independently-reviewed",
-  "next": "Batch103: dedicated LevelII time-series development, stationarity/trend and forecasting diagnostics, with official-source mapping still required before counting outcomes."
+  "next": "Batch115: verify exam-year sources and map core gaps across LevelII/III;retain this unit and defer additional Quant/ML depth until broader core coverage is addressed.",
+  "planningUpdate": {
+    "batch": 114,
+    "checkedOn": "2026-12-06",
+    "priority": "coverage-first",
+    "preserveInventory": true
+  }
 }
