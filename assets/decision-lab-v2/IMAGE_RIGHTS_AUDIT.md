@@ -34,3 +34,7 @@ At the owner's request, cases 2, 8, 17, 21, and 27 were regenerated in color whi
 ## Case image mapping correction — 2026-12-07
 
 Corrected the cover assignments for cases 10–13 after identifying an offset in the generated image sequence: case 10 now shows a cross-border manufacturing discussion, case 11 shows utility grid infrastructure, case 12 shows hospital operations, and case 13 shows aircraft maintenance. The four case covers use cache version `20261207-diverse3`.
+
+## Case 17 and 27 image correction — 2026-12-07
+
+The cover file payloads for the mining expansion and debt restructuring cases were reversed. Their image contents have been swapped so case 17 shows the open-pit mine and case 27 shows the restructuring committee meeting. Cache version `20261207-diverse4` forces the corrected covers to load.
