@@ -1748,3 +1748,14 @@
 .dl2-brief-hero[style]>.dl2-back{z-index:3}
 .dl2-card-visual[style]>span,
 .dl2-card-visual[style]>b{position:relative;z-index:2}
+
+/* Search controls for the case library */
+.dl2-case-search{display:flex;align-items:center;justify-content:space-between;gap:14px;padding:16px 0 0}
+.dl2-search-box{display:flex;align-items:center;gap:10px;width:min(100%,560px);min-height:44px;padding:0 13px;border:1px solid #d4d4d8;border-radius:9px;background:#fff;color:#71717a;transition:border-color .16s,box-shadow .16s}
+.dl2-search-box:focus-within{border-color:#71717a;box-shadow:0 0 0 3px #18181b0b}
+.dl2-search-box svg{width:17px;height:17px;flex:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.dl2-search-input{width:100%;min-width:0;border:0;outline:0;background:transparent;color:#18181b;font:inherit;font-size:13px}
+.dl2-search-input::placeholder{color:#8a8a92}
+.dl2-search-count{flex:none;color:#71717a;font-size:11px}
+.dl2-search-empty{grid-column:1/-1;padding:36px 16px;border:1px dashed #d4d4d8;border-radius:10px;color:#71717a;text-align:center;font-size:13px}
+@media(max-width:600px){.dl2-case-search{align-items:stretch;flex-direction:column;gap:7px;padding-top:13px}.dl2-search-box{width:100%}.dl2-search-count{text-align:right}}
