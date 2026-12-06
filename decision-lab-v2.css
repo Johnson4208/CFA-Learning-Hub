@@ -1727,3 +1727,6 @@
 .dl2-report-dialog[open]:has(.dl2-analysis-form){grid-template-rows:auto minmax(0,1fr)}
 .dl2-analysis-form .dl2-analysis-content{flex:1;min-height:0}
 .dl2-analysis-form .dl2-report-footer{flex:none}
+
+/* Decision Lab image fallback: keep a calm scene surface if both asset URLs fail. */
+.dl2-scene-image-fallback .dl2-scene-media{background:radial-gradient(circle at 62% 34%,#303944 0%,#182128 72%)!important}
