@@ -1,5 +1,5 @@
 {
-  "batch": 111,
+  "batch": 112,
   "checkedOn": "2026-12-06",
   "level": "II",
   "course": "quantitative",
@@ -93,8 +93,8 @@
     {
       "id": "l2-time-series-foundations",
       "title": "Chuỗi thời gian|Time series",
-      "present": "Đã có AR(1), mean reversion, seasonal forecasts, ARCH và cointegration/ECM.|Includes AR(1), mean reversion, seasonal forecasts, ARCH and cointegration/ECM.",
-      "next": "Cần forecasting AR nhiều lag và case phát hiện thay đổi hệ số bằng dữ liệu theo thời gian.|Needs multi-lag AR forecasting and dated coefficient-instability exercises.",
+      "present": "Có AR(1)/AR(2),forecast nhiều kỳ,shock propagation,ARCH,cointegration và dated windows/validation với40 câu.|AR(1)/AR(2),multi-step forecasts,shock propagation,ARCH,cointegration and dated windows/validation with40 questions.",
+      "next": "Bổ sung dữ liệu empirical và kiểm định stability phù hợp khi có;phạm vi LOS2027 còn chờ xác minh.|Empirical data and calibrated stability inference can extend practice;official2027 outcomes remain unverified.",
       "sourceFamilies": [
         "time-series"
       ]
@@ -431,51 +431,76 @@
       "id": "ts-ar",
       "family": "time-series",
       "title": "Stationarity, AR và mean reversion|Stationarity, AR and mean reversion",
-      "status": "partial",
+      "status": "worked-evidence",
       "unit": "l2-time-series-foundations",
       "evidence": {
         "sections": [
           "l2ts-s3",
           "l2ts-s4",
-          "l2ts-s5"
+          "l2ts-s5",
+          "l2ts-s15",
+          "l2ts-s16",
+          "l2ts-s17",
+          "l2ts-s18"
         ],
         "questions": [
           "l2ts-q03",
           "l2ts-q04",
           "l2ts-q05",
-          "l2ts-q06"
+          "l2ts-q06",
+          "l2ts-q27",
+          "l2ts-q28",
+          "l2ts-q29",
+          "l2ts-q30",
+          "l2ts-q31",
+          "l2ts-q33",
+          "l2ts-q38"
         ],
         "formulas": [
           "l2ts-one",
           "l2ts-two",
-          "l2ts-mean"
+          "l2ts-mean",
+          "l2ts-arp",
+          "l2ts-ar2-two",
+          "l2ts-ar2-mean",
+          "l2ts-ar2-error3"
         ]
       },
-      "remaining": "Ví dụ tính chủ yếu AR(1); thiếu case AR(p) nhiều lag.|Numerical examples focus on AR(1); a multi-lag AR(p) case remains."
+      "remaining": ""
     },
     {
       "id": "ts-evaluate",
       "family": "time-series",
       "title": "Diagnostics, holdout và instability|Diagnostics, holdouts and instability",
-      "status": "partial",
+      "status": "worked-evidence",
       "unit": "l2-time-series-foundations",
       "evidence": {
         "sections": [
           "l2ts-s8",
-          "l2ts-s9"
+          "l2ts-s9",
+          "l2ts-s18",
+          "l2ts-s19",
+          "l2ts-s20"
         ],
         "questions": [
           "l2ts-q07",
           "l2ts-q12",
           "l2ts-q14",
           "l2ts-q22",
-          "l2ts-q23"
+          "l2ts-q23",
+          "l2ts-q34",
+          "l2ts-q35",
+          "l2ts-q36",
+          "l2ts-q37",
+          "l2ts-q39",
+          "l2ts-q40"
         ],
         "formulas": [
-          "l2ts-rmse"
+          "l2ts-rmse",
+          "l2ts-ar2-revision"
         ]
       },
-      "remaining": "Có p-values/df đã cho; thiếu bài nhận diện hệ số thay đổi trên dated output.|Supplied p-values/df exist; dated coefficient-instability output practice remains."
+      "remaining": ""
     },
     {
       "id": "ts-unitroots",
@@ -761,19 +786,15 @@
     "intro-only": "Only framing is present;dedicated applied teaching remains."
   },
   "counts": {
-    "worked-evidence": 21,
-    "partial": 6,
+    "worked-evidence": 23,
+    "partial": 4,
     "intro-only": 1
   },
   "priorities": [
     {
-      "id": "time-series-depth",
-      "focus": "Multi-lag AR forecasting and dated instability diagnostics",
-      "nextBatch": 112
-    },
-    {
       "id": "ml-data-depth",
-      "focus": "Hierarchical clustering and integrated structured/text EDA practice"
+      "focus": "Hierarchical clustering and integrated structured/text EDA practice",
+      "nextBatch": 113
     },
     {
       "id": "official-source-gate",

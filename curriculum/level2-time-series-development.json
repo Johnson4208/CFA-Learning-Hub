@@ -1,17 +1,17 @@
 {
-  "batch": 106,
-  "checkedOn": "2026-12-05",
+  "batch": 112,
+  "checkedOn": "2026-12-06",
   "level": "II",
   "official2027OutcomeMapping": "pending-source-verification",
   "scope": "Original time-series foundations lesson within the existing Quantitative LevelII tile, not a complete official time-series/2027 LOS mapping.",
   "lesson": "quantitative/l2-time-series-foundations",
   "file": "level2-time-series.js",
   "inventory": {
-    "explanatorySections": 14,
-    "formulas": 15,
-    "cases": 7,
-    "questions": 26,
-    "numericalQuestions": 18,
+    "explanatorySections": 20,
+    "formulas": 23,
+    "cases": 11,
+    "questions": 40,
+    "numericalQuestions": 28,
     "verified2027OfficialOutcomes": 0
   },
   "primaryBackground": [
@@ -22,7 +22,10 @@
     "https://www.statsmodels.org/stable/generated/statsmodels.tsa.stattools.adfuller.html",
     "https://www.statsmodels.org/stable/generated/statsmodels.stats.diagnostic.acorr_ljungbox.html",
     "https://arch.readthedocs.io/en/latest/univariate/forecasting.html",
-    "https://www.statsmodels.org/stable/generated/statsmodels.tsa.stattools.coint.html"
+    "https://www.statsmodels.org/stable/generated/statsmodels.tsa.stattools.coint.html",
+    "https://www.statsmodels.org/stable/generated/statsmodels.tsa.ar_model.AutoReg.html",
+    "https://www.statsmodels.org/stable/generated/statsmodels.stats.diagnostic.breaks_cusumolsresid.html",
+    "https://otexts.com/fpptr/tscv.html"
   ],
   "numericAnchors": {
     "linearForecast": 112,
@@ -44,7 +47,22 @@
     "ARCHUnconditionalVariance": 0.00025,
     "cointegratingDeviation": 2,
     "ECMScenarioChange": 1.6,
-    "LjungBoxDF": 6
+    "LjungBoxDF": 6,
+    "AR2One": 15.6,
+    "AR2Two": 13.8,
+    "AR2Three": 12.02,
+    "AR2QuarterMean": 41.42,
+    "AR2Mean": 6.666666666666667,
+    "AR2Psi2": 0.45,
+    "AR2ErrorVariance1": 4,
+    "AR2ErrorVariance2": 5,
+    "AR2ErrorVariance3": 5.81,
+    "AR2UpdatedTwo": 14,
+    "AR2Revision": 0.2,
+    "windowSSEA": 18.96,
+    "windowSSEB": 20.64,
+    "windowRMSEA": 2.177154105707724,
+    "windowRMSEB": 2.2715633383201093
   },
   "assumptions": [
     "Stable causal AR(1), absolute phi<1 for stationary moments; mean-zero innovations with appropriate conditional unpredictability, fixed forecast coefficients.",
@@ -52,9 +70,13 @@
     "Chronological evaluation requires matching origins, horizons, dates and target units; no future actuals/revised data used at an earlier origin.",
     "Residual diagnostics, ARCH(1) second-moment forecasts and an illustrative cointegration/ECM scenario are now developed; these do not establish causality, joint-system stability, trading profit or complete2027 official scope.",
     "ARCH uses decimal mean-model innovations;omega>0,0<=alpha<1 for finite unconditional second moment,standardized innovations conditional mean0 and conditional second moment1 given the past. Future-date innovation variance differs from cumulative-return variance.",
-    "Engle–Granger case assumes I(1) inputs and supplies a specification-specific p-value; residual tests require cointegration-specific reference values. ECM is scenario-conditional and one adjustment coefficient does not prove joint-system stability."
+    "Engle–Granger case assumes I(1) inputs and supplies a specification-specific p-value; residual tests require cointegration-specific reference values. ECM is scenario-conditional and one adjustment coefficient does not prove joint-system stability.",
+    "AR(2) recursion uses fixed coefficients and innovations with conditional mean0; error variance examples additionally use constant conditional variance4 and conditional orthogonality. No parameter uncertainty or interval coverage is claimed.",
+    "Causal AR(2) joint restrictions are checked, not individual absolute slopes. Lag-polynomial roots outside unit circle differ from companion eigenvalues inside it.",
+    "Dated snapshot/forecast tables are exercise-supplied outputs, not estimated from four rows. Earlier origin-specific coefficients are not provided. Estimates differ across dates/windows without a supplied significance test; no statistically established break is claimed.",
+    "A/B errors are origin-matched,one-step policy forecasts generated before actuals. Evaluation four observations are development validation,not an unseen final test or a profit/cash guarantee."
   ],
   "integration": "Existing additional-unit hook, explicit II metadata and Formula Library attachment. Existing lesson quiz discovery routes questions into Practice Quiz. No new Library section/card, no user-state migration.",
   "academic": "not-independently-reviewed",
-  "next": "Batch107: original LevelII machine-learning development on leakage, chronological validation, overfitting and evaluation; retain current-year source verification gate."
+  "next": "Batch113: hierarchical clustering in the existing LevelII machine-learning unit,then integrated structured/text EDA;official2027 mapping stays pending."
 }

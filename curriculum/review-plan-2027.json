@@ -1,5 +1,5 @@
 {
-  "batch": 111,
+  "batch": 112,
   "checkedOn": "2026-12-06",
   "year": 2027,
   "scope": "Internal development inventory and unresolved-source register. Not an exam-readiness score, independent academic validation, or a complete official LOS map.",
@@ -103,7 +103,7 @@
       "evidence": "docs/development/cfa-curriculum.md",
       "status": "open",
       "next": "Build a verified 2027 module/outcome source map and dedicated case-based teaching. Start with Quantitative regression/model diagnostics; do not count LevelI modules or legacy II labels as dedicated II coverage.",
-      "progress": "Batches100–111 develop four original LevelII Quantitative units inside the existing course:64 sections,73 formulas,36 cases,132 questions including92 numerical. Batch111 adds original residual plots/ANOVA/criteria practice and strengthens two of28 internal reconciliation groups;21 worked-evidence,six partial,one introductory. These are2026-background review categories,not official LOS or readiness percentages. Official2027 mapping remains pending.",
+      "progress": "Batches100–112 develop four original LevelII Quantitative units inside the existing course:70 sections,81 formulas,40 cases,146 questions including102 numerical. Batch112 adds multi-lag AR forecasts,error propagation,dated coefficient windows and matched-origin validation;23 of28 internal groups have worked evidence,four remain partial,one introductory. These are2026-background review categories,not official LOS or readiness percentages. Official2027 mapping remains pending.",
       "reconciliation": "curriculum/level2-quantitative-reconciliation.json"
     },
     {
@@ -166,8 +166,8 @@
     }
   ],
   "nextBatch": {
-    "number": 112,
-    "focus": "multi-lag AR forecasting and dated coefficient-instability examples in the existing time-series lesson;2027 scope gate remains open.",
+    "number": 113,
+    "focus": "Batch113: hierarchical clustering in the existing LevelII machine-learning unit,then integrated structured/text EDA;official2027 mapping stays pending.",
     "policy": "Keep unresolved LevelI source issues tracked; count current-year official outcomes only after verified source mapping."
   }
 }
