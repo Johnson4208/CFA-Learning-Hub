@@ -76,14 +76,14 @@ const cases={
  ],outcome:c=>{const s=c.state;if(s.financial.liquidityCoverage<45||s.financial.navFacility>600)return {label:B('Redemption spiral đe dọa solvency','Redemption spiral threatens solvency'),summary:B('Thanh khoản phụ thuộc quá nhiều vào borrowing hoặc asset sale; cần thực hiện phương án gate/proration theo docs và tái cân bằng có trật tự.','Liquidity depends too heavily on borrowing or asset sales; implement documented proration/gates and orderly rebalancing.')};if(s.strategic.fairTreatment>=65&&s.governance.liquidityGovernance>=65&&s.operational.valuationConfidence>=60)return {label:B('Thanh khoản được xử lý với fair dealing','Liquidity managed with fair dealing'),summary:B('Cash ladder, valuation controls, facility stress và redemption terms được phối hợp để giảm forced-sale và xung đột.','Cash ladders, valuation controls, facility stress, and redemption terms work together to reduce forced sales and conflicts.')};return {label:B('Quỹ duy trì thanh khoản nhưng vẫn còn nhạy','Fund remains liquid but still sensitive'),summary:B('Kết quả phụ thuộc vào redemption tiếp theo, loan settlement, NAV marks và borrowing-base headroom.','The outcome remains sensitive to future redemptions, loan settlements, NAV marks, and borrowing-base headroom.')}}
 })
 };
-cases['debt-restructuring'].assets.hero='assets/decision-lab-v2/covers/debt-restructuring.webp?v=20261207-case27';
-cases['convertible-capital-stack'].assets.hero='assets/decision-lab-v2/covers/convertible-capital-stack.webp?v=20261207-case28';
-cases['private-credit-liquidity'].assets.hero='assets/decision-lab-v2/covers/private-credit-liquidity.webp?v=20261207-case29';
 const catalog=[
  ['debt-restructuring','Atlas Components Group','Industrials / Debt Restructuring','The Maturity Wall','Tái cấu trúc nợ · Distressed Credit','Advanced','Chief Restructuring Officer',['Corporate','Credit','Liquidity','Governance']],
  ['convertible-capital-stack','NovaCell Medical Devices','Growth Capital / Convertible Securities','The Price of Runway','Quyền chuyển đổi · Pha loãng · Preferred Equity','Advanced','Chief Financial Officer',['Corporate','Valuation','Governance']],
  ['private-credit-liquidity','Apex Harbor Credit Opportunities Fund','Asset Management / Fund Liquidity','The Narrow Exit','Thanh khoản quỹ · NAV facility · Redemption','Advanced','Fund Chief Risk Officer',['Liquidity','Markets','Governance','Credit']]
 ];
 for(const m of catalog)window.CFA_DECISION_LAB_V2_CASES.catalog.push({id:m[0],company:m[1],industry:m[2],title:m[3],titleI18n:m[4],theme:m[4],difficulty:m[5],role:m[6],roundCount:8,status:'pilot',tags:m[7]});
+cases["debt-restructuring"].assets.hero="assets/decision-lab-v2/covers/debt-restructuring.webp?v=20261207-ai-image1";
+cases["convertible-capital-stack"].assets.hero="assets/decision-lab-v2/covers/convertible-capital-stack.webp?v=20261207-ai-image1";
+cases["private-credit-liquidity"].assets.hero="assets/decision-lab-v2/covers/private-credit-liquidity.webp?v=20261207-ai-image1";
 Object.assign(window.CFA_DECISION_LAB_V2_CASES.cases,cases);
 })();
