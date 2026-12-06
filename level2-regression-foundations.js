@@ -2,7 +2,7 @@
 (function(){'use strict';if(window.CFA_LEVEL2_REGRESSION)return;const D={
   "id": "l2-multiple-regression-foundations",
   "level": "II",
-  "batch": 101,
+  "batch": 111,
   "scopeStatus": "2027-official-outcome-mapping-pending",
   "title": "Level II · Hồi quy nhiều biến và đọc kết quả|Level II · Multiple regression and interpreting results",
   "sections": [
@@ -65,6 +65,36 @@
       "id": "l2mr-s12",
       "title": "Điểm ảnh hưởng và memo phê duyệt mô hình|Influential observations and the approval memo",
       "text": "Một công ty rất lớn có X cực đoan là high leverage; một residual lớn là điều khác. Một điểm có thể thay slope mạnh khi kết hợp vị trí X và độ lệch Y. Kiểm dữ liệu gốc và lý do kinh tế, so kết quả giữ/bỏ điểm trong sensitivity, không xóa chỉ vì làm p-value xấu. Memo nên có: mục tiêu quyết định, đơn vị và thời điểm dữ liệu; bằng chứng chẩn đoán cùng giới hạn; phương án sửa và chi phí của từng phương án; kiểm định chung phù hợp covariance; lỗi holdout bằng đơn vị kinh tế; điều kiện dừng sử dụng. Trong bài tập, viết cả vì sao phương án thứ hai hợp lý trong hoàn cảnh khác, rồi chỉ ra dữ kiện nào khiến bạn chọn phương án hiện tại.|An extremely large firm may have high leverage in X, which differs from a large residual. Influence on slopes depends on both predictor location and Y deviation. Check source data and economic meaning, then report sensitivity with and without the observation; do not delete it merely for worsening a p-value. An approval memo needs the decision target, units and information dates; diagnostic evidence and limits; alternative repairs and their costs; covariance-appropriate joint inference; holdout error in economic units; and stop conditions. In exercises, explain when the runner-up plan would be reasonable and which present fact changes your choice."
+    },
+    {
+      "id": "l2mr-s13",
+      "title": "Đọc residual plot từ dấu đến câu hỏi chẩn đoán|Read residual plots from signs to diagnostic questions",
+      "text": "Residual là observed outcome trừ fitted value: dấu dương nghĩa model dự báo thấp hơn observation, dấu âm nghĩa dự báo cao hơn. Trục ngang phải được đọc trước: residual theo fitted value giúp xem hình dạng/độ phân tán; residual theo thứ tự thời gian giúp tìm cấu trúc theo thời điểm. Bốn hình dưới dùng dữ liệu giả lập tự tạo, không phải dữ liệu doanh nghiệp thật. Hình A có độ rộng tương đối đều; B mở thành hình quạt; C cong chữ U; D có các chuỗi cùng dấu theo thời gian. Với OLS có intercept, tổng residual bằng zero là ràng buộc đại số của fit, không phải chứng minh model đúng. Các hình A/B/C còn có residual trực giao với fitted values, nhưng B/C vẫn có cấu trúc đáng kiểm tra. Đừng chỉ nhìn zero line hay một điểm xấu: đọc pattern, scale, nhóm dữ liệu và thông tin tại prediction date. Không có hình nào tự chứng minh exogeneity, normality hoặc khả năng dự báo tương lai.|A residual is observed minus fitted outcome: positive means underprediction for that observation. First read the horizontal axis: fitted values reveal shape/spread, while date order reveals temporal structure. The four original synthetic panels show roughly even spread, a fan, a U-shape and same-sign time runs. In intercept OLS, zero residual sum is a fit identity, not model validation. Panels A/B/C are also orthogonal to fitted values, yet B/C retain visible structure. Inspect pattern, scale, groups and information dates rather than only the zero line. No panel proves exogeneity, normality or future performance."
+    },
+    {
+      "id": "l2mr-s14",
+      "title": "Từ hình quạt, đường cong và chuỗi dấu đến phương án sửa|From fans, curves and runs to repair options",
+      "text": "B gợi ý residual variance thay đổi theo fitted value. Nếu conditional mean/exogeneity phù hợp, HC có thể sửa covariance inference, nhưng không làm residual biến mất hoặc tự chữa mean specification. C gợi ý conditional mean có cấu trúc chưa được mô hình hóa: xem biến thiếu, transformation, interaction hoặc phân nhóm có ý nghĩa kinh tế; chỉ đổi SE không làm đường cong thành phù hợp. D gợi ý dependence hoặc thay đổi regime; kiểm time ordering, overlapping horizons và diagnostics rồi cân nhắc dynamic model/HAC phù hợp. A cũng chưa được duyệt chỉ vì trông ngẫu nhiên: sample nhỏ, đo lường sai hoặc leakage có thể không lộ trên plot. Với mỗi hình, hãy viết giả thuyết ban đầu, dữ liệu/kiểm định cần thêm và điều kiện để chọn phương án khác. Điểm cực đoan cần đối chiếu nguồn, không xóa tự động để làm p-value đẹp. Các patterns là gợi ý chẩn đoán chứ không phải p-values hoặc bằng chứng nhân quả.|A fan suggests changing variance; with a suitable conditional mean/exogeneity, HC can repair covariance inference without repairing the mean itself. A curve suggests missing mean structure: assess omitted variables, transformations, interactions or economically justified groups. Time runs suggest dependence or instability; inspect dates, overlap and diagnostics before considering dynamics/HAC. Even a pattern-free plot can hide measurement problems or leakage. For each panel propose a hypothesis, further evidence and a condition favoring another repair. Verify extreme observations against sources rather than deleting them to improve p-values. Patterns are clues, not test results or causal evidence."
+    },
+    {
+      "id": "l2mr-s15",
+      "title": "Dựng và kiểm tra bảng ANOVA đầy đủ|Build and audit a complete ANOVA table",
+      "text": "Case mới có n = 12 observations, 2 slopes và intercept, SST = 90, SSE = 18. Dùng quy ước SSR là explained/regression sum of squares và SSE là residual/error sum; một số software dùng tên ssr cho residual sum nên phải đọc định nghĩa. Explained SS là 72. Dòng regression có df 2 và mean square 36; error có df 9 và mean square 2; total có df 11. Ratio MSR/MSE cho overall F = 18, không lấy SSR/SSE rồi quên degrees of freedom. R² = 0,8; adjusted R² ≈ 0,755556; SEE = √2 đơn vị outcome. Nếu bài cho classical F critical 4,26 tại α = 5%, thì reject joint zero-slopes null trong các giả định đã nêu; critical này chỉ dành cho exercise/df này. Không suy ra mọi slope đều individually significant, model causal, hay expected return sẽ cao. Với heteroskedasticity/dependence, cần joint test/covariance thích hợp, không tự coi classical F table vẫn chính xác.|For a new intercept model, n = 12, two slopes, SST = 90 and SSE = 18. Here SSR means explained/regression SS; some software instead names residual SS ssr, so inspect definitions. Regression SS/df/MS are 72/2/36; error 18/9/2; total 90/11. Overall F is MSR/MSE = 18, R² = 0.8, adjusted R² ≈ 0.755556 and SEE = √2 outcome units. Given exercise critical F 4.26 at 5%, reject joint zero slopes under classical assumptions. This proves neither individual significance of every slope, causality nor returns. Changing variance/dependence calls for suitable covariance-aware joint inference."
+    },
+    {
+      "id": "l2mr-s16",
+      "title": "AIC, BIC và quy ước đếm parameters|AIC, BIC and parameter-count conventions",
+      "text": "AIC và BIC kết hợp mức khớp likelihood với penalty cho độ phức tạp; thường chọn giá trị nhỏ hơn trong một tập model thực sự có thể so sánh. Ở đây p đếm các mean coefficients gồm intercept, không đếm variance; đây là quy ước được ghi rõ, không đồng nhất với mọi package. Nếu cùng thêm variance parameter cho tất cả models, absolute AIC tăng 2 và BIC tăng ln(n), nhưng ranking giữ nguyên khi n và likelihood conventions giống nhau. Natural log dùng trong mọi công thức. Gaussian OLS likelihood trong ví dụ dùng variance MLE là SSE/n, khác residual MSE là SSE/(n−k−1) để ước lượng noise scale. Không dùng MSE unbiased thay vào MLE likelihood rồi vẫn gọi score tương đương. Cần cùng observations, target/units, weighting và likelihood definition; không so trực tiếp model level với log-target hoặc model mất missing rows khác nhau. Lower criterion không phải p-value, xác suất model đúng hay guarantee ngoài mẫu.|AIC/BIC combine likelihood fit with complexity penalties; lower values guide comparison only among genuinely comparable models. Here p counts mean coefficients including the intercept, excluding variance. Adding one variance parameter consistently shifts all AIC by 2 and BIC by ln(n) without changing rankings at common n. All logs are natural. Gaussian OLS likelihood uses MLE variance SSE/n, distinct from residual MSE SSE/(n−k−1); substituting the latter changes the likelihood. Match observations, targets/units, weights and likelihood conventions. Level and log-target scores or differing missing-row samples are not directly interchangeable. A lower criterion is neither a p-value nor a future guarantee."
+    },
+    {
+      "id": "l2mr-s17",
+      "title": "Cùng dữ liệu, AIC và BIC có thể chọn khác nhau|Same data, different AIC and BIC choices",
+      "text": "Một bài riêng có n = 100 cùng observations và target. Model A có 1 slope + intercept, p = 2, SSE = 100; model B có thêm 1 slope, p = 3, SSE = 97. Gaussian maximized log-likelihood lần lượt khoảng −141,893853 và −140,370893. AIC: A 287,787707, B 286,741786 nên B thấp hơn khoảng 1,045921. BIC: A 292,998047, B 294,557296 nên A thấp hơn khoảng 1,559249. B cải thiện fit nhưng BIC phạt thêm parameter bằng ln(100), lớn hơn penalty 2 của AIC. Sự khác nhau phản ánh tiêu chí/giả định, không phải lỗi tính hay một model chắc chắn thắng. Hai chênh lệch nhỏ này không tự chứng minh predictive superiority. Thử nghiệm thêm nhiều cấu hình trên cùng validation cũng có selection risk. Tính chênh lệch trên cùng data/target giúp triệt phần hằng chung; tuyệt đối không trộn scores dùng p gồm variance với scores không gồm variance.|A separate common-sample Gaussian case has n = 100. A uses one slope/intercept, p = 2, SSE = 100; B adds a slope, p = 3, SSE = 97. Maximized log-likelihoods are about −141.893853 and −140.370893. AIC values 287.787707/286.741786 favor B by 1.045921; BIC values 292.998047/294.557296 favor A by 1.559249. B fits better but BIC penalizes the added parameter by ln(100), exceeding AIC’s 2. Different preferences are not calculation errors or proof of superiority. Small differences and repeated validation searches need caution. Use common conventions; do not mix scores that count variance differently."
+    },
+    {
+      "id": "l2mr-s18",
+      "title": "Kết hợp plots, bảng model và validation thành quyết định|Combine plots, model output and validation into a decision",
+      "text": "Hãy dùng một thứ tự có thể kiểm tra: xác định target/dates và benchmark; đối chiếu sample/units; đọc residual structure; kiểm ANOVA/coefficient inference theo assumptions; so criteria; rồi xem validation cùng horizon/dates và chi phí áp dụng. Trong case A/B bên dưới, B có AIC tốt hơn nhưng A có validation RMSE nhỏ hơn trên bốn forecasts. Có thể ưu tiên A tạm thời cho mục tiêu dự báo đã chọn, đồng thời ghi rõ sample rất nhỏ và final test chưa xem; không kết luận B vô dụng ở mọi regime. Nếu diagnostics chỉ ra mean sai hoặc future information, hãy sửa design thay vì chọn score đẹp nhất. Memo nêu model đề xuất, runner-up hợp lý khi nào, dữ kiện nào sẽ đổi quyết định và monitoring/fallback. Bài mở rộng này bổ sung bằng chứng luyện tập nội bộ, không tự xác nhận đủ LOS 2027 hoặc kiểm định học thuật độc lập.|Use an auditable order: target/dates and benchmark, comparable samples/units, residual structure, assumption-appropriate inference, information criteria, then matched-horizon/date validation and operating costs. B may have better AIC while A has lower validation RMSE on four forecasts. A provisional preference for A should acknowledge the small sample and an unseen final test, rather than declaring B universally useless. Wrong means or future information require design repairs, not score shopping. State the recommendation, when the runner-up would make sense, reversal evidence and monitoring/fallback. This strengthens original practice without establishing complete 2027 outcomes or independent academic review."
     }
   ],
   "cases": [
@@ -109,6 +139,30 @@
       "title": "Exposure theo nhóm ngành|Sector-specific exposure",
       "facts": "Fitted Y points =1+0,5X+1D+1D×X; D1 là nhóm cyclicals, D0 nhóm tham chiếu. X=3. Analyst đề xuất cộng đúng1 point cho mọi X vì coefficient dummy bằng1. Tính hai dự báo, slope của D1 và chênh lệch nhóm. Khi nào nên cân nhắc mô hình intercept-only dummy đơn giản hơn?|Fitted Y points=1+0.5X+1D+1D×X; D1 indicates cyclicals and D0 the reference group. X=3. An analyst adds exactly1 point at every X because the dummy coefficient is1. Compute both fitted values, the D1 slope and the group difference. When might a simpler intercept-only indicator model be preferable?",
       "answer": "D0 dự báo2,5; D1 dự báo6,5; slope D1=1,5; group gap4 points tại X3. Interaction làm group gap thay đổi theo X. Mô hình đơn giản có thể hợp lý nếu cơ chế slope chung được hỗ trợ, covariance-appropriate joint tests và holdout không ủng hộ thêm interaction, nhất là mẫu nhóm nhỏ. Không tự bỏ interaction chỉ vì một t-stat riêng yếu; xét joint restrictions, economic cost và support. Đây là conditional fit, không phải causal sector premium.|D0 predicts2.5; D1 predicts6.5; D1 slope1.5; gap4 points at X3. The interaction makes the gap depend on X. A simpler model may be reasonable when a common-slope mechanism is supported and covariance-appropriate joint tests/holdouts do not justify an interaction, especially with small group samples. Do not delete it solely for one weak t-stat; examine joint restrictions, economic cost and support. These are conditional fits, not a causal sector premium."
+    },
+    {
+      "id": "l2mr-case8",
+      "title": "Chẩn đoán bốn hình mà không tự kết luận quá mức|Diagnose four panels without overstating evidence",
+      "facts": "Xem panels A–D trong mục residual plots. Bạn cần chọn provisional repair cho một mô hình forecast và một mô hình inference. Team đề xuất dùng HC cho mọi hình vì tổng residual đều gần zero. Hãy phân biệt điều HC sửa được, mean specification, temporal dependence và dữ liệu cần kiểm thêm.|Inspect panels A–D in the residual section. Choose provisional repairs for forecasting and inference. A team proposes HC everywhere because residual sums are near zero. Separate covariance repair, mean specification, temporal dependence and further data checks.",
+      "answer": "A: chưa thấy pattern rõ, vẫn cần holdout/dates/source checks. B: nghi variance thay đổi; nếu mean/exogeneity đúng thì HC là candidate cho inference, nhưng cần kiểm thêm. C: kiểm conditional mean/transformations, không chỉ đổi SE. D: kiểm dates/overlap/regimes và dynamic specification trước covariance choice; HC riêng không xử lý mọi serial dependence. Zero residual sum và orthogonality với fitted values là OLS identities, không giải quyết patterns. Không có plot nào tự cho p-value, causal validity hay deployment approval.|A: no clear pattern, but holdout/date/source checks remain. B: changing variance is suspected; with a suitable mean/exogeneity HC is an inference candidate. C: inspect conditional mean/transformations, not SE alone. D: inspect dates, overlap, regimes and dynamics before covariance choices; HC alone does not handle every serial dependence. OLS residual identities do not resolve visible structure. No plot alone establishes p-values, causality or deployment approval."
+    },
+    {
+      "id": "l2mr-case9",
+      "title": "Từ raw observations đến bảng ANOVA|From raw observations to an ANOVA table",
+      "facts": "Bài độc lập có 12 observations và intercept cùng 2 regressors. Bảng mới cho SST90 và SSE18. Hoàn thành Regression/Error/Total SS,df,MS và overall F. Critical F được cung cấp là4,26 tại5% trong exercise này. Tính R²,adjusted R²,SEE và viết điều có thể/không thể suy ra.|A separate exercise has12 observations,an intercept and2 regressors,SST90 andSSE18. Complete Regression/Error/Total SS,df,MS and overall F. Exercise critical F is4.26 at5%. Calculate R²,adjusted R²,SEE and state inference limits.",
+      "answer": "Regression72/2/36; Error18/9/2; Total90/11/MS không dùng để lập overall F. F18 vượt4,26 nên reject joint zero slopes dưới classical assumptions. R²0,8,adjusted≈0,7555556,SEE≈1,4142136. F không chứng minh mọi slope individually significant hoặc model causal. Bảng phải khớp sample,target,intercept/df và units; không tráo software residual ssr thành explained SSR. Nếu variance/dependence assumptions sai, dùng inference phù hợp chứ không giữ critical này máy móc.|Regression72/2/36; Error18/9/2; Total90/11,with total MS not used for overall F. F18 exceeds4.26,so reject joint zero slopes under classical assumptions. R²0.8,adjusted≈0.7555556,SEE≈1.4142136. F proves neither every slope individually significant nor causality. Reconcile sample,target,intercept/df and units; software residual ssr is not explained SSR. Violated variance/dependence assumptions require appropriate inference."
+    },
+    {
+      "id": "l2mr-case10",
+      "title": "AIC chọn B nhưng BIC chọn A: lỗi hay trade-off?|AIC selects B but BIC selects A: error or tradeoff?",
+      "facts": "Cùng100 observations,target và independent homoskedastic Gaussian likelihood: A p2/SSE100; B p3/SSE97,p gồm intercept không variance. Tính likelihood,AIC/BIC và chênh B−A. Một analyst trộn AIC_A có đếm variance với AIC_B không đếm variance để công bố winner. Bạn sửa thế nào?|Same100 observations,target and independent homoskedastic Gaussian likelihood:A p2/SSE100;B p3/SSE97,p includes intercept but excludes variance. Compute likelihood,AIC/BIC and B−A differences. An analyst mixes variance-counted AIC_A with variance-excluded AIC_B. How should this be repaired?",
+      "answer": "ℓA≈−141,8938533,ℓB≈−140,3708929; AIC_A≈287,7877066,AIC_B≈286,7417859; BIC_A≈292,9980470,BIC_B≈294,5572965. ΔAIC≈−1,04592075,ΔBIC≈1,55924944. Khớp conventions trước khi so; thêm variance parameter đồng nhất tăng mỗi AIC2/mỗi BIC ln100 nên không đổi ranking. Không xem sự khác nhau criteria là lỗi hay dùng nó làm p-value. Ghi assumptions và kiểm validation/diagnostics trước decision.|ℓA≈−141.8938533,ℓB≈−140.3708929;AIC_A≈287.7877066,AIC_B≈286.7417859;BIC_A≈292.9980470,BIC_B≈294.5572965. ΔAIC≈−1.04592075,ΔBIC≈1.55924944. Match conventions first; adding variance consistently raises every AIC by2/BIC by ln100 without changing ranks. Different criteria are not errors or p-values. State assumptions and assess validation/diagnostics before deciding."
+    },
+    {
+      "id": "l2mr-case11",
+      "title": "Khi holdout trái với AIC|When holdout evidence differs from AIC",
+      "facts": "Giữ A/B của case criteria,thêm validation forecasts cùng4dates/horizon/target,không refit trên validation. Errors A=[1,−1,1,−1],B=[0,0,2,−2]. Final test chưa xem. AIC ưu tiên B; BIC ưu tiên A. Hãy tính RMSE và đề xuất model cho mục tiêu forecast,điều kiện để runner-up trở lại và checks còn thiếu.|Keep A/B from the criteria case; add validation forecasts on the same4dates/horizon/target,without fitting on validation. Errors A=[1,−1,1,−1],B=[0,0,2,−2]. Final test is unseen. AIC favors B,BIC favors A. Calculate RMSE and recommend a forecasting candidate,runner-up conditions and remaining checks.",
+      "answer": "RMSE_A1,RMSE_B√2≈1,4142136. Có thể chọn A provisional cho forecast theo evidence này,không tuyên bố significance từ4errors. Kiểm dated residuals,regime changes,độ nhạy assumptions và cost/complexity. B vẫn hợp lý nếu thêm dữ liệu phù hợp cho thấy predictive benefit ổn định đủ bù chi phí. Khóa selection rule/model/pipeline rồi đánh giá final test; không xem test để chọn lại nhiều lần mà vẫn gọi independent. AIC/BIC và holdout trả lời các câu hỏi khác nhau,không có score thay thế toàn bộ memo.|RMSE_A1,RMSE_B√2≈1.4142136. A can be a provisional forecasting choice,without claiming significance from4errors. Check dated residuals,regimes,assumption sensitivity and costs/complexity. B remains reasonable if additional matching data show stable predictive benefits worth the cost. Freeze selection/model/pipeline before final testing; repeated test-driven selection forfeits independence. Criteria and holdouts answer different questions; no score replaces the whole memo."
     }
   ],
   "formulas": [
@@ -219,6 +273,96 @@
       "vars": "Mmedian=exp(m), m: fitted conditional log mean; σ²: variance log error normal, mean0, constant conditional variance. Mmean: conditional arithmetic mean Y.|Mmedian=exp(m), m fitted conditional log mean; σ² variance of a mean-zero normal log error with constant conditional variance. Mmean conditional arithmetic mean Y.",
       "example": "Median100, variance log0,08 cho mean104,0810774 cùng đơn vị tiền.|Median100, log variance0.08 give mean104.0810774 in the same currency units.",
       "trap": "Không áp dụng correction normal cho mọi phân phối hoặc variance thay đổi; chưa phải prediction interval.|Do not apply the normal correction to every distribution or changing variance; it is not a prediction interval.",
+      "c": "quantitative",
+      "u": "l2-multiple-regression-foundations"
+    },
+    {
+      "id": "l2mr-residual",
+      "name": "Dấu của residual|Residual sign",
+      "eq": "e_i=y_i−ŷ_i",
+      "vars": "yi là observed outcome, ŷi fitted value tại cùng observation; ei là residual, không phải error population được quan sát trực tiếp.|yi observed outcome, ŷi fitted value at the same observation; ei residual, not the directly observed population error.",
+      "example": "Observed 7, fitted 5 cho residual +2: underprediction của observation này.|Observed 7 and fitted 5 give residual +2: underprediction for this observation.",
+      "trap": "Tổng zero trong intercept OLS không chứng minh model đúng.|Zero residual sum in intercept OLS does not validate the model.",
+      "c": "quantitative",
+      "u": "l2-multiple-regression-foundations"
+    },
+    {
+      "id": "l2mr-anova-ss",
+      "name": "Phân rã sum of squares|Sum-of-squares decomposition",
+      "eq": "SST=SSR+SSE",
+      "vars": "SST centered total SS; SSR explained/regression SS; SSE residual SS. Intercept OLS trên cùng sample, cùng target.|SST centered total SS; SSR explained/regression SS; SSE residual SS. Intercept OLS on one sample/target.",
+      "example": "90 = 72 + 18 trong case n12.|90 = 72 + 18 in the n12 case.",
+      "trap": "Không áp identity centered này tự động cho mô hình không intercept; tên ssr trong software có thể chỉ residual SS.|Do not automatically apply the centered identity without an intercept; software ssr may denote residual SS.",
+      "c": "quantitative",
+      "u": "l2-multiple-regression-foundations"
+    },
+    {
+      "id": "l2mr-anova-msr",
+      "name": "Regression mean square|Regression mean square",
+      "eq": "MSR=frac(SSR;k)",
+      "vars": "k số slopes không gồm intercept; SSR explained SS; MSR là SS chia regression df.|k slopes excluding intercept; SSR explained SS; MSR SS divided by regression df.",
+      "example": "SSR72,k2 cho MSR36.|SSR72,k2 give MSR36.",
+      "trap": "Không chia regression SS cho residual df.|Do not divide regression SS by residual df.",
+      "c": "quantitative",
+      "u": "l2-multiple-regression-foundations"
+    },
+    {
+      "id": "l2mr-anova-mse",
+      "name": "Residual mean square|Residual mean square",
+      "eq": "MSE=frac(SSE;n−k−1)",
+      "vars": "n observations; k slopes; intercept; n>k+1; MSE residual SS/residual df.|n observations; k slopes; intercept; n>k+1; MSE residual SS/residual df.",
+      "example": "SSE18,n12,k2 cho MSE2; SEE√2.|SSE18,n12,k2 give MSE2 and SEE√2.",
+      "trap": "MSE dùng residual df khác Gaussian likelihood variance MLE SSE/n.|Residual-df MSE differs from Gaussian likelihood variance MLE SSE/n.",
+      "c": "quantitative",
+      "u": "l2-multiple-regression-foundations"
+    },
+    {
+      "id": "l2mr-aic",
+      "name": "AIC với convention đã nêu|AIC under the stated convention",
+      "eq": "AIC=−2×ℓ+2×p",
+      "vars": "ℓ maximized Gaussian log-likelihood; p mean coefficients gồm intercept, không variance trong bài. Natural logs.|ℓ maximized Gaussian log-likelihood; p mean coefficients including intercept, excluding variance here. Natural logs.",
+      "example": "Model A ℓ≈−141,8938533,p2 cho AIC≈287,7877066.|Model A ℓ≈−141.8938533,p2 gives AIC≈287.7877066.",
+      "trap": "So cùng data/likelihood/parameter convention; không phải p-value hoặc forecast guarantee.|Match data/likelihood/parameter conventions; not a p-value or forecast guarantee.",
+      "c": "quantitative",
+      "u": "l2-multiple-regression-foundations"
+    },
+    {
+      "id": "l2mr-bic",
+      "name": "BIC với convention đã nêu|BIC under the stated convention",
+      "eq": "BIC=−2×ℓ+p×ln(n)",
+      "vars": "ℓ,p cùng convention AIC; n observations chung; ln tự nhiên.|ℓ,p use the AIC convention; n common observation count; ln natural.",
+      "example": "Model A n100,p2 cho BIC≈292,9980470.|Model A n100,p2 give BIC≈292.9980470.",
+      "trap": "BIC khác penalty AIC; nhỏ hơn chưa chứng minh model đúng.|BIC uses another penalty; a lower value does not prove the model true.",
+      "c": "quantitative",
+      "u": "l2-multiple-regression-foundations"
+    },
+    {
+      "id": "l2mr-delta-aic",
+      "name": "Chênh AIC Gaussian cùng sample|Gaussian same-sample AIC difference",
+      "eq": "ΔAIC=n×ln(frac(SSE_B;SSE_A))+2×(p_B−p_A)",
+      "vars": "Δ là B trừ A; positive SSEs; cùng Gaussian likelihood,target,n,units và weighting; intercept included trong p.|Δ is B minus A; positive SSEs; matching Gaussian likelihood,target,n,units and weighting; p includes intercept.",
+      "example": "n100,SSEA100,SSEB97,Δp1 cho ΔAIC≈−1,04592075.|n100,SSEA100,SSEB97,Δp1 give ΔAIC≈−1.04592075.",
+      "trap": "Đây là difference, không absolute AIC; không dùng sample khác.|This is a difference, not absolute AIC; do not use differing samples.",
+      "c": "quantitative",
+      "u": "l2-multiple-regression-foundations"
+    },
+    {
+      "id": "l2mr-delta-bic",
+      "name": "Chênh BIC Gaussian cùng sample|Gaussian same-sample BIC difference",
+      "eq": "ΔBIC=n×ln(frac(SSE_B;SSE_A))+(p_B−p_A)×ln(n)",
+      "vars": "Δ là B trừ A; cùng assumptions và p convention của ΔAIC.|Δ is B minus A; same assumptions and p convention as ΔAIC.",
+      "example": "Cùng case cho ΔBIC≈1,55924944, B có BIC cao hơn.|The same case gives ΔBIC≈1.55924944; B has higher BIC.",
+      "trap": "Criteria không cùng penalty nên có thể chọn khác nhau.|Different penalties can favor different models.",
+      "c": "quantitative",
+      "u": "l2-multiple-regression-foundations"
+    },
+    {
+      "id": "l2mr-gaussian-ll",
+      "name": "Gaussian maximized OLS log-likelihood|Gaussian maximized OLS log-likelihood",
+      "eq": "ℓ=−frac(n;2)×(ln(2π)+1+ln(frac(SSE;n)))",
+      "vars": "Homoskedastic independent normal errors, OLS fitted mean, positive SSE; variance MLE SSE/n; n cùng sample. ℓ là log-likelihood tại MLE.|Homoskedastic independent normal errors, OLS fitted mean, positive SSE; variance MLE SSE/n; n common sample. ℓ is log-likelihood at the MLE.",
+      "example": "n100,SSE100 cho ℓ≈−141,8938533205.|n100,SSE100 give ℓ≈−141.8938533205.",
+      "trap": "Normal-likelihood assumption/conventions cần nêu; robust SE không tự thay Gaussian likelihood thành một likelihood đúng khác.|State normal-likelihood assumptions/conventions; robust SE does not automatically supply another correct likelihood.",
       "c": "quantitative",
       "u": "l2-multiple-regression-foundations"
     }
@@ -511,6 +655,198 @@
       "correct": 2,
       "explanation": "Quy tắc suy luận đã chọn cho kết luận có điều kiện; không reject khác chứng minh null.|The chosen rule gives a conditional conclusion; non-rejection is not proof of the null.",
       "type": "application"
+    },
+    {
+      "id": "l2mr-q25",
+      "question": "SST90,SSE18,intercept OLS. Explained SSR?|SST90,SSE18,intercept OLS. Explained SSR?",
+      "options": [
+        "72|72",
+        "108|108",
+        "5|5"
+      ],
+      "correct": 0,
+      "explanation": "Total trừ error SS.|Total less error SS.",
+      "type": "numerical"
+    },
+    {
+      "id": "l2mr-q26",
+      "question": "n12,k2 slopes và intercept. Error df?|n12,k2 slopes and intercept. Error df?",
+      "options": [
+        "10|10",
+        "9|9",
+        "11|11"
+      ],
+      "correct": 1,
+      "explanation": "Trừ2 slopes và1 intercept.|Subtract2 slopes and1 intercept.",
+      "type": "numerical"
+    },
+    {
+      "id": "l2mr-q27",
+      "question": "SSR72,k2. MSR?|SSR72,k2. MSR?",
+      "options": [
+        "8|8",
+        "72|72",
+        "36|36"
+      ],
+      "correct": 2,
+      "explanation": "Regression SS chia regression df.|Regression SS divided by regression df.",
+      "type": "numerical"
+    },
+    {
+      "id": "l2mr-q28",
+      "question": "SSE18,error df9. MSE?|SSE18,error df9. MSE?",
+      "options": [
+        "2|2",
+        "1.5|1.5",
+        "9|9"
+      ],
+      "correct": 0,
+      "explanation": "Residual SS chia residual df.|Residual SS divided by residual df.",
+      "type": "numerical"
+    },
+    {
+      "id": "l2mr-q29",
+      "question": "MSR36,MSE2. Overall F?|MSR36,MSE2. Overall F?",
+      "options": [
+        "4|4",
+        "18|18",
+        "0.0555555556|0.0555555556"
+      ],
+      "correct": 1,
+      "explanation": "Lấy ratio của mean squares.|Take the mean-square ratio.",
+      "type": "numerical"
+    },
+    {
+      "id": "l2mr-q30",
+      "question": "n12,k2,SST90,SSE18. Adjusted R²?|n12,k2,SST90,SSE18. Adjusted R²?",
+      "options": [
+        "0.8|0.8",
+        "0.777777777778|0.777777777778",
+        "0.755555555556|0.755555555556"
+      ],
+      "correct": 2,
+      "explanation": "Một trừ error MS chia total centered MS.|One minus error MS divided by total centered MS.",
+      "type": "numerical"
+    },
+    {
+      "id": "l2mr-q31",
+      "question": "Residual MSE2. SEE?|Residual MSE2. SEE?",
+      "options": [
+        "1.4142135623730951|1.4142135623730951",
+        "2|2",
+        "4|4"
+      ],
+      "correct": 0,
+      "explanation": "SEE là căn MSE,đơn vị outcome.|SEE is square-root MSE,in outcome units.",
+      "type": "numerical"
+    },
+    {
+      "id": "l2mr-q32",
+      "question": "Same Gaussian n100,SSEA100,SSEB97,pA2,pB3. ΔAIC B−A?|Same Gaussian n100,SSEA100,SSEB97,pA2,pB3. ΔAIC B−A?",
+      "options": [
+        "1.04592074847|1.04592074847",
+        "-1.0459207484708575|-1.0459207484708575",
+        "-3.04592074847|-3.04592074847"
+      ],
+      "correct": 1,
+      "explanation": "Likelihood improvement trừ penalty gain tạo chênh âm cho AIC.|The fit improvement relative to the added penalty gives a negative AIC difference.",
+      "type": "numerical"
+    },
+    {
+      "id": "l2mr-q33",
+      "question": "Cùng case,natural log. ΔBIC B−A?|Same case,natural log. ΔBIC B−A?",
+      "options": [
+        "-1.55924943752|-1.55924943752",
+        "-1.04592074847|-1.04592074847",
+        "1.5592494375172343|1.5592494375172343"
+      ],
+      "correct": 2,
+      "explanation": "BIC dùng penalty ln100 cho parameter thêm.|BIC penalizes the added parameter by ln100.",
+      "type": "numerical"
+    },
+    {
+      "id": "l2mr-q34",
+      "question": "Gaussian OLS n100,SSE100,variance MLE SSE/n. Maximized ℓ?|Gaussian OLS n100,SSE100,variance MLE SSE/n. Maximized ℓ?",
+      "options": [
+        "-141.89385332046726|-141.89385332046726",
+        "-100|-100",
+        "141.893853320467|141.893853320467"
+      ],
+      "correct": 0,
+      "explanation": "Dùng full Gaussian likelihood với natural logs.|Use the full Gaussian likelihood with natural logs.",
+      "type": "numerical"
+    },
+    {
+      "id": "l2mr-q35",
+      "question": "ℓA≈−141,893853320467,pA2 không variance. AIC_A?|ℓA≈−141.893853320467,pA2 excluding variance. AIC_A?",
+      "options": [
+        "283.787706640935|283.787706640935",
+        "287.787706640935|287.787706640935",
+        "289.787706640935|289.787706640935"
+      ],
+      "correct": 1,
+      "explanation": "Âm2 lần log-likelihood cộng2p.|Negative twice log-likelihood plus2p.",
+      "type": "numerical"
+    },
+    {
+      "id": "l2mr-q36",
+      "question": "Cùng A,n100. BIC_A?|Same A,n100. BIC_A?",
+      "options": [
+        "287.787706640935|287.787706640935",
+        "297.603217198899|297.603217198899",
+        "292.998047012911|292.998047012911"
+      ],
+      "correct": 2,
+      "explanation": "Penalty là p ln n,không2p.|Penalty is p ln n,rather than2p.",
+      "type": "numerical"
+    },
+    {
+      "id": "l2mr-q37",
+      "question": "Fan residuals nhưng conditional mean/exogeneity còn hợp lý. Bước nào có điều kiện phù hợp?|Fan residuals with a plausible conditional mean/exogeneity. Which conditional step is appropriate?",
+      "options": [
+        "Kiểm variance và cân nhắc HC cho inference,cùng holdout/source checks|Check variance and consider HC for inference alongside holdout/source checks",
+        "Đổi SE sẽ tự sửa mọi mean specification|Changing SE automatically repairs every mean specification",
+        "Xóa các residual lớn để giữ classical F|Delete large residuals to preserve classical F"
+      ],
+      "correct": 0,
+      "explanation": "HC sửa covariance chứ không tự sửa mean hay dữ liệu.|HC changes covariance,not automatically the mean or data.",
+      "type": "application"
+    },
+    {
+      "id": "l2mr-q38",
+      "question": "Residuals sum zero và trực giao fitted values nhưng plot chữ U. Kết luận?|Residuals sum to zero and are orthogonal to fitted values but form a U-shape. Conclusion?",
+      "options": [
+        "OLS identities đủ để xác nhận model|OLS identities suffice for validation",
+        "Vẫn cần kiểm functional form và conditional mean|Functional form and conditional mean still need checks",
+        "Chữ U chứng minh variance constant|The U-shape proves constant variance"
+      ],
+      "correct": 1,
+      "explanation": "OLS normal equations có thể đúng dù conditional mean bị đặc tả sai.|OLS normal equations can hold despite conditional-mean misspecification.",
+      "type": "application"
+    },
+    {
+      "id": "l2mr-q39",
+      "question": "Cùng n và likelihood convention,thêm variance parameter đồng nhất vào A/B. Ảnh hưởng ranking?|Same n and likelihood convention,consistently include variance in both parameter counts. Ranking effect?",
+      "options": [
+        "AIC luôn đổi winner vì thêm2 chỉ cho B|AIC always changes winner because2 is added only to B",
+        "BIC tự thành một p-value|BIC becomes a p-value",
+        "Absolute scores đổi nhưng ranking A/B giữ nguyên|Absolute scores shift but A/B rankings remain"
+      ],
+      "correct": 2,
+      "explanation": "Cùng cộng constant penalty cho mọi model khi n giống nhau.|The same penalty constant is added to all models at common n.",
+      "type": "application"
+    },
+    {
+      "id": "l2mr-q40",
+      "question": "AIC chọn B nhưng matched validation RMSE_A1,RMSE_B√2 chỉ4errors,final test chưa xem. Kế hoạch?|AIC favors B but matched validation RMSE_A1,RMSE_B√2 on only4errors;final test unseen. Plan?",
+      "options": [
+        "Có thể chọn A provisional,ghi uncertainty và khóa pipeline trước final test|Provisionally favor A,record uncertainty and freeze the pipeline before final testing",
+        "A chắc thắng mọi regime vì RMSE nhỏ hơn|A must win every regime because RMSE is smaller",
+        "Chọn lại theo final test mỗi lần cho tới khi B thắng|Retune on the final test until B wins"
+      ],
+      "correct": 0,
+      "explanation": "Không có future guarantee hoặc significance từ bốn errors.|Four errors establish neither a future guarantee nor significance.",
+      "type": "application"
     }
   ],
   "refs": [
@@ -537,10 +873,277 @@
     [
       "Penn State STAT501 · transformations; statistical background",
       "https://online.stat.psu.edu/stat501/Lesson09"
+    ],
+    [
+      "NIST · residual diagnostics background",
+      "https://www.itl.nist.gov/div898/handbook/pri/section2/pri24.htm"
+    ],
+    [
+      "statsmodels · Gaussian OLS AIC convention",
+      "https://www.statsmodels.org/stable/generated/statsmodels.regression.linear_model.OLSResults.aic.html"
+    ],
+    [
+      "statsmodels · BIC convention",
+      "https://www.statsmodels.org/stable/generated/statsmodels.regression.linear_model.OLSResults.bic.html"
+    ],
+    [
+      "statsmodels · include/exclude variance parameter",
+      "https://www.statsmodels.org/stable/generated/statsmodels.regression.linear_model.OLSResults.info_criteria.html"
     ]
-  ]
+  ],
+  "visuals": [
+    {
+      "id": "A",
+      "title": "A · Độ rộng khá đều|A · Roughly even spread",
+      "xLabel": "Fitted outcome",
+      "points": [
+        [
+          1,
+          -0.8
+        ],
+        [
+          1,
+          0.8
+        ],
+        [
+          2,
+          -0.6
+        ],
+        [
+          2,
+          0.6
+        ],
+        [
+          3,
+          -1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          4,
+          -0.7
+        ],
+        [
+          4,
+          0.7
+        ],
+        [
+          5,
+          -0.9
+        ],
+        [
+          5,
+          0.9
+        ]
+      ],
+      "caption": "Không thấy pattern rõ không chứng minh mọi giả định.|No obvious pattern does not establish every assumption."
+    },
+    {
+      "id": "B",
+      "title": "B · Hình quạt|B · Fan shape",
+      "xLabel": "Fitted outcome",
+      "points": [
+        [
+          1,
+          -0.25
+        ],
+        [
+          1,
+          0.25
+        ],
+        [
+          2,
+          -0.5
+        ],
+        [
+          2,
+          0.5
+        ],
+        [
+          3,
+          -1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          4,
+          -1.5
+        ],
+        [
+          4,
+          1.5
+        ],
+        [
+          5,
+          -2
+        ],
+        [
+          5,
+          2
+        ]
+      ],
+      "caption": "Cần kiểm variance và mean specification riêng.|Assess variance and mean specification separately."
+    },
+    {
+      "id": "C",
+      "title": "C · Đường cong|C · Curvature",
+      "xLabel": "Fitted outcome",
+      "points": [
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          -1
+        ],
+        [
+          3,
+          -2
+        ],
+        [
+          4,
+          -1
+        ],
+        [
+          5,
+          2
+        ]
+      ],
+      "caption": "Zero sum/orthogonality vẫn đi cùng curvature.|Zero sum/orthogonality can coexist with curvature."
+    },
+    {
+      "id": "D",
+      "title": "D · Chuỗi cùng dấu|D · Same-sign runs",
+      "xLabel": "Time order",
+      "points": [
+        [
+          1,
+          -1
+        ],
+        [
+          2,
+          -1
+        ],
+        [
+          3,
+          -1
+        ],
+        [
+          4,
+          1
+        ],
+        [
+          5,
+          1
+        ],
+        [
+          6,
+          1
+        ],
+        [
+          7,
+          -1
+        ],
+        [
+          8,
+          -1
+        ],
+        [
+          9,
+          1
+        ],
+        [
+          10,
+          1
+        ]
+      ],
+      "caption": "Thứ tự thời gian cần diagnostic phù hợp,không chỉ HC.|Time order needs suitable diagnostics,not HC alone."
+    }
+  ],
+  "anova": {
+    "headers": [
+      "Nguồn|Source",
+      "SS|SS",
+      "df|df",
+      "MS|MS",
+      "F|F"
+    ],
+    "rows": [
+      [
+        "Regression|Regression",
+        "72",
+        "2",
+        "36",
+        "18"
+      ],
+      [
+        "Error|Error",
+        "18",
+        "9",
+        "2",
+        "—"
+      ],
+      [
+        "Total|Total",
+        "90",
+        "11",
+        "—",
+        "—"
+      ]
+    ]
+  },
+  "comparison": {
+    "headers": [
+      "Model|Model",
+      "n|n",
+      "p|p",
+      "SSE|SSE",
+      "ℓ|ℓ",
+      "AIC|AIC",
+      "BIC|BIC"
+    ],
+    "rows": [
+      [
+        "A",
+        "100",
+        "2",
+        "100",
+        "-141.893853",
+        "287.787707",
+        "292.998047"
+      ],
+      [
+        "B",
+        "100",
+        "3",
+        "97",
+        "-140.370893",
+        "286.741786",
+        "294.557296"
+      ]
+    ]
+  }
 };
-const b=window.CFA_TEXTBOOK,keys=D.refs.map((r,i)=>{const k='l2mr-ref'+i;b.sources[k]=r;return k;});const first=D.cases[0];b.chapters.quantitative[D.id]={title:D.title,sections:D.sections,worked:{facts:first.facts,answer:first.answer},workedExamples:D.cases.slice(1),question:'Viết memo quyết định dùng mô hình, cần bằng chứng gì và khi nào dừng?|Write a model-use memo: evidence needed and stop conditions?',answer:D.cases[2].answer,practice:D.questions,formulaRows:D.formulas,refs:keys};
+function renderSection(id){
+const lang=window.CFA_STUDY_CONTEXT?.lang||window.document?.documentElement?.lang||'vi',tr=s=>String(s).split('|')[lang==='en'?1:0]??String(s).split('|')[0],esc=s=>String(s??'').replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;').replaceAll("'",'&#39;');
+const table=(data,label)=>'<div class="textbook-table-wrap"><table aria-label="'+esc(tr(label))+'"><thead><tr>'+data.headers.map(h=>'<th scope="col">'+esc(tr(h))+'</th>').join('')+'</tr></thead><tbody>'+data.rows.map(row=>'<tr>'+row.map((v,i)=>i?'<td>'+esc(tr(v))+'</td>':'<th scope="row">'+esc(tr(v))+'</th>').join('')+'</tr>').join('')+'</tbody></table></div>';
+if(id==='l2mr-s15')return table(D.anova,'Bảng ANOVA giả lập|Synthetic ANOVA table');
+if(id==='l2mr-s17')return table(D.comparison,'So model cùng dữ liệu|Same-data model comparison');
+if(id!=='l2mr-s13')return '';
+return '<div data-regression-plots="111" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:16px">'+D.visuals.map(v=>{
+const maxX=Math.max(...v.points.map(p=>p[0])),X=x=>52+(x-1)/(maxX-1)*340,Y=y=>112-y*36,title='l2mr-plot-'+v.id+'-'+lang;
+const points=v.points.map(([x,y])=>'<circle cx="'+X(x).toFixed(2)+'" cy="'+Y(y).toFixed(2)+'" r="4" fill="currentColor"/>').join('');
+const ticks=[1,maxX].map(x=>'<text x="'+X(x)+'" y="211" text-anchor="middle">'+x+'</text>').join('');
+return '<figure style="margin:0;padding:12px;border:1px solid #d4d4d8;border-radius:8px;min-width:0"><figcaption><strong>'+esc(tr(v.title))+'</strong></figcaption><svg role="img" aria-labelledby="'+title+'" viewBox="0 0 420 245" style="display:block;width:100%;height:auto;color:#18181b;font:12px Arial,sans-serif"><title id="'+title+'">'+esc(tr(v.title))+'; '+esc(tr(v.caption))+'</title><line x1="52" x2="392" y1="198" y2="198" stroke="#71717a"/><line x1="52" x2="52" y1="24" y2="198" stroke="#71717a"/><line x1="52" x2="392" y1="112" y2="112" stroke="#71717a" stroke-dasharray="4 4"/>'+[-2,0,2].map(y=>'<text x="44" y="'+(Y(y)+4)+'" text-anchor="end">'+y+'</text>').join('')+ticks+points+'<text x="222" y="235" text-anchor="middle">'+esc(v.xLabel==='Time order'?tr('Thứ tự thời gian|Time order'):tr('Giá trị fitted (đơn vị outcome)|Fitted value (outcome units)'))+'</text><text x="15" y="112" text-anchor="middle" transform="rotate(-90 15 112)">'+esc(tr('Residual|Residual'))+'</text></svg><p>'+esc(tr(v.caption))+'</p></figure>';
+}).join('')+'</div><p>'+esc(tr('Điểm giả lập tự tạo để học pattern; không phải kiểm định hoặc dữ liệu doanh nghiệp thật.|Original synthetic teaching points; not tests or real issuer data.'))+'</p>';
+}
+
+const b=window.CFA_TEXTBOOK,keys=D.refs.map((r,i)=>{const k='l2mr-ref'+i;b.sources[k]=r;return k;});const first=D.cases[0];b.chapters.quantitative[D.id]={title:D.title,sections:D.sections,renderSection,worked:{facts:first.facts,answer:first.answer},workedExamples:D.cases.slice(1),question:'Viết memo quyết định dùng mô hình, cần bằng chứng gì và khi nào dừng?|Write a model-use memo: evidence needed and stop conditions?',answer:D.cases[2].answer,practice:D.questions,formulaRows:D.formulas,refs:keys};
 (window.CFA_ADDITIONAL_UNITS??=[]).push({course:'quantitative',unit:{id:D.id,levels:['II'],title:D.title,lead:'Bài Level II đang phát triển: hồi quy có điều kiện, fit, kiểm định chung và chẩn đoán; phạm vi2027 còn chờ đối chiếu.|Level II development: conditional regression, fit, joint tests and diagnostics; 2027 scope mapping remains pending.',points:D.sections.map(s=>s.title),caseTitle:first.title,caseFacts:first.facts,caseQuestion:b.chapters.quantitative[D.id].question,solution:first.answer,source:D.refs[0][1]}});
 function attachFormulas(){const rows=window.CFA_FORMULA_DATA?.rows;if(!rows)return;for(const f of D.formulas)if(!rows.some(r=>r.id===f.id))rows.push(f);}
-window.CFA_LEVEL2_REGRESSION={data:D,attachFormulas};})();
+window.CFA_LEVEL2_REGRESSION={data:D,attachFormulas,renderSection};})();

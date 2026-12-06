@@ -1,6 +1,6 @@
 {
-  "batch": 110,
-  "checkedOn": "2026-12-05",
+  "batch": 111,
+  "checkedOn": "2026-12-06",
   "level": "II",
   "course": "quantitative",
   "scope": "Internal reconciliation of four original LevelII development units against seven retrieved2026 CFA refresher families. Groups are original review categories,not verbatim LOS,not one-to-one official outcomes,not an exhaustive audit of legacy lessons or the whole LevelII curriculum.",
@@ -72,8 +72,8 @@
     {
       "id": "l2-multiple-regression-foundations",
       "title": "Hồi quy nhiều biến|Multiple regression",
-      "present": "Hệ số có điều kiện, R²/SEE, joint F, HC/HAC và VIF đã có ví dụ và quiz.|Conditional coefficients, R²/SEE, joint F, HC/HAC and VIF have worked examples and quizzes.",
-      "next": "Cần bài đọc residual plots, bảng ANOVA đầy đủ và so model bằng AIC/BIC trên cùng dữ liệu.|Needs residual-plot exercises, complete ANOVA output and same-data AIC/BIC comparisons.",
+      "present": "Đã có hệ số, joint F, HC/HAC, VIF; nay thêm residual plots, bảng ANOVA và so AIC/BIC cùng dữ liệu.|Includes coefficients,joint F,HC/HAC,VIF;now adds residual plots,full ANOVA and same-data AIC/BIC comparison.",
+      "next": "Tiếp tục củng cố output/inference và validation; ví dụ phát triển không xác nhận đủ LOS năm thi.|Continue output/inference and validation practice;development examples do not establish complete exam-year outcomes.",
       "sourceFamilies": [
         "basics",
         "fit",
@@ -153,43 +153,61 @@
       "id": "reg-assumptions",
       "family": "basics",
       "title": "Giả định và đọc residual plots|Assumptions and residual plots",
-      "status": "partial",
+      "status": "worked-evidence",
       "unit": "l2-multiple-regression-foundations",
       "evidence": {
         "sections": [
           "l2mr-s3",
-          "l2mr-s6"
+          "l2mr-s6",
+          "l2mr-s13",
+          "l2mr-s14"
         ],
         "questions": [
-          "l2mr-q10"
+          "l2mr-q10",
+          "l2mr-q37",
+          "l2mr-q38"
         ],
         "formulas": []
       },
-      "remaining": "Chưa có bộ residual plots để người học tự chẩn đoán.|No dedicated residual-plot diagnostic exercise."
+      "remaining": ""
     },
     {
       "id": "reg-output",
       "family": "fit",
       "title": "Bảng ANOVA và so độ khớp|ANOVA output and fit comparisons",
-      "status": "partial",
+      "status": "worked-evidence",
       "unit": "l2-multiple-regression-foundations",
       "evidence": {
         "sections": [
-          "l2mr-s4"
+          "l2mr-s4",
+          "l2mr-s15",
+          "l2mr-s16",
+          "l2mr-s17",
+          "l2mr-s18"
         ],
         "questions": [
           "l2mr-q02",
           "l2mr-q03",
           "l2mr-q04",
-          "l2mr-q05"
+          "l2mr-q05",
+          "l2mr-q25",
+          "l2mr-q29",
+          "l2mr-q32",
+          "l2mr-q33",
+          "l2mr-q39",
+          "l2mr-q40"
         ],
         "formulas": [
           "l2mr-r2",
           "l2mr-adjusted",
-          "l2mr-see"
+          "l2mr-see",
+          "l2mr-anova-msr",
+          "l2mr-anova-mse",
+          "l2mr-aic",
+          "l2mr-bic"
         ]
       },
-      "remaining": "Mới có các số tóm tắt; thiếu bảng output đầy đủ và case AIC/BIC từ summary nguồn.|Summary numbers exist; full output and a source-summary AIC/BIC case remain."
+      "remaining": ""
     },
     {
       "id": "reg-joint",
@@ -743,19 +761,15 @@
     "intro-only": "Only framing is present;dedicated applied teaching remains."
   },
   "counts": {
-    "worked-evidence": 19,
-    "partial": 8,
+    "worked-evidence": 21,
+    "partial": 6,
     "intro-only": 1
   },
   "priorities": [
     {
-      "id": "regression-output",
-      "focus": "Residual plots,complete ANOVA and comparable AIC/BIC output",
-      "nextBatch": 111
-    },
-    {
       "id": "time-series-depth",
-      "focus": "Multi-lag AR forecasting and dated instability diagnostics"
+      "focus": "Multi-lag AR forecasting and dated instability diagnostics",
+      "nextBatch": 112
     },
     {
       "id": "ml-data-depth",

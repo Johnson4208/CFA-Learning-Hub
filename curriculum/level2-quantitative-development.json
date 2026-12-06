@@ -1,6 +1,6 @@
 {
-  "batch": 101,
-  "checkedOn": "2026-12-05",
+  "batch": 111,
+  "checkedOn": "2026-12-06",
   "level": "II",
   "official2027OutcomeMapping": "pending-source-verification",
   "scope": "One original expanded Level II development lesson; not a verified 2027 official module/LOS mapping or complete Quantitative course.",
@@ -13,7 +13,11 @@
     "https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/model-misspecification",
     "https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/extensions-multiple-regression",
     "https://www.statsmodels.org/stable/generated/statsmodels.regression.linear_model.OLSResults.get_robustcov_results.html",
-    "https://online.stat.psu.edu/stat501/Lesson09"
+    "https://online.stat.psu.edu/stat501/Lesson09",
+    "https://www.itl.nist.gov/div898/handbook/pri/section2/pri24.htm",
+    "https://www.statsmodels.org/stable/generated/statsmodels.regression.linear_model.OLSResults.aic.html",
+    "https://www.statsmodels.org/stable/generated/statsmodels.regression.linear_model.OLSResults.bic.html",
+    "https://www.statsmodels.org/stable/generated/statsmodels.regression.linear_model.OLSResults.info_criteria.html"
   ],
   "originalTeachingObjectives": [
     "Specify a conditional investment regression with explicit units and information dates.",
@@ -22,11 +26,11 @@
     "Write a diagnostic and out-of-sample validation plan before relying on a model."
   ],
   "inventory": {
-    "explanatorySections": 12,
-    "formulas": 11,
-    "cases": 7,
-    "questions": 24,
-    "numericalQuestions": 16,
+    "explanatorySections": 18,
+    "formulas": 20,
+    "cases": 11,
+    "questions": 40,
+    "numericalQuestions": 28,
     "verified2027OfficialOutcomes": 0
   },
   "numericAnchors": {
@@ -51,11 +55,32 @@
     "logLevelExactChangePercent": 8.328706767495863,
     "indicatorGroupSlope": 1.5,
     "indicatorGroupPrediction": 6.5,
-    "logNormalMean": 104.08107741923882
+    "logNormalMean": 104.08107741923882,
+    "anovaN": 12,
+    "anovaK": 2,
+    "anovaSST": 90,
+    "anovaSSE": 18,
+    "anovaSSR": 72,
+    "anovaResidualDF": 9,
+    "anovaMSR": 36,
+    "anovaMSE": 2,
+    "anovaF": 18,
+    "anovaAdjusted": 0.7555555555555555,
+    "anovaSEE": 1.4142135623730951,
+    "selectionN": 100,
+    "selectionSSEA": 100,
+    "selectionSSEB": 97,
+    "selectionMeanPA": 2,
+    "selectionMeanPB": 3,
+    "deltaAIC": -1.0459207484708575,
+    "deltaBIC": 1.5592494375172343,
+    "logLikelihoodA": -141.89385332046726,
+    "aicA": 287.7877066409345,
+    "bicA": 292.9980470129107
   },
-  "assumptions": "Intercept model, identical samples/targets for nested comparison, classical inference assumptions where F formulas are used. No rejection decision without alpha/critical value/p-value; no causal claim or future-performance guarantee from fit. HC/HAC changes covariance inference rather than repairing endogeneity; robust SE need not increase. Log-mean example explicitly assumes mean-zero normal log errors and constant conditional variance. Exercise critical value2.1 is supplied, not a universal robust cutoff.",
+  "assumptions": "Intercept model, identical samples/targets for nested comparison, classical inference assumptions where F formulas are used. No rejection decision without alpha/critical value/p-value; no causal claim or future-performance guarantee from fit. HC/HAC changes covariance inference rather than repairing endogeneity; robust SE need not increase. Log-mean example explicitly assumes mean-zero normal log errors and constant conditional variance. Exercise critical value2.1 is supplied, not a universal robust cutoff. Batch111 plots are original synthetic teaching points,not diagnostic tests or real issuer data. Panels A/B/C satisfy intercept OLS residual zero-sum/orthogonality while patterns differ. ANOVA n12 example and selection n100 example are separate. Classical critical4.26 is exercise-supplied for2/9df,not universal. Gaussian selection uses natural-log likelihood with MLE variance SSE/n and p counting mean coefficients/intercept but not variance,matching documented convention;consistent variance inclusion shifts all scores without changing common-n ranks. Validation four-error case is development validation,not final testing.",
   "integration": "Additive separate lesson, not registered as a verified current-year Level I module. Lookup metadata is II-only. Existing course map shares I/II units; this lesson explicitly labels Level II in its title and does not silently relabel legacy lessons. Existing LevelI inventory remains67/216.",
   "academic": "not-independently-reviewed",
-  "next": "Batch102 continuation completed as a separate lesson; see curriculum/level2-logistic-development.json. NextBatch103: time-series development with current official scope verification still pending.",
+  "next": "Batch112: multi-lag AR forecasting and dated coefficient-instability examples in the existing time-series lesson;2027 scope gate remains open.",
   "sourceAccess": "2026 primary refresher summaries and covariance documentation inspected. Official LevelII parent rechecked 5 December 2026; 2027 outline target media/65186/edit still inaccessible through retrieval. Transformation teaching uses Penn State primary course notes; no verified2027 official outcome credit."
 }
