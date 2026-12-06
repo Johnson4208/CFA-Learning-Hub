@@ -18,19 +18,26 @@ function assetFor(def,key){return def?.assets?.environments?.[key]||def?.assets?
 // Keep selected cover art as the scene fallback, and avoid enlarging low-resolution legacy scenes.
 function refineSceneImage(host,def,src){
  const img=host.querySelector('.dl2-scene-image'),hero=def?.assets?.hero;
- if(!img||!hero||hero===src)return;
- let tried=false;
- const fallback=()=>{if(!tried&&img.isConnected){tried=true;img.src=hero}};
+ if(!img)return;
+ let tried=!hero||src===hero;
+ const fallback=()=>{
+  if(!img.isConnected)return;
+  if(!tried&&hero){tried=true;img.src=hero;return}
+  img.remove();
+  host.querySelector('.dl2-scene')?.classList.add('dl2-scene-image-fallback');
+ };
  const check=()=>{
-  if(tried||!img.isConnected)return;
+  if(!img.isConnected)return;
   if(!img.naturalWidth){fallback();return}
   if(img.naturalWidth>=800&&img.naturalHeight>=450)return;
+  if(tried||!hero)return;
   const w=img.naturalWidth,h=img.naturalHeight,probe=new Image();
-  probe.onload=()=>{if(img.isConnected&&!tried&&probe.naturalWidth>=w&&probe.naturalHeight>=h&&probe.naturalWidth*probe.naturalHeight>w*h){fallback()}};
+  tried=true;
+  probe.onload=()=>{if(img.isConnected&&probe.naturalWidth>=w&&probe.naturalHeight>=h&&probe.naturalWidth*probe.naturalHeight>w*h)img.src=hero};
   probe.src=hero;
  };
  img.addEventListener('load',check);
- img.addEventListener('error',fallback,{once:true});
+ img.addEventListener('error',fallback);
  if(img.complete)check();
 }
 function preloadAsset(src){if(!src)return Promise.resolve(null);if(assetCache.has(src))return assetCache.get(src);const p=new Promise(resolve=>{const i=new Image();i.decoding='async';i.onload=()=>Promise.resolve(i.decode?.()).catch(()=>{}).finally(()=>resolve(src));i.onerror=()=>resolve(null);i.src=src});assetCache.set(src,p);return p}
