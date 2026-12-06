@@ -22,3 +22,7 @@ For future image additions, record the source or generation method, date, prompt
 ## Visual direction update — 2026-12-07
 
 Seven finance-focused covers were regenerated after review: CLO, leveraged buyout, mortgage securitization, credit basis trade, debt restructuring, convertible capital, and private-credit liquidity. These scenes now focus on realistic committee rooms and trader conversations, with restrained paperwork and no dominant charts, floating indicators, or holographic market graphics.
+
+## Visual diversity refresh — 2026-12-07
+
+All 28 case covers (cases 2–29) were regenerated as original AI imagery from written scene descriptions, with no Pinterest or other source photographs used as references. The updated art direction varies by case: several covers use black-and-white documentary photography, while others use restrained warm/cool palettes and realistic industry settings. Case 11 now depicts electrical-grid infrastructure and utility engineers. Covers use cache-busting version `20261207-diverse1`.
