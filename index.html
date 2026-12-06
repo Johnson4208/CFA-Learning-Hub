@@ -1407,7 +1407,7 @@ function openEconomicResearch(reset=false){
  economicResearchLoading.then(render).catch(()=>{el.textContent=state.lang==='vi'?'Không tải được nghiên cứu. Hãy mở lại tab.':'Research could not load. Reopen the tab to retry.'});
 }
 
-    function switchTab(tab) {
+    function switchTab(tab,preserveQuizState=false) {
       // Release the Decision Lab viewport when leaving Quiz; saved case progress remains untouched.
       const quizView=document.getElementById('view-quiz');
       const leavingActiveCase=tab!=='quiz'&&quizView&&!quizView.classList.contains('hidden')&&!!quizView.querySelector('.dl2-active');
@@ -1447,7 +1447,7 @@ function openEconomicResearch(reset=false){
       }
 
       document.querySelectorAll('.m-nav-btn').forEach(b=>b.setAttribute('aria-current',b.id==='m-tab-'+tab?'page':'false'));
-      if (tab === 'quiz') renderQuizView();
+      if (tab === 'quiz') {if(!preserveQuizState&&quizMode==='lesson')window.CFA_LESSON_REVIEW?.showCatalog(studyLevel);renderQuizView();}
       if (tab === 'flashcards') renderFlashcardView();
       if (tab === 'notes') renderNotesList();
       if (tab === 'formulas') renderFormulaList();
@@ -2113,7 +2113,7 @@ let quizMode='lesson';
 function setQuizMode(mode){
   quizMode=validQuizMode(mode);
 }
-window.openCourseLessonQuiz=(courseId,unitId)=>{closeLosDrawer();setQuizMode('lesson');window.CFA_LESSON_REVIEW?.select(courseId,unitId,studyLevel);switchTab('quiz')};
+window.openCourseLessonQuiz=(courseId,unitId)=>{closeLosDrawer();setQuizMode('lesson');window.CFA_LESSON_REVIEW?.select(courseId,unitId,studyLevel);switchTab('quiz',true)};
 function renderQuizView(){
   const area=byId('view-quiz');
   area.innerHTML='<div class="quiz-switch" role="group" aria-label="'+translated('Chế độ luyện tập|Practice mode')+'"></div><div id="quiz-body" class="space-y-4"></div>';
@@ -2280,7 +2280,7 @@ function setLevel(value){studyLevel=value.split(' ').pop();state.level='LVL '+st
   <script src="level2-concept-sync.js?v=20261206-org114"></script>
   <script src="deep-course.js?v=20261206-org114"></script>
   <script src="curriculum/practice.js?v=20261203-alt07"></script>
-  <script src="lesson-review.js?v=20261206-review1"></script>
+  <script src="lesson-review.js?v=20261207-review2"></script>
   <script src="concept-library.js?v=20261206-org114"></script>
   <script src="concept-preview.js?v=20261129-mobile3"></script>
   <script src="formula-library-data.js?v=20261130-econ2"></script>
