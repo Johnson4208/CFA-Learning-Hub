@@ -97,5 +97,6 @@ function render(target,targetLevel){host=target;level=targetLevel;current=banks(
   if(e.target.name==='lr-answer'){const q=questions(b,r)[r.index];if(choose(b,q.id,Number(e.target.value))){confirmFinish=false;host.querySelector('.lr-finish-confirm')?.remove();const s=summary(b,r);host.querySelector('[data-lr-action="check"]').disabled=false;host.querySelector('#lr-progress-text').textContent=s.answered+'/'+s.total+' '+T('câu đã trả lời|answered');host.querySelector('progress').value=s.answered;host.querySelector('#lr-jump').options[r.index].textContent=T('Câu |Question ')+(r.index+1)+' · '+T('Đã trả lời|Answered');}}
  };
 }
-window.CFA_LESSON_REVIEW={render,select,banks,model:{attempt,summary,choose,check,finish,restart,order}};
+function showCatalog(targetLevel){const s=store();if(s.selected&&targetLevel in s.selected){delete s.selected[targetLevel];save();}return true;}
+window.CFA_LESSON_REVIEW={render,select,showCatalog,banks,model:{attempt,summary,choose,check,finish,restart,order}};
 })();
