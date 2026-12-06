@@ -2,7 +2,7 @@
 (function(){'use strict';if(window.CFA_LEVEL2_TIMESERIES)return;const D={
   "id": "l2-time-series-foundations",
   "level": "II",
-  "batch": 106,
+  "batch": 112,
   "scopeStatus": "2027-official-outcome-mapping-pending",
   "title": "Level II · Chuỗi thời gian, tính dừng và dự báo|Level II · Time series, stationarity and forecasting",
   "sections": [
@@ -75,6 +75,36 @@
       "id": "l2ts-s14",
       "title": "Error correction và memo quyết định|Error correction and the decision memo",
       "text": "Một model error-correction nối biến động ngắn hạn với độ lệch khỏi quan hệ dài hạn. Ví dụ spread S=Y−2−1,5X, quan sát Y154,X100 cho S2. Với conditional mean thay đổi Y là−0,2×S cộng0,5×thay đổi X, scenario ΔX4 cho1,6. Thành phần correction bằng−0,4, không phải−2 hoặc toàn thay đổi1,6. λ âm ở phương trình Y minh họa điều chỉnh khi Y đang cao tương đối, nhưng stability của hệ hai biến còn phụ thuộc phương trình X và các dynamics khác. Một λ âm riêng chưa chứng minh cointegration hoặc thời gian đóng spread. Memo phải phân biệt: diagnostics mean, diagnostics variance, unit-root/cointegration evidence, forecast scenario, execution costs và các trigger dừng model. Chưa đủ evidence thì ghi rõ chưa chọn được winner.|An error-correction model links short-run changes to deviation from a long-run relationship. For spread S=Y−2−1.5X, Y154 and X100 give S2. A conditional mean change in Y of−0.2×S plus0.5×change in X gives1.6 when scenario ΔX4. The correction component is−0.4, neither−2 nor the full1.6 change. Negative λ in the Y equation illustrates adjustment when Y is relatively high, but joint-system stability also depends on the X equation and other dynamics. One negative λ establishes neither cointegration nor a spread-closing time. Separate mean/variance diagnostics, unit-root/cointegration evidence, scenario forecasts, execution costs and stop triggers in the memo. State when the evidence cannot select a winner."
+    },
+    {
+      "id": "l2ts-s15",
+      "title": "AR(p): đọc từng lag trên lịch dữ liệu|AR(p): place each lag on the information calendar",
+      "text": "AR(p) dùng p giá trị quá khứ của cùng target để mô hình hóa conditional mean. Intercept có cùng đơn vị với Y; các lag slopes không có đơn vị nếu tất cả lag cùng đơn vị Y. Trong công thức bên dưới, p là bậc lớn nhất khi dùng đủ lags1 đến p; model chỉ dùng lags1 và4 không giống model dùng đủ bốn lag. Chuỗi tháng phải có lịch đều: thiếu tháng không được nối tháng trước và sau thành hai kỳ liên tiếp. Xác định dữ liệu nào đã công bố tại origin; một lag có ngày quan sát cũ nhưng công bố muộn vẫn có thể chưa biết. Ví dụ riêng của phần này giả định báo cáo doanh thu nội bộ hoàn tất ngay cuối tháng, không có revision; đây không phải giả định chung cho dữ liệu kinh tế. Tại30/09/2026, doanh thu tháng9 là20 triệu và tháng8 là18 triệu. Với intercept2, lag1 bằng0,5 và lag2 bằng0,2, forecast tháng10 là15,6 triệu. Hệ số lag là quan hệ có điều kiện, không phải tác động nhân quả của việc chủ động tăng doanh thu quá khứ. Muốn ước lượng AR(2), các hàng training bắt đầu sau khi có đủ hai lag; so lag orders trên cùng các hàng đủ dữ liệu, không dùng AIC khác sample như đã lưu ý trong bài hồi quy.|AR(p) uses past values of the same target to model its conditional mean. The intercept has Y units; lag slopes are unitless when all lags use the same units. Here p is the highest order with all lags1 through p; selecting only lags1 and4 differs from including four consecutive lags. Missing months must not be compressed into adjacent observations. Publication availability, not just observation date, governs usable inputs. This original example assumes internal monthly revenue is finalized at month-end without revision, unlike many economic releases. At30/09/2026, September revenue is20 million and August is18 million. Intercept2 and slopes0.5/0.2 imply October15.6 million. Conditional lag relationships are not causal effects. AR(2) estimation loses initial rows without two lags; compare lag orders on aligned usable samples."
+    },
+    {
+      "id": "l2ts-s16",
+      "title": "AR(2) ổn định: kiểm hệ số như một hệ|Stable AR(2): assess coefficients jointly",
+      "text": "Không được mở rộng quy tắc AR(1) thành việc kiểm từng slope riêng lẻ. Với causal AR(2) có innovation mean0, variance hữu hạn và không tương quan, điều kiện dừng là: lag2 nằm giữa−1 và1; tổng lag1 và lag2 nhỏ hơn1; lag2 trừ lag1 nhỏ hơn1. Bộ0,5 và0,2 thỏa cả ba; mean dài hạn là2 chia cho0,3, khoảng6,666667 triệu. Bộ0,8 và0,4 có từng hệ số nhỏ hơn1 nhưng tổng1,2, nên không phải stable causal AR(2). Bộ0,8 và0,2 nằm trên biên unit root; mẫu số mean bằng0. Một mẫu số khác0 cũng chưa đủ: không tính−10 từ2 chia cho−0,2 rồi gọi đó là stationary mean của bộ0,8/0,4. Với AR(p) tổng quát, nghiệm của lag polynomial phải ở ngoài unit circle; đừng nhầm với eigenvalues của companion matrix, phải ở trong unit circle. Các điều kiện này nói về model có tham số cố định và innovations phù hợp, không chứng minh coefficients thực tế sẽ không đổi. Nếu tăng trưởng, mùa vụ hoặc break chưa được mô hình hóa, ổn định đại số vẫn chưa đủ để dùng ngân sách.|Do not extend the AR(1) rule to separate slope checks. For causal AR(2) with appropriate zero-mean finite-variance uncorrelated innovations, require lag2 between−1 and1, lag1 plus lag2 below1, and lag2 minus lag1 below1. Slopes0.5/0.2 meet these restrictions and intercept2 implies mean6.666667 million. Slopes0.8/0.4 fail jointly despite each being below1;0.8/0.2 lies on a unit-root boundary. A nonzero mean denominator alone is insufficient:−10 from the unstable example is not a stationary mean. General AR lag-polynomial roots must lie outside the unit circle, while companion-matrix eigenvalues lie inside. Fixed-parameter algebraic stability does not establish stable real-world coefficients or adequate trend/seasonal/break specification."
+    },
+    {
+      "id": "l2ts-s17",
+      "title": "Dự báo nhiều kỳ: thay đúng lag, giữ nguyên origin|Multi-step forecasting: replace the right lag at one origin",
+      "text": "Giữ origin30/09, coefficients2/0,5/0,2 và thông tin20/18. Forecast tháng10 là15,6. Tháng11 dùng forecast tháng10 làm lag1 nhưng tháng9 đã biết làm lag2: kết quả13,8. Tháng12 dùng13,8 và15,6, ra12,02. Bảng lịch bên dưới phân biệt dữ kiện thật đã biết và giá trị dự báo; tuyệt đối không chèn actual tháng10 vào forecast tháng11 được tạo từ30/09. Khi target là tổng doanh thu quý4, point forecast mean là tổng ba conditional means,41,42 triệu trong ví dụ; variance của tổng không bằng tổng ba forecast-error variances nếu chúng tương quan. Đây là forecast theo coefficients cố định, chưa cộng parameter uncertainty. Dự báo có thể tiến về mean khi model stable nhưng mỗi realization vẫn có shocks. Chọn horizon theo quyết định: thanh toán một hóa đơn tháng12 khác chuẩn bị tổng tiền cho cả quý. Không so RMSE một bước của model A với RMSE ba bước của model B rồi tuyên bố A tốt hơn.|Keep the30/09 origin, coefficients2/0.5/0.2 and known values20/18. October is15.6; November uses forecast October and known September to give13.8; December uses13.8/15.6 to give12.02. The calendar distinguishes known observations from forecasts. The quarterly conditional-mean total is41.42 million, but its error variance includes cross-horizon covariances. These are fixed-coefficient forecasts, excluding parameter uncertainty. Stable forecasts can approach a mean while realizations contain shocks. Match the horizon to the cash decision; comparing one-step RMSE with three-step RMSE confounds model and task."
+    },
+    {
+      "id": "l2ts-s18",
+      "title": "Shock lan truyền và forecast cập nhật|Shock propagation and an updated forecast",
+      "text": "Đặt innovation variance là4 triệu bình phương, shocks tương lai có conditional mean0, cùng conditional variance4 và không tương quan theo model. Sai số một bước là innovation mới. Sai số hai bước còn chứa0,5 lần shock bước1; sai số ba bước chứa0,5 lần shock bước2 và0,45 lần shock bước1, vì0,45 bằng0,5 bình phương cộng0,2. Vì vậy các forecast-error variances lần lượt4;5;5,81. Không dùng ARCH variance của một innovation tương lai thay cho variance của forecast error đã tích lũy. Đây là bất định do shocks dưới model đã biết, không phải intervals đã hiệu chuẩn; cần thêm phân phối/ước lượng hoặc simulation phù hợp để tạo interval. Khi31/10 thực sự có doanh thu16, updated forecast tháng11 dùng16 và20, ra14, cao hơn original13,8 đúng0,2 triệu. Sai số forecast tháng10 là0,4, nhân lag1 slope0,5 tạo revision0,2 nếu giữ nguyên coefficients. Nếu refit coefficients hoặc sửa dữ liệu, revision còn có các thành phần khác. Không thay số14 vào hồ sơ forecast cũ để làm backtest trông tốt hơn.|Assume future innovations have conditional mean0, constant conditional variance4 million-squared and the maintained unpredictability conditions. Two-step error carries0.5 of the first shock; three-step error carries0.5 of the second and0.45 of the first, because0.45 equals0.5 squared plus0.2. Error variances are4,5 and5.81. They are not future-date ARCH innovation variances or already calibrated intervals. Parameter uncertainty is excluded. If October actual16 becomes available on31/10, the updated November forecast is14 rather than the original13.8: a0.2 revision from0.5 times October surprise0.4. Re-estimation or revisions can add other effects. Preserve the original forecast log; never overwrite it with later information."
+    },
+    {
+      "id": "l2ts-s19",
+      "title": "Đọc hệ số theo ngày: drift, break hay cửa sổ khác?|Dated coefficients: drift, break or a different window?",
+      "text": "Case riêng trong bảng snapshot dùng cùng target doanh thu triệu, AR(2), không trend và không seasonal dummy. Tại30/06, expanding A có intercept2 và slopes0,5/0,2; tại30/09, A là3 và0,4/0,2, còn rolling B là6 và0,2/0,1. Mỗi bộ là output được cung cấp cho bài tập, không được fit từ bốn forecasts ở bảng đánh giá. Các hàng khác origin và sample: sự khác nhau có thể do thông tin mới, estimation noise, thay đổi cửa sổ hoặc cơ chế kinh doanh. Không có covariance/SE hoặc kiểm định joint ổn định được cung cấp, nên không kết luận structural break có ý nghĩa thống kê hay xác định một tháng break. Khoảng tin cậy riêng từng slope nếu có cũng không thay một kiểm định joint phù hợp. CUSUM hoặc kiểm định instability khác chỉ được đọc với assumptions và cách hiệu chỉnh đúng; không tự đặt p-value từ chênh slopes. Để chẩn đoán, kiểm dữ liệu/vintage và đối chiếu cùng target/specification; so expanding và rolling tại cùng origin; xem residuals theo lịch; kiểm bằng thiết kế định trước hoặc công cụ phù hợp dynamic errors. Window B phản ứng nhanh nhưng ít quan sát hơn; A giữ thông tin dài hơn nhưng có thể mang regime cũ. Chọn cửa sổ tối ưu sau khi nhìn hết kết quả rồi báo như đã định trước là selection bias.|The separate dated snapshot case uses revenue in millions and AR(2) without trends or seasonal indicators. Expanding A changes from intercept/slopes2/0.5/0.2 at30/06 to3/0.4/0.2 at30/09; rolling B at30/09 is6/0.2/0.1. Supplied coefficients are not estimated from four evaluation forecasts. Different origins and samples confound new information, noise, window changes and genuine drift/breaks. No covariance estimates or joint stability-test output are supplied, so neither a significant break nor its date is established. Separate slope intervals do not replace an appropriate joint test. CUSUM requires valid assumptions/calibration; slope differences do not supply its p-value. Audit vintages/specifications, compare windows at common origins and inspect dated errors before inference. B adapts with less data; A retains history that may contain an old regime. Choosing a window after inspecting all outcomes introduces selection risk."
+    },
+    {
+      "id": "l2ts-s20",
+      "title": "Phê duyệt chính sách forecast bằng log theo origin|Approve a forecast policy using origin-stamped records",
+      "text": "Bảng log dưới là bốn forecasts một bước được lưu trước khi actual xuất hiện, do hai chính sách refit chỉ dùng training đến origin tương ứng; cả preprocessing và chọn lag/cửa sổ đều phải tuân theo hạn thông tin. Bốn rows dùng expanding A và rolling B, không áp coefficients30/09 ngược về tháng6. Các coefficients cho ba origins đầu không được cung cấp; không tuyên bố đã tái ước lượng chúng từ bảng này. A có squared errors tổng18,96, RMSE khoảng2,177154; B tổng20,64, RMSE2,271563. B có absolute error1 ở ba rows đầu nhưng thiếu dự báo4,2 triệu ở row cuối. A kém ở tháng9 với error3; lời khuyên có trách nhiệm phải giữ cả hai điểm yếu. A thắng RMSE trên mẫu này, không đủ kết luận win có ý nghĩa thống kê hay A sẽ thắng mọi regime. Nếu mục tiêu là dự phòng thanh khoản thì loss bất đối xứng/đuôi thiếu tiền quan trọng hơn chỉ RMSE; positive error ở đây nghĩa forecast doanh thu quá thấp, không tự đồng nghĩa thiếu cash vì còn công nợ/chi phí. Phải định nghĩa cash target riêng. Memo có thể chọn A tạm thời cho mean revenue, giữ B làm challenger, so naive/seasonal benchmark trên thêm origins và final test chưa xem. Ghi ngày review, giới hạn sử dụng và fallback khi dữ liệu lỗi hoặc sai số vượt tolerance đã đặt trước; không đặt tolerance sau khi nhìn errors.|The four one-step forecasts are origin-stamped before actuals and come from refit policies using information through each origin, including preprocessing and window/lag selection. Do not apply September coefficients retrospectively. Earlier coefficients are not provided; this table does not reconstruct their estimation. A has SSE18.96/RMSE2.177154; B has SSE20.64/RMSE2.271563. B has three errors of magnitude1 then underpredicts by4.2; A misses September by3. A provisionally wins this small-sample mean-revenue criterion, without a significance or future-win claim. Liquidity needs a separately defined cash target and downside loss: positive revenue error alone does not imply a cash shortfall. Keep B as a challenger, compare benchmarks on more origins, reserve an unseen final test and specify review/fallback rules before seeing new errors."
     }
   ],
   "formulas": [
@@ -227,6 +257,86 @@
       "trap": "Một coefficient âm không chứng minh hệ ổn định hoặc causal; ΔX chưa biết thì forecast có điều kiện theo scenario.|One negative coefficient does not establish joint-system stability or causality; unknown ΔX makes this scenario-conditional.",
       "c": "quantitative",
       "u": "l2-time-series-foundations"
+    },
+    {
+      "id": "l2ts-arp",
+      "name": "Mô hình AR(p) với intercept|AR(p) with an intercept",
+      "eq": "Y_t=c+φ_1×Y_{t−1}+…+φ_p×Y_{t−p}+ε_t",
+      "vars": "c intercept cùng đơn vị Y; φj hệ số lagj; p số lags liên tiếp; εt innovation conditional mean0 theo quá khứ.|c intercept in Y units; φj lag-j slope; p consecutive lags; εt innovation with conditional mean0 given the past.",
+      "example": "AR(2): c2,φ1=0,5,φ2=0,2,Yt20,Yt−1=18 cho forecast15,6 ở bước1.|AR(2): c2,φ1=0.5,φ2=0.2,Yt20,Yt−1=18 give step1 forecast15.6.",
+      "trap": "Lag order không phải forecast horizon; availability của lag vẫn cần kiểm.|Lag order is not forecast horizon; lag availability still needs checking.",
+      "c": "quantitative",
+      "u": "l2-time-series-foundations"
+    },
+    {
+      "id": "l2ts-ar2-one",
+      "name": "AR(2): một bước tại origin t|AR(2): one step at origin t",
+      "eq": "Yhat_{t+1}=c+φ_1×Y_t+φ_2×Y_{t−1}",
+      "vars": "Yhat tạo tại cùng origin t; c,φ cố định trong recursion; Yt vàYt−1 đã biết.|Yhat is made at origin t; c,φ fixed through recursion; Yt/Yt−1 are available.",
+      "example": "2+0,5×20+0,2×18=15,6 triệu.|2+0.5×20+0.2×18=15.6 million.",
+      "trap": "Không thay Yt−1 bằng Yt; đây là hai observations khác nhau.|Do not replace Yt−1 with Yt; they are different observations.",
+      "c": "quantitative",
+      "u": "l2-time-series-foundations"
+    },
+    {
+      "id": "l2ts-ar2-two",
+      "name": "AR(2): hai bước cùng origin|AR(2): two steps at one origin",
+      "eq": "Yhat_{t+2}=c+φ_1×Yhat_{t+1}+φ_2×Y_t",
+      "vars": "Yhat t+1 là forecast, Yt là actual đã biết tại origin t; future innovations có conditional mean0.|Yhat t+1 is a forecast; Yt is known at origin t; future innovations have conditional mean0.",
+      "example": "2+0,5×15,6+0,2×20=13,8.|2+0.5×15.6+0.2×20=13.8.",
+      "trap": "Không dùng actual t+1 chỉ có sau origin.|Do not insert an actual t+1 observed only after the origin.",
+      "c": "quantitative",
+      "u": "l2-time-series-foundations"
+    },
+    {
+      "id": "l2ts-ar2-three",
+      "name": "AR(2): ba bước cùng origin|AR(2): three steps at one origin",
+      "eq": "Yhat_{t+3}=c+φ_1×Yhat_{t+2}+φ_2×Yhat_{t+1}",
+      "vars": "Cả hai lag đầu vào đều là forecasts tạo tại origin t, coefficients cố định.|Both inputs are forecasts generated at origin t with fixed coefficients.",
+      "example": "2+0,5×13,8+0,2×15,6=12,02.|2+0.5×13.8+0.2×15.6=12.02.",
+      "trap": "Không giữ Yt làm lag2 mãi khi horizon tăng.|Do not keep Yt as lag2 at every horizon.",
+      "c": "quantitative",
+      "u": "l2-time-series-foundations"
+    },
+    {
+      "id": "l2ts-ar2-mean",
+      "name": "Mean dài hạn của stable causal AR(2)|Stable causal AR(2) long-run mean",
+      "eq": "μ=frac(c;1−φ_1−φ_2)",
+      "vars": "μ unconditional mean hữu hạn; c intercept; φ1,φ2 thỏa mọi điều kiện AR(2) stable, innovations mean0 và variance hữu hạn.|μ finite unconditional mean; c intercept; φ1/φ2 satisfy all causal AR(2) stability restrictions; innovations zero-mean with finite variance.",
+      "example": "2/(1−0,5−0,2)=6,666667 triệu.|2/(1−0.5−0.2)=6.666667 million.",
+      "trap": "Mẫu số khác0 chưa đủ; không áp cho bộ unstable0,8/0,4.|A nonzero denominator is insufficient; do not apply to unstable0.8/0.4.",
+      "c": "quantitative",
+      "u": "l2-time-series-foundations"
+    },
+    {
+      "id": "l2ts-ar2-psi2",
+      "name": "Trọng số shock sau hai khoảng trong AR(2)|AR(2) shock weight after two intervals",
+      "eq": "ψ_2=φ_1²+φ_2",
+      "vars": "ψ2 là hệ số của innovation t+1 trong sai số forecast t+3; φ1,φ2 từ model cố định.|ψ2 weights innovation t+1 in the t+3 forecast error; φ1/φ2 from the fixed model.",
+      "example": "0,5²+0,2=0,45.|0.5²+0.2=0.45.",
+      "trap": "Shock có đường truyền trực tiếp lag2 và gián tiếp qua hai lag1.|A shock travels directly through lag2 and indirectly through two lag1 links.",
+      "c": "quantitative",
+      "u": "l2-time-series-foundations"
+    },
+    {
+      "id": "l2ts-ar2-error3",
+      "name": "Variance sai số forecast AR(2) ba bước|AR(2) three-step forecast-error variance",
+      "eq": "V_3=σ²×(1+φ_1²+(φ_1²+φ_2)²)",
+      "vars": "σ² innovation variance không đổi; shocks tương lai mean0 và uncorrelated theo model với conditional variance này; V3 đơn vị Y bình phương, coefficients coi đã biết.|σ² constant innovation variance; future shocks have mean0 and are uncorrelated with this conditional variance under the model; V3 in squared Y units, coefficients treated as known.",
+      "example": "σ²4,φ1=0,5,φ2=0,2 cho4×(1+0,25+0,2025)=5,81.|σ²4,φ1=0.5,φ2=0.2 give4×(1+0.25+0.2025)=5.81.",
+      "trap": "Không phải variance tổng ba kỳ hoặc interval; chưa có parameter uncertainty.|Not variance of a three-period sum or an interval; parameter uncertainty excluded.",
+      "c": "quantitative",
+      "u": "l2-time-series-foundations"
+    },
+    {
+      "id": "l2ts-ar2-revision",
+      "name": "Revision forecast hai bước khi có actual mới|Two-step forecast revision after a new actual",
+      "eq": "R=φ_1×(Y_{t+1}−Yhat_{t+1})",
+      "vars": "R bằng updated forecast t+2 tại origin t+1 trừ forecast cũ t+2 tại origin t; cùng coefficients, Yt không đổi, không refit.|R is updated t+2 forecast at origin t+1 minus old t+2 forecast at origin t; same coefficients and Yt, no refit.",
+      "example": "Actual16 trừ forecast15,6 là0,4; nhân0,5 ra revision0,2.|Actual16 minus forecast15.6 is0.4; times0.5 gives revision0.2.",
+      "trap": "Khi refit hoặc sửa dữ liệu, không quy toàn bộ revision cho shock này.|With refits or data revisions, this shock alone does not explain the whole revision.",
+      "c": "quantitative",
+      "u": "l2-time-series-foundations"
     }
   ],
   "cases": [
@@ -271,6 +381,30 @@
       "title": "Spread nhỏ có đủ để giao dịch?|Is a small spread enough to trade?",
       "facts": "Hai chuỗi được giả định I(1), quan hệ estimate Y=2+1,5X+S. Latest Y154,X100; Engle–Granger p0,04 trong specification được cung cấp, alpha0,05. ECM scenario ΔYhat=−0,2Sprev+0,5ΔX; prior spread2,scenarioΔX4. A trade ngay vì correlation cao; B kiểm point-in-time relationship, stability và execution; C difference hai series và bỏ hoàn toàn long-run term. Hãy tính và cân nhắc.|Assume two I(1) series with estimated relationship Y=2+1.5X+S. Latest Y154,X100; supplied Engle–Granger p0.04 for the chosen specification, alpha0.05. ECM scenario ΔYhat=−0.2Sprev+0.5ΔX,with prior spread2 and scenarioΔX4. A trades immediately for high correlation; B checks point-in-time stability/execution; C differences both and drops the long-run term. Compute and assess.",
       "answer": "S2; conditional ΔY1,6 gồm correction−0,4 và short-run2. Reject no-cointegration null trong specification đã cho, không xác nhận causal hoặc profit. B là quy trình có căn cứ; cần holdout, costs, borrow availability, hedge ratio và breaks. C có thể phù hợp nếu cointegration không được hỗ trợ hoặc model levels không đáng tin, nhưng nếu cointegration có cơ sở thì bỏ long-run term có thể mất thông tin. ScenarioΔX4 không phải forecastX đã chứng minh. Một λ âm không xác nhận hệ hai phương trình ổn định.|S2;conditional ΔY1.6 combines correction−0.4 and short-run2. Reject the no-cointegration null in the supplied specification, without establishing causality/profit. B is a defensible process requiring holdouts,costs,borrow availability,hedge ratios and breaks. C can suit unsupported cointegration or unreliable levels, but dropping a supported long-run term may discard information. ScenarioΔX4 is not a validated X forecast. One negative λ does not establish joint-system stability."
+    },
+    {
+      "id": "l2ts-case8",
+      "title": "Kế hoạch doanh thu quý4 trước ngày tháng10 bắt đầu|A fourth-quarter revenue plan before October begins",
+      "facts": "Bạn là analyst ngày30/09/2026. Doanh thu nội bộ tháng9 là20 triệu, tháng8 là18 triệu, đã có ngay cuối tháng. AR(2) cố định c2,slopes0,5/0,2, future innovations conditional mean0. Phòng kinh doanh gửi kế hoạch tháng11 dùng actual tháng10 là16; con số đó chỉ xuất hiện31/10. Hãy lập forecasts tháng10,11,12 có thể lưu thật sự tại30/09; chỉ rõ input actual/forecast và tính mean tổng quý4.|You are the analyst on30/09/2026. Finalized internal September/August revenue is20/18 million. A fixed AR(2) has intercept2 and slopes0.5/0.2 with zero conditional-mean future innovations. Sales supplies a November plan using October actual16, available only31/10. Produce the October–December forecasts genuinely available on30/09, identify actual/forecast inputs and total the quarterly conditional means.",
+      "answer": "Các forecasts là15,6;13,8;12,02, tổng41,42 triệu. Bước2 dùng forecast15,6 và actual tháng9 là20; bước3 dùng cả hai forecasts13,8/15,6. Không sử dụng16 trong hồ sơ30/09. Có thể cập nhật sau31/10 nhưng phải giữ phiên bản cũ. Tổng point forecasts là conditional mean tổng theo model, không phải cash thu chắc chắn; thời điểm thu tiền, chi phí và uncertainty cần kế hoạch riêng. Runner-up seasonal-naive chỉ có thể so công bằng khi có cùng dates/horizon và dữ liệu mùa vụ, chưa được cho ở case.|Forecasts15.6/13.8/12.02 total41.42 million. Step2 uses forecast15.6 and known September20; step3 uses forecasts13.8/15.6. Keep October16 out of the30/09 record; later updates get new origins. The sum is a model conditional mean, not guaranteed cash receipts. Collection timing, costs and uncertainty need separate planning. A seasonal-naive challenger requires matching dates/horizons and seasonal observations not supplied here."
+    },
+    {
+      "id": "l2ts-case9",
+      "title": "Phê duyệt một model có từng slope dưới1|Approve a model whose individual slopes are below1",
+      "facts": "Trưởng nhóm đề xuất AR(2) c2 với slopes0,8 và0,4 vì cả hai nhỏ hơn1. Một analyst tính mean−10 và muốn dùng cho ngân sách dài hạn. Model thay thế có slopes0,5/0,2. Hãy phân biệt việc thực hiện phép chia với việc model có stationary mean và đưa điều kiện phê duyệt.|A manager proposes intercept2 and AR(2) slopes0.8/0.4 because both are below1. An analyst computes mean−10 for long-range budgeting. A challenger has slopes0.5/0.2. Distinguish a possible division from a valid stationary mean and set approval conditions.",
+      "answer": "Bộ0,8/0,4 không stable causal vì tổng1,2 vượt1;−10 không phải stationary mean hợp lệ. Bộ0,5/0,2 thỏa các bất đẳng thức AR(2), mean6,666667 theo giả định innovations. Chưa vì vậy tự động chọn challenger: còn cần phù hợp target, residual diagnostics, chronological validation và kiểm drift. Kiểm mã nguồn không dùng nhầm inverse lag roots với companion eigenvalues; ghi convention. Nếu unit-root/trend có căn cứ, xét biến đổi/đặc tả phù hợp thay vì ép một mean hữu hạn.|Slopes0.8/0.4 fail causal stability because their sum1.2 exceeds1;−10 is not a valid stationary mean. Slopes0.5/0.2 satisfy the joint restrictions and imply6.666667 under maintained innovation assumptions. Challenger approval still requires target fit, residual diagnostics, chronological validation and drift checks. Document root conventions; do not confuse inverse lag roots and companion eigenvalues. A supported unit root/trend calls for appropriate specification rather than forcing a finite mean."
+    },
+    {
+      "id": "l2ts-case10",
+      "title": "Có số thật mới: sửa dự báo hay sửa lịch sử?|New actual: update the forecast or rewrite history?",
+      "facts": "Dùng case AR(2)2/0,5/0,2, origin30/09 biết20/18. Innovation variance4, innovations tương lai conditional mean0 và conditional variance cố định. Đến31/10 mới biết actual tháng10 bằng16. Hãy tính original forecast tháng11, updated forecast tháng11 nếu không refit và revision; giải thích vì sao variance forecast-error ba bước khác4 và vì sao không được thay forecast gốc trong đánh giá.|Use the2/0.5/0.2 AR(2) case with30/09 information20/18. Future innovations have conditional mean0 and constant variance4. October actual16 arrives on31/10. Calculate original and updated November forecasts and their revision with no refit; explain the three-step error variance and why the original forecast log must remain intact.",
+      "answer": "Original13,8; updated14; revision0,2 từ0,5×(16−15,6). Shock bước1 đi vào error bước3 với weight0,45; variance bước3 là5,81, khác innovation variance4. Có thể kiểm bằng các đường shocks±2 nhưng không dùng phân phối hai điểm để ngầm tuyên bố interval chuẩn95%. Giữ cả record30/09 và31/10; đánh giá đúng origin/horizon. Nếu đồng thời refit thì phải tách revision do data mới và do parameter update. Một backtest dùng bản mới thay bản cũ có look-ahead bias.|Original13.8, updated14, revision0.2 from0.5×(16−15.6). The first shock reaches step3 with weight0.45; three-step error variance5.81 differs from innovation variance4. Enumerating±2 shock paths can check moments without implying normal95% intervals. Preserve both origin records and compare matching horizons. If coefficients are also refitted, distinguish information and parameter updates. Replacing the old record with the newer forecast creates look-ahead bias."
+    },
+    {
+      "id": "l2ts-case11",
+      "title": "Hội đồng chọn expanding hay rolling?|Committee choice: expanding or rolling?",
+      "facts": "Xem hai bảng dated snapshots/log trong phần19–20: A expanding và B rolling36 tháng. Tại30/09, A c3,slopes0,4/0,2; B c6,slopes0,2/0,1, cùng September20/August18. Bốn actuals tháng7–10 là20/18/20/16; forecasts A18/16/17/14,6; B19/19/19/11,8. Mọi forecast được cung cấp như record lưu trước actual, mỗi origin refit bằng dữ liệu sẵn có. Trưởng nhóm muốn chọn B vì coefficient mới nhỏ hơn và3/4 errors tốt hơn. Bạn cần tính RMSE, đọc row cuối, nhận xét stability và đề xuất quyết định kèm điều kiện đảo chiều.|Use the dated snapshot/log tables in sections19–20: expanding A and rolling36-month B. At30/09, A has3/0.4/0.2 and B6/0.2/0.1 with September20/August18. July–October actuals are20/18/20/16; A forecasts18/16/17/14.6, B19/19/19/11.8. Each is supplied as an origin-stamped refit forecast using available data. A manager favors B for smaller recent slopes and better errors on three dates. Calculate RMSE, inspect the final miss, assess what stability evidence is missing and propose a reversible decision.",
+      "answer": "RMSE A√4,74≈2,177154, B√5,16≈2,271563. A thấp hơn nhưng miss tháng9 bằng3; B tốt hơn3 rows nhưng miss tháng10 bằng4,2. Nếu mục tiêu mean revenue và chi phí triển khai tương đương, có thể giữ A tạm thời, B là challenger; không có formal uncertainty/significance hoặc final test để tuyên bố winner chung. Chênh coefficients không chứng minh break: samples/windows khác, chưa có covariance/test phù hợp. Nếu B thắng thêm origins/đổi regime và giảm decision loss sau chi phí thì đổi lựa chọn; nếu cash target/loss khác thì thiết kế đánh giá lại. Ghi tolerance trước các forecasts mới và dùng fallback khi dữ liệu ngoài phạm vi. Không suy alpha/profit từ RMSE hoặc coi3/4 số đếm là đủ.|A RMSE√4.74≈2.177154 beats B√5.16≈2.271563 here; A misses September by3, while B wins three dates but misses October by4.2. For mean revenue with similar costs, provisionally retain A and challenge with B. No formal uncertainty/significance evidence or unseen final test establishes a universal winner. Different coefficients across samples/windows do not prove a break without suitable inference. Reverse the choice if new comparable origins/regime evidence favors B on decision loss after costs; redesign evaluation for a different cash target/loss. Set future tolerances in advance and retain a fallback. RMSE does not establish alpha/profit and a three-of-four win count ignores magnitudes."
     }
   ],
   "questions": [
@@ -585,6 +719,174 @@
       "correct": 1,
       "explanation": "Cointegration evidence không đồng nghĩa causal hay tradable profit.|Cointegration evidence is not causality or tradable profit.",
       "type": "application"
+    },
+    {
+      "id": "l2ts-q27",
+      "question": "AR(2) c2,φ1=0,5,φ2=0,2,Yt20,Yt−1=18. Forecast một bước?|AR(2) c2,φ1=0.5,φ2=0.2,Yt20,Yt−1=18. One-step forecast?",
+      "options": [
+        "15,6|15.6",
+        "16|16",
+        "14,6|14.6"
+      ],
+      "correct": 0,
+      "explanation": "2 cộng10 cộng3,6; cả hai lags đã biết.|2 plus10 plus3.6; both lags are known.",
+      "type": "numerical"
+    },
+    {
+      "id": "l2ts-q28",
+      "question": "Giữ cùng origin và model câu trước, forecast bước1 là15,6. Forecast bước2?|Same origin/model as above, step1 forecast15.6. Step2 forecast?",
+      "options": [
+        "13,4|13.4",
+        "13,8|13.8",
+        "12,92|12.92"
+      ],
+      "correct": 1,
+      "explanation": "Dùng forecast15,6 ở lag1,actual20 ở lag2;2+7,8+4=13,8.|Use forecast15.6 at lag1 and actual20 at lag2;2+7.8+4=13.8.",
+      "type": "numerical"
+    },
+    {
+      "id": "l2ts-q29",
+      "question": "AR(2) c2,slopes0,5/0,2; forecasts bước1/2 là15,6/13,8. Forecast bước3 cùng origin?|AR(2) c2,slopes0.5/0.2; steps1/2 forecasts15.6/13.8. Step3 at that origin?",
+      "options": [
+        "12,9|12.9",
+        "11,66|11.66",
+        "12,02|12.02"
+      ],
+      "correct": 2,
+      "explanation": "2+0,5×13,8+0,2×15,6=12,02; không giữ actual20 mãi.|2+0.5×13.8+0.2×15.6=12.02; do not keep using actual20.",
+      "type": "numerical"
+    },
+    {
+      "id": "l2ts-q30",
+      "question": "Stable causal AR(2) c2,φ1=0,5,φ2=0,2,innovations mean0. Long-run mean?|Stable causal AR(2) c2,φ1=0.5,φ2=0.2,zero-mean innovations. Long-run mean?",
+      "options": [
+        "6,666666667|6.666666667",
+        "4|4",
+        "10|10"
+      ],
+      "correct": 0,
+      "explanation": "Mẫu số1−0,5−0,2=0,3; chỉ hợp lệ dưới giả định stable.|Denominator1−0.5−0.2=0.3; valid under the stability assumptions.",
+      "type": "numerical"
+    },
+    {
+      "id": "l2ts-q31",
+      "question": "Bộ AR(2)φ1=0,8,φ2=0,4: tổng hai slopes để kiểm joint restriction bằng bao nhiêu?|AR(2)φ1=0.8,φ2=0.4: what is their sum for the joint restriction?",
+      "options": [
+        "0,32|0.32",
+        "1,2|1.2",
+        "0,4|0.4"
+      ],
+      "correct": 1,
+      "explanation": "Tổng1,2 vượt1 nên không stable causal, dù từng slope nhỏ hơn1.|Sum1.2 exceeds1, violating causal stability despite individual slopes below1.",
+      "type": "numerical"
+    },
+    {
+      "id": "l2ts-q32",
+      "question": "AR(2) slopes0,5/0,2. Weight shock bước1 trong error bước3?|AR(2) slopes0.5/0.2. First-shock weight in the step3 error?",
+      "options": [
+        "0,25|0.25",
+        "0,7|0.7",
+        "0,45|0.45"
+      ],
+      "correct": 2,
+      "explanation": "Cộng đường gián tiếp0,5² với đường lag2 trực tiếp0,2.|Add indirect0.5 squared to direct lag2 weight0.2.",
+      "type": "numerical"
+    },
+    {
+      "id": "l2ts-q33",
+      "question": "AR(2)slopes0,5/0,2,innovations uncorrelated với constant conditional variance4,coefficients biết. Variance error bước3?|AR(2)slopes0.5/0.2,uncorrelated innovations with constant conditional variance4,known coefficients. Step3 error variance?",
+      "options": [
+        "5,81|5.81",
+        "5|5",
+        "12|12"
+      ],
+      "correct": 0,
+      "explanation": "4 nhân tổng squared weights1;0,5;0,45,ra5,81. Không phải variance tổng ba kỳ.|4 times the sum of squared weights1,0.5,0.45 gives5.81; not variance of a three-period sum.",
+      "type": "numerical"
+    },
+    {
+      "id": "l2ts-q34",
+      "question": "Origin mới biết Yt+1=16,Yt20; vẫn c2,slopes0,5/0,2. Updated forecast t+2?|New origin knows Yt+1=16,Yt20; unchanged c2,slopes0.5/0.2. Updated t+2 forecast?",
+      "options": [
+        "13,8|13.8",
+        "14|14",
+        "14,2|14.2"
+      ],
+      "correct": 1,
+      "explanation": "2+0,5×16+0,2×20=14; forecast cũ13,8 được giữ riêng.|2+0.5×16+0.2×20=14; preserve old13.8 separately.",
+      "type": "numerical"
+    },
+    {
+      "id": "l2ts-q35",
+      "question": "Actuals20/18/20/16; forecast policy A18/16/17/14,6. RMSE bốn forecasts?|Actuals20/18/20/16; policy A forecasts18/16/17/14.6. Four-forecast RMSE?",
+      "options": [
+        "2,514956|2.514956",
+        "2,1|2.1",
+        "2,177154106|2.177154106"
+      ],
+      "correct": 2,
+      "explanation": "Errors2,2,3,1,4; squared total18,96,chia4 rồi căn.|Errors2,2,3,1.4; square sum18.96, divide by4 and take the root.",
+      "type": "numerical"
+    },
+    {
+      "id": "l2ts-q36",
+      "question": "Cùng actuals20/18/20/16; forecast B19/19/19/11,8. RMSE?|Same actuals20/18/20/16; B forecasts19/19/19/11.8. RMSE?",
+      "options": [
+        "2,271563338|2.271563338",
+        "1,8|1.8",
+        "4,543126677|4.543126677"
+      ],
+      "correct": 0,
+      "explanation": "Errors1,−1,1,4,2; squared total20,64 nên RMSE√5,16.|Errors1,−1,1,4.2; squared total20.64 gives RMSE√5.16.",
+      "type": "numerical"
+    },
+    {
+      "id": "l2ts-q37",
+      "question": "Bạn nhận actual tháng10 vào31/10. Đánh giá forecast hai bước được lưu30/09 thế nào?|October actual arrives31/10. How do you evaluate the two-step forecast stored30/09?",
+      "options": [
+        "Dùng actual tháng10 để tái tạo record30/09 rồi so cùng horizon|Insert October actual into the30/09 record and compare at that horizon",
+        "Giữ record30/09; updated forecast31/10 là origin/horizon khác|Preserve30/09; the31/10 update has a different origin/horizon",
+        "Gộp original và updated theo ngày target rồi chỉ giữ bản sai ít hơn|Group originals/updates by target date and keep the lower-error version"
+      ],
+      "correct": 1,
+      "explanation": "Forecast vintage và horizon là một phần của đối tượng đánh giá; không chọn version bằng errors tương lai.|Vintage and horizon define the evaluated forecast; future errors cannot select its version.",
+      "type": "application"
+    },
+    {
+      "id": "l2ts-q38",
+      "question": "Model AR(2) slopes0,8/0,4 so với0,5/0,2. Cách phê duyệt nào có căn cứ?|Compare AR(2)slopes0.8/0.4 with0.5/0.2. Which approval basis is justified?",
+      "options": [
+        "Chọn bộ0,8/0,4 vì slopes riêng nhỏ hơn1 và mean tính được−10|Choose0.8/0.4 because individual slopes are below1 and mean computes to−10",
+        "Dùng mean của hai bộ như scenarios stable vì mẫu số đều khác0|Treat both computed means as stable scenarios because neither denominator is zero",
+        "Bộ đầu không stable causal; bộ sau đạt joint restrictions nhưng còn cần validation|The first fails causal stability; the second meets joint restrictions but still needs validation"
+      ],
+      "correct": 2,
+      "explanation": "Stable mean cần toàn bộ điều kiện, không chỉ từng slope hay denominator.|A stable mean needs all restrictions, not individual slopes or denominator alone.",
+      "type": "application"
+    },
+    {
+      "id": "l2ts-q39",
+      "question": "Expanding slopes đổi từ0,5/0,2 ngày30/06 sang0,4/0,2 ngày30/09; rolling cùng30/09 là0,2/0,1. Chưa có covariance hoặc stability test. Kết luận?|Expanding slopes change0.5/0.2 on30/06 to0.4/0.2 on30/09; rolling at30/09 is0.2/0.1. No covariance or stability test. Conclusion?",
+      "options": [
+        "Có thay đổi estimates cần audit dates/windows và kiểm định phù hợp; chưa xác nhận break|Estimates differ; audit dates/windows and use suitable inference before confirming a break",
+        "Xác nhận break tại30/09 từ chênh rolling/expanding cùng ngày và dùng B ngay|Confirm a30/09 break from same-date window differences and switch immediately to B",
+        "Xác nhận mean ổn định vì mọi snapshot đều có slopes cùng dấu và nhỏ hơn1|Confirm mean stability because all snapshots have same-sign slopes below1"
+      ],
+      "correct": 0,
+      "explanation": "Thay đổi estimates có thể do sample/noise/windows; chưa có output để kết luận ý nghĩa thống kê hoặc ngày break.|Estimate changes can reflect samples,noise or windows; significance and break date are not supplied.",
+      "type": "application"
+    },
+    {
+      "id": "l2ts-q40",
+      "question": "A có RMSE2,177154; B2,271563 trên4 origins,nhưng B thắng3 dates. Chọn cho mean revenue với operating costs tương đương?|A RMSE2.177154;B2.271563 on4 origins,but B wins3 dates. Choose for mean revenue with similar operating costs?",
+      "options": [
+        "Đổi sang B vì số dates thắng là tiêu chí đủ, bỏ row cuối như một outlier|Switch to B because win count suffices, excluding the final row as an outlier",
+        "Ưu tiên A tạm thời theo RMSE,giữ B làm challenger và kiểm thêm origins/final test|Provisionally favor A by RMSE, retain B as challenger and evaluate more origins/an unseen final test",
+        "Chọn A làm winner lâu dài và dùng RMSE này để đặt cash buffer cho mọi khách hàng|Declare A the permanent winner and use this RMSE as the cash buffer for every client"
+      ],
+      "correct": 1,
+      "explanation": "RMSE xét magnitude,nhưng bốn origins không chứng minh dominance. Cash/risk decision cần target/loss riêng.|RMSE reflects magnitudes, but four origins cannot prove dominance. Cash/risk decisions need their own targets/losses.",
+      "type": "application"
     }
   ],
   "refs": [
@@ -619,10 +921,129 @@
     [
       "statsmodels ·Engle–Granger assumptions/null/reference distribution",
       "https://www.statsmodels.org/stable/generated/statsmodels.tsa.stattools.coint.html"
+    ],
+    [
+      "statsmodels ·AutoReg lags, common estimation samples",
+      "https://www.statsmodels.org/stable/generated/statsmodels.tsa.ar_model.AutoReg.html"
+    ],
+    [
+      "statsmodels ·CUSUM assumptions and parameter-stability output",
+      "https://www.statsmodels.org/stable/generated/statsmodels.stats.diagnostic.breaks_cusumolsresid.html"
+    ],
+    [
+      "Hyndman & Athanasopoulos ·origin-matched validation",
+      "https://otexts.com/fpptr/tscv.html"
     ]
-  ]
+  ],
+  "calendar": {
+    "headers": [
+      "Target|Target",
+      "Lag1 tại origin30/09|Lag1 at30/09 origin",
+      "Lag2 tại origin30/09|Lag2 at30/09 origin",
+      "Forecast triệu|Forecast million"
+    ],
+    "rows": [
+      [
+        "10/2026",
+        "Actual09/2026:20",
+        "Actual08/2026:18",
+        "15.6"
+      ],
+      [
+        "11/2026",
+        "Forecast10/2026:15.6",
+        "Actual09/2026:20",
+        "13.8"
+      ],
+      [
+        "12/2026",
+        "Forecast11/2026:13.8",
+        "Forecast10/2026:15.6",
+        "12.02"
+      ]
+    ]
+  },
+  "snapshots": {
+    "headers": [
+      "Origin|Origin",
+      "Policy / cửa sổ observation|Policy / observation window",
+      "c",
+      "φ1",
+      "φ2"
+    ],
+    "rows": [
+      [
+        "30/06/2026",
+        "A expanding ·01/2022–06/2026",
+        "2",
+        "0.5",
+        "0.2"
+      ],
+      [
+        "30/09/2026",
+        "A expanding ·01/2022–09/2026",
+        "3",
+        "0.4",
+        "0.2"
+      ],
+      [
+        "30/09/2026",
+        "B rolling ·10/2023–09/2026",
+        "6",
+        "0.2",
+        "0.1"
+      ]
+    ]
+  },
+  "forecastLog": {
+    "headers": [
+      "Origin / cutoff",
+      "Target / actual công bố cuối tháng|Target / actual finalized at month-end",
+      "Actual",
+      "A expanding",
+      "B rolling"
+    ],
+    "rows": [
+      [
+        "30/06/2026",
+        "07/2026",
+        "20",
+        "18",
+        "19"
+      ],
+      [
+        "31/07/2026",
+        "08/2026",
+        "18",
+        "16",
+        "19"
+      ],
+      [
+        "31/08/2026",
+        "09/2026",
+        "20",
+        "17",
+        "19"
+      ],
+      [
+        "30/09/2026",
+        "10/2026",
+        "16",
+        "14.6",
+        "11.8"
+      ]
+    ]
+  }
 };
-const b=window.CFA_TEXTBOOK,keys=D.refs.map((r,i)=>{const key='l2ts-ref'+i;b.sources[key]=r;return key;});const first=D.cases[0];b.chapters.quantitative[D.id]={title:D.title,sections:D.sections,worked:{facts:first.facts,answer:first.answer},workedExamples:D.cases.slice(1),question:'Viết kế hoạch forecast với target, origin, horizon, benchmark và điều kiện dừng dùng.|Write a forecast plan with target, origin, horizon, benchmark and stop conditions.',answer:D.cases[3].answer,practice:D.questions,formulaRows:D.formulas,refs:keys};
+
+function renderSection(id){
+const lang=window.CFA_STUDY_CONTEXT?.lang||window.document?.documentElement?.lang||'vi',tr=s=>String(s).split('|')[lang==='en'?1:0]??String(s).split('|')[0],esc=s=>String(s??'').replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;').replaceAll("'",'&#39;');
+const rows=id==='l2ts-s17'?D.calendar:id==='l2ts-s19'?D.snapshots:id==='l2ts-s20'?D.forecastLog:null;if(!rows)return '';
+const label=id==='l2ts-s17'?'Lịch forecast AR(2) cùng origin|Same-origin AR(2) forecast calendar':id==='l2ts-s19'?'Snapshot hệ số theo ngày giả lập|Synthetic dated coefficient snapshots':'Log dự báo theo origin giả lập|Synthetic origin-stamped forecast log';
+return '<div class="textbook-table-wrap" data-time-series-table="112"><table aria-label="'+esc(tr(label))+'"><thead><tr>'+rows.headers.map(h=>'<th scope="col">'+esc(tr(h))+'</th>').join('')+'</tr></thead><tbody>'+rows.rows.map(row=>'<tr>'+row.map((v,i)=>i?'<td>'+esc(tr(v))+'</td>':'<th scope="row">'+esc(tr(v))+'</th>').join('')+'</tr>').join('')+'</tbody></table></div><p>'+esc(tr('Dữ liệu và output được cung cấp riêng cho bài tập; không phải kết quả nghiên cứu doanh nghiệp thật.|Original exercise-supplied data/output; not empirical results from a real issuer.'))+'</p>';
+}
+
+const b=window.CFA_TEXTBOOK,keys=D.refs.map((r,i)=>{const key='l2ts-ref'+i;b.sources[key]=r;return key;});const first=D.cases[0];b.chapters.quantitative[D.id]={title:D.title,sections:D.sections,renderSection,worked:{facts:first.facts,answer:first.answer},workedExamples:D.cases.slice(1),question:'Viết kế hoạch forecast với target, origin, horizon, benchmark và điều kiện dừng dùng.|Write a forecast plan with target, origin, horizon, benchmark and stop conditions.',answer:D.cases[3].answer,practice:D.questions,formulaRows:D.formulas,refs:keys};
 (window.CFA_ADDITIONAL_UNITS??=[]).push({course:'quantitative',unit:{id:D.id,levels:['II'],title:D.title,lead:'Time series LevelII: xu hướng, tính dừng, AR và đánh giá forecast trên dữ liệu theo thời gian. LOS2027 còn chờ đối chiếu.|LevelII time series: trend, stationarity, AR and chronological forecast evaluation.2027 outcome mapping remains pending.',points:D.sections.map(s=>s.title),caseTitle:first.title,caseFacts:first.facts,caseQuestion:b.chapters.quantitative[D.id].question,solution:first.answer,source:D.refs[0][1]}});
 function attachFormulas(){const rows=window.CFA_FORMULA_DATA?.rows;if(!rows)return;for(const f of D.formulas)if(!rows.some(r=>r.id===f.id))rows.push(f);}
-window.CFA_LEVEL2_TIMESERIES={data:D,attachFormulas};})();
+window.CFA_LEVEL2_TIMESERIES={data:D,attachFormulas,renderSection};})();
