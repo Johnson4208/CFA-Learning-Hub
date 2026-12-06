@@ -1,6 +1,6 @@
 # CFA curriculum review status
 
-Batch 114 · 2026-12-06
+Batch 115 · 2026-12-06
 
 Internal development inventory and unresolved-source register. Not an exam-readiness score, independent academic validation, or a complete official LOS map.
 
@@ -67,17 +67,19 @@ open · II · development
 
 Verify the official2027 source map across LevelII topics;prioritize uncovered core teaching outside the already-developed Quantitative cluster. Retain all four Quantitative units;defer further algorithm depth. Shared legacy labels are not dedicated verified coverage.
 
-Batches100–113 develop four original LevelII Quantitative units inside the existing course:76 sections,88 formulas,44 cases,160 questions including112 numerical. Batch113 adds hierarchical clustering mechanics,linkage trees,Ward/silhouette and conditional financial use;24 of28 internal groups have worked evidence,three remain partial,one introductory. These are2026-background review categories,not official LOS or readiness percentages. Official2027 mapping remains pending. Batch114 preserves this inventory,adds reading-priority labels and27 named concepts,and switches subsequent work to coverage-first.
+Batches100–113 develop four original LevelII Quantitative units inside the existing course:76 sections,88 formulas,44 cases,160 questions including112 numerical. Batch113 adds hierarchical clustering mechanics,linkage trees,Ward/silhouette and conditional financial use;24 of28 internal groups have worked evidence,three remain partial,one introductory. These are2026-background review categories,not official LOS or readiness percentages. Official2027 mapping remains pending. Batch114 preserves this inventory,adds reading-priority labels and27 named concepts,and switches subsequent work to coverage-first. Batch115 maps all ten official topic gates to existing courses;the2027 outline body remains unretrieved. No LevelII module list or2027 outcome coverage is fabricated.
 
-Evidence: [docs/development/cfa-curriculum.md](../../docs/development/cfa-curriculum.md)
+Evidence: [curriculum/higher-level-gap-map-2027.json](../../curriculum/higher-level-gap-map-2027.json)
 
 ## level-iii-common-pathways
 
 open · III · development
 
-Map common core and each pathway separately. Preserve the full-course objective while distinguishing common and pathway-specific work; never multiply the common core count by three.
+Reconcile individual outcomes and develop institutional portfolios/SWF teaching inside the existing Portfolio course first;continue common-core gaps before optional depth. Track each pathway separately and count common core only once.
 
-Evidence: [docs/development/cfa-curriculum.md](../../docs/development/cfa-curriculum.md)
+Batch115 inspects three public official2027 LevelIII PDFs and identifies28 shared-core module references plus8 PM,7 PrivateMarkets and7 PrivateWealth references. Existing teaching is linked as related background,not verified outcome coverage. No official outcome is marked fully reconciled. SWF belongs to common core;the PM endowment case is tracked separately.
+
+Evidence: [curriculum/higher-level-gap-map-2027.json](../../curriculum/higher-level-gap-map-2027.json)
 
 ## psm-official-completion
 
@@ -115,13 +117,13 @@ Evidence: [docs/development/cfa-curriculum.md](../../docs/development/cfa-curric
 
 ## Source access limits
 
-- [level-ii](https://www.cfainstitute.org/programs/cfa-program/candidate-resources/level-ii-exam): Official parent page inspected; 2027 outline link present. Target media/65186/edit could not be retrieved in this review. Full outcome mapping not verified.
-- [level-iii](https://www.cfainstitute.org/programs/cfa-program/candidate-resources/level-iii-exam): Official parent page inspected; three 2027 pathway outline links present. Targets media/63216/edit, media/63221/edit and media/63226/edit could not be retrieved. Full outcome mapping not verified.
+- [level-ii](https://www.cfainstitute.org/programs/cfa-program/candidate-resources/level-ii-exam): Official parent/topic index rechecked on2026-12-06. Linked2027 media65186 target remains unretrieved;full individual-outcome mapping pending. See higher-level-gap-map-2027.json for all ten topic gates.
+- [level-iii](https://www.cfainstitute.org/programs/cfa-program/candidate-resources/level-iii-exam): Batch115 retrieved the public /sites/default/files/2027leveliii-{portfolio-management,private-markets,private-wealth}-pathwaytopicoutline_online.pdf documents. Three18-page outlines inspected;28 common-core plus8/7/7 pathway module references identified separately. Earlier media-alias failures no longer block source identification. Individual-outcome teaching reconciliation remains open.
 - [errata](https://www.cfainstitute.org/programs/candidate-resources/submit-errata): Official level/year source index inspected. No claim to have applied every linked notice.
 
 ## Next batch
 
-Batch 115: Verify official exam-year sources and build the LevelII/III topic/outcome gap matrix;prioritize uncovered core teaching in existing Library tiles before additional Quant/ML depth.
+Batch 116: Reconcile LevelIII institutional/SWF core outcomes and develop an original institutional/SWF lesson,essential concepts and lesson-review questions inside the existing Portfolio course. Recheck LevelII2027 source access in parallel with the breadth queue.
 
 Coverage first. Retain all completed development and IDs. Do not treat shared legacy level labels as dedicated coverage. Reconcile concepts and quiz placement with each delivery;optional depth stays deferred until core gaps are addressed.
 

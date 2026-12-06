@@ -1,0 +1,1391 @@
+{
+  "batch": 115,
+  "checkedOn": "2026-12-06",
+  "year": 2027,
+  "scope": "Source/module gap register linked to existing Library courses. This is not a complete official outcome map, teaching completion percentage, or independent academic review. Short labels are internal curriculum labels, not official LOS prose.",
+  "verifiedOutcomeMappings": 0,
+  "sources": [
+    {
+      "id": "ii-parent",
+      "year": 2027,
+      "url": "https://www.cfainstitute.org/programs/cfa-program/candidate-resources/level-ii-exam",
+      "status": "topic-index-inspected",
+      "limit": "The linked media/65186/edit outline body remains unretrieved; no Level II module or outcome inventory is asserted."
+    },
+    {
+      "id": "iii-parent",
+      "year": 2027,
+      "url": "https://www.cfainstitute.org/programs/cfa-program/candidate-resources/level-iii-exam",
+      "status": "topic-index-inspected",
+      "limit": "Weights describe common core plus one chosen pathway, not three required pathways."
+    },
+    {
+      "id": "iii-pm",
+      "year": 2027,
+      "url": "https://www.cfainstitute.org/sites/default/files/2027leveliii-portfolio-management-pathwaytopicoutline_online.pdf",
+      "status": "outline-body-inspected",
+      "physicalPages": 18,
+      "sharedCorePhysicalPages": [
+        1,
+        15
+      ],
+      "pathwayPhysicalPages": [
+        16,
+        18
+      ],
+      "inspection": "2027 header, common-core headings and pathway section inspected via public PDF retrieval on 2026-12-06. References below use one-based physical pages and internal ordinal locators; no official LOS prose is reproduced.",
+      "limit": "Source/module identification only. Individual outcomes still need teaching, case, concept and assessment reconciliation."
+    },
+    {
+      "id": "iii-private",
+      "year": 2027,
+      "url": "https://www.cfainstitute.org/sites/default/files/2027leveliii-private-markets-pathwaytopicoutline_online.pdf",
+      "status": "outline-body-inspected",
+      "physicalPages": 18,
+      "sharedCorePhysicalPages": [
+        1,
+        15
+      ],
+      "pathwayPhysicalPages": [
+        16,
+        18
+      ],
+      "inspection": "2027 header, common-core headings and pathway section inspected via public PDF retrieval on 2026-12-06. References below use one-based physical pages and internal ordinal locators; no official LOS prose is reproduced.",
+      "limit": "Source/module identification only. Individual outcomes still need teaching, case, concept and assessment reconciliation."
+    },
+    {
+      "id": "iii-wealth",
+      "year": 2027,
+      "url": "https://www.cfainstitute.org/sites/default/files/2027leveliii-private-wealth-pathwaytopicoutline_online.pdf",
+      "status": "outline-body-inspected",
+      "physicalPages": 18,
+      "sharedCorePhysicalPages": [
+        1,
+        15
+      ],
+      "pathwayPhysicalPages": [
+        16,
+        18
+      ],
+      "inspection": "2027 header, common-core headings and pathway section inspected via public PDF retrieval on 2026-12-06. References below use one-based physical pages and internal ordinal locators; no official LOS prose is reproduced.",
+      "limit": "Source/module identification only. Individual outcomes still need teaching, case, concept and assessment reconciliation."
+    }
+  ],
+  "levelII": {
+    "status": "topic-index-only-official-outcomes-pending",
+    "topics": [
+      {
+        "id": "ii-quantitative",
+        "course": "quantitative",
+        "title": "Định lượng|Quantitative Methods",
+        "weight": "5–10%",
+        "source": "ii-parent",
+        "sourceStatus": "topic-confirmed-outline-body-unretrieved",
+        "teachingStatus": "original-level-specific-development-unmapped",
+        "relatedLessons": [
+          {
+            "course": "quantitative",
+            "unit": "l2-multiple-regression-foundations"
+          },
+          {
+            "course": "quantitative",
+            "unit": "l2-influence-logistic-decisions"
+          },
+          {
+            "course": "quantitative",
+            "unit": "l2-time-series-foundations"
+          },
+          {
+            "course": "quantitative",
+            "unit": "l2-machine-learning-evaluation"
+          }
+        ],
+        "verifiedOutcomeMappings": 0,
+        "next": "Đối chiếu đề cương 2027 trước khi xác nhận yêu cầu từng bài; giữ các bài hiện có làm nền.|Reconcile the 2027 outline before confirming lesson requirements; retain current teaching as background."
+      },
+      {
+        "id": "ii-economics",
+        "course": "economics",
+        "title": "Kinh tế học|Economics",
+        "weight": "5–10%",
+        "source": "ii-parent",
+        "sourceStatus": "topic-confirmed-outline-body-unretrieved",
+        "teachingStatus": "shared-legacy-teaching-unmapped",
+        "relatedLessons": [
+          {
+            "course": "economics",
+            "unit": "supply-demand"
+          },
+          {
+            "course": "economics",
+            "unit": "market-structure"
+          },
+          {
+            "course": "economics",
+            "unit": "business-cycle"
+          },
+          {
+            "course": "economics",
+            "unit": "policy"
+          },
+          {
+            "course": "economics",
+            "unit": "fx"
+          }
+        ],
+        "verifiedOutcomeMappings": 0,
+        "next": "Đối chiếu đề cương 2027 trước khi xác nhận yêu cầu từng bài; giữ các bài hiện có làm nền.|Reconcile the 2027 outline before confirming lesson requirements; retain current teaching as background."
+      },
+      {
+        "id": "ii-fsa",
+        "course": "fsa",
+        "title": "Phân tích báo cáo tài chính|Financial Statement Analysis",
+        "weight": "10–15%",
+        "source": "ii-parent",
+        "sourceStatus": "topic-confirmed-outline-body-unretrieved",
+        "teachingStatus": "shared-legacy-teaching-unmapped",
+        "relatedLessons": [
+          {
+            "course": "fsa",
+            "unit": "framework"
+          },
+          {
+            "course": "fsa",
+            "unit": "revenue-tax"
+          },
+          {
+            "course": "fsa",
+            "unit": "assets-debt"
+          },
+          {
+            "course": "fsa",
+            "unit": "cash-quality"
+          },
+          {
+            "course": "fsa",
+            "unit": "forecast"
+          }
+        ],
+        "verifiedOutcomeMappings": 0,
+        "next": "Đối chiếu đề cương 2027 trước khi xác nhận yêu cầu từng bài; giữ các bài hiện có làm nền.|Reconcile the 2027 outline before confirming lesson requirements; retain current teaching as background."
+      },
+      {
+        "id": "ii-corporate-finance",
+        "course": "corporate-finance",
+        "title": "Tài chính doanh nghiệp|Corporate Finance",
+        "weight": "5–10%",
+        "source": "ii-parent",
+        "sourceStatus": "topic-confirmed-outline-body-unretrieved",
+        "teachingStatus": "shared-legacy-teaching-unmapped",
+        "relatedLessons": [
+          {
+            "course": "corporate-finance",
+            "unit": "governance"
+          },
+          {
+            "course": "corporate-finance",
+            "unit": "working-capital"
+          },
+          {
+            "course": "corporate-finance",
+            "unit": "npv"
+          },
+          {
+            "course": "corporate-finance",
+            "unit": "wacc"
+          },
+          {
+            "course": "corporate-finance",
+            "unit": "restructuring"
+          }
+        ],
+        "verifiedOutcomeMappings": 0,
+        "next": "Đối chiếu đề cương 2027 trước khi xác nhận yêu cầu từng bài; giữ các bài hiện có làm nền.|Reconcile the 2027 outline before confirming lesson requirements; retain current teaching as background."
+      },
+      {
+        "id": "ii-equity",
+        "course": "equity",
+        "title": "Cổ phiếu|Equities",
+        "weight": "10–15%",
+        "source": "ii-parent",
+        "sourceStatus": "topic-confirmed-outline-body-unretrieved",
+        "teachingStatus": "shared-legacy-teaching-unmapped",
+        "relatedLessons": [
+          {
+            "course": "equity",
+            "unit": "markets-indexes"
+          },
+          {
+            "course": "equity",
+            "unit": "industry-moat"
+          },
+          {
+            "course": "equity",
+            "unit": "forecast-roic"
+          },
+          {
+            "course": "equity",
+            "unit": "valuation"
+          },
+          {
+            "course": "equity",
+            "unit": "memo-risk"
+          }
+        ],
+        "verifiedOutcomeMappings": 0,
+        "next": "Đối chiếu đề cương 2027 trước khi xác nhận yêu cầu từng bài; giữ các bài hiện có làm nền.|Reconcile the 2027 outline before confirming lesson requirements; retain current teaching as background."
+      },
+      {
+        "id": "ii-fixed-income",
+        "course": "fixed-income",
+        "title": "Trái phiếu|Fixed Income",
+        "weight": "10–15%",
+        "source": "ii-parent",
+        "sourceStatus": "topic-confirmed-outline-body-unretrieved",
+        "teachingStatus": "shared-legacy-teaching-unmapped",
+        "relatedLessons": [
+          {
+            "course": "fixed-income",
+            "unit": "structures-yields"
+          },
+          {
+            "course": "fixed-income",
+            "unit": "spot-curve"
+          },
+          {
+            "course": "fixed-income",
+            "unit": "duration-convexity"
+          },
+          {
+            "course": "fixed-income",
+            "unit": "credit"
+          },
+          {
+            "course": "fixed-income",
+            "unit": "portfolio-hedge"
+          }
+        ],
+        "verifiedOutcomeMappings": 0,
+        "next": "Đối chiếu đề cương 2027 trước khi xác nhận yêu cầu từng bài; giữ các bài hiện có làm nền.|Reconcile the 2027 outline before confirming lesson requirements; retain current teaching as background."
+      },
+      {
+        "id": "ii-derivatives",
+        "course": "derivatives",
+        "title": "Phái sinh|Derivatives",
+        "weight": "5–10%",
+        "source": "ii-parent",
+        "sourceStatus": "topic-confirmed-outline-body-unretrieved",
+        "teachingStatus": "shared-legacy-teaching-unmapped",
+        "relatedLessons": [
+          {
+            "course": "derivatives",
+            "unit": "payoff-arbitrage"
+          },
+          {
+            "course": "derivatives",
+            "unit": "forwards-futures"
+          },
+          {
+            "course": "derivatives",
+            "unit": "options-greeks"
+          },
+          {
+            "course": "derivatives",
+            "unit": "swaps"
+          },
+          {
+            "course": "derivatives",
+            "unit": "hedge-design"
+          }
+        ],
+        "verifiedOutcomeMappings": 0,
+        "next": "Đối chiếu đề cương 2027 trước khi xác nhận yêu cầu từng bài; giữ các bài hiện có làm nền.|Reconcile the 2027 outline before confirming lesson requirements; retain current teaching as background."
+      },
+      {
+        "id": "ii-alternatives",
+        "course": "alternatives",
+        "title": "Đầu tư thay thế|Alternative Investments",
+        "weight": "5–10%",
+        "source": "ii-parent",
+        "sourceStatus": "topic-confirmed-outline-body-unretrieved",
+        "teachingStatus": "shared-legacy-teaching-unmapped",
+        "relatedLessons": [
+          {
+            "course": "alternatives",
+            "unit": "features-fees"
+          },
+          {
+            "course": "alternatives",
+            "unit": "real-assets"
+          },
+          {
+            "course": "alternatives",
+            "unit": "private-capital"
+          },
+          {
+            "course": "alternatives",
+            "unit": "hedge-commodities"
+          },
+          {
+            "course": "alternatives",
+            "unit": "valuation-risk"
+          }
+        ],
+        "verifiedOutcomeMappings": 0,
+        "next": "Đối chiếu đề cương 2027 trước khi xác nhận yêu cầu từng bài; giữ các bài hiện có làm nền.|Reconcile the 2027 outline before confirming lesson requirements; retain current teaching as background."
+      },
+      {
+        "id": "ii-portfolio",
+        "course": "portfolio",
+        "title": "Xây dựng danh mục|Portfolio Construction",
+        "weight": "10–15%",
+        "source": "ii-parent",
+        "sourceStatus": "topic-confirmed-outline-body-unretrieved",
+        "teachingStatus": "shared-legacy-teaching-unmapped",
+        "relatedLessons": [
+          {
+            "course": "portfolio",
+            "unit": "ips"
+          },
+          {
+            "course": "portfolio",
+            "unit": "risk-return"
+          },
+          {
+            "course": "portfolio",
+            "unit": "capm"
+          },
+          {
+            "course": "portfolio",
+            "unit": "rebalancing"
+          },
+          {
+            "course": "portfolio",
+            "unit": "wealth-risk"
+          }
+        ],
+        "verifiedOutcomeMappings": 0,
+        "next": "Đối chiếu đề cương 2027 trước khi xác nhận yêu cầu từng bài; giữ các bài hiện có làm nền.|Reconcile the 2027 outline before confirming lesson requirements; retain current teaching as background."
+      },
+      {
+        "id": "ii-ethics",
+        "course": "ethics",
+        "title": "Đạo đức nghề nghiệp|Ethics",
+        "weight": "10–15%",
+        "source": "ii-parent",
+        "sourceStatus": "topic-confirmed-outline-body-unretrieved",
+        "teachingStatus": "shared-legacy-teaching-unmapped",
+        "relatedLessons": [
+          {
+            "course": "ethics",
+            "unit": "ethical-framework"
+          },
+          {
+            "course": "ethics",
+            "unit": "mnpi"
+          },
+          {
+            "course": "ethics",
+            "unit": "client-duties"
+          },
+          {
+            "course": "ethics",
+            "unit": "research-basis"
+          },
+          {
+            "course": "ethics",
+            "unit": "conflicts"
+          }
+        ],
+        "verifiedOutcomeMappings": 0,
+        "next": "Đối chiếu đề cương 2027 trước khi xác nhận yêu cầu từng bài; giữ các bài hiện có làm nền.|Reconcile the 2027 outline before confirming lesson requirements; retain current teaching as background."
+      }
+    ]
+  },
+  "levelIII": {
+    "status": "source-modules-identified-outcome-reconciliation-pending",
+    "commonCoreCountPolicy": "Count shared core once; pathway sections are tracked separately. A candidate studies one pathway.",
+    "common": [
+      {
+        "id": "iii-core-macro-assumptions",
+        "track": "common",
+        "course": "asset-allocation",
+        "title": "Kịch bản vĩ mô|Macro assumptions",
+        "source": "iii-pm",
+        "sourceModuleOrdinal": 1,
+        "physicalPage": 1,
+        "sourceStatus": "module-identified",
+        "teachingStatus": "related-teaching-reconciliation-pending",
+        "relatedLessons": [
+          {
+            "course": "asset-allocation",
+            "unit": "cme"
+          }
+        ],
+        "verifiedOutcomeMappings": 0
+      },
+      {
+        "id": "iii-core-return-assumptions",
+        "track": "common",
+        "course": "asset-allocation",
+        "title": "Đầu vào lợi suất|Return assumptions",
+        "source": "iii-pm",
+        "sourceModuleOrdinal": 2,
+        "physicalPage": 1,
+        "sourceStatus": "module-identified",
+        "teachingStatus": "related-teaching-reconciliation-pending",
+        "relatedLessons": [
+          {
+            "course": "asset-allocation",
+            "unit": "cme"
+          }
+        ],
+        "verifiedOutcomeMappings": 0
+      },
+      {
+        "id": "iii-core-allocation-governance",
+        "track": "common",
+        "course": "asset-allocation",
+        "title": "Quy trình phân bổ|Allocation governance",
+        "source": "iii-pm",
+        "sourceModuleOrdinal": 3,
+        "physicalPage": 2,
+        "sourceStatus": "module-identified",
+        "teachingStatus": "related-teaching-reconciliation-pending",
+        "relatedLessons": [
+          {
+            "course": "asset-allocation",
+            "unit": "saa"
+          }
+        ],
+        "verifiedOutcomeMappings": 0
+      },
+      {
+        "id": "iii-core-allocation-models",
+        "track": "common",
+        "course": "asset-allocation",
+        "title": "Mô hình phân bổ|Allocation models",
+        "source": "iii-pm",
+        "sourceModuleOrdinal": 4,
+        "physicalPage": 2,
+        "sourceStatus": "module-identified",
+        "teachingStatus": "related-teaching-reconciliation-pending",
+        "relatedLessons": [
+          {
+            "course": "asset-allocation",
+            "unit": "saa"
+          }
+        ],
+        "verifiedOutcomeMappings": 0
+      },
+      {
+        "id": "iii-core-allocation-constraints",
+        "track": "common",
+        "course": "asset-allocation",
+        "title": "Ràng buộc phân bổ|Allocation constraints",
+        "source": "iii-pm",
+        "sourceModuleOrdinal": 5,
+        "physicalPage": 3,
+        "sourceStatus": "module-identified",
+        "teachingStatus": "related-teaching-reconciliation-pending",
+        "relatedLessons": [
+          {
+            "course": "asset-allocation",
+            "unit": "liquidity-stress"
+          }
+        ],
+        "verifiedOutcomeMappings": 0
+      },
+      {
+        "id": "iii-core-equity-mandates",
+        "track": "common",
+        "course": "portfolio",
+        "title": "Ủy thác cổ phiếu|Equity mandates",
+        "source": "iii-pm",
+        "sourceModuleOrdinal": 6,
+        "physicalPage": 5,
+        "sourceStatus": "module-identified",
+        "teachingStatus": "related-teaching-reconciliation-pending",
+        "relatedLessons": [
+          {
+            "course": "portfolio",
+            "unit": "ips"
+          }
+        ],
+        "verifiedOutcomeMappings": 0
+      },
+      {
+        "id": "iii-core-bond-mandates",
+        "track": "common",
+        "course": "portfolio",
+        "title": "Ủy thác trái phiếu|Bond mandates",
+        "source": "iii-pm",
+        "sourceModuleOrdinal": 7,
+        "physicalPage": 5,
+        "sourceStatus": "module-identified",
+        "teachingStatus": "related-teaching-reconciliation-pending",
+        "relatedLessons": [
+          {
+            "course": "portfolio",
+            "unit": "ips"
+          },
+          {
+            "course": "fixed-income",
+            "unit": "portfolio-hedge"
+          }
+        ],
+        "verifiedOutcomeMappings": 0
+      },
+      {
+        "id": "iii-core-alternatives-budget",
+        "track": "common",
+        "course": "portfolio",
+        "title": "Ngân sách tài sản thay thế|Alternatives budget",
+        "source": "iii-pm",
+        "sourceModuleOrdinal": 8,
+        "physicalPage": 6,
+        "sourceStatus": "module-identified",
+        "teachingStatus": "related-teaching-reconciliation-pending",
+        "relatedLessons": [
+          {
+            "course": "portfolio",
+            "unit": "rebalancing"
+          }
+        ],
+        "verifiedOutcomeMappings": 0
+      },
+      {
+        "id": "iii-core-individual-balance-sheet",
+        "track": "common",
+        "course": "portfolio",
+        "title": "Bảng cân đối cá nhân|Individual balance sheet",
+        "source": "iii-pm",
+        "sourceModuleOrdinal": 9,
+        "physicalPage": 6,
+        "sourceStatus": "module-identified",
+        "teachingStatus": "related-teaching-reconciliation-pending",
+        "relatedLessons": [
+          {
+            "course": "portfolio",
+            "unit": "wealth-risk"
+          }
+        ],
+        "verifiedOutcomeMappings": 0
+      },
+      {
+        "id": "iii-core-institutional-mandates",
+        "track": "common",
+        "course": "portfolio",
+        "title": "Ủy thác tổ chức|Institutional mandates",
+        "source": "iii-pm",
+        "sourceModuleOrdinal": 10,
+        "physicalPage": 6,
+        "sourceStatus": "module-identified",
+        "teachingStatus": "related-teaching-reconciliation-pending",
+        "relatedLessons": [
+          {
+            "course": "portfolio",
+            "unit": "ips"
+          }
+        ],
+        "verifiedOutcomeMappings": 0,
+        "note": "Existing IPS/wealth teaching is related background, not a reconciled institutional module."
+      },
+      {
+        "id": "iii-core-execution-costs",
+        "track": "common",
+        "course": "portfolio",
+        "title": "Chi phí thực hiện|Execution costs",
+        "source": "iii-pm",
+        "sourceModuleOrdinal": 11,
+        "physicalPage": 7,
+        "sourceStatus": "module-identified",
+        "teachingStatus": "related-teaching-reconciliation-pending",
+        "relatedLessons": [
+          {
+            "course": "portfolio",
+            "unit": "rebalancing"
+          }
+        ],
+        "verifiedOutcomeMappings": 0
+      },
+      {
+        "id": "iii-core-sovereign-fund-case",
+        "track": "common",
+        "course": "portfolio",
+        "title": "Tình huống quỹ quốc gia|Sovereign fund case",
+        "source": "iii-pm",
+        "sourceModuleOrdinal": 12,
+        "physicalPage": 7,
+        "sourceStatus": "module-identified",
+        "teachingStatus": "dedicated-case-not-yet-developed",
+        "relatedLessons": [
+          {
+            "course": "portfolio",
+            "unit": "ips"
+          }
+        ],
+        "verifiedOutcomeMappings": 0,
+        "note": "An existing private-client IPS is not a sovereign-fund case. Keep this core case distinct from the endowment case in the PM pathway."
+      },
+      {
+        "id": "iii-core-evaluation-process",
+        "track": "common",
+        "course": "performance",
+        "title": "Quy trình đánh giá|Evaluation process",
+        "source": "iii-pm",
+        "sourceModuleOrdinal": 13,
+        "physicalPage": 9,
+        "sourceStatus": "module-identified",
+        "teachingStatus": "related-teaching-reconciliation-pending",
+        "relatedLessons": [
+          {
+            "course": "performance",
+            "unit": "attribution"
+          }
+        ],
+        "verifiedOutcomeMappings": 0
+      },
+      {
+        "id": "iii-core-manager-diligence",
+        "track": "common",
+        "course": "performance",
+        "title": "Thẩm định nhà quản lý|Manager diligence",
+        "source": "iii-pm",
+        "sourceModuleOrdinal": 14,
+        "physicalPage": 10,
+        "sourceStatus": "module-identified",
+        "teachingStatus": "related-teaching-reconciliation-pending",
+        "relatedLessons": [
+          {
+            "course": "performance",
+            "unit": "manager-selection"
+          }
+        ],
+        "verifiedOutcomeMappings": 0
+      },
+      {
+        "id": "iii-core-reporting-standards",
+        "track": "common",
+        "course": "performance",
+        "title": "Chuẩn trình bày|Reporting standards",
+        "source": "iii-pm",
+        "sourceModuleOrdinal": 15,
+        "physicalPage": 10,
+        "sourceStatus": "module-identified",
+        "teachingStatus": "related-teaching-reconciliation-pending",
+        "relatedLessons": [
+          {
+            "course": "performance",
+            "unit": "gips"
+          }
+        ],
+        "verifiedOutcomeMappings": 0
+      },
+      {
+        "id": "iii-core-option-portfolios",
+        "track": "common",
+        "course": "derivatives",
+        "title": "Danh mục quyền chọn|Option portfolios",
+        "source": "iii-pm",
+        "sourceModuleOrdinal": 16,
+        "physicalPage": 11,
+        "sourceStatus": "module-identified",
+        "teachingStatus": "related-teaching-reconciliation-pending",
+        "relatedLessons": [
+          {
+            "course": "derivatives",
+            "unit": "options-greeks"
+          }
+        ],
+        "verifiedOutcomeMappings": 0
+      },
+      {
+        "id": "iii-core-overlay-implementation",
+        "track": "common",
+        "course": "derivatives",
+        "title": "Thực hiện overlay|Overlay implementation",
+        "source": "iii-pm",
+        "sourceModuleOrdinal": 17,
+        "physicalPage": 12,
+        "sourceStatus": "module-identified",
+        "teachingStatus": "related-teaching-reconciliation-pending",
+        "relatedLessons": [
+          {
+            "course": "derivatives",
+            "unit": "hedge-design"
+          }
+        ],
+        "verifiedOutcomeMappings": 0
+      },
+      {
+        "id": "iii-core-currency-policy",
+        "track": "common",
+        "course": "derivatives",
+        "title": "Chính sách tiền tệ danh mục|Portfolio currency policy",
+        "source": "iii-pm",
+        "sourceModuleOrdinal": 18,
+        "physicalPage": 12,
+        "sourceStatus": "module-identified",
+        "teachingStatus": "related-teaching-reconciliation-pending",
+        "relatedLessons": [
+          {
+            "course": "derivatives",
+            "unit": "hedge-design"
+          }
+        ],
+        "verifiedOutcomeMappings": 0
+      },
+      {
+        "id": "iii-core-professional-code",
+        "track": "common",
+        "course": "ethics",
+        "title": "Quy tắc nghề nghiệp|Professional code",
+        "source": "iii-pm",
+        "sourceModuleOrdinal": 19,
+        "physicalPage": 13,
+        "sourceStatus": "module-identified",
+        "teachingStatus": "related-teaching-reconciliation-pending",
+        "relatedLessons": [
+          {
+            "course": "ethics",
+            "unit": "ethical-framework"
+          }
+        ],
+        "verifiedOutcomeMappings": 0
+      },
+      {
+        "id": "iii-core-professional-behavior",
+        "track": "common",
+        "course": "ethics",
+        "title": "Hành xử chuyên nghiệp|Professional behavior",
+        "source": "iii-pm",
+        "sourceModuleOrdinal": 20,
+        "physicalPage": 13,
+        "sourceStatus": "module-identified",
+        "teachingStatus": "related-teaching-reconciliation-pending",
+        "relatedLessons": [
+          {
+            "course": "ethics",
+            "unit": "ethical-framework"
+          }
+        ],
+        "verifiedOutcomeMappings": 0
+      },
+      {
+        "id": "iii-core-market-integrity",
+        "track": "common",
+        "course": "ethics",
+        "title": "Liêm chính thị trường|Market integrity",
+        "source": "iii-pm",
+        "sourceModuleOrdinal": 21,
+        "physicalPage": 13,
+        "sourceStatus": "module-identified",
+        "teachingStatus": "related-teaching-reconciliation-pending",
+        "relatedLessons": [
+          {
+            "course": "ethics",
+            "unit": "mnpi"
+          }
+        ],
+        "verifiedOutcomeMappings": 0
+      },
+      {
+        "id": "iii-core-client-obligations",
+        "track": "common",
+        "course": "ethics",
+        "title": "Trách nhiệm với khách hàng|Client obligations",
+        "source": "iii-pm",
+        "sourceModuleOrdinal": 22,
+        "physicalPage": 14,
+        "sourceStatus": "module-identified",
+        "teachingStatus": "related-teaching-reconciliation-pending",
+        "relatedLessons": [
+          {
+            "course": "ethics",
+            "unit": "client-duties"
+          }
+        ],
+        "verifiedOutcomeMappings": 0
+      },
+      {
+        "id": "iii-core-employer-obligations",
+        "track": "common",
+        "course": "ethics",
+        "title": "Trách nhiệm với tổ chức|Employer obligations",
+        "source": "iii-pm",
+        "sourceModuleOrdinal": 23,
+        "physicalPage": 14,
+        "sourceStatus": "module-identified",
+        "teachingStatus": "related-teaching-reconciliation-pending",
+        "relatedLessons": [
+          {
+            "course": "ethics",
+            "unit": "conflicts"
+          }
+        ],
+        "verifiedOutcomeMappings": 0
+      },
+      {
+        "id": "iii-core-research-obligations",
+        "track": "common",
+        "course": "ethics",
+        "title": "Trách nhiệm nghiên cứu|Research obligations",
+        "source": "iii-pm",
+        "sourceModuleOrdinal": 24,
+        "physicalPage": 14,
+        "sourceStatus": "module-identified",
+        "teachingStatus": "related-teaching-reconciliation-pending",
+        "relatedLessons": [
+          {
+            "course": "ethics",
+            "unit": "research-basis"
+          }
+        ],
+        "verifiedOutcomeMappings": 0
+      },
+      {
+        "id": "iii-core-conflict-controls",
+        "track": "common",
+        "course": "ethics",
+        "title": "Kiểm soát xung đột|Conflict controls",
+        "source": "iii-pm",
+        "sourceModuleOrdinal": 25,
+        "physicalPage": 14,
+        "sourceStatus": "module-identified",
+        "teachingStatus": "related-teaching-reconciliation-pending",
+        "relatedLessons": [
+          {
+            "course": "ethics",
+            "unit": "conflicts"
+          }
+        ],
+        "verifiedOutcomeMappings": 0
+      },
+      {
+        "id": "iii-core-program-obligations",
+        "track": "common",
+        "course": "ethics",
+        "title": "Trách nhiệm chương trình|Program obligations",
+        "source": "iii-pm",
+        "sourceModuleOrdinal": 26,
+        "physicalPage": 14,
+        "sourceStatus": "module-identified",
+        "teachingStatus": "related-teaching-reconciliation-pending",
+        "relatedLessons": [
+          {
+            "course": "ethics",
+            "unit": "ethical-framework"
+          }
+        ],
+        "verifiedOutcomeMappings": 0
+      },
+      {
+        "id": "iii-core-conduct-decisions",
+        "track": "common",
+        "course": "ethics",
+        "title": "Quyết định hành nghề|Conduct decisions",
+        "source": "iii-pm",
+        "sourceModuleOrdinal": 27,
+        "physicalPage": 14,
+        "sourceStatus": "module-identified",
+        "teachingStatus": "related-teaching-reconciliation-pending",
+        "relatedLessons": [
+          {
+            "course": "ethics",
+            "unit": "ethical-framework"
+          }
+        ],
+        "verifiedOutcomeMappings": 0
+      },
+      {
+        "id": "iii-core-firm-controls",
+        "track": "common",
+        "course": "ethics",
+        "title": "Kiểm soát tại công ty|Firm controls",
+        "source": "iii-pm",
+        "sourceModuleOrdinal": 28,
+        "physicalPage": 15,
+        "sourceStatus": "module-identified",
+        "teachingStatus": "related-teaching-reconciliation-pending",
+        "relatedLessons": [
+          {
+            "course": "ethics",
+            "unit": "conflicts"
+          }
+        ],
+        "verifiedOutcomeMappings": 0
+      }
+    ],
+    "pathways": [
+      {
+        "id": "iii-portfolio-management-equity-indexing",
+        "track": "portfolio-management",
+        "course": "pathways",
+        "title": "Chỉ số cổ phiếu|Equity indexing",
+        "source": "iii-pm",
+        "sourceModuleOrdinal": 1,
+        "ordinalScope": "pathway-section-only",
+        "physicalPage": 16,
+        "sourceStatus": "module-identified",
+        "teachingStatus": "pathway-introduction-only-reconciliation-pending",
+        "relatedLessons": [
+          {
+            "course": "pathways",
+            "unit": "pm-path"
+          }
+        ],
+        "verifiedOutcomeMappings": 0
+      },
+      {
+        "id": "iii-portfolio-management-equity-process",
+        "track": "portfolio-management",
+        "course": "pathways",
+        "title": "Quy trình cổ phiếu|Equity process",
+        "source": "iii-pm",
+        "sourceModuleOrdinal": 2,
+        "ordinalScope": "pathway-section-only",
+        "physicalPage": 16,
+        "sourceStatus": "module-identified",
+        "teachingStatus": "pathway-introduction-only-reconciliation-pending",
+        "relatedLessons": [
+          {
+            "course": "pathways",
+            "unit": "pm-path"
+          }
+        ],
+        "verifiedOutcomeMappings": 0
+      },
+      {
+        "id": "iii-portfolio-management-equity-construction",
+        "track": "portfolio-management",
+        "course": "pathways",
+        "title": "Thiết lập danh mục cổ phiếu|Equity construction",
+        "source": "iii-pm",
+        "sourceModuleOrdinal": 3,
+        "ordinalScope": "pathway-section-only",
+        "physicalPage": 17,
+        "sourceStatus": "module-identified",
+        "teachingStatus": "pathway-introduction-only-reconciliation-pending",
+        "relatedLessons": [
+          {
+            "course": "pathways",
+            "unit": "pm-path"
+          }
+        ],
+        "verifiedOutcomeMappings": 0
+      },
+      {
+        "id": "iii-portfolio-management-liability-strategies",
+        "track": "portfolio-management",
+        "course": "pathways",
+        "title": "Chiến lược nghĩa vụ|Liability strategies",
+        "source": "iii-pm",
+        "sourceModuleOrdinal": 4,
+        "ordinalScope": "pathway-section-only",
+        "physicalPage": 17,
+        "sourceStatus": "module-identified",
+        "teachingStatus": "pathway-introduction-only-reconciliation-pending",
+        "relatedLessons": [
+          {
+            "course": "pathways",
+            "unit": "pm-path"
+          }
+        ],
+        "verifiedOutcomeMappings": 0
+      },
+      {
+        "id": "iii-portfolio-management-curve-positioning",
+        "track": "portfolio-management",
+        "course": "pathways",
+        "title": "Vị thế đường cong|Curve positioning",
+        "source": "iii-pm",
+        "sourceModuleOrdinal": 5,
+        "ordinalScope": "pathway-section-only",
+        "physicalPage": 17,
+        "sourceStatus": "module-identified",
+        "teachingStatus": "pathway-introduction-only-reconciliation-pending",
+        "relatedLessons": [
+          {
+            "course": "pathways",
+            "unit": "pm-path"
+          }
+        ],
+        "verifiedOutcomeMappings": 0
+      },
+      {
+        "id": "iii-portfolio-management-credit-positioning",
+        "track": "portfolio-management",
+        "course": "pathways",
+        "title": "Vị thế tín dụng|Credit positioning",
+        "source": "iii-pm",
+        "sourceModuleOrdinal": 6,
+        "ordinalScope": "pathway-section-only",
+        "physicalPage": 18,
+        "sourceStatus": "module-identified",
+        "teachingStatus": "pathway-introduction-only-reconciliation-pending",
+        "relatedLessons": [
+          {
+            "course": "pathways",
+            "unit": "pm-path"
+          }
+        ],
+        "verifiedOutcomeMappings": 0
+      },
+      {
+        "id": "iii-portfolio-management-trade-design",
+        "track": "portfolio-management",
+        "course": "pathways",
+        "title": "Thiết kế giao dịch|Trade design",
+        "source": "iii-pm",
+        "sourceModuleOrdinal": 7,
+        "ordinalScope": "pathway-section-only",
+        "physicalPage": 18,
+        "sourceStatus": "module-identified",
+        "teachingStatus": "pathway-introduction-only-reconciliation-pending",
+        "relatedLessons": [
+          {
+            "course": "pathways",
+            "unit": "pm-path"
+          }
+        ],
+        "verifiedOutcomeMappings": 0
+      },
+      {
+        "id": "iii-portfolio-management-endowment-case",
+        "track": "portfolio-management",
+        "course": "pathways",
+        "title": "Tình huống quỹ đại học|Endowment case",
+        "source": "iii-pm",
+        "sourceModuleOrdinal": 8,
+        "ordinalScope": "pathway-section-only",
+        "physicalPage": 18,
+        "sourceStatus": "module-identified",
+        "teachingStatus": "pathway-introduction-only-reconciliation-pending",
+        "relatedLessons": [
+          {
+            "course": "pathways",
+            "unit": "pm-path"
+          }
+        ],
+        "verifiedOutcomeMappings": 0
+      },
+      {
+        "id": "iii-private-markets-fund-vehicles",
+        "track": "private-markets",
+        "course": "pathways",
+        "title": "Phương tiện đầu tư|Fund vehicles",
+        "source": "iii-private",
+        "sourceModuleOrdinal": 1,
+        "ordinalScope": "pathway-section-only",
+        "physicalPage": 16,
+        "sourceStatus": "module-identified",
+        "teachingStatus": "pathway-introduction-only-reconciliation-pending",
+        "relatedLessons": [
+          {
+            "course": "pathways",
+            "unit": "private-markets-path"
+          }
+        ],
+        "verifiedOutcomeMappings": 0
+      },
+      {
+        "id": "iii-private-markets-fund-process",
+        "track": "private-markets",
+        "course": "pathways",
+        "title": "Quy trình quỹ|Fund process",
+        "source": "iii-private",
+        "sourceModuleOrdinal": 2,
+        "ordinalScope": "pathway-section-only",
+        "physicalPage": 16,
+        "sourceStatus": "module-identified",
+        "teachingStatus": "pathway-introduction-only-reconciliation-pending",
+        "relatedLessons": [
+          {
+            "course": "pathways",
+            "unit": "private-markets-path"
+          }
+        ],
+        "verifiedOutcomeMappings": 0
+      },
+      {
+        "id": "iii-private-markets-equity-underwriting",
+        "track": "private-markets",
+        "course": "pathways",
+        "title": "Thẩm định vốn cổ phần|Equity underwriting",
+        "source": "iii-private",
+        "sourceModuleOrdinal": 3,
+        "ordinalScope": "pathway-section-only",
+        "physicalPage": 17,
+        "sourceStatus": "module-identified",
+        "teachingStatus": "pathway-introduction-only-reconciliation-pending",
+        "relatedLessons": [
+          {
+            "course": "pathways",
+            "unit": "private-markets-path"
+          }
+        ],
+        "verifiedOutcomeMappings": 0
+      },
+      {
+        "id": "iii-private-markets-debt-underwriting",
+        "track": "private-markets",
+        "course": "pathways",
+        "title": "Thẩm định nợ|Debt underwriting",
+        "source": "iii-private",
+        "sourceModuleOrdinal": 4,
+        "ordinalScope": "pathway-section-only",
+        "physicalPage": 17,
+        "sourceStatus": "module-identified",
+        "teachingStatus": "pathway-introduction-only-reconciliation-pending",
+        "relatedLessons": [
+          {
+            "course": "pathways",
+            "unit": "private-markets-path"
+          }
+        ],
+        "verifiedOutcomeMappings": 0
+      },
+      {
+        "id": "iii-private-markets-distress",
+        "track": "private-markets",
+        "course": "pathways",
+        "title": "Tình huống khó khăn|Distress situations",
+        "source": "iii-private",
+        "sourceModuleOrdinal": 5,
+        "ordinalScope": "pathway-section-only",
+        "physicalPage": 17,
+        "sourceStatus": "module-identified",
+        "teachingStatus": "pathway-introduction-only-reconciliation-pending",
+        "relatedLessons": [
+          {
+            "course": "pathways",
+            "unit": "private-markets-path"
+          }
+        ],
+        "verifiedOutcomeMappings": 0
+      },
+      {
+        "id": "iii-private-markets-property-underwriting",
+        "track": "private-markets",
+        "course": "pathways",
+        "title": "Thẩm định bất động sản|Property underwriting",
+        "source": "iii-private",
+        "sourceModuleOrdinal": 6,
+        "ordinalScope": "pathway-section-only",
+        "physicalPage": 17,
+        "sourceStatus": "module-identified",
+        "teachingStatus": "pathway-introduction-only-reconciliation-pending",
+        "relatedLessons": [
+          {
+            "course": "pathways",
+            "unit": "private-markets-path"
+          }
+        ],
+        "verifiedOutcomeMappings": 0
+      },
+      {
+        "id": "iii-private-markets-project-underwriting",
+        "track": "private-markets",
+        "course": "pathways",
+        "title": "Thẩm định dự án|Project underwriting",
+        "source": "iii-private",
+        "sourceModuleOrdinal": 7,
+        "ordinalScope": "pathway-section-only",
+        "physicalPage": 17,
+        "sourceStatus": "module-identified",
+        "teachingStatus": "pathway-introduction-only-reconciliation-pending",
+        "relatedLessons": [
+          {
+            "course": "pathways",
+            "unit": "private-markets-path"
+          }
+        ],
+        "verifiedOutcomeMappings": 0
+      },
+      {
+        "id": "iii-private-wealth-advice-business",
+        "track": "private-wealth",
+        "course": "pathways",
+        "title": "Hoạt động tư vấn|Advice business",
+        "source": "iii-wealth",
+        "sourceModuleOrdinal": 1,
+        "ordinalScope": "pathway-section-only",
+        "physicalPage": 16,
+        "sourceStatus": "module-identified",
+        "teachingStatus": "pathway-introduction-only-reconciliation-pending",
+        "relatedLessons": [
+          {
+            "course": "pathways",
+            "unit": "private-wealth-path"
+          }
+        ],
+        "verifiedOutcomeMappings": 0
+      },
+      {
+        "id": "iii-private-wealth-family-relationships",
+        "track": "private-wealth",
+        "course": "pathways",
+        "title": "Quan hệ gia đình|Family relationships",
+        "source": "iii-wealth",
+        "sourceModuleOrdinal": 2,
+        "ordinalScope": "pathway-section-only",
+        "physicalPage": 16,
+        "sourceStatus": "module-identified",
+        "teachingStatus": "pathway-introduction-only-reconciliation-pending",
+        "relatedLessons": [
+          {
+            "course": "pathways",
+            "unit": "private-wealth-path"
+          }
+        ],
+        "verifiedOutcomeMappings": 0
+      },
+      {
+        "id": "iii-private-wealth-lifetime-plan",
+        "track": "private-wealth",
+        "course": "pathways",
+        "title": "Kế hoạch vòng đời|Lifetime plan",
+        "source": "iii-wealth",
+        "sourceModuleOrdinal": 3,
+        "ordinalScope": "pathway-section-only",
+        "physicalPage": 17,
+        "sourceStatus": "module-identified",
+        "teachingStatus": "pathway-introduction-only-reconciliation-pending",
+        "relatedLessons": [
+          {
+            "course": "pathways",
+            "unit": "private-wealth-path"
+          }
+        ],
+        "verifiedOutcomeMappings": 0
+      },
+      {
+        "id": "iii-private-wealth-portfolio-plan",
+        "track": "private-wealth",
+        "course": "pathways",
+        "title": "Kế hoạch đầu tư|Portfolio plan",
+        "source": "iii-wealth",
+        "sourceModuleOrdinal": 4,
+        "ordinalScope": "pathway-section-only",
+        "physicalPage": 17,
+        "sourceStatus": "module-identified",
+        "teachingStatus": "pathway-introduction-only-reconciliation-pending",
+        "relatedLessons": [
+          {
+            "course": "pathways",
+            "unit": "private-wealth-path"
+          }
+        ],
+        "verifiedOutcomeMappings": 0
+      },
+      {
+        "id": "iii-private-wealth-wealth-protection",
+        "track": "private-wealth",
+        "course": "pathways",
+        "title": "Bảo vệ tài sản|Wealth protection",
+        "source": "iii-wealth",
+        "sourceModuleOrdinal": 5,
+        "ordinalScope": "pathway-section-only",
+        "physicalPage": 17,
+        "sourceStatus": "module-identified",
+        "teachingStatus": "pathway-introduction-only-reconciliation-pending",
+        "relatedLessons": [
+          {
+            "course": "pathways",
+            "unit": "private-wealth-path"
+          }
+        ],
+        "verifiedOutcomeMappings": 0
+      },
+      {
+        "id": "iii-private-wealth-complex-clients",
+        "track": "private-wealth",
+        "course": "pathways",
+        "title": "Khách hàng phức tạp|Complex clients",
+        "source": "iii-wealth",
+        "sourceModuleOrdinal": 6,
+        "ordinalScope": "pathway-section-only",
+        "physicalPage": 17,
+        "sourceStatus": "module-identified",
+        "teachingStatus": "pathway-introduction-only-reconciliation-pending",
+        "relatedLessons": [
+          {
+            "course": "pathways",
+            "unit": "private-wealth-path"
+          }
+        ],
+        "verifiedOutcomeMappings": 0
+      },
+      {
+        "id": "iii-private-wealth-wealth-transfer",
+        "track": "private-wealth",
+        "course": "pathways",
+        "title": "Chuyển giao tài sản|Wealth transfer",
+        "source": "iii-wealth",
+        "sourceModuleOrdinal": 7,
+        "ordinalScope": "pathway-section-only",
+        "physicalPage": 17,
+        "sourceStatus": "module-identified",
+        "teachingStatus": "pathway-introduction-only-reconciliation-pending",
+        "relatedLessons": [
+          {
+            "course": "pathways",
+            "unit": "private-wealth-path"
+          }
+        ],
+        "verifiedOutcomeMappings": 0
+      }
+    ]
+  },
+  "guidance": {
+    "asset-allocation": "Ưu tiên đối chiếu đầu vào, ràng buộc và các quyết định phân bổ trong khối hiện có.|Prioritize inputs, constraints and allocation decisions inside this course.",
+    "portfolio": "Tiếp theo: danh mục tổ chức và case SWF. Bài IPS cá nhân hiện có chưa thay thế được phần này.|Next: institutional portfolios and the SWF case. Current private-client IPS teaching does not replace this work.",
+    "fixed-income": "Phân biệt kiến thức nền trái phiếu, quản lý danh mục trong common core và chiến lược chủ động của pathway.|Separate bond background, common-core portfolio management and pathway-specific active strategies.",
+    "performance": "Đối chiếu quy trình đánh giá, thẩm định manager và chuẩn báo cáo trước khi bổ sung độ sâu.|Reconcile evaluation, manager diligence and reporting before adding further depth.",
+    "derivatives": "Ưu tiên quyết định phòng hộ và chính sách tỷ giá ở cấp danh mục; chưa coi công thức nền là đủ Level III.|Prioritize portfolio hedging decisions and currency policy; background formulas alone do not complete Level III.",
+    "ethics": "Đối chiếu tình huống theo cấp độ và kiểm soát tại công ty; nhãn Level III chưa chứng minh đủ yêu cầu.|Reconcile level-specific conduct cases and firm controls; a Level III label does not verify complete coverage.",
+    "pathways": "Chọn một pathway khi ôn thi. Website vẫn phát triển cả ba; các case giới thiệu hiện có chưa phải ba chương trình chuyên sâu hoàn chỉnh.|Choose one pathway for exam preparation. The Hub will develop all three; current introductory cases are not complete pathway courses."
+  },
+  "priorities": [
+    {
+      "rank": 1,
+      "level": "III",
+      "course": "portfolio",
+      "groups": [
+        "iii-core-institutional-mandates",
+        "iii-core-sovereign-fund-case"
+      ],
+      "action": "Reconcile individual outcomes and build an original institutional/SWF lesson, essential concepts and lesson-review questions inside the existing portfolio course. No official case reproduction."
+    },
+    {
+      "rank": 2,
+      "level": "II",
+      "course": "fsa",
+      "sourceGate": "ii-parent",
+      "action": "Retrieve the linked 2027 outline and reconcile FSA requirements against retained lessons; do not substitute Level I coverage or assert a module list from older editions."
+    },
+    {
+      "rank": 3,
+      "level": "III",
+      "course": "derivatives",
+      "groups": [
+        "iii-core-currency-policy"
+      ],
+      "action": "Reconcile currency-policy outcomes and existing hedging teaching before writing the core lesson and its questions."
+    },
+    {
+      "rank": 4,
+      "level": "III",
+      "course": "performance",
+      "groups": [
+        "iii-core-evaluation-process",
+        "iii-core-manager-diligence"
+      ],
+      "action": "Reconcile appraisal and manager-selection requirements, then complete core examples and assessment."
+    }
+  ],
+  "deferred": [
+    "Additional Quant/ML algorithm and EDA depth until core breadth gaps are addressed."
+  ]
+}
