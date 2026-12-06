@@ -1730,3 +1730,21 @@
 
 /* Decision Lab image fallback: keep a calm scene surface if both asset URLs fail. */
 .dl2-scene-image-fallback .dl2-scene-media{background:radial-gradient(circle at 62% 34%,#303944 0%,#182128 72%)!important}
+
+
+/* Decision Lab focus treatment: scene imagery stays crisp in the center and softens at the edges. */
+.dl2-brief-hero[style],
+.dl2-card-visual[style],
+.dl2-scene-media{position:relative;isolation:isolate}
+.dl2-brief-hero[style]::before,
+.dl2-card-visual[style]::before,
+.dl2-scene-media::before{
+ content:"";position:absolute;inset:0;pointer-events:none;z-index:1;
+ -webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px);
+ -webkit-mask-image:radial-gradient(ellipse at 50% 44%,transparent 28%,rgba(0,0,0,.08) 43%,rgba(0,0,0,.48) 68%,#000 100%);
+ mask-image:radial-gradient(ellipse at 50% 44%,transparent 28%,rgba(0,0,0,.08) 43%,rgba(0,0,0,.48) 68%,#000 100%);
+}
+.dl2-brief-hero[style]>div{position:relative;z-index:2}
+.dl2-brief-hero[style]>.dl2-back{z-index:3}
+.dl2-card-visual[style]>span,
+.dl2-card-visual[style]>b{position:relative;z-index:2}
