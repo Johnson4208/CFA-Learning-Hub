@@ -4,6 +4,21 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
   <title>CFAnotes — Personal CFA Study Workspace</title>
+  <script>
+    (() => {
+      if ('scrollRestoration' in history) history.scrollRestoration = 'manual';
+      const resetInitialScroll = () => {
+        window.scrollTo({top:0,left:0,behavior:'instant'});
+        document.documentElement.scrollTop = 0;
+        if (document.body) document.body.scrollTop = 0;
+      };
+      window.addEventListener('pageshow', () => {
+        resetInitialScroll();
+        requestAnimationFrame(resetInitialScroll);
+      });
+      window.addEventListener('load', resetInitialScroll, {once:true});
+    })();
+  </script>
   <!-- Tailwind CSS -->
   <script src="https://cdn.tailwindcss.com"></script>
   <!-- Google Fonts: Inter & JetBrains Mono -->
