@@ -1,6 +1,6 @@
 # CFA curriculum review status
 
-Batch 112 · 2026-12-06
+Batch 113 · 2026-12-06
 
 Internal development inventory and unresolved-source register. Not an exam-readiness score, independent academic validation, or a complete official LOS map.
 
@@ -67,7 +67,7 @@ open · II · development
 
 Build a verified 2027 module/outcome source map and dedicated case-based teaching. Start with Quantitative regression/model diagnostics; do not count LevelI modules or legacy II labels as dedicated II coverage.
 
-Batches100–112 develop four original LevelII Quantitative units inside the existing course:70 sections,81 formulas,40 cases,146 questions including102 numerical. Batch112 adds multi-lag AR forecasts,error propagation,dated coefficient windows and matched-origin validation;23 of28 internal groups have worked evidence,four remain partial,one introductory. These are2026-background review categories,not official LOS or readiness percentages. Official2027 mapping remains pending.
+Batches100–113 develop four original LevelII Quantitative units inside the existing course:76 sections,88 formulas,44 cases,160 questions including112 numerical. Batch113 adds hierarchical clustering mechanics,linkage trees,Ward/silhouette and conditional financial use;24 of28 internal groups have worked evidence,three remain partial,one introductory. These are2026-background review categories,not official LOS or readiness percentages. Official2027 mapping remains pending.
 
 Evidence: [docs/development/cfa-curriculum.md](../../docs/development/cfa-curriculum.md)
 
@@ -121,7 +121,7 @@ Evidence: [docs/development/cfa-curriculum.md](../../docs/development/cfa-curric
 
 ## Next batch
 
-Batch 113: Batch113: hierarchical clustering in the existing LevelII machine-learning unit,then integrated structured/text EDA;official2027 mapping stays pending.
+Batch 114: Batch114: integrated structured/text raw-data cleaning,joins,EDA and chronological evaluation inside the existing LevelII ML lesson;official2027 mapping stays pending.
 
 Keep unresolved LevelI source issues tracked; count current-year official outcomes only after verified source mapping.
 

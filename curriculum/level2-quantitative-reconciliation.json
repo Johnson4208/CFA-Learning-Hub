@@ -1,5 +1,5 @@
 {
-  "batch": 112,
+  "batch": 113,
   "checkedOn": "2026-12-06",
   "level": "II",
   "course": "quantitative",
@@ -102,8 +102,8 @@
     {
       "id": "l2-machine-learning-evaluation",
       "title": "Machine learning và dữ liệu|Machine learning and data",
-      "present": "Đã có validation/leakage, thuật toán, neural/backpropagation, TF–IDF và case chi phí.|Includes validation/leakage, algorithms, neural/backpropagation, TF–IDF and cost cases.",
-      "next": "Còn hierarchical clustering và bài thực hành EDA/wrangling từ dữ liệu thô đến quyết định.|Hierarchical clustering and raw-data-to-decision EDA/wrangling practice remain.",
+      "present": "Có algorithm mechanics,neural/text/RL và hierarchical clustering với distance tables,dendrograms,Ward/silhouette,68 câu.|Algorithm mechanics,neural/text/RL and hierarchical clustering with distance tables,dendrograms,Ward/silhouette and68 questions.",
+      "next": "Còn bài tích hợp raw structured/text data:joins,missing,duplicate repairs,EDA và đánh giá theo thời gian.|Integrated raw structured/text joins,missing/duplicate repairs,EDA and chronological evaluation remain.",
       "sourceFamilies": [
         "machine-learning",
         "big-data"
@@ -630,25 +630,47 @@
       "id": "ml-unsupervised",
       "family": "machine-learning",
       "title": "Giảm chiều và clustering|Dimension reduction and clustering",
-      "status": "partial",
+      "status": "worked-evidence",
       "unit": "l2-machine-learning-evaluation",
       "evidence": {
         "sections": [
           "l2ml-s8",
-          "l2ml-s16"
+          "l2ml-s16",
+          "l2ml-s25",
+          "l2ml-s26",
+          "l2ml-s27",
+          "l2ml-s28",
+          "l2ml-s29",
+          "l2ml-s30"
         ],
         "questions": [
           "l2ml-q31",
           "l2ml-q32",
           "l2ml-q33",
-          "l2ml-q34"
+          "l2ml-q34",
+          "l2ml-q55",
+          "l2ml-q56",
+          "l2ml-q57",
+          "l2ml-q58",
+          "l2ml-q59",
+          "l2ml-q61",
+          "l2ml-q62",
+          "l2ml-q65",
+          "l2ml-q66",
+          "l2ml-q67",
+          "l2ml-q68"
         ],
         "formulas": [
           "l2ml-pca-ratio",
-          "l2ml-kmeans-sse"
+          "l2ml-kmeans-sse",
+          "l2ml-hc-single",
+          "l2ml-hc-complete",
+          "l2ml-hc-average",
+          "l2ml-hc-ward",
+          "l2ml-hc-silhouette"
         ]
       },
-      "remaining": "PCA/k-means đã có; hierarchical clustering chưa có phần riêng.|PCA/k-means have examples; hierarchical clustering lacks dedicated teaching."
+      "remaining": ""
     },
     {
       "id": "ml-neural",
@@ -786,15 +808,15 @@
     "intro-only": "Only framing is present;dedicated applied teaching remains."
   },
   "counts": {
-    "worked-evidence": 23,
-    "partial": 4,
+    "worked-evidence": 24,
+    "partial": 3,
     "intro-only": 1
   },
   "priorities": [
     {
       "id": "ml-data-depth",
-      "focus": "Hierarchical clustering and integrated structured/text EDA practice",
-      "nextBatch": 113
+      "focus": "Integrated structured/text data cleaning,EDA and chronological evaluation",
+      "nextBatch": 114
     },
     {
       "id": "official-source-gate",
