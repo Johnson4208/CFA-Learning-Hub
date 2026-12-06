@@ -26,3 +26,7 @@ Seven finance-focused covers were regenerated after review: CLO, leveraged buyou
 ## Visual diversity refresh — 2026-12-07
 
 All 28 case covers (cases 2–29) were regenerated as original AI imagery from written scene descriptions, with no Pinterest or other source photographs used as references. The updated art direction varies by case: several covers use black-and-white documentary photography, while others use restrained warm/cool palettes and realistic industry settings. Case 11 now depicts electrical-grid infrastructure and utility engineers. Covers use cache-busting version `20261207-diverse1`.
+
+## Selected color covers — 2026-12-07
+
+At the owner's request, cases 2, 8, 17, 21, and 27 were regenerated in color while retaining distinct industry scenes and restrained professional photography. These five replacements were generated from text prompts without Pinterest or source-photo references. They use cache version `20261207-diverse2`.
