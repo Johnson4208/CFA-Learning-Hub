@@ -1,6 +1,6 @@
 {
-  "batch": 110,
-  "checkedOn": "2026-12-05",
+  "batch": 111,
+  "checkedOn": "2026-12-06",
   "year": 2027,
   "scope": "Internal development inventory and unresolved-source register. Not an exam-readiness score, independent academic validation, or a complete official LOS map.",
   "counts": {
@@ -173,7 +173,7 @@
       "evidence": "docs/development/cfa-curriculum.md",
       "status": "open",
       "next": "Build a verified 2027 module/outcome source map and dedicated case-based teaching. Start with Quantitative regression/model diagnostics; do not count LevelI modules or legacy II labels as dedicated II coverage.",
-      "progress": "Batches100–109 develop four original LevelII Quantitative units inside the existing course:58 sections,64 formulas,32 cases and116 questions including80 numerical. Regression,logistic/influence,time-series and ML evaluation/algorithm/neural/data-workflow foundations;official2027 mapping remains pending. See the four LevelII development ledgers. Batch110 reconciles28 internal competency groups against seven retrieved2026 refresher families,with evidence anchors and explicit depth gaps;zero verified2027 outcomes. The year-source gate remains open.",
+      "progress": "Batches100–111 develop four original LevelII Quantitative units inside the existing course:64 sections,73 formulas,36 cases,132 questions including92 numerical. Batch111 adds original residual plots/ANOVA/criteria practice and strengthens two of28 internal reconciliation groups;21 worked-evidence,six partial,one introductory. These are2026-background review categories,not official LOS or readiness percentages. Official2027 mapping remains pending.",
       "reconciliation": "curriculum/level2-quantitative-reconciliation.json"
     },
     {
@@ -236,8 +236,8 @@
     }
   ],
   "nextBatch": {
-    "number": 111,
-    "focus": "Deepen the existing LevelII regression unit with original residual-plot,complete ANOVA and comparable model-selection cases;keep2027 source mapping pending until its document is retrievable.",
+    "number": 112,
+    "focus": "multi-lag AR forecasting and dated coefficient-instability examples in the existing time-series lesson;2027 scope gate remains open.",
     "policy": "Keep unresolved LevelI source issues tracked; count current-year official outcomes only after verified source mapping."
   }
 }
