@@ -100,7 +100,7 @@ const cases={
 }),
 'leveraged-buyout':build({
  id:'leveraged-buyout',company:'Crescent Packaging Group',industry:'Packaging / Private Equity',title:B('LBO: Mua lại bằng đòn bẩy','LBO: The Debt-Funded Buyout'),role:'Investment Committee',
- hero:'assets/decision-lab-v2/covers/leveraged-buyout.webp?v=20261207-ai-image2',
+ hero:'assets/decision-lab-v2/covers/leveraged-buyout.webp?v=20261207-diverse1',
  situation:B('Quỹ đang xem xét mua Crescent Packaging với EV $1.2B. EBITDA hiện tại $120M; đề nghị financing 6.0x first-lien, 1.0x subordinated và equity sponsor. Lãi suất thả nổi, khách hàng lớn chiếm 28% doanh thu.','A fund is evaluating a $1.2B acquisition of Crescent Packaging. Current EBITDA is $120M; proposed financing includes 6.0x first-lien, 1.0x subordinated debt, and sponsor equity. Rates float and one customer represents 28% of revenue.'),mission:B('Thiết kế giao dịch tạo equity return nhưng vẫn sống qua downside EBITDA, rate shock và nhu cầu đầu tư hoạt động.','Structure a transaction that can generate equity returns while surviving EBITDA downside, rate shocks, and operating investment needs.'),
  snapshot:[[B('Enterprise value','Enterprise value'),'$1.20B'],[B('EBITDA','EBITDA'),'$120M'],[B('Gross leverage proposal','Gross leverage proposal'),'7.0x'],[B('Floating-rate debt','Floating-rate debt'),'78%'],[B('Largest customer','Largest customer'),'28% revenue']],
  knowledge:[B('Private Equity & LBO|Private Equity & LBO'),B('Capital Structure|Capital Structure'),B('Corporate Credit|Corporate Credit'),B('Financial Modeling|Financial Modeling')],
@@ -143,8 +143,11 @@ const cases={
  ],outcome:c=>{const s=c.state;if(s.financial.interestCoverage<1.5||s.financial.covenantHeadroom<5)return {label:B('Đòn bẩy vượt sức chịu đựng','Leverage exceeds resilience'),summary:B('EBITDA hoặc covenant headroom không đủ hấp thụ rate shock và customer risk; equity value bị chi phối bởi refinancing.','EBITDA or covenant headroom cannot absorb rate and customer shocks; equity value is dominated by refinancing risk.')};if(s.financial.netLeverage<=6&&s.financial.covenantHeadroom>=15&&s.financial.liquidityHeadroom>=60)return {label:B('Return đi cùng khả năng chống chịu','Returns with resilience'),summary:B('Giao dịch giữ được operating investment, covenant room và khả năng trả nợ qua downside.','The deal preserves operating investment, covenant room, and debt-service capacity through the downside.')};return {label:B('Equity return phụ thuộc execution và leverage','Equity return depends on execution and leverage'),summary:B('Kết quả phản ánh đánh đổi giữa purchase price, debt stack, hedge, covenant room và đầu tư tạo EBITDA.','The outcome reflects trade-offs among purchase price, debt stack, hedging, covenant headroom, and EBITDA-generating investment.')}}
 })
 };
-cases['clo-waterfall'].assets.hero='assets/decision-lab-v2/covers/clo-waterfall.webp?v=20261207-ai-image2';
-cases['convertible-clock'].assets.hero='assets/decision-lab-v2/covers/convertible-clock.webp?v=20261207-ai-image2';
+
+// Case 02–20 cover refresh: override base cover paths after initial registration.
+['asteron-capacity','voltedge-financing','harborlane-peak','verity-credibility','stonebridge-refi','meridian-run','northstar-duration','eastbridge-fx','ardent-crossborder','aurora-grid','helixcare-capacity','skybridge-fleet','atlas-hub','nimbus-growth','crestline-lending','redcanyon-mine','horizontel-network','valenforge-family','novacura-pipeline'].forEach(id=>{const def=window.CFA_DECISION_LAB_V2_CASES.cases[id];if(def)def.assets={...(def.assets||{}),hero:'assets/decision-lab-v2/covers/'+id+'.webp?v=20261207-diverse1'};});
+cases['clo-waterfall'].assets.hero='assets/decision-lab-v2/covers/clo-waterfall.webp?v=20261207-diverse1';
+cases['convertible-clock'].assets.hero='assets/decision-lab-v2/covers/convertible-clock.webp?v=20261207-diverse1';
 const additions=[
  ['clo-waterfall','Alder Ridge Credit Partners','Structured Credit','CLO: The Trapped Waterfall','CLO: Dòng tiền mắc kẹt|CLO: The Trapped Waterfall','Structured Credit · CLO','Advanced','CLO Portfolio Manager',['Credit','Markets','Fixed Income']],
  ['convertible-clock','Lumen Robotics','Robotics / Growth Capital','The Dilution Clock','Đồng hồ pha loãng|The Dilution Clock','Capital Structure · Convertibles','Advanced','CFO',['Corporate','Valuation','Credit']],
