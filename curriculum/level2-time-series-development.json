@@ -78,5 +78,11 @@
   ],
   "integration": "Existing additional-unit hook, explicit II metadata and Formula Library attachment. Existing lesson quiz discovery routes questions into Practice Quiz. No new Library section/card, no user-state migration.",
   "academic": "not-independently-reviewed",
-  "next": "Batch113: hierarchical clustering in the existing LevelII machine-learning unit,then integrated structured/text EDA;official2027 mapping stays pending."
+  "next": "Batch115: verify exam-year sources and map core gaps across LevelII/III;retain this unit and defer additional Quant/ML depth until broader core coverage is addressed.",
+  "planningUpdate": {
+    "batch": 114,
+    "checkedOn": "2026-12-06",
+    "priority": "coverage-first",
+    "preserveInventory": true
+  }
 }

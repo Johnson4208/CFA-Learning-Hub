@@ -1,0 +1,28 @@
+{
+  "batch": 114,
+  "baseMaster": "90809ee5f2ded47f9618cdf6b6c82158185fe3aa",
+  "checkedOn": "2026-12-06",
+  "finding": "Topic assessment renderers still included30/33 outcome/lesson-link maps before quiz forms. Concept Library auto-indexed all76 developed LevelII sections,but had no named depth entries local to the four new units.",
+  "fixes": [
+    "Removed maps/Open lesson lists from cumulative quiz presentation,not from underlying data or Library",
+    "Retained Quant30,Ethics33 andGIPS9 questions,grading and attempt ownership",
+    "Kept Library course tiles and stable unit IDs/indexes;renamed developed-unit phase without claiming verified exam-year coverage",
+    "Classified76 sections and88 formulas in four original LevelII units;all44 cases identified as applications;2026 reference and2027 pending notice visible",
+    "Added27 idempotent named concepts with aliases,examples and exact LevelII lesson routes",
+    "Changed roadmap to source/outcome coverage before optional depth;preserved160 original lesson questions and deferred EDA expansion"
+  ],
+  "limits": [
+    "Not a complete2027 LOS map or independent academic review",
+    "Concept auto-index is broader than curated named-concept coverage;no claim every term in the full course has a dedicated entry",
+    "Existing shared navigation-fit failure remains outside this content organization patch"
+  ],
+  "inventory": {
+    "levelIIUnits": 4,
+    "sections": 76,
+    "formulas": 88,
+    "cases": 44,
+    "questions": 160,
+    "newNamedConcepts": 27,
+    "verified2027Outcomes": 0
+  }
+}

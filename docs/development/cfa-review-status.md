@@ -1,6 +1,6 @@
 # CFA curriculum review status
 
-Batch 113 · 2026-12-06
+Batch 114 · 2026-12-06
 
 Internal development inventory and unresolved-source register. Not an exam-readiness score, independent academic validation, or a complete official LOS map.
 
@@ -65,9 +65,9 @@ Evidence: [curriculum/coverage-2027.json](../../curriculum/coverage-2027.json)
 
 open · II · development
 
-Build a verified 2027 module/outcome source map and dedicated case-based teaching. Start with Quantitative regression/model diagnostics; do not count LevelI modules or legacy II labels as dedicated II coverage.
+Verify the official2027 source map across LevelII topics;prioritize uncovered core teaching outside the already-developed Quantitative cluster. Retain all four Quantitative units;defer further algorithm depth. Shared legacy labels are not dedicated verified coverage.
 
-Batches100–113 develop four original LevelII Quantitative units inside the existing course:76 sections,88 formulas,44 cases,160 questions including112 numerical. Batch113 adds hierarchical clustering mechanics,linkage trees,Ward/silhouette and conditional financial use;24 of28 internal groups have worked evidence,three remain partial,one introductory. These are2026-background review categories,not official LOS or readiness percentages. Official2027 mapping remains pending.
+Batches100–113 develop four original LevelII Quantitative units inside the existing course:76 sections,88 formulas,44 cases,160 questions including112 numerical. Batch113 adds hierarchical clustering mechanics,linkage trees,Ward/silhouette and conditional financial use;24 of28 internal groups have worked evidence,three remain partial,one introductory. These are2026-background review categories,not official LOS or readiness percentages. Official2027 mapping remains pending. Batch114 preserves this inventory,adds reading-priority labels and27 named concepts,and switches subsequent work to coverage-first.
 
 Evidence: [docs/development/cfa-curriculum.md](../../docs/development/cfa-curriculum.md)
 
@@ -121,8 +121,8 @@ Evidence: [docs/development/cfa-curriculum.md](../../docs/development/cfa-curric
 
 ## Next batch
 
-Batch 114: Batch114: integrated structured/text raw-data cleaning,joins,EDA and chronological evaluation inside the existing LevelII ML lesson;official2027 mapping stays pending.
+Batch 115: Verify official exam-year sources and build the LevelII/III topic/outcome gap matrix;prioritize uncovered core teaching in existing Library tiles before additional Quant/ML depth.
 
-Keep unresolved LevelI source issues tracked; count current-year official outcomes only after verified source mapping.
+Coverage first. Retain all completed development and IDs. Do not treat shared legacy level labels as dedicated coverage. Reconcile concepts and quiz placement with each delivery;optional depth stays deferred until core gaps are addressed.
 
 Research/Decision Lab updates and their independent QA are outside this curriculum inventory. See the dedicated curriculum checkpoint for actual commit, PR, merge and deployment state.

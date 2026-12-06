@@ -1,6 +1,14 @@
 # CFA Curriculum development checkpoint
 
-Updated: 4 December 2026. Role: CFA Curriculum Developer.
+Updated: 6 December 2026. Role: CFA Curriculum Developer.
+
+## Current direction · supersedes historical next-batch notes
+
+- Batch114 is an organization/concept synchronization pass requested by the user,not another Quant/ML depth expansion. Actual release state is recorded at the end of this checkpoint.
+- Preserve completed Batches100–113:four original LevelII Quantitative units,76 sections,88 formulas,44 cases,160 questions including112 numerical. Keep stable IDs,notes,completion and quiz data.
+- Practice Quiz owns questions,grading and explanations. Lesson/outcome navigation belongs inside existing Library courses;no separate learning-content piles on quiz pages.
+- Named Concept Library entries now synchronize recent concepts in addition to automatic section indexing;classify recent teaching as CFA core,application or optional extension with explicit2026 reference/2027 mapping pending. This is not a verified whole-course classification.
+- NextBatch115:verify official exam-year sources and map core gaps across LevelII topics and LevelIII common core/pathways,then prioritize uncovered core teaching in existing tiles. Further Quant/ML EDA/algorithm depth is deferred,not marked complete. No revised completion-count estimate.
 
 ## Project Identity
 
@@ -49,9 +57,7 @@ This initialization changes documentation only. The checkpoint will be pushed on
 
 ## Next Action
 
-Next content batch: 98, scoped after fresh source/commit review. Continue the remaining cross-topic errata/year-delta checklist before dedicated Level II/III mapping and depth. Read existing source-review JSON ledgers in curriculum/ to avoid repeating completed work. Outstanding items include the externally linked Quant Modeling Asset Prices replacement and recorded source ambiguities, remaining cross-topic checks, Level II/III dedicated coverage, PSM, timed mocks, narrow-device QA and independent academic validation.
-
-Expected files: an appropriately named curriculum-only supplement/test/source ledger, this checkpoint and minimal index insertion only if required. Acceptance: verify primary sources and arithmetic, bilingual lesson rendering, retained learning state, precise file allowlist, current branch/master integration and actual deployment status. Do not expand into Research or Decision Lab.
+Next work follows the coverage-first sequence in curriculum/review-plan-2027.json,not historical depth queues. Verify exam-year source/outcome mappings,retain unresolved LevelI source issues and assess missing LevelII/III teaching by topic. Preserve current Quantitative work;complete breadth,essential concepts and appropriate quizzes before optional extensions. Keep Research/Decision Lab independent.
 
 ## User Feedback
 
@@ -325,3 +331,13 @@ User's latest clarification: keep the assigned role and operate in sync with the
 - Production browser at ?v=20261206-hc113 confirmed the same LevelII Quantitative/ML unit,all six new headings,two accessible SVG trees with localized descriptions and both semantic tables in VI/EN. Existing Practice Quiz route displays68 lesson questions in both languages with Grade/Reset. No answers graded and no lesson marked complete. All70 CFA Node test files,exports,read-only Research QA and original-content/state comparisons passed. Scoped production checks do not establish full responsive/device certification.
 - Navigation47648285871 failed at tests/navigation-fit.browser.cjs,matching the recorded preexisting navigation failure. Official2027 mapping and independent academic review remain open. Internal24/3/1 competency statuses are not official LOS or an exam-readiness score;whole-course completion is not claimed.
 - Release checkpoint is feature-only recovery metadata,not a second website deployment. NextBatch114: integrated structured/text raw-data cleaning,joins,missing/duplicate repairs,EDA and chronological evaluation inside the existing ML lesson/Practice Quiz. No revised completion-count estimate.
+
+
+## Batch 114 · Quiz-only presentation,concept synchronization and coverage-first handoff · 6 December 2026
+
+- Synced master90809ee and own Batch113 release checkpoint;open PR list empty. Scanned quiz routing,Library resources,level-specific unit metadata,Concept Library/indexing and current plan before editing. Finding:legacy Quant/Ethics cumulative renderers still embedded30/33 lesson/outcome-link maps before forms. Existing Library already routes every referenced unit. Auto-indexed concept sections existed for all four developed LevelII units,but none had named local concept-depth entries.
+- Removed only the two assessment maps/Open lesson lists and the unnecessary main start accordion;Quiz now opens its30 Quant or33 Ethics questions directly after topic selection. GIPS9 questions remain separately scored. Banks,grading,event ownership,existing lesson-review/level/Decision Lab quiz modes and topic-attempt DOM caching retained. No lecture/content/data deleted;Library tiles/units and outcome/source reader preserved. No duplicate tiles created.
+- Added learning-priority.js plus explicit curriculum/learning-priority-114.json for76 sections/88 formulas in the four recent II units. Reader TOC,sections,formula blocks and44 original cases show understated existing-palette labels:core/application/optional. Single visible notice qualifies classification against2026 background and pending2027 mapping. Mixed/deeper material conservatively marked application/optional;unknown units/IDs do not default to core. Underlying ordering,IDs and all teaching/question arrays remain unchanged. Sidebar phase now says developed lessons rather than implying more depth is the next priority. Existing Library layout/navigation and study storage retained.
+- Added27 original named VI/EN concept entries via idempotent level2-concept-sync.js,with aliases,examples,primary pointers,reading-priority labels and exact II-only full-lesson routes. Covers recent residual/ANOVA/AIC/BIC/HC-HAC/collinearity,influence/logistic/odds,AR/origin/horizon/stationarity/innovation/ARCH/unit root/cointegration andhierarchical/linkage/dendrogram/Ward/silhouette/leakage/backpropagation/TF-IDF/validation concepts. Existing853 depth entries untouched;local named entries rise0 to27 and base depth total880 before other runtime registries. All76 section entries continue automatic indexing. No claim every course term has a dedicated entry.
+- Replanned review-plan-2027.json and all four development ledgers,reconciliation notes and checkpoint. Completed Quant inventory frozen at76/88/44/160(112 numerical);24/3/1 internal groups and eleven open work items retained. Integrated raw/text EDA originally queued for114 is deferred,not complete. Next115 prioritizes official-year verification and broad LevelII/III topic/core/pathway gaps before optional Quant depth. Organization audit saved at curriculum/organization-audit-114.json.
+- Validation:all71 CFA Node test files passed after correcting the new test harness initialization. New integration checks render question-only30/33+9 assessments in both languages,retain scoring/banks and prove all removed lesson links resolve in Library. Check every explicit scope anchor,bilingual reader labels,stable section IDs and unchanged chapter data/state;all27 concept entries resolve aliases,definitions andII-only lesson routes and load idempotently. Review/coverage/reconciliation exports reproduce;read-only Research QA passes. Protected Research/Decision Lab diff empty. Shared index changes only own loader/cache keys;no navigation/state/deployment settings changed. Interactive production/device verification is not claimed at preparation;release facts follow deployment.
