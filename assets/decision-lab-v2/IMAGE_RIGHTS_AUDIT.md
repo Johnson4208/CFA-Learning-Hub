@@ -30,3 +30,7 @@ All 28 case covers (cases 2–29) were regenerated as original AI imagery from w
 ## Selected color covers — 2026-12-07
 
 At the owner's request, cases 2, 8, 17, 21, and 27 were regenerated in color while retaining distinct industry scenes and restrained professional photography. These five replacements were generated from text prompts without Pinterest or source-photo references. They use cache version `20261207-diverse2`.
+
+## Case image mapping correction — 2026-12-07
+
+Corrected the cover assignments for cases 10–13 after identifying an offset in the generated image sequence: case 10 now shows a cross-border manufacturing discussion, case 11 shows utility grid infrastructure, case 12 shows hospital operations, and case 13 shows aircraft maintenance. The four case covers use cache version `20261207-diverse3`.

@@ -149,6 +149,9 @@ const cases={
 
 // Selected covers restored to color at the owner's request.
 [['asteron-capacity','asteron-capacity'],['northstar-duration','northstar-duration'],['redcanyon-mine','redcanyon-mine']].forEach(([id,file])=>{const def=window.CFA_DECISION_LAB_V2_CASES.cases[id];if(def)def.assets={...(def.assets||{}),hero:'assets/decision-lab-v2/covers/'+file+'.webp?v=20261207-diverse2'};});
+
+// Correct the image-to-case mapping for the cross-border, utility, healthcare, and aviation cases.
+[['ardent-crossborder','ardent-crossborder'],['aurora-grid','aurora-grid'],['helixcare-capacity','helixcare-capacity'],['skybridge-fleet','skybridge-fleet']].forEach(([id,file])=>{const def=window.CFA_DECISION_LAB_V2_CASES.cases[id];if(def)def.assets={...(def.assets||{}),hero:'assets/decision-lab-v2/covers/'+file+'.webp?v=20261207-diverse3'};});
 cases['clo-waterfall'].assets.hero='assets/decision-lab-v2/covers/clo-waterfall.webp?v=20261207-diverse2';
 cases['convertible-clock'].assets.hero='assets/decision-lab-v2/covers/convertible-clock.webp?v=20261207-diverse1';
 const additions=[
