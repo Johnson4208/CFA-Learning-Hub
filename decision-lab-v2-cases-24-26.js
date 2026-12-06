@@ -44,8 +44,8 @@ const catalog=[
  ['credit-basis-trade','North Quay Credit Strategies','Credit Trading','The Basis Trade','Credit Derivatives · Relative Value','Advanced','Credit Portfolio Manager',['Credit','Markets','Fixed Income']]
 ];
 for(const m of catalog)window.CFA_DECISION_LAB_V2_CASES.catalog.push({id:m[0],company:m[1],industry:m[2],title:m[3],titleI18n:m[4],theme:m[4],difficulty:m[5],role:m[6],roundCount:8,status:'pilot',tags:m[7]});
-cases["project-finance-toll-road"].assets.hero="assets/decision-lab-v2/covers/project-finance-toll-road.webp?v=20261207-ai-image1";
-cases["mortgage-securitization"].assets.hero="assets/decision-lab-v2/covers/mortgage-securitization.webp?v=20261207-ai-image1";
-cases["credit-basis-trade"].assets.hero="assets/decision-lab-v2/covers/credit-basis-trade.webp?v=20261207-ai-image1";
+cases["project-finance-toll-road"].assets.hero="assets/decision-lab-v2/covers/project-finance-toll-road.webp?v=20261207-ai-image2";
+cases["mortgage-securitization"].assets.hero="assets/decision-lab-v2/covers/mortgage-securitization.webp?v=20261207-ai-image2";
+cases["credit-basis-trade"].assets.hero="assets/decision-lab-v2/covers/credit-basis-trade.webp?v=20261207-ai-image2";
 Object.assign(window.CFA_DECISION_LAB_V2_CASES.cases,cases);
 })();

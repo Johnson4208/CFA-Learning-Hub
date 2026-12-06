@@ -18,3 +18,7 @@ The previous image set did not include a complete source URL, creator, or licens
 ## Ongoing provenance
 
 For future image additions, record the source or generation method, date, prompt or source URL, and license/permission evidence. Do not treat Pinterest availability as proof of permission. AI-generated imagery should still be checked for recognizable people, trademarks, and accidental resemblance before commercial use; this audit records provenance, not a legal opinion.
+
+## Visual direction update — 2026-12-07
+
+Seven finance-focused covers were regenerated after review: CLO, leveraged buyout, mortgage securitization, credit basis trade, debt restructuring, convertible capital, and private-credit liquidity. These scenes now focus on realistic committee rooms and trader conversations, with restrained paperwork and no dominant charts, floating indicators, or holographic market graphics.
