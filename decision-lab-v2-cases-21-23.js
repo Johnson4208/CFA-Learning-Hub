@@ -146,7 +146,10 @@ const cases={
 
 // Case 02–20 cover refresh: override base cover paths after initial registration.
 ['asteron-capacity','voltedge-financing','harborlane-peak','verity-credibility','stonebridge-refi','meridian-run','northstar-duration','eastbridge-fx','ardent-crossborder','aurora-grid','helixcare-capacity','skybridge-fleet','atlas-hub','nimbus-growth','crestline-lending','redcanyon-mine','horizontel-network','valenforge-family','novacura-pipeline'].forEach(id=>{const def=window.CFA_DECISION_LAB_V2_CASES.cases[id];if(def)def.assets={...(def.assets||{}),hero:'assets/decision-lab-v2/covers/'+id+'.webp?v=20261207-diverse1'};});
-cases['clo-waterfall'].assets.hero='assets/decision-lab-v2/covers/clo-waterfall.webp?v=20261207-diverse1';
+
+// Selected covers restored to color at the owner's request.
+[['asteron-capacity','asteron-capacity'],['northstar-duration','northstar-duration'],['redcanyon-mine','redcanyon-mine']].forEach(([id,file])=>{const def=window.CFA_DECISION_LAB_V2_CASES.cases[id];if(def)def.assets={...(def.assets||{}),hero:'assets/decision-lab-v2/covers/'+file+'.webp?v=20261207-diverse2'};});
+cases['clo-waterfall'].assets.hero='assets/decision-lab-v2/covers/clo-waterfall.webp?v=20261207-diverse2';
 cases['convertible-clock'].assets.hero='assets/decision-lab-v2/covers/convertible-clock.webp?v=20261207-diverse1';
 const additions=[
  ['clo-waterfall','Alder Ridge Credit Partners','Structured Credit','CLO: The Trapped Waterfall','CLO: Dòng tiền mắc kẹt|CLO: The Trapped Waterfall','Structured Credit · CLO','Advanced','CLO Portfolio Manager',['Credit','Markets','Fixed Income']],

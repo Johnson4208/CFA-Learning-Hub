@@ -82,7 +82,7 @@ const catalog=[
  ['private-credit-liquidity','Apex Harbor Credit Opportunities Fund','Asset Management / Fund Liquidity','The Narrow Exit','Thanh khoản quỹ · NAV facility · Redemption','Advanced','Fund Chief Risk Officer',['Liquidity','Markets','Governance','Credit']]
 ];
 for(const m of catalog)window.CFA_DECISION_LAB_V2_CASES.catalog.push({id:m[0],company:m[1],industry:m[2],title:m[3],titleI18n:m[4],theme:m[4],difficulty:m[5],role:m[6],roundCount:8,status:'pilot',tags:m[7]});
-cases["debt-restructuring"].assets.hero="assets/decision-lab-v2/covers/debt-restructuring.webp?v=20261207-diverse1";
+cases["debt-restructuring"].assets.hero="assets/decision-lab-v2/covers/debt-restructuring.webp?v=20261207-diverse2";
 cases["convertible-capital-stack"].assets.hero="assets/decision-lab-v2/covers/convertible-capital-stack.webp?v=20261207-diverse1";
 cases["private-credit-liquidity"].assets.hero="assets/decision-lab-v2/covers/private-credit-liquidity.webp?v=20261207-diverse1";
 Object.assign(window.CFA_DECISION_LAB_V2_CASES.cases,cases);
