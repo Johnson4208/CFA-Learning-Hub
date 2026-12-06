@@ -1,17 +1,17 @@
 {
-  "batch": 109,
-  "checkedOn": "2026-12-05",
+  "batch": 113,
+  "checkedOn": "2026-12-06",
   "level": "II",
   "official2027OutcomeMapping": "pending-source-verification",
   "scope": "Original ML evaluation, algorithm mechanics, neural/backpropagation/RL foundations and financial-data/text workflow cases; not complete advanced ML, independent academic review or verified2027 module/LOS coverage.",
   "lesson": "quantitative/l2-machine-learning-evaluation",
   "file": "level2-machine-learning.js",
   "inventory": {
-    "explanatorySections": 24,
-    "formulas": 30,
-    "cases": 14,
-    "questions": 54,
-    "numericalQuestions": 38,
+    "explanatorySections": 30,
+    "formulas": 37,
+    "cases": 18,
+    "questions": 68,
+    "numericalQuestions": 48,
     "verified2027OfficialOutcomes": 0
   },
   "primaryBackground": [
@@ -36,7 +36,11 @@
     "https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/big-data-projects",
     "https://scikit-learn.org/stable/modules/feature_extraction.html",
     "https://scikit-learn.org/stable/modules/generated/sklearn.model_selection.TimeSeriesSplit.html",
-    "https://fred.stlouisfed.org/docs/api/fred/realtime_period.html"
+    "https://fred.stlouisfed.org/docs/api/fred/realtime_period.html",
+    "https://docs.scipy.org/doc/scipy/reference/generated/scipy.cluster.hierarchy.linkage.html",
+    "https://scikit-learn.org/stable/modules/generated/sklearn.cluster.AgglomerativeClustering.html",
+    "https://scikit-learn.org/stable/modules/generated/sklearn.cluster.ward_tree.html",
+    "https://scikit-learn.org/stable/modules/generated/sklearn.metrics.silhouette_score.html"
   ],
   "numericAnchors": {
     "TP": 12,
@@ -95,7 +99,17 @@
     "forestBaseNetBps": 7.5,
     "forestStressNetBps": 5,
     "neuralBaseNetBps": 7.5,
-    "neuralStressNetBps": 3
+    "neuralStressNetBps": 3,
+    "hierarchyFirstMerge": 1,
+    "singleFinalHeight": 3,
+    "completeFinalHeight": 6,
+    "averageFinalHeight": 4.5,
+    "wardFinalCost": 20.25,
+    "wardFinalSSE": 22.75,
+    "wardFinalHeight": 6.363961030678928,
+    "silhouetteB": 0.75,
+    "silhouetteMean": 0.6537337662337662,
+    "hierarchyABSSE": 0.5
   },
   "assumptions": [
     "Positive class=default;one supplied threshold/common test;correct predictions cost0;cost units are simulated,not investment profits.",
@@ -115,11 +129,16 @@
     "TF-IDF uses lowercase whitespace tokenization,raw count TF,smoothed natural-log IDF,no L2 normalization,no sublinear TF/stopwords;vocabulary/IDF fit on three training documents only.",
     "Fictional financial records use release/revision availability dates and label maturity;keeping eligible history differs from current tradeability. No calendar-row gap universally fixes timing leakage.",
     "Two-step RL return is simulated utility with first reward undiscounted;one trajectory is not expected policy value or a percentage investment return.",
-    "Net-edge simulation uses bps on same-period capital,T=total one-way notional/capital,c=bps per notional;no extra factor2 or omitted funding/tax/impact silently added. Paired uncertainty/capacity and untouched test remain required."
+    "Net-edge simulation uses bps on same-period capital,T=total one-way notional/capital,c=bps per notional;no extra factor2 or omitted funding/tax/impact silently added. Paired uncertainty/capacity and untouched test remain required.",
+    "Original hierarchy scores A0,B1,C4,D6 are a one-dimensional fixed-scale synthetic feature,not ratings,returns or empirical investment results. Unrestricted unit-weight agglomeration has no tied minimal pair at any step here.",
+    "Single/complete/average final linkage heights3/6/4.5 differ by criterion;cut4 avoids exact merge heights. Horizontal leaf spacing/order is not distance or an investment rank.",
+    "Ward uses unit-weight Euclidean observations;incremental SSE20.25 differs from SciPy/scikit-learn linkage height sqrt(2*incremental SSE). No arbitrary correlation dissimilarities or undocumented connectivity constraints.",
+    "Silhouette uses distance to other same-cluster points and minimum mean distance to another cluster;AB/CD has four nonsingleton observations. Internal geometry/stability does not establish profit,portfolio diversification or official2027 outcome coverage.",
+    "Out-of-sample cluster assignment needs a prespecified refit policy or validated extension;agglomerative fitting is not itself a classifier predict rule. Backtest preprocessing/cut/feature choices may not use future information."
   ],
   "integration": "Existing Quantitative LevelII additional-unit hook,existing lesson-quiz discovery and Formula Library attachment;no new Library block/card or state migration.",
   "academic": "not-independently-reviewed",
-  "next": "Batch110: reconcile official2027 LevelII Quantitative sources with the four developed units,record verified/unverified mappings and prioritize the next topic without treating background sources as exam-year coverage.",
+  "next": "Batch114: integrated structured/text raw-data cleaning,joins,EDA and chronological evaluation inside the existing LevelII ML lesson;official2027 mapping stays pending.",
   "officialSourceCheck": {
     "checkedOn": "2026-12-05",
     "parent": "https://www.cfainstitute.org/programs/cfa-program/candidate-resources/level-ii-exam",

@@ -2,7 +2,7 @@
 (function(){'use strict';if(window.CFA_LEVEL2_ML)return;const D={
   "id": "l2-machine-learning-evaluation",
   "level": "II",
-  "batch": 109,
+  "batch": 113,
   "scopeStatus": "2027-official-outcome-mapping-pending",
   "title": "Level II · Machine learning: lựa chọn và kiểm định mô hình|Level II · Machine learning: selection and validation",
   "sections": [
@@ -125,6 +125,36 @@
       "id": "l2ml-s24",
       "title": "Từ metric sang quyết định: một memo triển khai có điều kiện|From metrics to a conditional deployment memo",
       "text": "Chọn model theo cùng prediction dates, universe, target và evaluation design; accuracy của một bài phân loại không so trực tiếp với MSE của bài lợi suất khác. Với bài giao dịch mô phỏng, so gross edge, turnover và cost trên cùng đơn vị; ghi rõ turnover là tổng one-way notional đã giao dịch chia capital, không tự thêm hoặc bỏ hệ số hai. Kiểm cost stress, capacity và uncertainty, thay vì coi chênh lệch vài basis points trên validation là chắc chắn. Nếu forest và neural network có net edge bằng nhau trong base case nhưng khác độ nhạy cost và chi phí vận hành, cần một lý do chọn có điều kiện. Khóa model, preprocessing, threshold, position rules và stopping rule trước final test; mọi lần xem test để sửa model phải được khai báo. Memo cuối nêu nguồn/vintage, giới hạn labels, baseline, search budget, sample/event count, rủi ro nhóm nhỏ, khả năng giải thích, monitoring và fallback owner. Các case tự biên soạn là luyện reasoning; không thay cho complete official-year coverage, kiểm định độc lập hay yêu cầu PSM chính thức.|Compare models on matching dates, universe, targets and evaluation designs; classification accuracy and return MSE are not interchangeable. In the trading simulation, reconcile gross edge, turnover and costs; turnover is total one-way traded notional divided by capital, with no automatic factor two. Stress costs, capacity and uncertainty rather than treating small validation differences as certain. Equal base net edge can still imply different cost sensitivity and operating burdens. Freeze preprocessing, model, thresholds, position rules and stopping before final testing, disclosing test-driven revisions. Document vintages, label limitations, baselines, search budget, event counts, subgroup risk, monitoring and fallback ownership. Original cases do not establish complete exam-year coverage, independent validation or official PSM completion."
+    },
+    {
+      "id": "l2ml-s25",
+      "title": "Hierarchical clustering: từ câu hỏi đến cây nhóm|Hierarchical clustering: from a question to a hierarchy",
+      "text": "Giả sử bạn cần tạo peer groups để so chi phí quỹ, không có nhãn nhóm đúng đã biết. Đây là unsupervised learning: mô hình tổ chức những observations giống nhau theo các features và khoảng cách đã chọn, không dự báo một target đã gắn nhãn. Agglomerative bắt đầu mỗi quỹ là một cụm; ở mỗi bước, gộp cặp cụm tốt nhất theo linkage rồi cập nhật khoảng cách. Các cụm đã gộp không được tách lại trong cùng quá trình. Khi dựng full tree, n observations tạo n−1 lần gộp; cắt cây cho một partition. Divisive đi từ tất cả trong một cụm rồi chia dần; không mặc định là phép đảo của cùng kết quả agglomerative. Khác k-means cố định k và có thể chuyển điểm giữa centroids trong quá trình tối ưu, hierarchy lưu các nhóm lồng nhau. Greedy merge không bảo đảm partition tốt nhất toàn cục cho mọi k. Trong ví dụ tự tạo bên dưới, A/B/C/D có một feature score0/1/4/6 đã nằm trên cùng thang đo; đây không phải lợi suất, rating hoặc dự báo default. Mục tiêu là tự tính được các bước và nói rõ cây có thể, và không thể, trả lời câu hỏi gì.|Suppose you need fund peer groups for fee comparisons without known correct group labels. Unsupervised clustering organizes observations using chosen features/distances rather than a labeled target. Agglomerative clustering starts with singleton groups, repeatedly merges the best pair under a linkage criterion and never splits a completed merge within that run. A full n-leaf tree has n−1 merges; cutting it produces a partition. Divisive clustering splits from one group and is not automatically an inverse yielding the same result. Unlike fixed-k centroid reassignment in k-means, the hierarchy stores nested groups; greedy merges do not guarantee a globally optimal partition at every k. Our original A/B/C/D scores0/1/4/6 share one feature scale and are not returns,ratings or default predictions."
+    },
+    {
+      "id": "l2ml-s26",
+      "title": "Distance và preprocessing quyết định ý nghĩa của nhóm|Distance and preprocessing define what a group means",
+      "text": "Feature matrix có hàng là doanh nghiệp/quỹ và cột là các đặc điểm quan sát được tại ngày phân tích. Euclidean distance trên hai cột cộng squared differences rồi lấy căn. Nếu dùng doanh thu triệu và leverage ratio trực tiếp, cột có scale số lớn có thể chi phối. Đổi doanh thu từ triệu sang đồng mà làm cây khác đi là dấu hiệu cần xem quy tắc scale, không phải doanh nghiệp đã đổi bản chất. Chuẩn hóa không phải luôn đúng: nó ngầm đặt trọng số theo độ phân tán training; feature ít variance hoặc outlier có thể làm khoảng cách thiếu ý nghĩa. Chọn transformations,weights,missing-value policy và time window theo câu hỏi trước; khi dùng trong backtest, fit tất cả từ training/vintage đã biết, không dùng thống kê tương lai vì thuật toán không có labels. Debt âm, dữ liệu thiếu hay quỹ mới cần giải thích, không tự thay mọi missing bằng0. Correlation/cosine và Euclidean thể hiện notion of similarity khác nhau; Ward trong cách dùng tiêu chuẩn cần Euclidean geometry. Không đưa một dissimilarity matrix bất kỳ vào Ward rồi gọi output là tăng SSE đúng nghĩa. Ví dụ một chiều0/1/4/6 đã là input sau bước chọn scale, nên không tự standardize lại giữa các phép tính.|Rows are firms/funds and columns are features available at the analysis date. Euclidean geometry combines squared feature differences. Large numerical scales can dominate; changing revenue units should prompt a scaling audit rather than an economic interpretation. Standardization embeds dispersion-based weights and can be distorted by outliers or low-variance features. Choose transformations,weights,missing-value handling and windows for the question; historical evaluations must fit them on available training vintages even without labels. Missing is not automatically zero. Correlation/cosine and Euclidean represent different similarities; standard Ward requires Euclidean geometry,not arbitrary dissimilarities. Our one-dimensional scores are already the chosen inputs and are not restandardized between calculations."
+    },
+    {
+      "id": "l2ml-s27",
+      "title": "Single, complete và average: tự tính từng lần gộp|Single, complete and average: calculate each merge",
+      "text": "Với scores A0,B1,C4,D6, sáu pairwise distances là AB1,AC4,AD6,BC3,BD5,CD2. Khởi đầu, mọi linkage dựa trên pairwise distance gộp A/B trước ở1. Sau đó, single distance từ AB đến C là min của4 và3, bằng3; đến D là5. Complete tương ứng là4 và6; average tương ứng3,5 và5,5. C/D có distance2, nên cả ba tiếp tục gộp C/D. Bước cuối giữa AB và CD: single chọn cặp gần nhất BC,ra3; complete chọn xa nhất AD,ra6; average lấy cả bốn cross-pairs4,6,3,5,ra4,5. Average ở đây là trung bình mọi pair, không phải tự cho hai cụm cùng weight bất kể size như một số thuật toán weighted khác. Single dễ tạo chaining: một chuỗi các liên kết gần có thể nối hai đầu rất xa; sau khi gộp cả bốn, diameter vẫn6 dù final single height chỉ3. Complete nhấn mạnh worst pair và có thể bị điểm ngoại lai kéo cao. Không có linkage luôn tốt nhất: chọn theo khái niệm peer mà bạn cần và kiểm độ nhạy. Nếu có tie, thứ tự gộp có thể phụ thuộc implementation; ví dụ này không có tie ở cặp tối thiểu của từng bước.|For scores A0,B1,C4,D6,the six distances are1,4,6,3,5,2 for AB,AC,AD,BC,BD,CD. All three criteria first merge AB at1. Distances from AB to C/D are3/5 under single,4/6 under complete and3.5/5.5 under average,so CD merges next at2. Final cross-cluster distances are3,6 and4.5 respectively. Average means all cross-pairs,not an alternative equal-cluster-weight update. Single can chain distant endpoints through close links: the final cluster diameter is6 despite single height3. Complete emphasizes the worst pair and can react strongly to outliers. Linkage choice depends on the meaning of a peer group; ties require documented handling,but this example has unique minimal pairs at each merge."
+    },
+    {
+      "id": "l2ml-s28",
+      "title": "Đọc dendrogram: độ cao khác thứ tự trái phải|Read a dendrogram: height differs from left-to-right order",
+      "text": "Hai cây bên dưới dùng cùng bốn điểm và cùng trục height0 đến6; chỉ thay linkage. Leaves là observations, các nhánh ngang đánh dấu linkage height khi gộp. Khoảng cách ngang giữa chữ A/B/C/D chỉ để bố trí, không phải feature distance. Đổi chỗ hai nhánh con không đổi cấu trúc nhóm. Cắt ngang ở height4: single đã gộp cuối tại3 nên chỉ có một cụm; complete chưa gộp cuối tại6 nên còn AB và CD. Average final height4,5 cũng cho hai cụm ở cutoff4. Cắt một full tree theo k=2 trong cả ba cách ở ví dụ này đều cho AB/CD; điều đó không có nghĩa mọi dataset hay mọi cutoff sẽ giống nhau. Không chọn k=2 chỉ vì hai nhánh nhìn cân đối. Height của single là nearest cross-pair, của complete là farthest cross-pair; so chiều cao giữa hai cây phải nhớ định nghĩa. Tại đúng merge height, quy ước threshold có thể khác theo phần mềm; ví dụ cutoff4 được chọn tránh đúng các merge heights1;2;3;4,5;6. Độ cao không phải xác suất, mức ý nghĩa thống kê, expected return hay bằng chứng rằng hai công ty có cùng rủi ro.|Both trees use the same four observations and common0–6 height scale; only linkage changes. Leaves identify observations and horizontal branches mark merge heights. Horizontal spacing and child swaps do not encode distances or alter group structure. Cutting at4 leaves one single-linkage group but two complete-linkage groups AB/CD; average also leaves two because its final height is4.5. Cutting to k=2 happens to agree here,not universally. Do not select k from visual balance. Height meanings depend on linkage and are neither probabilities nor significance or expected returns. Exact-height threshold conventions vary; cutoff4 avoids the example’s merge heights."
+    },
+    {
+      "id": "l2ml-s29",
+      "title": "Ward: tối thiểu phần SSE tăng thêm, không phải distance bất kỳ|Ward: minimize incremental SSE,not an arbitrary distance",
+      "text": "Ward chọn cặp gộp làm tổng within-cluster SSE tăng ít nhất ở bước hiện tại trong Euclidean feature space. Với cụm AB, centroid0,5 và SSE0,5; cụm CD, centroid5 và SSE2. Gộp hai cụm size2/2: squared centroid distance20,25 nhân hệ số size bằng1, nên ΔSSE20,25. SSE sau khi gộp tất cả là0,5+2+20,25=22,75; centroid chung2,75 cũng cho cùng tổng khi tính trực tiếp từ bốn điểm. Ward không chọn bằng raw centroid distance đơn thuần: size factor rất quan trọng khi sizes khác nhau. Theo distance convention Ward của SciPy/scikit-learn trong ví dụ Euclidean không connectivity constraints này, merge height bằng căn của2ΔSSE; lần cuối khoảng6,363961, không phải20,25. Đừng so số20,25 trực tiếp với complete height6 như cùng đơn vị: SSE có đơn vị feature bình phương, height đã biến đổi. Ward có objective gần k-means về compactness nhưng không đồng nghĩa thuật toán hay bảo đảm global minimum. Nếu tự thêm connectivity constraints, đó là một giả định mới hạn chế merges; phải ghi rõ thay vì âm thầm diễn giải cây như unrestricted.|Ward greedily minimizes the increase in total within-cluster SSE in Euclidean feature space. AB has centroid0.5/SSE0.5;CD centroid5/SSE2. With sizes2/2,the final merge adds20.25,bringing total SSE to22.75; direct deviations from overall mean2.75 agree. Cluster sizes matter,so raw centroid distance alone is not Ward’s criterion. Under the standard SciPy/scikit-learn Ward distance convention for this unrestricted Euclidean example,height equals the square root of twice the SSE increase:6.363961 at the final merge,not20.25. SSE and linkage height have different units. Ward’s compactness objective resembles k-means without making the algorithms equivalent or globally optimal. Connectivity constraints introduce an additional modeling restriction that must be disclosed."
+    },
+    {
+      "id": "l2ml-s30",
+      "title": "Chọn cut và dùng nhóm trong quyết định đầu tư|Choose a cut and use groups in an investment decision",
+      "text": "Silhouette của một observation so mean distance tới các điểm khác trong cùng cụm, gọi a, với mean distance nhỏ nhất tới một cụm khác, gọi b. Với partition AB/CD: B có a1,b4 nên silhouette0,75; A0,8,C3/7,D7/11, mean khoảng0,653734. Đây là tính toán trên bốn điểm tự tạo, không phải kiểm định học thuật hay xác suất nhóm đúng. Mean silhouette cần ít nhất hai clusters và không phải mọi observation một cụm; singleton thường nhận0 trong implementation chuẩn. Chỉ số cao ưu tiên một kiểu geometry, không xác nhận economic usefulness. Khi so peers để định giá, còn cần business model,accounting,leverage và ngày dữ liệu tương đồng; khi dùng để phân bổ, cần covariance,risk/liquidity/cost constraints riêng. Khác cụm theo fee/size không chứng minh returns ít tương quan. Thử sensitivity theo feature/window và resampling phù hợp; cluster IDs có thể bị hoán vị, nên so membership chứ không so số nhãn. Không chọn features/cut bằng future returns của final test. Với quỹ mới, agglomerative fit không tự cung cấp quy tắc predict cho điểm mới như classifier: cần định trước việc refit toàn universe hoặc một extension như nearest frozen centroid,kiểm định extension và ghi rõ nó không phải kết quả merge lại nguyên bản. Memo nêu mục đích,inputs/dates,scaler/metric/linkage/cut,runner-up,vì sao chọn và khi nào review; không gọi một cây đẹp là mô hình đầu tư đã sẵn sàng.|A silhouette compares mean distance a to other members of the same group with b,the smallest mean distance to another group. For AB/CD,B has a1,b4 and score0.75;A0.8,C3/7,D7/11 give mean0.653734. These four synthetic points establish neither significant structure nor economically useful groups. The mean requires at least two groups and fewer groups than observations;standard singleton convention is0. Geometry must be complemented by relevant business/accounting/risk evidence. Different fee/size clusters do not imply low return correlation. Audit sensitivity and membership stability rather than numerical label IDs;never select cuts using final-test future returns. Agglomerative fitting does not automatically predict a new observation’s label. Predefine refitting or a separately validated frozen-centroid extension and disclose the difference. A decision memo specifies purpose,dated inputs,pipeline,metric/linkage/cut,alternatives and review conditions."
     }
   ],
   "formulas": [
@@ -427,6 +457,76 @@
       "trap": "Không áp factor hai nếu T đã là total one-way trades; funding, impact và capacity cần mô hình riêng nếu chưa tính.|Do not add a factor two when T already counts total one-way trades; funding, impact and capacity need separate treatment if absent.",
       "c": "quantitative",
       "u": "l2-machine-learning-evaluation"
+    },
+    {
+      "id": "l2ml-hc-euclidean",
+      "name": "Euclidean distance trên hai features|Euclidean distance on two features",
+      "eq": "d_{ij}=√((x_{i1}−x_{j1})²+(x_{i2}−x_{j2})²)",
+      "vars": "xik là featurek của observationi sau transforms/scaling đã khóa; d cùng scale geometry đã chọn.|xik is featurek of observationi after frozen transforms/scaling;d uses that chosen geometry.",
+      "example": "Hai vectors(0,0) và(3,4) cho distance5;ví dụ1D A0/B1 cho1.|Vectors(0,0)/(3,4) have distance5;one-dimensional A0/B1 gives1.",
+      "trap": "Raw units hoặc weights khác đổi geometry;không trộn features chưa chọn scale.|Different raw units/weights change geometry;choose scales before mixing features.",
+      "c": "quantitative",
+      "u": "l2-machine-learning-evaluation"
+    },
+    {
+      "id": "l2ml-hc-single",
+      "name": "Single linkage giữa hai cụm|Single linkage between two clusters",
+      "eq": "d_{single}=min(d_{ij})",
+      "vars": "i thuộc cụmU,j thuộc cụmV;chọn minimum trên mọi cross-pairs;dij dùng cùng metric.|i in clusterU,j inV;minimum over all cross-pairs using one common metric.",
+      "example": "AB/CD có cross distances4,6,3,5 nên single3.|AB/CD cross-distances4,6,3,5 give single3.",
+      "trap": "Không phải diameter của cụm sau merge;diameter ví dụ vẫn6.|Not the merged cluster’s diameter;the example’s diameter remains6.",
+      "c": "quantitative",
+      "u": "l2-machine-learning-evaluation"
+    },
+    {
+      "id": "l2ml-hc-complete",
+      "name": "Complete linkage giữa hai cụm|Complete linkage between two clusters",
+      "eq": "d_{complete}=max(d_{ij})",
+      "vars": "i thuộcU,j thuộcV;maximum trên mọi cross-pairs với metric đã chọn.|i inU,j inV;maximum over all cross-pairs under the chosen metric.",
+      "example": "Cross distances4,6,3,5 cho complete6.|Cross-distances4,6,3,5 give complete6.",
+      "trap": "Criterion chọn cặp cụm có maximum nhỏ nhất;không phải gộp cặp xa nhất toàn bộ.|Merge the cluster pair with the smallest maximum;do not merge the globally farthest pair.",
+      "c": "quantitative",
+      "u": "l2-machine-learning-evaluation"
+    },
+    {
+      "id": "l2ml-hc-average",
+      "name": "Average linkage: mọi cross-pairs|Average linkage: all cross-pairs",
+      "eq": "d_{average}=frac(Σ_iΣ_j d_{ij};n_U×n_V)",
+      "vars": "i thuộcU,j thuộcV;nU,nV số observations;sum mọi cross-pairs chia số pairs.|i inU,j inV;nU/nV group sizes;sum all cross-pairs and divide by their count.",
+      "example": "(4+6+3+5)/4=4,5.|(4+6+3+5)/4=4.5.",
+      "trap": "Không lấy average của hai centroids hoặc nhầm với weighted linkage update.|Not centroid averaging or a different weighted-linkage update.",
+      "c": "quantitative",
+      "u": "l2-machine-learning-evaluation"
+    },
+    {
+      "id": "l2ml-hc-ward",
+      "name": "Ward: chi phí tăng SSE|Ward: incremental SSE cost",
+      "eq": "ΔW=frac(n_U×n_V;n_U+n_V)×d_{centroid}²",
+      "vars": "nU,nV số điểm,weight mỗi điểm bằng1;dcentroid Euclidean distance giữa centroids;ΔW tăng within-cluster SSE.|nU/nV counts with unit observation weights;dcentroid Euclidean centroid distance;ΔW increases within-cluster SSE.",
+      "example": "AB/CD size2/2,centroids0,5/5:factor1×4,5²=20,25.|AB/CD sizes2/2,centroids0.5/5:factor1×4.5²=20.25.",
+      "trap": "Không dùng arbitrary non-Euclidean dissimilarity;greedy local cost không bảo đảm global optimum.|Not for arbitrary non-Euclidean dissimilarities;a greedy local cost is not a global guarantee.",
+      "c": "quantitative",
+      "u": "l2-machine-learning-evaluation"
+    },
+    {
+      "id": "l2ml-hc-ward-height",
+      "name": "Ward distance convention trong ví dụ|Ward distance convention in the example",
+      "eq": "h=√(2×ΔW)",
+      "vars": "ΔW là SSE tăng với unit point weights và Euclidean geometry;h là linkage height theo convention SciPy/scikit-learn được nêu,không phải mọi phần mềm.|ΔW is incremental SSE for unit-weight Euclidean observations;h is the stated SciPy/scikit-learn Ward linkage convention,not every software convention.",
+      "example": "ΔW20,25 cho h√40,5≈6,363961.|ΔW20.25 gives h√40.5≈6.363961.",
+      "trap": "Đọc documentation/convention trước so height;không gọi ΔW là raw height.|Check documentation/convention before comparing heights;ΔW is not the raw height.",
+      "c": "quantitative",
+      "u": "l2-machine-learning-evaluation"
+    },
+    {
+      "id": "l2ml-hc-silhouette",
+      "name": "Silhouette của observation không singleton|Silhouette for a nonsingleton observation",
+      "eq": "s_i=frac(b_i−a_i;max(a_i,b_i))",
+      "vars": "ai mean distance tới các điểm khác cùng cụm;bi minimum mean distance tới một cụm khác;dùng cùng metric,max>0;singleton và zero/zero cần convention riêng.|ai mean distance to other members of its own cluster;bi smallest mean distance to another cluster;same metric and positive denominator;singletons/zero-over-zero need separate conventions.",
+      "example": "B trong AB/CD:a1,b(3+5)/2=4 nên0,75.|B in AB/CD:a1,b(3+5)/2=4 gives0.75.",
+      "trap": "Mean của scores khác score tính từ pooled means;không phải probability hoặc profit.|Mean sample scores differ from a score of pooled means;neither probability nor profit.",
+      "c": "quantitative",
+      "u": "l2-machine-learning-evaluation"
     }
   ],
   "cases": [
@@ -513,6 +613,30 @@
       "title": "Cùng net edge: chọn mạng sâu hay forest?|Equal net edge: choose the network or forest?",
       "facts": "Cùng temporal validation, cùng universe và capital, một kỳ giả định: baseline gross 3 bps/T 0,2; forest gross 10 bps/T 0,5; neural gross 12 bps/T 0,9. T là total one-way notional/capital. Cost ban đầu 5 bps trên traded notional, stress 10 bps; không funding/tax/extra impact trong bài. Chưa xem final test. Tính net edge base/stress, so phương án và viết điều kiện pilot, thay vì chọn model có gross cao nhất.|On matching temporal validation, universe/capital and one simulated period: baseline gross 3 bps/T 0.2; forest gross 10 bps/T 0.5; neural gross 12 bps/T 0.9. T is total one-way notional/capital. Trading cost is initially 5 bps per traded notional, stressed to 10; no funding/tax/additional impact in the exercise. The final test is unseen. Compute base/stress net edges and propose conditional pilot criteria rather than choosing the highest gross edge.",
       "answer": "Base net: baseline 2, forest 7,5, neural 7,5 bps. Stress: baseline 1, forest 5, neural 3 bps. Forest giữ net tốt hơn trong stress đã cho và có turnover thấp hơn; đây là lý do cân nhắc, không phải kết luận mọi future regime. Kiểm sự bất định/paired outcomes, capacity, cost realism và operating burden; không có dữ liệu để khẳng định statistical significance. Giữ neural như candidate nếu có thêm bằng chứng ổn định phù hợp. Khóa pipeline/position rules trước final test; pilot cần limits, monitoring, owner và fallback. Không biến validation numbers thành kết quả đầu tư thật; không gấp đôi cost khi T đã đếm tất cả one-way trades.|Base nets are baseline 2, forest 7.5 and neural 7.5 bps; stressed nets are 1, 5 and 3 bps. Forest has lower turnover and better supplied stressed net, supporting consideration rather than universal future superiority. Check uncertainty/paired outcomes, capacity, realistic costs and operating burden; significance cannot be established from these summaries. Retain neural as a candidate if justified by more stable evidence. Freeze pipeline/position rules before testing; a pilot needs limits, monitoring, ownership and fallback. These are validation simulations, not investment results; do not double costs when T already counts all one-way trades."
+    },
+    {
+      "id": "l2ml-case15",
+      "title": "Tự dựng peer tree thay vì tin nhãn phần mềm|Build the peer tree instead of trusting software labels",
+      "facts": "Bạn nhận bốn score A0,B1,C4,D6 và đề xuất dùng average linkage. Score là một feature tự tạo đã cố định scale,không phải rating. Tính distance matrix,sau khi gộp AB thì các candidates kế tiếp là gì? Tính final cross-cluster distance theo single/complete/average rồi giải thích vì sao không lấy khoảng cách hai centroids thay mọi linkage.|You receive fixed-scale synthetic scores A0,B1,C4,D6 and propose average linkage. Build pairwise distances,identify next candidates after AB and calculate final single/complete/average distances. Explain why centroid distance cannot replace every linkage rule.",
+      "answer": "AB1,AC4,AD6,BC3,BD5,CD2. Average từ AB tới C3,5/tới D5,5,còn CD2 nên chọn CD. Final single3,complete6,average4,5. Centroids0,5 và5 cũng cách4,5 ở ví dụ1D này là sự trùng số,không phải định nghĩa average;ở geometry khác mean cross-distance và centroid distance có thể khác. Chẳng hạn U{−1,1},V{0}:centroids đều0 nhưng average distance1. Memo giữ criterion,scale và tie policy;thay criterion nghĩa đổi notion of peers.|Distances are1/4/6/3/5/2 for AB/AC/AD/BC/BD/CD. Average AB-to-C/D is3.5/5.5,so CD at2 merges next. Final distances are3,6,4.5. The centroid distance happens to equal4.5 here but is not average linkage’s definition:U{−1,1},V{0} has equal centroids yet average distance1. Record criterion,scale and tie policy;changing linkage changes the meaning of peers."
+    },
+    {
+      "id": "l2ml-case16",
+      "title": "Cùng cutoff4 nhưng sao số cụm khác?|Why does cutoff4 give different group counts?",
+      "facts": "Nhìn hai dendrogram cùng scores0/1/4/6. Người quản lý muốn hai peer groups và nói height4 đồng nghĩa mọi pair trong cùng cụm cách nhau không quá4. Hãy cắt cả hai cây,đọc diameter của nhóm single và đề xuất criterion phù hợp hơn nếu cần một giới hạn worst-pair;chưa có economic validation.|With scores0/1/4/6,a manager wants two peer groups and assumes cutoff4 limits every within-group pair distance to4. Cut both dendrograms,check single’s group diameter and suggest a criterion for a worst-pair requirement. No economic validation is supplied.",
+      "answer": "Single final merge3 nên ở cutoff4 còn1 cụm với diameter6;nhận định worst-pair sai do chaining. Complete final merge6 nên còn AB/CD,diameters1/2. Nếu requirement là compactness theo worst Euclidean pair thì complete là lựa chọn có lý hơn trong case này;không tự suy peers tương đồng về business. Có thể chọn k=2 nhưng cần giải thích vì sao hai nhóm phục vụ comparison. Nếu bỏ D chỉ để tạo cây đẹp thì đã thay universe;phải có data-quality/economic reason. Leaf order không xếp hạng tốt/xấu.|Single merges finally at3,so cutoff4 leaves one group with diameter6:chaining defeats the worst-pair interpretation. Complete leaves AB/CD with diameters1/2. It is more defensible for this case’s worst-Euclidean-pair requirement,but business comparability still needs evidence. Choosing k=2 needs a use-based rationale. Dropping D for a prettier tree changes the universe and needs justification;leaf order is not a quality ranking."
+    },
+    {
+      "id": "l2ml-case17",
+      "title": "Ward report:20,25 hay6,363961?|A Ward report:20.25 or6.363961?",
+      "facts": "AB có mean0,5,SSE0,5;CD mean5,SSE2,và mỗi cụm2 điểm. Một report nói merge cost20,25 nhưng dendrogram Ward ghi khoảng6,363961. Analyst cho rằng một trong hai sai vì complete height bằng6. Kiểm cost,SSE cuối và convention trước khi kết luận.|AB has mean0.5/SSE0.5;CD mean5/SSE2;each contains2 points. A report gives merge cost20.25 while its Ward dendrogram reads6.363961. An analyst suspects an error because complete height is6. Audit the cost,final SSE and conventions.",
+      "answer": "Size factor2×2/(2+2)=1,centroid gap4,5 nên ΔW20,25. SSE cuối22,75 cũng bằng tổng squared deviations quanh2,75 của0/1/4/6. Theo convention đã nêu,height√(2ΔW)=√40,5≈6,363961. Hai số cùng đúng nhưng khác đại lượng;complete6 là maximum cross-pair,không cùng criterion. Nếu software khác convention phải đọc docs;không sửa height bằng cách ép nó bằngΔW. Không dùng kết quả này như variance/risk của một danh mục vì đây chỉ là within-feature SSE.|Size factor1 and centroid gap4.5 give incremental SSE20.25. Final SSE22.75 also equals squared deviations of0/1/4/6 from2.75. Under the stated convention,Ward height is√40.5≈6.363961. Both reports can be correct;complete6 is a different criterion. Check other software conventions rather than forcing height to equal cost. This feature SSE is not portfolio return variance/risk."
+    },
+    {
+      "id": "l2ml-case18",
+      "title": "Dùng cluster để nghiên cứu quỹ,không biến nó thành alpha|Use clusters for fund research without inventing alpha",
+      "facts": "Bạn xây peer groups từ fee,size và leverage tại30/06/2026 để so chi phí quỹ. Một candidate partition có mean silhouette0,653734 trên bốn điểm minh họa. Đồng nghiệp muốn chọn một quỹ mỗi cluster và gọi danh mục đã đa dạng hóa;quỹ E mới xuất hiện tháng7 thì họ dự định refit cùng dữ liệu cuối năm rồi gán ngược tháng7. Hãy viết kế hoạch triển khai với alternative hợp lý.|You build fee/size/leverage peer groups using data available30/06/2026. The illustrative four-point partition has silhouette0.653734. A colleague proposes one fund per cluster as a diversified portfolio and plans to assign a July entrant by refitting with year-end data. Write a deployment plan with a reasonable alternative.",
+      "answer": "Silhouette đo geometry,không đo returns/correlation hay alpha. Cho fee comparison,cần kiểm mandate,accounting,availability và scale;đối chiếu một sector/mandate peer baseline,kiểm membership stability qua windows và xử lýmissing/outliers trước. Cho portfolio,cần return covariance,stress/liquidity/cost/weight constraints riêng. E phải dùng thông tin đã có tại ngày quyết định;chọn refit theo lịch hoặc nearest frozen centroid như một extension được kiểm định,không refit bằng cuối năm rồi gán về quá khứ. Theo dõi đổi membership sau khi căn chỉnh labels,đặt tiêu chí review theo mục đích và giữ final test nếu dùng clusters trong dự báo/strategy. Lựa chọn gần nhất theo centroid dễ vận hành nhưng không được gọi là original agglomerative assignment.|Silhouette measures geometry,not return correlation or alpha. For fee comparisons,audit mandates,accounting,availability and scales;compare a mandate-based baseline and test membership/window sensitivity and data-quality rules. Portfolio allocation separately needs covariance,stress,liquidity,cost and weight constraints. Assign E using contemporaneously available information through scheduled refitting or a validated frozen-centroid extension,never future-year-end information. Align labels when monitoring membership and preserve a final test for downstream prediction/strategies. A convenient centroid extension is not an original agglomerative prediction rule."
     }
   ],
   "questions": [
@@ -1163,6 +1287,174 @@
       "correct": 2,
       "explanation": "So base/stress là decision evidence có điều kiện, không là thống kê đầy đủ hay future guarantee.|Base/stress comparisons are conditional decision evidence, not complete statistics or future guarantees.",
       "type": "application"
+    },
+    {
+      "id": "l2ml-q55",
+      "question": "Scores A0,B1,C4,D6,distance Euclidean1D. Khoảng cách cặp gộp đầu tiên?|Scores A0,B1,C4,D6,Euclidean1D. First merge pair distance?",
+      "options": [
+        "1|1",
+        "2|2",
+        "3|3"
+      ],
+      "correct": 0,
+      "explanation": "AB có distance1,nhỏ nhất trong sáu pairs.|AB distance1 is minimal among six pairs.",
+      "type": "numerical"
+    },
+    {
+      "id": "l2ml-q56",
+      "question": "Sau khi có cụm AB và CD,single linkage distance giữa hai cụm?|After AB and CD form,their single-linkage distance?",
+      "options": [
+        "4,5|4.5",
+        "3|3",
+        "6|6"
+      ],
+      "correct": 1,
+      "explanation": "Minimum trong4,6,3,5 là3,ở BC.|Minimum of4,6,3,5 is3 at BC.",
+      "type": "numerical"
+    },
+    {
+      "id": "l2ml-q57",
+      "question": "AB/CD có cross distances4,6,3,5. Complete linkage distance?|AB/CD cross-distances4,6,3,5. Complete-linkage distance?",
+      "options": [
+        "3|3",
+        "4,5|4.5",
+        "6|6"
+      ],
+      "correct": 2,
+      "explanation": "Maximum cross-pair là6,không phải minimum hay average.|Largest cross-pair is6,not the minimum or average.",
+      "type": "numerical"
+    },
+    {
+      "id": "l2ml-q58",
+      "question": "AB/CD có cross distances4,6,3,5. Average linkage distance?|AB/CD cross-distances4,6,3,5. Average-linkage distance?",
+      "options": [
+        "4,5|4.5",
+        "4|4",
+        "5|5"
+      ],
+      "correct": 0,
+      "explanation": "Tổng18 chia4cross-pairs ra4,5.|Sum18 divided by4 cross-pairs gives4.5.",
+      "type": "numerical"
+    },
+    {
+      "id": "l2ml-q59",
+      "question": "Ward Euclidean:AB/CD sizes2/2,centroids0,5/5. ΔSSE khi gộp?|Euclidean Ward:AB/CD sizes2/2,centroids0.5/5. Incremental SSE?",
+      "options": [
+        "40,5|40.5",
+        "20,25|20.25",
+        "4,5|4.5"
+      ],
+      "correct": 1,
+      "explanation": "Factor2×2/4 bằng1,nhân squared gap4,5².|Size factor2×2/4 is1 times squared gap4.5 squared.",
+      "type": "numerical"
+    },
+    {
+      "id": "l2ml-q60",
+      "question": "Scores0/1/4/6:hai cụm có SSE0,5/2 và final merge tăng20,25. SSE một cụm cuối?|Scores0/1/4/6:two group SSEs0.5/2,final increase20.25. Final one-group SSE?",
+      "options": [
+        "20,25|20.25",
+        "25,25|25.25",
+        "22,75|22.75"
+      ],
+      "correct": 2,
+      "explanation": "Cộng0,5+2+20,25;đối chiếu squared deviations quanh mean2,75.|Add0.5+2+20.25;check deviations from overall mean2.75.",
+      "type": "numerical"
+    },
+    {
+      "id": "l2ml-q61",
+      "question": "Ward distance convention h=√(2ΔSSE),ΔSSE20,25. Final height?|Ward convention h=√(2ΔSSE),ΔSSE20.25. Final height?",
+      "options": [
+        "6,363961031|6.363961031",
+        "4,5|4.5",
+        "20,25|20.25"
+      ],
+      "correct": 0,
+      "explanation": "Căn40,5;SSE cost vàheight không cùng đại lượng.|Square root40.5;SSE cost differs from height.",
+      "type": "numerical"
+    },
+    {
+      "id": "l2ml-q62",
+      "question": "Partition AB/CD,score B1,A0,C4,D6. Silhouette của B?|Partition AB/CD,scores B1,A0,C4,D6. B silhouette?",
+      "options": [
+        "0,5|0.5",
+        "0,75|0.75",
+        "0,8|0.8"
+      ],
+      "correct": 1,
+      "explanation": "a1,b(3+5)/2=4,nên(4−1)/4=0,75.|a1,b(3+5)/2=4,so(4−1)/4=0.75.",
+      "type": "numerical"
+    },
+    {
+      "id": "l2ml-q63",
+      "question": "Scores AB/CD cho silhouettes0,8;0,75;3/7;7/11. Mean silhouette?|AB/CD sample silhouettes0.8,0.75,3/7,7/11. Mean silhouette?",
+      "options": [
+        "0,75|0.75",
+        "0,8|0.8",
+        "0,653733766|0.653733766"
+      ],
+      "correct": 2,
+      "explanation": "Lấy mean bốn individual scores,không tính score từ pooled means.|Average individual scores rather than scoring pooled means.",
+      "type": "numerical"
+    },
+    {
+      "id": "l2ml-q64",
+      "question": "Cụm chỉ A0 vàB1 có centroid0,5. Within-cluster SSE?|Cluster of A0/B1 with centroid0.5. Within-cluster SSE?",
+      "options": [
+        "0,5|0.5",
+        "1|1",
+        "0,25|0.25"
+      ],
+      "correct": 0,
+      "explanation": "Hai squared deviations0,25 cộng lại0,5;không chia n.|Two squared deviations0.25 sum to0.5;do not divide by n.",
+      "type": "numerical"
+    },
+    {
+      "id": "l2ml-q65",
+      "question": "Cắt ởheight4:single final merge3,complete final6. Diễn giải nào đúng?|Cut at4:single final merge3,complete final6. Correct interpretation?",
+      "options": [
+        "Hai cây đều2clusters vì cutoff4 đồng nghĩa k2 trên4observations|Both have2 groups because cutoff4 means k2 on4 observations",
+        "Single1cluster,complete2;cutoff không phải bound chung cho pairwise distances|Single1 group,complete2;a cutoff is not a common pairwise-distance bound",
+        "Single2clusters,complete1 vì complete ưu tiên nhóm compact hơn|Single2 groups,complete1 because complete favors compact groups"
+      ],
+      "correct": 1,
+      "explanation": "Single có chaining;ởcutoff4cụm chứa endpoints cách6. Định nghĩaheight khác theo linkage.|Single chains endpoints6 apart under cutoff4;height definitions differ by linkage.",
+      "type": "application"
+    },
+    {
+      "id": "l2ml-q66",
+      "question": "Muốn dùng Ward với arbitrary correlation dissimilarities đã tính sẵn. Lựa chọn nào hợp lý?|You want Ward on arbitrary precomputed correlation dissimilarities. Defensible approach?",
+      "options": [
+        "Dùng Ward trực tiếp và đọc output như tăng Euclidean SSE trên original features|Use Ward directly and interpret it as Euclidean SSE increments on original features",
+        "Bình phương mọi dissimilarity rồi dùng Ward,không cần kiểm geometry thêm|Square every dissimilarity and use Ward without further geometry checks",
+        "Xác minh Euclidean representation phù hợp hoặc dùng linkage chấp nhận metric đã chọn|Verify an appropriate Euclidean representation or use a linkage compatible with the chosen metric"
+      ],
+      "correct": 2,
+      "explanation": "Một transformation tùy ý không bảo đảm Euclidean geometry. Criterion vàmetric phải hợp nhau.|An arbitrary transformation does not establish Euclidean geometry;criterion and metric must agree.",
+      "type": "application"
+    },
+    {
+      "id": "l2ml-q67",
+      "question": "Quỹ E mới xuất hiện sau fit;muốn gán cluster mà không dùng tương lai. Kế hoạch nào rõ ràng?|Fund E arrives after fitting;assign a group without future data. Which plan is explicit?",
+      "options": [
+        "Định trước refit theo lịch hoặc kiểm định frozen-centroid extension,ghi rõ khác agglomerative fit|Predefine scheduled refits or validate a frozen-centroid extension,disclosing its difference from agglomerative fitting",
+        "Fit lại toàn universe vào cuối năm rồi giữ nhãn đó cho E tại ngày tham gia|Refit the year-end universe and use that label for E at its entry date",
+        "Gọi fit_predict chỉ trên E và coi nhãn trả về tương đương nhãn của cây cũ|Call fit_predict on E alone and treat its label as equivalent to old-tree labels"
+      ],
+      "correct": 0,
+      "explanation": "Clustering labels phụ thuộc fitted universe;extension cần quy tắc kiểm định riêng vàđúng data cutoff.|Labels depend on the fitted universe;extensions need their own validation and data cutoff.",
+      "type": "application"
+    },
+    {
+      "id": "l2ml-q68",
+      "question": "Peer groups theo fee/size có silhouette cao. Trước phân bổ một quỹ mỗi cụm cần gì?|Fee/size peer groups have high silhouette. What is needed before allocating one fund per group?",
+      "options": [
+        "Giữ cut có silhouette cao nhất rồi dùng mỗi group cùng weight để hoàn tất risk check|Keep the highest-silhouette cut and equal-weight groups to finish the risk check",
+        "Đánh giá return covariance,stress/liquidity/cost và mục tiêu riêng,ngoài geometry của peers|Assess return covariance,stress,liquidity,costs and the allocation objective beyond peer geometry",
+        "Xếp nhãn cluster theo thứ tự trái phải rồi dùng thứ tự đó làm mức risk tăng dần|Order cluster IDs left-to-right and use that sequence as increasing risk levels"
+      ],
+      "correct": 1,
+      "explanation": "Feature separation không chứng minh thấp correlation hay lợi nhuận;labels không phải ranks.|Feature separation proves neither low correlation nor profitability;labels are not ranks.",
+      "type": "application"
     }
   ],
   "refs": [
@@ -1253,11 +1545,159 @@
     [
       "St. Louis Fed · real-time vintages",
       "https://fred.stlouisfed.org/docs/api/fred/realtime_period.html"
+    ],
+    [
+      "SciPy ·linkage definitions and Euclidean restrictions",
+      "https://docs.scipy.org/doc/scipy/reference/generated/scipy.cluster.hierarchy.linkage.html"
+    ],
+    [
+      "scikit-learn ·AgglomerativeClustering criteria and thresholds",
+      "https://scikit-learn.org/stable/modules/generated/sklearn.cluster.AgglomerativeClustering.html"
+    ],
+    [
+      "scikit-learn ·Ward distance convention",
+      "https://scikit-learn.org/stable/modules/generated/sklearn.cluster.ward_tree.html"
+    ],
+    [
+      "scikit-learn ·silhouette definition and limits",
+      "https://scikit-learn.org/stable/modules/generated/sklearn.metrics.silhouette_score.html"
     ]
   ],
-  "reviewAnswer": "Một memo đầy đủ xác định decision, universe, target/horizon và ngày có thể dự báo; kiểm publication/vintage và label maturity trước khi chia temporal train/validation/test. Fit scaler, imputer, vocabulary/IDF và feature selection chỉ trong training fold. So baseline và candidates trên cùng labels/dates bằng metric phù hợp; với probabilities kiểm calibration, với strategy mô phỏng đối chiếu turnover/cost/capacity và uncertainty. Ghi search budget, hyperparameters, stopping rule và seed checks; khóa toàn bộ pipeline/position rules trước untouched test. Nếu đã dùng test để sửa model, khai báo và cần bằng chứng độc lập mới. Kết luận pilot có điều kiện, owner, monitoring/fallback; không suy ra guaranteed profits, official PSM completion hay complete2027 coverage.|A complete memo defines the decision, universe, target/horizon and prediction date; checks publication vintages and label maturity before temporal training/validation/test splits; and fits scaling, imputation, vocabulary/IDF and selection only within training folds. Compare baselines/candidates on matching labels/dates with suitable metrics, calibration for probabilities and turnover/cost/capacity/uncertainty for simulated strategies. Document search budget, hyperparameters, stopping and seed checks, then freeze pipeline/position rules before untouched testing. Disclose test-driven revisions and obtain new independent evidence. Recommend a conditional pilot with ownership, monitoring and fallback, without claiming guaranteed profits, official PSM completion or complete2027 coverage."
+  "reviewAnswer": "Một memo đầy đủ xác định decision, universe, target/horizon và ngày có thể dự báo; kiểm publication/vintage và label maturity trước khi chia temporal train/validation/test. Fit scaler, imputer, vocabulary/IDF và feature selection chỉ trong training fold. So baseline và candidates trên cùng labels/dates bằng metric phù hợp; với probabilities kiểm calibration, với strategy mô phỏng đối chiếu turnover/cost/capacity và uncertainty. Ghi search budget, hyperparameters, stopping rule và seed checks; khóa toàn bộ pipeline/position rules trước untouched test. Nếu đã dùng test để sửa model, khai báo và cần bằng chứng độc lập mới. Kết luận pilot có điều kiện, owner, monitoring/fallback; không suy ra guaranteed profits, official PSM completion hay complete2027 coverage.|A complete memo defines the decision, universe, target/horizon and prediction date; checks publication vintages and label maturity before temporal training/validation/test splits; and fits scaling, imputation, vocabulary/IDF and selection only within training folds. Compare baselines/candidates on matching labels/dates with suitable metrics, calibration for probabilities and turnover/cost/capacity/uncertainty for simulated strategies. Document search budget, hyperparameters, stopping and seed checks, then freeze pipeline/position rules before untouched testing. Disclose test-driven revisions and obtain new independent evidence. Recommend a conditional pilot with ownership, monitoring and fallback, without claiming guaranteed profits, official PSM completion or complete2027 coverage.",
+  "hierarchy": {
+    "points": [
+      [
+        "A",
+        0
+      ],
+      [
+        "B",
+        1
+      ],
+      [
+        "C",
+        4
+      ],
+      [
+        "D",
+        6
+      ]
+    ],
+    "cut": 4,
+    "trees": [
+      {
+        "id": "single",
+        "title": "Single linkage",
+        "merges": [
+          [
+            0,
+            1,
+            1
+          ],
+          [
+            2,
+            3,
+            2
+          ],
+          [
+            4,
+            5,
+            3
+          ]
+        ],
+        "groupsAtCut": 1
+      },
+      {
+        "id": "complete",
+        "title": "Complete linkage",
+        "merges": [
+          [
+            0,
+            1,
+            1
+          ],
+          [
+            2,
+            3,
+            2
+          ],
+          [
+            4,
+            5,
+            6
+          ]
+        ],
+        "groupsAtCut": 2
+      }
+    ],
+    "distances": {
+      "headers": [
+        "Pair",
+        "AB",
+        "AC",
+        "AD",
+        "BC",
+        "BD",
+        "CD"
+      ],
+      "rows": [
+        [
+          "Distance",
+          "1",
+          "4",
+          "6",
+          "3",
+          "5",
+          "2"
+        ]
+      ]
+    },
+    "ward": {
+      "headers": [
+        "Merge",
+        "ΔSSE",
+        "SSE sau merge trong cụm mới|Merged-group SSE",
+        "Ward height"
+      ],
+      "rows": [
+        [
+          "A + B",
+          "0.5",
+          "0.5",
+          "1"
+        ],
+        [
+          "C + D",
+          "2",
+          "2",
+          "2"
+        ],
+        [
+          "AB + CD",
+          "20.25",
+          "22.75",
+          "6.363961"
+        ]
+      ]
+    }
+  }
 };
-const b=window.CFA_TEXTBOOK,keys=D.refs.map((r,i)=>{const key='l2ml-ref'+i;b.sources[key]=r;return key;});const first=D.cases[0];b.chapters.quantitative[D.id]={title:D.title,sections:D.sections,worked:{facts:first.facts,answer:first.answer},workedExamples:D.cases.slice(1),question:'Viết kế hoạch chọn model: target,ngày dữ liệu,pipeline,validation,metric và test độc lập.|Write a model-selection plan:target,data dates,pipeline,validation,metric and independent test.',answer:D.reviewAnswer,practice:D.questions,formulaRows:D.formulas,refs:keys};
+
+function renderSection(id){
+const lang=window.CFA_STUDY_CONTEXT?.lang||window.document?.documentElement?.lang||'vi',tr=s=>String(s).split('|')[lang==='en'?1:0]??String(s).split('|')[0],esc=s=>String(s??'').replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;').replaceAll("'",'&#39;');
+const table=(v,label)=>'<div class="textbook-table-wrap"><table aria-label="'+esc(tr(label))+'"><thead><tr>'+v.headers.map(h=>'<th scope="col">'+esc(tr(h))+'</th>').join('')+'</tr></thead><tbody>'+v.rows.map(row=>'<tr>'+row.map((x,i)=>i?'<td>'+esc(tr(x))+'</td>':'<th scope="row">'+esc(tr(x))+'</th>').join('')+'</tr>').join('')+'</tbody></table></div>';
+if(id==='l2ml-s27')return table(D.hierarchy.distances,'Sáu khoảng cách của dữ liệu giả lập|Six synthetic pairwise distances');
+if(id==='l2ml-s29')return table(D.hierarchy.ward,'Ward cost và height trong ví dụ|Example Ward costs and heights');
+if(id!=='l2ml-s28')return '';
+return '<div data-hierarchy-plots="113" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:16px">'+D.hierarchy.trees.map(tree=>{
+const y=h=>240-30*h,pos=D.hierarchy.points.map((p,i)=>({x:[80,160,260,340][i],h:0}));let branches='';
+for(const [l,r,h]of tree.merges){const a=pos[l],b=pos[r];branches+='<path data-merge-height="'+h+'" d="M '+a.x+' '+y(a.h)+' V '+y(h)+' H '+b.x+' V '+y(b.h)+'" fill="none" stroke="currentColor" stroke-width="2"/>';pos.push({x:(a.x+b.x)/2,h});}
+const label='l2ml-hc-'+tree.id+'-'+lang,description=tr('Cắt ở height4: |Cut at height4: ')+tree.groupsAtCut+tr(' cụm. Dữ liệu giả lập A0,B1,C4,D6.| groups. Synthetic scores A0,B1,C4,D6.');
+return '<figure style="margin:0;padding:12px;border:1px solid #d4d4d8;border-radius:8px"><figcaption><strong>'+esc(tree.title)+'</strong></figcaption><svg role="img" aria-labelledby="'+label+'" viewBox="0 0 420 290" style="display:block;width:100%;height:auto;color:#18181b;font:12px Arial,sans-serif"><title id="'+label+'">'+esc(tree.title+'; '+description)+'</title><line x1="52" x2="52" y1="40" y2="240" stroke="#71717a"/>'+[0,1,2,3,4,5,6].map(h=>'<text x="44" y="'+(y(h)+4)+'" text-anchor="end">'+h+'</text>').join('')+branches+'<line x1="60" x2="380" y1="'+y(D.hierarchy.cut)+'" y2="'+y(D.hierarchy.cut)+'" stroke="#71717a" stroke-dasharray="5 4"/>'+D.hierarchy.points.map((p,i)=>'<text x="'+pos[i].x+'" y="260" text-anchor="middle">'+esc(p[0])+'</text>').join('')+'<text x="20" y="135" text-anchor="middle" transform="rotate(-90 20 135)">'+esc(tr('Linkage height|Linkage height'))+'</text><text x="380" y="112" text-anchor="end">'+esc(tr('Cut 4|Cut 4'))+'</text></svg><p>'+esc(description)+'</p></figure>';
+}).join('')+'</div>';
+}
+
+const b=window.CFA_TEXTBOOK,keys=D.refs.map((r,i)=>{const key='l2ml-ref'+i;b.sources[key]=r;return key;});const first=D.cases[0];b.chapters.quantitative[D.id]={title:D.title,sections:D.sections,renderSection,worked:{facts:first.facts,answer:first.answer},workedExamples:D.cases.slice(1),question:'Viết kế hoạch chọn model: target,ngày dữ liệu,pipeline,validation,metric và test độc lập.|Write a model-selection plan:target,data dates,pipeline,validation,metric and independent test.',answer:D.reviewAnswer,practice:D.questions,formulaRows:D.formulas,refs:keys};
 (window.CFA_ADDITIONAL_UNITS??=[]).push({course:'quantitative',unit:{id:D.id,levels:['II'],title:D.title,lead:'Machine learning LevelII: phân loại/regression,overfitting,pipeline không leakage và kiểm định ngoài mẫu. LOS2027 còn chờ đối chiếu.|LevelII machine learning:classification/regression,overfitting,leakage-controlled pipelines and out-of-sample evaluation.2027 mapping remains pending.',points:D.sections.map(s=>s.title),caseTitle:first.title,caseFacts:first.facts,caseQuestion:b.chapters.quantitative[D.id].question,solution:first.answer,source:D.refs[0][1]}});
 function attachFormulas(){const rows=window.CFA_FORMULA_DATA?.rows;if(!rows)return;for(const f of D.formulas)if(!rows.some(r=>r.id===f.id))rows.push(f);}
-window.CFA_LEVEL2_ML={data:D,attachFormulas};})();
+window.CFA_LEVEL2_ML={data:D,attachFormulas,renderSection};})();
