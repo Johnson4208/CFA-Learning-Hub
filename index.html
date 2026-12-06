@@ -310,6 +310,7 @@
 </style>
 <link rel="stylesheet" href="curriculum-audit.css?v=20261203-alt07">
 <link rel="stylesheet" href="study-organizer.css?v=20261206-org114">
+<link rel="stylesheet" href="lesson-review.css?v=20261206-review1">
 <link rel="stylesheet" href="quant-review.css?v=20261129-quant5">
 <style id="cfa-navigation-fit">
 /* Keep all seven tabs in their own layout area; never overlap search. */
@@ -2112,9 +2113,7 @@ let quizMode='lesson';
 function setQuizMode(mode){
   quizMode=validQuizMode(mode);
 }
-window.openCourseLessonQuiz=(courseId,unitId)=>{closeLosDrawer();setQuizMode('lesson');selectedLessons.set(studyLevel,(window.CFA_CURRICULUM_MODULES||[]).some(m=>m.id===unitId)?'module:'+unitId:'deep:'+courseId+'/'+unitId);switchTab('quiz')};
-const lessonReviews=new Map();
-const selectedLessons=new Map();
+window.openCourseLessonQuiz=(courseId,unitId)=>{closeLosDrawer();setQuizMode('lesson');window.CFA_LESSON_REVIEW?.select(courseId,unitId,studyLevel);switchTab('quiz')};
 function renderQuizView(){
   const area=byId('view-quiz');
   area.innerHTML='<div class="quiz-switch" role="group" aria-label="'+translated('Chế độ luyện tập|Practice mode')+'"></div><div id="quiz-body" class="space-y-4"></div>';
@@ -2149,104 +2148,7 @@ function renderQuizView(){
   if(quizMode==='assessment'){window.CFA_STUDY_ORGANIZER?.renderAssessments(byId('quiz-body'));return}
   if(quizMode==='decision'){window.CFA_DECISION_LAB?.render(byId('quiz-body'));return}
   if(quizMode==='level'){renderCasePractice('quiz');return}
-  const rows=levelRows();
-  const body=byId('quiz-body');
-  body.innerHTML='<div class="academy-head"><small>LEVEL '+studyLevel+'</small><h2>'+translated('Ôn theo bài|Lesson review')+'</h2><div class="lesson-picker"><span class="lesson-picker-label" id="lesson-picker-label">'+translated('Chọn bài học|Choose a lesson')+'</span><details class="lesson-picker-dropdown"><summary class="lesson-picker-trigger" aria-labelledby="lesson-picker-label lesson-picker-value"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 7v14M3 4h5a4 4 0 0 1 4 4 4 4 0 0 1 4-4h5v15h-5a4 4 0 0 0-4 2 4 4 0 0 0-4-2H3z"/></svg><span class="lesson-picker-value" id="lesson-picker-value"></span><svg class="lesson-picker-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary><div class="lesson-picker-menu"></div></details></div></div>';
-  const picker=body.querySelector('.lesson-picker-dropdown');
-  const trigger=picker.querySelector('summary');
-  const menu=picker.querySelector('.lesson-picker-menu');
-  const reviewModules=studyLevel==='I'?(window.CFA_CURRICULUM_MODULES||[]):[];
-  const deepQuizzes=window.CFA_STUDY_ORGANIZER?.lessonQuizzes(studyLevel)||[];
-  let selected=selectedLessons.get(studyLevel)??'';
-  if(selected!==''&&!selected.startsWith('module:')&&!selected.startsWith('deep:')&&!rows[Number(selected)])selected='';
-  const selectedModule=selected.startsWith('module:')?reviewModules.find(x=>x.id===selected.slice(7)):null;
-  if(selected.startsWith('module:')&&!selectedModule)selected='';
-  const selectedDeep=selected.startsWith('deep:')?deepQuizzes.find(b=>b.id===selected.slice(5)):null;
-  if(selected.startsWith('deep:')&&!selectedDeep)selected='';
-  trigger.querySelector('.lesson-picker-value').textContent=selected===''?translated('Chọn một bài để bắt đầu|Select a lesson to begin'):selectedDeep?translated(selectedDeep.title):selectedModule?translated(selectedModule.title):translated(rows[Number(selected)][1]);
-  for(const [name,,indices] of stages[studyLevel]){
-    const section=document.createElement('section');
-    section.className='lesson-picker-group';
-    const heading=document.createElement('h4');
-    heading.textContent=translated(name);
-    section.append(heading);
-    indices.forEach(i=>{
-      const choice=document.createElement('button');
-      choice.type='button';
-      choice.className='lesson-picker-option';
-      choice.setAttribute('aria-pressed',String(String(i)===selected));
-      const number=document.createElement('span');
-      number.className='lesson-picker-option-number';
-      number.setAttribute('aria-hidden','true');
-      number.textContent=String(i+1).padStart(2,'0');
-      const title=document.createElement('span');
-      title.className='lesson-picker-option-title';
-      title.textContent=translated(rows[i][1]);
-      choice.append(number,title);
-      if(String(i)===selected){
-        const check=document.createElement('span');
-        check.className='lesson-picker-option-check';
-        check.setAttribute('aria-hidden','true');
-        check.textContent='✓';
-        choice.append(check);
-      }
-      choice.onclick=()=>{
-        selectedLessons.set(studyLevel,String(i));
-        renderQuizView();
-        byId('quiz-body').querySelector('.lesson-picker-trigger')?.focus({preventScroll:true});
-      };
-      section.append(choice);
-    });
-    menu.append(section);
-  }
-  if(reviewModules.length){
-    const section=document.createElement('section');section.className='lesson-picker-group';
-    const heading=document.createElement('h4');heading.textContent=translated('Các module 2027 mới|New 2027 modules');section.append(heading);
-    for(const m of reviewModules){const b=document.createElement('button');b.type='button';b.className='lesson-picker-option';b.textContent=translated(m.title);b.setAttribute('aria-pressed',String(selected==='module:'+m.id));b.onclick=()=>{selectedLessons.set(studyLevel,'module:'+m.id);renderQuizView()};section.append(b)}menu.append(section);
-  }
-  for(const bank of deepQuizzes){const b=document.createElement('button');b.type='button';b.className='lesson-picker-option';b.textContent=translated(bank.course)+' · '+translated(bank.title);b.setAttribute('aria-pressed',String(selected==='deep:'+bank.id));b.onclick=()=>{selectedLessons.set(studyLevel,'deep:'+bank.id);renderQuizView()};menu.append(b)}
-  picker.addEventListener('keydown',event=>{
-    if(event.key==='Escape'&&picker.open){
-      event.preventDefault();
-      event.stopPropagation();
-      picker.open=false;
-      trigger.focus({preventScroll:true});
-    }
-  });
-  if(selected==='')return;
-  if(selectedDeep){window.CFA_STUDY_ORGANIZER.renderLessonQuiz(body,selectedDeep.id);return;}
-  if(selectedModule){window.CFA_MODULE_PRACTICE?.render(body,selectedModule.id);return;}
-  const row=rows[Number(selected)],key=lessonKey(row);
-  const options=lessonOptions[row[1].split('|')[1]];
-  const attempt=lessonReviews.get(key)??{order:[0,1,2],answer:null,graded:false};
-  if(!lessonReviews.has(key)){
-    for(let i=2;i>0;i--){const j=Math.floor(Math.random()*(i+1));[attempt.order[i],attempt.order[j]]=[attempt.order[j],attempt.order[i]]}
-    lessonReviews.set(key,attempt);
-  }
-  const panel=document.createElement('article');
-  panel.className='academy-unit lesson-question';
-  panel.innerHTML='<h3>'+translated(row[1])+'</h3><p>'+translated(row[3])+'</p><fieldset><legend>'+translated('Chọn một đáp án|Choose one answer')+'</legend></fieldset>';
-  body.append(panel);
-  for(const index of attempt.order){
-    const label=document.createElement('label'),input=document.createElement('input');
-    input.type='radio';input.name='lesson-answer';input.checked=attempt.answer===index;input.disabled=attempt.graded;
-    input.onchange=()=>{attempt.answer=index;submit.disabled=false};
-    label.append(input,options[index].includes('|')?translated(options[index]):options[index]);
-    panel.querySelector('fieldset').append(label);
-  }
-  const submit=document.createElement('button');
-  submit.textContent=translated(attempt.graded?'Làm lại bài này|Retry lesson':'Kiểm tra đáp án|Check answer');
-  submit.disabled=attempt.answer===null;
-  submit.onclick=()=>{if(attempt.graded)lessonReviews.delete(key);else attempt.graded=true;renderQuizView()};
-  if(attempt.graded){
-    const result=document.createElement('div');
-    result.className='lesson-feedback';result.setAttribute('role','status');
-    const correct=options[0].includes('|')?translated(options[0]):options[0];
-    result.innerHTML='<strong>'+translated(attempt.answer===0?'Chính xác|Correct':'Cần ôn lại|To review')+'</strong><p>'+translated('Đáp án đúng|Correct answer')+' · '+correct+'</p><p>'+translated(row[4])+'</p>';
-    panel.append(result);
-    result.insertAdjacentHTML('beforeend',extendedCase(row));
-  }
-  panel.append(submit);
+  window.CFA_LESSON_REVIEW?.render(byId('quiz-body'),studyLevel);
 }
 
 function renderFlashcardView(){
@@ -2378,6 +2280,7 @@ function setLevel(value){studyLevel=value.split(' ').pop();state.level='LVL '+st
   <script src="level2-concept-sync.js?v=20261206-org114"></script>
   <script src="deep-course.js?v=20261206-org114"></script>
   <script src="curriculum/practice.js?v=20261203-alt07"></script>
+  <script src="lesson-review.js?v=20261206-review1"></script>
   <script src="concept-library.js?v=20261206-org114"></script>
   <script src="concept-preview.js?v=20261129-mobile3"></script>
   <script src="formula-library-data.js?v=20261130-econ2"></script>

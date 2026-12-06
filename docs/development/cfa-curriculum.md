@@ -4,6 +4,8 @@ Updated: 6 December 2026. Role: CFA Curriculum Developer.
 
 ## Current direction · supersedes historical next-batch notes
 
+- User-requested Lesson Review maintenance follows Batch115. Complete the existing-bank practice flow before returning to content Batch116;this UI pass does not change the coverage-first curriculum queue.
+
 - Batch115 follows the coverage-first plan: official source identification and a conservative higher-level gap register. Batch114 quiz placement,Concept Library synchronization and scope labels remain intact. Actual release state is recorded at the end of this checkpoint.
 - Preserve completed Batches100–113:four original LevelII Quantitative units,76 sections,88 formulas,44 cases,160 questions including112 numerical. Keep stable IDs,notes,completion and quiz data.
 - Practice Quiz owns questions,grading and explanations. Lesson/outcome navigation belongs inside existing Library courses;no separate learning-content piles on quiz pages.
@@ -364,3 +366,26 @@ User's latest clarification: keep the assigned role and operate in sync with the
 
 - All72 CFA Node test files passed,including route/level existence for all60 source-topic/module entries,unique28 common references,8/7/7 pathway references,one-based page anchors and SWF/endowment separation. VI/EN notes render only in existing course guidance;no questions or state mutations. Coverage,review-status,L2-Quant guidance and the new gap bundle reproduce exactly. Read-only Research QA passed;protected Research/Decision Lab diffs are empty.
 - The existing Navigation layout QA run47652404951 at baseline6744a506 failed its browser navigation-fit step before this batch. This source/guidance batch does not change global navigation/CSS or claim to repair/certify desktop/mobile layout. No independent academic review claimed.
+
+### Batch 115 verified release state
+
+- Content head8f881443a2a5f280f1b2b34cbd732c3fa99d47dc;PR#28 merged at e2746479c87f614251552cd75ef49bba524609e9. Production tree bf9ef7232e38bde98d1da7037047bf20a5ab5843 exactly matches the tested tree. Pages run47658708413 succeeded. Public root returned200;ten sampled deployed files matched local bytes,including new guidance/register/plan plus preserved Research JS/CSS and both Decision Lab scripts. No interactive browser/mobile or academic certification claimed.
+- All72 CFA Node files and four reproducible-artifact checks passed. Read-only Research QA passed. Navigation run47658708976 was still in progress at this checkpoint;baseline run47652404951 failed. Recheck current status before reporting it;do not infer success from Pages deployment.
+- Recovery note:the local origin fetchspec covers master only. Fetch feature/cfa-curriculum explicitly before using origin/feature/cfa-curriculum;otherwise that remote-tracking ref can be stale despite a successful default fetch. Local tested content is preserved at checkpoint/batch115-content-local. Publication used fresh GitHub SHA leases and no force push.
+- NextBatch116 is institutional/SWF common-core outcome reconciliation and original teaching inside Portfolio,with essential concepts and lesson-review questions. LevelII2027 source retrieval remains open;all50 LevelIII source-module references remain pending individual-outcome reconciliation. Preserve Batch114 organization/classification and Quantitative work;no new academic-completion claim. This release-state note is saved on the CFA branch for the next integration,not a second production deployment.
+
+## Lesson Review maintenance · 6 December 2026
+
+- User requests completion of Lesson Review. Synchronized with production e2746479 and retained the Batch115 release checkpoint. No curriculum batch number is consumed;next academic development remains116,institutional/SWF common core.
+- Replaces three inconsistent lesson-practice presentations with one isolated lesson-review.js/.css flow. Existing module,textbook and38 integrated-case banks are retained,including all supplemental questions. Courses and units follow the current Library order,filter by active Level and support VI/EN keyword search. The catalog shows courses with available quizzes before search;no default arbitrary lesson and no teaching/outcome-map lists in Practice Quiz.
+- One question per screen,stable shuffled choice labels,answer checking with chosen/correct answers and explanations,previous/next/jump navigation,and an explicit finish-with-unanswered confirmation. Results show a monochrome accuracy ring plus one paginated To Review frame;read-only solutions,incorrect/unanswered-only rounds and a full restart are available. Incorrect-only results are labeled separately and do not overwrite the original full-round snapshot.
+- New state.lessonReviewV2 is scoped to level and stable bank/question IDs. Save each choice/navigation/check;resume across reload,mode switches and VI/EN changes. Valid choices from existing modulePractice migrate without deleting or rewriting that original state. Changed question signatures invalidate only affected choices and reopen the round,retaining unchanged answers. Reading completion,notes,drafts,Quick Access,academic banks,Concept Library and other practice modes remain independent.
+- Shared-index changes are limited to two asset tags,a lesson-render delegation and the existing Library-to-quiz entry point. Research/Decision Lab files and their checkpoints are not edited. The existing global navigation-fit failure is outside this scoped repair.
+- Verification/release state will be recorded after final tests and deployment. No new academic teaching,question or verified-LOS count is claimed.
+
+### Lesson Review validation before integration
+
+- All73 CFA Node test files passed;coverage,review-status,gap-guidance and L2-Quant exports remain reproducible. Read-only Research QA passed. No protected-path diff. Tests compare all original module/textbook/case banks and their data;no academic bank is rewritten.
+- Real Playwright/Chromium flow passed at1440px desktop and390/320px mobile,with zero page runtime errors:visible course catalog before search,course/search selection,one-question feedback,VI/EN and reload/mode-switch persistence,finish-with-unanswered confirmation,percentage ring,one paginated To Review frame,read-only solutions,incorrect-only/full restart,level-specific routes and old module-choice migration. Keyboard selection and a100%/no-wrong-answer result also passed. Screenshots were inspected;no source/production CDN or global navigation styling was changed for these checks. This is scoped Lesson Review QA,not full-device navigation certification.
+- Runtime presentation inventory:I102 banks/2218 question entries;II37/926;III16/152. These include shared legacy teaching reused across levels and38 integrated-case banks overall;they are not unique new questions,official outcome counts,verified year coverage or complete higher-level assessments. The breadth/source gaps registered in Batch115 remain open.
+- Publication pending at this preparation checkpoint. Next academic task remains Batch116 institutional/SWF core.
