@@ -417,7 +417,7 @@
       "title": "Bình quân đuôi lỗ|Expected shortfall",
       "preview": "Bình quân worst 1−c probability mass; discrete boundary cần chia khối lượng đúng, không tùy ý nhóm≥VaR.|Average of the worst 1−c probability mass, with correct discrete boundary allocation rather than arbitrary≥VaR grouping.",
       "text": "Bình quân worst 1−c probability mass; discrete boundary cần chia khối lượng đúng, không tùy ý nhóm≥VaR.|Average of the worst 1−c probability mass, with correct discrete boundary allocation rather than arbitrary≥VaR grouping.",
-      "example": "Worst 10% mass là loss 10 nên ES 10, khôngmean 4/10=7.|Worst 10% mass at loss 10 gives ES 10, not mean 4/10=7.",
+      "example": "Worst 10% probability mass là loss 10 nên ES 10; không lấy trung bình không trọng số của hai mức loss 4 và 10 (bằng 7).|Worst 10% probability mass at loss 10 gives ES 10; do not take the unweighted mean of the two loss levels 4 and 10 (which is 7).",
       "aliases": [
         "expected shortfall",
         "conditional value at risk"
