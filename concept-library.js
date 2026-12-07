@@ -208,7 +208,10 @@ function installConceptTop(root){
   const left=root.querySelector('.cl-library')?.getBoundingClientRect().left||0;
   button.style.left=left>=76?Math.max(12,left-64)+'px':'auto';
   button.style.right=left>=76?'auto':'16px';
-  const visible=(target===window?window.scrollY:target.scrollTop)>350;
+  const viewportBottom=target===window?window.innerHeight:target.getBoundingClientRect().bottom;
+  const footer=root.querySelector('.cl-disclaimer');
+  const nearEnd=footer&&footer.getBoundingClientRect().top<viewportBottom+80;
+  const visible=(target===window?window.scrollY:target.scrollTop)>350&&!nearEnd;
   button.style.opacity=visible?'1':'0';
   button.style.visibility=visible?'visible':'hidden';
   button.style.pointerEvents=visible?'auto':'none';
