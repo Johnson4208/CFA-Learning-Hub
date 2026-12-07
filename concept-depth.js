@@ -11494,7 +11494,7 @@ window.CFA_CONCEPT_DEPTH=[
     "lesson": "assets-debt",
     "id": "fsa-development-criteria",
     "title": "Development capitalization · Vốn hóa phát triển|Development capitalization",
-    "preview": "IAS 38 chỉ vốn hóa từ khi đủ sáu criteria, không khôi phục expense trước.|IAS 38 capitalization begins when six criteria are met; no reinstatement of prior expense.",
+    "preview": "IAS 38 yêu cầu đồng thời: khả thi kỹ thuật, ý định hoàn thành, khả năng sử dụng/bán, lợi ích kinh tế tương lai có khả năng đạt được, đủ nguồn lực và đo lường chi phí đáng tin cậy. Chi phí nghiên cứu ghi nhận vào chi phí; không vốn hóa lại chi phí đã ghi nhận. US GAAP thường ghi chi phí R&D, có ngoại lệ như phần mềm.|IAS 38 requires technical feasibility, intention to complete, ability to use or sell, probable future economic benefits, adequate resources and reliable cost measurement. Research is expensed; previously expensed amounts cannot be reinstated. US GAAP generally expenses R&D, with exceptions such as certain software.",
     "text": "IAS 38 chỉ vốn hóa từ khi đủ sáu criteria, không khôi phục expense trước.|IAS 38 capitalization begins when six criteria are met; no reinstatement of prior expense.",
     "example": "60 qualifying development, 35 expense trước.|60 qualifying development, 35 prior expense.",
     "aliases": [
@@ -11610,7 +11610,7 @@ window.CFA_CONCEPT_DEPTH=[
     "lesson": "assets-debt",
     "id": "fsa-goodwill",
     "title": "Goodwill · Lợi thế thương mại|Goodwill",
-    "preview": "Residual business combination sau consideration, NCI, prior interest và net identifiable assets.|Residual in business combination after consideration, NCI, prior interest and identifiable net assets.",
+    "preview": "Goodwill = đối giá chuyển giao + NCI + giá trị hợp lý lợi ích nắm giữ trước đó − tài sản thuần có thể xác định tại ngày mua. Không ghi nhận goodwill tự tạo. IFRS không khấu hao goodwill và kiểm tra suy giảm ít nhất hàng năm.|Goodwill equals consideration transferred plus NCI plus fair value of previously held interest less identifiable net assets at acquisition. Internally generated goodwill is not recognized. IFRS does not amortize goodwill and requires at least annual impairment testing.",
     "text": "Residual business combination sau consideration, NCI, prior interest và net identifiable assets.|Residual in business combination after consideration, NCI, prior interest and identifiable net assets.",
     "example": "150−120=30.|150−120=30.",
     "aliases": [
@@ -11748,7 +11748,7 @@ window.CFA_CONCEPT_DEPTH=[
     "lesson": "assets-debt",
     "id": "fsa-goodwill-impairment",
     "title": "Goodwill impairment · Suy giảm goodwill|Goodwill impairment",
-    "preview": "IAS 36 loss phân bổ goodwill trước, không reversal.|IAS 36 loss allocated to goodwill first, no reversal.",
+    "preview": "IAS 36 phân bổ goodwill cho CGU hoặc nhóm CGU hưởng lợi. Khi giá trị ghi sổ vượt recoverable amount, giảm goodwill trước rồi phân bổ phần còn lại cho tài sản đủ điều kiện theo tỷ lệ, có giới hạn sàn. Không hoàn nhập suy giảm goodwill.|IAS 36 allocates goodwill to benefiting CGUs or groups of CGUs. When carrying amount exceeds recoverable amount, reduce goodwill first, then allocate remaining loss pro rata to eligible assets subject to floors. Goodwill impairment is never reversed.",
     "text": "IAS 36 loss phân bổ goodwill trước, không reversal.|IAS 36 loss allocated to goodwill first, no reversal.",
     "example": "160−135=25 loss.|160−135=25 loss.",
     "aliases": [
@@ -11888,7 +11888,7 @@ window.CFA_CONCEPT_DEPTH=[
     "lesson": "assets-debt",
     "id": "fsa-debt-fvoci",
     "title": "Debt FVOCI · Trái phiếu FVOCI|Debt FVOCI",
-    "preview": "Fair value carrying; interest/ECL P/L, OCI fair-value changes và recycle khi bán.|Fair-value carrying; interest/ECL in P/L, OCI fair-value changes recycled on sale.",
+    "preview": "IFRS 9: công cụ nợ đáp ứng SPPI và mô hình vừa thu dòng tiền vừa bán được đo theo FVOCI. Lãi EIR, suy giảm và chênh lệch tỷ giá trên cơ sở amortized cost vào P/L; thay đổi giá trị hợp lý còn lại vào OCI và tái phân loại khi derecognition.|IFRS 9 debt instruments meeting SPPI and a collect-and-sell business model are measured at FVOCI. EIR interest, impairment and FX on the amortized-cost basis enter profit or loss; remaining fair-value changes enter OCI and recycle on derecognition.",
     "text": "Fair value carrying; interest/ECL P/L, OCI fair-value changes và recycle khi bán.|Fair-value carrying; interest/ECL in P/L, OCI fair-value changes recycled on sale.",
     "example": "Gain OCI 8 recycle upon sale.|Gain OCI eight recycled upon sale.",
     "aliases": [
@@ -11910,7 +11910,7 @@ window.CFA_CONCEPT_DEPTH=[
     "lesson": "assets-debt",
     "id": "fsa-equity-fvoci",
     "title": "Equity FVOCI · Cổ phiếu FVOCI|Equity FVOCI",
-    "preview": "Eligible non-trading equity initial irrevocable election; không recycle P/L khi bán.|Eligible non-trading equity irrevocable initial election; no P/L recycling on sale.",
+    "preview": "IFRS 9 cho phép lựa chọn không hủy ngang tại ghi nhận ban đầu đối với cổ phiếu đủ điều kiện không nắm giữ để giao dịch. Không tái phân loại lãi/lỗ OCI vào P/L khi bán; cổ tức thường vào P/L trừ khi rõ ràng là thu hồi một phần giá vốn.|IFRS 9 permits an irrevocable initial election for eligible equity investments not held for trading. OCI gains and losses never recycle to profit or loss on sale; dividends generally enter profit or loss unless clearly a recovery of part of cost.",
     "text": "Eligible non-trading equity initial irrevocable election; không recycle P/L khi bán.|Eligible non-trading equity irrevocable initial election; no P/L recycling on sale.",
     "example": "OCI gain 8 remains outside P/L on disposal.|OCI gain eight remains outside P/L on disposal.",
     "aliases": [
@@ -11979,7 +11979,7 @@ window.CFA_CONCEPT_DEPTH=[
     "lesson": "assets-debt",
     "id": "fsa-ecl",
     "title": "Expected credit loss · Tổn thất tín dụng dự kiến|Expected credit loss",
-    "preview": "Probability-weighted discounted cash shortfalls, forward-looking theo IFRS 9.|Probability-weighted discounted cash shortfalls using forward-looking inputs under IFRS 9.",
+    "preview": "ECL là giá trị hiện tại của thiếu hụt dòng tiền kỳ vọng, gia quyền xác suất và có thông tin dự báo. PD×LGD×EAD là mô hình đơn giản, không thay thế chiết khấu và cấu trúc kỳ hạn. ECL 12 tháng là phần tổn thất suốt đời do sự kiện vỡ nợ có thể xảy ra trong 12 tháng tới.|ECL is the probability-weighted present value of expected cash shortfalls using forward-looking information. PD×LGD×EAD is a simplified model, not a substitute for discounting and term structure. Twelve-month ECL is the portion of lifetime losses arising from defaults possible in the next twelve months.",
     "text": "Probability-weighted discounted cash shortfalls, forward-looking theo IFRS 9.|Probability-weighted discounted cash shortfalls using forward-looking inputs under IFRS 9.",
     "example": "PD 2%, LGD 50%, EAD 100 → 1 simplified.|PD 2%, LGD 50%, EAD 100 → 1 simplified.",
     "aliases": [
@@ -12097,7 +12097,7 @@ window.CFA_CONCEPT_DEPTH=[
     "lesson": "assets-debt",
     "id": "fsa-provision",
     "title": "Provision · Nợ dự phòng|Provision",
-    "preview": "Liability timing/amount uncertain, ghi khi IAS 37 criteria đủ.|Liability uncertain in timing/amount, recognized when IAS 37 criteria met.",
+    "preview": "IAS 37 ghi nhận dự phòng khi có nghĩa vụ hiện tại pháp lý hoặc ngầm định từ sự kiện quá khứ, khả năng dòng nguồn lực ra là probable và ước tính đáng tin cậy. Đo theo best estimate; chiết khấu nếu giá trị thời gian trọng yếu. Không lập dự phòng cho lỗ hoạt động tương lai đơn thuần.|IAS 37 recognizes a provision for a present legal or constructive obligation from a past event, probable outflow and reliable estimate. Measure at best estimate and discount when time value is material. Do not provide for mere future operating losses.",
     "text": "Liability timing/amount uncertain, ghi khi IAS 37 criteria đủ.|Liability uncertain in timing/amount, recognized when IAS 37 criteria met.",
     "example": "Lawsuit best estimate 12.|Lawsuit best estimate 12.",
     "aliases": [
@@ -12188,7 +12188,7 @@ window.CFA_CONCEPT_DEPTH=[
     "lesson": "assets-debt",
     "id": "fsa-defensive-interval",
     "title": "Defensive interval ratio · Số ngày tự trang trải|Defensive interval ratio",
-    "preview": "Quick assets / daily cash expenditure theo convention đã nêu.|Quick assets divided by daily cash expenditure under stated convention.",
+    "preview": "DIR = frac(Cash+MarketableSecurities+Receivables;DailyCashExpenditure). Đo số ngày có thể trang trải chi phí tiền mặt bằng tài sản thanh khoản theo giả định không có dòng tiền mới. Loại chi phí phi tiền mặt; kiểm tra khả năng thu hồi phải thu.|DIR = frac(Cash+MarketableSecurities+Receivables;DailyCashExpenditure). Estimates days of cash expenses covered by liquid assets assuming no new inflows. Exclude noncash expenses and assess receivable collectability.",
     "text": "Quick assets / daily cash expenditure theo convention đã nêu.|Quick assets divided by daily cash expenditure under stated convention.",
     "example": "60/2=30 days.|60/2=30 days.",
     "aliases": [
@@ -12258,7 +12258,7 @@ window.CFA_CONCEPT_DEPTH=[
     "lesson": "assets-debt",
     "id": "fsa-book-value-per-share",
     "title": "Book value per share · Giá trị sổ sách mỗi cổ phần|Book value per share",
-    "preview": "Equity attributable to ordinary holders / actual shares outstanding tại date.|Equity attributable to ordinary holders divided by actual outstanding shares at date.",
+    "preview": "BVPS = frac(CommonEquity;OrdinarySharesOutstanding). Dùng vốn thuộc cổ đông phổ thông công ty mẹ, loại NCI và vốn ưu đãi; dùng số cổ phiếu thực tế lưu hành tại ngày đo, không dùng bình quân như EPS. Không đồng nghĩa giá trị thị trường.|BVPS = frac(CommonEquity;OrdinarySharesOutstanding). Use parent common equity excluding NCI and preferred equity, and actual shares outstanding at the measurement date, not the weighted average used for EPS. Not market value.",
     "text": "Equity attributable to ordinary holders / actual shares outstanding tại date.|Equity attributable to ordinary holders divided by actual outstanding shares at date.",
     "example": "100/20=5.|100/20=5.",
     "aliases": [
@@ -13011,7 +13011,7 @@ window.CFA_CONCEPT_DEPTH=[
     "lesson": "cash-quality",
     "id": "fsa-fcff",
     "title": "Free cash flow to the firm (FCFF) · Dòng tiền tự do doanh nghiệp|Free cash flow to the firm (FCFF)",
-    "preview": "Cash cho capital providers sau operating tax/reinvestment, trước financing distributions.|Cash for capital providers after operating taxes/reinvestment, before financing distributions.",
+    "preview": "FCFF là dòng tiền cho cả chủ nợ và chủ sở hữu sau thuế hoạt động và tái đầu tư. FCFF = CFO + lãi vay sau thuế đã trừ trong CFO − đầu tư vốn cố định; nếu lãi vay được phân loại tài trợ thì không cộng lại lần nữa. Chiết khấu bằng WACC phù hợp.|FCFF is cash available to debt and equity capital providers after operating taxes and reinvestment. FCFF = CFO + after-tax interest deducted in CFO − fixed capital investment; if interest is classified as financing, do not add it back again. Discount using consistent WACC.",
     "text": "Cash cho capital providers sau operating tax/reinvestment, trước financing distributions.|Cash for capital providers after operating taxes/reinvestment, before financing distributions.",
     "example": "60.5+7.5−35=33.|60.5+7.5−35=33.",
     "aliases": [
@@ -13034,7 +13034,7 @@ window.CFA_CONCEPT_DEPTH=[
     "lesson": "cash-quality",
     "id": "fsa-fcfe",
     "title": "Free cash flow to equity (FCFE) · Dòng tiền tự do cổ đông|Free cash flow to equity (FCFE)",
-    "preview": "Cash cho common equity sau reinvestment và net debt financing, không phải dividend.|Cash for common equity after reinvestment and net debt financing, not dividends.",
+    "preview": "FCFE là dòng tiền cho cổ đông phổ thông sau tái đầu tư và tài trợ nợ ròng. Với CFO đã trừ lãi vay, FCFE = CFO − đầu tư vốn cố định + vay ròng; nếu lãi vay nằm ngoài CFO phải điều chỉnh. FCFE khác cổ tức thực trả.|FCFE is cash available to common equity after reinvestment and net debt financing. With interest deducted in CFO, FCFE = CFO − fixed capital investment + net borrowing; adjust if interest is outside CFO. FCFE differs from actual dividends.",
     "text": "Cash cho common equity sau reinvestment và net debt financing, không phải dividend.|Cash for common equity after reinvestment and net debt financing, not dividends.",
     "example": "60.5−35+5=30.5.|60.5−35+5=30.5.",
     "aliases": [
