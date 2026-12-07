@@ -6,18 +6,44 @@ const T=s=>String(s??'').split('|')[state.lang==='en'?1:0]??String(s??'').split(
 const E=s=>escapeText(String(s??''));
 const L=s=>E(T(s));
 // Format explicit fractions and conservative slash equations without interpreting prose slashes.
-const mathWords=s=>s.replace(/([a-z0-9])([A-Z])/g,'$1 $2').replace(/([A-Z])([A-Z][a-z])/g,'$1 $2').replace(/([+−])/g,' $1 ');
-const fractionBox=(lhs,n,d,suffix='')=>'<span role="math" aria-label="'+E(lhs+n+' divided by '+d+suffix)+'" style="display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:.5em;border:1px solid #9ca3af;border-radius:8px;padding:14px 12px;margin:12px 0;max-width:100%;white-space:normal;overflow-wrap:anywhere;text-align:center"><span>'+E(lhs)+'</span><span style="display:inline-flex;flex-direction:column;text-align:center;max-width:100%;min-width:0;line-height:1.5"><span style="border-bottom:1px solid currentColor;padding:0 .4em">'+E(mathWords(n))+'</span><span style="padding:0 .4em">'+E(mathWords(d))+'</span></span><span>'+E(suffix)+'</span></span>';
+const mathWords=s=>s.replace(/([a-z0-9])([A-Z])/g,'$1 $2').replace(/([A-Z])([A-Z][a-z])/g,'$1 $2');
+function readFraction(raw,i){
+ if(!raw.startsWith('frac(',i))return null;
+ let depth=1,sep=-1;
+ for(let j=i+5;j<raw.length;j++){
+  const c=raw[j];
+  if(c==='(')depth++;
+  else if(c===')'){if(--depth===0)return sep>i+5&&j>sep+1?{n:raw.slice(i+5,sep),d:raw.slice(sep+1,j),end:j+1}:null;}
+  else if(c===';'&&depth===1){if(sep!==-1)return null;sep=j;}
+ }
+ return null;
+}
+function fractionInline(n,d){
+ return '<span style="display:inline-flex;flex-direction:column;vertical-align:middle;text-align:center;max-width:100%;min-width:0;line-height:1.5"><span style="border-bottom:1px solid currentColor;padding:0 .4em">'+mathPart(n)+'</span><span style="padding:0 .4em">'+mathPart(d)+'</span></span>';
+}
+function mathPart(raw){
+ let out='',last=0;
+ for(let i=raw.indexOf('frac(');i!==-1;i=raw.indexOf('frac(',i+5)){
+  if(i<last)continue;
+  const f=readFraction(raw,i);if(!f)continue;
+  out+=E(mathWords(raw.slice(last,i)))+fractionInline(f.n,f.d);last=f.end;
+ }
+ return out+E(mathWords(raw.slice(last)));
+}
+const fractionBox=(lhs,n,d,suffix='')=>'<span role="math" aria-label="'+E(lhs+n+' divided by '+d+suffix)+'" style="display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:.5em;border:1px solid #9ca3af;border-radius:8px;padding:14px 12px;margin:12px 0;max-width:100%;white-space:normal;overflow-wrap:anywhere;text-align:center"><span>'+E(lhs)+'</span>'+fractionInline(n,d)+'<span>'+E(suffix)+'</span></span>';
 function M(s){
  const raw=String(T(s)??'');
- const re=/(?:(^|[.!?;]\s+)([^\n.!?;=]{1,65}=\s*))?frac\(([^();]+);([^();]+)\)([−+]\d+(?:\.\d+)?)?|((?:[A-Za-zÀ-ỹΔΣβσ₀-₉*][A-Za-zÀ-ỹΔΣβσ₀-₉* ()-]{0,35})\s*[=≈]\s*)((?:\([^()\n]+\)|[A-Za-z0-9ΔΣβσ√₀-₉]+))\s*\/\s*((?:\([^()\n]+\)|[A-Za-z0-9ΔΣβσ√₀-₉]+))(?![\w/])(\^[A-Za-z0-9]+)?/g;
  let out='',last=0;
- for(const m of raw.matchAll(re)){
-  out+=E(raw.slice(last,m.index));
-  if(m[3]!==undefined){out+=E(m[1]||'')+fractionBox(m[2]||'',m[3],m[4],m[5]||'');}
-  else if(m[9]){out+=E(m[0]);} // exponent scope needs explicit notation
-  else{out+=fractionBox(m[6],m[7],m[8]);}
-  last=m.index+m[0].length;
+ for(let i=raw.indexOf('frac(');i!==-1;i=raw.indexOf('frac(',i+5)){
+  if(i<last)continue;
+  const f=readFraction(raw,i);if(!f)continue;
+  const before=raw.slice(last,i);
+  const lhs=before.match(/(?:^|[.!?;,:]\s*)([^.!?;,:=\n]{1,65}=\s*(?:[A-Za-z₀-₉]+\s*[×*]\s*)?)$/);
+  const prefix=lhs?lhs[1].trimStart():'';
+  const cut=lhs?before.length-lhs[1].length:before.length;
+  const suffix=raw.slice(f.end).match(/^(?:\s*[×*]\s*100\s*%?|\s*[−+]\s*\d+(?:\.\d+)?)(?![\d\w])/);
+  out+=E(before.slice(0,cut))+fractionBox(prefix,f.n,f.d,suffix?suffix[0]:'');
+  last=f.end+(suffix?suffix[0].length:0);
  }
  return out+E(raw.slice(last));
 }
