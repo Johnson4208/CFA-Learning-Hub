@@ -50,7 +50,7 @@ function expressionPart(raw){
  return out+E(mathWords(raw.slice(last)));
 }
 function expressionBox(raw){
- return '<span role="math" style="display:flex;justify-content:center;border:1px solid #9ca3af;border-radius:8px;padding:14px 12px;margin:12px 0;max-width:100%;overflow-x:auto"><span style="text-align:center;line-height:1.8;max-width:100%">'+expressionPart(raw)+'</span></span>';
+ return '<span role="math" style="display:flex;justify-content:flex-start;justify-content:safe center;box-sizing:border-box;border:1px solid #9ca3af;border-radius:8px;padding:14px 12px;margin:12px 0;max-width:100%;overflow-x:auto"><span style="text-align:center;line-height:1.8;min-width:max-content;flex:0 0 auto">'+expressionPart(raw)+'</span></span>';
 }
 function M(s){
  const raw=String(T(s)??'');
