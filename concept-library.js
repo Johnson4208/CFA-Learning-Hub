@@ -31,8 +31,36 @@ function mathPart(raw){
  return out+E(mathWords(raw.slice(last)));
 }
 const fractionBox=(lhs,n,d,suffix='')=>'<span role="math" aria-label="'+E(lhs+n+' divided by '+d+suffix)+'" style="display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:.5em;border:1px solid #9ca3af;border-radius:8px;padding:14px 12px;margin:12px 0;max-width:100%;white-space:normal;overflow-wrap:anywhere;text-align:center"><span>'+E(lhs)+'</span>'+fractionInline(n,d)+'<span>'+E(suffix)+'</span></span>';
+function expressionPart(raw){
+ let out='',last=0;
+ const re=/frac\(|pow\(|sqrt\(/g;
+ for(const m of raw.matchAll(re)){
+  if(m.index<last)continue;
+  let i=m.index,kind=m[0],depth=1,sep=-1,j=i+kind.length;
+  for(;j<raw.length;j++){let c=raw[j];if(c==='(')depth++;else if(c===')'&&--depth===0)break;else if(c===';'&&depth===1)sep=j;}
+  if(j===raw.length)continue;
+  let a=raw.slice(i+kind.length,sep<0?j:sep),b=sep<0?'':raw.slice(sep+1,j);
+  if(kind!=='sqrt('&&sep<0)continue;
+  out+=E(mathWords(raw.slice(last,i)));
+  if(kind==='frac(')out+='<span style="display:inline-flex;flex-direction:column;vertical-align:middle;text-align:center;max-width:100%;line-height:1.5"><span style="border-bottom:1px solid currentColor;padding:0 .4em">'+expressionPart(a)+'</span><span style="padding:0 .4em">'+expressionPart(b)+'</span></span>';
+  else if(kind==='pow(')out+='<span>'+expressionPart(a)+'<sup style="font-size:.75em">'+expressionPart(b)+'</sup></span>';
+  else out+='<span style="display:inline-flex;align-items:baseline">√<span style="border-top:1px solid currentColor;padding:0 .15em">'+expressionPart(a)+'</span></span>';
+  last=j+1;
+ }
+ return out+E(mathWords(raw.slice(last)));
+}
+function expressionBox(raw){
+ return '<span role="math" style="display:flex;justify-content:center;border:1px solid #9ca3af;border-radius:8px;padding:14px 12px;margin:12px 0;max-width:100%;overflow-x:auto"><span style="text-align:center;line-height:1.8;max-width:100%">'+expressionPart(raw)+'</span></span>';
+}
 function M(s){
  const raw=String(T(s)??'');
+ let out='',last=0;
+ for(const m of raw.matchAll(/\[\[math:([\s\S]*?)\]\]/g)){
+  out+=legacyMath(raw.slice(last,m.index))+expressionBox(m[1]);last=m.index+m[0].length;
+ }
+ return out+legacyMath(raw.slice(last));
+}
+function legacyMath(raw){
  let out='',last=0;
  for(let i=raw.indexOf('frac(');i!==-1;i=raw.indexOf('frac(',i+5)){
   if(i<last)continue;
