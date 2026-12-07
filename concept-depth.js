@@ -1492,7 +1492,7 @@ window.CFA_CONCEPT_DEPTH=[
     "lesson": "features-fees",
     "id": "fee-waterfall",
     "title": "Hurdle, high-water mark & carried interest|Hurdle, high-water mark & carried interest",
-    "text": "Hurdle là threshold ưu tiên, HWM tránh fee lại khi recovery, carry là phần GP theo waterfall; catch-up/clawback và hard/soft hurdle khác nhau.|Hurdle is preferred threshold, HWM avoids repeated fees on recovery, carry is GP share per waterfall; catch-up/clawback and hard/soft hurdles differ.",
+    "text": "Hurdle là ngưỡng lợi suất theo hợp đồng; hard hurdle thường chỉ tính phí trên phần vượt ngưỡng, soft hurdle có thể tính trên toàn bộ lợi nhuận khi vượt ngưỡng. High-water mark hạn chế thu phí lặp lại khi phục hồi lỗ. Carry của GP phụ thuộc waterfall, catch-up và clawback; phân biệt whole-fund với deal-by-deal.|A hurdle is a contractual return threshold; a hard hurdle generally charges fees only above it, while a soft hurdle may charge on all profit once exceeded. A high-water mark limits repeat fees on loss recovery. GP carry depends on waterfall, catch-up and clawback; distinguish whole-fund from deal-by-deal structures.",
     "example": "NAV100→80→95: HWM100 không reset thì chưa performance fee dù period return18,75%.|NAV100→80→95: unchanged HWM100 means no performance fee despite period return18.75%.",
     "related": [
       "private-fund-metrics",
@@ -1513,7 +1513,7 @@ window.CFA_CONCEPT_DEPTH=[
     "lesson": "real-assets",
     "id": "cap-rate-noi",
     "title": "NOI, cap rate & equity cash yield|NOI, cap rate & equity cash yield",
-    "text": "NOI trước financing/income tax/thường capex; cap rate=stabilized NOI/value khác IRR; leverage ảnh hưởng equity cash yield, không tự đổi asset cap rate.|NOI before financing/income tax/typically capex; cap rate=stabilized NOI/value not IRR; leverage affects equity cash yield, not automatic asset cap rate.",
+    "text": "Cap rate = frac(StabilizedAnnualNOI;PropertyValue). NOI là doanh thu hoạt động trừ chi phí vận hành bất động sản, thường trước lãi vay, thuế thu nhập, khấu hao và capex. NOI 600.000 với cap rate 6% hàm ý giá trị 10 triệu. Cap rate không phải IRR và không phản ánh trực tiếp đòn bẩy.|Cap rate = frac(StabilizedAnnualNOI;PropertyValue). NOI is property operating revenue less operating expenses, generally before financing, income taxes, depreciation and capex. NOI of 600,000 at a 6% cap rate implies value of 10 million. Cap rate is not IRR and does not directly reflect leverage.",
     "example": "NOI120k/cap6%=2m; cap7%=1,714m; debt service80k còn cash40k trước capex/tax, không phải NOI.|NOI120k/cap6%=2m; cap7%=1.714m; debt service80k leaves40k cash before capex/tax, not NOI.",
     "related": [
       "terminal-value",
@@ -1535,7 +1535,7 @@ window.CFA_CONCEPT_DEPTH=[
     "lesson": "private-capital",
     "id": "private-fund-metrics",
     "title": "DPI, RVPI, TVPI & IRR|DPI, RVPI, TVPI & IRR",
-    "text": "DPI=distributions/paid-in; RVPI=residual NAV/paid-in; TVPI=sum; IRR xét timing. MOIC gross deal/net fund có thể khác; subscription lines đổi timing.|DPI=distributions/paid-in; RVPI=residual NAV/paid-in; TVPI=sum; IRR includes timing. Gross deal/net fund MOIC may differ; subscription lines alter timing.",
+    "text": "DPI = frac(CumulativeDistributions;PaidInCapital). RVPI = frac(ResidualNAV;PaidInCapital). TVPI = DPI + RVPI. Ví dụ vốn góp 100, phân phối 60, NAV 90: DPI 0,6x, RVPI 0,9x, TVPI 1,5x. Không phản ánh thời gian như IRR; thống nhất gross/net và ngày định giá.|DPI = frac(CumulativeDistributions;PaidInCapital). RVPI = frac(ResidualNAV;PaidInCapital). TVPI = DPI + RVPI. Paid-in 100, distributions 60 and NAV 90 imply DPI 0.6x, RVPI 0.9x and TVPI 1.5x. Unlike IRR these ignore timing; align gross/net basis and valuation date.",
     "example": "Paid100, distribution40, NAV110: .4×,1.1×,1.5×; thiếu ngày không suy IRR.|Paid100, distribution40, NAV110: .4×,1.1×,1.5×; no IRR without dates.",
     "related": [
       "fee-waterfall",
@@ -1619,7 +1619,7 @@ window.CFA_CONCEPT_DEPTH=[
     "lesson": "risk-return",
     "id": "position-risk",
     "title": "Covariance, marginal risk & concentration|Covariance, marginal risk & concentration",
-    "text": "Portfolio volatility phụ thuộc weights và covariance. Marginal risk là đạo hàm volatility theo weight; component risk=weight×marginal risk, có đơn vị volatility. Tỷ lệ % đóng góp = component/portfolio volatility khi volatility>0; có thể âm với vị thế hedge, nên không mặc định tất cả đóng góp dương.|Portfolio volatility depends on weights and covariance. Marginal risk is the derivative of volatility with respect to weight; component risk=weight×marginal risk, in volatility units. Percentage contribution equals component/portfolio volatility for positive volatility; hedges may contribute negatively.",
+    "text": "Với volatility danh mục σp dương và ma trận covariance Σ, marginal contribution MRCᵢ = frac((Σw)ᵢ;σp). Component contribution CRCᵢ=wᵢ×MRCᵢ; tổng CRC bằng σp. Percentage contribution = frac(CRCᵢ;σp). Có thể âm khi tài sản phòng hộ; không đồng nhất tỷ trọng vốn và tỷ trọng rủi ro.|For positive portfolio volatility σp and covariance matrix Σ, marginal contribution MRCᵢ = frac((Σw)ᵢ;σp). Component contribution CRCᵢ=wᵢ×MRCᵢ; components sum to σp. Percentage contribution = frac(CRCᵢ;σp). Contributions can be negative for hedges; capital weights and risk weights differ.",
     "example": "50/50 assets σ20%/10%, corr0: σp11,18%, asset20% góp khoảng80% risk share.|50/50 assets σ20%/10%, corr0: σp11.18%, higher-vol asset contributes about80% risk share.",
     "related": [
       "risk-budget",
@@ -1687,7 +1687,7 @@ window.CFA_CONCEPT_DEPTH=[
     "lesson": "wealth-risk",
     "id": "tail-risk",
     "title": "VaR, expected shortfall & scenario loss|VaR, expected shortfall & scenario loss",
-    "text": "VaR loss quantile không max loss; ES trung bình đuôi xấu theo distribution convention. Normal bỏ fat tails; stress không nhất thiết có probability.|VaR loss quantile not maximum; ES averages worst tail under distribution convention. Normal can miss fat tails; stress need not have probability.",
+    "text": "VaR ở mức tin cậy α là phân vị α của phân phối tổn thất trong kỳ hạn xác định. ES là trung bình các phân vị tổn thất từ α đến 1; với phân phối liên tục phù hợp, là kỳ vọng tổn thất trong đuôi vượt VaR. VaR 95% không phải mức lỗ tối đa; ES xử lý đuôi nhưng vẫn phụ thuộc mô hình và dữ liệu.|VaR at confidence α is the α quantile of the loss distribution over a specified horizon. ES averages loss quantiles from α to 1; for suitable continuous distributions it equals expected loss beyond VaR. 95% VaR is not maximum loss; ES captures tail severity but remains model- and data-dependent.",
     "example": "95% daily VaR16.450 không ngăn loss100k; bổ sung ES, liquidity freeze và limits.|95% daily VaR16,450 does not prevent loss100k; add ES, liquidity freeze and limits.",
     "related": [
       "position-risk",
@@ -1771,7 +1771,7 @@ window.CFA_CONCEPT_DEPTH=[
     "lesson": "ldi",
     "id": "ldi-surplus",
     "title": "Funded status, surplus & liability duration|Funded status, surplus & liability duration",
-    "text": "Funded ratio=A/PV(L), surplus=A−L; mismatch duration làm surplus biến động. Dollar-duration match khác duration match nếu A≠L; liability rate/inflation linkage khác.|Funded ratio=A/PV(L), surplus=A−L; mismatch moves surplus. Dollar-duration match differs from duration if A≠L; liability rate/inflation linkage may differ.",
+    "text": "Funded ratio = frac(AssetMarketValue;PresentValueOfLiabilities). Surplus = A−L. Ví dụ A=110, L=100: funded ratio 110%, surplus 10. Dùng giả định định giá nghĩa vụ nhất quán; dollar-duration matching cần A×DA=L×DL, không chỉ DA=DL khi A khác L.|Funded ratio = frac(AssetMarketValue;PresentValueOfLiabilities). Surplus = A−L. With A=110 and L=100, funded ratio is 110% and surplus is 10. Use consistent liability valuation assumptions; dollar-duration matching requires A×DA=L×DL, not simply DA=DL when A differs from L.",
     "example": "A10m D4, L10m D10, rates−50bp: A+200k, L+500k, surplus−300k.|A10m D4, L10m D10, rates−50bp: A+200k, L+500k, surplus−300k.",
     "related": [
       "immunization",
@@ -1859,7 +1859,7 @@ window.CFA_CONCEPT_DEPTH=[
     "lesson": "appraisal",
     "id": "information-appraisal",
     "title": "Information, Sharpe & appraisal ratios|Information, Sharpe & appraisal ratios",
-    "text": "Sharpe excess return/volatility phù hợp; IR mean active/TE; appraisal alpha/residual SD. Jensen alpha là regression intercept, không chỉ excess một kỳ.|Sharpe excess return/appropriate volatility; IR mean active/TE; appraisal alpha/residual SD. Jensen alpha regression intercept, not one-period excess.",
+    "text": "Information ratio = frac(MeanActiveReturn;TrackingError). Appraisal ratio = frac(RegressionAlpha;ResidualStandardDeviation). Sharpe dùng excess return so với risk-free và độ lệch chuẩn phù hợp. Các mẫu số đo rủi ro khác nhau; đồng nhất kỳ hạn, benchmark và phí. Jensen alpha là intercept của hồi quy excess returns theo mô hình.|Information ratio = frac(MeanActiveReturn;TrackingError). Appraisal ratio = frac(RegressionAlpha;ResidualStandardDeviation). Sharpe uses risk-free excess return and appropriate standard deviation. Denominators measure different risks; align horizon, benchmark and fees. Jensen alpha is the intercept of an excess-return regression under the model.",
     "example": "Alpha2%, residual SD5%: appraisal.4; active3%,TE6%:IR.5; không trộn denominator.|Alpha2%, residual SD5%: appraisal.4; active3%,TE6%:IR.5; do not mix denominators.",
     "related": [
       "risk-budget",
@@ -3100,7 +3100,7 @@ window.CFA_CONCEPT_DEPTH=[
     "lesson": "return-measures",
     "id": "modified-dietz",
     "title": "Modified Dietz return · Lợi suất Modified Dietz|Modified Dietz return",
-    "text": "R=(end−begin−Σflows)/(begin+Σweighted flows), contributions dương, weight phần kỳ còn lại. Xấp xỉ khi không valuation từng flow; khác exact TWR/IRR.|R=(end−begin−sum flows)/(begin+sum weighted flows), contributions positive, weight fraction of period remaining. Approximation without flow-date valuations, not exact TWR/IRR.",
+    "text": "Modified Dietz return = frac(EndingValue−BeginningValue−NetExternalFlows;BeginningValue+WeightedExternalFlows). Dòng góp vốn dương, rút vốn âm; trọng số là phần kỳ còn lại sau dòng tiền. Đây là xấp xỉ lợi suất khi thiếu định giá tại ngày dòng tiền, không phải TWR chính xác hay IRR; dòng lớn và biến động cao làm sai số tăng.|Modified Dietz return = frac(EndingValue−BeginningValue−NetExternalFlows;BeginningValue+WeightedExternalFlows). Contributions positive, withdrawals negative; weights are fractions of the period remaining after flows. This approximates returns without flow-date valuations, not exact TWR or IRR; large flows and high volatility can increase error.",
     "example": "Begin100, midpoint contribution50, end160: gain10 / weighted capital125 =8%.|Begin100, midpoint contribution50, end160: gain10 / weighted capital125 =8%.",
     "related": [
       "return-cashflows",
