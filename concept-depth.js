@@ -1155,7 +1155,7 @@ window.CFA_CONCEPT_DEPTH=[
     "lesson": "forecast-roic",
     "id": "incremental-roic",
     "title": "Average vs incremental ROIC|Average vs incremental ROIC",
-    "text": "Average ROIC đo vốn hiện hữu; incremental ROIC=ΔNOPAT/Δcapital với lag thích hợp. Growth≈reinvestment×incremental ROIC trong mô hình ổn định, không tự tạo value.|Average ROIC measures installed capital; incremental ROIC=ΔNOPAT/Δcapital with suitable lag. Growth≈reinvestment×incremental ROIC in stable model, not automatically value.",
+    "text": "Incremental ROIC = frac(ChangeInNOPAT;ChangeInInvestedCapital) với độ trễ phù hợp; đo hiệu quả vốn mới, khác ROIC bình quân vốn hiện hữu. M&A, thay đổi margin và vốn tăng gần 0 có thể làm tỷ số sai lệch. Trong trạng thái ổn định, tăng trưởng NOPAT xấp xỉ tỷ lệ tái đầu tư nhân incremental ROIC.|Incremental ROIC = frac(ChangeInNOPAT;ChangeInInvestedCapital) with appropriate lag; measures returns on new capital rather than installed capital. Acquisitions, margin shifts and near-zero capital changes can distort it. In steady state, NOPAT growth approximates reinvestment rate times incremental ROIC.",
     "example": "NOPAT100→112, capital500→700: incremental6% dưới WACC10% dù closing-balance ROIC minh họa16%.|NOPAT100→112, capital500→700: incremental6% below WACC10% despite illustrative closing ROIC16%.",
     "related": [
       "ratio-denominator",
@@ -1175,7 +1175,7 @@ window.CFA_CONCEPT_DEPTH=[
     "lesson": "valuation",
     "id": "terminal-value",
     "title": "Terminal value, reinvestment & sustainable growth|Terminal value, reinvestment & sustainable growth",
-    "text": "FCF kỳ sau/(r−g), r>g, cùng currency/nominal basis. g cần reinvestment và return hợp lý; TV cuối kỳ phải discount về hiện tại.|Next-period FCF/(r−g), r>g, matching currency/nominal basis. g requires plausible reinvestment/return; discount terminal value to today.",
+    "text": "Terminal value tại cuối năm N = frac(FCFNextPeriod;DiscountRate−GrowthRate). FCFF dùng WACC, FCFE dùng cost of equity; r>g. Dòng tiền năm N+1 phải phản ánh tái đầu tư và biên lợi nhuận ổn định. Chiết khấu TV về hiện tại N kỳ; không cộng trùng dòng tiền năm N.|Terminal value at year N = frac(FCFNextPeriod;DiscountRate−GrowthRate). Match FCFF with WACC and FCFE with cost of equity; require r>g. Year N+1 cash flow must reflect sustainable reinvestment and margins. Discount TV back N periods; do not double count year N cash flow.",
     "example": "FCFF năm5=100, g3%, WACC8%: TV2060 năm5, PV≈1402. ROIC12% cần reinvestment≈25% để g3%.|Year5 FCFF100, g3%, WACC8%: TV2060 at year5, PV≈1402. ROIC12% needs reinvestment≈25% for g3%.",
     "related": [
       "forecast-drivers",
@@ -1197,7 +1197,7 @@ window.CFA_CONCEPT_DEPTH=[
     "lesson": "valuation",
     "id": "valuation-multiples",
     "title": "Equity vs enterprise multiples|Equity vs enterprise multiples",
-    "text": "P/E,P/B match common equity và earnings/book common; EV/EBITDA match operating value với prefinancing earnings. Chuẩn hóa leases, NCI, kỳ và accounting.|P/E,P/B match common equity to common earnings/book; EV/EBITDA matches operating value to prefinancing earnings. Normalize leases, NCI, period and accounting.",
+    "text": "P/E và P/B dùng giá trị vốn phổ thông với lợi nhuận và vốn phổ thông tương ứng. EV/EBITDA dùng giá trị hoạt động trước tài trợ; EV thường gồm vốn phổ thông, nợ, vốn ưu đãi, NCI trừ tiền dư thừa và tài sản ngoài hoạt động phù hợp. Đồng nhất phạm vi hợp nhất, lease, kỳ trailing/forward. EBITDA âm làm bội số khó diễn giải.|P/E and P/B match common equity value to common earnings and book equity. EV/EBITDA matches operating value to prefinancing earnings; EV generally includes common equity, debt, preferred equity and NCI less excess cash and relevant nonoperating assets. Align consolidation scope, leases and trailing/forward periods. Negative EBITDA makes the multiple difficult to interpret.",
     "example": "EV800, EBITDA100:8×; debt200, excess cash20: equity620. Không lấy620/100 làm EV multiple.|EV800, EBITDA100:8×; debt200, cash20: equity620. Do not use620/100 as EV multiple.",
     "related": [
       "ev-bridge",
@@ -2653,7 +2653,7 @@ window.CFA_CONCEPT_DEPTH=[
     "lesson": "wacc",
     "id": "apv",
     "title": "Adjusted present value (APV) · Giá trị hiện tại điều chỉnh|Adjusted present value (APV)",
-    "text": "APV cộng PV financing effects vào unlevered value: usable tax shields trừ financing costs phù hợp. Hữu ích khi debt schedule thay đổi.|APV adds PV financing effects to unlevered value: usable shields less relevant financing costs. Useful with changing debt schedules.",
+    "text": "APV = giá trị dự án/doanh nghiệp không đòn bẩy + PV lợi ích tài trợ − PV chi phí tài trợ. Chiết khấu dòng tiền hoạt động bằng suất sinh lời tài sản không đòn bẩy; định giá lá chắn thuế theo rủi ro và lịch nợ phù hợp, không mặc định cost of debt. Tránh cộng trùng lợi ích thuế đã nằm trong dòng tiền.|APV equals unlevered project or firm value plus PV of financing benefits less PV of financing costs. Discount operating cash flows at the unlevered asset return; value tax shields using a rate consistent with their risk and debt policy, not automatically cost of debt. Avoid double counting tax benefits already in cash flows.",
     "example": "Unlevered NPV5m + shield PV2m − cost.5m = APV6.5m.|Unlevered NPV5m + shield PV2m − cost.5m = APV6.5m.",
     "related": [
       "project-hurdle",
@@ -4556,7 +4556,7 @@ window.CFA_CONCEPT_DEPTH=[
     "lesson": "valuation",
     "id": "ddm-detail",
     "title": "Dividend discount model (DDM) · Chiết khấu cổ tức|Dividend discount model (DDM)",
-    "text": "DDM định giá cổ phần từ hiện giá cổ tức kỳ vọng; Gordon là trường hợp tăng trưởng đều vĩnh viễn. V₀=D₁/(r−g) khi r>g và growth/payout bền vững. D₁ là cổ tức kỳ tới. Doanh nghiệp chưa trả cổ tức có thể cần mô hình nhiều giai đoạn hoặc cash flow khác.|DDM values shares as present value of expected dividends; Gordon is the constant perpetual-growth case. V₀=D₁/(r−g) when r>g and growth/payout is sustainable. D₁ is next-period dividend. Non-dividend firms may need multistage or other cash-flow models.",
+    "text": "Gordon DDM: V₀ = frac(NextPeriodDividend;CostOfEquity−GrowthRate). D₁=D₀×(1+g), kₑ>g; giả định cổ tức tăng đều vĩnh viễn và payout/tái đầu tư bền vững. Giá trị thuộc cổ đông phổ thông, không trừ nợ thêm. Nếu tăng trưởng thay đổi, dùng DDM nhiều giai đoạn.|Gordon DDM: V₀ = frac(NextPeriodDividend;CostOfEquity−GrowthRate). D₁=D₀×(1+g), require kₑ>g and sustainable perpetual dividend growth and payout/reinvestment. Value belongs to common equity; do not subtract debt again. Use multistage DDM for changing growth.",
     "preview": "DDM định giá cổ phần từ hiện giá cổ tức kỳ vọng; Gordon là trường hợp tăng trưởng đều vĩnh viễn.|DDM values shares as present value of expected dividends; Gordon is the constant perpetual-growth case.",
     "example": "D₁3, r10%, g4%: value50; r9% thì value60.|D₁3, r10%, g4%: value50; at r9%, value60.",
     "aliases": [
@@ -5206,7 +5206,7 @@ window.CFA_CONCEPT_DEPTH=[
     "lesson": "wacc",
     "id": "wacc-detail",
     "title": "Weighted average cost of capital (WACC) · Chi phí vốn bình quân|Weighted average cost of capital (WACC)",
-    "text": "WACC là weighted required returns của các nguồn tài trợ vốn, thường dùng target market-value weights. WACC=we re+wd rd(1−T)+wp rp nếu tax shield phù hợp và preferred có mặt. Dùng marginal costs, không mặc định coupon lịch sử. Discount FCFF dự án cùng risk/currency; leverage thay đổi lớn có thể cần APV. Không giảm debt hai lần khi tính equity value.|WACC is weighted required returns on financing sources, normally using target market-value weights. WACC=we re+wd rd(1−T)+wp rp where usable tax shield and preferred financing apply. Use marginal costs, not historical coupon by default. Discount FCFF for comparable project risk/currency; large leverage changes may require APV. Do not double subtract debt in equity value.",
+    "text": "WACC = wₑrₑ + w_dr_d(1−T) + w_pr_p, trọng số mục tiêu theo giá trị thị trường tổng bằng 1. Dùng chi phí vốn biên, thuế suất phù hợp với lá chắn thuế có thể sử dụng. WACC chỉ phù hợp FCFF cùng rủi ro, tiền tệ và cấu trúc vốn giả định; không dùng cho FCFE. Chuyển EV sang common equity bằng cộng tài sản ngoài hoạt động và trừ các quyền đòi ưu tiên phù hợp.|WACC = wₑrₑ + w_dr_d(1−T) + w_pr_p, with target market-value weights summing to one. Use marginal capital costs and a tax rate consistent with usable shields. WACC applies to FCFF with matched risk, currency and assumed capital structure, not FCFE. Bridge operating value to common equity by adding nonoperating assets and subtracting relevant senior claims.",
     "preview": "WACC là weighted required returns của các nguồn tài trợ vốn, thường dùng target market-value weights.|WACC is weighted required returns on financing sources, normally using target market-value weights.",
     "example": "Equity60% cost10%, debt40% cost5%, T25%: WACC7.5%.|Equity60% cost10%, debt40% cost5%, T25%: WACC7.5%.",
     "aliases": [
@@ -5232,7 +5232,7 @@ window.CFA_CONCEPT_DEPTH=[
     "lesson": "forecast-roic",
     "id": "roic-nopat",
     "title": "ROIC & NOPAT · Tỷ suất sinh lời vốn đầu tư và lợi nhuận hoạt động sau thuế|ROIC & NOPAT",
-    "text": "ROIC đo lợi nhuận hoạt động sau thuế trên vốn đầu tư vận hành. NOPAT đơn giản=EBIT×(1−T), điều chỉnh nonoperating và taxes nhất quán. Invested capital dùng operating assets less noninterest operating liabilities hoặc financing bridge nhất quán; dùng average/beginning balance phù hợp. Economic profit≈(ROIC−WACC)×capital; ROIC lịch sử không phải incremental ROIC.|ROIC measures after-tax operating profit relative to invested operating capital. Simplified NOPAT=EBIT×(1−T), adjusting nonoperating items and taxes consistently. Invested capital uses operating assets less noninterest operating liabilities or consistent financing bridge; select appropriate average/beginning balance. Economic profit≈(ROIC−WACC)×capital; historical ROIC differs from incremental ROIC.",
+    "text": "ROIC = frac(NOPAT;InvestedOperatingCapital). NOPAT là lợi nhuận hoạt động sau thuế không đòn bẩy, thường EBIT điều chỉnh ×(1−T). Dùng vốn hoạt động đầu kỳ hoặc bình quân nhất quán; loại tiền dư thừa và tài sản ngoài hoạt động. ROIC−WACC dương gợi ý tạo giá trị kinh tế, nhưng ROIC lịch sử không đảm bảo lợi suất đầu tư mới.|ROIC = frac(NOPAT;InvestedOperatingCapital). NOPAT is unlevered after-tax operating profit, often adjusted EBIT ×(1−T). Use consistent beginning or average operating capital; exclude excess cash and nonoperating assets. Positive ROIC−WACC suggests economic value creation, but historical ROIC does not guarantee returns on new investment.",
     "preview": "ROIC đo lợi nhuận hoạt động sau thuế trên vốn đầu tư vận hành.|ROIC measures after-tax operating profit relative to invested operating capital.",
     "example": "EBIT100, T25%, invested capital500: NOPAT75, ROIC15%. WACC8%: economic profit35.|EBIT100, T25%, invested capital500: NOPAT75, ROIC15%. WACC8%: economic profit35.",
     "aliases": [
