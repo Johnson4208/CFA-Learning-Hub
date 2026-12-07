@@ -29,7 +29,7 @@ window.CFA_CONCEPT_DEPTH=[
     "lesson": "business-model",
     "id": "asset-for-stock",
     "title": "Fixed assets in exchange for stock · Góp tài sản đổi cổ phần|Fixed assets in exchange for stock · Noncash share issue",
-    "text": "Doanh nghiệp nhận PPE hoặc tài sản phi tiền mặt để đổi lấy cổ phần của chính mình. Kiểm tra điều kiện ghi nhận tài sản, cơ sở đo lường và chuẩn mực áp dụng; giao dịch hàng hóa/dịch vụ thuộc IFRS 2 phải dùng quy tắc đo lường tương ứng. Không mặc định mệnh giá bằng giá trị tài sản. Không có cash flow tại ngày trao đổi.|A company receives PPE or other noncash assets in exchange for its own shares. Check asset recognition, measurement basis and applicable standard; goods/services within IFRS 2 follow its measurement rules. Do not assume par value measures the asset. There is no cash flow on exchange.",
+    "text": "Doanh nghiệp nhận PPE hoặc tài sản phi tiền mặt để đổi lấy cổ phiếu của chính mình. Ví dụ đơn giản: tài sản được ghi nhận 100.000, phát hành 10.000 cổ phiếu mệnh giá 1; nếu cơ sở đo lường và quy định vốn cho phép, debit PPE 100.000, credit share capital 10.000, credit share premium 90.000. Không ghi doanh thu hoặc dòng tiền giả định. Xác định chuẩn mực áp dụng, gồm IFRS 2 khi thuộc phạm vi.|A company receives PPE or other noncash assets for its own shares. Illustrative entry: recognized asset value 100,000, 10,000 shares with par 1; if measurement and legal capital rules permit, debit PPE 100,000, credit share capital 10,000 and share premium 90,000. No revenue or fictitious cash flow. Determine applicable measurement standards, including IFRS 2 when in scope.",
     "example": "Giả sử máy ghi nhận $50.000 đổi 5.000 shares mệnh giá $1: Dr PPE $50.000; Cr Share capital $5.000; Cr Share premium $45.000. A +50.000, E +50.000, cash không đổi; khấu hao sau khi sẵn sàng sử dụng.|Assume equipment recognized at $50,000 for 5,000 $1-par shares: Dr PPE $50,000; Cr Share capital $5,000; Cr Share premium $45,000. A and E +50,000, cash unchanged; depreciate when available for use.",
     "visual": "assets/concepts/noncash-share-issue.webp?v=20261207-visual1",
     "visualAlt": "Sơ đồ giao dịch phi tiền mặt: công ty nhận thiết bị $50.000 và phát hành 5.000 cổ phần, phân bổ equity thành share capital và share premium.|Noncash share issue diagram: the company receives $50,000 equipment and issues 5,000 shares, splitting equity into share capital and share premium.",
@@ -232,7 +232,7 @@ window.CFA_CONCEPT_DEPTH=[
     "lesson": "business-memo",
     "id": "ev-bridge",
     "title": "Enterprise-to-equity value bridge · Cầu nối EV|Enterprise-to-equity value bridge · Cầu nối EV",
-    "text": "Từ operating EV trừ debt/preferred claims, cộng nonoperating assets chưa tính, xử lý NCI nhất quán. Không trừ mọi liabilities đã phản ánh trong hoạt động.|From operating EV deduct debt/preferred claims, add excluded nonoperating assets and handle NCI consistently. Do not deduct all operating liabilities again.",
+    "text": "Từ operating EV, cộng tiền dư thừa và tài sản ngoài hoạt động chưa tính, trừ nợ, preferred claims và NCI nếu EV gồm toàn bộ hoạt động hợp nhất. Ví dụ EV 500, excess cash 40, debt 150, preferred 20, NCI 10: common equity 360. Không trừ lại operating liabilities đã phản ánh trong FCFF; nhất quán lease và phạm vi hợp nhất.|From operating EV, add excess cash and excluded nonoperating assets, subtract debt, preferred claims and NCI if EV covers consolidated operations. Example EV 500, excess cash 40, debt 150, preferred 20 and NCI 10 gives common equity 360. Do not subtract operating liabilities already reflected in FCFF; align leases and consolidation scope.",
     "example": "EV100, debt30, surplus cash8, preferred5: common equity73 nếu không điều chỉnh khác.|EV100, debt30, surplus cash8, preferred5: common equity73 absent other adjustments.",
     "related": [
       "capital-stack",
@@ -1966,7 +1966,7 @@ window.CFA_CONCEPT_DEPTH=[
     "lesson": "private-markets-path",
     "id": "lbo-bridge",
     "title": "LBO equity bridge, leverage & exit sensitivity|LBO equity bridge, leverage & exit sensitivity",
-    "text": "Exit equity=exit EV−net debt và điều chỉnh claims. MOIC/IRR phụ thuộc EBITDA, multiple, deleveraging/timing; leverage khuếch đại gains/losses.|Exit equity=exit EV−net debt and claim adjustments. MOIC/IRR depend on EBITDA, multiple, deleveraging/timing; leverage magnifies gains/losses.",
+    "text": "Exit EV = exit EBITDA × exit EV/EBITDA multiple. Exit common equity = exit EV − net debt − other senior claims + excluded nonoperating assets, tránh cộng tiền hai lần. Ví dụ exit EV 300, net debt 100, không có điều chỉnh khác, equity 200; đầu tư equity 100, không có phân phối giữa kỳ: MOIC 2x, IRR 5 năm≈14,87%.|Exit EV = exit EBITDA × exit EV/EBITDA multiple. Exit common equity = exit EV less net debt and other senior claims plus excluded nonoperating assets, avoiding double counting cash. Example exit EV 300 and net debt 100 with no other adjustments gives equity 200; initial equity 100 and no interim distributions imply MOIC 2x and five-year IRR≈14.87%.",
     "example": "Entry EV100 debt60 equity40; exit EV80 debt60: equity20, loss50% trước fees/distributions.|Entry EV100 debt60 equity40; exit EV80 debt60: equity20, loss50% before fees/distributions.",
     "related": [
       "ev-bridge",
@@ -1986,7 +1986,7 @@ window.CFA_CONCEPT_DEPTH=[
     "lesson": "private-markets-path",
     "id": "liquidation-preference",
     "title": "Liquidation preference & participation|Liquidation preference & participation",
-    "text": "Preferred có preference trước common; nonparticipating thường chọn preference hoặc as-converted, participating có thể nhận preference rồi residual theo terms/cap. Waterfall theo hợp đồng.|Preferred has priority before common; nonparticipating generally chooses preference or as-converted, participating may receive preference plus residual per terms/cap. Contract governs waterfall.",
+    "text": "Quyền ưu tiên thanh lý xác định phân phối trước common theo hợp đồng và sau các quyền đòi cao hơn. Ví dụ 1x nonparticipating preferred đầu tư 10, sở hữu 20% as-converted: nếu 30 còn để chia, chọn 10 thay vì 6; nếu 100, chọn chuyển đổi để nhận 20. Participating preferred có thể nhận ưu tiên cộng phần còn lại, tùy cap và điều khoản.|Liquidation preference determines distributions before common under contract and after senior claims. Example: 1x nonparticipating preferred invested 10 with 20% as-converted ownership; with 30 available, choose 10 rather than 6; with 100, convert for 20. Participating preferred may receive preference plus residual participation, subject to caps and terms.",
     "example": "Góp2m, 25% as-converted,1× nonparticipating: exit6m nhận max(2,1,5)=2m; exit12m nhận3m nếu không claim khác.|Invest2m,25% as-converted,1× nonparticipating: exit6m max(2,1.5)=2m; exit12m gives3m absent other claims.",
     "related": [
       "capital-stack",
@@ -3683,7 +3683,7 @@ window.CFA_CONCEPT_DEPTH=[
     "lesson": "legal-forms",
     "id": "double-taxation",
     "title": "Double taxation · Đánh thuế hai tầng|Double taxation",
-    "text": "Lợi nhuận có thể chịu thuế công ty rồi cổ tức chịu thuế ở cấp cổ đông. Không phổ quát: relief, imputation, withholding và treaty khác nhau. Áp dụng thuế suất lên từng cơ sở, không cộng trực tiếp hai tỷ lệ.|Corporate profit may be taxed and distributions then taxed at shareholder level. Not universal: relief, imputation, withholding and treaties differ. Apply rates to their respective bases, not simply add rates.",
+    "text": "Nếu lợi nhuận trước thuế là 100, thuế doanh nghiệp 25% và toàn bộ 75 còn lại được chia với thuế cổ tức 20%, cổ đông nhận 60. Thuế kết hợp = 1−(1−Tc)(1−Td)=40%, không phải 45%. Ví dụ giả định không có miễn giảm, tín dụng thuế hay khác biệt cơ sở tính thuế; luật từng nước khác nhau.|If pretax profit is 100, corporate tax is 25% and all remaining 75 is distributed subject to 20% dividend tax, shareholders receive 60. Combined tax = 1−(1−Tc)(1−Td)=40%, not 45%. Assumes no relief, credits or tax-base differences; jurisdictional rules vary.",
     "preview": "Lợi nhuận có thể chịu thuế công ty rồi cổ tức chịu thuế ở cấp cổ đông.|Corporate profit may be taxed and distributions then taxed at shareholder level.",
     "example": "Lãi trước thuế 100, thuế công ty 25%, thuế cổ tức 20% trên 75: còn 60, tổng thuế 40 theo giả định.|Pretax profit 100, corporate tax 25%, dividend tax 20% on 75: shareholder retains 60; combined tax 40 under assumptions.",
     "aliases": [
@@ -4182,7 +4182,7 @@ window.CFA_CONCEPT_DEPTH=[
     "lesson": "operating-leverage",
     "id": "break-even-point",
     "title": "Break-even point · Điểm hòa vốn|Break-even point",
-    "text": "Điểm hòa vốn EBIT tuyến tính bằng fixed costs chia contribution margin mỗi đơn vị. Giả định giá và biến phí đơn vị ổn định, contribution dương, cùng công suất. Cash break-even, accounting break-even và NPV break-even khác nhau; nhiều sản phẩm cần sales mix.|Linear EBIT break-even equals fixed costs divided by unit contribution margin. Assumes stable unit price/cost, positive contribution and relevant capacity. Cash, accounting and NPV break-even differ; multiple products require a sales mix.",
+    "text": "Accounting EBIT break-even units = frac(FixedOperatingCosts;UnitPrice−UnitVariableCost). Ví dụ F=120.000, P=50, v=30: cần 6.000 đơn vị. Giả định contribution dương, giá và chi phí ổn định trong relevant range; nhiều sản phẩm cần sales mix. Cash break-even loại chi phí phi tiền mặt phù hợp; NPV break-even xét giá trị thời gian.|Accounting EBIT break-even units = frac(FixedOperatingCosts;UnitPrice−UnitVariableCost). With F=120,000, P=50 and v=30, break-even is 6,000 units. Assumes positive contribution and stable price/cost within relevant range; multiple products require a sales mix. Cash break-even excludes relevant noncash costs; NPV break-even accounts for time value.",
     "preview": "Điểm hòa vốn EBIT tuyến tính bằng fixed costs chia contribution margin mỗi đơn vị.|Linear EBIT break-even equals fixed costs divided by unit contribution margin.",
     "example": "Fixed costs 1.000, price 20, variable cost 10: hòa vốn 100 units.|Fixed costs 1,000, price 20, variable cost 10: break-even 100 units.",
     "aliases": [
@@ -4210,7 +4210,7 @@ window.CFA_CONCEPT_DEPTH=[
     "lesson": "unit-economics",
     "id": "customer-acquisition",
     "title": "Customer acquisition cost (CAC) · Chi phí thu hút khách hàng|Customer acquisition cost (CAC)",
-    "text": "CAC là chi phí thu hút khách mới chia số khách mới cùng phạm vi và cohort. Phân biệt blended và paid CAC; sales labor và timing ảnh hưởng đo lường. Không chia tổng users; không xác định nếu không có khách mới. So với LTV và payback.|CAC is acquisition spending divided by new customers on a consistent scope and cohort basis. Distinguish blended and paid CAC; sales labor and timing affect measurement. Do not divide by all users; undefined at zero new customers. Compare with LTV and payback.",
+    "text": "CAC = frac(AcquisitionSpending;NewCustomersAcquired). Đồng nhất cohort, kỳ và phạm vi chi phí; chi phí bán hàng có thể phát sinh trước khi khách hàng chuyển đổi. Blended CAC khác paid-channel CAC. Không chia cho toàn bộ khách hàng hiện hữu; mẫu số 0 không xác định. So sánh với contribution-based LTV và payback.|CAC = frac(AcquisitionSpending;NewCustomersAcquired). Align cohort, period and cost scope; selling costs may precede conversion. Blended CAC differs from paid-channel CAC. Do not divide by all existing customers; zero denominator is undefined. Compare with contribution-based LTV and payback.",
     "preview": "CAC là chi phí thu hút khách mới chia số khách mới cùng phạm vi và cohort.|CAC is acquisition spending divided by new customers on a consistent scope and cohort basis.",
     "example": "Chi 12k, thêm 100 khách: CAC 120; contribution 20/month thì payback 6 tháng chưa churn.|Spend 12k for 100 new customers: CAC 120; contribution 20/month gives six-month payback before churn.",
     "aliases": [
@@ -4235,7 +4235,7 @@ window.CFA_CONCEPT_DEPTH=[
     "lesson": "unit-economics",
     "id": "customer-lifetime",
     "title": "Customer lifetime value (LTV) & churn · Giá trị vòng đời khách hàng|Customer lifetime value (LTV) & churn",
-    "text": "LTV ước tính giá trị kinh tế khách tạo trong quan hệ; churn đo mất khách hoặc revenue theo kỳ. Nêu rõ LTV dựa gross profit, contribution hay discounted cash. ARPU×margin/churn là xấp xỉ chưa chiết khấu với churn cố định và cohort phù hợp; không trộn revenue LTV với profit.|LTV estimates economic value over a relationship; churn measures customer or revenue loss per period. Specify gross profit, contribution or discounted cash LTV. ARPU×margin/churn is an undiscounted approximation under constant churn and suitable cohorts; revenue LTV is not profit.",
+    "text": "LTV đo giá trị kinh tế kỳ vọng từ khách hàng. Mô hình đơn giản LTV = frac(PeriodicARPU×ContributionMarginRate;PeriodicCustomerChurnRate), giả định churn dương không đổi, doanh thu và margin ổn định, không chiết khấu, thời điểm dòng tiền phù hợp. Mô hình cohort chiết khấu linh hoạt hơn; phân biệt gross profit LTV với revenue LTV và tránh trừ CAC hai lần.|LTV estimates expected customer economic value. Simplified LTV = frac(PeriodicARPU×ContributionMarginRate;PeriodicCustomerChurnRate), assuming positive constant churn, stable revenue and margin, no discounting and consistent cash-flow timing. Discounted cohort models are more flexible; distinguish profit-based from revenue LTV and avoid deducting CAC twice.",
     "preview": "LTV ước tính giá trị kinh tế khách tạo trong quan hệ; churn đo mất khách hoặc revenue theo kỳ.|LTV estimates economic value over a relationship; churn measures customer or revenue loss per period.",
     "example": "ARPU 50, margin 80%, churn tháng 4%: LTV đơn giản 1.000; CAC600 cho tỷ lệ 1,67×.|ARPU 50, margin 80%, monthly churn 4%: simple LTV 1,000; CAC600 gives 1.67×.",
     "aliases": [
