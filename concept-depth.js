@@ -210,7 +210,7 @@ window.CFA_CONCEPT_DEPTH=[
     "lesson": "operating-leverage",
     "id": "break-even-range",
     "title": "Relevant range & step-fixed costs|Relevant range & step-fixed costs",
-    "text": "Định phí chỉ cố định trong phạm vi công suất; vượt ngưỡng có thể phát sinh định phí bậc thang. DOL phụ thuộc EBIT hiện tại. Tính Q*=F/(P−v) cho từng cấu hình, rồi kiểm tra Q* nằm trong relevant range của cấu hình đó. Nếu điểm hòa vốn vượt capacity, không thể sử dụng như một mức sản lượng khả thi. Khi thêm fixed cost, DOL và profit sensitivity đổi gián đoạn. Mô hình nhiều sản phẩm cần sales mix.|Fixed costs are fixed within relevant capacity; expansion can add step costs. DOL depends on current EBIT. Calculate Q*=F/(P−v) for each configuration, then verify Q* lies within that configuration's relevant range. A break-even beyond capacity is not feasible. Added fixed costs create discontinuous changes in DOL and profit sensitivity. Multiple products require a sales mix.",
+    "text": "Định phí chỉ cố định trong phạm vi công suất; vượt ngưỡng có thể phát sinh định phí bậc thang. DOL phụ thuộc EBIT hiện tại. Tính Q*=frac(F;P−v) cho từng cấu hình, rồi kiểm tra Q* nằm trong relevant range của cấu hình đó. Nếu điểm hòa vốn vượt capacity, không thể sử dụng như một mức sản lượng khả thi. Khi thêm fixed cost, DOL và profit sensitivity đổi gián đoạn. Mô hình nhiều sản phẩm cần sales mix.|Fixed costs are fixed within relevant capacity; expansion can add step costs. DOL depends on current EBIT. Calculate Q*=frac(F;P−v) for each configuration, then verify Q* lies within that configuration's relevant range. A break-even beyond capacity is not feasible. Added fixed costs create discontinuous changes in DOL and profit sensitivity. Multiple products require a sales mix.",
     "example": "F100k, contribution20: hòa vốn 5.000; vượt 6.000 cần thêm F40k, cấu hình mới hòa vốn 7.000.|F100k, contribution20: break-even 5,000; above 6,000 add F40k, new configuration break-even 7,000.",
     "related": [
       "contribution-margin",
@@ -656,7 +656,7 @@ window.CFA_CONCEPT_DEPTH=[
     "lesson": "sampling",
     "id": "sampling-distribution",
     "title": "Standard deviation, standard error & bias|Standard deviation, standard error & bias",
-    "text": "SD mô tả dispersion dữ liệu; SE uncertainty của estimator. n lớn giảm sampling variance dưới giả định độc lập, không xóa selection bias. Sampling distribution là phân phối estimator qua các mẫu lặp lại, khác distribution của observations. Với IID observations và finite variance, SE(mean)=σ/√n; khi σ chưa biết dùng s/√n và t inference khi điều kiện phù hợp. Autocorrelation/cluster có thể cần robust SE; CLT không đảm bảo mẫu nhỏ luôn normal.|SD measures data dispersion; SE estimator uncertainty. Large n reduces sampling variance under independence, not selection bias. A sampling distribution is the distribution of an estimator over repeated samples, not the observation distribution. For IID observations with finite variance, SE(mean)=σ/√n; estimate with s/√n and use t inference when appropriate. Serial correlation or clustering may require robust SE; CLT does not guarantee normality in small samples.",
+    "text": "SD mô tả dispersion dữ liệu; SE uncertainty của estimator. n lớn giảm sampling variance dưới giả định độc lập, không xóa selection bias. Sampling distribution là phân phối estimator qua các mẫu lặp lại, khác distribution của observations. Với IID observations và finite variance, SE(mean)=frac(σ;√n); khi σ chưa biết dùng frac(s;√n) và t inference khi điều kiện phù hợp. Autocorrelation/cluster có thể cần robust SE; CLT không đảm bảo mẫu nhỏ luôn normal.|SD measures data dispersion; SE estimator uncertainty. Large n reduces sampling variance under independence, not selection bias. A sampling distribution is the distribution of an estimator over repeated samples, not the observation distribution. For IID observations with finite variance, SE(mean)=frac(σ;√n); estimate with frac(s;√n) and use t inference when appropriate. Serial correlation or clustering may require robust SE; CLT does not guarantee normality in small samples.",
     "example": "SD20%, n100: SE2pp; chỉ lấy quỹ sống sót vẫn survivorship bias dù SE nhỏ.|SD20%, n100: SE2pp; sampling only surviving funds remains biased despite small SE.",
     "related": [
       "regression-diagnostics",
@@ -790,7 +790,7 @@ window.CFA_CONCEPT_DEPTH=[
     "lesson": "policy",
     "id": "fisher-effect",
     "title": "Fisher relation & monetary transmission|Fisher relation & monetary transmission",
-    "text": "Real rate=(1+i)/(1+π)−1; ex ante dùng kỳ vọng, ex post dùng thực tế. Chính sách truyền qua rates, credit, FX với độ trễ.|Real rate=(1+i)/(1+π)−1; ex ante expected inflation, ex post realized. Policy transmits through rates, credit, FX with lags.",
+    "text": "Real rate=frac(1+i;1+π)−1; ex ante dùng kỳ vọng, ex post dùng thực tế. Chính sách truyền qua rates, credit, FX với độ trễ.|Real rate=frac(1+i;1+π)−1; ex ante expected inflation, ex post realized. Policy transmits through rates, credit, FX with lags.",
     "example": "Nominal5%, expected π3%: real1,94%; realized6%: ex post −0,94%.|Nominal5%, expected π3%: real1.94%; realized6%: ex post −0.94%.",
     "related": [
       "discount-rate",
@@ -1424,7 +1424,7 @@ window.CFA_CONCEPT_DEPTH=[
     "lesson": "options-greeks",
     "id": "option-greeks",
     "title": "Delta, gamma, vega & theta|Delta, gamma, vega & theta",
-    "text": "Delta=∂V/∂S; gamma=∂²V/∂S²; vega=∂V/∂σ; theta thường là ∂V/∂t theo thời gian lịch. Vega có thể báo theo một điểm phần trăm volatility, theta theo ngày hoặc năm. Delta hedge chỉ trung hòa biến động nhỏ tại thời điểm hiện tại; gamma và biến động volatility vẫn tạo rủi ro.|Delta=∂V/∂S; gamma=∂²V/∂S²; vega=∂V/∂σ; theta commonly means ∂V/∂t in calendar time. Vega may be quoted per volatility percentage point and theta per day or year. Delta hedging neutralizes small local moves only; gamma and volatility changes remain risks.",
+    "text": "Delta=frac(∂V;∂S); gamma=frac(∂²V;∂S²); vega=frac(∂V;∂σ); theta thường là frac(∂V;∂t) theo thời gian lịch. Vega có thể báo theo một điểm phần trăm volatility, theta theo ngày hoặc năm. Delta hedge chỉ trung hòa biến động nhỏ tại thời điểm hiện tại; gamma và biến động volatility vẫn tạo rủi ro.|Delta=frac(∂V;∂S); gamma=frac(∂²V;∂S²); vega=frac(∂V;∂σ); theta commonly means frac(∂V;∂t) in calendar time. Vega may be quoted per volatility percentage point and theta per day or year. Delta hedging neutralizes small local moves only; gamma and volatility changes remain risks.",
     "example": "Long call delta.6 gamma.04, stock +2: delta≈.68; hedge contract100 cần chỉnh từ60 lên68 shares.|Long call delta.6 gamma.04, stock +2: delta≈.68; 100-share contract hedge adjusts60 to68 shares.",
     "related": [
       "replication",
@@ -1749,7 +1749,7 @@ window.CFA_CONCEPT_DEPTH=[
     "lesson": "taa",
     "id": "risk-budget",
     "title": "Active risk budget & information ratio|Active risk budget & information ratio",
-    "text": "TAA deviation chủ đích khỏi SAA; TE=SD active returns; IR=mean active/TE cùng horizon. Covariance giữa bets quyết định tổng risk.|TAA deliberate deviation from SAA; TE=SD active returns; IR=mean active/TE matched horizon. Covariance among bets determines aggregate risk.",
+    "text": "TAA deviation chủ đích khỏi SAA; TE=SD active returns; IR=frac(MeanActiveReturn;TE) cùng horizon. Covariance giữa bets quyết định tổng risk.|TAA deliberate deviation from SAA; TE=SD active returns; IR=frac(MeanActiveReturn;TE) matched horizon. Covariance among bets determines aggregate risk.",
     "example": "Hai additive bets TE3% mỗi bet: corr1 tổng6%, corr0≈4,24%; không cộng máy móc.|Two additive bets TE3% each: corr1 total6%, corr0≈4.24%; not simple addition.",
     "related": [
       "position-risk",
@@ -2092,7 +2092,7 @@ window.CFA_CONCEPT_DEPTH=[
     "lesson": "unit-economics",
     "id": "gmv-take-rate",
     "title": "GMV and take rate · Giá trị giao dịch và tỷ lệ thu phí|GMV and take rate",
-    "text": "GMV là tổng giá trị giao dịch theo định nghĩa nền tảng, take rate là phí liên quan/GMV. Không coi GMV là revenue.|GMV is total transaction value under the platform definition; take rate is relevant fees/GMV. GMV is not necessarily revenue.",
+    "text": "GMV là tổng giá trị giao dịch theo định nghĩa nền tảng, take rate là frac(Phí liên quan;GMV). Không coi GMV là revenue.|GMV is total transaction value under the platform definition; take rate is frac(RelevantFees;GMV). GMV is not necessarily revenue.",
     "example": "GMV $1m × 8% = $80k commission.|GMV $1m × 8% = $80k commission.",
     "related": [
       "contribution-margin",
@@ -2413,7 +2413,7 @@ window.CFA_CONCEPT_DEPTH=[
     "lesson": "supply-demand",
     "id": "cross-income-elasticity",
     "title": "Cross-price and income elasticity · Co giãn chéo và thu nhập|Cross-price and income elasticity",
-    "text": "Cross-price=%Δquantity A/%Δprice B; dương thường substitutes, âm complements. Income elasticity=%Δquantity/%Δincome.|Cross-price=%Δquantity A/%Δprice B; positive often substitutes, negative complements. Income elasticity=%Δquantity/%Δincome.",
+    "text": "Cross-price=frac(%Δquantity A;%Δprice B); dương thường substitutes, âm complements. Income elasticity=frac(%Δquantity;%Δincome).|Cross-price=frac(%Δquantity A;%Δprice B); positive often substitutes, negative complements. Income elasticity=frac(%Δquantity;%Δincome).",
     "example": "Rival price +10%, demand A +5%: cross elasticity0.5, ceteris paribus.|Rival price +10%, demand A +5%: cross elasticity0.5, ceteris paribus.",
     "related": [
       "elasticity-margin",
@@ -3083,7 +3083,7 @@ window.CFA_CONCEPT_DEPTH=[
     "lesson": "liquidity-stress",
     "id": "haircut",
     "title": "Collateral haircut · Khấu trừ tài sản bảo đảm|Collateral haircut",
-    "text": "Haircut giảm collateral value được công nhận. Tăng haircut có thể gây margin call dù giá không đổi. Nếu collateral market value V và haircut h, recognized collateral=V(1−h). Với requirement C, giá trị cần thế chấp=C/(1−h) khi h<1. Haircut khác LTV, margin requirement và loss given default; eligibility, FX mismatch, concentration limits và liquidation costs cũng ảnh hưởng.|Haircut reduces recognized collateral value. Rising haircut may trigger margin calls at unchanged price. For market value V and haircut h, recognized collateral=V(1−h). To meet requirement C, pledged value=C/(1−h) for h<1. Haircut differs from LTV, margin requirement and LGD; eligibility, currency mismatch, concentration limits and liquidation costs also matter.",
+    "text": "Haircut giảm collateral value được công nhận. Tăng haircut có thể gây margin call dù giá không đổi. Nếu collateral market value V và haircut h, recognized collateral=V(1−h). Với requirement C, giá trị cần thế chấp=frac(C;1−h) khi h<1. Haircut khác LTV, margin requirement và loss given default; eligibility, FX mismatch, concentration limits và liquidation costs cũng ảnh hưởng.|Haircut reduces recognized collateral value. Rising haircut may trigger margin calls at unchanged price. For market value V and haircut h, recognized collateral=V(1−h). To meet requirement C, pledged value=frac(C;1−h) for h<1. Haircut differs from LTV, margin requirement and LGD; eligibility, currency mismatch, concentration limits and liquidation costs also matter.",
     "example": "Collateral100, haircut10%: eligible90; haircut20%:80; requirement90 implies shortfall10.|Collateral100, haircut10%: eligible90; haircut20%:80; requirement90 implies shortfall10.",
     "related": [
       "liquidity-waterfall",
@@ -3173,7 +3173,7 @@ window.CFA_CONCEPT_DEPTH=[
     "lesson": "pm-path",
     "id": "vwap-twap",
     "title": "VWAP and TWAP execution benchmarks · Giá bình quân theo khối lượng và thời gian|VWAP and TWAP execution benchmarks",
-    "text": "VWAP=Σprice×volume/Σvolume; TWAP average giá theo time convention. Không đo missed trades như implementation shortfall.|VWAP=sum price×volume/sum volume; TWAP averages prices by time convention. Neither measures missed trades like implementation shortfall.",
+    "text": "VWAP=frac(Σprice×volume;Σvolume); TWAP average giá theo time convention. Không đo missed trades như implementation shortfall.|VWAP=frac(Σprice×volume;Σvolume); TWAP averages prices by time convention. Neither measures missed trades like implementation shortfall.",
     "example": "100 shares at10, 300 at12: VWAP11.5; equal-time TWAP11 for equally spaced observations.|100 shares at10, 300 at12: VWAP11.5; equal-time TWAP11 for equally spaced observations.",
     "related": [
       "trade-execution",
@@ -4288,7 +4288,7 @@ window.CFA_CONCEPT_DEPTH=[
     "lesson": "tvm",
     "id": "present-future-value",
     "title": "Present value & future value · Hiện giá và giá trị tương lai|Present value & future value",
-    "text": "PV chiết khấu dòng tiền về ngày định giá; FV tích lũy đến ngày tương lai. PV=FV/(1+r)^n với r hiệu dụng mỗi kỳ, n số kỳ. Đồng bộ risk, currency, inflation và timing. Nhiều cash flows chiết khấu từng khoản.|PV discounts cash flows to a valuation date; FV compounds to a future date. PV=FV/(1+r)^n where r is effective periodic rate, n periods. Match risk, currency, inflation and timing. Discount multiple flows individually.",
+    "text": "PV chiết khấu dòng tiền về ngày định giá; FV tích lũy đến ngày tương lai. PV=frac(FV;(1+r)^n) với r hiệu dụng mỗi kỳ, n số kỳ. Đồng bộ risk, currency, inflation và timing. Nhiều cash flows chiết khấu từng khoản.|PV discounts cash flows to a valuation date; FV compounds to a future date. PV=frac(FV;(1+r)^n) where r is effective periodic rate, n periods. Match risk, currency, inflation and timing. Discount multiple flows individually.",
     "preview": "PV chiết khấu dòng tiền về ngày định giá; FV tích lũy đến ngày tương lai.|PV discounts cash flows to a valuation date; FV compounds to a future date.",
     "example": "121 sau 2 năm, r10%/năm: PV100; nếu r0 thì PV121.|121 in two years at 10% annually: PV100; at zero rate PV121.",
     "aliases": [
@@ -4460,7 +4460,7 @@ window.CFA_CONCEPT_DEPTH=[
     "lesson": "framework",
     "id": "liquidity-solvency",
     "title": "Liquidity vs solvency ratios · Thanh khoản và khả năng thanh toán dài hạn|Liquidity vs solvency ratios",
-    "text": "Liquidity xét khả năng trả ngắn hạn; solvency xét nghĩa vụ và cơ cấu vốn dài hạn. Current ratio=CA/CL, quick ratio loại các khoản kém thanh khoản theo định nghĩa. Interest coverage không thay lịch đáo hạn; ratio không bảo đảm cash đúng ngày.|Liquidity assesses near-term payment capacity; solvency assesses longer-term obligations and capital structure. Current ratio=CA/CL; quick ratio excludes less-liquid items under its definition. Interest coverage does not replace maturity schedules; ratios do not guarantee cash timing.",
+    "text": "Liquidity xét khả năng trả ngắn hạn; solvency xét nghĩa vụ và cơ cấu vốn dài hạn. Current ratio=frac(CA;CL), quick ratio loại các khoản kém thanh khoản theo định nghĩa. Interest coverage không thay lịch đáo hạn; ratio không bảo đảm cash đúng ngày.|Liquidity assesses near-term payment capacity; solvency assesses longer-term obligations and capital structure. Current ratio=frac(CA;CL); quick ratio excludes less-liquid items under its definition. Interest coverage does not replace maturity schedules; ratios do not guarantee cash timing.",
     "preview": "Liquidity xét khả năng trả ngắn hạn; solvency xét nghĩa vụ và cơ cấu vốn dài hạn.|Liquidity assesses near-term payment capacity; solvency assesses longer-term obligations and capital structure.",
     "example": "CA150, CL100, inventory80, quick assets70: current1.5×, quick0.7×.|CA150, CL100, inventory80, quick assets70: current1.5×, quick0.7×.",
     "aliases": [
