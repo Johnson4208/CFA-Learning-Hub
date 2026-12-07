@@ -10721,7 +10721,7 @@ window.CFA_CONCEPT_DEPTH=[
     "lesson": "revenue-tax",
     "id": "fsa-distinct-obligation",
     "title": "Distinct performance obligation · Nghĩa vụ riêng|Distinct performance obligation",
-    "preview": "Promise separately beneficial và identifiable.|Separately beneficial and identifiable promise.",
+    "preview": "Khách hàng có thể hưởng lợi từ hàng hóa/dịch vụ riêng hoặc cùng nguồn lực sẵn có, và lời hứa phải có thể phân biệt trong bối cảnh hợp đồng. Dịch vụ tích hợp đáng kể có thể khiến các thành phần không distinct.|A good or service is distinct only if the customer can benefit from it alone or with readily available resources and the promise is separately identifiable in the contract. Significant integration can prevent separate identification.",
     "text": "Promise separately beneficial và identifiable.|Separately beneficial and identifiable promise.",
     "example": "Máy và support.|Device and support.",
     "aliases": [
@@ -10813,7 +10813,7 @@ window.CFA_CONCEPT_DEPTH=[
     "lesson": "revenue-tax",
     "id": "fsa-over-time",
     "title": "Over-time recognition · Ghi theo thời gian|Over-time recognition",
-    "preview": "Một trong các tiêu chí over time phải thỏa.|One of the over-time criteria must be met.",
+    "preview": "Ghi nhận theo thời gian nếu khách hàng đồng thời nhận và tiêu thụ lợi ích, kiểm soát tài sản đang hình thành, hoặc tài sản không có công dụng thay thế và doanh nghiệp có quyền thanh toán có hiệu lực cho phần đã thực hiện.|Recognize over time if the customer simultaneously receives and consumes benefits, controls the asset as created, or the asset has no alternative use and the entity has an enforceable right to payment for performance to date.",
     "text": "Một trong các tiêu chí over time phải thỏa.|One of the over-time criteria must be met.",
     "example": "Support mỗi tháng.|Monthly support.",
     "aliases": [
@@ -10859,7 +10859,7 @@ window.CFA_CONCEPT_DEPTH=[
     "lesson": "revenue-tax",
     "id": "fsa-cost-to-cost",
     "title": "Cost-to-cost method · Phương pháp chi phí tiến độ|Cost-to-cost method",
-    "preview": "Eligible incurred cost chia expected total eligible cost nếu phù hợp progress.|Eligible incurred cost divided by expected eligible cost when faithful to progress.",
+    "preview": "Tiến độ = frac(EligibleCostsIncurred;TotalExpectedEligibleCosts). Chỉ dùng nếu phản ánh trung thực việc chuyển giao; loại chi phí bất thường không phản ánh tiến độ và điều chỉnh vật liệu chưa lắp đặt khi cần.|Progress = frac(EligibleCostsIncurred;TotalExpectedEligibleCosts). Use only when it faithfully depicts transfer; exclude abnormal costs that do not reflect progress and adjust for uninstalled materials when required.",
     "text": "Eligible incurred cost chia expected total eligible cost nếu phù hợp progress.|Eligible incurred cost divided by expected eligible cost when faithful to progress.",
     "example": "200/800=25%.|200/800=25%.",
     "aliases": [
@@ -10881,7 +10881,7 @@ window.CFA_CONCEPT_DEPTH=[
     "lesson": "revenue-tax",
     "id": "fsa-catch-up",
     "title": "Cumulative catch-up · Điều chỉnh lũy kế|Cumulative catch-up",
-    "preview": "Cumulative revenue mới trừ đã ghi.|Revised cumulative revenue less previously recognized.",
+    "preview": "Doanh thu điều chỉnh lũy kế = doanh thu lũy kế theo ước tính mới trừ doanh thu đã ghi nhận. Áp dụng khi thay đổi ước tính tiến độ hoặc giá giao dịch liên quan đến nghĩa vụ đã thực hiện; sửa đổi hợp đồng có thể có cách xử lý khác.|Cumulative catch-up revenue equals revised cumulative revenue less revenue previously recognized. Applies to relevant changes in progress or transaction-price estimates for performance already delivered; contract modifications can require different treatment.",
     "text": "Cumulative revenue mới trừ đã ghi.|Revised cumulative revenue less previously recognized.",
     "example": "400−250=150.|400−250=150.",
     "aliases": [
@@ -10903,7 +10903,7 @@ window.CFA_CONCEPT_DEPTH=[
     "lesson": "revenue-tax",
     "id": "fsa-variable-constraint",
     "title": "Variable consideration constraint · Giới hạn giá biến đổi|Variable consideration constraint",
-    "preview": "Giới hạn số ghi nhận để tránh significant reversal theo chuẩn.|Limit recognized amounts under significant-reversal requirements.",
+    "preview": "IFRS 15 chỉ đưa đối giá biến đổi vào giá giao dịch trong phạm vi rất có khả năng không xảy ra đảo ngược đáng kể doanh thu lũy kế khi bất định được giải quyết. ASC 606 dùng ngưỡng probable theo US GAAP.|IFRS 15 includes variable consideration only to the extent it is highly probable that a significant reversal of cumulative revenue will not occur when uncertainty resolves. ASC 606 uses the US GAAP probable threshold.",
     "text": "Giới hạn số ghi nhận để tránh significant reversal theo chuẩn.|Limit recognized amounts under significant-reversal requirements.",
     "example": "Không ghi bonus chưa đủ điều kiện.|Exclude insufficiently certain bonus.",
     "aliases": [
@@ -11016,7 +11016,7 @@ window.CFA_CONCEPT_DEPTH=[
     "lesson": "revenue-tax",
     "id": "fsa-bill-hold",
     "title": "Bill-and-hold · Xuất hóa đơn giữ hàng|Bill-and-hold",
-    "preview": "Recognition trước delivery chỉ khi đủ điều kiện đặc thù và transfer control.|Recognition before delivery only with control transfer and specific criteria.",
+    "preview": "Ngoài chuyển quyền kiểm soát, lý do giữ hàng phải thực chất, hàng được xác định riêng cho khách, sẵn sàng giao và người bán không thể sử dụng hoặc chuyển cho khách khác.|Beyond transfer of control, the reason for holding goods must be substantive, goods separately identified for the customer and ready for transfer, and the seller unable to use or redirect them.",
     "text": "Recognition trước delivery chỉ khi đủ điều kiện đặc thù và transfer control.|Recognition before delivery only with control transfer and specific criteria.",
     "example": "Hàng ready, không redirect.|Ready goods cannot be redirected.",
     "aliases": [
@@ -11197,7 +11197,7 @@ window.CFA_CONCEPT_DEPTH=[
     "lesson": "revenue-tax",
     "id": "fsa-basic-eps",
     "title": "Basic EPS · EPS cơ bản|Basic EPS",
-    "preview": "Ordinary-holder earnings chia weighted shares.|Ordinary-holder earnings divided by weighted shares.",
+    "preview": "EPS cơ bản = frac(ProfitAttributableToOrdinaryShareholders;WeightedAverageOrdinaryShares). Dùng lợi nhuận thuộc cổ đông phổ thông công ty mẹ, điều chỉnh cổ tức ưu đãi phù hợp; không dùng số cổ phiếu cuối kỳ.|Basic EPS = frac(ProfitAttributableToOrdinaryShareholders;WeightedAverageOrdinaryShares). Use earnings attributable to ordinary equity holders of the parent, with appropriate preference dividend adjustments; do not use ending shares.",
     "text": "Ordinary-holder earnings chia weighted shares.|Ordinary-holder earnings divided by weighted shares.",
     "example": "110/125=.88.|110/125=.88.",
     "aliases": [
@@ -11288,7 +11288,7 @@ window.CFA_CONCEPT_DEPTH=[
     "lesson": "revenue-tax",
     "id": "fsa-if-converted",
     "title": "If-converted method · Giả định chuyển đổi|If-converted method",
-    "preview": "Adjust earnings và shares nếu conversion, test dilution.|Adjust earnings and shares assuming conversion, test dilution.",
+    "preview": "Giả định chuyển đổi từ đầu kỳ hoặc ngày phát hành nếu muộn hơn; cộng lại chi phí lãi sau thuế và các điều chỉnh thu nhập liên quan, tăng số cổ phiếu theo thời gian. Chỉ đưa vào nếu pha loãng.|Assume conversion at the beginning of the period or issuance date if later; add back after-tax interest and other relevant earnings adjustments and time-weight incremental shares. Include only if dilutive.",
     "text": "Adjust earnings và shares nếu conversion, test dilution.|Adjust earnings and shares assuming conversion, test dilution.",
     "example": "107.5/60=1.7917.|107.5/60=1.7917.",
     "aliases": [
@@ -11310,7 +11310,7 @@ window.CFA_CONCEPT_DEPTH=[
     "lesson": "revenue-tax",
     "id": "fsa-treasury-stock-method",
     "title": "Treasury stock method · Phương pháp cổ phiếu quỹ|Treasury stock method",
-    "preview": "Assume exercise và repurchase theo average price.|Assume exercise and repurchase at average price.",
+    "preview": "Với quyền chọn thông thường, cổ phiếu tăng thêm = số quyền chọn − số cổ phiếu có thể mua lại bằng tiền thực hiện theo giá thị trường bình quân. Không đưa quyền chọn chống pha loãng vào EPS pha loãng; các khoản thanh toán dựa trên cổ phiếu có thể cần điều chỉnh thêm.|For ordinary options, incremental shares equal options less shares repurchased using exercise proceeds at the average market price. Exclude antidilutive options; share-based payment arrangements can require additional adjustments.",
     "text": "Assume exercise và repurchase theo average price.|Assume exercise and repurchase at average price.",
     "example": "10−60/10=4.|10−60/10=4.",
     "aliases": [
@@ -11332,7 +11332,7 @@ window.CFA_CONCEPT_DEPTH=[
     "lesson": "revenue-tax",
     "id": "fsa-antidilutive",
     "title": "Antidilutive securities · Chống pha loãng|Antidilutive securities",
-    "preview": "Tăng control EPS hoặc giảm độ lớn loss/share; loại.|Increase control EPS or reduce loss-per-share magnitude; exclude.",
+    "preview": "Công cụ chống pha loãng nếu làm tăng EPS hoặc giảm lỗ trên mỗi cổ phiếu dựa trên lợi nhuận từ hoạt động liên tục thuộc cổ đông phổ thông. Loại khỏi EPS pha loãng.|An instrument is antidilutive if it increases EPS or decreases loss per share based on continuing operations attributable to ordinary equity holders. Exclude it from diluted EPS.",
     "text": "Tăng control EPS hoặc giảm độ lớn loss/share; loại.|Increase control EPS or reduce loss-per-share magnitude; exclude.",
     "example": "3.75 incremental so EPS 2.|3.75 incremental versus EPS 2.",
     "aliases": [
