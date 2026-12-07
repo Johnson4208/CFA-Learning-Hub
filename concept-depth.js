@@ -31,6 +31,9 @@ window.CFA_CONCEPT_DEPTH=[
     "title": "Fixed assets in exchange for stock · Góp tài sản đổi cổ phần|Fixed assets in exchange for stock · Noncash share issue",
     "text": "Doanh nghiệp nhận PPE hoặc tài sản phi tiền mặt để đổi lấy cổ phần của chính mình. Kiểm tra điều kiện ghi nhận tài sản, cơ sở đo lường và chuẩn mực áp dụng; giao dịch hàng hóa/dịch vụ thuộc IFRS 2 phải dùng quy tắc đo lường tương ứng. Không mặc định mệnh giá bằng giá trị tài sản. Không có cash flow tại ngày trao đổi.|A company receives PPE or other noncash assets in exchange for its own shares. Check asset recognition, measurement basis and applicable standard; goods/services within IFRS 2 follow its measurement rules. Do not assume par value measures the asset. There is no cash flow on exchange.",
     "example": "Giả sử máy ghi nhận $50.000 đổi 5.000 shares mệnh giá $1: Dr PPE $50.000; Cr Share capital $5.000; Cr Share premium $45.000. A +50.000, E +50.000, cash không đổi; khấu hao sau khi sẵn sàng sử dụng.|Assume equipment recognized at $50,000 for 5,000 $1-par shares: Dr PPE $50,000; Cr Share capital $5,000; Cr Share premium $45,000. A and E +50,000, cash unchanged; depreciate when available for use.",
+    "visual": "assets/concepts/noncash-share-issue.webp?v=20261207-visual1",
+    "visualAlt": "Sơ đồ giao dịch phi tiền mặt: công ty nhận thiết bị $50.000 và phát hành 5.000 cổ phần, phân bổ equity thành share capital và share premium.|Noncash share issue diagram: the company receives $50,000 equipment and issues 5,000 shares, splitting equity into share capital and share premium.",
+    "visualCaption": "Cùng một ví dụ $50.000 / 5.000 cổ phần được nối từ giao dịch, bút toán, bảng cân đối đến cash flow.|The same $50,000 / 5,000-share example connected from the transaction and journal entry through the balance sheet and cash flow statement.",
     "related": [
       "contributed-capital",
       "noncash-financing",
