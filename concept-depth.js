@@ -1264,7 +1264,7 @@ window.CFA_CONCEPT_DEPTH=[
     "lesson": "spot-curve",
     "id": "curve-forward",
     "title": "Spot, par & implied forward rates|Spot, par & implied forward rates",
-    "text": "Spot discount một maturity, par yield khiến coupon bond giá par, implied forward từ spot no-arbitrage. Forward không dự báo chắc future spot.|Spot discounts maturity, par yield prices coupon bond at par, implied forward derives from spots under no-arbitrage. Not certain forecast.",
+    "text": "Spot rate chiết khấu dòng tiền tại kỳ hạn tương ứng; par yield là coupon rate khiến giá bằng mệnh giá. Với lãi suất hiệu dụng năm, forward một năm từ năm 1 đến 2: 1+f = frac((1+s₂)²;1+s₁). Forward là mức hàm ý từ giá hiện tại, không phải dự báo chắc chắn.|Spot rates discount cash flows at their respective maturities; par yield is the coupon rate pricing a bond at par. With annual effective rates, the one-year forward from year 1 to 2 satisfies 1+f = frac((1+s₂)²;1+s₁). Forward rates are price-implied, not certain forecasts.",
     "example": "s1=4%,s2=5%: forward năm2=1.05²/1.04−1≈6,01%.|s1=4%,s2=5%: second-year forward≈6.01%.",
     "related": [
       "discount-rate",
@@ -1291,7 +1291,7 @@ window.CFA_CONCEPT_DEPTH=[
     "lesson": "duration-convexity",
     "id": "key-rate-duration",
     "title": "Modified, effective & key-rate duration|Modified, effective & key-rate duration",
-    "text": "Modified cho fixed cash flows; effective repricing khi curve/option thay đổi; key-rate từng nút curve. DV01 dollar sensitivity mỗi bp theo sign convention.|Modified for fixed flows; effective reprices with curve/option changes; key-rate isolates curve nodes. DV01 dollar sensitivity per bp under sign convention.",
+    "text": "Modified duration đo độ nhạy theo yield khi dòng tiền cố định; effective duration dùng giá tái định giá khi đường cong dịch chuyển và dòng tiền có thể đổi. Effective duration = frac(VDown−VUp;2×VBase×YieldShock). Key-rate duration dịch chuyển một nút kỳ hạn theo quy ước nội suy; tổng các KRD xấp xỉ parallel duration nếu cú sốc nhất quán.|Modified duration measures yield sensitivity for fixed cash flows; effective duration reprices when curves shift and cash flows may change. Effective duration = frac(VDown−VUp;2×VBase×YieldShock). Key-rate duration shocks one maturity node under an interpolation convention; summed KRDs approximate parallel duration for consistent shocks.",
     "example": "Hai bonds D5 nhưng nhạy 2y/10y: steepening gây P&L khác; hedge theo key-rate.|Two bonds D5 but 2y/10y exposure: steepening gives different P&L; hedge key rates.",
     "related": [
       "curve-forward",
@@ -1313,7 +1313,7 @@ window.CFA_CONCEPT_DEPTH=[
     "lesson": "credit",
     "id": "expected-loss",
     "title": "PD, LGD, EAD & expected credit loss|PD, LGD, EAD & expected credit loss",
-    "text": "PD horizon, LGD loss conditional, EAD exposure tại default. PD×LGD×EAD là đơn giản; IFRS9 ECL gồm probability weighting/time value và staging.|PD horizon, LGD conditional loss, EAD at default. PD×LGD×EAD simplified; IFRS9 ECL includes probability weighting/time value and staging.",
+    "text": "Expected loss đơn giản = PD×LGD×EAD, với PD cùng kỳ hạn, LGD là tỷ lệ tổn thất có điều kiện vỡ nợ và EAD là dư nợ tại vỡ nợ. Ví dụ 2%×40%×100 triệu=0,8 triệu. Không phải unexpected loss hay vốn kinh tế; IFRS 9 ECL còn cần chiết khấu và xác suất theo kịch bản.|Simplified expected loss = PD×LGD×EAD, with horizon-matched PD, conditional loss fraction LGD and exposure at default EAD. Example: 2%×40%×100 million=0.8 million. Not unexpected loss or economic capital; IFRS 9 ECL also requires discounting and scenario weighting.",
     "example": "EAD1m,PD4%,recovery40%: EL24k; LGD80% stress→32k ở PD cố định; test joint stress.|EAD1m,PD4%,recovery40%: EL24k; stress LGD80%→32k at fixed PD; test joint stress.",
     "related": [
       "conditional-probability",
@@ -1357,7 +1357,7 @@ window.CFA_CONCEPT_DEPTH=[
     "lesson": "portfolio-hedge",
     "id": "immunization",
     "title": "Immunization, dollar duration & convexity|Immunization, dollar duration & convexity",
-    "text": "Immunization cần PV đủ, dollar-duration match, convexity và timing; duration bằng nhau không đủ nếu A≠L. Rebalance và stress basis/margin.|Immunization needs sufficient PV, dollar-duration match, convexity and timing; equal duration insufficient if A≠L. Rebalance and stress basis/margin.",
+    "text": "Để miễn nhiễm trước dịch chuyển lãi suất nhỏ song song, cần giá trị tài sản đủ trang trải nợ và dollar duration tài sản khớp dollar duration nợ; với PV bằng nhau điều này tương đương duration bằng nhau. Xem xét convexity, thời điểm dòng tiền, rủi ro tín dụng và tái cân bằng. Không bảo đảm trước mọi thay đổi đường cong.|Immunization against small parallel rate shifts requires sufficient asset PV and matched asset/liability dollar duration; with equal PVs this implies equal durations. Consider convexity, cash-flow timing, credit risk and rebalancing. It does not guarantee protection against all curve changes.",
     "example": "A9m D10, L10m D9: dollar duration cùng90m-year nhưng funded ratio90%, chưa đủ tài trợ.|A9m D10, L10m D9: both dollar duration90m-year, funding ratio90%, still underfunded.",
     "related": [
       "key-rate-duration",
@@ -1400,7 +1400,7 @@ window.CFA_CONCEPT_DEPTH=[
     "lesson": "forwards-futures",
     "id": "forward-value-basis",
     "title": "Forward price vs value & futures margin|Forward price vs value & futures margin",
-    "text": "Delivery price làm forward initial value thường0; contract value sau đó dựa forward mới và discount. Futures mark-to-market/margin tạo cash flows và có thể khác forward price.|Delivery price makes initial forward value typically zero; subsequent value depends on new forward and discount. Futures marking/margin creates cash flows and price may differ.",
+    "text": "Forward price F₀ là giá giao hàng khiến hợp đồng mới thường có giá trị 0. Với long forward hiện hữu, giá trị tại t = discount factor đến T × (Fₜ−K), khi hai hợp đồng cùng tài sản, ngày giao và điều kiện thanh toán. Short có dấu ngược. Futures được thanh toán biến động giá định kỳ, nên giá có thể khác forward.|Forward price F₀ is the delivery price generally making a new contract worth zero. An existing long forward at t is worth the discount factor to T times (Fₜ−K), for matching underlying, delivery date and settlement terms. Short value has opposite sign. Futures variation margin settles price changes periodically, so futures prices may differ.",
     "example": "Long K100, new forward110, còn1y r5%: value9,52/unit, không110; futures có interim margin.|Long K100, new forward110, one year r5%: value9.52/unit, not110; futures have interim margin.",
     "related": [
       "fx-parity",
@@ -1424,7 +1424,7 @@ window.CFA_CONCEPT_DEPTH=[
     "lesson": "options-greeks",
     "id": "option-greeks",
     "title": "Delta, gamma, vega & theta|Delta, gamma, vega & theta",
-    "text": "Delta đạo hàm theo underlying, gamma theo delta, vega theo volatility, theta theo thời gian. Dấu/đơn vị theo convention và position; hedge local.|Delta derivative to underlying, gamma derivative of delta, vega to volatility, theta to time. Signs/units depend on convention and position; hedge local.",
+    "text": "Delta=∂V/∂S; gamma=∂²V/∂S²; vega=∂V/∂σ; theta thường là ∂V/∂t theo thời gian lịch. Vega có thể báo theo một điểm phần trăm volatility, theta theo ngày hoặc năm. Delta hedge chỉ trung hòa biến động nhỏ tại thời điểm hiện tại; gamma và biến động volatility vẫn tạo rủi ro.|Delta=∂V/∂S; gamma=∂²V/∂S²; vega=∂V/∂σ; theta commonly means ∂V/∂t in calendar time. Vega may be quoted per volatility percentage point and theta per day or year. Delta hedging neutralizes small local moves only; gamma and volatility changes remain risks.",
     "example": "Long call delta.6 gamma.04, stock +2: delta≈.68; hedge contract100 cần chỉnh từ60 lên68 shares.|Long call delta.6 gamma.04, stock +2: delta≈.68; 100-share contract hedge adjusts60 to68 shares.",
     "related": [
       "replication",
@@ -1447,7 +1447,7 @@ window.CFA_CONCEPT_DEPTH=[
     "lesson": "swaps",
     "id": "swap-curves",
     "title": "Swap fixed/floating legs & discount curves|Swap fixed/floating legs & discount curves",
-    "text": "Plain vanilla IRS trao đổi lãi trên notional, thường không principal; project floating và discount với curves/collateral thích hợp. Notional khác exposure.|Plain vanilla IRS exchanges interest on notional, usually not principal; project floating and discount with appropriate curves/collateral. Notional differs from exposure.",
+    "text": "Plain vanilla interest rate swap trao đổi lãi cố định và thả nổi trên notional, thường không trao đổi gốc. Giá trị bên nhận cố định = PV fixed leg − PV floating leg. Par swap rate = frac(PVFloatingLeg;Notional×DiscountedAccrualSum). Dùng đường cong dự phóng và chiết khấu phù hợp collateral; notional không phải giá trị thị trường.|A plain vanilla interest rate swap exchanges fixed and floating interest on notional, usually without principal exchange. Receive-fixed value equals PV fixed leg less PV floating leg. Par swap rate = frac(PVFloatingLeg;Notional×DiscountedAccrualSum). Use projection and discount curves consistent with collateral; notional is not market value.",
     "example": "Pay4%, receive5%, notional10m, accrual.25: net receipt25k kỳ này, không total value.|Pay4%, receive5%, notional10m, accrual.25: net receipt25k this period, not total value.",
     "related": [
       "curve-forward",
@@ -2858,7 +2858,7 @@ window.CFA_CONCEPT_DEPTH=[
     "lesson": "forwards-futures",
     "id": "cost-of-carry",
     "title": "Cost of carry and convenience yield · Chi phí nắm giữ và lợi ích sở hữu|Cost of carry and convenience yield",
-    "text": "Carry gồm financing/storage trừ income/benefits; convenience yield là lợi ích giữ vật chất, không nhất thiết cash. Model cần tradability.|Carry includes financing/storage less income/benefits; convenience yield is physical holding benefit, not necessarily cash. Model needs tradability.",
+    "text": "Với tài sản đầu tư giao dịch được, lãi suất liên tục r và dividend yield q không đổi, F₀=S₀×exp((r−q)T). Với hàng hóa có chi phí lưu kho tỷ lệ u và convenience yield y, mô hình carry thường dùng r+u−y. Convenience yield không nhất thiết là dòng tiền giao dịch được; hạn chế bán khống và lưu kho có thể ngăn arbitrage.|For a tradable investment asset with constant continuous rate r and dividend yield q, F₀=S₀×exp((r−q)T). A commodity carry model with proportional storage cost u and convenience yield y commonly uses r+u−y. Convenience yield need not be a tradable cash flow; short-sale and storage constraints can limit arbitrage.",
     "example": "Spot100, continuous r5%, storage2%, convenience3%, T1: F≈104.08.|Spot100, continuous r5%, storage2%, convenience3%, T1: F≈104.08.",
     "related": [
       "forward-value-basis",
