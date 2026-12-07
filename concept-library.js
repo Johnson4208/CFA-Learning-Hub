@@ -52,14 +52,22 @@ function expressionPart(raw){
 function expressionBox(raw){
  return '<span role="math" style="display:flex;justify-content:flex-start;justify-content:safe center;box-sizing:border-box;border:1px solid #9ca3af;border-radius:8px;padding:14px 12px;margin:12px 0;max-width:100%;overflow-x:auto"><span style="text-align:center;line-height:1.8;min-width:max-content;flex:0 0 auto">'+expressionPart(raw)+'</span></span>';
 }
-function M(s){
- const raw=String(T(s)??'');
- let out='',last=0;
- for(const m of raw.matchAll(/\[\[math:([\s\S]*?)\]\]/g)){
-  out+=legacyMath(raw.slice(last,m.index))+expressionBox(m[1]);last=m.index+m[0].length;
- }
- return out+legacyMath(raw.slice(last));
+/* Explicit aliases for verified slash expressions in imported course sections. */
+const legacySlashRules=new Map([["coverage=(CFO+interest paid+taxes paid)/interest paid","coverage=frac(CFO+InterestPaid+TaxesPaid;InterestPaid)"],["turnover=revenue/average accounting WC","turnover=frac(Revenue;AverageAccountingWC)"],["ratio=(NI−CFO)/average total assets","ratio=frac(NI−CFO;AverageTotalAssets)"],["turnover=purchases/average trade AP","turnover=frac(Purchases;AverageTradeAP)"],["return=(1+nominal)/(1+inflation)−1","return=frac(1+nominal;1+inflation)−1"],["turnover=revenue/average trade AR","turnover=frac(Revenue;AverageTradeAR)"],["df=(a+b)²/[a²/(n₁−1)+b²/(n₂−1)]","df=frac((a+b)²;frac(a²;n₁−1)+frac(b²;n₂−1))"],["turnover=COGS/average inventory","turnover=frac(COGS;AverageInventory)"],["rate=cash income taxes paid/PBT","rate=frac(CashIncomeTaxesPaid;PBT)"],["ΔQ/average Q chia ΔP/average P","frac(frac(ΔQ;AverageQ);frac(ΔP;AverageP))"],["ETR=total P/L tax expense/PBT","ETR=frac(TotalPLTaxExpense;PBT)"],["RMSE=sqrt(mean squared error)","RMSE=sqrt(MeanSquaredError)"],["DIO=days in period/turnover","DIO=frac(DaysInPeriod;Turnover)"],["index=Σ(P×shares)/divisor","index=frac(Σ(P×shares);divisor)"],["Ed=(−20/90)/(2/11)=−1.222","Ed=frac(frac(−20;90);frac(2;11))≈−1.222"],["probability=P(A∩B)/P(B)","probability=frac(P(A∩B);P(B))"],["coverage=CFO/total debt","coverage=frac(CFO;TotalDebt)"],["(−20/90)/(2/11)=−1.222","frac(frac(−20;90);frac(2;11))≈−1.222"],["return=(1+HPR)^(1/T)−1","return=pow((1+HPR);frac(1;T))−1"],["Skewness=E[(X−μ)^3]/σ³","Skewness=frac(E[(X−μ)³];σ³)"],["kurtosis=E[(X−μ)^4]/σ⁴","kurtosis=frac(E[(X−μ)⁴];σ⁴)"],["Correlation=Cov/(σAσB)","Correlation=frac(Cov;σAσB)"],["E=rowTotal×colTotal/N","E=frac(RowTotal×ColTotal;N)"],["CAGR=(V_T/V₀)^(1/T)−1","CAGR=pow(frac(V_T;V₀);frac(1;T))−1"],["rho=1−6Σd²/[n(n²−1)]","rho=1−frac(6Σd²;n(n²−1))"],["precision=TP/(TP+FP)","precision=frac(TP;TP+FP)"],["index=X_t/X_base×100","index=frac(X_t;X_base)×100"],["MR=dTR/dQ=P+Q×dP/dQ","MR=frac(dTR;dQ)=P+Q×frac(dP;dQ)"],["PV=C[1−(1+r)^−n]/r","PV=C×frac(1−pow((1+r);−n);r)"],["t=r√((n−2)/(1−r²))","t=r×sqrt(frac(n−2;1−r²))"],["wGMV=Σ⁻¹1/(1ᵀΣ⁻¹1)","wGMV=frac(Σ⁻¹1;1ᵀΣ⁻¹1)"],["wA=(μt−μB)/(μA−μB)","wA=frac(μt−μB;μA−μB)"],["accuracy=(TP+TN)/N","accuracy=frac(TP+TN;N)"],["sqrt(250/4)=7,9057","sqrt(frac(250;4))≈7.9057"],["sqrt(250/4)=7.9057","sqrt(frac(250;4))≈7.9057"],["PV=Σ CFₜ/(1+rₜ)^t","PV=Σfrac(CFₜ;pow((1+rₜ);t))"],["recall=TP/(TP+FN)","recall=frac(TP;TP+FN)"],["DIO=days/turnover","DIO=frac(Days;Turnover)"],["DSO=days/turnover","DSO=frac(Days;Turnover)"],["DPO=days/turnover","DPO=frac(Days;Turnover)"],["conversion=CFO/NI","conversion=frac(CFO;NI)"],["ATC=TC/Q=AFC+AVC","ATC=frac(TC;Q)=AFC+AVC"],["MC=dTC/dQ=dVC/dQ","MC=frac(dTC;dQ)=frac(dVC;dQ)"],["yield=(P₁−P₀)/P₀","yield=frac(P₁−P₀;P₀)"],["mean = n/Σ(1/xᵢ)","mean=frac(n;Σfrac(1;xᵢ))"],["index=ΣP/divisor","index=frac(ΣP;divisor)"],["CV=s/mean=2,2361","CV=frac(s;mean)≈2.2361"],["CV=s/mean=2.2361","CV=frac(s;mean)≈2.2361"],["Ed=(dQ/dP)×P/Q","Ed=frac(dQ;dP)×frac(P;Q)"],["SE=√(p(1−p)/N)","SE=sqrt(frac(p(1−p);N))"],["dQx/dPy×Py/Qx","frac(dQx;dPy)×frac(Py;Qx)"],["MR=P(1+1/Ed)","MR=P(1+frac(1;Ed))"],["yield = D/P₀","yield=frac(D;P₀)"],["t=4/(10/5)=2","t=frac(4;frac(10;5))=2"],["R_FX=S₁/S₀−1","R_FX=frac(S₁;S₀)−1"],["P₀=D₁/(k−g)","P₀=frac(D₁;k−g)"],["dQ/dI×I/Q","frac(dQ;dI)×frac(I;Q)"],["AR=TR/Q=P","AR=frac(TR;Q)=P"],["z=(x−μ)/σ","z=frac(x−μ;σ)"],["F=s1²/s2²","F=frac(s1²;s2²)"],["g=k−D₁/P₀","g=k−frac(D₁;P₀)"],["MP=ΔQ/ΔL","MP=frac(ΔQ;ΔL)"],["MC=w/MPL","MC=frac(w;MPL)"],["AFC=FC/Q","AFC=frac(FC;Q)"],["AVC=VC/Q","AVC=frac(VC;Q)"],["a=s₁²/n₁","a=frac(s₁²;n₁)"],["b=s₂²/n₂","b=frac(s₂²;n₂)"],["AP=Q/L","AP=frac(Q;L)"]]);
+const legacySlashPattern=new RegExp('(?<![\\p{L}\\p{N}_])(?:'+[...legacySlashRules.keys()].map(s=>s.replace(/[.*+?^${}()|[\]\\]/g,'\\$&')).join('|')+')(?![\\p{L}\\p{N}_])','gu');
+function explicitLegacySlash(raw){
+ return raw.split(/(\[\[math:[\s\S]*?\]\])/g).map((part,i)=>i%2?part:part.replace(legacySlashPattern,match=>'[[math:'+legacySlashRules.get(match)+']]')).join('');
 }
+function M(s){
+ const raw=explicitLegacySlash(String(T(s)??''));
+ let out='',last=0;
+ const prose=(part,afterBox)=>legacyMath(afterBox?part.replace(/^\s*[.,;](?=\s|$)\s*/, ''):part);
+ for(const m of raw.matchAll(/\[\[math:([\s\S]*?)\]\]/g)){
+  out+=prose(raw.slice(last,m.index),last>0)+expressionBox(m[1]);last=m.index+m[0].length;
+ }
+ return out+prose(raw.slice(last),last>0);
+}
+
 function legacyMath(raw){
  let out='',last=0;
  for(let i=raw.indexOf('frac(');i!==-1;i=raw.indexOf('frac(',i+5)){
