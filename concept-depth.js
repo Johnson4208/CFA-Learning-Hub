@@ -811,7 +811,7 @@ window.CFA_CONCEPT_DEPTH=[
     "lesson": "fx",
     "id": "fx-parity",
     "title": "Covered vs uncovered interest parity|Covered vs uncovered interest parity",
-    "text": "Covered parity liên hệ spot/forward/rates khi hedge trong no-arbitrage; uncovered là giả thuyết expected spot, không đảm bảo. Quote direction quyết định tỷ lệ.|Covered parity links spot/forward/rates under hedged no-arbitrage; uncovered is expected-spot hypothesis, not guarantee. Quote direction matters.",
+    "text": "Với S và F là nội tệ trên một đơn vị ngoại tệ, covered interest parity: F = S × frac(1+DomesticRate;1+ForeignRate), cùng kỳ hạn và lãi suất hiệu dụng, giả định không ma sát. Uncovered parity thay F bằng kỳ vọng spot tương lai theo giả thuyết, không phải điều kiện arbitrage chắc chắn.|For S and F quoted as domestic currency per foreign unit, covered interest parity: F = S × frac(1+DomesticRate;1+ForeignRate), with matched maturity and effective rates under frictionless assumptions. Uncovered parity replaces F with expected future spot as a hypothesis, not a guaranteed arbitrage condition.",
     "example": "7,20 nội tệ/USD, i nội tệ5%, USD3%: forward7,3398, không dự báo chắc spot tương lai.|7.20 domestic/USD, domestic5%, USD3%: forward7.3398, not guaranteed future spot.",
     "related": [
       "discount-rate",
@@ -2451,7 +2451,7 @@ window.CFA_CONCEPT_DEPTH=[
     "lesson": "business-cycle",
     "id": "output-gap",
     "title": "Output gap · Khoảng cách sản lượng|Output gap",
-    "text": "Actual GDP trừ potential GDP, thường chia potential. Potential là ước lượng; gap âm gợi ý slack, không quyết định inflation một mình.|Actual minus potential GDP, usually scaled by potential. Potential is estimated; negative gap suggests slack, not sufficient for inflation forecast.",
+    "text": "Output gap = frac(ActualRealGDP−PotentialRealGDP;PotentialRealGDP) × 100%. Âm biểu thị sản lượng dưới tiềm năng; dương có thể báo áp lực công suất. Potential GDP không quan sát trực tiếp và có thể bị điều chỉnh; không suy ra lạm phát chắc chắn.|Output gap = frac(ActualRealGDP−PotentialRealGDP;PotentialRealGDP) × 100%. Negative means output below potential; positive may indicate capacity pressure. Potential GDP is unobservable and revisable; inflation is not mechanically determined.",
     "example": "Actual980, potential1000: gap−2%.|Actual980, potential1000: gap−2%.",
     "related": [
       "credit-cycle",
@@ -18161,7 +18161,7 @@ window.CFA_CONCEPT_DEPTH=[
     "lesson": "market-structure",
     "id": "econ-own-price-elasticity",
     "title": "Own-price elasticity · Co giãn theo giá|Own-price elasticity",
-    "preview": "Độ nhạy % lượng cầu với % giá chính sản phẩm; signed thường âm.|Sensitivity of quantity demanded to own price; usually negative.",
+    "preview": "Độ co giãn điểm của cầu theo giá = (dQ/dP)×(P/Q), giữ các yếu tố khác không đổi. Thường âm; dùng trị tuyệt đối để phân loại: lớn hơn 1 co giãn, nhỏ hơn 1 kém co giãn. Không đồng nhất độ dốc với độ co giãn.|Point own-price demand elasticity = (dQ/dP)×(P/Q), holding other factors constant. Usually negative; classify using absolute magnitude: above one elastic, below one inelastic. Slope and elasticity are not identical.",
     "text": "Độ nhạy % lượng cầu với % giá chính sản phẩm; signed thường âm.|Sensitivity of quantity demanded to own price; usually negative.",
     "example": "Ed=−1.5.|Ed=−1.5.",
     "aliases": [
@@ -18183,7 +18183,7 @@ window.CFA_CONCEPT_DEPTH=[
     "lesson": "market-structure",
     "id": "econ-midpoint-elasticity",
     "title": "Midpoint elasticity · Co giãn trung điểm|Midpoint elasticity",
-    "preview": "Arc elasticity dùng average price và average quantity để tránh phụ thuộc hướng.|Arc elasticity uses average price and quantity to avoid direction dependence.",
+    "preview": "Độ co giãn cung đoạn = tỷ lệ thay đổi lượng tính trên lượng bình quân chia tỷ lệ thay đổi giá tính trên giá bình quân. Ví dụ giá 10→12, lượng 100→80: (−20/90)/(2/11)≈−1,22. Đảo chiều hai điểm không đổi kết quả.|Arc elasticity divides the quantity change relative to average quantity by the price change relative to average price. Price 10→12 and quantity 100→80 gives (−20/90)/(2/11)≈−1.22. Reversing endpoints gives the same result.",
     "text": "Arc elasticity dùng average price và average quantity để tránh phụ thuộc hướng.|Arc elasticity uses average price and quantity to avoid direction dependence.",
     "example": "−1.222.|−1.222.",
     "aliases": [
@@ -18909,7 +18909,7 @@ window.CFA_CONCEPT_DEPTH=[
     "lesson": "market-structure",
     "id": "econ-hhi",
     "title": "Herfindahl–Hirschman Index · Chỉ số HHI|Herfindahl–Hirschman Index",
-    "preview": "Tổng squared shares, ghi scale percent hoặc fractional.|Sum of squared shares, stating percent or fractional scale.",
+    "preview": "HHI là tổng bình phương thị phần từng doanh nghiệp trong thị trường liên quan. Với thị phần 40%,30%,20%,10%, HHI=3000 trên thang 0–10000, hoặc 0,30 trên thang phân số. Không tự nó chứng minh quyền lực thị trường; ngưỡng pháp lý phụ thuộc khu vực và thời điểm.|HHI sums squared firm shares in the relevant market. Shares of 40%,30%,20%,10% give 3000 on the 0–10000 scale, or 0.30 using fractions. It does not alone prove market power; regulatory thresholds depend on jurisdiction and date.",
     "text": "Tổng squared shares, ghi scale percent hoặc fractional.|Sum of squared shares, stating percent or fractional scale.",
     "example": "40²+30²+20²+10²=3000.|40²+30²+20²+10²=3000.",
     "aliases": [
@@ -19109,7 +19109,7 @@ window.CFA_CONCEPT_DEPTH=[
     "lesson": "business-cycle",
     "id": "econ-contraction",
     "title": "Contraction phase · Thu hẹp|Contraction phase",
-    "preview": "Activity suy yếu, gap có thể âm.|Weak activity, potentially negative output gap.",
+    "preview": "Giai đoạn hoạt động kinh tế thực suy giảm trên diện rộng; khác slowdown khi sản lượng vẫn tăng nhưng chậm hơn. Output gap âm không phải điều kiện đủ hoặc cần để xác định contraction. Xác định chu kỳ dựa trên nhiều chỉ báo.|A contraction is a broad decline in real economic activity, unlike a slowdown in which output may still grow more slowly. A negative output gap is neither necessary nor sufficient for contraction. Cycle dating uses multiple indicators.",
     "text": "Activity suy yếu, gap có thể âm.|Weak activity, potentially negative output gap.",
     "example": "Idle capacity.|Idle capacity.",
     "aliases": [
@@ -19131,7 +19131,7 @@ window.CFA_CONCEPT_DEPTH=[
     "lesson": "business-cycle",
     "id": "econ-gdp-deflator",
     "title": "GDP deflator · Chỉ số giảm phát GDP|GDP deflator",
-    "preview": "Nominal GDP/real GDP×100 cùng base.|Nominal GDP/real GDP×100 on consistent bases.",
+    "preview": "GDP deflator = frac(NominalGDP;RealGDP) × 100 trên cơ sở nhất quán. Đo giá sản lượng cuối cùng sản xuất trong nước, gồm xuất khẩu nhưng không trực tiếp gồm nhập khẩu. Khác CPI đo giỏ tiêu dùng; tăng trưởng deflator là tỷ lệ thay đổi chỉ số, không phải mức chỉ số.|GDP deflator = frac(NominalGDP;RealGDP) × 100 on consistent bases. Measures prices of domestically produced final output, including exports but not directly imports. Unlike CPI's consumption basket; deflator inflation is the percentage change in the index, not its level.",
     "text": "Nominal GDP/real GDP×100 cùng base.|Nominal GDP/real GDP×100 on consistent bases.",
     "example": "1050/1000×100=105.|1050/1000×100=105.",
     "aliases": [
@@ -19528,7 +19528,7 @@ window.CFA_CONCEPT_DEPTH=[
     "lesson": "business-cycle",
     "id": "econ-unemployment-rate",
     "title": "Unemployment rate · Tỷ lệ thất nghiệp|Unemployment rate",
-    "preview": "Unemployed/labor force.|Unemployed divided by labor force.",
+    "preview": "Unemployment rate = frac(Unemployed;LaborForce) × 100%. Người thất nghiệp phải đáp ứng tiêu chí khảo sát như không có việc, sẵn sàng và tìm việc (có ngoại lệ theo định nghĩa). Người ngoài lực lượng lao động không nằm trong mẫu số. Tỷ lệ giảm có thể do rời lực lượng lao động.|Unemployment rate = frac(Unemployed;LaborForce) × 100%. Unemployed persons meet survey criteria such as being jobless, available and seeking work, with definition-specific exceptions. People outside the labor force are excluded. A falling rate may reflect labor-force exits.",
     "text": "Unemployed/labor force.|Unemployed divided by labor force.",
     "example": "40/640=6.25%.|40/640=6.25%.",
     "aliases": [
@@ -19550,7 +19550,7 @@ window.CFA_CONCEPT_DEPTH=[
     "lesson": "business-cycle",
     "id": "econ-participation-rate",
     "title": "Labor force participation rate · Tỷ lệ tham gia|Labor force participation rate",
-    "preview": "Labor force/working-age population.|Labor force divided by working-age population.",
+    "preview": "Participation rate = frac(LaborForce;WorkingAgePopulation) × 100%. Lực lượng lao động gồm người có việc và thất nghiệp theo định nghĩa khảo sát. Dùng cùng phạm vi tuổi và dân số; thay đổi nhân khẩu học ảnh hưởng so sánh.|Participation rate = frac(LaborForce;WorkingAgePopulation) × 100%. Labor force includes employed and unemployed persons under survey definitions. Match age and population coverage; demographic shifts affect comparisons.",
     "text": "Labor force/working-age population.|Labor force divided by working-age population.",
     "example": "640/1000=64%.|640/1000=64%.",
     "aliases": [
@@ -19726,7 +19726,7 @@ window.CFA_CONCEPT_DEPTH=[
     "lesson": "business-cycle",
     "id": "econ-pmi",
     "title": "Purchasing Managers' Index · Chỉ số PMI|Purchasing Managers' Index",
-    "preview": "Survey diffusion,50 thường neutral; không phải GDP growth.|Survey diffusion,50 generally neutral; not GDP growth.",
+    "preview": "PMI là chỉ số khuếch tán khảo sát; 50 thường là không đổi so với tháng trước, trên 50 cải thiện, dưới 50 suy giảm theo phương pháp chỉ số. PMI 55 không có nghĩa GDP tăng 5%; chỉ số tổng hợp và thành phần có thể khác nhau.|PMI is a survey diffusion index; 50 generally indicates no change from the previous month, above 50 improvement and below 50 deterioration under the methodology. PMI of 55 does not mean GDP grows 5%; headline and component indices may differ.",
     "text": "Survey diffusion,50 thường neutral; không phải GDP growth.|Survey diffusion,50 generally neutral; not GDP growth.",
     "example": "49 remains below50.|49 remains below50.",
     "aliases": [
@@ -19749,7 +19749,7 @@ window.CFA_CONCEPT_DEPTH=[
     "lesson": "business-cycle",
     "id": "econ-inventory-sales-ratio",
     "title": "Inventory-to-sales ratio · Tồn kho/doanh thu|Inventory-to-sales ratio",
-    "preview": "Ending stock/period sales, khác DIO; low cuối recovery và restock expansion theo erratum 2027.|Ending stock/period sales, unlike DIO; low late recovery and restocking expansion per 2027 erratum.",
+    "preview": "Tỷ lệ tồn kho/doanh số = frac(EndingInventory;PeriodSales), dùng đơn vị và cơ sở định giá nhất quán. Nếu doanh số theo tháng, tỷ số biểu thị số tháng doanh số tương đương. Tồn kho thấp có thể dẫn đến tái tích trữ khi cầu hồi phục, nhưng không phải quy luật tất định. Khác DIO dùng giá vốn.|Inventory-to-sales ratio = frac(EndingInventory;PeriodSales), using consistent units and valuation bases. With monthly sales it represents equivalent months of sales. Low inventories may prompt restocking as demand recovers, but this is not deterministic. Unlike DIO, which uses cost of goods sold.",
     "text": "Ending stock/period sales, khác DIO; low cuối recovery và restock expansion theo erratum 2027.|Ending stock/period sales, unlike DIO; low late recovery and restocking expansion per 2027 erratum.",
     "example": "75/100=.75 months.|75/100=.75 months.",
     "aliases": [
@@ -19860,7 +19860,7 @@ window.CFA_CONCEPT_DEPTH=[
     "lesson": "business-cycle",
     "id": "econ-terms-of-trade",
     "title": "Terms of trade · Điều kiện thương mại|Terms of trade",
-    "preview": "Export/import price indices×100, khác NX.|Export/import price indices×100, unlike net exports.",
+    "preview": "Terms of trade = frac(ExportPriceIndex;ImportPriceIndex) × 100. Tăng nghĩa là một đơn vị xuất khẩu mua được nhiều nhập khẩu hơn theo giá tương đối; không đảm bảo cán cân thương mại cải thiện vì lượng giao dịch và độ co giãn cũng thay đổi.|Terms of trade = frac(ExportPriceIndex;ImportPriceIndex) × 100. An increase means exports purchase more imports in relative price terms; it does not guarantee an improved trade balance because quantities and elasticities also change.",
     "text": "Export/import price indices×100, khác NX.|Export/import price indices×100, unlike net exports.",
     "example": "120/110×100=109.09.|120/110×100=109.09.",
     "aliases": [
