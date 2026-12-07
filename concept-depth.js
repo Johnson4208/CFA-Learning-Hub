@@ -635,7 +635,7 @@ window.CFA_CONCEPT_DEPTH=[
     "lesson": "probability",
     "id": "conditional-probability",
     "title": "Conditional probability & base-rate fallacy|Conditional probability & base-rate fallacy",
-    "text": "P(A given B) khác P(B given A). Bayes kết hợp prior, likelihood, marginal evidence; độc lập khác loại trừ nhau.|P(A given B) differs from P(B given A). Bayes combines prior, likelihood and marginal evidence; independence differs from mutual exclusivity.",
+    "text": "Xác suất có điều kiện P(A given B) = frac(P(A∩B);P(B)) khi P(B)>0. Bayes: P(A given B)=frac(P(B given A)×P(A);P(B)). Ví dụ tỷ lệ vỡ nợ 2%, tín hiệu cảnh báo xuất hiện ở 80% ca vỡ nợ và 10% ca không vỡ nợ: xác suất vỡ nợ khi có cảnh báo là 0,016/0,114≈14,04%. Độc lập khác xung khắc.|Conditional probability P(A given B) = frac(P(A∩B);P(B)) for P(B)>0. Bayes: P(A given B)=frac(P(B given A)×P(A);P(B)). With 2% default prevalence, 80% alert sensitivity and 10% false-positive rate, posterior default probability after an alert is 0.016/0.114≈14.04%. Independence differs from mutual exclusivity.",
     "example": "Default1%, alert sensitivity90%, false-positive10%: posterior .009/(.009+.099)=8,33%, không phải90%.|Default1%, sensitivity90%, false-positive10%: posterior8.33%, not90%.",
     "related": [
       "expected-loss",
@@ -5317,7 +5317,7 @@ window.CFA_CONCEPT_DEPTH=[
     "lesson": "tvm",
     "title": "Holding period return (HPR) · Lợi suất nắm giữ|Holding period return (HPR)",
     "preview": "Tổng tăng/giảm giá và phân phối trên vốn đầu kỳ, với điều kiện dòng tiền phù hợp.|Price change plus distributions relative to opening investment, under matching cash-flow assumptions.",
-    "text": "Tổng tăng/giảm giá và phân phối trên vốn đầu kỳ, với điều kiện dòng tiền phù hợp. HPR=(P₁−P₀+D)/P₀ khi D cuối kỳ. Tách income yield và capital gain yield; nếu có external flows cần chia kỳ hoặc IRR. Không nhầm price return với total return.|Price change plus distributions relative to opening investment, under matching cash-flow assumptions. HPR=(P₁−P₀+D)/P₀ for end-period D. Separate income yield and capital gain yield; external flows require subperiods or IRR. Distinguish price and total return.",
+    "text": "HPR = frac(EndingPrice−BeginningPrice+Distributions;BeginningPrice). Giả định phân phối được giữ bằng tiền đến cuối kỳ, không có dòng vốn ngoài; nếu tái đầu tư giữa kỳ cần tính giá trị cuối kỳ tương ứng. Phân biệt price return và total return.|HPR = frac(EndingPrice−BeginningPrice+Distributions;BeginningPrice). Assumes distributions are held as cash through period end and no external capital flows; interim reinvestment requires its corresponding ending value. Distinguish price and total return.",
     "example": "80→84, dividend2: HPR7,5%.|80→84, dividend2: HPR7.5%.",
     "aliases": [
       "holding period return",
@@ -5771,7 +5771,7 @@ window.CFA_CONCEPT_DEPTH=[
     "id": "mean-absolute-deviation",
     "title": "Mean absolute deviation · Độ lệch tuyệt đối bình quân|Mean absolute deviation",
     "preview": "Trung bình độ lớn khoảng cách từ mean.|Average absolute distance from the mean.",
-    "text": "Trung bình độ lớn khoảng cách từ mean. Đơn vị giống dữ liệu, không bình phương; khác median absolute deviation cũng viết MAD.|Average absolute distance from the mean. Same units as data, no squaring; distinct from median absolute deviation, also MAD.",
+    "text": "Độ lệch tuyệt đối trung bình quanh mean = frac(Σabs(xᵢ−x̄);n). Cùng đơn vị dữ liệu; khác median absolute deviation, là trung vị của độ lệch tuyệt đối quanh median. Không dùng n−1 như phương sai mẫu.|Mean absolute deviation around the mean equals the sum of absolute deviations from the sample mean divided by n. It retains original units and differs from median absolute deviation, the median of absolute deviations around the median. Do not use n−1 as in sample variance.",
     "example": "−10,0,5,10,20%: MAD8 pp.|−10,0,5,10,20%: MAD8 pp.",
     "aliases": [
       "mean absolute deviation",
@@ -5820,7 +5820,7 @@ window.CFA_CONCEPT_DEPTH=[
     "id": "coefficient-variation",
     "title": "Coefficient of variation (CV) · Hệ số biến thiên|Coefficient of variation (CV)",
     "preview": "CV=SD/mean khi mean dương.|CV=SD/mean for positive means.",
-    "text": "CV=SD/mean khi mean dương. Mean gần0 làm ratio bất ổn; mean âm không phù hợp xếp hạng risk per return. Không trừ risk-free như Sharpe.|CV=SD/mean for positive means. Near-zero means destabilize the ratio; negative means undermine ranking. Unlike Sharpe, no risk-free deduction.",
+    "text": "CV = frac(StandardDeviation;Mean). Đo độ phân tán tương đối cho dữ liệu thang tỷ lệ với trung bình dương có ý nghĩa. Trung bình gần 0 làm CV bất ổn; không dùng để xếp hạng lợi suất âm. Khác Sharpe ratio.|CV = frac(StandardDeviation;Mean). Measures relative dispersion for ratio-scale data with a meaningful positive mean. Near-zero means destabilize CV; do not rank negative-mean returns with it. Distinct from Sharpe ratio.",
     "example": "Mean5%, SD10%: CV2.|Mean5%, SD10%: CV2.",
     "aliases": [
       "coefficient of variation",
@@ -5951,7 +5951,7 @@ window.CFA_CONCEPT_DEPTH=[
     "id": "bernoulli-binomial",
     "title": "Bernoulli and binomial distributions · Phân phối Bernoulli và nhị thức|Bernoulli and binomial distributions",
     "preview": "Bernoulli một trial 0/1; binomial đếm n trials independent cùng p.|Bernoulli is one 0/1 trial; binomial counts n independent equal-p trials.",
-    "text": "Bernoulli một trial 0/1; binomial đếm n trials independent cùng p. Mean p, variance p(1−p), binomial nhân n. Correlated defaults vi phạm assumptions.|Bernoulli is one 0/1 trial; binomial counts n independent equal-p trials. Mean p, variance p(1−p), multiply by n for binomial. Correlated defaults violate assumptions.",
+    "text": "Bernoulli có một phép thử 0/1, E(X)=p, Var(X)=p(1−p). Binomial đếm số thành công trong n phép thử độc lập cùng p, E(X)=np, Var(X)=np(1−p), P(X=k)=C(n,k)p^k(1−p)^(n−k). Vỡ nợ tương quan vi phạm giả định độc lập.|Bernoulli has one binary trial, E(X)=p and Var(X)=p(1−p). Binomial counts successes in n independent trials with common p, E(X)=np, Var(X)=np(1−p), P(X=k)=C(n,k)p^k(1−p)^(n−k). Correlated defaults violate independence.",
     "example": "n3,p0,1: P ít nhất1=0,271.|n3,p0.1: P at least one=0.271.",
     "aliases": [
       "Bernoulli",
@@ -6661,7 +6661,7 @@ window.CFA_CONCEPT_DEPTH=[
     "id": "ols-criterion",
     "title": "Ordinary least squares (OLS) · Bình phương tối thiểu|Ordinary least squares (OLS)",
     "preview": "OLS chọn coefficients tối thiểu tổng squared residuals.|OLS chooses coefficients minimizing squared residuals.",
-    "text": "OLS chọn coefficients tối thiểu tổng squared residuals. Slope Sxy/Sxx, intercept ȳ−slope x̄. Cần Sxx>0; exogeneity cho unbiased inference. Residual khác unobserved error.|OLS chooses coefficients minimizing squared residuals. Slope Sxy/Sxx, intercept ȳ−slope x̄. Requires Sxx>0; exogeneity for unbiased estimates. Residual differs from unobserved error.",
+    "text": "OLS tối thiểu hóa tổng bình phương phần dư. Hồi quy đơn có intercept: slope = frac(Sxy;Sxx), intercept = ȳ − slope×x̄, Sxx>0. Exogeneity có điều kiện hỗ trợ tính không chệch; homoskedasticity không cần cho tính không chệch nhưng ảnh hưởng SE thông thường.|OLS minimizes the sum of squared residuals. In simple regression with intercept: slope = frac(Sxy;Sxx), intercept = ȳ − slope×x̄, Sxx>0. Conditional exogeneity supports unbiasedness; homoskedasticity is not needed for unbiasedness but affects conventional standard errors.",
     "example": "X1,2,3,4;Y2,3,5,6: slope1,4, intercept0,5.|X1,2,3,4;Y2,3,5,6: slope1.4, intercept0.5.",
     "aliases": [
       "least squares criterion",
@@ -6686,7 +6686,7 @@ window.CFA_CONCEPT_DEPTH=[
     "id": "anova-regression",
     "title": "Regression ANOVA · Phân tích phương sai hồi quy|Regression ANOVA",
     "preview": "ANOVA tách SST thành SSR và SSE với OLS có intercept.|ANOVA decomposes SST into SSR and SSE in OLS with intercept.",
-    "text": "ANOVA tách SST thành SSR và SSE với OLS có intercept. Simple regression df1,n−2,n−1. F=MSR/MSE; F=t² cho một slope theo cùng assumptions. R² không kiểm causality.|ANOVA decomposes SST into SSR and SSE in OLS with intercept. Simple regression df1,n−2,n−1. F=MSR/MSE; F=t² for one slope under matched assumptions. R² does not test causality.",
+    "text": "OLS có intercept: SST=SSR+SSE. Với k biến giải thích, df hồi quy=k, df sai số=n−k−1, df tổng=n−1. F = frac(MSR;MSE) kiểm định đồng thời các slope bằng 0 theo giả định cổ điển. Với một slope, F=t² khi dùng cùng phương pháp SE.|OLS with intercept: SST=SSR+SSE. With k predictors, regression df=k, residual df=n−k−1, total df=n−1. F = frac(MSR;MSE) jointly tests zero slopes under classical assumptions. For one slope, F=t² using matching standard errors.",
     "example": "SST10,SSR9,8,SSE0,2,n4: F98.|SST10,SSR9.8,SSE0.2,n4: F98.",
     "aliases": [
       "ANOVA",
