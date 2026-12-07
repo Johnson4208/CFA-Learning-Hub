@@ -191,11 +191,40 @@ function openDetail(id,trigger){
  dialog.querySelector('.cl-open-lesson').onclick=()=>{dialog.close();if(!e.levels.includes(studyLevel))setLevel('LVL '+(level!=='all'&&e.levels.includes(level)?level:e.levels[0]));switchTab('library');window.openDeepCourse(e.course,e.unitIndex)};
  if(!dialog.open)dialog.showModal();
 }
+let conceptTopCleanup=()=>{};
+function installConceptTop(root){
+ conceptTopCleanup();
+ const button=document.createElement('button');
+ button.type='button';
+ button.setAttribute('aria-label',L('Về đầu trang|Back to top'));
+ button.title=L('Về đầu trang|Back to top');
+ button.innerHTML='<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5m-6 6 6-6 6 6"/></svg>';
+ button.style.cssText='position:fixed;bottom:32px;width:44px;height:44px;border:1px solid #d1d5db;border-radius:50%;background:var(--cl-bg,#fff);color:#374151;box-shadow:0 3px 12px #00000012;display:grid;place-items:center;z-index:30;opacity:0;visibility:hidden;pointer-events:none;transition:opacity .2s,visibility .2s;cursor:pointer';
+ root.append(button);
+ let scroller=root.parentElement;
+ while(scroller&&scroller!==document.body&&!/(auto|scroll)/.test(getComputedStyle(scroller).overflowY))scroller=scroller.parentElement;
+ const target=scroller&&scroller!==document.body?scroller:window;
+ const update=()=>{
+  const left=root.querySelector('.cl-library')?.getBoundingClientRect().left||0;
+  button.style.left=left>=76?Math.max(12,left-64)+'px':'auto';
+  button.style.right=left>=76?'auto':'16px';
+  const visible=(target===window?window.scrollY:target.scrollTop)>350;
+  button.style.opacity=visible?'1':'0';
+  button.style.visibility=visible?'visible':'hidden';
+  button.style.pointerEvents=visible?'auto':'none';
+ };
+ button.onclick=()=>target.scrollTo({top:0,behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'instant':'smooth'});
+ target.addEventListener('scroll',update,{passive:true});
+ window.addEventListener('resize',update,{passive:true});
+ conceptTopCleanup=()=>{target.removeEventListener('scroll',update);window.removeEventListener('resize',update);button.remove()};
+ update();
+}
 function render(){
  const root=document.getElementById('view-concepts');if(!root)return;
  const list=courses().filter(c=>level==='all'||c.levels.includes(level));
  if(course!=='all'&&!list.some(c=>c.id===course))course='all';
  root.innerHTML='<div class="cl-library"><header class="cl-hero"><div><span class="cl-kicker">CFA / KNOWLEDGE REFERENCE</span><h2>'+L('Kho Concepts|Concept Library')+'</h2><p>'+L('Tra cứu thuật ngữ, công thức, mô hình và các giải thích khó trong toàn bộ giáo trình hiện có.|Look up terms, formulas, frameworks and difficult explanations across the current curriculum.')+'</p></div><span class="cl-hero-count"><strong>'+entries().length+'</strong><small>'+L('mục kiến thức|knowledge entries')+'</small></span></header><div class="cl-controls"><label class="cl-search"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 5 5"/></svg><input type="search" id="cl-search" aria-label="'+L('Tìm khái niệm|Search concepts')+'" placeholder="'+L('Tìm WACC, Duration, LDI, Equity…|Search WACC, Duration, LDI, Equity…')+'"></label><div class="cl-levels" role="group" aria-label="Level">'+['all','I','II','III'].map(v=>'<button type="button" data-cl-level="'+v+'" aria-pressed="'+(v===level)+'">'+(v==='all'?L('Tất cả Level|All levels'):'Level '+v)+'</button>').join('')+'</div><details class="cl-course-picker"><summary>'+L(course==='all'?'Tất cả khóa học|All courses':list.find(c=>c.id===course).title)+'<span aria-hidden="true">⌄</span></summary><div class="cl-course-options"><button type="button" data-cl-course="all" aria-pressed="'+(course==='all')+'">'+L('Tất cả khóa học|All courses')+'</button>'+list.map(c=>'<button type="button" data-cl-course="'+E(c.id)+'" aria-pressed="'+(c.id===course)+'">'+L(c.title)+'</button>').join('')+'</div></details></div><div class="cl-results-head"><strong id="concept-count" aria-live="polite"></strong><div class="cl-modes" role="group" aria-label="'+L('Loại nội dung|Entry type')+'"><button type="button" data-cl-mode="all" aria-pressed="'+(mode==='all')+'">'+L('Tất cả|All entries')+'</button><button type="button" data-cl-mode="quick" aria-pressed="'+(mode==='quick')+'">'+L('Thuật ngữ nhanh|Quick concepts')+'</button></div></div><div id="concept-results"></div><p class="cl-disclaimer">'+L('Kho tra cứu bám sát giáo trình hiện có và các ghi chú bổ sung; không phải danh mục đầy đủ chính thức của CFA Institute. Ví dụ mang tính minh họa.|This reference follows the current course material plus supplementary notes; it is not an exhaustive official CFA Institute glossary. Examples are illustrative.')+'</p><dialog id="concept-dialog" class="cl-dialog" aria-labelledby="cl-detail-title"></dialog></div>';
+ installConceptTop(root);
  const input=root.querySelector('#cl-search');input.value=query;
  let searchTimer=0,searchFrame=0;
  input.oninput=()=>{
