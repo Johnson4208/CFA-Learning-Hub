@@ -22,16 +22,24 @@ function buildIndex(courses,book){
   const c=courses.find(c=>c.id===x.course),u=c?.units.find(u=>u.id===x.lesson);
   if(c&&u){add(c,u,'depth',x.title,x.text,x.example);const e=out[out.length-1];e.id='depth-'+x.id;e.key=x.id;e.related=x.related;e.refs=x.refs;e.alias=x.aliases||[];e.visual=x.visual;e.visualAlt=x.visualAlt;e.visualCaption=x.visualCaption;e.standalone=!!x.crossLink;e.studyCategory=x.studyCategory;}
  }
+ for(const e of out){
+  e._search=norm([e.title,e.text,e.extra,e.courseTitle,e.unitTitle,e.alias].flat(Infinity).join(' '));
+  e._titleNorm=norm(e.title);
+  e._baseRank=e.standalone?10:e.kind==='depth'?6:e.kind==='quick'?4:0;
+ }
  return out;
 }
 const courses=()=>window.CFA_CONCEPT_COURSES||[];
 let index=null;
 const entries=()=>index??=buildIndex(courses(),window.CFA_TEXTBOOK);
 function filtered(){
- const words=norm(query).trim().split(/\s+/).filter(Boolean);
- return entries().filter(e=>(level==='all'||e.levels.includes(level))&&(course==='all'||e.course===course)&&(mode==='all'||e.kind==='quick'||e.kind==='depth')&&words.every(w=>norm([e.title,e.text,e.extra,e.courseTitle,e.unitTitle,e.alias].flat(Infinity).join(' ')).includes(w))).sort((a,b)=>{
-  const rank=e=>{const title=norm(e.title),q=norm(query).trim();return (e.standalone?10:e.kind==='depth'?6:e.kind==='quick'?4:0)+(q&&title.includes(q)?12:0)+(q&&title.startsWith(q)?4:0)};
-  return rank(b)-rank(a);
+ const q=norm(query).trim(),words=q?q.split(/\s+/):[];
+ const results=entries().filter(e=>(level==='all'||e.levels.includes(level))&&(course==='all'||e.course===course)&&(mode==='all'||e.kind==='quick'||e.kind==='depth')&&(!words.length||words.every(w=>e._search.includes(w))));
+ if(!q)return results;
+ return results.sort((a,b)=>{
+  const ar=a._baseRank+(a._titleNorm.includes(q)?12:0)+(a._titleNorm.startsWith(q)?4:0);
+  const br=b._baseRank+(b._titleNorm.includes(q)?12:0)+(b._titleNorm.startsWith(q)?4:0);
+  return br-ar;
  });
 }
 const kindLabel=k=>T(({quick:'Khái niệm|Concept',depth:'Chuyên sâu|Deep concept',section:'Giải thích|Explanation',model:'Mô hình|Framework',lesson:'Tổng quan bài|Lesson overview'})[k]);
@@ -68,7 +76,17 @@ function render(){
  const list=courses().filter(c=>level==='all'||c.levels.includes(level));
  if(course!=='all'&&!list.some(c=>c.id===course))course='all';
  root.innerHTML='<div class="cl-library"><header class="cl-hero"><div><span class="cl-kicker">CFA / KNOWLEDGE REFERENCE</span><h2>'+L('Kho Concepts|Concept Library')+'</h2><p>'+L('Tra cứu thuật ngữ, công thức, mô hình và các giải thích khó trong toàn bộ giáo trình hiện có.|Look up terms, formulas, frameworks and difficult explanations across the current curriculum.')+'</p></div><span class="cl-hero-count"><strong>'+entries().length+'</strong><small>'+L('mục kiến thức|knowledge entries')+'</small></span></header><div class="cl-controls"><label class="cl-search"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 5 5"/></svg><input type="search" id="cl-search" aria-label="'+L('Tìm khái niệm|Search concepts')+'" placeholder="'+L('Tìm WACC, Duration, LDI, Equity…|Search WACC, Duration, LDI, Equity…')+'"></label><div class="cl-levels" role="group" aria-label="Level">'+['all','I','II','III'].map(v=>'<button type="button" data-cl-level="'+v+'" aria-pressed="'+(v===level)+'">'+(v==='all'?L('Tất cả Level|All levels'):'Level '+v)+'</button>').join('')+'</div><details class="cl-course-picker"><summary>'+L(course==='all'?'Tất cả khóa học|All courses':list.find(c=>c.id===course).title)+'<span aria-hidden="true">⌄</span></summary><div class="cl-course-options"><button type="button" data-cl-course="all" aria-pressed="'+(course==='all')+'">'+L('Tất cả khóa học|All courses')+'</button>'+list.map(c=>'<button type="button" data-cl-course="'+E(c.id)+'" aria-pressed="'+(c.id===course)+'">'+L(c.title)+'</button>').join('')+'</div></details></div><div class="cl-results-head"><strong id="concept-count" aria-live="polite"></strong><div class="cl-modes" role="group" aria-label="'+L('Loại nội dung|Entry type')+'"><button type="button" data-cl-mode="all" aria-pressed="'+(mode==='all')+'">'+L('Tất cả|All entries')+'</button><button type="button" data-cl-mode="quick" aria-pressed="'+(mode==='quick')+'">'+L('Thuật ngữ nhanh|Quick concepts')+'</button></div></div><div id="concept-results"></div><p class="cl-disclaimer">'+L('Kho tra cứu bám sát giáo trình hiện có và các ghi chú bổ sung; không phải danh mục đầy đủ chính thức của CFA Institute. Ví dụ mang tính minh họa.|This reference follows the current course material plus supplementary notes; it is not an exhaustive official CFA Institute glossary. Examples are illustrative.')+'</p><dialog id="concept-dialog" class="cl-dialog" aria-labelledby="cl-detail-title"></dialog></div>';
- const input=root.querySelector('#cl-search');input.value=query;input.oninput=()=>{query=input.value;page=1;drawResults()};
+ const input=root.querySelector('#cl-search');input.value=query;
+ let searchTimer=0,searchFrame=0;
+ input.oninput=()=>{
+  const value=input.value;
+  clearTimeout(searchTimer);
+  if(searchFrame)cancelAnimationFrame(searchFrame);
+  searchTimer=setTimeout(()=>{
+   query=value;page=1;
+   searchFrame=requestAnimationFrame(()=>{drawResults();searchFrame=0});
+  },140);
+ };
  root.querySelectorAll('[data-cl-level]').forEach(b=>b.onclick=()=>{level=b.dataset.clLevel;page=1;render()});
  root.querySelectorAll('[data-cl-course]').forEach(b=>b.onclick=()=>{course=b.dataset.clCourse;page=1;render();root.querySelector('.cl-course-picker summary')?.focus({preventScroll:true})});
  root.querySelectorAll('[data-cl-mode]').forEach(b=>b.onclick=()=>{mode=b.dataset.clMode;page=1;root.querySelectorAll('[data-cl-mode]').forEach(x=>x.setAttribute('aria-pressed',String(x.dataset.clMode===mode)));drawResults()});
