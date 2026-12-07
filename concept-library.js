@@ -5,10 +5,21 @@ const quick=[["business-foundations","business-model","Equity · Vốn chủ s�
 const T=s=>String(s??'').split('|')[state.lang==='en'?1:0]??String(s??'').split('|')[0];
 const E=s=>escapeText(String(s??''));
 const L=s=>E(T(s));
-// Render legacy fraction notation safely, after localization.
-const mathWords=s=>s.replace(/([a-z0-9])([A-Z])/g,'$1 $2').replace(/([A-Z])([A-Z][a-z])/g,'$1 $2');
+// Format explicit fractions and conservative slash equations without interpreting prose slashes.
+const mathWords=s=>s.replace(/([a-z0-9])([A-Z])/g,'$1 $2').replace(/([A-Z])([A-Z][a-z])/g,'$1 $2').replace(/([+−])/g,' $1 ');
+const fractionBox=(lhs,n,d,suffix='')=>'<span role="math" aria-label="'+E(lhs+n+' divided by '+d+suffix)+'" style="display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:.5em;border:1px solid #9ca3af;border-radius:8px;padding:14px 12px;margin:12px 0;max-width:100%;white-space:normal;overflow-wrap:anywhere;text-align:center"><span>'+E(lhs)+'</span><span style="display:inline-flex;flex-direction:column;text-align:center;max-width:100%;min-width:0;line-height:1.5"><span style="border-bottom:1px solid currentColor;padding:0 .4em">'+E(mathWords(n))+'</span><span style="padding:0 .4em">'+E(mathWords(d))+'</span></span><span>'+E(suffix)+'</span></span>';
 function M(s){
- return E(T(s)).replace(/frac\(([^();]+);([^();]+)\)/g,(_,n,d)=>'<span style="display:inline-flex;vertical-align:middle;flex-direction:column;text-align:center;max-width:100%;margin:.2em .25em;line-height:1.35"><span style="border-bottom:1px solid currentColor;padding:0 .3em">'+mathWords(n)+'</span><span style="padding:0 .3em">'+mathWords(d)+'</span></span>');
+ const raw=String(T(s)??'');
+ const re=/(?:(^|[.!?;]\s+)([^\n.!?;=]{1,65}=\s*))?frac\(([^();]+);([^();]+)\)([−+]\d+(?:\.\d+)?)?|((?:[A-Za-zÀ-ỹΔΣβσ₀-₉*][A-Za-zÀ-ỹΔΣβσ₀-₉* ()-]{0,35})\s*[=≈]\s*)((?:\([^()\n]+\)|[A-Za-z0-9ΔΣβσ√₀-₉]+))\s*\/\s*((?:\([^()\n]+\)|[A-Za-z0-9ΔΣβσ√₀-₉]+))(?![\w/])(\^[A-Za-z0-9]+)?/g;
+ let out='',last=0;
+ for(const m of raw.matchAll(re)){
+  out+=E(raw.slice(last,m.index));
+  if(m[3]!==undefined){out+=E(m[1]||'')+fractionBox(m[2]||'',m[3],m[4],m[5]||'');}
+  else if(m[9]){out+=E(m[0]);} // exponent scope needs explicit notation
+  else{out+=fractionBox(m[6],m[7],m[8]);}
+  last=m.index+m[0].length;
+ }
+ return out+E(raw.slice(last));
 }
 
 const norm=s=>String(s??'').toLocaleLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/đ/g,'d');
@@ -53,7 +64,7 @@ function drawResults(){
  const host=document.getElementById('concept-results');if(!host)return;
  const results=filtered(),pages=Math.max(1,Math.ceil(results.length/size));page=Math.min(page,pages);
  const count=document.getElementById('concept-count');count.textContent=results.length+' '+T('mục tra cứu|entries');
- host.innerHTML=results.length?'<div class="cl-grid">'+results.slice((page-1)*size,page*size).map(e=>'<button type="button" class="cl-card" data-concept="'+e.id+'"><span class="cl-card-top"><span>'+E(kindLabel(e.kind))+'</span><span>↗</span></span><strong>'+L(e.title)+'</strong><p>'+M(e.text)+'</p><span class="cl-card-course">'+L(e.courseTitle)+' · '+E(e.levels.join('/'))+'</span></button>').join('')+'</div><div class="cl-pagination"><button type="button" id="cl-prev" '+(page===1?'disabled':'')+'>← '+L('Trước|Previous')+'</button><span>'+page+' / '+pages+'</span><button type="button" id="cl-next" '+(page===pages?'disabled':'')+'>'+L('Sau|Next')+' →</button></div>':'<div class="cl-empty">'+L('Không tìm thấy khái niệm phù hợp. Thử từ khóa tiếng Anh hoặc bỏ bớt bộ lọc.|No matching concepts. Try an English term or fewer filters.')+'</div>';
+ host.innerHTML=results.length?'<div class="cl-grid">'+results.slice((page-1)*size,page*size).map(e=>'<button type="button" class="cl-card" data-concept="'+e.id+'"><span class="cl-card-top"><span>'+E(kindLabel(e.kind))+'</span><span>↗</span></span><strong>'+L(e.title)+'</strong><p>'+L(e.text)+'</p><span class="cl-card-course">'+L(e.courseTitle)+' · '+E(e.levels.join('/'))+'</span></button>').join('')+'</div><div class="cl-pagination"><button type="button" id="cl-prev" '+(page===1?'disabled':'')+'>← '+L('Trước|Previous')+'</button><span>'+page+' / '+pages+'</span><button type="button" id="cl-next" '+(page===pages?'disabled':'')+'>'+L('Sau|Next')+' →</button></div>':'<div class="cl-empty">'+L('Không tìm thấy khái niệm phù hợp. Thử từ khóa tiếng Anh hoặc bỏ bớt bộ lọc.|No matching concepts. Try an English term or fewer filters.')+'</div>';
  host.querySelectorAll('[data-concept]').forEach(b=>b.onclick=()=>openDetail(b.dataset.concept,b));
  for(const [id,delta] of [['cl-prev',-1],['cl-next',1]]){const b=host.querySelector('#'+id);if(b)b.onclick=()=>{page+=delta;drawResults();document.getElementById('concept-count').scrollIntoView({block:'start',behavior:'instant'})}}
 }
@@ -74,7 +85,7 @@ function openDetail(id,trigger){
  e.visual='assets/concepts/fixed-asset-turnover.svg'; e.visualAlt='Minh họa vòng quay tài sản cố định|Fixed asset turnover illustration'; e.visualCaption='Doanh thu 600 triệu / tài sản cố định ròng bình quân 200 triệu = 3×.|Revenue $600m / average net fixed assets $200m = 3×.';
  }
  chosen=id;
- dialog.innerHTML='<div class="cl-detail"><header><div><small>'+L(e.courseTitle)+' · LEVEL '+E(e.levels.join('/'))+'</small><h2 id="cl-detail-title">'+L(e.title)+'</h2>'+(window.CFA_LEARNING_PRIORITY?.badge(e.studyCategory,document.documentElement.lang)||'')+'</div><button type="button" class="cl-close" aria-label="'+L('Đóng|Close')+'">×</button></header><div class="cl-detail-body"><section><h3>'+L('Giải thích|Explanation')+'</h3><p>'+M(e.text)+'</p></section>'+visualMarkup(e)+ (Array.isArray(e.extra)?e.extra.map(p=>'<section><h3>'+L(p[0])+'</h3><p>'+M(p[1])+'</p></section>').join(''):e.extra?'<section class="cl-example"><h3>'+L('Ví dụ & ứng dụng|Example & application')+'</h3><p>'+M(e.extra)+'</p></section>':'')+relatedMarkup(e)+'<section class="cl-source"><small>'+L(e.kind==='depth'||e.kind==='quick'?'Ghi chú bổ sung · liên kết bài học|Supplementary note · linked lesson':'Trích từ nội dung khóa học|From course material')+'</small><strong>'+L(e.unitTitle)+'</strong></section></div><footer><button type="button" class="cl-open-lesson">'+L('Mở bài học đầy đủ|Open full lesson')+' →</button></footer></div>';
+ dialog.innerHTML='<div class="cl-detail"><header><div><small>'+L(e.courseTitle)+' · LEVEL '+E(e.levels.join('/'))+'</small><h2 id="cl-detail-title">'+L(e.title)+'</h2>'+(window.CFA_LEARNING_PRIORITY?.badge(e.studyCategory,document.documentElement.lang)||'')+'</div><button type="button" class="cl-close" aria-label="'+L('Đóng|Close')+'">×</button></header><div class="cl-detail-body"><section><h3>'+L('Giải thích|Explanation')+'</h3><div class="cl-math-copy">'+M(e.text)+'</div></section>'+visualMarkup(e)+ (Array.isArray(e.extra)?e.extra.map(p=>'<section><h3>'+L(p[0])+'</h3><div class="cl-math-copy">'+M(p[1])+'</div></section>').join(''):e.extra?'<section class="cl-example"><h3>'+L('Ví dụ & ứng dụng|Example & application')+'</h3><div class="cl-math-copy">'+M(e.extra)+'</div></section>':'')+relatedMarkup(e)+'<section class="cl-source"><small>'+L(e.kind==='depth'||e.kind==='quick'?'Ghi chú bổ sung · liên kết bài học|Supplementary note · linked lesson':'Trích từ nội dung khóa học|From course material')+'</small><strong>'+L(e.unitTitle)+'</strong></section></div><footer><button type="button" class="cl-open-lesson">'+L('Mở bài học đầy đủ|Open full lesson')+' →</button></footer></div>';
  dialog.querySelector('.cl-close').onclick=()=>dialog.close();
  dialog.querySelectorAll('[data-related]').forEach(b=>b.onclick=()=>openDetail(b.dataset.related,trigger));
  dialog.onclick=ev=>{if(ev.target===dialog)dialog.close()};
