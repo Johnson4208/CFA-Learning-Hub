@@ -84,9 +84,27 @@ function bindCalc(f,host){
  };
  inputs.forEach(i=>i.oninput=update);update();
 }
+function applicationWork(raw){
+ const source=String(raw??'');
+ let out='',last=0;
+ for(const m of source.matchAll(/\[\[math:([\s\S]*?)\]\]/g)){
+  const before=source.slice(last,m.index).trim().replace(/^;\s*/, '');
+  if(before)out+='<div class="fl-app-work-text">'+E(before)+'</div>';
+  const expression=m[1];
+  let rendered;
+  try{rendered=window.CFA_TEXTBOOK?.formatEquation(expression)||E(plainFormula(expression));}
+  catch{rendered=E(expression);}
+  out+='<div class="fl-equation fl-app-equation">'+rendered+'</div>';
+  last=m.index+m[0].length;
+ }
+ if(last===0)return E(source);
+ const tail=source.slice(last).trim().replace(/^;\s*/, '');
+ if(tail)out+='<div class="fl-app-work-text">'+E(tail)+'</div>';
+ return out;
+}
 function applicationMarkup(f){
  const a=window.CFA_FORMULA_APPLICATIONS?.[f.id];if(!a)return f.example?'<section class="fl-application"><div class="fl-app-head"><h3>'+L('Ví dụ thay số|Worked numerical example')+'</h3><span>'+L('Mô phỏng|Illustrative case')+'</span></div><div class="fl-app-step"><span class="fl-app-number">01</span><div><p>'+L(f.example)+'</p></div></div></section>':'';
- return '<section class="fl-application"><div class="fl-app-head"><div><small>'+L('ỨNG DỤNG THỰC TẾ|PRACTICAL APPLICATION')+'</small><h3>'+L('Từ công thức đến quyết định|From formula to decision')+'</h3></div><span>'+L('Mô phỏng|Illustrative case')+'</span></div><div class="fl-app-step"><span class="fl-app-number">01</span><div><h4>'+L('Bối cảnh & dữ liệu|Business context & inputs')+'</h4><p>'+L(a.scenario)+'</p></div></div><div class="fl-app-step"><span class="fl-app-number">02</span><div><h4>'+L('Thay số & tính kết quả|Substitute & calculate')+'</h4><div class="fl-app-work">'+E(a.work)+'</div></div></div><div class="fl-app-step fl-app-decision"><span class="fl-app-number">03</span><div><h4>'+L('Diễn giải & hành động|Interpret & decide')+'</h4><p>'+L(a.decision)+'</p></div></div></section>';
+ return '<section class="fl-application"><div class="fl-app-head"><div><small>'+L('ỨNG DỤNG THỰC TẾ|PRACTICAL APPLICATION')+'</small><h3>'+L('Từ công thức đến quyết định|From formula to decision')+'</h3></div><span>'+L('Mô phỏng|Illustrative case')+'</span></div><div class="fl-app-step"><span class="fl-app-number">01</span><div><h4>'+L('Bối cảnh & dữ liệu|Business context & inputs')+'</h4><p>'+L(a.scenario)+'</p></div></div><div class="fl-app-step"><span class="fl-app-number">02</span><div><h4>'+L('Thay số & tính kết quả|Substitute & calculate')+'</h4><div class="fl-app-work">'+applicationWork(a.work)+'</div></div></div><div class="fl-app-step fl-app-decision"><span class="fl-app-number">03</span><div><h4>'+L('Diễn giải & hành động|Interpret & decide')+'</h4><p>'+L(a.decision)+'</p></div></div></section>';
 }
 function plainFormula(source){
  let i=0;function part(stops=''){let s='';while(i<source.length&&!stops.includes(source[i])){if(source.startsWith('frac(',i)){i+=5;const n=part(';');if(source[i]!==';')throw Error('Invalid fraction');i++;const d=part(')');if(source[i]!==')')throw Error('Invalid fraction');i++;s+='('+n+')/('+d+')';}else if(source[i]==='('){i++;s+='('+part(')');if(source[i]===')'){s+=')';i++;}}else{s+=source[i++];}}return s;}return part();
