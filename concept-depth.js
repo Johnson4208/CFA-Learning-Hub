@@ -13684,7 +13684,7 @@ window.CFA_CONCEPT_DEPTH=[
     "lesson": "assets-debt",
     "id": "fsa-normal-capacity",
     "title": "Normal capacity · Công suất bình thường|Normal capacity",
-    "preview": "Expected average production under normal conditions; fixed overhead allocation không inflated do low output.|Expected average normal production; avoid inflating fixed overhead per unit during low output.",
+    "preview": "IAS 2 phân bổ định phí sản xuất dựa trên công suất bình thường; khi sản lượng thấp không tăng định phí trên mỗi đơn vị, phần không phân bổ ghi chi phí. Khi sản lượng cao bất thường, giảm mức phân bổ mỗi đơn vị để tránh ghi tồn kho vượt chi phí.|IAS 2 allocates fixed production overhead based on normal capacity. Low output does not increase overhead per unit; unallocated overhead is expensed. At abnormally high output, reduce allocation per unit to avoid measuring inventory above cost.",
     "text": "Expected average production under normal conditions; fixed overhead allocation không inflated do low output.|Expected average normal production; avoid inflating fixed overhead per unit during low output.",
     "example": "120/1000×600=72.|120/1000×600=72.",
     "aliases": [
@@ -13916,7 +13916,7 @@ window.CFA_CONCEPT_DEPTH=[
     "lesson": "assets-debt",
     "id": "fsa-lifo-reserve",
     "title": "LIFO reserve · Chênh lệch LIFO–FIFO|LIFO reserve",
-    "preview": "Alternative-cost inventory minus LIFO inventory, verify disclosed basis; FIFO adjustment uses reserve change.|Alternative-cost inventory less LIFO inventory, verify basis; FIFO adjustment uses reserve change.",
+    "preview": "Nếu reserve được định nghĩa là FIFO inventory − LIFO inventory, FIFO inventory = LIFO inventory + reserve; FIFO COGS = LIFO COGS − thay đổi reserve trong kỳ, giả định cùng giao dịch và không có điều chỉnh khác. Kiểm tra cơ sở công bố trước khi chuyển đổi.|If the reserve is FIFO inventory less LIFO inventory, FIFO inventory = LIFO inventory + reserve; FIFO COGS = LIFO COGS − change in reserve, assuming matched transactions and no other adjustments. Verify the disclosed basis before conversion.",
     "text": "Alternative-cost inventory minus LIFO inventory, verify disclosed basis; FIFO adjustment uses reserve change.|Alternative-cost inventory less LIFO inventory, verify basis; FIFO adjustment uses reserve change.",
     "example": "R_end320−R_begin200=120.|R_end320−R_begin200=120.",
     "aliases": [
@@ -14127,7 +14127,7 @@ window.CFA_CONCEPT_DEPTH=[
     "lesson": "assets-debt",
     "id": "fsa-inventory-turnover",
     "title": "Inventory turnover · Vòng quay tồn kho|Inventory turnover",
-    "preview": "COGS/average inventory; affected by cost formula and write-downs.|COGS divided by average inventory; sensitive to costing and write-downs.",
+    "preview": "Inventory turnover = frac(CostOfGoodsSold;AverageInventory). Tồn kho bình quân thường bằng trung bình đầu và cuối kỳ; dùng bình quân nhiều thời điểm nếu mùa vụ mạnh. Tỷ số cao có thể phản ánh bán nhanh hoặc thiếu hàng; phương pháp tính giá và write-down ảnh hưởng so sánh.|Inventory turnover = frac(CostOfGoodsSold;AverageInventory). Average opening and closing inventory, or use more observations for seasonal businesses. High turnover can indicate fast sales or stock shortages; costing methods and write-downs affect comparability.",
     "text": "COGS/average inventory; affected by cost formula and write-downs.|COGS divided by average inventory; sensitive to costing and write-downs.",
     "example": "1600/900=1.7778.|1600/900=1.7778.",
     "aliases": [
@@ -14150,7 +14150,7 @@ window.CFA_CONCEPT_DEPTH=[
     "lesson": "assets-debt",
     "id": "fsa-dio",
     "title": "Days inventory outstanding (DIO) · Số ngày tồn kho|Days inventory outstanding (DIO)",
-    "preview": "Period days divided by inventory turnover; cost-based proxy.|Period days divided by inventory turnover; cost-based proxy.",
+    "preview": "DIO = frac(DaysInPeriod;InventoryTurnover). Ước tính số ngày hàng tồn kho theo giá vốn, không phải tuổi thực tế từng SKU. Dùng số ngày đúng kỳ và tỷ số turnover cùng kỳ.|DIO = frac(DaysInPeriod;InventoryTurnover). Estimates inventory days on a cost basis, not actual age of each SKU. Match period days to the turnover measurement period.",
     "text": "Period days divided by inventory turnover; cost-based proxy.|Period days divided by inventory turnover; cost-based proxy.",
     "example": "365/1.54≈237.01.|365/1.54≈237.01.",
     "aliases": [
@@ -14449,7 +14449,7 @@ window.CFA_CONCEPT_DEPTH=[
     "lesson": "assets-debt",
     "id": "fsa-straight-line",
     "title": "Straight-line depreciation · Khấu hao đường thẳng|Straight-line depreciation",
-    "preview": "Depreciable amount / useful life when even consumption.|Depreciable amount divided by life for even consumption.",
+    "preview": "Khấu hao đường thẳng = frac(Cost−ResidualValue;UsefulLife). Phân bổ đều nếu mô hình tiêu thụ lợi ích phù hợp; bắt đầu khi tài sản sẵn sàng sử dụng. Thay đổi thời gian hữu ích hoặc giá trị còn lại là thay đổi ước tính, xử lý phi hồi tố.|Straight-line depreciation = frac(Cost−ResidualValue;UsefulLife). Allocates evenly when consistent with benefit consumption; begins when available for use. Changes in useful life or residual value are changes in estimates applied prospectively.",
     "text": "Depreciable amount / useful life when even consumption.|Depreciable amount divided by life for even consumption.",
     "example": "100/5=20.|100/5=20.",
     "aliases": [
@@ -14472,7 +14472,7 @@ window.CFA_CONCEPT_DEPTH=[
     "lesson": "assets-debt",
     "id": "fsa-declining-balance",
     "title": "Double declining balance · Khấu hao số dư giảm dần kép|Double declining balance",
-    "preview": "Twice straight-line rate on opening carrying, capped at residual in simplified schedule.|Twice straight-line rate on opening carrying, capped at residual in simplified schedule.",
+    "preview": "Phương pháp số dư giảm dần áp dụng tỷ lệ khấu hao cố định lên giá trị ghi sổ đầu kỳ. Double-declining balance là trường hợp riêng với tỷ lệ gấp đôi đường thẳng; không giảm giá trị dưới residual value.|Declining balance applies a fixed depreciation rate to opening carrying amount. Double-declining balance is a specific variant using twice the straight-line rate; do not depreciate below residual value.",
     "text": "Twice straight-line rate on opening carrying, capped at residual in simplified schedule.|Twice straight-line rate on opening carrying, capped at residual in simplified schedule.",
     "example": "120×40%=48.|120×40%=48.",
     "aliases": [
@@ -14496,7 +14496,7 @@ window.CFA_CONCEPT_DEPTH=[
     "lesson": "assets-debt",
     "id": "fsa-units-production",
     "title": "Units of production · Khấu hao theo sản lượng|Units of production",
-    "preview": "Depreciable amount / total expected units × actual units.|Depreciable amount divided by expected units times actual units.",
+    "preview": "Khấu hao kỳ = frac(Cost−ResidualValue;ExpectedTotalUnits) × ActualUnits. Phản ánh mức sử dụng thay vì thời gian; cần cập nhật ước tính sản lượng còn lại phi hồi tố khi thay đổi.|Period depreciation = frac(Cost−ResidualValue;ExpectedTotalUnits) × ActualUnits. Reflects usage rather than elapsed time; revise remaining output estimates prospectively when changed.",
     "text": "Depreciable amount / total expected units × actual units.|Depreciable amount divided by expected units times actual units.",
     "example": "100/50000×8000=16.|100/50000×8000=16.",
     "aliases": [
@@ -14542,7 +14542,7 @@ window.CFA_CONCEPT_DEPTH=[
     "lesson": "assets-debt",
     "id": "fsa-revaluation-model",
     "title": "Revaluation model · Mô hình đánh giá lại|Revaluation model",
-    "preview": "Eligible whole class measured at revalued amount, updated sufficiently regularly.|Eligible whole class measured at revalued amount, updated sufficiently regularly.",
+    "preview": "IAS 16 cho phép mô hình đánh giá lại nếu giá trị hợp lý đo đáng tin cậy; áp dụng cho toàn bộ nhóm tài sản và cập nhật đủ thường xuyên. Sau đánh giá lại tiếp tục khấu hao trên cơ sở mới. US GAAP nhìn chung không cho đánh giá tăng PP&E đang sử dụng.|IAS 16 permits revaluation when fair value is reliably measurable; apply to the entire asset class and update sufficiently regularly. Depreciate the revised amount subsequently. US GAAP generally does not permit upward revaluation of held-and-used PP&E.",
     "text": "Eligible whole class measured at revalued amount, updated sufficiently regularly.|Eligible whole class measured at revalued amount, updated sufficiently regularly.",
     "example": "Carrying80 → FV110.|Carrying80 → FV110.",
     "aliases": [
@@ -14658,7 +14658,7 @@ window.CFA_CONCEPT_DEPTH=[
     "lesson": "assets-debt",
     "id": "fsa-asc360-screen",
     "title": "ASC 360 recoverability test · Kiểm tra khả năng thu hồi US GAAP|ASC 360 recoverability test",
-    "preview": "Held-and-used in-scope asset first compared against undiscounted cash flows; if fails use fair value loss.|In-scope held-and-used asset first compared against undiscounted flows; if failed measure loss to fair value.",
+    "preview": "US GAAP ASC 360: với nhóm tài sản dài hạn đang sử dụng thuộc phạm vi, nếu giá trị ghi sổ vượt tổng dòng tiền không chiết khấu thì đo tổn thất bằng phần vượt giá trị hợp lý. Không hoàn nhập tổn thất cho tài sản đang sử dụng. Khác IAS 36 dùng recoverable amount.|US GAAP ASC 360: for in-scope held-and-used long-lived asset groups, if carrying amount exceeds undiscounted cash flows, measure impairment as carrying amount less fair value. Do not reverse impairment for held-and-used assets. IAS 36 instead uses recoverable amount.",
     "text": "Held-and-used in-scope asset first compared against undiscounted cash flows; if fails use fair value loss.|In-scope held-and-used asset first compared against undiscounted flows; if failed measure loss to fair value.",
     "example": "Carrying100, undiscounted110 passes.|Carrying100, undiscounted110 passes.",
     "aliases": [
@@ -14983,7 +14983,7 @@ window.CFA_CONCEPT_DEPTH=[
     "lesson": "assets-debt",
     "id": "fsa-lease-liability",
     "title": "Lease liability · Nợ thuê tài sản|Lease liability",
-    "preview": "Hiện giá các khoản thuê chưa trả thuộc phạm vi đo lường; sau đó cộng lãi và trừ tiền trả.|PV unpaid included lease payments; subsequent interest accretion and payments.",
+    "preview": "Tại commencement, đo PV các khoản thanh toán thuê chưa trả thuộc phạm vi, gồm khoản cố định thực chất, khoản phụ thuộc chỉ số/lãi suất theo mức ban đầu và các khoản quyền chọn/bảo đảm đủ điều kiện. Dùng implicit rate nếu readily determinable, nếu không dùng IBR. Sau đó tăng do lãi và giảm do thanh toán.|At commencement measure PV of included unpaid lease payments, including in-substance fixed payments, index/rate-linked payments at initial levels, and qualifying option/guarantee amounts. Use the implicit rate if readily determinable, otherwise IBR. Subsequently accrue interest and reduce for payments.",
     "text": "Hiện giá các khoản thuê chưa trả thuộc phạm vi đo lường; sau đó cộng lãi và trừ tiền trả.|PV unpaid included lease payments; subsequent interest accretion and payments.",
     "example": "40×3 at 10% → 99.4741.|40×3 at 10% → 99.4741.",
     "aliases": [
@@ -15120,7 +15120,7 @@ window.CFA_CONCEPT_DEPTH=[
     "lesson": "assets-debt",
     "id": "fsa-lease-finance",
     "title": "Finance lease · Thuê tài chính|Finance lease",
-    "preview": "Phân loại theo chuyển giao rủi ro/lợi ích cho bên cho thuê; bên thuê US GAAP có tiêu chí riêng và tách khấu hao, lãi.|Lessor risk/reward transfer model; US lessee applies specific finance criteria and separate interest/amortization.",
+    "preview": "IFRS 16 bên thuê áp dụng mô hình ROU và liability chung, trừ miễn trừ đủ điều kiện; phân loại finance/operating vẫn áp dụng cho bên cho thuê. US GAAP ASC 842 bên thuê phân loại finance nếu đáp ứng một trong các tiêu chí chuyển quyền sở hữu, quyền mua reasonably certain, phần lớn đời hữu ích, PV gần toàn bộ FV hoặc tài sản chuyên biệt.|IFRS 16 lessees use a common ROU asset and liability model, subject to eligible exemptions; finance/operating classification remains for lessors. Under ASC 842 a lessee finance lease meets any of the ownership transfer, reasonably certain purchase option, major part of economic life, substantially all fair value, or specialized asset criteria.",
     "text": "Phân loại theo chuyển giao rủi ro/lợi ích cho bên cho thuê; bên thuê US GAAP có tiêu chí riêng và tách khấu hao, lãi.|Lessor risk/reward transfer model; US lessee applies specific finance criteria and separate interest/amortization.",
     "example": "US finance expense depreciation plus interest.|US finance expense depreciation plus interest.",
     "aliases": [
@@ -15143,7 +15143,7 @@ window.CFA_CONCEPT_DEPTH=[
     "lesson": "assets-debt",
     "id": "fsa-lease-operating",
     "title": "Operating lease · Thuê hoạt động|Operating lease",
-    "preview": "Bên thuê US GAAP vẫn ghi ROU và nợ nhưng thường ghi một chi phí thuê đều; bên cho thuê giữ tài sản.|US lessee still recognizes ROU/liability, usually single lease cost; lessor retains asset.",
+    "preview": "ASC 842 bên thuê operating lease thường ghi nhận ROU và liability, với chi phí thuê đơn nhất thường theo đường thẳng; dòng tiền thuê thường là CFO. IFRS 16 không duy trì phân loại operating cho bên thuê thông thường, ngoại trừ các miễn trừ ghi nhận đủ điều kiện.|ASC 842 operating lessees generally recognize ROU assets and liabilities with a single lease cost usually on a straight-line basis; lease payments generally enter CFO. IFRS 16 does not retain ordinary lessee operating classification, subject to eligible recognition exemptions.",
     "text": "Bên thuê US GAAP vẫn ghi ROU và nợ nhưng thường ghi một chi phí thuê đều; bên cho thuê giữ tài sản.|US lessee still recognizes ROU/liability, usually single lease cost; lessor retains asset.",
     "example": "Annual operating lease cost40.|Annual operating lease cost40.",
     "aliases": [
