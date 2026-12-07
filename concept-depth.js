@@ -7672,7 +7672,7 @@ window.CFA_CONCEPT_DEPTH=[
     "id": "ethics-competence",
     "title": "Professional competence · Năng lực nghề nghiệp|Professional competence",
     "preview": "Knowledge, skills và abilities phù hợp công việc.|Knowledge, skills and abilities suited to the role.",
-    "text": "Knowledge, skills và abilities phù hợp công việc. Duy trì khi trách nhiệm đổi; không yêu cầu CE program cụ thể; outcome xấu không tự chứng minh thiếu competence.|Knowledge, skills and abilities suited to the role. Maintain capability as responsibilities change; no mandated specific CE program; bad outcomes alone do not establish incompetence.",
+    "text": "I(E): hành động với và duy trì năng lực cần thiết để hoàn thành trách nhiệm nghề nghiệp. Đánh giá kiến thức, kỹ năng và khả năng theo vai trò; cập nhật khi nhiệm vụ thay đổi. Không bắt buộc một chương trình CE cụ thể; kết quả đầu tư kém tự nó không chứng minh vi phạm.|I(E) requires acting with and maintaining the competence necessary to fulfill professional responsibilities. Assess knowledge, skills and abilities relative to the role and update them as duties change. No specific CE program is mandated; poor investment outcomes alone do not establish a violation.",
     "example": "Học payoff/model trước khi ký derivative recommendation.|Learn payoff/model before signing derivative recommendation.",
     "aliases": [
       "competence",
@@ -8295,7 +8295,7 @@ window.CFA_CONCEPT_DEPTH=[
     "id": "ethics-confidentiality",
     "title": "Client confidentiality · Bảo mật thông tin khách hàng|Client confidentiality",
     "preview": "Bảo mật khách hiện tại, cũ và tiềm năng.|Protect current, former and prospective client information.",
-    "text": "Bảo mật khách hiện tại, cũ và tiềm năng. Ngoại lệ: illegal activity, law requires, client permits; vẫn tuân luật. Scope consent, approved tools và access control.|Protect current, former and prospective client information. Exceptions: illegal activity, legal requirement, client permission; governing law still applies. Scope consent, approved tools and access control.",
+    "text": "III(E): bảo mật thông tin khách hàng hiện tại, cũ và tiềm năng, trừ khi thông tin liên quan hoạt động bất hợp pháp của khách hàng, pháp luật yêu cầu tiết lộ hoặc khách hàng cho phép. Nếu luật yêu cầu bảo mật ngay cả khi nghi ngờ bất hợp pháp, tuân thủ luật. Chỉ tiết lộ trong phạm vi được phép; hỏi compliance khi chưa rõ.|III(E) protects information about current, former and prospective clients unless it concerns illegal activities by the client, disclosure is required by law, or the client permits disclosure. If applicable law requires confidentiality even for suspected illegal activity, follow the law. Limit disclosure to authorized scope and consult compliance when uncertain.",
     "example": "Không gửi hồ sơ former client cho sales trái phép.|Do not send former client records to unauthorized sales.",
     "aliases": [
       "confidentiality",
@@ -8434,7 +8434,7 @@ window.CFA_CONCEPT_DEPTH=[
     "lesson": "conflicts",
     "id": "ethics-additional-compensation",
     "title": "Additional compensation · Thù lao bổ sung|Additional compensation",
-    "preview": "Benefit ngoài lương có thể xung đột employer; consent của mọi bên liên quan trước khi nhận nếu IV(B) áp dụng.|Benefits beyond employment pay may create conflicts; obtain all involved parties' consent before acceptance when IV(B) applies.",
+    "preview": "IV(B): không nhận quà, lợi ích, thù lao hoặc khoản đối đãi cạnh tranh hay có thể tạo xung đột với lợi ích người sử dụng lao động nếu chưa có đồng ý bằng văn bản từ tất cả các bên liên quan. Phân biệt quà cảm ơn của khách hàng với khoản thưởng có điều kiện theo kết quả tương lai; xem xét I(B) riêng.|IV(B) prohibits accepting gifts, benefits, compensation or consideration that competes with or might create a conflict with the employer's interest without written consent from all parties involved. Distinguish retrospective client appreciation from prospective performance-linked compensation; assess I(B) independently.",
     "text": "Benefit ngoài lương có thể xung đột employer; consent của mọi bên liên quan trước khi nhận nếu IV(B) áp dụng.|Benefits beyond employment pay may create conflicts; obtain all involved parties' consent before acceptance when IV(B) applies.",
     "example": "Thưởng hiệu suất trực tiếp từ khách.|Direct client performance bonus.",
     "aliases": [
@@ -8456,7 +8456,7 @@ window.CFA_CONCEPT_DEPTH=[
     "lesson": "conflicts",
     "id": "ethics-written-consent",
     "title": "Written consent · Chấp thuận bằng văn bản|Written consent",
-    "preview": "Chấp thuận có thể lưu và chứng minh; không chỉ thông báo hoặc nói miệng.|Documentable agreement; notification or oral permission alone is insufficient.",
+    "preview": "Khi IV(B) áp dụng, cần sự đồng ý bằng văn bản của tất cả các bên liên quan trước khi nhận lợi ích; thông báo đơn phương không phải đồng ý. Văn bản điện tử có thể ghi nhận sự đồng ý. Không mặc định mọi tiêu chuẩn đều yêu cầu written consent.|When IV(B) applies, obtain written consent from all parties involved before accepting the benefit; unilateral notification is not consent. Electronic documentation may record consent. Do not assume every Standard requires written consent.",
     "text": "Chấp thuận có thể lưu và chứng minh; không chỉ thông báo hoặc nói miệng.|Documentable agreement; notification or oral permission alone is insufficient.",
     "example": "Email chấp thuận có lưu điều khoản.|Retained email approval of terms.",
     "aliases": [
@@ -8858,7 +8858,7 @@ window.CFA_CONCEPT_DEPTH=[
     "lesson": "research-basis",
     "id": "ethics-retention-period",
     "title": "Retention period · Thời hạn lưu hồ sơ|Retention period",
-    "preview": "Theo quy định và policy áp dụng; nếu đều không có, 7 năm là khuyến nghị CFA.|Follow applicable rules and policy; absent both, seven years is CFA guidance.",
+    "preview": "V(C): phát triển và duy trì hồ sơ thích hợp hỗ trợ phân tích, khuyến nghị, hành động và giao tiếp đầu tư. Tuân thủ luật và yêu cầu công ty; nếu không có quy định áp dụng hoặc chính sách công ty, CFA Institute khuyến nghị ít nhất 7 năm. Đây là hướng dẫn, không phải thời hạn bắt buộc chung.|V(C) requires appropriate records supporting investment analyses, recommendations, actions and communications. Follow applicable regulation and firm requirements; absent applicable regulation or firm policy, CFA Institute recommends at least seven years. This is guidance, not a universal mandatory retention period.",
     "text": "Theo quy định và policy áp dụng; nếu đều không có, 7 năm là khuyến nghị CFA.|Follow applicable rules and policy; absent both, seven years is CFA guidance.",
     "example": "Giữ record theo quy định 10 năm nếu áp dụng.|Retain records for ten years if required.",
     "aliases": [
@@ -8971,7 +8971,7 @@ window.CFA_CONCEPT_DEPTH=[
     "lesson": "conflicts",
     "id": "ethics-conflict-mitigation",
     "title": "Conflict mitigation · Giảm thiểu xung đột|Conflict mitigation",
-    "preview": "Thay đổi cơ chế, phân quyền, review hoặc recusal để giảm tác động còn lại.|Redesign incentives, authority, review or recusal to reduce remaining conflicts.",
+    "preview": "VI(A): tránh hoặc công bố đầy đủ và công bằng các vấn đề có thể làm suy giảm tính độc lập, khách quan hoặc cản trở nghĩa vụ. Nếu không thể tránh, công bố nổi bật bằng ngôn ngữ dễ hiểu; giảm thiểu bằng recusal, kiểm soát và giám sát. Công bố không hợp thức hóa hành vi bị cấm.|VI(A) requires avoiding or making full and fair disclosure of matters reasonably expected to impair independence and objectivity or interfere with duties. Where avoidance is not feasible, disclose prominently in plain language; use recusal, controls and oversight to mitigate. Disclosure does not legitimize prohibited conduct.",
     "text": "Thay đổi cơ chế, phân quyền, review hoặc recusal để giảm tác động còn lại.|Redesign incentives, authority, review or recusal to reduce remaining conflicts.",
     "example": "Chuyển coverage cho analyst độc lập.|Reassign coverage to independent analyst.",
     "aliases": [
@@ -9241,7 +9241,7 @@ window.CFA_CONCEPT_DEPTH=[
     "lesson": "conflicts",
     "id": "ethics-referral-fee",
     "title": "Referral fee · Phí giới thiệu|Referral fee",
-    "preview": "Tiền hoặc lợi ích đổi lấy recommendation/giới thiệu; cả trả và nhận đều có thể phải công bố.|Payment or benefit for a recommendation or referral; both paid and received arrangements may require disclosure.",
+    "preview": "VI(C): công bố cho employer, khách hàng và khách hàng tiềm năng khi thích hợp mọi khoản thù lao, lợi ích hoặc consideration nhận từ hoặc trả cho người khác vì giới thiệu sản phẩm/dịch vụ. Nêu bản chất và giá trị ước tính để đánh giá thiên lệch và tổng chi phí; gồm lợi ích phi tiền mặt.|VI(C) requires disclosure to employers, clients and prospective clients, as appropriate, of compensation, consideration or benefits received from or paid to others for recommending products or services. Explain nature and estimated value so recipients can assess bias and total cost; include noncash benefits.",
     "text": "Tiền hoặc lợi ích đổi lấy recommendation/giới thiệu; cả trả và nhận đều có thể phải công bố.|Payment or benefit for a recommendation or referral; both paid and received arrangements may require disclosure.",
     "example": "Adviser nhận phí khi giới thiệu broker.|Adviser earns a broker referral fee.",
     "aliases": [
@@ -9869,7 +9869,7 @@ window.CFA_CONCEPT_DEPTH=[
     "lesson": "client-duties",
     "id": "ethics-gips-verification",
     "title": "Independent verification · Xác minh độc lập|Independent verification",
-    "preview": "Kiểm policy và thực thi toàn firm; khuyến nghị, không bắt buộc.|Firm-wide testing of policies and implementation; recommended, not mandatory.",
+    "preview": "Verification là kiểm tra độc lập ở cấp firm về việc thiết kế và triển khai chính sách, thủ tục theo phạm vi GIPS. Được khuyến nghị nhưng không bắt buộc để tuyên bố tuân thủ. Không bảo đảm độ chính xác của từng báo cáo composite; performance examination có phạm vi cụ thể hơn.|Verification is independent firm-wide testing of the design and implementation of policies and procedures within GIPS scope. Recommended but not required to claim compliance. It does not assure accuracy of any specific composite report; performance examination has a more specific scope.",
     "text": "Kiểm policy và thực thi toàn firm; khuyến nghị, không bắt buộc.|Firm-wide testing of policies and implementation; recommended, not mandatory.",
     "example": "Verifier kiểm policy toàn firm.|Verifier tests firm-wide policies.",
     "aliases": [
