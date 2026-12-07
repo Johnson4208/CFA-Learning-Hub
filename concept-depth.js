@@ -15446,7 +15446,7 @@ window.CFA_CONCEPT_DEPTH=[
     "lesson": "assets-debt",
     "id": "fsa-pension-remeasurement",
     "title": "Pension remeasurements · Đo lại hưu trí|Pension remeasurements",
-    "preview": "Khoản đo lại IAS19 gồm lãi lỗ actuarial, lợi suất ngoài phần lãi và thay đổi trần tài sản ngoài lãi; OCI không tái phân loại.|IAS19 actuarial effects, return excluding net interest and ceiling changes excluding interest; OCI nonrecycled.",
+    "preview": "IAS 19: tái đo lường gồm lãi/lỗ actuarial, lợi suất tài sản quỹ ngoài phần net interest và thay đổi asset ceiling ngoài net interest. Ghi OCI và không tái phân loại vào P/L; service cost và net interest thường vào P/L.|IAS 19 remeasurements include actuarial gains/losses, plan asset returns excluding net interest and asset ceiling changes excluding net interest. Recognize in OCI without recycling to profit or loss; service cost and net interest generally enter profit or loss.",
     "text": "Khoản đo lại IAS19 gồm lãi lỗ actuarial, lợi suất ngoài phần lãi và thay đổi trần tài sản ngoài lãi; OCI không tái phân loại.|IAS19 actuarial effects, return excluding net interest and ceiling changes excluding interest; OCI nonrecycled.",
     "example": "8+8.5−6=10.5 loss.|8+8.5−6=10.5 loss.",
     "aliases": [
@@ -15847,7 +15847,7 @@ window.CFA_CONCEPT_DEPTH=[
     "lesson": "revenue-tax",
     "id": "fsa-tax-base",
     "title": "Tax base · Cơ sở tính thuế|Tax base",
-    "preview": "Giá trị xác định hậu quả thuế khi thu hồi tài sản hoặc trả nợ.|Amount used to determine tax consequences of recovery or settlement.",
+    "preview": "Tax base của tài sản là số được khấu trừ thuế khi thu hồi lợi ích kinh tế chịu thuế; nếu lợi ích không chịu thuế thì bằng carrying amount. Tax base của nợ thường là carrying amount trừ khoản được khấu trừ trong tương lai; doanh thu nhận trước có quy tắc riêng.|An asset tax base is the amount deductible against taxable benefits on recovery; if benefits are not taxable, it equals carrying amount. A liability tax base generally equals carrying amount less future deductible amounts; advance revenue has a specific rule.",
     "text": "Giá trị xác định hậu quả thuế khi thu hồi tài sản hoặc trả nợ.|Amount used to determine tax consequences of recovery or settlement.",
     "example": "PPE80/base60.|PPE80/base60.",
     "aliases": [
@@ -15962,7 +15962,7 @@ window.CFA_CONCEPT_DEPTH=[
     "lesson": "revenue-tax",
     "id": "fsa-dtl",
     "title": "Deferred tax liability (DTL) · Nợ thuế hoãn lại|Deferred tax liability (DTL)",
-    "preview": "Thuế tương lai từ taxable differences, có ngoại lệ.|Future tax on taxable differences, subject to exceptions.",
+    "preview": "DTL thường bằng chênh lệch tạm thời chịu thuế nhân thuế suất dự kiến khi đảo ngược, có ngoại lệ ghi nhận. Ví dụ tài sản ghi sổ 100, tax base 70, thuế suất 25%: DTL 7,5. Không chiết khấu theo IAS 12.|DTL generally equals taxable temporary difference times the applicable reversal tax rate, subject to recognition exceptions. An asset carrying amount of 100 and tax base of 70 at 25% gives DTL 7.5. IAS 12 prohibits discounting.",
     "text": "Thuế tương lai từ taxable differences, có ngoại lệ.|Future tax on taxable differences, subject to exceptions.",
     "example": "20×25%=5.|20×25%=5.",
     "aliases": [
@@ -15986,7 +15986,7 @@ window.CFA_CONCEPT_DEPTH=[
     "lesson": "revenue-tax",
     "id": "fsa-dta",
     "title": "Deferred tax asset (DTA) · Tài sản thuế hoãn lại|Deferred tax asset (DTA)",
-    "preview": "Lợi ích thuế tương lai từ deductible differences/losses/credits, có điều kiện ghi nhận.|Future tax benefit from deductible differences/losses/credits, subject to recognition.",
+    "preview": "DTA phát sinh từ chênh lệch tạm thời được khấu trừ, lỗ hoặc tín dụng thuế chưa dùng. IAS 12 ghi nhận trong phạm vi có khả năng có lợi nhuận chịu thuế để sử dụng; ASC 740 ghi nhận rồi lập valuation allowance khi cần. Không đồng nghĩa tiền thuế được hoàn ngay.|DTA arises from deductible temporary differences and unused tax losses or credits. IAS 12 recognizes to the extent probable taxable profit will be available; ASC 740 recognizes and applies a valuation allowance as needed. Not an immediate tax refund.",
     "text": "Lợi ích thuế tương lai từ deductible differences/losses/credits, có điều kiện ghi nhận.|Future tax benefit from deductible differences/losses/credits, subject to recognition.",
     "example": "20×25%=5.|20×25%=5.",
     "aliases": [
@@ -16010,7 +16010,7 @@ window.CFA_CONCEPT_DEPTH=[
     "lesson": "revenue-tax",
     "id": "fsa-deferred-tax-expense",
     "title": "Deferred tax expense · Chi phí thuế hoãn lại|Deferred tax expense",
-    "preview": "Phần deferred tax ghi P/L; khác toàn bộ biến động số dư.|Deferred tax recognized in P/L, not all balance changes.",
+    "preview": "Chi phí thuế hoãn lại trong P/L phản ánh thay đổi DTL trừ thay đổi DTA thuộc P/L. Loại thay đổi ghi OCI, equity, business combinations và các biến động ngoài P/L khác; không suy ra máy móc từ hai bảng cân đối.|Deferred tax expense in profit or loss reflects changes in DTL less changes in DTA attributable to profit or loss. Exclude changes recognized in OCI, equity, business combinations and other non-P/L movements; do not infer mechanically from two balance sheets.",
     "text": "Phần deferred tax ghi P/L; khác toàn bộ biến động số dư.|Deferred tax recognized in P/L, not all balance changes.",
     "example": "P/L DTL tăng5 → expense5.|P/L DTL rises5 → expense5.",
     "aliases": [
@@ -16197,7 +16197,7 @@ window.CFA_CONCEPT_DEPTH=[
     "lesson": "revenue-tax",
     "id": "fsa-effective-tax-rate",
     "title": "Effective tax rate (ETR) · Thuế suất hiệu dụng|Effective tax rate (ETR)",
-    "preview": "Total P/L income tax expense chia accounting PBT.|Total P/L tax expense divided by book PBT.",
+    "preview": "ETR = frac(IncomeTaxExpense;ProfitBeforeTax). Dùng tổng thuế hiện hành và hoãn lại trong P/L cùng phạm vi lợi nhuận trước thuế. ETR có thể khác statutory rate do chênh lệch vĩnh viễn, cơ cấu quốc gia và điều chỉnh thuế; PBT gần 0 hoặc âm làm tỷ số khó hiểu.|ETR = frac(IncomeTaxExpense;ProfitBeforeTax). Use current and deferred P/L tax with matched pretax profit. Permanent differences, geographic mix and tax adjustments can explain deviations from statutory rates; near-zero or negative PBT impairs interpretation.",
     "text": "Total P/L income tax expense chia accounting PBT.|Total P/L tax expense divided by book PBT.",
     "example": "42/200=21%.|42/200=21%.",
     "aliases": [
@@ -16643,7 +16643,7 @@ window.CFA_CONCEPT_DEPTH=[
     "lesson": "cash-quality",
     "id": "fsa-accrual-ratio",
     "title": "Accrual ratio · Tỷ lệ dồn tích|Accrual ratio",
-    "preview": "Trong bài này (NI−CFO)/average total assets; so cùng định nghĩa.|Here (NI−CFO)/average total assets; compare consistent definitions.",
+    "preview": "Theo quy ước dòng tiền đơn giản ở đây, accrual ratio = frac(NetIncome−CFO;AverageTotalAssets). Tỷ số dương cao có thể gợi ý lợi nhuận chưa chuyển thành tiền nhưng cần xem tăng trưởng, mùa vụ và phân loại dòng tiền; không phải bằng chứng gian lận.|Under this simplified cash-flow convention, accrual ratio = frac(NetIncome−CFO;AverageTotalAssets). High positive accruals may suggest weak cash conversion, but examine growth, seasonality and cash-flow classification; not proof of fraud.",
     "text": "Trong bài này (NI−CFO)/average total assets; so cùng định nghĩa.|Here (NI−CFO)/average total assets; compare consistent definitions.",
     "example": "30/300=10%.|30/300=10%.",
     "aliases": [
@@ -16665,7 +16665,7 @@ window.CFA_CONCEPT_DEPTH=[
     "lesson": "cash-quality",
     "id": "fsa-cash-conversion",
     "title": "Cash conversion ratio · Tỷ lệ chuyển lợi nhuận thành tiền|Cash conversion ratio",
-    "preview": "CFO/NI theo convention bài này khi NI dương có ý nghĩa.|CFO/NI in this lesson for meaningful positive NI.",
+    "preview": "Theo quy ước bài học, cash conversion = frac(CFO;NetIncome). Dùng cùng kỳ và phạm vi; NI âm hoặc gần 0 làm tỷ số khó diễn giải. CFO cao do trì hoãn trả nhà cung cấp không nhất thiết bền vững. Khác cash conversion cycle.|Under this lesson convention, cash conversion = frac(CFO;NetIncome). Match period and scope; negative or near-zero NI impairs interpretation. CFO boosted by delayed supplier payments may not be sustainable. Distinct from cash conversion cycle.",
     "text": "CFO/NI theo convention bài này khi NI dương có ý nghĩa.|CFO/NI in this lesson for meaningful positive NI.",
     "example": "50/80=62.5%.|50/80=62.5%.",
     "aliases": [
@@ -18095,7 +18095,7 @@ window.CFA_CONCEPT_DEPTH=[
     "lesson": "forecast",
     "id": "fsa-real-sales-growth",
     "title": "Real sales growth · Tăng trưởng doanh thu thực|Real sales growth",
-    "preview": "Nominal growth điều chỉnh relevant output price index; không luôn bằng CPI-adjusted growth.|Nominal growth adjusted for relevant output prices, not necessarily CPI.",
+    "preview": "Tăng trưởng doanh thu thực = frac(1+NominalSalesGrowth;1+RelevantPriceGrowth) − 1. Dùng chỉ số giá phù hợp với sản phẩm và thị trường, không mặc định CPI. Thay đổi mix và tỷ giá có thể cần tách riêng.|Real sales growth = frac(1+NominalSalesGrowth;1+RelevantPriceGrowth) − 1. Use a price index relevant to products and markets, not automatically CPI. Mix and currency effects may require separate analysis.",
     "text": "Nominal growth điều chỉnh relevant output price index; không luôn bằng CPI-adjusted growth.|Nominal growth adjusted for relevant output prices, not necessarily CPI.",
     "example": "1.0815/1.05−1=3%.|1.0815/1.05−1=3%.",
     "aliases": [
@@ -18139,7 +18139,7 @@ window.CFA_CONCEPT_DEPTH=[
     "lesson": "forecast",
     "id": "fsa-stable-reinvestment-rate",
     "title": "Stable reinvestment rate · Tỷ lệ tái đầu tư ổn định|Stable reinvestment rate",
-    "preview": "Trong steady state, g/incremental ROIC; không áp dụng máy móc khi ROIC âm hoặc g không bền.|In steady state, g/incremental ROIC; not mechanical for negative ROIC or unsustainable growth.",
+    "preview": "Trong trạng thái ổn định, reinvestment rate = frac(SustainableGrowthRate;IncrementalROIC), giả định tăng trưởng NOPAT do tái đầu tư với suất sinh lời biên ổn định. Không áp dụng máy móc cho ROIC âm, tăng trưởng do thay đổi margin hoặc g không bền vững.|In steady state, reinvestment rate = frac(SustainableGrowthRate;IncrementalROIC), assuming NOPAT growth comes from reinvestment at stable incremental returns. Do not apply mechanically to negative ROIC, margin-driven growth or unsustainable g.",
     "text": "Trong steady state, g/incremental ROIC; không áp dụng máy móc khi ROIC âm hoặc g không bền.|In steady state, g/incremental ROIC; not mechanical for negative ROIC or unsustainable growth.",
     "example": "3%/12%=25%.|3%/12%=25%.",
     "aliases": [
