@@ -76,6 +76,21 @@ function legacyMath(raw){
  return out+E(raw.slice(last));
 }
 
+function plainExpression(raw){
+ let out='',last=0;
+ for(const m of raw.matchAll(/frac\(|pow\(|sqrt\(/g)){
+  if(m.index<last)continue;
+  let i=m.index,kind=m[0],depth=1,sep=-1,j=i+kind.length;
+  for(;j<raw.length;j++){const c=raw[j];if(c==='(')depth++;else if(c===')'&&--depth===0)break;else if(c===';'&&depth===1)sep=j;}
+  if(j===raw.length||(kind!=='sqrt('&&sep<0))continue;
+  const a=plainExpression(raw.slice(i+kind.length,sep<0?j:sep)),b=sep<0?'':plainExpression(raw.slice(sep+1,j));
+  out+=raw.slice(last,i)+(kind==='frac('?'('+a+') / ('+b+')':kind==='pow('?'('+a+')^('+b+')':'√('+a+')');last=j+1;
+ }
+ return out+raw.slice(last);
+}
+function previewMath(s){
+ return E(plainExpression(String(T(s)??'').replace(/\[\[math:([\s\S]*?)\]\]/g,'$1')));
+}
 const norm=s=>String(s??'').toLocaleLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/đ/g,'d');
 let level='all',course='all',query='',page=1,mode='all',chosen=null;
 const size=24;
@@ -118,7 +133,7 @@ function drawResults(){
  const host=document.getElementById('concept-results');if(!host)return;
  const results=filtered(),pages=Math.max(1,Math.ceil(results.length/size));page=Math.min(page,pages);
  const count=document.getElementById('concept-count');count.textContent=results.length+' '+T('mục tra cứu|entries');
- host.innerHTML=results.length?'<div class="cl-grid">'+results.slice((page-1)*size,page*size).map(e=>'<button type="button" class="cl-card" data-concept="'+e.id+'"><span class="cl-card-top"><span>'+E(kindLabel(e.kind))+'</span><span>↗</span></span><strong>'+L(e.title)+'</strong><p>'+L(e.text)+'</p><span class="cl-card-course">'+L(e.courseTitle)+' · '+E(e.levels.join('/'))+'</span></button>').join('')+'</div><div class="cl-pagination"><button type="button" id="cl-prev" '+(page===1?'disabled':'')+'>← '+L('Trước|Previous')+'</button><span>'+page+' / '+pages+'</span><button type="button" id="cl-next" '+(page===pages?'disabled':'')+'>'+L('Sau|Next')+' →</button></div>':'<div class="cl-empty">'+L('Không tìm thấy khái niệm phù hợp. Thử từ khóa tiếng Anh hoặc bỏ bớt bộ lọc.|No matching concepts. Try an English term or fewer filters.')+'</div>';
+ host.innerHTML=results.length?'<div class="cl-grid">'+results.slice((page-1)*size,page*size).map(e=>'<button type="button" class="cl-card" data-concept="'+e.id+'"><span class="cl-card-top"><span>'+E(kindLabel(e.kind))+'</span><span>↗</span></span><strong>'+L(e.title)+'</strong><p>'+previewMath(e.text)+'</p><span class="cl-card-course">'+L(e.courseTitle)+' · '+E(e.levels.join('/'))+'</span></button>').join('')+'</div><div class="cl-pagination"><button type="button" id="cl-prev" '+(page===1?'disabled':'')+'>← '+L('Trước|Previous')+'</button><span>'+page+' / '+pages+'</span><button type="button" id="cl-next" '+(page===pages?'disabled':'')+'>'+L('Sau|Next')+' →</button></div>':'<div class="cl-empty">'+L('Không tìm thấy khái niệm phù hợp. Thử từ khóa tiếng Anh hoặc bỏ bớt bộ lọc.|No matching concepts. Try an English term or fewer filters.')+'</div>';
  host.querySelectorAll('[data-concept]').forEach(b=>b.onclick=()=>openDetail(b.dataset.concept,b));
  for(const [id,delta] of [['cl-prev',-1],['cl-next',1]]){const b=host.querySelector('#'+id);if(b)b.onclick=()=>{page+=delta;drawResults();document.getElementById('concept-count').scrollIntoView({block:'start',behavior:'instant'})}}
 }
