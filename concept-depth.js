@@ -4697,7 +4697,7 @@ window.CFA_CONCEPT_DEPTH=[
     "lesson": "capm",
     "id": "capm-detail",
     "title": "Capital asset pricing model (CAPM) · Mô hình định giá tài sản vốn|Capital asset pricing model (CAPM)",
-    "text": "CAPM liên hệ expected return với risk-free rate và systematic risk đo bằng beta. E(Rᵢ)=Rf+βᵢ(E(Rm)−Rf) dưới giả định mô hình. Beta=covariance/market variance, không phải total volatility; alpha phụ thuộc benchmark/model, không tự chứng minh skill.|CAPM links expected return to the risk-free rate and systematic risk measured by beta. E(Rᵢ)=Rf+βᵢ(E(Rm)−Rf) under model assumptions. Beta=covariance/market variance, not total volatility; alpha depends on benchmark/model and does not prove skill.",
+    "text": "CAPM liên hệ expected return với risk-free rate và systematic risk đo bằng beta. E(Rᵢ)=Rf+βᵢ(E(Rm)−Rf) dưới giả định mô hình. Beta=frac(Covariance;MarketVariance), không phải total volatility; alpha phụ thuộc benchmark/model, không tự chứng minh skill.|CAPM links expected return to the risk-free rate and systematic risk measured by beta. E(Rᵢ)=Rf+βᵢ(E(Rm)−Rf) under model assumptions. Beta=frac(Covariance;MarketVariance), not total volatility; alpha depends on benchmark/model and does not prove skill.",
     "preview": "CAPM liên hệ expected return với risk-free rate và systematic risk đo bằng beta.|CAPM links expected return to the risk-free rate and systematic risk measured by beta.",
     "example": "Rf3%, E(Rm)8%, beta1.2: expected return9%.|Rf3%, E(Rm)8%, beta1.2: expected return9%.",
     "aliases": [
@@ -4778,7 +4778,7 @@ window.CFA_CONCEPT_DEPTH=[
     "lesson": "appraisal",
     "id": "sharpe-ratio",
     "title": "Sharpe ratio · Tỷ số Sharpe|Sharpe ratio",
-    "text": "Sharpe đo mean excess return trên mỗi đơn vị volatility thích hợp. Ex ante với Rf cố định dùng (E(Rp)−Rf)/σp; ex post dùng mean excess return/SD excess returns cùng chuỗi. Zero denominator không xác định; ratio âm cần thận trọng, đồng bộ horizon.|Sharpe measures mean excess return per unit of appropriate volatility. Ex ante with constant Rf uses (E(Rp)−Rf)/σp; ex post uses mean excess return/SD excess returns. Zero denominator undefined; negative ratios need care; match horizons.",
+    "text": "Sharpe đo mean excess return trên mỗi đơn vị volatility thích hợp. Ex ante với Rf cố định dùng frac(E(Rp)−Rf;σp); ex post dùng frac(MeanExcessReturn;SDExcessReturns) cùng chuỗi. Zero denominator không xác định; ratio âm cần thận trọng, đồng bộ horizon.|Sharpe measures mean excess return per unit of appropriate volatility. Ex ante with constant Rf uses frac(E(Rp)−Rf;σp); ex post uses frac(MeanExcessReturn;SDExcessReturns). Zero denominator undefined; negative ratios need care; match horizons.",
     "preview": "Sharpe đo mean excess return trên mỗi đơn vị volatility thích hợp.|Sharpe measures mean excess return per unit of appropriate volatility.",
     "example": "Return10%, Rf2%, SD16%: Sharpe0.5.|Return10%, Rf2%, SD16%: Sharpe0.5.",
     "aliases": [
@@ -4804,7 +4804,7 @@ window.CFA_CONCEPT_DEPTH=[
     "lesson": "appraisal",
     "id": "tracking-error-detail",
     "title": "Tracking error · Sai lệch chuẩn chủ động|Tracking error",
-    "text": "Tracking error là SD chuỗi active returns Rp−Rb cùng kỳ. Không phải chênh lệch một kỳ hoặc volatility danh mục. Ex post thường dùng sample SD; ex ante dùng risk model. Đồng bộ benchmark, horizon, fee basis; IR dùng mean active return/TE.|Tracking error is the SD of matched-period active returns Rp−Rb. Not one-period return difference or portfolio volatility. Ex post commonly uses sample SD; ex ante uses risk models. Match benchmark, horizon and fee basis; IR uses mean active return/TE.",
+    "text": "Tracking error là SD chuỗi active returns Rp−Rb cùng kỳ. Không phải chênh lệch một kỳ hoặc volatility danh mục. Ex post thường dùng sample SD; ex ante dùng risk model. Đồng bộ benchmark, horizon, fee basis; IR dùng frac(MeanActiveReturn;TE).|Tracking error is the SD of matched-period active returns Rp−Rb. Not one-period return difference or portfolio volatility. Ex post commonly uses sample SD; ex ante uses risk models. Match benchmark, horizon and fee basis; IR uses frac(MeanActiveReturn;TE).",
     "preview": "Tracking error là SD chuỗi active returns Rp−Rb cùng kỳ.|Tracking error is the SD of matched-period active returns Rp−Rb.",
     "example": "Active returns 1%,−1%,3%,−3%: sample TE≈2.58% trên cơ sở kỳ đó.|Active returns 1%,−1%,3%,−3%: sample TE≈2.58% on that period basis.",
     "aliases": [
@@ -4939,7 +4939,7 @@ window.CFA_CONCEPT_DEPTH=[
     "lesson": "cost-allocation",
     "id": "depreciation-impairment",
     "title": "Depreciation vs impairment · Khấu hao và suy giảm giá trị|Depreciation vs impairment",
-    "text": "Depreciation phân bổ depreciable amount có hệ thống; impairment ghi giảm khi carrying amount vượt recoverable amount theo chuẩn mực. Straight-line=(cost−residual)/useful life; component depreciation nếu cần; estimates thay đổi prospectively. Impairment theo IAS 36 dựa recoverable amount, không phải chỉ giá bán thị trường. Không nhầm expense phi tiền mặt với cash reserve.|Depreciation systematically allocates depreciable amount; impairment reduces carrying amount when it exceeds recoverable amount under applicable standards. Straight-line=(cost−residual)/useful life; component depreciation where required; estimate changes apply prospectively. IAS 36 impairment uses recoverable amount, not just market sale price. Noncash expense does not create cash reserves.",
+    "text": "Depreciation phân bổ depreciable amount có hệ thống; impairment ghi giảm khi carrying amount vượt recoverable amount theo chuẩn mực. Straight-line=frac(cost−residual;useful life); component depreciation nếu cần; estimates thay đổi prospectively. Impairment theo IAS 36 dựa recoverable amount, không phải chỉ giá bán thị trường. Không nhầm expense phi tiền mặt với cash reserve.|Depreciation systematically allocates depreciable amount; impairment reduces carrying amount when it exceeds recoverable amount under applicable standards. Straight-line=frac(cost−residual;useful life); component depreciation where required; estimate changes apply prospectively. IAS 36 impairment uses recoverable amount, not just market sale price. Noncash expense does not create cash reserves.",
     "preview": "Depreciation phân bổ depreciable amount có hệ thống; impairment ghi giảm khi carrying amount vượt recoverable amount theo chuẩn mực.|Depreciation systematically allocates depreciable amount; impairment reduces carrying amount when it exceeds recoverable amount under applicable standards.",
     "example": "Cost100, residual10, life5: depreciation18/năm; sau năm1 carrying82. Nếu recoverable70 và IAS36 áp dụng, impairment12.|Cost100, residual10, life5: depreciation18/year; after year1 carrying82. If recoverable amount70 and IAS36 applies, impairment12.",
     "aliases": [
@@ -5057,7 +5057,7 @@ window.CFA_CONCEPT_DEPTH=[
     "lesson": "framework",
     "id": "profit-margins",
     "title": "Gross, operating and net margin · Biên lợi nhuận gộp, hoạt động và ròng|Gross, operating and net margin",
-    "text": "Các margin đo phần revenue còn lại sau các lớp chi phí khác nhau. Gross margin=(revenue−COGS)/revenue; operating margin=operating profit/revenue; net margin=net income/revenue với basis nhất quán. Operating profit và EBIT không luôn giống nếu có nonoperating items. Revenue bằng 0 làm tỷ số không xác định. Không nhầm contribution margin với gross margin.|Margins measure the portion of revenue remaining after different expense layers. Gross margin=(revenue−COGS)/revenue; operating margin=operating profit/revenue; net margin=net income/revenue on consistent bases. Operating profit and EBIT may differ with nonoperating items. Zero revenue makes ratios undefined. Contribution margin differs from gross margin.",
+    "text": "Các margin đo phần revenue còn lại sau các lớp chi phí khác nhau. Gross margin=frac(revenue−COGS;revenue); operating margin=frac(OperatingProfit;Revenue); net margin=frac(NetIncome;Revenue) với basis nhất quán. Operating profit và EBIT không luôn giống nếu có nonoperating items. Revenue bằng 0 làm tỷ số không xác định. Không nhầm contribution margin với gross margin.|Margins measure the portion of revenue remaining after different expense layers. Gross margin=frac(revenue−COGS;revenue); operating margin=frac(OperatingProfit;Revenue); net margin=frac(NetIncome;Revenue) on consistent bases. Operating profit and EBIT may differ with nonoperating items. Zero revenue makes ratios undefined. Contribution margin differs from gross margin.",
     "preview": "Các margin đo phần revenue còn lại sau các lớp chi phí khác nhau.|Margins measure the portion of revenue remaining after different expense layers.",
     "example": "Revenue100, COGS60, opex20, interest5, tax3: margins40%,20%,12%.|Revenue100, COGS60, opex20, interest5, tax3: margins40%,20%,12%.",
     "aliases": [
@@ -5116,7 +5116,7 @@ window.CFA_CONCEPT_DEPTH=[
     "lesson": "probability",
     "id": "covariance-correlation",
     "title": "Covariance vs correlation · Hiệp phương sai và tương quan|Covariance vs correlation",
-    "text": "Covariance đo joint variation quanh mean; correlation chuẩn hóa covariance bằng tích hai SD. ρ=Cov(X,Y)/(σXσY), chỉ xác định nếu hai SD dương; nằm từ −1 đến +1. Zero correlation không đồng nghĩa independence nói chung; correlation không chứng minh causality. Portfolio variance dùng 2w1w2Cov12.|Covariance measures joint variation around means; correlation scales covariance by the product of SDs. ρ=Cov(X,Y)/(σXσY), defined only for positive SDs, ranges from −1 to +1. Zero correlation does not generally imply independence; correlation does not prove causation. Portfolio variance includes 2w1w2Cov12.",
+    "text": "Covariance đo joint variation quanh mean; correlation chuẩn hóa covariance bằng tích hai SD. ρ=frac(Cov(X,Y);σXσY), chỉ xác định nếu hai SD dương; nằm từ −1 đến +1. Zero correlation không đồng nghĩa independence nói chung; correlation không chứng minh causality. Portfolio variance dùng 2w1w2Cov12.|Covariance measures joint variation around means; correlation scales covariance by the product of SDs. ρ=frac(Cov(X,Y);σXσY), defined only for positive SDs, ranges from −1 to +1. Zero correlation does not generally imply independence; correlation does not prove causation. Portfolio variance includes 2w1w2Cov12.",
     "preview": "Covariance đo joint variation quanh mean; correlation chuẩn hóa covariance bằng tích hai SD.|Covariance measures joint variation around means; correlation scales covariance by the product of SDs.",
     "example": "SD10% và20%, corr0.5: covariance0.01. Weight50/50: variance0.0175, SD13.23%.|SD10% and20%, corr0.5: covariance0.01. Equal weights: variance0.0175, SD13.23%.",
     "aliases": [
@@ -5638,7 +5638,7 @@ window.CFA_CONCEPT_DEPTH=[
     "lesson": "tvm",
     "title": "One-period binomial valuation and risk-neutral probability · Định giá nhị thức và xác suất trung hòa rủi ro|One-period binomial valuation and risk-neutral probability",
     "preview": "q=(1+r−d)/(u−d) là trọng số định giá không arbitrage trong mô hình một kỳ.|q=(1+r−d)/(u−d) is a no-arbitrage pricing weight in a one-period model.",
-    "text": "q=(1+r−d)/(u−d) là trọng số định giá không arbitrage trong mô hình một kỳ. u,d là hệ số giá, r hiệu dụng một kỳ. Điều kiện d<1+r<u; không cổ tức và ma sát. q không là forecast. Chiết khấu payoff kỳ vọng dưới q; kiểm tra bằng replicating portfolio. Nếu q ngoài [0,1], giả định giá/rate không phù hợp no-arbitrage.|q=(1+r−d)/(u−d) is a no-arbitrage pricing weight in a one-period model. u,d are price factors and r effective per period. Require d<1+r<u, no dividends or frictions. q is not a forecast. Discount q-weighted payoffs and verify via replication. q outside [0,1] indicates inconsistent no-arbitrage inputs.",
+    "text": "q=frac(1+r−d;u−d) là trọng số định giá không arbitrage trong mô hình một kỳ. u,d là hệ số giá, r hiệu dụng một kỳ. Điều kiện d<1+r<u; không cổ tức và ma sát. q không là forecast. Chiết khấu payoff kỳ vọng dưới q; kiểm tra bằng replicating portfolio. Nếu q ngoài [0,1], giả định giá/rate không phù hợp no-arbitrage.|q=frac(1+r−d;u−d) is a no-arbitrage pricing weight in a one-period model. u,d are price factors and r effective per period. Require d<1+r<u, no dividends or frictions. q is not a forecast. Discount q-weighted payoffs and verify via replication. q outside [0,1] indicates inconsistent no-arbitrage inputs.",
     "example": "u1,2,d0,8,r5%: q0,625; payoff20/0 →11,90.|u1.2,d0.8,r5%: q0.625; payoff20/0 →11.90.",
     "aliases": [
       "binomial valuation",
@@ -6000,7 +6000,7 @@ window.CFA_CONCEPT_DEPTH=[
     "id": "normal-distribution",
     "title": "Normal distribution and z-score · Phân phối chuẩn|Normal distribution and z-score",
     "preview": "Normal đối xứng với μ,σ²; z=(x−μ)/σ.|Normal is symmetric with μ,σ²; z=(x−μ)/σ.",
-    "text": "Normal đối xứng với μ,σ²; z=(x−μ)/σ. Support toàn trục; skew0, raw kurtosis3. Chuẩn hóa không biến arbitrary data thành normal.|Normal is symmetric with μ,σ²; z=(x−μ)/σ. Unbounded support, skew0, raw kurtosis3. Standardizing arbitrary data does not make them normal.",
+    "text": "Normal đối xứng với μ,σ²; z=frac(x−μ;σ). Support toàn trục; skew0, raw kurtosis3. Chuẩn hóa không biến arbitrary data thành normal.|Normal is symmetric with μ,σ²; z=frac(x−μ;σ). Unbounded support, skew0, raw kurtosis3. Standardizing arbitrary data does not make them normal.",
     "example": "Mean5%, SD10%, x25%: z2.|Mean5%, SD10%, x25%: z2.",
     "aliases": [
       "normal distribution",
@@ -6182,7 +6182,7 @@ window.CFA_CONCEPT_DEPTH=[
     "id": "student-t",
     "title": "Student t distribution · Phân phối Student t|Student t distribution",
     "preview": "Dùng mean inference với unknown σ dưới IID normal.|Used for mean inference with unknown σ under IID normality.",
-    "text": "Dùng mean inference với unknown σ dưới IID normal. Đuôi dày, df=n−1 trong one-sample; mean0 nếu df>1, variance df/(df−2) nếu df>2; tiến về normal.|Used for mean inference with unknown σ under IID normality. Heavy tails, df=n−1 for one-sample; mean0 if df>1, variance df/(df−2) if df>2; approaches normal.",
+    "text": "Dùng mean inference với unknown σ dưới IID normal. Đuôi dày, df=n−1 trong one-sample; mean0 nếu df>1, variance frac(df;df−2) nếu df>2; tiến về normal.|Used for mean inference with unknown σ under IID normality. Heavy tails, df=n−1 for one-sample; mean0 if df>1, variance frac(df;df−2) if df>2; approaches normal.",
     "example": "df24 critical95% hai phía2,064.|df24 two-sided95% critical2.064.",
     "aliases": [
       "Student t",
@@ -6439,7 +6439,7 @@ window.CFA_CONCEPT_DEPTH=[
     "id": "minimum-variance-portfolio",
     "title": "Global minimum-variance portfolio (GMV) · Danh mục phương sai nhỏ nhất|Global minimum-variance portfolio (GMV)",
     "preview": "GMV tối thiểu variance trong feasible set.|GMV minimizes variance over the feasible set.",
-    "text": "GMV tối thiểu variance trong feasible set. Hai assets wA=(varB−cov)/(varA+varB−2cov); long-only clip nếu denominator dương. N assets dùng inverse covariance nếu positive definite; constraints cần optimizer.|GMV minimizes variance over the feasible set. Two assets wA=(varB−cov)/(varA+varB−2cov); clip for long-only if denominator positive. N assets use inverse covariance if positive definite; constraints require optimization.",
+    "text": "GMV tối thiểu variance trong feasible set. Hai assets wA=frac(varB−cov;varA+varB−2cov); long-only clip nếu denominator dương. N assets dùng inverse covariance nếu positive definite; constraints cần optimizer.|GMV minimizes variance over the feasible set. Two assets wA=frac(varB−cov;varA+varB−2cov); clip for long-only if denominator positive. N assets use inverse covariance if positive definite; constraints require optimization.",
     "example": "varA0,04,varB0,01,cov0,005: A12,5%.|varA0.04,varB0.01,cov0.005: A12.5%.",
     "aliases": [
       "global minimum variance",
@@ -6787,7 +6787,7 @@ window.CFA_CONCEPT_DEPTH=[
     "id": "market-regression",
     "title": "CAPM market regression and alpha · Hồi quy CAPM và alpha|CAPM market regression and alpha",
     "preview": "Regress asset excess returns trên market excess returns để ước alpha/beta.|Regress asset excess returns on market excess returns to estimate alpha and beta.",
-    "text": "Regress asset excess returns trên market excess returns để ước alpha/beta. Beta=Cov(Y,X)/Var(X); alpha=meanY−beta×meanX. Alpha historical khác CAPM required return, không chứng minh skill. Match benchmark, horizon và Rf.|Regress asset excess returns on market excess returns to estimate alpha and beta. Beta=Cov(Y,X)/Var(X); alpha=meanY−beta×meanX. Historical alpha differs from CAPM required return and does not prove skill. Match benchmark, horizon and Rf.",
+    "text": "Regress asset excess returns trên market excess returns để ước alpha/beta. Beta=frac(Cov(Y,X);Var(X)); alpha=meanY−beta×meanX. Alpha historical khác CAPM required return, không chứng minh skill. Match benchmark, horizon và Rf.|Regress asset excess returns on market excess returns to estimate alpha and beta. Beta=frac(Cov(Y,X);Var(X)); alpha=meanY−beta×meanX. Historical alpha differs from CAPM required return and does not prove skill. Match benchmark, horizon and Rf.",
     "example": "MeanX1%,meanY2%,beta1,3: alpha0,7 pp.|MeanX1%,meanY2%,beta1.3: alpha0.7 pp.",
     "aliases": [
       "market regression",
@@ -6918,7 +6918,7 @@ window.CFA_CONCEPT_DEPTH=[
     "id": "classification-metrics",
     "title": "Confusion matrix, precision and recall · Ma trận nhầm lẫn và chỉ số phân loại|Confusion matrix, precision and recall",
     "preview": "Precision=TP/(TP+FP), recall=TP/(TP+FN), accuracy=(TP+TN)/N.|Precision=TP/(TP+FP), recall=TP/(TP+FN), accuracy=(TP+TN)/N.",
-    "text": "Precision=TP/(TP+FP), recall=TP/(TP+FN), accuracy=(TP+TN)/N. Undefined nếu denominator0; imbalance làm accuracy gây hiểu lầm. Chọn threshold theo cost và calibration.|Precision=TP/(TP+FP), recall=TP/(TP+FN), accuracy=(TP+TN)/N. Undefined at zero denominator; imbalance makes accuracy misleading. Select thresholds by cost and calibration.",
+    "text": "Precision=frac(TP;TP+FP), recall=frac(TP;TP+FN), accuracy=frac(TP+TN;N). Undefined nếu denominator0; imbalance làm accuracy gây hiểu lầm. Chọn threshold theo cost và calibration.|Precision=frac(TP;TP+FP), recall=frac(TP;TP+FN), accuracy=frac(TP+TN;N). Undefined at zero denominator; imbalance makes accuracy misleading. Select thresholds by cost and calibration.",
     "example": "TP8 FP12 TN78 FN2: precision40%, recall80%, accuracy86%.|TP8 FP12 TN78 FN2: precision40%, recall80%, accuracy86%.",
     "aliases": [
       "confusion matrix",
@@ -16666,7 +16666,7 @@ window.CFA_CONCEPT_DEPTH=[
     "id": "fsa-cash-conversion",
     "title": "Cash conversion ratio · Tỷ lệ chuyển lợi nhuận thành tiền|Cash conversion ratio",
     "preview": "Theo quy ước bài học, cash conversion = frac(CFO;NetIncome). Dùng cùng kỳ và phạm vi; NI âm hoặc gần 0 làm tỷ số khó diễn giải. CFO cao do trì hoãn trả nhà cung cấp không nhất thiết bền vững. Khác cash conversion cycle.|Under this lesson convention, cash conversion = frac(CFO;NetIncome). Match period and scope; negative or near-zero NI impairs interpretation. CFO boosted by delayed supplier payments may not be sustainable. Distinct from cash conversion cycle.",
-    "text": "CFO/NI theo convention bài này khi NI dương có ý nghĩa.|CFO/NI in this lesson for meaningful positive NI.",
+    "text": "frac(CFO;NI) theo convention bài này khi NI dương có ý nghĩa.|frac(CFO;NI) in this lesson for meaningful positive NI.",
     "example": "50/80=62.5%.|50/80=62.5%.",
     "aliases": [
       "Cash conversion ratio"
@@ -17303,7 +17303,7 @@ window.CFA_CONCEPT_DEPTH=[
     "lesson": "forecast",
     "id": "fsa-horizontal-analysis",
     "title": "Horizontal analysis · Phân tích ngang|Horizontal analysis",
-    "preview": "Chỉ số bằng giá trị kỳ này/giá trị kỳ gốc ×100; base zero hoặc âm cần cẩn trọng.|Current/base ×100; caution with zero or negative bases.",
+    "preview": "Chỉ số bằng giá trị kỳ này/giá trị kỳ gốc ×100; base zero hoặc âm cần cẩn trọng.|frac(Current;Base) ×100; caution with zero or negative bases.",
     "text": "Chỉ số bằng giá trị kỳ này/giá trị kỳ gốc ×100; base zero hoặc âm cần cẩn trọng.|Current/base ×100; caution with zero or negative bases.",
     "example": "150/100×100=150.|150/100×100=150.",
     "aliases": [
@@ -18381,7 +18381,7 @@ window.CFA_CONCEPT_DEPTH=[
     "lesson": "market-structure",
     "id": "econ-average-revenue",
     "title": "Average revenue · Doanh thu bình quân|Average revenue",
-    "preview": "TR/Q=P trong uniform pricing.|TR/Q equals price under uniform pricing.",
+    "preview": "frac(TR;Q)=P trong uniform pricing.|frac(TR;Q) equals price under uniform pricing.",
     "text": "TR/Q=P trong uniform pricing.|TR/Q equals price under uniform pricing.",
     "example": "600/20=30.|600/20=30.",
     "aliases": [
@@ -19132,7 +19132,7 @@ window.CFA_CONCEPT_DEPTH=[
     "id": "econ-gdp-deflator",
     "title": "GDP deflator · Chỉ số giảm phát GDP|GDP deflator",
     "preview": "GDP deflator = frac(NominalGDP;RealGDP) × 100 trên cơ sở nhất quán. Đo giá sản lượng cuối cùng sản xuất trong nước, gồm xuất khẩu nhưng không trực tiếp gồm nhập khẩu. Khác CPI đo giỏ tiêu dùng; tăng trưởng deflator là tỷ lệ thay đổi chỉ số, không phải mức chỉ số.|GDP deflator = frac(NominalGDP;RealGDP) × 100 on consistent bases. Measures prices of domestically produced final output, including exports but not directly imports. Unlike CPI's consumption basket; deflator inflation is the percentage change in the index, not its level.",
-    "text": "Nominal GDP/real GDP×100 cùng base.|Nominal GDP/real GDP×100 on consistent bases.",
+    "text": "frac(Nominal GDP;real GDP)×100 cùng base.|frac(Nominal GDP;real GDP)×100 on consistent bases.",
     "example": "1050/1000×100=105.|1050/1000×100=105.",
     "aliases": [
       "GDP deflator"
