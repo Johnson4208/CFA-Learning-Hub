@@ -95,17 +95,8 @@
     #cfa-ai-launch:hover{background:#353639}
     #cfa-ai-dialog{box-sizing:border-box;position:fixed;top:16px;right:16px;bottom:16px;left:auto;margin:0;width:clamp(420px,31.3vw,640px);max-width:calc(100vw - 32px);height:calc(100vh - 32px);height:calc(100dvh - 32px);max-height:calc(100dvh - 32px);border:1px solid #e1e1e3;border-radius:21px;padding:0;background:#fff;color:#202124;font:15px/1.55 Inter,system-ui,sans-serif;box-shadow:-8px 12px 46px #0003;overflow:visible}
     #cfa-ai-dialog:not([open]){display:none}
-    #cfa-ai-dialog .ai-flames{position:absolute;inset:0;overflow:visible;pointer-events:none;z-index:0;user-select:none}
-    #cfa-ai-dialog .ai-flame{position:absolute;left:var(--fx);top:var(--fy);width:var(--fw);height:var(--fh);transform-origin:50% 100%;transform:translate(-50%,-100%) rotate(var(--fr));pointer-events:none}
-    #cfa-ai-dialog .ai-flame svg{display:block;width:100%;height:100%;overflow:visible;transform-origin:50% 100%;opacity:0;filter:drop-shadow(0 0 2px #0005)}
-    #cfa-ai-dialog[open] .ai-flame svg{animation:cfa-ai-black-flame var(--ft) ease-in-out var(--fd) infinite both}
-    @keyframes cfa-ai-black-flame{
-      0%,100%{opacity:.58;transform:scale(.94,.71) skewX(-8deg)}
-      21%{opacity:.88;transform:scale(1.06,1.12) skewX(6deg)}
-      47%{opacity:.72;transform:scale(.89,.83) skewX(-3deg)}
-      72%{opacity:.9;transform:scale(1.04,1.02) skewX(10deg)}
-    }
-    @media(max-width:640px){#cfa-ai-dialog .ai-flame{height:min(var(--fh),8px);width:min(var(--fw),32px)}}
+    #cfa-ai-dialog .ai-corona{position:absolute;inset:0;overflow:visible;pointer-events:none;z-index:0;user-select:none}
+    #cfa-ai-dialog .ai-corona canvas{position:absolute;pointer-events:none;display:block;max-width:none;max-height:none}
     #cfa-ai-dialog .ai-sparks{position:absolute;inset:0;overflow:visible;pointer-events:none;z-index:2;user-select:none}
     #cfa-ai-dialog .ai-spark{position:absolute;left:var(--x);top:var(--y);width:var(--size);height:var(--size);opacity:0;background:linear-gradient(135deg,#030305 0%,#101012 39%,#c6c6cc 49%,#262629 57%,#030305 78%);border-radius:50%;box-shadow:0 0 2px #0007;pointer-events:none;will-change:transform,opacity}
     #cfa-ai-dialog .ai-spark.star{border-radius:0;clip-path:polygon(50% 0%,65% 34%,100% 50%,65% 66%,50% 100%,35% 66%,0 50%,35% 34%);box-shadow:none}
@@ -176,7 +167,7 @@
     #cfa-ai-dialog #cfa-ai-send,#cfa-ai-dialog #cfa-ai-stop{font-size:12px;min-height:31px;border-radius:999px;padding:6px 12px;white-space:nowrap;flex:none}
     #cfa-ai-dialog [hidden]{display:none!important}
     @media(max-width:640px){#cfa-ai-launch{right:12px;bottom:calc(76px + env(safe-area-inset-bottom,0px))}#cfa-ai-dialog{top:6px;right:6px;bottom:6px;width:calc(100vw - 12px);max-width:unset;height:calc(100dvh - 12px);max-height:unset;border-radius:16px}#cfa-ai-dialog header{padding:12px 11px 10px}#cfa-ai-dialog .ai-title{font-size:18px}#cfa-ai-dialog .ai-status{padding:0 12px 10px}#cfa-ai-dialog .ai-controls{padding:9px 12px}#cfa-ai-dialog .ai-feed{padding:12px}#cfa-ai-dialog footer{padding:10px 12px calc(10px + env(safe-area-inset-bottom,0px))}}
-    @media(prefers-reduced-motion:reduce){#cfa-ai-dialog .ai-sparks,#cfa-ai-dialog .ai-flames{display:none!important}#cfa-ai-dialog *,#cfa-ai-launch{transition:none!important}}
+    @media(prefers-reduced-motion:reduce){#cfa-ai-dialog .ai-sparks,#cfa-ai-dialog .ai-corona{display:none!important}#cfa-ai-dialog *,#cfa-ai-launch{transition:none!important}}
   `;
   document.head.append(style);
   const launch=document.createElement('button');launch.id='cfa-ai-launch';launch.type='button';launch.textContent='✦ CFA AI';document.body.append(launch);
@@ -208,29 +199,118 @@
       sparks.append(p);
     }
   }
-  // A second, lower decorative layer: soft, continuously flickering black flames.
-  const flames=document.createElement('div');flames.className='ai-flames';flames.setAttribute('aria-hidden','true');
-  const flameShapes=[
-    '<path fill="#101013" d="M16 58C6 58 2 51 4 42c2-9 9-12 8-22 5 5 6 10 5 15 8-7 7-19 3-33 15 12 20 29 16 40-1 8-9 16-20 16Z"/><path fill="#6a6a70" opacity=".42" d="M18 58c-8-4-9-10-6-16 5 3 7 1 9-5 2-6 3-11 2-16 8 11 9 21 5 29-2 5-6 7-10 8Z"/>',
-    '<path fill="#09090b" d="M17 58C7 58 1 51 3 41 5 32 14 29 10 13c9 5 13 13 11 23 9-6 11-19 8-32 10 14 12 30 6 42-4 8-10 12-18 12Z"/><path fill="#66666c" opacity=".38" d="M18 58c-8-5-10-10-6-16 3 4 6 2 9-3 3-5 4-11 5-15 5 10 6 19 2 26-3 5-6 7-10 8Z"/>',
-    '<path fill="#111114" d="M17 58C8 58 0 50 4 40c3-8 9-11 10-22 6 5 5 13 4 17 10-5 12-17 8-32 13 15 14 29 8 43-3 8-10 12-17 12Z"/><path fill="#55555c" opacity=".42" d="M18 58c-9-4-11-11-7-17 4 4 7 3 10-2 4-6 4-12 4-17 7 11 7 21 2 30-2 4-5 6-9 6Z"/>'
-  ];
-  const flameCounts=[18,15,9,9];
-  for(let side=0;side<flameCounts.length;side++){
-    const count=flameCounts[side];
-    for(let i=0;i<count;i++){
-      const f=document.createElement('span');f.className='ai-flame';
-      const along=(3.5+(i+.35+sparkRand()*.30)/count*93).toFixed(2)+'%';
-      const height=side===0?18+sparkRand()*27:9+sparkRand()*7;
-      const width=side<2?30+sparkRand()*27:26+sparkRand()*19;
-      const duration=1.35+sparkRand()*1.55;
-      const vars={'--fx':side===0?'0%':side===1?'100%':along,'--fy':side===2?'0%':side===3?'100%':along,'--fw':width.toFixed(1)+'px','--fh':height.toFixed(1)+'px','--fr':[-90,90,0,180][side]+'deg','--ft':duration.toFixed(2)+'s','--fd':(-sparkRand()*duration).toFixed(2)+'s'};
-      for(const [k,v] of Object.entries(vars))f.style.setProperty(k,v);
-      f.innerHTML='<svg viewBox="0 0 40 58" preserveAspectRatio="none" aria-hidden="true">'+flameShapes[i%flameShapes.length]+'</svg>';
-      flames.append(f);
+  // Procedural monochrome solar corona: a flowing field, not repeated flame icons.
+  const corona=document.createElement('div');corona.className='ai-corona';corona.setAttribute('aria-hidden','true');
+  const coronaCanvas=document.createElement('canvas');coronaCanvas.setAttribute('aria-hidden','true');
+  corona.append(coronaCanvas);dialog.append(corona);
+  const coronaCtx=coronaCanvas.getContext('2d');
+  const motionPref=window.matchMedia('(prefers-reduced-motion: reduce)');
+  const coronaPad=100;
+  let coronaW=0,coronaH=0,coronaDpr=1,coronaFrame=0,coronaStart=0,coronaLast=0,coronaPoints=[];
+  const TAU=Math.PI*2;
+  const clamp01=n=>Math.max(0,Math.min(1,n));
+  function coronaGeometry(){
+    if(!dialog.open||!coronaCtx)return;
+    const r=dialog.getBoundingClientRect(),w=Math.round(r.width),h=Math.round(r.height);
+    if(!w||!h)return;
+    const dpr=Math.min(window.devicePixelRatio||1,1.5);
+    if(w===coronaW&&h===coronaH&&dpr===coronaDpr)return;
+    coronaW=w;coronaH=h;coronaDpr=dpr;
+    const cw=w+coronaPad*2,ch=h+coronaPad*2;
+    coronaCanvas.width=Math.round(cw*dpr);coronaCanvas.height=Math.round(ch*dpr);
+    Object.assign(coronaCanvas.style,{width:cw+'px',height:ch+'px',left:-coronaPad+'px',top:-coronaPad+'px'});
+    const rad=Math.min(w/4,h/4,Number.parseFloat(getComputedStyle(dialog).borderTopLeftRadius)||21);
+    const p=coronaPad,points=[];
+    function line(x1,y1,x2,y2,nx,ny){
+      const n=Math.max(1,Math.ceil(Math.hypot(x2-x1,y2-y1)/4));
+      for(let i=0;i<n;i++){const u=i/n;points.push({x:x1+(x2-x1)*u,y:y1+(y2-y1)*u,nx,ny});}
+    }
+    function arc(cx,cy,a0){
+      const n=Math.max(5,Math.ceil(rad*Math.PI/2/4));
+      for(let i=0;i<n;i++){const a=a0+i/n*Math.PI/2;points.push({x:cx+rad*Math.cos(a),y:cy+rad*Math.sin(a),nx:Math.cos(a),ny:Math.sin(a)});}
+    }
+    line(p+rad,p,p+w-rad,p,0,-1);arc(p+w-rad,p+rad,-Math.PI/2);
+    line(p+w,p+rad,p+w,p+h-rad,1,0);arc(p+w-rad,p+h-rad,0);
+    line(p+w-rad,p+h,p+rad,p+h,0,1);arc(p+rad,p+h-rad,Math.PI/2);
+    line(p,p+h-rad,p,p+rad,-1,0);arc(p+rad,p+rad,Math.PI);
+    coronaPoints=points.map((q,i)=>({...q,u:i/points.length*TAU}));
+  }
+  function coronaNoise(u,t){
+    return .47+.23*Math.sin(u*7+t*.66)+.16*Math.sin(u*19-t*1.02)+.10*Math.sin(u*41+t*1.37)+.04*Math.sin(u*83-t*.9);
+  }
+  function coronaDraw(ms){
+    if(!dialog.open||motionPref.matches||!coronaCtx){coronaFrame=0;return;}
+    coronaFrame=requestAnimationFrame(coronaDraw);
+    if(ms-coronaLast<32)return;
+    coronaLast=ms;
+    if(!coronaW||!coronaH)coronaGeometry();
+    const t=(ms-coronaStart)/1000,ctx=coronaCtx,pts=coronaPoints;
+    if(!pts.length)return;
+    ctx.setTransform(coronaDpr,0,0,coronaDpr,0,0);
+    ctx.clearRect(0,0,coronaW+coronaPad*2,coronaH+coronaPad*2);
+    // The soft layered envelope continually breathes and ripples.
+    for(const [reach,alpha] of [[38,.020],[27,.035],[18,.060],[11,.105],[5,.17]]){
+      ctx.beginPath();
+      for(let i=0;i<pts.length;i++){
+        const q=pts[i],n=coronaNoise(q.u,t),d=reach*(.24+.92*n);
+        const x=q.x+q.nx*d,y=q.y+q.ny*d;
+        if(i===0)ctx.moveTo(x,y);else ctx.lineTo(x,y);
+      }
+      ctx.closePath();ctx.fillStyle='rgba(8,8,11,'+alpha+')';ctx.fill();
+    }
+    // Fine curved magnetic filaments drift outward instead of stamping silhouettes.
+    for(let pass=0;pass<3;pass++){
+      ctx.beginPath();
+      for(let i=pass;i<pts.length;i+=3){
+        const q=pts[i],n=coronaNoise(q.u,t),wave=.5+.5*Math.sin(q.u*37-t*2.4+pass*2.1);
+        const d=(6+33*n)*( .60+.40*wave)*(pass===0?1.34:1);
+        const curl=(Math.sin(q.u*21+t*1.6)+.45*Math.sin(q.u*51-t*.8))*d*.55;
+        const tx=-q.ny,ty=q.nx;
+        ctx.moveTo(q.x-q.nx*.7,q.y-q.ny*.7);
+        ctx.bezierCurveTo(q.x+q.nx*d*.31+tx*curl*.14,q.y+q.ny*d*.31+ty*curl*.14,
+          q.x+q.nx*d*.69+tx*curl*.68,q.y+q.ny*d*.69+ty*curl*.68,
+          q.x+q.nx*d+tx*curl,q.y+q.ny*d+ty*curl);
+      }
+      ctx.lineCap='round';ctx.lineWidth=[.65,.95,.45][pass];
+      ctx.strokeStyle=['rgba(8,8,10,.22)','rgba(15,15,18,.27)','rgba(70,70,76,.20)'][pass];ctx.stroke();
+    }
+    // A rare solar storm: a bundle of erupting magnetic loops which expand and dissipate.
+    const stormPeriod=9.2,phase=(t+6.0)%stormPeriod,cycle=Math.floor((t+6.0)/stormPeriod);
+    if(phase<3.35){
+      const u=clamp01(phase/3.35),strength=Math.sin(Math.PI*u)**1.65;
+      const mobile=coronaW>window.innerWidth*.8,reach=(mobile?22:89)*(.36+.64*Math.sin(Math.PI*u*.88));
+      const baseY=coronaPad+coronaH*(.22+((cycle*0.38197+.13)%1)*.56);
+      const baseX=coronaPad+.5,half=Math.min(82,coronaH*.105)*(.46+.54*strength);
+      const shift= Math.sin(cycle*2.7+u*3)*half*.18;
+      for(let j=0;j<18;j++){
+        const f=j/17,dy=(f-.5)*half*.8,depth=reach*(.48+.56*f),spread=half*(.43+.57*f);
+        ctx.beginPath();ctx.moveTo(baseX,baseY-spread+dy*.30);
+        ctx.bezierCurveTo(baseX-depth*.65,baseY-spread*1.16+shift+dy,
+          baseX-depth*1.16,baseY+spread*.62+shift+dy,baseX,baseY+spread+dy*.35);
+        ctx.lineWidth=j%5===0?2.4:.7+f*.75;
+        ctx.strokeStyle='rgba(5,5,8,'+(strength*(j%5===0?.26:.39-.18*f)).toFixed(3)+')';
+        ctx.stroke();
+      }
+      // Outward streamers detach from the eruption and fade into the corona.
+      for(let j=0;j<12;j++){
+        const v=j/11,y=baseY+(v-.5)*half*2.25,travel=reach*(.50+.55*v)*u;
+        ctx.beginPath();ctx.moveTo(baseX-travel*.30,y);
+        ctx.quadraticCurveTo(baseX-travel*.7,y+(v-.5)*half*.33,baseX-travel,y+(v-.5)*half*.65);
+        ctx.lineWidth=.65;ctx.strokeStyle='rgba(12,12,14,'+(strength*(1-u)*.43).toFixed(3)+')';ctx.stroke();
+      }
     }
   }
-  dialog.append(flames);
+  function syncCorona(){
+    if(!coronaCtx)return;
+    if(dialog.open&&!motionPref.matches){
+      if(!coronaFrame){coronaGeometry();coronaStart=performance.now();coronaLast=0;coronaFrame=requestAnimationFrame(coronaDraw);}
+    }else if(coronaFrame){cancelAnimationFrame(coronaFrame);coronaFrame=0;coronaCtx.clearRect(0,0,coronaCanvas.width,coronaCanvas.height);}
+  }
+  new MutationObserver(syncCorona).observe(dialog,{attributes:true,attributeFilter:['open']});
+  if(typeof ResizeObserver==='function')new ResizeObserver(()=>{if(dialog.open)coronaGeometry();}).observe(dialog);
+  else window.addEventListener('resize',coronaGeometry,{passive:true});
+  if(motionPref.addEventListener)motionPref.addEventListener('change',syncCorona);
+
   dialog.append(sparks);
   document.body.append(dialog);
   const el=id=>$('#cfa-ai-'+id,dialog), input=el('input'), feed=el('feed'), modelSelect=el('model'), modeSelect=el('mode');
