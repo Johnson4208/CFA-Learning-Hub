@@ -235,70 +235,98 @@
     line(p,p+h-rad,p,p+rad,-1,0);arc(p+rad,p+rad,Math.PI);
     coronaPoints=points.map((q,i)=>({...q,u:i/points.length*TAU}));
   }
-  function coronaNoise(u,t){
-    return .47+.23*Math.sin(u*7+t*.66)+.16*Math.sin(u*19-t*1.02)+.10*Math.sin(u*41+t*1.37)+.04*Math.sin(u*83-t*.9);
+  // A softly turbulent density field: broad, connected plasma instead of individual hairs.
+  const coronaField=document.createElement('canvas'),fieldCtx=coronaField.getContext('2d');
+  const lattice=new Float32Array(4096);
+  let seed=41729;
+  for(let i=0;i<lattice.length;i++){seed=(Math.imul(seed,1664525)+1013904223)>>>0;lattice[i]=seed/4294967296;}
+  function fluidNoise(x,y){
+    const ix=Math.floor(x),iy=Math.floor(y),a=x-ix,b=y-iy;
+    const u=a*a*(3-2*a),v=b*b*(3-2*b),i=(iy&63)*64,j=ix&63,k=(j+1)&63,l=((iy+1)&63)*64;
+    const p=lattice[i+j]+(lattice[i+k]-lattice[i+j])*u,q=lattice[l+j]+(lattice[l+k]-lattice[l+j])*u;
+    return p+(q-p)*v;
+  }
+  const smooth=(a,b,x)=>{const u=clamp01((x-a)/(b-a));return u*u*(3-2*u);};
+  let fieldImage=null,fieldSamples=[],fieldKey='';
+  function prepareField(){
+    const w=coronaW,h=coronaH,p=coronaPad,step=3.3;
+    const key=w+':'+h;
+    if(key===fieldKey&&fieldImage)return;
+    fieldKey=key;
+    const W=Math.ceil((w+2*p)/step),H=Math.ceil((h+2*p)/step);
+    coronaField.width=W;coronaField.height=H;fieldImage=fieldCtx.createImageData(W,H);
+    fieldSamples=[];
+    const rad=Math.min(w/4,h/4,Number.parseFloat(getComputedStyle(dialog).borderTopLeftRadius)||21);
+    for(let j=0;j<H;j++)for(let i=0;i<W;i++){
+      const x=(i+.5)*(w+2*p)/W-p,y=(j+.5)*(h+2*p)/H-p;
+      const qx=Math.abs(x-w/2)-(w/2-rad),qy=Math.abs(y-h/2)-(h/2-rad);
+      const d=Math.hypot(Math.max(qx,0),Math.max(qy,0))+Math.min(Math.max(qx,qy),0)-rad;
+      if(d< -3||d>94||(d>55&&x>=2))continue;
+      const nx=qx>0&&qy>0?Math.sign(x-w/2)*qx/Math.hypot(qx,qy):qx>qy?Math.sign(x-w/2):0;
+      const ny=qx>0&&qy>0?Math.sign(y-h/2)*qy/Math.hypot(qx,qy):qy>=qx?Math.sign(y-h/2):0;
+      const id=(j*W+i)*4;
+      fieldImage.data[id]=11;fieldImage.data[id+1]=11;fieldImage.data[id+2]=14;
+      fieldSamples.push({id,x,y,d,nx,ny,core:.21*Math.exp(-Math.max(0,d)/4.7)});
+    }
   }
   function coronaDraw(ms){
-    if(!dialog.open||motionPref.matches||!coronaCtx){coronaFrame=0;return;}
+    if(!dialog.open||motionPref.matches||!coronaCtx||!fieldCtx){coronaFrame=0;return;}
     coronaFrame=requestAnimationFrame(coronaDraw);
-    if(ms-coronaLast<32)return;
+    if(ms-coronaLast<55)return;
     coronaLast=ms;
     if(!coronaW||!coronaH)coronaGeometry();
-    const t=(ms-coronaStart)/1000,ctx=coronaCtx,pts=coronaPoints;
-    if(!pts.length)return;
+    if(!coronaW||!coronaH)return;
+    prepareField();
+    const t=(ms-coronaStart)/1000,ctx=coronaCtx,px=fieldImage.data;
+    const stormPeriod=10.5,phase=(t+7.2)%stormPeriod,cycle=Math.floor((t+7.2)/stormPeriod);
+    const storm=phase<3.6,progress=storm?phase/3.6:0,pulse=storm?Math.sin(Math.PI*progress)**1.5:0;
+    const baseY=coronaH*(.20+((cycle*.38197+.17)%1)*.60);
+    const mobile=coronaW>window.innerWidth*.8;
+    const depth=(mobile?24:76)*(.44+.56*smooth(0,.64,progress));
+    const half=Math.min(82,coronaH*.10)*(.65+.35*pulse);
+    for(const q of fieldSamples){
+      const {id,x,y,d,nx,ny}=q;
+      let alpha=0;
+      if(d<55){
+        // Warp a coarse, slowly circulating field with smaller turbulent eddies.
+        const adv=6*Math.sin(t*.7+y*.012+x*.009);
+        const X=x-nx*adv,Y=y-ny*adv;
+        const n1=fluidNoise(X*.020+t*.115,Y*.020-t*.075);
+        const n2=fluidNoise(X*.039-t*.10+5.2,Y*.039+t*.08+8.4);
+        const u=X*.047+(n1-.5)*1.9+ny*t*.15,v=Y*.047+(n2-.5)*1.9-nx*t*.15;
+        const body=fluidNoise(u,v);
+        const eddy=fluidNoise(u*2.3+13,v*2.3+7);
+        const extent=10+38*smooth(.20,.90,n1*.62+n2*.38);
+        const fall=1-smooth(0,extent,Math.max(0,d));
+        const density=smooth(.22,.82,body*.74+eddy*.26);
+        const core=q.core;
+        const veil=.43*fall*fall*(.25+.75*density);
+        const curls=.14*fall*smooth(.48,.86,body)*(.4+.6*eddy);
+        alpha=core+veil+curls;
+      }
+      if(storm&&x<2&&x> -94&&Math.abs(y-baseY)<half*1.75){
+        // An expanding, irregular magnetic arch, with a broad soft plasma body.
+        const X=-x,dy=y-baseY;
+        const a=X/Math.max(1,depth),b=dy/Math.max(1,half);
+        const turb=fluidNoise(x*.066+t*.32+21,y*.056-t*.19+14);
+        const turbulence=fluidNoise(x*.13-t*.20,y*.12+t*.17);
+        const ring=Math.abs(Math.hypot(a,b+.11*Math.sin(a*4+t)) - (1+(turb-.5)*.28));
+        const band=1-smooth(.04,.35,ring);
+        const knot=smooth(.25,.83,turb*.7+turbulence*.3);
+        const arch=.66*pulse*band*(.27+.73*knot)*smooth(0,8,X);
+        const plumeX=depth*(.76+.20*progress),plumeY=dy+half*.23*Math.sin(progress*4);
+        const plume=Math.exp(-((X-plumeX)**2/(22*22)+plumeY**2/(half*.68)**2)*1.4);
+        const ejecta=.23*pulse*plume*smooth(.35,.88,turb);
+        alpha=1-(1-alpha)*(1-arch)*(1-ejecta);
+      }
+      px[id+3]=Math.round(255*clamp01(alpha));
+    }
+    fieldCtx.putImageData(fieldImage,0,0);
     ctx.setTransform(coronaDpr,0,0,coronaDpr,0,0);
-    ctx.clearRect(0,0,coronaW+coronaPad*2,coronaH+coronaPad*2);
-    // The soft layered envelope continually breathes and ripples.
-    for(const [reach,alpha] of [[38,.020],[27,.035],[18,.060],[11,.105],[5,.17]]){
-      ctx.beginPath();
-      for(let i=0;i<pts.length;i++){
-        const q=pts[i],n=coronaNoise(q.u,t),d=reach*(.24+.92*n);
-        const x=q.x+q.nx*d,y=q.y+q.ny*d;
-        if(i===0)ctx.moveTo(x,y);else ctx.lineTo(x,y);
-      }
-      ctx.closePath();ctx.fillStyle='rgba(8,8,11,'+alpha+')';ctx.fill();
-    }
-    // Fine curved magnetic filaments drift outward instead of stamping silhouettes.
-    for(let pass=0;pass<3;pass++){
-      ctx.beginPath();
-      for(let i=pass;i<pts.length;i+=3){
-        const q=pts[i],n=coronaNoise(q.u,t),wave=.5+.5*Math.sin(q.u*37-t*2.4+pass*2.1);
-        const d=(6+33*n)*( .60+.40*wave)*(pass===0?1.34:1);
-        const curl=(Math.sin(q.u*21+t*1.6)+.45*Math.sin(q.u*51-t*.8))*d*.55;
-        const tx=-q.ny,ty=q.nx;
-        ctx.moveTo(q.x-q.nx*.7,q.y-q.ny*.7);
-        ctx.bezierCurveTo(q.x+q.nx*d*.31+tx*curl*.14,q.y+q.ny*d*.31+ty*curl*.14,
-          q.x+q.nx*d*.69+tx*curl*.68,q.y+q.ny*d*.69+ty*curl*.68,
-          q.x+q.nx*d+tx*curl,q.y+q.ny*d+ty*curl);
-      }
-      ctx.lineCap='round';ctx.lineWidth=[.65,.95,.45][pass];
-      ctx.strokeStyle=['rgba(8,8,10,.22)','rgba(15,15,18,.27)','rgba(70,70,76,.20)'][pass];ctx.stroke();
-    }
-    // A rare solar storm: a bundle of erupting magnetic loops which expand and dissipate.
-    const stormPeriod=9.2,phase=(t+6.0)%stormPeriod,cycle=Math.floor((t+6.0)/stormPeriod);
-    if(phase<3.35){
-      const u=clamp01(phase/3.35),strength=Math.sin(Math.PI*u)**1.65;
-      const mobile=coronaW>window.innerWidth*.8,reach=(mobile?22:89)*(.36+.64*Math.sin(Math.PI*u*.88));
-      const baseY=coronaPad+coronaH*(.22+((cycle*0.38197+.13)%1)*.56);
-      const baseX=coronaPad+.5,half=Math.min(82,coronaH*.105)*(.46+.54*strength);
-      const shift= Math.sin(cycle*2.7+u*3)*half*.18;
-      for(let j=0;j<18;j++){
-        const f=j/17,dy=(f-.5)*half*.8,depth=reach*(.48+.56*f),spread=half*(.43+.57*f);
-        ctx.beginPath();ctx.moveTo(baseX,baseY-spread+dy*.30);
-        ctx.bezierCurveTo(baseX-depth*.65,baseY-spread*1.16+shift+dy,
-          baseX-depth*1.16,baseY+spread*.62+shift+dy,baseX,baseY+spread+dy*.35);
-        ctx.lineWidth=j%5===0?2.4:.7+f*.75;
-        ctx.strokeStyle='rgba(5,5,8,'+(strength*(j%5===0?.26:.39-.18*f)).toFixed(3)+')';
-        ctx.stroke();
-      }
-      // Outward streamers detach from the eruption and fade into the corona.
-      for(let j=0;j<12;j++){
-        const v=j/11,y=baseY+(v-.5)*half*2.25,travel=reach*(.50+.55*v)*u;
-        ctx.beginPath();ctx.moveTo(baseX-travel*.30,y);
-        ctx.quadraticCurveTo(baseX-travel*.7,y+(v-.5)*half*.33,baseX-travel,y+(v-.5)*half*.65);
-        ctx.lineWidth=.65;ctx.strokeStyle='rgba(12,12,14,'+(strength*(1-u)*.43).toFixed(3)+')';ctx.stroke();
-      }
-    }
+    const width=coronaW+coronaPad*2,height=coronaH+coronaPad*2;
+    ctx.clearRect(0,0,width,height);
+    ctx.imageSmoothingEnabled=true;ctx.imageSmoothingQuality='high';
+    ctx.drawImage(coronaField,0,0,width,height);
   }
   function syncCorona(){
     if(!coronaCtx)return;
