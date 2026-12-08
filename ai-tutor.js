@@ -96,14 +96,14 @@
     #cfa-ai-dialog{box-sizing:border-box;position:fixed;top:16px;right:16px;bottom:16px;left:auto;margin:0;width:clamp(420px,31.3vw,640px);max-width:calc(100vw - 32px);height:calc(100vh - 32px);height:calc(100dvh - 32px);max-height:calc(100dvh - 32px);border:1px solid #e1e1e3;border-radius:21px;padding:0;background:#fff;color:#202124;font:15px/1.55 Inter,system-ui,sans-serif;box-shadow:-8px 12px 46px #0003;overflow:visible}
     #cfa-ai-dialog:not([open]){display:none}
     #cfa-ai-dialog .ai-sparks{position:absolute;inset:0;overflow:visible;pointer-events:none;z-index:2;user-select:none}
-    #cfa-ai-dialog .ai-spark{position:absolute;left:var(--x);top:var(--y);width:var(--size);height:var(--size);opacity:0;background:linear-gradient(140deg,#08090b 16%,#414145 43%,#99999f 49%,#171719 59%,#050506 85%);border-radius:50%;box-shadow:0 0 3px #0b0b0c38;pointer-events:none;will-change:transform,opacity}
-    #cfa-ai-dialog .ai-spark.star{border-radius:0;clip-path:polygon(50% 0%,62% 37%,100% 50%,62% 63%,50% 100%,38% 63%,0 50%,38% 37%);box-shadow:none}
+    #cfa-ai-dialog .ai-spark{position:absolute;left:var(--x);top:var(--y);width:var(--size);height:var(--size);opacity:0;background:linear-gradient(135deg,#030305 0%,#101012 39%,#c6c6cc 49%,#262629 57%,#030305 78%);border-radius:50%;box-shadow:0 0 2px #0007;pointer-events:none;will-change:transform,opacity}
+    #cfa-ai-dialog .ai-spark.star{border-radius:0;clip-path:polygon(50% 0%,65% 34%,100% 50%,65% 66%,50% 100%,35% 66%,0 50%,35% 34%);box-shadow:none}
     #cfa-ai-dialog[open] .ai-spark{animation:cfa-ai-metallic-spark var(--duration) linear var(--delay) infinite both}
     @keyframes cfa-ai-metallic-spark{
-      0%{opacity:0;transform:translate(-50%,-50%) rotate(var(--turn)) scale(.3)}
-      14%{opacity:var(--alpha);transform:translate(calc(-50% + var(--dx)*.12),calc(-50% + var(--dy)*.12)) rotate(var(--turn)) scale(1)}
-      42%{opacity:var(--alpha);transform:translate(calc(-50% + var(--dx)*.52),calc(-50% + var(--dy)*.52)) rotate(calc(var(--turn) + 32deg)) scale(.8)}
-      78%,100%{opacity:0;transform:translate(calc(-50% + var(--dx)),calc(-50% + var(--dy))) rotate(calc(var(--turn) + 65deg)) scale(.18)}
+      0%{opacity:0;transform:translate(-50%,-50%) rotate(var(--turn)) scale(.55)}
+      10%{opacity:var(--alpha);transform:translate(calc(-50% + var(--dx)*.12),calc(-50% + var(--dy)*.12)) rotate(var(--turn)) scale(1)}
+      45%{opacity:var(--alpha);transform:translate(calc(-50% + var(--dx)*.52),calc(-50% + var(--dy)*.52)) rotate(calc(var(--turn) + 32deg)) scale(.95)}
+      88%,100%{opacity:0;transform:translate(calc(-50% + var(--dx)),calc(-50% + var(--dy))) rotate(calc(var(--turn) + 65deg)) scale(.35)}
     }
     #cfa-ai-dialog::backdrop{background:#20212445}
     #cfa-ai-dialog *{box-sizing:border-box}
@@ -178,21 +178,21 @@
   // Decorative edge sparks: CSS-only motion, no animation loop or timers in JS.
   const sparks=document.createElement('div');
   sparks.className='ai-sparks';sparks.setAttribute('aria-hidden','true');
-  const edgeCounts=[13,10,7,7]; // left, right, top, bottom
+  const edgeCounts=[22,14,10,10]; // left, right, top, bottom
   let sparkSeed=43;
   const sparkRand=()=>{sparkSeed=(sparkSeed*1664525+1013904223)>>>0;return sparkSeed/4294967296;};
   for(let side=0;side<edgeCounts.length;side++){
     const count=edgeCounts[side];
     for(let i=0;i<count;i++){
-      const p=document.createElement('span'),star=i%4===0;
+      const p=document.createElement('span'),star=i%3!==1;
       p.className='ai-spark'+(star?' star':'');
       const along=(4+(i+.22+sparkRand()*.56)/count*92).toFixed(2)+'%';
-      const sideGap=side===0?12+sparkRand()*18:6+sparkRand()*9;
-      const tangent=(sparkRand()-.5)*15;
+      const sideGap=side===0?25+sparkRand()*43:5+sparkRand()*10;
+      const tangent=(sparkRand()-.5)*38;
       const dx=side===0?-sideGap:side===1?sideGap:tangent;
       const dy=side===2?-sideGap:side===3?sideGap:tangent;
-      const duration=2.1+sparkRand()*2.2;
-      const vars={'--x':side===0?'0%':side===1?'100%':along,'--y':side===2?'0%':side===3?'100%':along,'--size':(star?4+sparkRand()*3:1.8+sparkRand()*2.1).toFixed(1)+'px','--dx':dx.toFixed(1)+'px','--dy':dy.toFixed(1)+'px','--turn':(sparkRand()*180).toFixed(0)+'deg','--alpha':(.42+sparkRand()*.4).toFixed(2),'--duration':duration.toFixed(2)+'s','--delay':(-sparkRand()*duration).toFixed(2)+'s'};
+      const duration=1.8+sparkRand()*1.7;
+      const vars={'--x':side===0?'0%':side===1?'100%':along,'--y':side===2?'0%':side===3?'100%':along,'--size':(star?8+sparkRand()*6:3.5+sparkRand()*3).toFixed(1)+'px','--dx':dx.toFixed(1)+'px','--dy':dy.toFixed(1)+'px','--turn':(sparkRand()*180).toFixed(0)+'deg','--alpha':(.77+sparkRand()*.23).toFixed(2),'--duration':duration.toFixed(2)+'s','--delay':(-sparkRand()*duration).toFixed(2)+'s'};
       for(const [k,v] of Object.entries(vars))p.style.setProperty(k,v);
       sparks.append(p);
     }
