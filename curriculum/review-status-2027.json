@@ -1,5 +1,5 @@
 {
-  "batch": 116,
+  "batch": 117,
   "checkedOn": "2026-12-08",
   "year": 2027,
   "scope": "Internal development inventory and unresolved-source register. Not an exam-readiness score, independent academic validation, or a complete official LOS map.",
@@ -31,6 +31,17 @@
     "questions": 26,
     "concepts": 14,
     "internallyReconciledSourceOutcomeOrdinals": 13,
+    "independentlyReviewedOutcomes": 0
+  },
+  "currencyDevelopment": {
+    "units": 1,
+    "sections": 13,
+    "formulas": 6,
+    "cases": 6,
+    "questions": 18,
+    "numericalQuestions": 9,
+    "concepts": 12,
+    "internallyReconciledSourceOutcomeOrdinals": 9,
     "independentlyReviewedOutcomes": 0
   },
   "topics": [
@@ -248,8 +259,8 @@
     }
   ],
   "nextBatch": {
-    "number": 117,
-    "focus": "Reconcile LevelIII currency-management common-core outcomes and develop original core teaching,essential concepts and questions in the existing Derivatives course;recheck LevelII FSA source gate.",
+    "number": 118,
+    "focus": "Reconcile LevelIII performance evaluation and manager-selection common-core outcomes,then develop original core teaching,concepts and questions inside Performance;keep the LevelII FSA2027 source-access gate open.",
     "policy": "Coverage first. Retain all completed development and IDs. Do not treat shared legacy level labels as dedicated coverage. Reconcile concepts and quiz placement with each delivery;optional depth stays deferred until core gaps are addressed."
   }
 }

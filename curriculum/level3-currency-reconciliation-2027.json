@@ -1,0 +1,286 @@
+{
+  "batch": 117,
+  "checkedOn": "2026-12-08",
+  "level": "III",
+  "course": "derivatives",
+  "source": "https://www.cfainstitute.org/sites/default/files/2027leveliii-portfolio-management-pathwaytopicoutline_online.pdf",
+  "scope": "Original common-core teaching and internal source-ordinal reconciliation; not official LOS prose, complete Level III/LES coverage or independent academic review.",
+  "sourceInspection": {
+    "year": 2027,
+    "physicalPages": [
+      12
+    ],
+    "commonModuleOrdinals": [
+      18
+    ],
+    "outcomeCounts": [
+      9
+    ],
+    "method": "Read all nine source outcomes in the public 2027 outline; store ordinal locators and original compact labels, not official prose. The 2026 refresher and historical BIS NDF article are background only. All numerical cases are original and hypothetical. Independent review and complete LES coverage remain open."
+  },
+  "units": [
+    {
+      "id": "l3-currency-management",
+      "title": "Level III · Quản lý tỷ giá danh mục|Level III · Portfolio currency management",
+      "level": "III",
+      "course": "derivatives",
+      "sourceModuleOrdinal": 18,
+      "sourcePhysicalPages": [
+        12
+      ],
+      "scopeStatus": "internally-reconciled-review-open",
+      "official2027VerifiedOutcomes": 0,
+      "outcomes": [
+        {
+          "internalId": "internal-2027-iii-m18-o1",
+          "sourceOutcomeOrdinal": 1,
+          "sourcePhysicalPages": [
+            12
+          ],
+          "label": "Translation and covariance",
+          "sections": [
+            "l3fx-s1",
+            "l3fx-s2",
+            "l3fx-s3"
+          ],
+          "questions": [
+            "l3fx-q01",
+            "l3fx-q02"
+          ],
+          "cases": [
+            "l3fx-c1"
+          ],
+          "formulas": [
+            "l3fx-f1",
+            "l3fx-f6"
+          ],
+          "concepts": [
+            "l3fx-quote",
+            "l3fx-translation"
+          ],
+          "academic": "not-independently-reviewed",
+          "reviewStatus": "author-reconciled-review-open"
+        },
+        {
+          "internalId": "internal-2027-iii-m18-o2",
+          "sourceOutcomeOrdinal": 2,
+          "sourcePhysicalPages": [
+            12
+          ],
+          "label": "Policy spectrum and authority",
+          "sections": [
+            "l3fx-s4"
+          ],
+          "questions": [
+            "l3fx-q03",
+            "l3fx-q04"
+          ],
+          "cases": [
+            "l3fx-c2"
+          ],
+          "formulas": [
+            "l3fx-f4"
+          ],
+          "concepts": [
+            "l3fx-overlay",
+            "l3fx-hedge-ratio"
+          ],
+          "academic": "not-independently-reviewed",
+          "reviewStatus": "author-reconciled-review-open"
+        },
+        {
+          "internalId": "internal-2027-iii-m18-o3",
+          "sourceOutcomeOrdinal": 3,
+          "sourcePhysicalPages": [
+            12
+          ],
+          "label": "Executable mandate",
+          "sections": [
+            "l3fx-s5",
+            "l3fx-s13"
+          ],
+          "questions": [
+            "l3fx-q05",
+            "l3fx-q06"
+          ],
+          "cases": [
+            "l3fx-c2"
+          ],
+          "formulas": [
+            "l3fx-f4"
+          ],
+          "concepts": [
+            "l3fx-overlay",
+            "l3fx-macro-hedge"
+          ],
+          "academic": "not-independently-reviewed",
+          "reviewStatus": "author-reconciled-review-open"
+        },
+        {
+          "internalId": "internal-2027-iii-m18-o4",
+          "sourceOutcomeOrdinal": 4,
+          "sourcePhysicalPages": [
+            12
+          ],
+          "label": "Active-strategy comparison",
+          "sections": [
+            "l3fx-s8"
+          ],
+          "questions": [
+            "l3fx-q07",
+            "l3fx-q08"
+          ],
+          "cases": [
+            "l3fx-c3"
+          ],
+          "formulas": [],
+          "concepts": [
+            "l3fx-carry",
+            "l3fx-volatility"
+          ],
+          "academic": "not-independently-reviewed",
+          "reviewStatus": "author-reconciled-review-open"
+        },
+        {
+          "internalId": "internal-2027-iii-m18-o5",
+          "sourceOutcomeOrdinal": 5,
+          "sourcePhysicalPages": [
+            12
+          ],
+          "label": "Tactical response to changed inputs",
+          "sections": [
+            "l3fx-s9"
+          ],
+          "questions": [
+            "l3fx-q09",
+            "l3fx-q10"
+          ],
+          "cases": [
+            "l3fx-c3"
+          ],
+          "formulas": [],
+          "concepts": [
+            "l3fx-carry",
+            "l3fx-volatility"
+          ],
+          "academic": "not-independently-reviewed",
+          "reviewStatus": "author-reconciled-review-open"
+        },
+        {
+          "internalId": "internal-2027-iii-m18-o6",
+          "sourceOutcomeOrdinal": 6,
+          "sourcePhysicalPages": [
+            12
+          ],
+          "label": "Forward adjustment and swap roll",
+          "sections": [
+            "l3fx-s6",
+            "l3fx-s7"
+          ],
+          "questions": [
+            "l3fx-q11",
+            "l3fx-q12"
+          ],
+          "cases": [
+            "l3fx-c1",
+            "l3fx-c2"
+          ],
+          "formulas": [
+            "l3fx-f2",
+            "l3fx-f3",
+            "l3fx-f4"
+          ],
+          "concepts": [
+            "l3fx-fx-swap",
+            "l3fx-forward-points"
+          ],
+          "academic": "not-independently-reviewed",
+          "reviewStatus": "author-reconciled-review-open"
+        },
+        {
+          "internalId": "internal-2027-iii-m18-o7",
+          "sourceOutcomeOrdinal": 7,
+          "sourcePhysicalPages": [
+            12
+          ],
+          "label": "Protection-cost trade-offs",
+          "sections": [
+            "l3fx-s10"
+          ],
+          "questions": [
+            "l3fx-q13",
+            "l3fx-q14"
+          ],
+          "cases": [
+            "l3fx-c4"
+          ],
+          "formulas": [],
+          "concepts": [
+            "l3fx-collar"
+          ],
+          "academic": "not-independently-reviewed",
+          "reviewStatus": "author-reconciled-review-open"
+        },
+        {
+          "internalId": "internal-2027-iii-m18-o8",
+          "sourceOutcomeOrdinal": 8,
+          "sourcePhysicalPages": [
+            12
+          ],
+          "label": "Proxy and portfolio hedges",
+          "sections": [
+            "l3fx-s11",
+            "l3fx-s13"
+          ],
+          "questions": [
+            "l3fx-q15",
+            "l3fx-q16"
+          ],
+          "cases": [
+            "l3fx-c5"
+          ],
+          "formulas": [
+            "l3fx-f5"
+          ],
+          "concepts": [
+            "l3fx-cross-hedge",
+            "l3fx-macro-hedge"
+          ],
+          "academic": "not-independently-reviewed",
+          "reviewStatus": "author-reconciled-review-open"
+        },
+        {
+          "internalId": "internal-2027-iii-m18-o9",
+          "sourceOutcomeOrdinal": 9,
+          "sourcePhysicalPages": [
+            12
+          ],
+          "label": "Restricted-market implementation",
+          "sections": [
+            "l3fx-s12"
+          ],
+          "questions": [
+            "l3fx-q17",
+            "l3fx-q18"
+          ],
+          "cases": [
+            "l3fx-c6"
+          ],
+          "formulas": [],
+          "concepts": [
+            "l3fx-ndf"
+          ],
+          "academic": "not-independently-reviewed",
+          "reviewStatus": "author-reconciled-review-open"
+        }
+      ],
+      "counts": {
+        "sections": 13,
+        "formulas": 6,
+        "cases": 6,
+        "questions": 18,
+        "numericalQuestions": 9
+      }
+    }
+  ]
+}
