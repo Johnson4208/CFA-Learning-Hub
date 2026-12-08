@@ -95,7 +95,7 @@
     #cfa-ai-launch:hover{background:#353639}
     #cfa-ai-dialog{box-sizing:border-box;position:fixed;top:16px;right:16px;bottom:16px;left:auto;margin:0;width:clamp(420px,31.3vw,640px);max-width:calc(100vw - 32px);height:calc(100vh - 32px);height:calc(100dvh - 32px);max-height:calc(100dvh - 32px);border:1px solid #e1e1e3;border-radius:21px;padding:0;background:#fff;color:#202124;font:15px/1.55 Inter,system-ui,sans-serif;box-shadow:-8px 12px 46px #0003;overflow:visible}
     #cfa-ai-dialog:not([open]){display:none}
-    #cfa-ai-dialog .ai-corona{position:absolute;inset:0;overflow:visible;pointer-events:none;z-index:0;user-select:none}
+    #cfa-ai-dialog .ai-corona{position:absolute;inset:0;overflow:visible;pointer-events:none;z-index:0;user-select:none;opacity:.85}
     #cfa-ai-dialog .ai-corona canvas{position:absolute;pointer-events:none;display:block;max-width:none;max-height:none}
     #cfa-ai-dialog .ai-sparks{position:absolute;inset:0;overflow:visible;pointer-events:none;z-index:2;user-select:none}
     #cfa-ai-dialog .ai-spark{position:absolute;left:var(--x);top:var(--y);width:var(--size);height:var(--size);opacity:0;background:linear-gradient(135deg,#030305 0%,#101012 39%,#c6c6cc 49%,#262629 57%,#030305 78%);border-radius:50%;box-shadow:0 0 2px #0007;pointer-events:none;will-change:transform,opacity}
