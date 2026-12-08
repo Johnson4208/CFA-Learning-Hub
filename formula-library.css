@@ -24,3 +24,10 @@
 .fl-app-work{font:600 13px/1.8 ui-monospace,SFMono-Regular,Consolas,monospace;background:#f5f5f6;padding:12px;border-radius:6px;overflow-wrap:anywhere;white-space:pre-wrap}
 .fl-app-decision{background:#f7f9f7}.fl-app-decision .fl-app-number{background:#18181b;color:#fff}
 @media(max-width:420px){.fl-app-head,.fl-app-step{padding:12px}.fl-app-head>span{white-space:normal}.fl-app-work{font-size:12px}}
+
+/* Keep wide worked equations scrollable without clipping their left edge. */
+.fl-equation{justify-items:start;justify-items:safe center;box-sizing:border-box}
+.fl-app-work{min-width:0;max-width:100%;box-sizing:border-box}
+.fl-app-equation{min-height:0;padding:10px 8px;margin:4px 0;background:#fff;border:1px solid #dedee2;white-space:normal}
+.fl-app-equation math{min-width:max-content;font-size:1em}
+.fl-app-work-text{white-space:pre-wrap;overflow-wrap:anywhere}

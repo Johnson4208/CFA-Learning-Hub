@@ -18,19 +18,26 @@ function assetFor(def,key){return def?.assets?.environments?.[key]||def?.assets?
 // Keep selected cover art as the scene fallback, and avoid enlarging low-resolution legacy scenes.
 function refineSceneImage(host,def,src){
  const img=host.querySelector('.dl2-scene-image'),hero=def?.assets?.hero;
- if(!img||!hero||hero===src)return;
- let tried=false;
- const fallback=()=>{if(!tried&&img.isConnected){tried=true;img.src=hero}};
+ if(!img)return;
+ let tried=!hero||src===hero;
+ const fallback=()=>{
+  if(!img.isConnected)return;
+  if(!tried&&hero){tried=true;img.src=hero;return}
+  img.remove();
+  host.querySelector('.dl2-scene')?.classList.add('dl2-scene-image-fallback');
+ };
  const check=()=>{
-  if(tried||!img.isConnected)return;
+  if(!img.isConnected)return;
   if(!img.naturalWidth){fallback();return}
   if(img.naturalWidth>=800&&img.naturalHeight>=450)return;
+  if(tried||!hero)return;
   const w=img.naturalWidth,h=img.naturalHeight,probe=new Image();
-  probe.onload=()=>{if(img.isConnected&&!tried&&probe.naturalWidth>=w&&probe.naturalHeight>=h&&probe.naturalWidth*probe.naturalHeight>w*h){fallback()}};
+  tried=true;
+  probe.onload=()=>{if(img.isConnected&&probe.naturalWidth>=w&&probe.naturalHeight>=h&&probe.naturalWidth*probe.naturalHeight>w*h)img.src=hero};
   probe.src=hero;
  };
  img.addEventListener('load',check);
- img.addEventListener('error',fallback,{once:true});
+ img.addEventListener('error',fallback);
  if(img.complete)check();
 }
 function preloadAsset(src){if(!src)return Promise.resolve(null);if(assetCache.has(src))return assetCache.get(src);const p=new Promise(resolve=>{const i=new Image();i.decoding='async';i.onload=()=>Promise.resolve(i.decode?.()).catch(()=>{}).finally(()=>resolve(src));i.onerror=()=>resolve(null);i.src=src});assetCache.set(src,p);return p}
@@ -200,20 +207,31 @@ function renderLibrary(host){
  const store=loadStore(),catalog=C.catalog;
  host.className='dl2-root';
  host.innerHTML='<section class="dl2-library-head"><div><span class="dl2-kicker">DECISION LAB 2.0</span><h2>'+esc(tr('Thư viện tình huống doanh nghiệp|Business Case Library'))+'</h2><p>'+esc(tr('Mỗi case là một vấn đề doanh nghiệp liên tục. Quyết định trước thay đổi dữ liệu và lựa chọn ở các vòng sau.|Each case is one continuous business problem. Earlier decisions change later data and options.'))+'</p></div><div class="dl2-library-stats"><strong>'+catalog.length+'</strong><span>'+esc(tr('case đã thiết kế|designed cases'))+'</span></div></section>'+
+ '<div class="dl2-case-search"><label class="dl2-search-box"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none"><circle cx="10.8" cy="10.8" r="6.8"></circle><path d="m16 16 4.2 4.2"></path></svg><input type="search" class="dl2-search-input" aria-label="'+esc(tr('Tìm kiếm tình huống|Search cases'))+'" placeholder="'+esc(tr('Tìm theo tên case, công ty hoặc chủ đề...|Search by case, company, or topic...'))+'"></label><span class="dl2-search-count" aria-live="polite"></span></div>'+
  '<div class="dl2-filters" role="group"><button data-filter="All" aria-pressed="true">'+esc(tr('Tất cả|All'))+'</button>'+['Corporate','Liquidity','Credit','Governance','Valuation','Macro','Operations','Markets'].map(x=>'<button data-filter="'+x+'" aria-pressed="false">'+x+'</button>').join('')+'</div><div class="dl2-grid"></div>';
- const grid=host.querySelector('.dl2-grid');
- function paint(filter='All'){
-  const list=catalog.filter(c=>filter==='All'||c.tags.includes(filter));
+ const grid=host.querySelector('.dl2-grid'),search=host.querySelector('.dl2-search-input'),searchCount=host.querySelector('.dl2-search-count');
+ let activeFilter='All';
+ function normalizeQuery(value){return String(value||'').toLocaleLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/đ/g,'d').replace(/Đ/g,'d').trim()}
+ function paint(filter=activeFilter,query=search.value){
+  activeFilter=filter;
+  const q=normalizeQuery(query);
+  const list=catalog.filter(c=>{
+   const matchesFilter=filter==='All'||c.tags.includes(filter);
+   const haystack=normalizeQuery([c.title,c.titleI18n,c.company,c.industry,c.theme,c.role,c.id,...(c.tags||[])].filter(Boolean).join(' '));
+   return matchesFilter&&(!q||haystack.includes(q));
+  });
+  searchCount.textContent=tr('Hiển thị '+list.length+' / '+catalog.length+' tình huống|Showing '+list.length+' / '+catalog.length+' cases');
   grid.innerHTML=list.map((c,i)=>{
    const run=store.cases?.[c.id],def=C.cases[c.id],ready=def?readiness(def):null,play=!!def,progress=def?savedProgress(def,run):null,hero=def?.assets?.hero;
    const heroStyle=hero?' style="background-image:linear-gradient(0deg,#18181bbf,#18181b18 55%,#18181b55),url(\''+esc(hero)+'\')"':'';
    const progressHtml=progress?'<div class="dl2-case-progress"><div><span>'+esc(progress.label)+'</span><b>'+progress.pct+'%</b></div><i><em style="width:'+progress.pct+'%"></em></i></div>':'';
    return '<article class="dl2-case-card'+(play?' dl2-playable':'')+'"><div class="dl2-card-visual dl2-visual-'+((i%6)+1)+'"'+heroStyle+'><span>CASE '+String(i+1).padStart(2,'0')+'</span><b>'+esc(c.industry)+'</b></div><div class="dl2-card-copy"><div class="dl2-card-meta"><span>'+esc(c.theme)+'</span><span>'+esc(c.difficulty)+'</span></div><h3>'+esc(c.title)+'</h3><p>'+esc(c.company)+'</p><div class="dl2-card-foot"><span>'+c.roundCount+' '+esc(tr('vòng|rounds'))+'</span><span>'+esc(statusLabel(c.status))+'</span></div>'+progressHtml+(ready?'<div class="dl2-ready"><i style="width:'+ready.pct+'%"></i></div><small>'+esc(tr('Sẵn sàng theo tiến độ học|Learning readiness'))+': '+ready.pct+'%</small>':'')+(play?'<button class="dl2-enter" data-case="'+esc(c.id)+'">'+esc(run&&run.status==='in-progress'?tr('Tiếp tục case →|Continue case →'):run&&run.status==='complete'?tr('Xem kết quả →|View result →'):tr('Mở hồ sơ case →|Open case brief →'))+'</button>':'<button class="dl2-enter" disabled>'+esc(tr('Sẽ triển khai sau pilot|Planned after pilot'))+'</button>')+'</div></article>';
-  }).join('');
+  }).join('')||'<div class="dl2-search-empty">'+esc(tr('Không tìm thấy tình huống phù hợp. Hãy thử tên công ty hoặc chủ đề khác.|No matching cases. Try another company or topic.'))+'</div>';
   grid.querySelectorAll('[data-case]').forEach(b=>b.onclick=()=>openBrief(host,b.dataset.case));
  }
  paint();
- host.querySelectorAll('[data-filter]').forEach(b=>b.onclick=()=>{host.querySelectorAll('[data-filter]').forEach(x=>x.setAttribute('aria-pressed','false'));b.setAttribute('aria-pressed','true');paint(b.dataset.filter)});
+ search.addEventListener('input',()=>paint(activeFilter,search.value));
+ host.querySelectorAll('[data-filter]').forEach(b=>b.onclick=()=>{host.querySelectorAll('[data-filter]').forEach(x=>x.setAttribute('aria-pressed','false'));b.setAttribute('aria-pressed','true');paint(b.dataset.filter,search.value)});
 }
 function renderKnowledge(def){
  const r=readiness(def);

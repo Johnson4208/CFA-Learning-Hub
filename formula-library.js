@@ -43,29 +43,29 @@ const money=(id,label,v,min=null)=>field(id,label,v,'USD',min);
 const calculator=(fields,solve,description='')=>({fields,solve,description});
 const calc={
  'corporate-finance/wacc':calculator([p('we','Tỷ trọng vốn chủ|Equity weight',60,0,100),p('re','Chi phí vốn chủ|Cost of equity',10),p('rd','Chi phí nợ|Cost of debt',5),p('t','Thuế suất|Tax rate',25,0,100)],v=>({value:percent(v.we/100*v.re/100+(1-v.we/100)*v.rd/100*(1-v.t/100)),steps:fmt(v.we)+'% × '+fmt(v.re)+'% + '+fmt(100-v.we)+'% × '+fmt(v.rd)+'% × (1 − '+fmt(v.t)+'%)',weights:[v.we,100-v.we]}),'Giả định chỉ có nợ và cổ phần thường; trọng số giá trị thị trường.|Assumes debt and common equity only; market-value weights.'),
- 'equity/forecast-roic':calculator([money('n','NOPAT',150000),money('ic','Vốn đầu tư bình quân|Average invested capital',1000000,0.000001)],v=>({value:percent(v.n/v.ic),steps:fmt(v.n)+' / '+fmt(v.ic)})),
- 'corporate-finance/npv':calculator([money('i','Vốn ban đầu|Initial investment',100000,0),money('a','Dòng tiền năm 1|Year 1 cash flow',60000),money('b','Dòng tiền năm 2|Year 2 cash flow',60000),p('r','Suất chiết khấu|Discount rate',10,-99.99)],v=>({value:'$'+fmt(-v.i+v.a/(1+v.r/100)+v.b/(1+v.r/100)**2),steps:'−'+fmt(v.i)+' + '+fmt(v.a)+'/(1+r) + '+fmt(v.b)+'/(1+r)²'}),'Ví dụ hai kỳ, không có dòng tiền khác.|Two-period illustration; no other cash flows.'),
- 'equity/valuation':calculator([money('d','Cổ tức kỳ tới|Next dividend',3,.000001),p('r','Chi phí vốn chủ|Cost of equity',10,-99.99),p('g','Tăng trưởng dài hạn|Growth',4,-99.99)],v=>{if(v.r<=v.g||v.r<=-100||v.g<=-100||v.d<=0)return {error:'Cần D₁ > 0, r > g, r,g > −100%.|Requires D₁ > 0, r > g, r,g > −100%.'};return{value:'$'+fmt(v.d/((v.r-v.g)/100)),steps:fmt(v.d)+' / ('+fmt(v.r)+'% − '+fmt(v.g)+'%)'}}),
+ 'equity/forecast-roic':calculator([money('n','NOPAT',150000),money('ic','Vốn đầu tư bình quân|Average invested capital',1000000,0.000001)],v=>({value:percent(v.n/v.ic),steps:'frac('+v.n+';'+v.ic+')'})),
+ 'corporate-finance/npv':calculator([money('i','Vốn ban đầu|Initial investment',100000,0),money('a','Dòng tiền năm 1|Year 1 cash flow',60000),money('b','Dòng tiền năm 2|Year 2 cash flow',60000),p('r','Suất chiết khấu|Discount rate',10,-99.99)],v=>({value:'$'+fmt(-v.i+v.a/(1+v.r/100)+v.b/(1+v.r/100)**2),steps:'−'+v.i+'+frac('+v.a+';1+'+v.r/100+')+frac('+v.b+';(1+'+v.r/100+')²)'}),'Ví dụ hai kỳ, không có dòng tiền khác.|Two-period illustration; no other cash flows.'),
+ 'equity/valuation':calculator([money('d','Cổ tức kỳ tới|Next dividend',3,.000001),p('r','Chi phí vốn chủ|Cost of equity',10,-99.99),p('g','Tăng trưởng dài hạn|Growth',4,-99.99)],v=>{if(v.r<=v.g||v.r<=-100||v.g<=-100||v.d<=0)return {error:'Cần D₁ > 0, r > g, r,g > −100%.|Requires D₁ > 0, r > g, r,g > −100%.'};return{value:'$'+fmt(v.d/((v.r-v.g)/100)),steps:'frac('+v.d+';'+v.r+'%−'+v.g+'%)'}}),
  'fixed-income/duration-convexity':calculator([num('d','Modified duration',5),num('c','Convexity',30),p('y','Thay đổi yield (điểm %)|Yield change (percentage points)',1)],v=>({value:percent(-v.d*v.y/100+.5*v.c*(v.y/100)**2),steps:'−D × Δy + ½ × C × Δy²'})),
  'portfolio/capm':calculator([p('rf','Lãi suất phi rủi ro|Risk-free rate',3),num('beta','Beta',1.2),p('rm','Lợi suất thị trường|Market return',8)],v=>({value:percent((v.rf+v.beta*(v.rm-v.rf))/100),steps:fmt(v.rf)+'% + '+fmt(v.beta)+' × ('+fmt(v.rm)+'% − '+fmt(v.rf)+'%)'})),
  'asset-allocation/ldi':calculator([money('a','Tài sản|Assets',10000000,0),money('l','Nghĩa vụ|Liabilities',10000000,0),num('da','Duration tài sản|Asset duration',4),num('dl','Duration nghĩa vụ|Liability duration',10),p('y','Thay đổi yield (điểm %)|Yield change (percentage points)',-.5)],v=>({value:'$'+fmt((-v.da*v.a+v.dl*v.l)*v.y/100),steps:'(−DA × A + DL × L) × Δy'})),
  'performance/return-measures':calculator([p('a','Lợi suất kỳ 1|Period 1 return',10,-100),p('b','Lợi suất kỳ 2|Period 2 return',-5,-100)],v=>({value:percent((1+v.a/100)*(1+v.b/100)-1),steps:'(1 + r₁)(1 + r₂) − 1'})),
- 'business-foundations/operating-leverage':calculator([money('f','Chi phí cố định|Fixed cost',1200000,0),money('p','Giá đơn vị|Unit price',100,0),money('v','Biến phí đơn vị|Unit variable cost',40,0)],v=>v.p<=v.v?{error:'Giá phải lớn hơn biến phí đơn vị.|Price must exceed unit variable cost.'}:{value:fmt(Math.ceil(v.f/(v.p-v.v)))+' '+T('đơn vị nguyên tối thiểu|minimum whole units'),steps:fmt(v.f)+' / ('+fmt(v.p)+' − '+fmt(v.v)+')'}),
- 'accounting-foundations/cost-allocation':calculator([money('c','Nguyên giá|Cost',100000,0),money('s','Giá trị còn lại|Residual value',10000,0),num('n','Tuổi thọ (năm)|Useful life (years)',5,.000001)],v=>v.s>v.c?{error:'Giá trị còn lại không vượt nguyên giá.|Residual cannot exceed cost.'}:{value:'$'+fmt((v.c-v.s)/v.n),steps:'(Cost − Residual) / Life'}),
+ 'business-foundations/operating-leverage':calculator([money('f','Chi phí cố định|Fixed cost',1200000,0),money('p','Giá đơn vị|Unit price',100,0),money('v','Biến phí đơn vị|Unit variable cost',40,0)],v=>v.p<=v.v?{error:'Giá phải lớn hơn biến phí đơn vị.|Price must exceed unit variable cost.'}:{value:fmt(Math.ceil(v.f/(v.p-v.v)))+' '+T('đơn vị nguyên tối thiểu|minimum whole units'),steps:'frac('+v.f+';'+v.p+'−'+v.v+')'}),
+ 'accounting-foundations/cost-allocation':calculator([money('c','Nguyên giá|Cost',100000,0),money('s','Giá trị còn lại|Residual value',10000,0),num('n','Tuổi thọ (năm)|Useful life (years)',5,.000001)],v=>v.s>v.c?{error:'Giá trị còn lại không vượt nguyên giá.|Residual cannot exceed cost.'}:{value:'$'+fmt((v.c-v.s)/v.n),steps:'frac(Cost−Residual;Life)'}),
  'fixed-income/credit':calculator([p('pd','Xác suất vỡ nợ|Default probability',4,0,100),p('lgd','LGD',60,0,100),money('ead','EAD',1000000,0)],v=>({value:'$'+fmt(v.pd/100*v.lgd/100*v.ead),steps:fmt(v.pd)+'% × '+fmt(v.lgd)+'% × '+fmt(v.ead)})),
- 'alternatives/real-assets':calculator([money('noi','NOI',120000,0),p('cap','Cap rate',6,.000001)],v=>({value:'$'+fmt(v.noi/(v.cap/100)),steps:fmt(v.noi)+' / '+fmt(v.cap)+'%'})),
- 'economics/policy':calculator([p('i','Lãi suất danh nghĩa|Nominal rate',5,-99.99),p('pi','Lạm phát|Inflation',6,-99.99)],v=>({value:percent((1+v.i/100)/(1+v.pi/100)-1),steps:'(1 + i)/(1 + π) − 1'})),
+ 'alternatives/real-assets':calculator([money('noi','NOI',120000,0),p('cap','Cap rate',6,.000001)],v=>({value:'$'+fmt(v.noi/(v.cap/100)),steps:'frac('+v.noi+';'+v.cap+'%)'})),
+ 'economics/policy':calculator([p('i','Lãi suất danh nghĩa|Nominal rate',5,-99.99),p('pi','Lạm phát|Inflation',6,-99.99)],v=>({value:percent((1+v.i/100)/(1+v.pi/100)-1),steps:'frac(1+i;1+π)−1'})),
  'corporate-finance/working-capital':calculator([num('dio','DIO (days)',40,0),num('dso','DSO (days)',30,0),num('dpo','DPO (days)',25,0)],v=>({value:fmt(v.dio+v.dso-v.dpo)+' '+T('ngày|days'),steps:'DIO + DSO − DPO'})),
  'fv':calculator([money('pv','Hiện giá|Present value',100000),p('r','Lãi mỗi kỳ|Periodic rate',10,-99.99),field('n','Số kỳ|Periods',2,'',0,null,1)],v=>({value:'$'+fmt(v.pv*(1+v.r/100)**v.n),steps:'PV × (1+r)^n'})),
- 'pv':calculator([money('fv','Giá trị tương lai|Future value',121000),p('r','Suất chiết khấu|Discount rate',10,-99.99),field('n','Số kỳ|Periods',2,'',0,null,1)],v=>({value:'$'+fmt(v.fv/(1+v.r/100)**v.n),steps:'FV / (1+r)^n'})),
- 'ear':calculator([p('r','APR',12,-99.99),field('m','Kỳ ghép lãi mỗi năm|Compounds per year',12,'',1,365,1)],v=>({value:percent((1+v.r/100/v.m)**v.m-1),steps:'(1 + APR/m)^m − 1'})),
+ 'pv':calculator([money('fv','Giá trị tương lai|Future value',121000),p('r','Suất chiết khấu|Discount rate',10,-99.99),field('n','Số kỳ|Periods',2,'',0,null,1)],v=>({value:'$'+fmt(v.fv/(1+v.r/100)**v.n),steps:'frac(FV;(1+r)^n)'})),
+ 'ear':calculator([p('r','APR',12,-99.99),field('m','Kỳ ghép lãi mỗi năm|Compounds per year',12,'',1,365,1)],v=>({value:percent((1+v.r/100/v.m)**v.m-1),steps:'(1+frac(APR;m))^m−1'})),
  'dv01':calculator([num('d','Modified duration',5),money('v','Giá trị vị thế|Position value',1000000,0)],v=>({value:'$'+fmt(Math.abs(v.d*v.v*.0001))+'/bp',steps:'D × V × 0.0001'})),
- 'sharpe':calculator([p('r','Lợi suất|Return',10),p('rf','Phi rủi ro|Risk-free rate',2),p('s','Volatility of excess returns',16,.000001)],v=>({value:fmt((v.r-v.rf)/v.s,4),steps:'(R − Rf) / σ'})),
+ 'sharpe':calculator([p('r','Lợi suất|Return',10),p('rf','Phi rủi ro|Risk-free rate',2),p('s','Volatility of excess returns',16,.000001)],v=>({value:fmt((v.r-v.rf)/v.s,4),steps:'frac(R−Rf;σ)'})),
  'var':calculator([money('v','Giá trị danh mục|Portfolio value',1000000,0),p('s','Volatility kỳ hạn|Horizon volatility',1,0),num('z','Normal quantile',1.645,0)],v=>({value:'$'+fmt(v.v*v.s/100*v.z),steps:'V × σ × z'})),
- 'pe':calculator([money('p','Giá cổ phiếu|Share price',50,0),money('e','EPS',5,.000001)],v=>({value:fmt(v.p/v.e)+'×',steps:'Price / EPS'})),
+ 'pe':calculator([money('p','Giá cổ phiếu|Share price',50,0),money('e','EPS',5,.000001)],v=>({value:fmt(v.p/v.e)+'×',steps:'frac(Price;EPS)'})),
  'fcff':calculator([money('e','EBIT',100000000),p('t','Tax rate',25,0,100),money('da','D&A',20000000,0),money('cap','CapEx',30000000,0),money('wc','ΔNWC',10000000)],v=>({value:'$'+fmt(v.e*(1-v.t/100)+v.da-v.cap-v.wc),steps:'EBIT(1−T) + DA − CapEx − ΔNWC'})),
  'fcfe':calculator([money('ni','Net income',60000000),money('da','D&A',20000000,0),money('cap','CapEx',30000000,0),money('wc','ΔNWC',10000000),money('nb','Net borrowing',5000000)],v=>({value:'$'+fmt(v.ni+v.da-v.cap-v.wc+v.nb),steps:'NI + DA − CapEx − ΔNWC + Net borrowing'})),
- 'current-ratio':calculator([money('a','Current assets',150000,0),money('l','Current liabilities',100000,.000001)],v=>({value:fmt(v.a/v.l)+'×',steps:'Current assets / Current liabilities'}))
+ 'current-ratio':calculator([money('a','Current assets',150000,0),money('l','Current liabilities',100000,.000001)],v=>({value:fmt(v.a/v.l)+'×',steps:'frac(CurrentAssets;CurrentLiabilities)'}))
 };
 function calcMarkup(f){
  const c=calc[f.id];if(!c)return '';
@@ -79,14 +79,32 @@ function bindCalc(f,host){
   inputs.forEach(i=>{v[i.dataset.calc]=Number(i.value);if(i.value.trim()===''||!Number.isFinite(v[i.dataset.calc])||!i.validity.valid)bad=true});
   let out=bad?{error:'Nhập giá trị hợp lệ.|Enter valid values.'}:c.solve(v);
   if(!out.error&&(!out.value||out.value.includes('—')||out.value.includes('NaN')||out.value.includes('∞')))out={error:'Kết quả vượt phạm vi tính toán.|Result outside numeric range.'};
-  answer.textContent=out.error?'—':out.value;steps.textContent=out.error?T(out.error):out.steps;
+  answer.textContent=out.error?'—':out.value;if(!out.error&&out.steps?.includes('frac(')&&window.CFA_TEXTBOOK?.formatEquation){steps.innerHTML=window.CFA_TEXTBOOK.formatEquation(out.steps);steps.classList.add('fl-equation');steps.style.color='#18181b'}else{steps.textContent=out.error?T(out.error):out.steps;steps.classList.remove('fl-equation');steps.style.color=''}
   if(out.weights){host.querySelector('#fl-capital-equity').style.width=out.weights[0]+'%';host.querySelector('#fl-capital-debt').style.width=out.weights[1]+'%';host.querySelector('#fl-capital-label').textContent='Equity '+fmt(out.weights[0])+'% · Debt '+fmt(out.weights[1])+'%'}
  };
  inputs.forEach(i=>i.oninput=update);update();
 }
+function applicationWork(raw){
+ const source=String(raw??'');
+ let out='',last=0;
+ for(const m of source.matchAll(/\[\[math:([\s\S]*?)\]\]/g)){
+  const before=source.slice(last,m.index).trim().replace(/^;\s*/, '');
+  if(before)out+='<div class="fl-app-work-text">'+E(before)+'</div>';
+  const expression=m[1];
+  let rendered;
+  try{rendered=window.CFA_TEXTBOOK?.formatEquation(expression)||E(plainFormula(expression));}
+  catch{rendered=E(expression);}
+  out+='<div class="fl-equation fl-app-equation">'+rendered+'</div>';
+  last=m.index+m[0].length;
+ }
+ if(last===0)return E(source);
+ const tail=source.slice(last).trim().replace(/^;\s*/, '');
+ if(tail)out+='<div class="fl-app-work-text">'+E(tail)+'</div>';
+ return out;
+}
 function applicationMarkup(f){
  const a=window.CFA_FORMULA_APPLICATIONS?.[f.id];if(!a)return f.example?'<section class="fl-application"><div class="fl-app-head"><h3>'+L('Ví dụ thay số|Worked numerical example')+'</h3><span>'+L('Mô phỏng|Illustrative case')+'</span></div><div class="fl-app-step"><span class="fl-app-number">01</span><div><p>'+L(f.example)+'</p></div></div></section>':'';
- return '<section class="fl-application"><div class="fl-app-head"><div><small>'+L('ỨNG DỤNG THỰC TẾ|PRACTICAL APPLICATION')+'</small><h3>'+L('Từ công thức đến quyết định|From formula to decision')+'</h3></div><span>'+L('Mô phỏng|Illustrative case')+'</span></div><div class="fl-app-step"><span class="fl-app-number">01</span><div><h4>'+L('Bối cảnh & dữ liệu|Business context & inputs')+'</h4><p>'+L(a.scenario)+'</p></div></div><div class="fl-app-step"><span class="fl-app-number">02</span><div><h4>'+L('Thay số & tính kết quả|Substitute & calculate')+'</h4><div class="fl-app-work">'+E(a.work)+'</div></div></div><div class="fl-app-step fl-app-decision"><span class="fl-app-number">03</span><div><h4>'+L('Diễn giải & hành động|Interpret & decide')+'</h4><p>'+L(a.decision)+'</p></div></div></section>';
+ return '<section class="fl-application"><div class="fl-app-head"><div><small>'+L('ỨNG DỤNG THỰC TẾ|PRACTICAL APPLICATION')+'</small><h3>'+L('Từ công thức đến quyết định|From formula to decision')+'</h3></div><span>'+L('Mô phỏng|Illustrative case')+'</span></div><div class="fl-app-step"><span class="fl-app-number">01</span><div><h4>'+L('Bối cảnh & dữ liệu|Business context & inputs')+'</h4><p>'+L(a.scenario)+'</p></div></div><div class="fl-app-step"><span class="fl-app-number">02</span><div><h4>'+L('Thay số & tính kết quả|Substitute & calculate')+'</h4><div class="fl-app-work">'+applicationWork(a.work)+'</div></div></div><div class="fl-app-step fl-app-decision"><span class="fl-app-number">03</span><div><h4>'+L('Diễn giải & hành động|Interpret & decide')+'</h4><p>'+L(a.decision)+'</p></div></div></section>';
 }
 function plainFormula(source){
  let i=0;function part(stops=''){let s='';while(i<source.length&&!stops.includes(source[i])){if(source.startsWith('frac(',i)){i+=5;const n=part(';');if(source[i]!==';')throw Error('Invalid fraction');i++;const d=part(')');if(source[i]!==')')throw Error('Invalid fraction');i++;s+='('+n+')/('+d+')';}else if(source[i]==='('){i++;s+='('+part(')');if(source[i]===')'){s+=')';i++;}}else{s+=source[i++];}}return s;}return part();

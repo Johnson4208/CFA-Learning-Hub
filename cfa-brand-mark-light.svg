@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="CFAnotes">
+  <defs>
+    <linearGradient id="rear" x1="0" y1="1" x2="1" y2="0" gradientUnits="objectBoundingBox">
+      <stop offset="0" stop-color="#77797b"/>
+      <stop offset=".32" stop-color="#55575a"/>
+      <stop offset=".62" stop-color="#303134"/>
+      <stop offset=".88" stop-color="#161618"/>
+      <stop offset="1" stop-color="#111113"/>
+    </linearGradient>
+    <linearGradient id="front" x1="0" y1="1" x2="1" y2="0" gradientUnits="objectBoundingBox">
+      <stop offset="0" stop-color="#111113"/>
+      <stop offset=".19" stop-color="#242426"/>
+      <stop offset=".46" stop-color="#414346"/>
+      <stop offset=".72" stop-color="#747679"/>
+      <stop offset=".88" stop-color="#4e5052"/>
+      <stop offset="1" stop-color="#161618"/>
+    </linearGradient>
+  </defs>
+  <rect width="64" height="64" rx="11" fill="#ffffff"/>
+  <rect x="26.5" y="8.5" width="29" height="29" rx="7" fill="none" stroke="url(#rear)" stroke-width="7.5"/>
+  <rect x="8.5" y="26.5" width="29" height="29" rx="7" fill="none" stroke="url(#front)" stroke-width="7.5"/>
+</svg>

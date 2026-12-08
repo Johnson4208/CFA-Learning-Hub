@@ -7,12 +7,12 @@ window.CFA_FORMULA_APPLICATIONS={
   },
   "business-foundations/unit-economics": {
     "scenario": "CFO SaaS muốn tăng ngân sách marketing: ARPU $50/tháng, GM 80%, churn 4%/tháng, CAC $600.|A SaaS CFO considers increasing marketing: monthly ARPU $50, GM 80%, monthly churn 4%, CAC $600.",
-    "work": "LTV = $50 × 0.8 / 0.04 = $1,000; LTV/CAC = 1.67×; payback = $600/$40 = 15 months",
+    "work": "[[math:LTV=frac(50×0.8;0.04)=1000]] USD; [[math:frac(LTV;CAC)=frac(1000;600)≈1.67×]]; [[math:Payback=frac(600;40)=15]] months",
     "decision": "LTV ở đây là lifetime gross profit chưa trừ CAC và chưa chiết khấu; payback 15 tháng là chỉ số đơn giản của khách còn hoạt động, giả định gross profit bằng contribution sau các biến phí liên quan. Churn có thể kéo dài payback cohort; kiểm tra retention và runway.|LTV here is undiscounted lifetime gross profit before CAC; 15-month payback is a simple retained-customer metric assuming gross profit equals contribution after relevant variable costs. Churn can delay cohort payback; assess retention and runway."
   },
   "business-foundations/operating-leverage": {
     "scenario": "Nhà máy có định phí năm $1.2m, giá bán $100, biến phí $40; dự kiến bán 24.000 sản phẩm.|A factory has annual fixed costs $1.2m, unit price $100, variable cost $40; forecasts 24,000 units.",
-    "work": "Q* = 1,200,000/(100−40) = 20,000; EBIT = 24,000×60−1,200,000 = $240,000",
+    "work": "[[math:Q*=frac(1200000;100−40)=20000]]; EBIT = 24,000×60−1,200,000 = $240,000",
     "decision": "Đệm 4.000 sản phẩm. Stress nhu cầu giảm 20% khiến nhà máy dưới hòa vốn; kiểm tra công suất trước khi mở rộng.|A 4,000-unit cushion. A 20% demand decline puts output below break-even; verify capacity before expanding."
   },
   "business-foundations/business-memo": {
@@ -22,7 +22,7 @@ window.CFA_FORMULA_APPLICATIONS={
   },
   "corporate-law/shareholder-rights": {
     "scenario": "Nhà đầu tư có 100.000/1 triệu cổ phần; công ty phát hành thêm 250.000 cổ phần, nhà đầu tư không mua.|An investor owns 100,000 of 1m shares; the firm issues 250,000 more and the investor does not subscribe.",
-    "work": "100,000/1,000,000 = 10% → 100,000/1,250,000 = 8%",
+    "work": "[[math:frac(100000;1000000)=10%]] → [[math:frac(100000;1250000)=8%]]",
     "decision": "Kiểm tra quyền biểu quyết, quyền ưu tiên và giá phát hành; giảm tỷ lệ sở hữu không tự động làm giá trị cổ phần giảm tương ứng.|Review voting rights, pre-emption and issue price; percentage dilution need not imply equivalent value loss."
   },
   "accounting-foundations/accounting-equation": {
@@ -32,12 +32,12 @@ window.CFA_FORMULA_APPLICATIONS={
   },
   "accounting-foundations/cost-allocation": {
     "scenario": "Nhà máy mua máy $100k, giá trị còn lại $10k, tuổi thọ 5 năm, sử dụng đủ năm.|A factory buys a $100k machine, $10k residual, five-year life, available for a full year.",
-    "work": "Depreciation = (100,000−10,000)/5 = $18,000; NBV = $82,000",
+    "work": "[[math:Depreciation=frac(100000−10000;5)=18000]] USD; NBV = $82,000",
     "decision": "Lập dự báo chi phí $18k/năm và ngân sách capex $100k riêng; kiểm tra tuổi thọ và impairment.|Forecast $18k annual expense separately from $100k capex; assess useful life and impairment."
   },
   "quantitative/tvm": {
     "scenario": "Kho bạc chọn nhận $92k ngay hoặc $50k cuối mỗi năm trong hai năm; r=8%, rủi ro như nhau.|Treasury can receive $92k now or $50k at each of two year-ends; r=8%, equal risk.",
-    "work": "PV = 50,000/1.08 + 50,000/1.08² ≈ $89,163",
+    "work": "[[math:PV=frac(50000;1.08)+frac(50000;1.08²)≈89163]] USD",
     "decision": "Chọn tiền ngay nếu tối đa hóa PV và điều khoản tương đương; kiểm tra thuế, rủi ro thanh toán.|Choose immediate cash to maximize PV under comparable terms; check taxes and payment risk."
   },
   "quantitative/probability": {
@@ -47,7 +47,7 @@ window.CFA_FORMULA_APPLICATIONS={
   },
   "quantitative/sampling": {
     "scenario": "Nhóm nghiên cứu có 100 quan sát độc lập, SD mẫu 20%, mean 8%; dùng critical 1,96 như xấp xỉ mẫu lớn 95%.|Researchers have 100 independent observations, sample SD 20%, mean 8%; use critical 1.96 as a large-sample 95% approximation.",
-    "work": "SE=20%/√100=2 pp; approximate 95% CI = 8% ± 3.92 pp",
+    "work": "[[math:SE=frac(20%;sqrt(100))=2%]]; approximate 95% CI = 8% ± 3.92 pp",
     "decision": "Khoảng 4,08–11,92% chỉ có ý nghĩa dưới giả định phù hợp; kiểm tra phụ thuộc chuỗi và bias.|The 4.08–11.92% interval requires suitable assumptions; check dependence and bias."
   },
   "quantitative/regression": {
@@ -57,17 +57,17 @@ window.CFA_FORMULA_APPLICATIONS={
   },
   "economics/supply-demand": {
     "scenario": "Cửa hàng thử tăng giá 10%, lượng bán giảm 20%, các yếu tố khác ổn định.|A store tests a 10% price increase; volume falls 20%, other factors stable.",
-    "work": "ε ≈ −20%/10% = −2; revenue factor = 1.10×0.80 = 0.88",
+    "work": "[[math:ε≈frac(−20%;10%)=−2]]; revenue factor = 1.10×0.80 = 0.88",
     "decision": "Cầu co giãn; cân nhắc đổi giá nhưng đánh giá lợi nhuận sau biến phí thay vì chỉ doanh thu giảm 12%.|Elastic demand; reconsider pricing but assess contribution profit, not just the 12% revenue decline."
   },
   "economics/policy": {
     "scenario": "Quỹ tiền mặt nhận lãi 5%/năm, dự báo lạm phát 6%.|A cash fund earns 5% annually against expected inflation of 6%.",
-    "work": "Real rate = 1.05/1.06−1 ≈ −0.94%",
+    "work": "[[math:Real rate=frac(1.05;1.06)−1≈−0.94%]]",
     "decision": "Sức mua kỳ vọng giảm; cân nhắc tài sản phù hợp kỳ hạn và rủi ro, không hy sinh thanh khoản cần thiết.|Expected purchasing power falls; consider horizon-appropriate assets without sacrificing needed liquidity."
   },
   "economics/fx": {
     "scenario": "Nhập khẩu phải trả USD 1m sau năm; spot 7,20 nội tệ/USD, lãi nội tệ 5%, USD 3%.|An importer owes USD 1m in a year; spot 7.20 domestic/USD, domestic rate 5%, USD rate 3%.",
-    "work": "F = 7.20×1.05/1.03 ≈ 7.3398; 1m×F ≈ 7.34m",
+    "work": "[[math:F=7.20×frac(1.05;1.03)≈7.3398]]; 1m×F ≈ 7.34m",
     "decision": "Dùng giá lý thuyết để đối chiếu báo giá hedge thực tế; forward không dự báo chắc spot.|Compare theoretical price with executable hedge quotes; forward is not a certain spot forecast."
   },
   "fsa/framework": {
@@ -77,7 +77,7 @@ window.CFA_FORMULA_APPLICATIONS={
   },
   "fsa/cash-quality": {
     "scenario": "Công ty NI $50k, khấu hao $12k, phải thu tăng $35k, tồn kho tăng $10k, phải trả tăng $8k.|Firm NI $50k, depreciation $12k, receivables up $35k, inventory up $10k, payables up $8k.",
-    "work": "CFO = 50+12−35−10+8 = $25k; CFO/NI = 50%",
+    "work": "CFO = 50+12−35−10+8 = $25k; [[math:frac(CFO;NI)=frac(25;50)=50%]]",
     "decision": "Kiểm tra tuổi nợ và ghi nhận doanh thu; chuyển đổi tiền yếu không tự chứng minh gian lận.|Investigate aging and revenue recognition; weak cash conversion alone does not prove fraud."
   },
   "corporate-finance/working-capital": {
@@ -87,7 +87,7 @@ window.CFA_FORMULA_APPLICATIONS={
   },
   "corporate-finance/npv": {
     "scenario": "Nhà máy đầu tư $100k, dòng tiền gia tăng sau thuế $60k cuối mỗi năm trong hai năm, r=10%.|Factory project costs $100k, incremental after-tax cash flows $60k at each of two year-ends, r=10%.",
-    "work": "NPV = −100,000+60,000/1.1+60,000/1.1² ≈ $4,132",
+    "work": "[[math:NPV=−100000+frac(60000;1.1)+frac(60000;1.1²)≈4132]] USD",
     "decision": "Có thể duyệt nếu giả định vững và không có dự án loại trừ tốt hơn; stress sales, capex và giá trị thanh lý.|Consider approval if assumptions hold and no better mutually exclusive project exists; stress sales, capex and salvage."
   },
   "corporate-finance/wacc": {
@@ -107,27 +107,27 @@ window.CFA_FORMULA_APPLICATIONS={
   },
   "equity/forecast-roic": {
     "scenario": "Analyst xem công ty NOPAT $150k, invested capital bình quân $1m, WACC 10%.|Analyst reviews firm NOPAT $150k, average invested capital $1m, WACC 10%.",
-    "work": "ROIC=150,000/1,000,000=15%; spread=5 pp; economic profit≈$50k",
+    "work": "[[math:ROIC=frac(150000;1000000)=15%]]; spread = 5 pp; economic profit ≈ $50k",
     "decision": "Kiểm tra ROIC gia tăng cũng vượt WACC trước khi dự báo tăng trưởng tạo giá trị; chuẩn hóa vốn đầu tư.|Check incremental ROIC exceeds WACC before forecasting value-creating growth; normalize invested capital."
   },
   "equity/valuation": {
     "scenario": "Quỹ xem cổ phiếu tiện ích giá $60, cổ tức kỳ tới $3, tăng trưởng bền vững 4%, cost of equity 10%.|A fund reviews utility stock at $60, next dividend $3, sustainable growth 4%, cost of equity 10%.",
-    "work": "V₀=3/(0.10−0.04)=$50; 20% safety margin implies $40",
+    "work": "[[math:V₀=frac(3;0.10−0.04)=50]] USD; 20% safety margin implies $40",
     "decision": "Không mua chỉ dựa trên Gordon ở $60; kiểm tra cổ tức, độ nhạy r,g và điều kiện r>g.|Do not buy solely on Gordon at $60; test dividends, r/g sensitivity and r>g."
   },
   "fixed-income/structures-yields": {
     "scenario": "Quỹ xem bond 2 năm mệnh giá $1.000, coupon năm 5%, yield yêu cầu 6%, trả cuối năm.|Fund evaluates two-year $1,000 bond, annual coupon 5%, required yield 6%, year-end payments.",
-    "work": "P=50/1.06+1050/1.06²≈$981.67",
+    "work": "[[math:P=frac(50;1.06)+frac(1050;1.06²)≈981.67]] USD",
     "decision": "So giá thị trường với giá chỉ báo trên cùng yield và credit risk; coupon không phải realized return.|Compare market price with indicated price at consistent yield and credit risk; coupon is not realized return."
   },
   "fixed-income/spot-curve": {
     "scenario": "Dealer định giá bond trả $50 năm 1, $1.050 năm 2; spot 1 năm 4%, 2 năm 5%.|Dealer values bond paying $50 in year 1, $1,050 in year 2; one-year spot 4%, two-year 5%.",
-    "work": "P=50/1.04+1050/1.05²≈$1,000.46",
+    "work": "[[math:P=frac(50;1.04)+frac(1050;1.05²)≈1000.46]] USD",
     "decision": "Dùng spot từng kỳ khi định giá; thêm spread phù hợp nếu đường cong cơ sở chưa phản ánh credit risk.|Use maturity-specific spots; add appropriate spreads if the base curve excludes credit risk."
   },
   "fixed-income/duration-convexity": {
     "scenario": "Danh mục $2m, modified duration 5, convexity 30; stress yield tăng 1 điểm %.|A $2m bond portfolio has modified duration 5, convexity 30; stress yield up one percentage point.",
-    "work": "ΔP/P≈−5×0.01+0.5×30×0.01²=−4.85%; ΔP≈−$97k",
+    "work": "[[math:frac(ΔP;P)≈−5×0.01+0.5×30×0.01²=−4.85%]]; ΔP≈−$97k",
     "decision": "Nếu hạn mức lỗ $80k, cân nhắc giảm duration; kiểm tra curve, spread và optionality.|If loss limit is $80k, consider reducing duration; check curve, spread and optionality."
   },
   "fixed-income/credit": {
@@ -137,7 +137,7 @@ window.CFA_FORMULA_APPLICATIONS={
   },
   "fixed-income/portfolio-hedge": {
     "scenario": "Quỹ muốn trung hòa duration danh mục $10m, D=6; mỗi futures exposure $100k, duration hiệu dụng 5.|Fund wants duration neutrality on $10m portfolio, D=6; futures exposure $100k per contract, effective duration 5.",
-    "work": "N=(6−0)×10,000,000/(5×100,000)=120 short contracts",
+    "work": "[[math:N=frac((6−0)×10000000;5×100000)=120]] short contracts",
     "decision": "Bán 120 hợp đồng theo giả định; kiểm tra CTD, conversion factor, basis, ký quỹ và tái cân bằng.|Short 120 contracts under assumptions; check CTD, conversion factors, basis, margin and rebalancing."
   },
   "derivatives/payoff-arbitrage": {
@@ -162,7 +162,7 @@ window.CFA_FORMULA_APPLICATIONS={
   },
   "derivatives/hedge-design": {
     "scenario": "Nhà nhập khẩu cần mua 100.000 đơn vị; correlation của thay đổi giá spot và futures 0,8, SD thay đổi giá lần lượt 20 và 25 cùng đơn vị tiền/đơn vị tài sản, đo cùng kỳ.|Importer needs to buy 100,000 units; spot/futures price-change correlation 0.8, price-change SDs 20 and 25 in matching currency per underlying unit, same horizon.",
-    "work": "h*=0.8×20/25=0.64; hedge quantity=100,000×0.64=64,000 units",
+    "work": "[[math:h*=0.8×frac(20;25)=0.64]]; hedge quantity=100,000×0.64=64,000 units",
     "decision": "Hedge 64.000 đơn vị tương đương trước quy đổi hợp đồng, đúng chiều nghĩa vụ mua; cập nhật basis và margin.|Hedge 64,000 equivalent units before contract conversion, in the correct purchase direction; update basis and margin."
   },
   "alternatives/features-fees": {
@@ -172,17 +172,17 @@ window.CFA_FORMULA_APPLICATIONS={
   },
   "alternatives/real-assets": {
     "scenario": "Nhà đầu tư xem tòa nhà cho thuê NOI ổn định năm tới $120k, cap rate 6%, giá chào $2.4m.|Investor reviews rental building stabilized next-year NOI $120k, cap rate 6%, ask $2.4m.",
-    "work": "V=120,000/0.06=$2m; asking cap rate=5%",
+    "work": "[[math:V=frac(120000;0.06)=2000000]] USD; asking cap rate=5%",
     "decision": "Đàm phán hoặc chứng minh cap rate thấp hơn hợp lý; stress vacancy, sửa chữa, lãi vay.|Negotiate or justify lower cap rate; stress vacancy, repairs and financing."
   },
   "alternatives/private-capital": {
     "scenario": "LP góp $4m, nhận phân phối $2m, phần còn lại định giá $5m.|LP invested $4m, received $2m distributions, residual value $5m.",
-    "work": "MOIC=(2+5)/4=1.75×",
+    "work": "[[math:MOIC=frac(2+5;4)=1.75×]]",
     "decision": "Tách tiền đã nhận và NAV chưa hiện thực; so IRR, thời gian nắm giữ trước tái cam kết.|Separate realized distributions and unrealized NAV; compare IRR and holding period before recommitting."
   },
   "alternatives/hedge-commodities": {
     "scenario": "Hedge fund có long $130m, short $50m theo độ lớn, NAV $100m.|Hedge fund has $130m long, $50m short magnitude, NAV $100m.",
-    "work": "Gross=(130+50)/100=180%; net=(130−50)/100=80%",
+    "work": "[[math:Gross=frac(130+50;100)=180%]]; [[math:Net=frac(130−50;100)=80%]]",
     "decision": "Gross cao cho biết quy mô vị thế; đánh giá thêm beta, derivatives, thanh khoản, margin calls.|High gross indicates position scale; also evaluate beta, derivatives, liquidity and margin calls."
   },
   "portfolio/risk-return": {
@@ -202,7 +202,7 @@ window.CFA_FORMULA_APPLICATIONS={
   },
   "asset-allocation/taa": {
     "scenario": "Committee cân nhắc overweight equity, active return kỳ vọng 2%, tracking error 6%, chi phí 0,4%/năm.|Committee considers equity overweight, expected active return 2%, tracking error 6%, annual costs 0.4%.",
-    "work": "IR=2/6=0.33; net IR=(2−0.4)/6≈0.27",
+    "work": "[[math:IR=frac(2;6)≈0.33]]; [[math:Net IR=frac(2−0.4;6)≈0.27]]",
     "decision": "Phân bổ risk budget nếu edge đủ hấp dẫn; đặt catalyst, kỳ hạn đánh giá và điều kiện thoát.|Allocate risk budget if edge is compelling; set catalysts, review horizon and exit conditions."
   },
   "asset-allocation/ldi": {
@@ -222,7 +222,7 @@ window.CFA_FORMULA_APPLICATIONS={
   },
   "performance/appraisal": {
     "scenario": "Hai manager có annualized arithmetic mean active return 2%; annual tracking error A 4%, B 8%, cùng benchmark/kỳ đo.|Two managers have annualized arithmetic mean active return 2%; annual tracking error A 4%, B 8%, same benchmark/horizon.",
-    "work": "IR A=2/4=0.50; IR B=2/8=0.25",
+    "work": "[[math:IR_A=frac(2;4)=0.50]]; [[math:IR_B=frac(2;8)=0.25]]",
     "decision": "A hiệu quả hơn trên mỗi đơn vị active risk trong kỳ đo; kiểm tra phí, drawdown và track record.|A was more efficient per unit of active risk over the measurement period; review fees, drawdowns and track record."
   },
   "pathways/private-markets-path": {
@@ -232,32 +232,32 @@ window.CFA_FORMULA_APPLICATIONS={
   },
   "cac": {
     "scenario": "Đội marketing SaaS chi $12k cho 100 khách trả tiền mới.|A SaaS marketing team spends $12k for 100 new paying customers.",
-    "work": "CAC=12,000/100=$120",
+    "work": "[[math:CAC=frac(12000;100)=120]] USD",
     "decision": "So CAC theo kênh với LTV, payback và retention trước chuyển ngân sách.|Compare channel CAC with LTV, payback and retention before reallocating."
   },
   "cac-payback": {
     "scenario": "Startup chi $120/khách, contribution $20/tháng.|Startup spends $120/customer, monthly contribution $20.",
-    "work": "Payback=120/20=6 months",
+    "work": "[[math:Payback=frac(120;20)=6]] months",
     "decision": "Nếu runway chỉ 4 tháng, tăng tốc thu hút khách có thể gây thiếu tiền; xem trả trước và retention.|With four months of runway, acquisition growth may strain cash; consider prepayments and retention."
   },
   "dol": {
     "scenario": "Nhà máy contribution $300k, EBIT $100k, sales dự kiến tăng 5% với giá và chi phí đơn vị không đổi.|Factory contribution $300k, EBIT $100k, expected sales increase 5% at constant price and unit costs.",
-    "work": "DOL=300/100=3; ΔEBIT≈3×5%=15%; EBIT=$115k",
+    "work": "[[math:DOL=frac(300;100)=3]]; ΔEBIT≈3×5%=15%; EBIT=$115k",
     "decision": "Stress sales giảm 5% và kiểm soát định phí; DOL phụ thuộc mức hoạt động.|Stress a 5% sales decline and manage fixed costs; DOL depends on activity level."
   },
   "margin": {
     "scenario": "Nhà bán lẻ sales $100k, COGS $60k; giá mua tăng khiến COGS lên $65k.|Retailer sales $100k, COGS $60k; supplier increases raise COGS to $65k.",
-    "work": "GM=(100−60)/100=40% → 35%",
+    "work": "[[math:GM=frac(100−60;100)=40%]] → 35%",
     "decision": "Thương lượng nhà cung cấp, mix hoặc giá bán; tính chi phí bán hàng trước khi quyết định.|Negotiate sourcing, mix or price; account for selling expenses before deciding."
   },
   "dilution": {
     "scenario": "Founder có 30/100 cổ phần; vòng vốn phát hành thêm 25, founder không mua.|Founder owns 30 of 100 shares; financing issues 25 more, founder does not subscribe.",
-    "work": "Dilution=1−100/125=20%; ownership=30/125=24%",
+    "work": "[[math:Dilution=1−frac(100;125)=20%]]; [[math:Ownership=frac(30;125)=24%]]",
     "decision": "Đánh giá giá trị sau gọi vốn và quyền kiểm soát, không từ chối chỉ vì tỷ lệ giảm.|Assess post-money value and control rights, not dilution alone."
   },
   "recovery": {
     "scenario": "Quỹ mua khoản nợ $100k kỳ vọng thu hồi $60k sau thanh lý, chưa chiết khấu.|Fund considers $100k distressed claim expected to recover $60k after liquidation, undiscounted.",
-    "work": "RR=60/100=60%; loss severity=40%",
+    "work": "[[math:RR=frac(60;100)=60%]]; loss severity=40%",
     "decision": "So giá mua với PV thu hồi sau chi phí và kiểm tra thứ tự ưu tiên.|Compare purchase price with recovery PV net of costs and verify claim priority."
   },
   "retained": {
@@ -277,17 +277,17 @@ window.CFA_FORMULA_APPLICATIONS={
   },
   "pv": {
     "scenario": "Công ty cần $121k sau hai năm, tài sản phù hợp trả 10%/năm.|Firm needs $121k in two years, suitable asset yields 10% annually.",
-    "work": "PV=121,000/1.10²=$100,000",
+    "work": "[[math:PV=frac(121000;1.10²)=100000]] USD",
     "decision": "Dự trữ $100k nếu yield chắc chắn; nếu không, stress yield và lập buffer.|Reserve $100k if yield is certain; otherwise stress yields and add a buffer."
   },
   "ear": {
     "scenario": "CFO so khoản vay APR 12% ghép tháng với lãi hiệu dụng 12,5%, bỏ phí.|CFO compares 12% APR compounded monthly with 12.5% effective annual loan, ignoring fees.",
-    "work": "EAR=(1+0.12/12)^12−1≈12.68%",
+    "work": "[[math:EAR=(1+frac(0.12;12))^12−1≈12.68%]]",
     "decision": "Khoản 12,5% rẻ hơn trên cơ sở lãi hiệu dụng; kiểm tra lịch trả và phí.|The 12.5% loan is cheaper on effective-rate basis; check payments and fees."
   },
   "annuity": {
     "scenario": "Công ty mua quyền nhận $100k cuối mỗi năm trong 2 năm, r=10%.|Firm prices a right to $100k at each of two year-ends, r=10%.",
-    "work": "PV=100,000×(1−1.1^−2)/0.1≈$173,554",
+    "work": "[[math:PV=100000×frac(1−1.1^{−2};0.1)≈173554]] USD",
     "decision": "So giá chào với PV; chỉnh nếu dòng tiền đầu kỳ hoặc rủi ro khác.|Compare asking price with PV; adjust for beginning payments or different risk."
   },
   "variance": {
@@ -297,7 +297,7 @@ window.CFA_FORMULA_APPLICATIONS={
   },
   "bayes": {
     "scenario": "Risk team có prior default 10%, cảnh báo xuất hiện ở 80% khoản default, và 20% toàn bộ khoản vay.|Risk team has default prior 10%, alert appears in 80% of eventual defaults and 20% of all loans.",
-    "work": "Posterior=0.8×0.1/0.2=40%",
+    "work": "[[math:Posterior=frac(0.8×0.1;0.2)=40%]]",
     "decision": "Ưu tiên rà soát khoản bị cảnh báo; không coi default chắc chắn; hiệu chỉnh theo dữ liệu mới.|Prioritize flagged loans; do not assume certain default; recalibrate with new data."
   },
   "compound": {
@@ -307,7 +307,7 @@ window.CFA_FORMULA_APPLICATIONS={
   },
   "ttest": {
     "scenario": "Analyst lấy 16 quan sát độc lập gần chuẩn: mean 12, SD 4; kiểm định mean=10.|Analyst samples 16 independent approximately normal observations: mean 12, SD 4; tests mean=10.",
-    "work": "SE=4/√16=1; t=(12−10)/1=2; df=15; 5% two-sided critical≈2.131",
+    "work": "[[math:SE=frac(4;sqrt(16))=1]]; [[math:t=frac(12−10;1)=2]]; df=15; 5% two-sided critical≈2.131",
     "decision": "Chưa bác bỏ H0 ở 5%; không chứng minh H0 đúng. Kiểm tra giả định và thu thập thêm dữ liệu.|Do not reject H0 at 5%; this does not prove H0. Check assumptions and gather data."
   },
   "confidence": {
@@ -317,7 +317,7 @@ window.CFA_FORMULA_APPLICATIONS={
   },
   "inflation": {
     "scenario": "Doanh nghiệp điều chỉnh hợp đồng theo CPI từ 120 lên 126.|Firm adjusts contracts based on CPI rising from 120 to 126.",
-    "work": "π=(126−120)/120=5%",
+    "work": "[[math:π=frac(126−120;120)=5%]]",
     "decision": "Tính mức điều chỉnh nếu hợp đồng cho phép; kiểm tra CPI có đại diện chi phí đầu vào không.|Calculate adjustment if contract permits; check whether CPI represents input costs."
   },
   "gdp": {
@@ -327,52 +327,52 @@ window.CFA_FORMULA_APPLICATIONS={
   },
   "roa": {
     "scenario": "Hai nhà máy cùng NI $12m; A average assets $200m, B $150m.|Two manufacturers have NI $12m; A average assets $200m, B $150m.",
-    "work": "ROA A=12/200=6%; B=12/150=8%",
+    "work": "[[math:ROA_A=frac(12;200)=6%]]; [[math:ROA_B=frac(12;150)=8%]]",
     "decision": "B sử dụng tài sản hiệu quả hơn theo tỷ số này; kiểm tra tuổi tài sản, leasing và chính sách kế toán.|B is more asset-efficient on this ratio; assess asset age, leasing and accounting."
   },
   "roe": {
     "scenario": "Ngân hàng NI $20m, average common equity $100m, toàn bộ NI thuộc cổ đông thường.|Bank earns $20m attributable to common equity, average common equity $100m.",
-    "work": "ROE=20/100=20%",
+    "work": "[[math:ROE=frac(20;100)=20%]]",
     "decision": "So với cost of equity và peer; phân tích đòn bẩy, vốn pháp định và rủi ro tín dụng.|Compare with cost of equity and peers; analyze leverage, regulatory capital and credit risk."
   },
   "current-ratio": {
     "scenario": "Nhà cung cấp xem khách hàng có current assets $150k, current liabilities $100k.|Supplier reviews customer with current assets $150k, current liabilities $100k.",
-    "work": "CR=150/100=1.5×",
+    "work": "[[math:CR=frac(150;100)=1.5×]]",
     "decision": "Cân nhắc cấp tín dụng sau kiểm tra tồn kho, tuổi nợ và lịch thanh toán; 1,5× không đảm bảo trả đúng hạn.|Consider credit after inventory, aging and maturity review; 1.5× does not guarantee timely payment."
   },
   "quick-ratio": {
     "scenario": "Nhà bán lẻ cash $30k, securities $20k, receivables $50k, tồn kho $100k, current liabilities $100k.|Retailer cash $30k, securities $20k, receivables $50k, inventory $100k, current liabilities $100k.",
-    "work": "QR=(30+20+50)/100=1.0×",
+    "work": "[[math:QR=frac(30+20+50;100)=1.0×]]",
     "decision": "Khả năng trả nợ không phụ thuộc bán tồn kho theo giả định thu hồi phải thu; stress khách trả chậm.|Ability to cover liabilities without selling inventory assumes collectible receivables; stress late payments."
   },
   "debt-equity": {
     "scenario": "Nhà sản xuất có nợ chịu lãi $60m, book equity $40m; muốn vay thêm $20m, equity không đổi.|Manufacturer has interest-bearing debt $60m, book equity $40m; proposes $20m more debt, equity unchanged.",
-    "work": "D/E=60/40=1.5× → 80/40=2.0×",
+    "work": "[[math:frac(D;E)=frac(60;40)=1.5×]] → [[math:frac(80;40)=2.0×]]",
     "decision": "Kiểm tra covenant, coverage và dòng tiền trước khi tăng nợ; nêu rõ cơ sở book/market.|Review covenants, coverage and cash flow before adding debt; specify book/market basis."
   },
   "interest-cover": {
     "scenario": "Công ty EBIT $90k, tiền lãi trả $30k bằng chi phí lãi vay; stress EBIT giảm 40%.|Firm EBIT $90k, interest payments $30k equal interest expense; stress EBIT down 40%.",
-    "work": "Coverage=90/30=3×; stress=54/30=1.8×",
+    "work": "[[math:Coverage=frac(90;30)=3×]]; [[math:Stress=frac(54;30)=1.8×]]",
     "decision": "Nếu covenant yêu cầu 2×, stress có thể vi phạm; xem tái cấp vốn và liquidity.|If covenant requires 2×, stress may breach it; assess refinancing and liquidity."
   },
   "dso": {
     "scenario": "Nhà phân phối phải thu bình quân $100k, tổng doanh thu năm $730k, toàn bộ bán chịu; 365 ngày.|Distributor average receivables $100k, annual total revenue $730k, all on credit; 365 days.",
-    "work": "DSO=100/730×365=50 days",
+    "work": "[[math:DSO=frac(100;730)×365=50]] days",
     "decision": "So điều khoản 30 ngày; điều tra hóa đơn quá hạn và ưu tiên thu nợ.|Compare with 30-day terms; investigate overdue invoices and prioritize collections."
   },
   "dio": {
     "scenario": "Cửa hàng tồn kho bình quân $100k, COGS năm $730k.|Retailer average inventory $100k, annual COGS $730k.",
-    "work": "DIO=100/730×365=50 days",
+    "work": "[[math:DIO=frac(100;730)×365=50]] days",
     "decision": "So với lead time và mục tiêu stock; giảm tồn chậm mà tránh stockout.|Compare lead times and inventory targets; reduce slow stock without causing stockouts."
   },
   "dpo": {
     "scenario": "Nhà máy phải trả thương mại bình quân $50k, tổng mua hàng năm $730k (toàn bộ mua chịu), kỳ 365 ngày.|Factory average trade payables $50k, annual total purchases $730k (all on credit), 365-day period.",
-    "work": "DPO=50/730×365=25 days",
+    "work": "[[math:DPO=frac(50;730)×365=25]] days",
     "decision": "Nếu hợp đồng cho 45 ngày, xem kéo dài hợp lý hoặc hưởng chiết khấu sớm; giữ quan hệ nhà cung cấp.|If terms allow 45 days, consider extending or taking early-pay discounts; preserve supplier relationships."
   },
   "irr": {
     "scenario": "Máy tự động cần $100k hôm nay và trả $110k sau 1 năm, không dòng tiền khác.|Automation project costs $100k now, returns $110k in one year, no other flows.",
-    "work": "0=−100+110/(1+IRR); IRR=10%",
+    "work": "[[math:0=−100+frac(110;1+IRR)]]; IRR=10%",
     "decision": "So hurdle rate phù hợp, đồng thời dùng NPV; IRR cao không tự động tốt hơn dự án khác quy mô.|Compare risk-appropriate hurdle and NPV; higher IRR need not beat a differently sized project."
   },
   "fcff": {
@@ -387,37 +387,37 @@ window.CFA_FORMULA_APPLICATIONS={
   },
   "pe": {
     "scenario": "Cổ phiếu giá $50, EPS dự báo $5; peer cùng kỳ P/E 12×.|Stock price $50, forward EPS $5; comparable peer forward P/E 12×.",
-    "work": "P/E=50/5=10×; peer-implied price=12×5=$60",
+    "work": "[[math:frac(P;E)=frac(50;5)=10×]]; peer-implied price=12×5=$60",
     "decision": "Chiết khấu so peer có thể phản ánh tăng trưởng thấp hoặc rủi ro cao; kiểm tra earnings quality.|Peer discount may reflect lower growth or higher risk; assess earnings quality."
   },
   "pb": {
     "scenario": "Ngân hàng giá $30/cp, common book value $20/cp; peer P/B 1,2×.|Bank trades at $30/share, common book value $20/share; peer P/B 1.2×.",
-    "work": "P/B=30/20=1.5×",
+    "work": "[[math:frac(P;B)=frac(30;20)=1.5×]]",
     "decision": "Xem premium có được ROE, tăng trưởng và chất lượng tín dụng hỗ trợ hay không.|Test whether ROE, growth and credit quality justify the premium."
   },
   "ev-ebitda": {
     "scenario": "Bên mua so target EV $800m, EBITDA $100m với giao dịch tương đương 7×.|Acquirer compares target EV $800m, EBITDA $100m with comparable deals at 7×.",
-    "work": "EV/EBITDA=800/100=8×; 7× implies EV=$700m",
+    "work": "[[math:frac(EV;EBITDA)=frac(800;100)=8×]]; 7× implies EV=$700m",
     "decision": "Đàm phán sau chuẩn hóa EBITDA, capex và synergy; EBITDA không phải free cash flow.|Negotiate after normalizing EBITDA, capex and synergies; EBITDA is not free cash flow."
   },
   "terminal": {
     "scenario": "DCF có FCFF năm cuối $100m, g bền vững 3%, WACC 8%.|DCF has terminal-year FCFF $100m, sustainable growth 3%, WACC 8%.",
-    "work": "TV=100×1.03/(0.08−0.03)=$2,060m",
+    "work": "[[math:TV=frac(100×1.03;0.08−0.03)=2060]] million USD",
     "decision": "Chiết khấu TV từ năm cuối về hiện tại; stress r,g vì phần lớn định giá có thể phụ thuộc TV.|Discount TV from terminal year to today; stress r and g because valuation may depend heavily on TV."
   },
   "mos": {
     "scenario": "Analyst ước tính intrinsic value $100/cp; thị trường $75.|Analyst estimates intrinsic value $100/share; market $75.",
-    "work": "MOS=(100−75)/100=25%",
+    "work": "[[math:MOS=frac(100−75;100)=25%]]",
     "decision": "So với biên an toàn yêu cầu; kiểm tra downside nếu intrinsic value giảm, không bảo đảm lỗ tối đa.|Compare with required margin; test downside if intrinsic value falls, not a guaranteed loss cap."
   },
   "current-yield": {
     "scenario": "Quỹ thu nhập xem bond coupon tiền mặt $50/năm, giá $950.|Income fund considers bond paying $50 annual cash coupon at price $950.",
-    "work": "CY=50/950≈5.26%",
+    "work": "[[math:CY=frac(50;950)≈5.26%]]",
     "decision": "Dùng ước tính thu nhập hiện tại; so YTM và credit risk trước khi chọn.|Estimate current income; compare YTM and credit risk before choosing."
   },
   "forward-rate": {
     "scenario": "Treasury so khóa lãi năm thứ hai, spot năm 1=4%, năm 2=5% ghép năm.|Treasury evaluates locking second-year rates, annual spots 1y=4%, 2y=5%.",
-    "work": "f=(1.05²/1.04)−1≈6.01%",
+    "work": "[[math:f=frac(1.05²;1.04)−1≈6.01%]]",
     "decision": "So báo giá forward với đường cong; không coi mức ngụ ý là dự báo chắc chắn.|Compare forward quote with curve; implied rate is not a certain forecast."
   },
   "dv01": {
@@ -437,7 +437,7 @@ window.CFA_FORMULA_APPLICATIONS={
   },
   "forward-value": {
     "scenario": "Treasury giữ long forward K=$100; forward mới cùng đáo hạn $110, còn 1 năm, r=5%.|Treasury holds long forward K=$100; new same-maturity forward $110, one year left, r=5%.",
-    "work": "V=(110−100)/1.05≈$9.52",
+    "work": "[[math:V=frac(110−100;1.05)≈9.52]] USD",
     "decision": "Ước tính mark-to-market để đóng hợp đồng; kiểm tra counterparty và collateral.|Estimate mark-to-market for closing; review counterparty and collateral."
   },
   "delta": {
@@ -447,12 +447,12 @@ window.CFA_FORMULA_APPLICATIONS={
   },
   "dpi": {
     "scenario": "LP góp $100m, đã nhận phân phối $40m.|LP contributed $100m and received $40m distributions.",
-    "work": "DPI=40/100=0.4×",
+    "work": "[[math:DPI=frac(40;100)=0.4×]]",
     "decision": "Đánh giá tiền thực đã thu, không lẫn với NAV; cân nhắc thời gian hoàn vốn.|Assess actual distributions received, distinct from NAV; consider payback timing."
   },
   "rvpi": {
     "scenario": "LP góp $100m, NAV chưa thoái $110m.|LP contributed $100m; unexited NAV $110m.",
-    "work": "RVPI=110/100=1.1×",
+    "work": "[[math:RVPI=frac(110;100)=1.1×]]",
     "decision": "Đánh giá phụ thuộc định giá chưa thực hiện; kiểm tra exit pipeline và downside NAV.|Assess dependence on unrealized valuations; review exit pipeline and downside NAV."
   },
   "tvpi": {
@@ -467,17 +467,17 @@ window.CFA_FORMULA_APPLICATIONS={
   },
   "sharpe": {
     "scenario": "Quỹ return 10%, risk-free 2%, volatility 16%, cùng kỳ năm.|Fund return 10%, risk-free 2%, volatility 16%, matched annual basis.",
-    "work": "Sharpe=(10−2)/16=0.5",
+    "work": "[[math:Sharpe=frac(10−2;16)=0.5]]",
     "decision": "So với quỹ cùng mandate; kiểm tra drawdown và tính ổn định, không chọn chỉ vì một Sharpe cao.|Compare same-mandate funds; review drawdowns and stability, not a single high Sharpe."
   },
   "sortino": {
     "scenario": "Quỹ return 10%, minimum acceptable return 2%, downside deviation 8%.|Fund return 10%, minimum acceptable return 2%, downside deviation 8%.",
-    "work": "Sortino=(10−2)/8=1.0",
+    "work": "[[math:Sortino=frac(10−2;8)=1.0]]",
     "decision": "Phù hợp đánh giá mục tiêu downside; so các quỹ dùng cùng MAR, kỳ hạn và quy ước.|Evaluate downside objectives; compare funds using same MAR, horizon and convention."
   },
   "beta": {
     "scenario": "Risk team có covariance stock/market 0,03, market variance 0,025.|Risk team measures stock/market covariance 0.03, market variance 0.025.",
-    "work": "β=0.03/0.025=1.2",
+    "work": "[[math:β=frac(0.03;0.025)=1.2]]",
     "decision": "Dùng beta cho exposure hệ thống và CAPM; xem beta thay đổi theo thời gian.|Use beta for systematic exposure and CAPM; examine time variation."
   },
   "var": {
@@ -492,22 +492,22 @@ window.CFA_FORMULA_APPLICATIONS={
   },
   "funded": {
     "scenario": "Quỹ hưu trí assets $9m, PV liabilities $10m.|Pension fund assets $9m, PV liabilities $10m.",
-    "work": "Funded ratio=9/10=90%; deficit=$1m",
+    "work": "[[math:Funded ratio=frac(9;10)=90%]]; deficit=$1m",
     "decision": "Lập kế hoạch đóng góp, LDI và stress lãi suất; không tự động tăng risk chỉ vì thiếu hụt.|Plan contributions, LDI and rate stress; do not automatically increase risk due to a deficit."
   },
   "risk-contribution": {
     "scenario": "Quỹ có hai tài sản, weights 50/50, σ lần lượt 20% và 10%, correlation 0.|Fund has two assets, weights 50/50, volatility 20% and 10%, zero correlation.",
-    "work": "σp=√0.0125=11.18%; RC₁=0.01/0.1118≈8.94 pp; RC₂=0.0025/0.1118≈2.24 pp",
+    "work": "σp=√0.0125=11.18%; [[math:RC₁=frac(0.01;0.1118)≈8.94%]]; [[math:RC₂=frac(0.0025;0.1118)≈2.24%]]",
     "decision": "Tài sản 1 đóng khoảng 80% rủi ro dù chỉ 50% vốn; điều chỉnh weights nếu mục tiêu risk parity, tính chi phí.|Asset 1 contributes about 80% of risk despite 50% capital; consider weight changes for risk parity, accounting for costs."
   },
   "tracking-error": {
     "scenario": "Quỹ có bốn lợi suất chủ động hàng năm liên tiếp là 1%, −1%, 3%, −3%; dùng sample SD.|A fund has four successive annual active returns of 1%, −1%, 3%, −3%; use sample SD.",
-    "work": "Mean=0%; TE=√((1²+1²+3²+3²)/3)≈2.58%",
+    "work": "Mean=0%; [[math:TE=sqrt(frac(1²+1²+3²+3²;3))≈2.58%]]",
     "decision": "So với active-risk mandate; mẫu 4 năm quá nhỏ để kết luận ổn định.|Compare with active-risk mandate; four years is too small to infer stability."
   },
   "mwr": {
     "scenario": "Khách đầu tư $100k hôm nay, không dòng tiền giữa kỳ, nhận $121k sau 2 năm.|Client invests $100k today, no interim flows, receives $121k in two years.",
-    "work": "0=−100+121/(1+MWR)²; MWR=10% p.a.",
+    "work": "[[math:0=−100+frac(121;(1+MWR)²)]]; MWR=10% p.a.",
     "decision": "Dùng IRR theo dòng tiền khách để đánh giá trải nghiệm; với dòng tiền không đều dùng ngày thực.|Use investor cash-flow IRR to assess experience; use actual dates for irregular cash flows."
   },
   "selection": {
@@ -527,7 +527,7 @@ window.CFA_FORMULA_APPLICATIONS={
   },
   "lbo-moic": {
     "scenario": "PE fund góp $4m, thoái thu $6m, không phân phối giữa kỳ.|PE fund contributes $4m, exits for $6m, no interim distributions.",
-    "work": "MOIC=6/4=1.5×",
+    "work": "[[math:MOIC=frac(6;4)=1.5×]]",
     "decision": "Nếu exit sau 5 năm, annual IRR≈8,45%; đánh giá thời gian, leverage và downside trước tái đầu tư.|If exit occurs after five years, annual IRR≈8.45%; assess timing, leverage and downside before reinvesting."
   },
   "tax-gain": {

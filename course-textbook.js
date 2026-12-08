@@ -10246,7 +10246,7 @@
   },
   {
     "title": "2.2 — GDP, deflator, output gap|2.2 — GDP, deflator and output gap",
-    "text": "GDP=C+I+G+X−M, I gồm fixed investment và inventory investment, không gồm mua cổ phiếu; G không gồm transfer trực tiếp. C600 I150 G200 X100 M120→930. Deflator=nominal/real GDP×100: 1050/1000→105. Gap=(actual−potential)/potential:980/1000→−2%. QoQ1% annualized=1.01^4−1≈4.06%, không phải YoY; chain-volume components có thể không cộng được.|GDP=C+I+G+X−M; I includes fixed and inventory investment rather than security purchases, G excludes direct transfers. C600 I150 G200 X100 M120 gives930. Deflator=nominal/real GDP×100;1050/1000 gives105. Gap=(actual−potential)/potential;980 vs1000 gives−2%. Quarterly1% annualizes to4.06%, not YoY; chain-volume components may not add."
+    "text": "GDP=C+I+G+X−M, I gồm fixed investment và inventory investment, không gồm mua cổ phiếu; G không gồm transfer trực tiếp. C600 I150 G200 X100 M120→930. Deflator=nominal/real GDP×100: (1050/1000)×100=105. Gap=(actual−potential)/potential: (980−1000)/1000=−2%. QoQ1% annualized=1.01^4−1≈4.06%, không phải YoY; chain-volume components có thể không cộng được.|GDP=C+I+G+X−M; I includes fixed and inventory investment rather than security purchases, G excludes direct transfers. C600 I150 G200 X100 M120 gives930. Deflator=nominal/real GDP×100: (1050/1000)×100=105. Gap=(actual−potential)/potential: (980−1000)/1000=−2%. Quarterly1% annualizes to4.06%, not YoY; chain-volume components may not add."
   },
   {
     "title": "2.3 — Bốn giai đoạn kinh tế|2.3 — Four phases",

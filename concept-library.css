@@ -72,3 +72,12 @@
 .cd-inline-concept .cd-chip-label{overflow-wrap:normal}
 .cd-inline-concept.cd-concept-chip:hover,.cd-inline-concept.cd-concept-chip:focus-visible{background:#dceafa;border-color:#7298c2;box-shadow:none}
 .cd-inline-concept:focus-visible{outline:2px solid #52759b;outline-offset:2px}
+
+/* Concept visual example: preserves the existing modal hierarchy while adding one illustrative panel. */
+.cd-visual{padding:12px;background:#f5f8fc;border:1px solid #dfe7f1;border-radius:9px;min-width:0}
+.cd-visual h3{display:flex;align-items:center;gap:7px;margin-bottom:10px}
+.cd-visual h3:before{content:'▧';display:inline-grid;place-items:center;width:18px;height:18px;border:1px solid #8fb1d8;border-radius:4px;color:#52759b;font-size:12px;line-height:1}
+.cd-visual-link{display:block;overflow:hidden;border:1px solid #e1e5ea;border-radius:8px;background:#fff;cursor:zoom-in}
+.cd-visual-link img{display:block;width:100%;height:auto;object-fit:contain}
+.cl-detail p.cd-visual-caption{margin:8px 2px 0;font-size:11px;line-height:1.55;color:#71717a}
+@media(max-width:440px){.cd-visual{padding:8px}.cl-detail p.cd-visual-caption{font-size:10.5px}}

@@ -4,7 +4,7 @@ Updated: 6 December 2026. Role: CFA Curriculum Developer.
 
 ## Current direction · supersedes historical next-batch notes
 
-- User-requested Lesson Review maintenance is deployed and verified after Batch115. Return next to content Batch116,institutional/SWF common core;this completed UI pass does not change the coverage-first curriculum queue.
+- User-requested Lesson Review maintenance follows Batch115. Complete the existing-bank practice flow before returning to content Batch116;this UI pass does not change the coverage-first curriculum queue.
 
 - Batch115 follows the coverage-first plan: official source identification and a conservative higher-level gap register. Batch114 quiz placement,Concept Library synchronization and scope labels remain intact. Actual release state is recorded at the end of this checkpoint.
 - Preserve completed Batches100–113:four original LevelII Quantitative units,76 sections,88 formulas,44 cases,160 questions including112 numerical. Keep stable IDs,notes,completion and quiz data.
@@ -389,10 +389,3 @@ User's latest clarification: keep the assigned role and operate in sync with the
 - Real Playwright/Chromium flow passed at1440px desktop and390/320px mobile,with zero page runtime errors:visible course catalog before search,course/search selection,one-question feedback,VI/EN and reload/mode-switch persistence,finish-with-unanswered confirmation,percentage ring,one paginated To Review frame,read-only solutions,incorrect-only/full restart,level-specific routes and old module-choice migration. Keyboard selection and a100%/no-wrong-answer result also passed. Screenshots were inspected;no source/production CDN or global navigation styling was changed for these checks. This is scoped Lesson Review QA,not full-device navigation certification.
 - Runtime presentation inventory:I102 banks/2218 question entries;II37/926;III16/152. These include shared legacy teaching reused across levels and38 integrated-case banks overall;they are not unique new questions,official outcome counts,verified year coverage or complete higher-level assessments. The breadth/source gaps registered in Batch115 remain open.
 - Publication pending at this preparation checkpoint. Next academic task remains Batch116 institutional/SWF core.
-
-### Lesson Review verified release state
-
-- Implementation head873c2b925ab0a4fe00844bec3ba9e924fb7c1333;PR#29 merged at57fb42207d21c77d9fa4d659f8a134cb44f05a2d. Tree e768f25d71e87929206927b8d59668d0ebe97026 matches the tested tree exactly. Pages run47661694144 succeeded.
-- Seven public files returned200 and matched tested bytes:index,new review JS/CSS,preserved Research JS/CSS and both Decision Lab scripts. The complete Playwright flow also passed against the public website at1440px and390/320px,including resume,VI/EN,mode switching,old-choice migration,incorrect-only/full rounds,unanswered confirmation,grouped solutions and keyboard/100% results,with zero runtime errors. This verifies the scoped Lesson Review,not academic content completeness.
-- All73 CFA Node files,four generated-artifact checks and read-only Research QA passed. Global Navigation layout QA47661694873 failed;the earlier baseline workflow47658708976 also failed. This maintenance pass does not claim a global navigation fix or complete device coverage.
-- Stable local implementation backup:checkpoint/lesson-review-content-local. Fetch the CFA remote-tracking branch explicitly because the default origin fetchspec covers master only. Release notes are retained on the CFA branch for the next integration;no second production deployment is implied. Next academic work remains Batch116 as recorded in review-plan-2027.json.
