@@ -93,43 +93,43 @@
     .cfa-ai-context-btn:hover{background:#f1f1f2}
     #cfa-ai-launch{position:fixed;z-index:49;right:20px;bottom:calc(22px + env(safe-area-inset-bottom,0px));box-shadow:0 5px 20px #0002;background:#202124;color:#fff;border-color:#202124;border-radius:999px;padding:12px 19px}
     #cfa-ai-launch:hover{background:#353639}
-    #cfa-ai-dialog{box-sizing:border-box;position:fixed;inset:0;margin:auto;width:min(82vw,1440px);max-width:calc(100vw - 32px);height:90vh;height:90dvh;max-height:calc(100dvh - 32px);border:1px solid #d7d7d9;border-radius:22px;padding:0;background:#fff;color:#202124;font:15px/1.65 Inter,system-ui,sans-serif;box-shadow:0 20px 72px #0003;overflow:hidden}
-    #cfa-ai-dialog:not([open]){display:none}#cfa-ai-dialog::backdrop{background:#20212440}
+    #cfa-ai-dialog{box-sizing:border-box;position:fixed;inset:0;margin:auto;width:82.2vw;max-width:calc(100vw - 32px);height:91vh;height:91dvh;max-height:calc(100dvh - 32px);border:1px solid #d7d7d9;border-radius:26px;padding:0;background:#fff;color:#202124;font:16px/1.55 Inter,system-ui,sans-serif;box-shadow:0 20px 72px #0002;overflow:hidden}
+    #cfa-ai-dialog:not([open]){display:none}#cfa-ai-dialog::backdrop{background:#20212445}
     #cfa-ai-dialog *{box-sizing:border-box}#cfa-ai-dialog .ai-shell{height:100%;display:flex;flex-direction:column;min-height:0}
-    #cfa-ai-dialog header{flex:none;padding:15px 24px;background:#202124;color:#fff;display:flex;align-items:center;justify-content:space-between;gap:12px}
+    #cfa-ai-dialog header{flex:none;min-height:clamp(76px,4.9vw,94px);padding:17px 30px;background:#202124;color:#fff;display:flex;align-items:center;justify-content:space-between;gap:12px}
     #cfa-ai-dialog .ai-row{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
-    #cfa-ai-dialog .ai-identity{display:flex;align-items:center;gap:13px;min-width:0}
-    #cfa-ai-dialog .ai-brand{width:42px;height:42px;border-radius:12px;display:grid;place-items:center;background:#fff;color:#202124;font-size:28px;line-height:1;flex:none}
-    #cfa-ai-dialog .ai-title{font:700 19px/1.25 Inter,system-ui,sans-serif;letter-spacing:-.45px;margin:0;color:#fff}
-    #cfa-ai-dialog .ai-subtitle{font-size:12px;color:#dbdbdc;margin-top:2px}
-    #cfa-ai-dialog .ai-header-actions{display:flex;gap:5px;align-items:center;flex:none}
-    #cfa-ai-dialog .ai-muted{color:#66686d;font-size:12px}
+    #cfa-ai-dialog .ai-identity{display:flex;align-items:center;gap:16px;min-width:0}
+    #cfa-ai-dialog .ai-brand{width:clamp(44px,2.82vw,54px);height:clamp(44px,2.82vw,54px);border-radius:15px;display:grid;place-items:center;background:#fff;color:#202124;font-size:34px;line-height:1;flex:none}
+    #cfa-ai-dialog .ai-title{font:700 clamp(20px,1.25vw,24px)/1.25 Inter,system-ui,sans-serif;letter-spacing:-.45px;margin:0;color:#fff}
+    #cfa-ai-dialog .ai-subtitle{font-size:15px;color:#dbdbdc;margin-top:3px}
+    #cfa-ai-dialog .ai-header-actions{display:flex;gap:12px;align-items:center;flex:none}
+    #cfa-ai-dialog .ai-muted{color:#68696b;font-size:14px}
     #cfa-ai-dialog button,#cfa-ai-dialog select{font:inherit;border:1px solid #d6d6d8;border-radius:9px;background:#fff;color:#202124;padding:7px 11px;cursor:pointer;max-width:100%;transition:background .15s}
     #cfa-ai-dialog button:hover:not(:disabled){background:#f0f0f1}
     #cfa-ai-dialog button:disabled,#cfa-ai-dialog select:disabled{opacity:.5;cursor:not-allowed}
-    #cfa-ai-dialog header button{border:0;background:transparent;color:#fff;width:36px;height:36px;padding:0;display:grid;place-items:center;font-size:20px;line-height:1}
+    #cfa-ai-dialog header button{border:0;background:transparent;color:#fff;width:39px;height:39px;padding:0;display:grid;place-items:center;font-size:25px;line-height:1}
     #cfa-ai-dialog header button:hover:not(:disabled){background:#ffffff20}
     #cfa-ai-dialog button:focus-visible,#cfa-ai-dialog select:focus-visible,#cfa-ai-dialog textarea:focus-visible{outline:2px solid #71717a;outline-offset:2px}
     #cfa-ai-dialog button.ai-primary{background:#202124;border-color:#202124;color:#fff;font-weight:650}
     #cfa-ai-dialog button.ai-primary:hover:not(:disabled){background:#3a3a3d}
-    #cfa-ai-dialog .ai-settings{flex:none;padding:11px 24px;border-bottom:1px solid #e5e5e7;background:#fff;display:flex;align-items:center;gap:14px;flex-wrap:wrap}
-    #cfa-ai-dialog .ai-status{font-size:12px;line-height:1.45;display:flex;align-items:center;gap:7px;flex:1 1 210px;min-width:0;overflow-wrap:anywhere;color:#62646a}
-    #cfa-ai-dialog .ai-status::before{content:'';width:8px;height:8px;flex:none;border-radius:50%;background:#a1a1aa}
+    #cfa-ai-dialog .ai-settings{flex:none;min-height:clamp(60px,3.86vw,74px);padding:12px 30px;border-bottom:1px solid #e5e5e7;background:#fff;display:flex;align-items:center;gap:14px;flex-wrap:wrap}
+    #cfa-ai-dialog  .ai-status{font-size:15px;line-height:1.45;display:flex;align-items:center;gap:7px;flex:1 1 210px;min-width:0;overflow-wrap:anywhere;color:#62646a}
+    #cfa-ai-dialog .ai-status::before{content:'';width:10px;height:10px;flex:none;border-radius:50%;background:#a1a1aa}
     #cfa-ai-dialog .ai-status[data-state=ok]{color:#167447}#cfa-ai-dialog .ai-status[data-state=ok]::before{background:#26935f}
     #cfa-ai-dialog .ai-status[data-state=error]{color:#9e3535}#cfa-ai-dialog .ai-status[data-state=error]::before{background:#b84747}
-    #cfa-ai-dialog .ai-controls{display:flex;align-items:center;gap:12px;flex:0 1 auto;flex-wrap:wrap;min-width:0}
-    #cfa-ai-dialog .ai-settings label{display:flex;align-items:center;gap:8px;font-size:12px;font-weight:600;min-width:0}
-    #cfa-ai-dialog select{font-size:13px;min-width:0;max-width:190px;padding:6px 28px 6px 10px}
+    #cfa-ai-dialog .ai-controls{display:flex;align-items:center;gap:16px;flex:0 1 auto;flex-wrap:wrap;min-width:0}
+    #cfa-ai-dialog .ai-settings label{display:flex;align-items:center;gap:10px;font-size:15px;font-weight:600;min-width:0}
+    #cfa-ai-dialog select{font-size:16px;height:40px;min-width:0;max-width:100%;padding:6px 14px;border-radius:12px} #cfa-ai-dialog #cfa-ai-model{width:clamp(140px,10vw,192px)} #cfa-ai-dialog #cfa-ai-mode{width:clamp(170px,12.2vw,234px)}
     #cfa-ai-dialog #cfa-ai-check{border:0;font-size:21px;width:36px;height:36px;display:grid;place-items:center;padding:0}
     #cfa-ai-context{flex:none;padding:9px 24px;border-bottom:1px solid #e5e5e7;overflow-wrap:anywhere;background:#f5f5f5;font-size:13px}
     #cfa-ai-dialog .ai-feed{padding:24px clamp(18px,5vw,70px) 30px;overflow:auto;flex:1;min-height:0;display:flex;flex-direction:column;gap:24px;overscroll-behavior:contain;scrollbar-width:thin;background:#fff}
-    #cfa-ai-dialog .ai-message{width:100%;max-width:880px;margin:0 auto;overflow-wrap:anywhere;flex:none}
-    #cfa-ai-dialog #cfa-ai-welcome{max-width:660px;margin:auto;padding:28px 0 32px;text-align:center}
-    #cfa-ai-dialog .ai-welcome-mark{display:grid;place-items:center;width:52px;height:52px;border:1px solid #dedee0;border-radius:15px;margin:0 auto 15px;font-size:30px;line-height:1;color:#202124}
-    #cfa-ai-dialog #cfa-ai-intro{display:block;font-size:clamp(21px,2.1vw,30px);letter-spacing:-.7px;line-height:1.25;margin:0 0 10px;font-weight:700}
-    #cfa-ai-dialog #cfa-ai-intro-sub{font-size:14px;line-height:1.6;margin:0 auto 20px;max-width:490px}
-    #cfa-ai-dialog #cfa-ai-chips{justify-content:center;gap:8px}
-    #cfa-ai-dialog .ai-chip{font-size:13px;border-radius:999px;padding:9px 14px}
+    #cfa-ai-dialog .ai-message{width:100%;max-width:1125px;margin:0 auto;overflow-wrap:anywhere;flex:none}
+    #cfa-ai-dialog #cfa-ai-welcome{max-width:720px;margin:auto;padding:8px 0;text-align:center}
+    #cfa-ai-dialog .ai-welcome-mark{display:grid;place-items:center;width:65px;height:65px;border:1px solid #dedee0;border-radius:20px;margin:0 auto 19px;font-size:36px;line-height:1;color:#202124}
+    #cfa-ai-dialog #cfa-ai-intro{display:block;font-size:clamp(24px,2.0vw,38px);letter-spacing:-1px;line-height:1.25;margin:0 0 14px;font-weight:700}
+    #cfa-ai-dialog #cfa-ai-intro-sub{font-size:18px;line-height:1.55;margin:0 auto 25px;max-width:610px}
+    #cfa-ai-dialog #cfa-ai-chips{justify-content:center;gap:10px}
+    #cfa-ai-dialog .ai-chip{font-size:16px;border-radius:999px;padding:13px 18px;min-height:52px}
     #cfa-ai-dialog .ai-message.user{display:flex;flex-direction:column;align-items:flex-end}
     #cfa-ai-dialog .ai-message.user>strong{font-size:11px;color:#737378;margin:0 5px 5px}
     #cfa-ai-dialog .ai-message.user .ai-copy{background:#f0f0f1;border-radius:17px 17px 5px 17px;padding:10px 15px;max-width:92%}
@@ -140,17 +140,18 @@
     #cfa-ai-dialog details{margin-top:14px;font-size:12px;color:#55575e;border:1px solid #e0e0e2;border-radius:10px;background:#f8f8f9;padding:10px 13px}
     #cfa-ai-dialog summary{cursor:pointer;font-weight:600}
     #cfa-ai-dialog details p{margin:12px 0 2px;white-space:pre-wrap;line-height:1.65}
-    #cfa-ai-dialog footer{flex:none;padding:12px clamp(18px,5vw,70px) calc(14px + env(safe-area-inset-bottom,0px));background:#fff;border-top:1px solid #eee}
-    #cfa-ai-dialog #cfa-ai-form{max-width:900px;margin:auto}
-    #cfa-ai-dialog .ai-composer{border:1px solid #d0d0d3;border-radius:18px;padding:10px 10px 9px 16px;display:flex;align-items:flex-end;gap:9px;box-shadow:0 2px 8px #00000007}
+    #cfa-ai-dialog footer{flex:none;padding:15px 24px calc(18px + env(safe-area-inset-bottom,0px));background:#fff;border-top:1px solid #eee}
+    #cfa-ai-dialog #cfa-ai-form{width:74%;max-width:1125px;margin:auto}
+    #cfa-ai-dialog .ai-composer{border:1px solid #a4a4a7;border-radius:23px;padding:12px 13px 11px 20px;min-height:83px;display:flex;align-items:center;gap:12px;box-shadow:none}
     #cfa-ai-dialog .ai-composer:focus-within{border-color:#8e8e92}
-    #cfa-ai-dialog textarea{font:inherit;flex:1;min-width:0;resize:vertical;max-height:150px;min-height:46px;border:0;border-radius:8px;padding:10px 0;color:#202124;background:white;outline:none!important;line-height:1.5}
+    #cfa-ai-dialog textarea{font:inherit;flex:1;min-width:0;resize:vertical;max-height:150px;min-height:54px;border:0;border-radius:8px;padding:12px 0;font-size:19px;color:#202124;background:white;outline:none!important;line-height:1.5}
     #cfa-ai-dialog textarea::placeholder{color:#737378;opacity:1}
-    #cfa-ai-dialog #cfa-ai-send{width:42px;height:42px;border-radius:12px;padding:0;display:grid;place-items:center;font-size:23px;flex:none}
-    #cfa-ai-dialog .ai-footer-meta{margin-top:8px;display:flex;justify-content:space-between;gap:6px 14px;flex-wrap:wrap}
+    #cfa-ai-dialog #cfa-ai-send{width:53px;height:53px;border-radius:16px;padding:0;display:grid;place-items:center;font-size:30px;flex:none}
+    #cfa-ai-dialog .ai-footer-meta{margin-top:10px;display:flex;justify-content:space-between;gap:6px 14px;flex-wrap:wrap}
     #cfa-ai-dialog [hidden]{display:none!important}
+    @media(max-width:1100px){#cfa-ai-dialog #cfa-ai-form{width:90%}#cfa-ai-dialog #cfa-ai-intro-sub{font-size:16px}#cfa-ai-dialog .ai-chip{font-size:14px;min-height:44px;padding:10px 14px}#cfa-ai-dialog .ai-composer{min-height:68px;padding:8px 10px 8px 16px}#cfa-ai-dialog textarea{font-size:16px;min-height:43px;padding:9px 0}#cfa-ai-dialog #cfa-ai-send{width:44px;height:44px;border-radius:12px}}
     @media(max-width:850px){#cfa-ai-dialog{width:94vw;height:94dvh}#cfa-ai-dialog .ai-settings{gap:9px;padding:10px 16px}#cfa-ai-dialog .ai-status{flex-basis:100%}#cfa-ai-dialog .ai-controls{flex:1} }
-    @media(max-width:640px){#cfa-ai-launch{right:12px;bottom:calc(76px + env(safe-area-inset-bottom,0px))}#cfa-ai-dialog{width:calc(100vw - 12px);max-width:unset;height:calc(100dvh - 12px);max-height:unset;border-radius:16px}#cfa-ai-dialog header{padding:12px;gap:4px}#cfa-ai-dialog .ai-brand{width:34px;height:34px;font-size:23px}#cfa-ai-dialog .ai-identity{gap:9px}#cfa-ai-dialog .ai-title{font-size:16px}#cfa-ai-dialog .ai-subtitle{font-size:10px}#cfa-ai-dialog header button{width:30px;height:34px}#cfa-ai-dialog .ai-controls{gap:6px;flex-wrap:nowrap}#cfa-ai-dialog .ai-controls label{display:block;flex:1;min-width:0}#cfa-ai-dialog select{width:100%;max-width:unset;font-size:12px;padding:6px}#cfa-ai-dialog .ai-feed{padding:16px 14px;gap:20px}#cfa-ai-dialog .ai-message.assistant{padding-left:38px}#cfa-ai-dialog footer{padding:10px 12px calc(10px + env(safe-area-inset-bottom,0px))}#cfa-ai-dialog .ai-footer-meta{justify-content:center;text-align:center}#cfa-ai-dialog #cfa-ai-hint{display:none}}
+    @media(max-width:640px){#cfa-ai-dialog #cfa-ai-form{width:100%}#cfa-ai-dialog header{min-height:0}#cfa-ai-dialog .ai-header-actions{gap:3px}#cfa-ai-dialog .ai-settings{min-height:0}#cfa-ai-dialog .ai-status{font-size:12px}#cfa-ai-dialog .ai-settings label{font-size:12px}#cfa-ai-dialog #cfa-ai-model,#cfa-ai-dialog #cfa-ai-mode{width:100%;height:35px}#cfa-ai-dialog .ai-welcome-mark{width:50px;height:50px;font-size:28px;margin-bottom:12px}#cfa-ai-dialog #cfa-ai-intro-sub{font-size:14px;margin-bottom:17px}#cfa-ai-dialog .ai-chip{font-size:12px;min-height:38px;padding:8px 11px}#cfa-ai-dialog .ai-composer{border-radius:17px}#cfa-ai-dialog .ai-footer-meta .ai-muted{font-size:11px}#cfa-ai-launch{right:12px;bottom:calc(76px + env(safe-area-inset-bottom,0px))}#cfa-ai-dialog{width:calc(100vw - 12px);max-width:unset;height:calc(100dvh - 12px);max-height:unset;border-radius:16px}#cfa-ai-dialog header{padding:12px;gap:4px}#cfa-ai-dialog .ai-brand{width:34px;height:34px;font-size:23px}#cfa-ai-dialog .ai-identity{gap:9px}#cfa-ai-dialog .ai-title{font-size:16px}#cfa-ai-dialog .ai-subtitle{font-size:10px}#cfa-ai-dialog header button{width:30px;height:34px}#cfa-ai-dialog .ai-controls{gap:6px;flex-wrap:nowrap}#cfa-ai-dialog .ai-controls label{display:block;flex:1;min-width:0}#cfa-ai-dialog select{width:100%;max-width:unset;font-size:12px;padding:6px}#cfa-ai-dialog .ai-feed{padding:16px 14px;gap:20px}#cfa-ai-dialog .ai-message.assistant{padding-left:38px}#cfa-ai-dialog footer{padding:10px 12px calc(10px + env(safe-area-inset-bottom,0px))}#cfa-ai-dialog .ai-footer-meta{justify-content:center;text-align:center}#cfa-ai-dialog #cfa-ai-hint{display:none}}
     @media(prefers-reduced-motion:reduce){#cfa-ai-dialog *,#cfa-ai-launch{transition:none!important}}
   `;
   document.head.append(style);
@@ -160,7 +161,7 @@
   <div class="ai-settings"><div class="ai-status" id="cfa-ai-status" role="status"></div><div class="ai-controls"><label><span id="cfa-ai-model-label">Model</span><select id="cfa-ai-model"></select></label><label><span id="cfa-ai-mode-label"></span><select id="cfa-ai-mode"><option value="fast"></option><option value="deep"></option><option value="semantic"></option></select></label><button type="button" id="cfa-ai-check" aria-label="Check connection" title="Check connection">↻</button></div></div>
   <div id="cfa-ai-context" class="ai-row" hidden><div id="cfa-ai-context-name" style="flex:1"></div><button type="button" id="cfa-ai-clearcontext" aria-label="Remove context">×</button></div>
   <div class="ai-feed" id="cfa-ai-feed" role="log" aria-live="off"><section class="ai-message" id="cfa-ai-welcome"><span class="ai-welcome-mark" aria-hidden="true">✦</span><strong id="cfa-ai-intro"></strong><p class="ai-muted" id="cfa-ai-intro-sub"></p><div class="ai-row" id="cfa-ai-chips"></div></section></div>
-  <footer><form id="cfa-ai-form"><div class="ai-composer"><textarea id="cfa-ai-input" maxlength="3500" rows="1"></textarea><button type="button" id="cfa-ai-stop" hidden></button><button class="ai-primary" type="submit" id="cfa-ai-send" aria-label="Send">↑</button></div><div class="ai-footer-meta"><span class="ai-muted" id="cfa-ai-private"></span><span class="ai-muted" id="cfa-ai-hint"></span></div></form></footer></div>`;
+  <footer><form id="cfa-ai-form"><div class="ai-composer"><textarea id="cfa-ai-input" maxlength="3500" rows="1"></textarea><button type="button" id="cfa-ai-stop" hidden></button><button class="ai-primary" type="submit" id="cfa-ai-send" aria-label="Send"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20V4M4 12l8-8 8 8"/></svg></button></div><div class="ai-footer-meta"><span class="ai-muted" id="cfa-ai-private"></span><span class="ai-muted" id="cfa-ai-hint"></span></div></form></footer></div>`;
   document.body.append(dialog);
   const el=id=>$('#cfa-ai-'+id,dialog), input=el('input'), feed=el('feed'), modelSelect=el('model'), modeSelect=el('mode');
   function setStatus(text){const node=el('status');node.dataset.state=/^●/.test(text)?'ok':/^(Cannot connect|Chưa kết nối|Connection or model error|Lỗi kết nối)/.test(text)?'error':'idle';node.textContent=text.replace(/^●\s*/, '');}
