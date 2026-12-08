@@ -1,6 +1,6 @@
 {
-  "batch": 115,
-  "checkedOn": "2026-12-06",
+  "batch": 116,
+  "checkedOn": "2026-12-08",
   "year": 2027,
   "scope": "Internal development inventory and unresolved-source register. Not an exam-readiness score, independent academic validation, or a complete official LOS map.",
   "topics": [
@@ -112,8 +112,9 @@
       "level": "III",
       "evidence": "curriculum/higher-level-gap-map-2027.json",
       "status": "open",
-      "next": "Reconcile individual outcomes and develop institutional portfolios/SWF teaching inside the existing Portfolio course first;continue common-core gaps before optional depth. Track each pathway separately and count common core only once.",
-      "progress": "Batch115 inspects three public official2027 LevelIII PDFs and identifies28 shared-core module references plus8 PM,7 PrivateMarkets and7 PrivateWealth references. Existing teaching is linked as related background,not verified outcome coverage. No official outcome is marked fully reconciled. SWF belongs to common core;the PM endowment case is tracked separately."
+      "next": "Continue LevelIII currency-policy core,then evaluation/manager selection. Retain distinct common core/pathways and open independent academic/source review;do not equate author reconciliation with complete exam coverage.",
+      "progress": "Batch115 inspects three public official2027 LevelIII PDFs and identifies28 shared-core module references plus8 PM,7 PrivateMarkets and7 PrivateWealth references. Existing teaching is linked as related background,not verified outcome coverage. No official outcome is marked fully reconciled. SWF belongs to common core;the PM endowment case is tracked separately. Batch116 adds two III-only Portfolio units for source groups10/12:16 sections,6 original worked cases,6 formulas,26 questions and14 named concepts. Thirteen source outcome ordinals are author-reconciled to evidence;independent academic review and full LevelIII/LES coverage remain open.",
+      "reconciliation": "curriculum/level3-institutional-reconciliation-2027.json"
     },
     {
       "id": "psm-official-completion",
@@ -153,7 +154,7 @@
     {
       "id": "level-ii",
       "url": "https://www.cfainstitute.org/programs/cfa-program/candidate-resources/level-ii-exam",
-      "inspection": "Official parent/topic index rechecked on2026-12-06. Linked2027 media65186 target remains unretrieved;full individual-outcome mapping pending. See higher-level-gap-map-2027.json for all ten topic gates."
+      "inspection": "Official parent/topic index rechecked on2026-12-06. Linked2027 media65186 target remains unretrieved;full individual-outcome mapping pending. See higher-level-gap-map-2027.json for all ten topic gates. Retried linked target on2026-12-08;still unretrieved."
     },
     {
       "id": "level-iii",
@@ -167,8 +168,8 @@
     }
   ],
   "nextBatch": {
-    "number": 116,
-    "focus": "Reconcile LevelIII institutional/SWF core outcomes and develop an original institutional/SWF lesson,essential concepts and lesson-review questions inside the existing Portfolio course. Recheck LevelII2027 source access in parallel with the breadth queue.",
+    "number": 117,
+    "focus": "Reconcile LevelIII currency-management common-core outcomes and develop original core teaching,essential concepts and questions in the existing Derivatives course;recheck LevelII FSA source gate.",
     "policy": "Coverage first. Retain all completed development and IDs. Do not treat shared legacy level labels as dedicated coverage. Reconcile concepts and quiz placement with each delivery;optional depth stays deferred until core gaps are addressed."
   },
   "developmentPriority": {
@@ -194,6 +195,16 @@
       "Deeper optional Quant/ML exercises after core breadth has been addressed"
     ],
     "topicPolicy": "Use all ten topics for LevelII. LevelIII follows its five common-core topics plus one chosen pathway per candidate;the Hub develops all three pathways separately. Source references,related teaching and verified outcomes remain different statuses.",
-    "gapRegister": "curriculum/higher-level-gap-map-2027.json"
+    "gapRegister": "curriculum/higher-level-gap-map-2027.json",
+    "completedLevelIIIInstitutional": {
+      "units": 2,
+      "sections": 16,
+      "formulas": 6,
+      "cases": 6,
+      "questions": 26,
+      "concepts": 14,
+      "internallyReconciledSourceOutcomeOrdinals": 13,
+      "independentlyReviewedOutcomes": 0
+    }
   }
 }

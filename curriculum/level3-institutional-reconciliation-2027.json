@@ -1,0 +1,440 @@
+{
+  "batch": 116,
+  "checkedOn": "2026-12-08",
+  "level": "III",
+  "course": "portfolio",
+  "source": "https://www.cfainstitute.org/sites/default/files/2027leveliii-portfolio-management-pathwaytopicoutline_online.pdf",
+  "scope": "Original teaching and author reconciliation of two common-core source modules, not official endorsement, full LES/case reproduction, complete Level III coverage or independent academic review.",
+  "sourceInspection": {
+    "year": 2027,
+    "physicalPages": [
+      6,
+      7
+    ],
+    "commonModuleOrdinals": [
+      10,
+      12
+    ],
+    "outcomeCounts": [
+      8,
+      5
+    ],
+    "method": "Read the public 2027 outline; retain ordinal references and original compact labels, not official LOS prose. Public 2026 refresher and IFSWF notes are background, not the exam-year authority. Full LES readings and the official SWF case were not reproduced.",
+    "levelIIRetry": "Linked media/65186/edit remains unretrieved on 2026-12-08. No Level II outcome coverage claimed."
+  },
+  "units": [
+    {
+      "id": "l3-institutional-mandates",
+      "title": "Level III · Nhiệm vụ và danh mục tổ chức|Level III · Institutional mandates and portfolios",
+      "level": "III",
+      "course": "portfolio",
+      "sourceModuleOrdinal": 10,
+      "sourcePhysicalPages": [
+        6,
+        7
+      ],
+      "scopeStatus": "internally-reconciled-review-open",
+      "official2027VerifiedOutcomes": 0,
+      "outcomes": [
+        {
+          "internalId": "internal-2027-iii-m10-o1",
+          "sourceOutcomeOrdinal": 1,
+          "sourcePhysicalPages": [
+            6
+          ],
+          "label": "Governance chain",
+          "sections": [
+            "l3inst-s1"
+          ],
+          "questions": [
+            "l3inst-q01",
+            "l3inst-q02"
+          ],
+          "academic": "not-independently-reviewed",
+          "cases": [
+            "l3inst-c2"
+          ],
+          "formulas": [],
+          "concepts": [
+            "l3inst-mandate",
+            "l3inst-ips"
+          ],
+          "reviewStatus": "author-reconciled-review-open"
+        },
+        {
+          "internalId": "internal-2027-iii-m10-o2",
+          "sourceOutcomeOrdinal": 2,
+          "sourcePhysicalPages": [
+            6
+          ],
+          "label": "IPS mandate",
+          "sections": [
+            "l3inst-s2",
+            "l3inst-s10"
+          ],
+          "questions": [
+            "l3inst-q03",
+            "l3inst-q04"
+          ],
+          "academic": "not-independently-reviewed",
+          "cases": [
+            "l3inst-c2"
+          ],
+          "formulas": [
+            "l3inst-ending-assets"
+          ],
+          "concepts": [
+            "l3inst-ips"
+          ],
+          "reviewStatus": "author-reconciled-review-open"
+        },
+        {
+          "internalId": "internal-2027-iii-m10-o3",
+          "sourceOutcomeOrdinal": 3,
+          "sourcePhysicalPages": [
+            6
+          ],
+          "label": "Beneficiary cash map",
+          "sections": [
+            "l3inst-s3"
+          ],
+          "questions": [
+            "l3inst-q05",
+            "l3inst-q06"
+          ],
+          "academic": "not-independently-reviewed",
+          "cases": [
+            "l3inst-c1",
+            "l3inst-c2",
+            "l3inst-c3"
+          ],
+          "formulas": [],
+          "concepts": [
+            "l3inst-alm",
+            "l3inst-restricted"
+          ],
+          "reviewStatus": "author-reconciled-review-open"
+        },
+        {
+          "internalId": "internal-2027-iii-m10-o4",
+          "sourceOutcomeOrdinal": 4,
+          "sourcePhysicalPages": [
+            6
+          ],
+          "label": "Constraints",
+          "sections": [
+            "l3inst-s4"
+          ],
+          "questions": [
+            "l3inst-q07",
+            "l3inst-q08"
+          ],
+          "academic": "not-independently-reviewed",
+          "cases": [
+            "l3inst-c2"
+          ],
+          "formulas": [],
+          "concepts": [
+            "l3inst-ips",
+            "l3inst-restricted"
+          ],
+          "reviewStatus": "author-reconciled-review-open"
+        },
+        {
+          "internalId": "internal-2027-iii-m10-o5",
+          "sourceOutcomeOrdinal": 5,
+          "sourcePhysicalPages": [
+            6
+          ],
+          "label": "Pension risk budget",
+          "sections": [
+            "l3inst-s5",
+            "l3inst-s9"
+          ],
+          "questions": [
+            "l3inst-q09",
+            "l3inst-q10"
+          ],
+          "academic": "not-independently-reviewed",
+          "cases": [
+            "l3inst-c1"
+          ],
+          "formulas": [
+            "l3inst-funded",
+            "l3inst-liability-duration"
+          ],
+          "concepts": [
+            "l3inst-funded-ratio",
+            "l3inst-sponsor-risk",
+            "l3inst-db-dc"
+          ],
+          "reviewStatus": "author-reconciled-review-open"
+        },
+        {
+          "internalId": "internal-2027-iii-m10-o6",
+          "sourceOutcomeOrdinal": 6,
+          "sourcePhysicalPages": [
+            6
+          ],
+          "label": "Policy critique",
+          "sections": [
+            "l3inst-s6",
+            "l3inst-s9"
+          ],
+          "questions": [
+            "l3inst-q11",
+            "l3inst-q12"
+          ],
+          "academic": "not-independently-reviewed",
+          "cases": [
+            "l3inst-c1",
+            "l3inst-c2"
+          ],
+          "formulas": [
+            "l3inst-funded"
+          ],
+          "concepts": [
+            "l3inst-ips",
+            "l3inst-sponsor-risk"
+          ],
+          "reviewStatus": "author-reconciled-review-open"
+        },
+        {
+          "internalId": "internal-2027-iii-m10-o7",
+          "sourceOutcomeOrdinal": 7,
+          "sourcePhysicalPages": [
+            6
+          ],
+          "label": "Institution portfolios",
+          "sections": [
+            "l3inst-s5",
+            "l3inst-s7",
+            "l3inst-s9",
+            "l3inst-s10"
+          ],
+          "questions": [
+            "l3inst-q13",
+            "l3inst-q14"
+          ],
+          "academic": "not-independently-reviewed",
+          "cases": [
+            "l3inst-c1",
+            "l3inst-c2",
+            "l3swf-c1"
+          ],
+          "formulas": [
+            "l3inst-ending-assets"
+          ],
+          "concepts": [
+            "l3swf-mandate",
+            "l3inst-restricted"
+          ],
+          "reviewStatus": "author-reconciled-review-open"
+        },
+        {
+          "internalId": "internal-2027-iii-m10-o8",
+          "sourceOutcomeOrdinal": 8,
+          "sourcePhysicalPages": [
+            7
+          ],
+          "label": "Balance-sheet exposures",
+          "sections": [
+            "l3inst-s8"
+          ],
+          "questions": [
+            "l3inst-q15",
+            "l3inst-q16"
+          ],
+          "academic": "not-independently-reviewed",
+          "cases": [
+            "l3inst-c3"
+          ],
+          "formulas": [
+            "l3inst-eve"
+          ],
+          "concepts": [
+            "l3inst-eve",
+            "l3inst-alm"
+          ],
+          "reviewStatus": "author-reconciled-review-open"
+        }
+      ],
+      "counts": {
+        "sections": 10,
+        "formulas": 4,
+        "cases": 3,
+        "questions": 16,
+        "numericalQuestions": 7
+      }
+    },
+    {
+      "id": "l3-sovereign-fund-risk",
+      "title": "Level III · Case SWF và quản trị rủi ro toàn quỹ|Level III · SWF case and enterprise risk",
+      "level": "III",
+      "course": "portfolio",
+      "sourceModuleOrdinal": 12,
+      "sourcePhysicalPages": [
+        7
+      ],
+      "scopeStatus": "internally-reconciled-review-open",
+      "official2027VerifiedOutcomes": 0,
+      "outcomes": [
+        {
+          "internalId": "internal-2027-iii-m12-o1",
+          "sourceOutcomeOrdinal": 1,
+          "sourcePhysicalPages": [
+            7
+          ],
+          "label": "Financial stress",
+          "sections": [
+            "l3swf-s1",
+            "l3swf-s2"
+          ],
+          "questions": [
+            "l3swf-q01",
+            "l3swf-q02"
+          ],
+          "academic": "not-independently-reviewed",
+          "cases": [
+            "l3swf-c1"
+          ],
+          "formulas": [
+            "l3swf-coverage"
+          ],
+          "concepts": [
+            "l3swf-mandate",
+            "l3swf-liquidity-bridge"
+          ],
+          "reviewStatus": "author-reconciled-review-open"
+        },
+        {
+          "internalId": "internal-2027-iii-m12-o2",
+          "sourceOutcomeOrdinal": 2,
+          "sourcePhysicalPages": [
+            7
+          ],
+          "label": "Environmental/social channels",
+          "sections": [
+            "l3swf-s3"
+          ],
+          "questions": [
+            "l3swf-q03",
+            "l3swf-q04"
+          ],
+          "academic": "not-independently-reviewed",
+          "cases": [
+            "l3swf-c2"
+          ],
+          "formulas": [],
+          "concepts": [
+            "l3swf-es-channels"
+          ],
+          "reviewStatus": "author-reconciled-review-open"
+        },
+        {
+          "internalId": "internal-2027-iii-m12-o3",
+          "sourceOutcomeOrdinal": 3,
+          "sourcePhysicalPages": [
+            7
+          ],
+          "label": "Joint exposures",
+          "sections": [
+            "l3swf-s4"
+          ],
+          "questions": [
+            "l3swf-q05",
+            "l3swf-q06"
+          ],
+          "academic": "not-independently-reviewed",
+          "cases": [
+            "l3swf-c1",
+            "l3swf-c2"
+          ],
+          "formulas": [
+            "l3swf-scenario-loss"
+          ],
+          "concepts": [
+            "l3swf-owner-correlation",
+            "l3swf-es-channels"
+          ],
+          "reviewStatus": "author-reconciled-review-open"
+        },
+        {
+          "internalId": "internal-2027-iii-m12-o4",
+          "sourceOutcomeOrdinal": 4,
+          "sourcePhysicalPages": [
+            7
+          ],
+          "label": "Direct-asset safeguards",
+          "sections": [
+            "l3swf-s5"
+          ],
+          "questions": [
+            "l3swf-q07",
+            "l3swf-q08"
+          ],
+          "academic": "not-independently-reviewed",
+          "cases": [
+            "l3swf-c2"
+          ],
+          "formulas": [],
+          "concepts": [
+            "l3swf-direct-controls"
+          ],
+          "reviewStatus": "author-reconciled-review-open"
+        },
+        {
+          "internalId": "internal-2027-iii-m12-o5",
+          "sourceOutcomeOrdinal": 5,
+          "sourcePhysicalPages": [
+            7
+          ],
+          "label": "ERM accountability",
+          "sections": [
+            "l3swf-s6"
+          ],
+          "questions": [
+            "l3swf-q09",
+            "l3swf-q10"
+          ],
+          "academic": "not-independently-reviewed",
+          "cases": [
+            "l3swf-c3",
+            "l3swf-c1"
+          ],
+          "formulas": [
+            "l3swf-coverage"
+          ],
+          "concepts": [
+            "l3swf-erm"
+          ],
+          "reviewStatus": "author-reconciled-review-open"
+        }
+      ],
+      "counts": {
+        "sections": 6,
+        "formulas": 2,
+        "cases": 3,
+        "questions": 10,
+        "numericalQuestions": 5
+      }
+    }
+  ],
+  "concepts": [
+    "l3inst-mandate",
+    "l3inst-ips",
+    "l3inst-funded-ratio",
+    "l3inst-sponsor-risk",
+    "l3inst-db-dc",
+    "l3inst-restricted",
+    "l3inst-eve",
+    "l3inst-alm",
+    "l3swf-mandate",
+    "l3swf-liquidity-bridge",
+    "l3swf-owner-correlation",
+    "l3swf-es-channels",
+    "l3swf-direct-controls",
+    "l3swf-erm"
+  ],
+  "next": "Reconcile Level III currency-policy core outcomes, then performance/manager selection; recheck Level II FSA source access. Retain optional Quant/ML deferral."
+}

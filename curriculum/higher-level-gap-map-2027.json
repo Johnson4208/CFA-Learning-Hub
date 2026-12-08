@@ -1,6 +1,6 @@
 {
-  "batch": 115,
-  "checkedOn": "2026-12-06",
+  "batch": 116,
+  "checkedOn": "2026-12-08",
   "year": 2027,
   "scope": "Source/module gap register linked to existing Library courses. This is not a complete official outcome map, teaching completion percentage, or independent academic review. Short labels are internal curriculum labels, not official LOS prose.",
   "verifiedOutcomeMappings": 0,
@@ -581,15 +581,30 @@
         "sourceModuleOrdinal": 10,
         "physicalPage": 6,
         "sourceStatus": "module-identified",
-        "teachingStatus": "related-teaching-reconciliation-pending",
+        "teachingStatus": "original-development-internally-reconciled",
         "relatedLessons": [
           {
             "course": "portfolio",
             "unit": "ips"
+          },
+          {
+            "course": "portfolio",
+            "unit": "l3-institutional-mandates"
           }
         ],
         "verifiedOutcomeMappings": 0,
-        "note": "Existing IPS/wealth teaching is related background, not a reconciled institutional module."
+        "note": "Original common-core teaching with author-traced source ordinals,sections,cases,concepts,formulas and questions. Independent academic review/full LES reconciliation remain open. SWF core remains separate from PM-pathway endowment work.",
+        "internalReconciliation": "curriculum/level3-institutional-reconciliation-2027.json",
+        "internalOutcomeOrdinals": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8
+        ]
       },
       {
         "id": "iii-core-execution-costs",
@@ -618,15 +633,27 @@
         "sourceModuleOrdinal": 12,
         "physicalPage": 7,
         "sourceStatus": "module-identified",
-        "teachingStatus": "dedicated-case-not-yet-developed",
+        "teachingStatus": "original-development-internally-reconciled",
         "relatedLessons": [
           {
             "course": "portfolio",
             "unit": "ips"
+          },
+          {
+            "course": "portfolio",
+            "unit": "l3-sovereign-fund-risk"
           }
         ],
         "verifiedOutcomeMappings": 0,
-        "note": "An existing private-client IPS is not a sovereign-fund case. Keep this core case distinct from the endowment case in the PM pathway."
+        "note": "Original common-core teaching with author-traced source ordinals,sections,cases,concepts,formulas and questions. Independent academic review/full LES reconciliation remain open. SWF core remains separate from PM-pathway endowment work.",
+        "internalReconciliation": "curriculum/level3-institutional-reconciliation-2027.json",
+        "internalOutcomeOrdinals": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
       },
       {
         "id": "iii-core-evaluation-process",
@@ -1340,7 +1367,7 @@
   },
   "guidance": {
     "asset-allocation": "Ưu tiên đối chiếu đầu vào, ràng buộc và các quyết định phân bổ trong khối hiện có.|Prioritize inputs, constraints and allocation decisions inside this course.",
-    "portfolio": "Tiếp theo: danh mục tổ chức và case SWF. Bài IPS cá nhân hiện có chưa thay thế được phần này.|Next: institutional portfolios and the SWF case. Current private-client IPS teaching does not replace this work.",
+    "portfolio": "Đã bổ sung bài danh mục tổ chức và case SWF trong khối này, kèm công thức, khái niệm và quiz theo bài. Đối chiếu nguồn là kiểm tra nội bộ; chưa xác nhận đủ Level III.|Institutional portfolio and SWF lessons now sit inside this course, with formulas, concepts and lesson quizzes. Source reconciliation is an author check, not confirmation of complete Level III coverage.",
     "fixed-income": "Phân biệt kiến thức nền trái phiếu, quản lý danh mục trong common core và chiến lược chủ động của pathway.|Separate bond background, common-core portfolio management and pathway-specific active strategies.",
     "performance": "Đối chiếu quy trình đánh giá, thẩm định manager và chuẩn báo cáo trước khi bổ sung độ sâu.|Reconcile evaluation, manager diligence and reporting before adding further depth.",
     "derivatives": "Ưu tiên quyết định phòng hộ và chính sách tỷ giá ở cấp danh mục; chưa coi công thức nền là đủ Level III.|Prioritize portfolio hedging decisions and currency policy; background formulas alone do not complete Level III.",
@@ -1351,41 +1378,32 @@
     {
       "rank": 1,
       "level": "III",
-      "course": "portfolio",
+      "course": "derivatives",
       "groups": [
-        "iii-core-institutional-mandates",
-        "iii-core-sovereign-fund-case"
+        "iii-core-currency-policy"
       ],
-      "action": "Reconcile individual outcomes and build an original institutional/SWF lesson, essential concepts and lesson-review questions inside the existing portfolio course. No official case reproduction."
+      "action": "Reconcile currency-policy core outcomes and develop original teaching,essential concepts and lesson-review questions in the existing derivatives course."
     },
     {
       "rank": 2,
       "level": "II",
       "course": "fsa",
       "sourceGate": "ii-parent",
-      "action": "Retrieve the linked 2027 outline and reconcile FSA requirements against retained lessons; do not substitute Level I coverage or assert a module list from older editions."
+      "action": "Recheck linked2027 outline access before asserting a full LevelII module/outcome list;retain the topic gate if retrieval remains unavailable."
     },
     {
       "rank": 3,
-      "level": "III",
-      "course": "derivatives",
-      "groups": [
-        "iii-core-currency-policy"
-      ],
-      "action": "Reconcile currency-policy outcomes and existing hedging teaching before writing the core lesson and its questions."
-    },
-    {
-      "rank": 4,
       "level": "III",
       "course": "performance",
       "groups": [
         "iii-core-evaluation-process",
         "iii-core-manager-diligence"
       ],
-      "action": "Reconcile appraisal and manager-selection requirements, then complete core examples and assessment."
+      "action": "Reconcile evaluation/manager-selection outcomes,then develop core worked examples and assessment."
     }
   ],
   "deferred": [
     "Additional Quant/ML algorithm and EDA depth until core breadth gaps are addressed."
-  ]
+  ],
+  "internalOutcomeReconciliation": "curriculum/level3-institutional-reconciliation-2027.json"
 }
