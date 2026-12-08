@@ -113,7 +113,10 @@
     #cfa-ai-dialog header{flex:none;padding:14px 17px 11px;background:#fff;color:#202124;display:flex;align-items:center;justify-content:space-between;gap:10px}
     #cfa-ai-dialog .ai-row{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
     #cfa-ai-dialog .ai-identity{display:flex;align-items:center;gap:6px;min-width:0}
-    #cfa-ai-dialog .ai-brand{flex:none;color:#202124;font-size:21px;line-height:1}
+    #cfa-ai-dialog .ai-brand{flex:none;width:28px;height:28px;display:block}
+    #cfa-ai-dialog .ai-brand img,#cfa-ai-dialog .ai-welcome-mark img{display:block;width:100%;height:100%}
+    #cfa-ai-launch .cfa-ai-logo,.cfa-ai-context-btn .cfa-ai-logo{flex:none;width:20px;height:20px;display:block}
+    #cfa-ai-launch .cfa-ai-logo{width:23px;height:23px}
     #cfa-ai-dialog .ai-title{font:700 20px/1.25 Inter,system-ui,sans-serif;letter-spacing:-.4px;margin:0;color:#202124}
     #cfa-ai-dialog .ai-subtitle{display:none}
     #cfa-ai-dialog .ai-header-actions{display:flex;gap:8px;align-items:center;flex:none}
@@ -141,7 +144,7 @@
     #cfa-ai-dialog .ai-feed{padding:15px 15px 18px;overflow:auto;flex:1;min-height:0;display:flex;flex-direction:column;gap:14px;overscroll-behavior:contain;scrollbar-width:thin;background:#f8f9fa}
     #cfa-ai-dialog .ai-message{width:100%;margin:0;overflow-wrap:anywhere;flex:none}
     #cfa-ai-dialog #cfa-ai-welcome{margin:auto 0;padding:20px 15px;text-align:center;border:1px solid #e5e5e7;border-radius:15px;background:white}
-    #cfa-ai-dialog .ai-welcome-mark{display:grid;place-items:center;width:42px;height:42px;border:1px solid #dedee0;border-radius:13px;margin:0 auto 12px;font-size:25px;line-height:1;color:#202124}
+    #cfa-ai-dialog .ai-welcome-mark{display:grid;place-items:center;width:42px;height:42px;border:0;border-radius:10px;margin:0 auto 12px;overflow:hidden}
     #cfa-ai-dialog #cfa-ai-intro{display:block;font-size:18px;letter-spacing:-.3px;line-height:1.35;margin:0 0 8px;font-weight:700}
     #cfa-ai-dialog #cfa-ai-intro-sub{font-size:13px;line-height:1.55;margin:0 auto 14px}
     #cfa-ai-dialog #cfa-ai-chips{justify-content:center;gap:6px}
@@ -170,12 +173,12 @@
     @media(prefers-reduced-motion:reduce){#cfa-ai-dialog .ai-sparks,#cfa-ai-dialog .ai-corona{display:none!important}#cfa-ai-dialog *,#cfa-ai-launch{transition:none!important}}
   `;
   document.head.append(style);
-  const launch=document.createElement('button');launch.id='cfa-ai-launch';launch.type='button';launch.textContent='✦ CFA AI';document.body.append(launch);
+  const launch=document.createElement('button');launch.id='cfa-ai-launch';launch.type='button';launch.innerHTML='<img class="cfa-ai-logo" src="cfa-brand-mark.svg" alt="" width="23" height="23"><span>CFA AI</span>';document.body.append(launch);
   const dialog=document.createElement('dialog');dialog.id='cfa-ai-dialog';dialog.setAttribute('aria-labelledby','cfa-ai-title');
-  dialog.innerHTML=`<div class="ai-shell"><header><div class="ai-identity"><span class="ai-brand" aria-hidden="true">✦</span><div><h2 class="ai-title" id="cfa-ai-title">CFA AI Tutor</h2><div class="ai-subtitle" id="cfa-ai-subtitle"></div></div></div><div class="ai-header-actions"><button type="button" id="cfa-ai-minimize" aria-label="Minimize">−</button><button type="button" id="cfa-ai-reset" aria-label="New chat">New chat</button><button type="button" id="cfa-ai-close" aria-label="Close">×</button></div></header>
+  dialog.innerHTML=`<div class="ai-shell"><header><div class="ai-identity"><span class="ai-brand" aria-hidden="true"><img src="cfa-brand-mark.svg" alt="" width="28" height="28"></span><div><h2 class="ai-title" id="cfa-ai-title">CFA AI Tutor</h2><div class="ai-subtitle" id="cfa-ai-subtitle"></div></div></div><div class="ai-header-actions"><button type="button" id="cfa-ai-minimize" aria-label="Minimize">−</button><button type="button" id="cfa-ai-reset" aria-label="New chat">New chat</button><button type="button" id="cfa-ai-close" aria-label="Close">×</button></div></header>
   <div class="ai-settings"><div class="ai-status" id="cfa-ai-status" role="status"></div><div class="ai-controls"><label><span id="cfa-ai-model-label">Model</span><select id="cfa-ai-model"></select></label><label><span id="cfa-ai-mode-label"></span><select id="cfa-ai-mode"><option value="fast"></option><option value="deep"></option><option value="semantic"></option></select></label><button type="button" id="cfa-ai-check" aria-label="Check connection" title="Check connection">↻</button></div></div>
   <div id="cfa-ai-context" class="ai-row" hidden><div id="cfa-ai-context-name" style="flex:1"></div><button type="button" id="cfa-ai-clearcontext" aria-label="Remove context">×</button></div>
-  <div class="ai-feed" id="cfa-ai-feed" role="log" aria-live="off"><section class="ai-message" id="cfa-ai-welcome"><span class="ai-welcome-mark" aria-hidden="true">✦</span><strong id="cfa-ai-intro"></strong><p class="ai-muted" id="cfa-ai-intro-sub"></p><div class="ai-row" id="cfa-ai-chips"></div></section></div>
+  <div class="ai-feed" id="cfa-ai-feed" role="log" aria-live="off"><section class="ai-message" id="cfa-ai-welcome"><span class="ai-welcome-mark" aria-hidden="true"><img src="cfa-brand-mark.svg" alt="" width="42" height="42"></span><strong id="cfa-ai-intro"></strong><p class="ai-muted" id="cfa-ai-intro-sub"></p><div class="ai-row" id="cfa-ai-chips"></div></section></div>
   <footer><form id="cfa-ai-form"><div class="ai-composer"><textarea id="cfa-ai-input" maxlength="3500" rows="2"></textarea></div><div class="ai-footer-meta"><span class="ai-muted" id="cfa-ai-private"></span><span class="ai-muted" id="cfa-ai-hint"></span><button type="button" id="cfa-ai-stop" hidden></button><button class="ai-primary" type="submit" id="cfa-ai-send" aria-label="Send">Send ↑</button></div></form></footer></div>`;
   // Decorative edge sparks: CSS-only motion, no animation loop or timers in JS.
   const sparks=document.createElement('div');
@@ -451,10 +454,10 @@
     for(const target of document.querySelectorAll('#course-unit-detail,#concept-dialog[open],#fl-dialog[open]')){
       if($('.cfa-ai-context-btn',target))continue;
       const title=$('h2,h3',target);if(!title)continue;
-      const b=document.createElement('button');b.type='button';b.className='cfa-ai-context-btn';b.textContent=t('✦ Hỏi AI','✦ Ask AI');
+      const b=document.createElement('button');b.type='button';b.className='cfa-ai-context-btn';b.innerHTML='<img class="cfa-ai-logo" src="cfa-brand-mark.svg" alt="" width="20" height="20"><span></span>';b.lastElementChild.textContent=t('Hỏi AI','Ask AI');
       b.addEventListener('click',e=>{e.stopPropagation();open(target);});title.insertAdjacentElement('afterend',b);
     }
-    document.querySelectorAll('.cfa-ai-context-btn').forEach(b=>{const label=t('✦ Hỏi AI','✦ Ask AI');if(b.textContent!==label)b.textContent=label;});
+    document.querySelectorAll('.cfa-ai-context-btn').forEach(b=>{const label=t('Hỏi AI','Ask AI');const span=b.querySelector('span');if(span&&span.textContent!==label)span.textContent=label;});
   }
   let scheduled=false;const observer=new MutationObserver(()=>{if(scheduled)return;scheduled=true;requestAnimationFrame(()=>{scheduled=false;attach();});});
   observer.observe(document.body,{childList:true,subtree:true,attributes:true,attributeFilter:['open']});attach();
