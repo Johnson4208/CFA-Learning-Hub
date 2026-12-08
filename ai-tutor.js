@@ -95,6 +95,13 @@
     #cfa-ai-launch:hover{background:#353639}
     #cfa-ai-dialog{box-sizing:border-box;position:fixed;top:16px;right:16px;bottom:16px;left:auto;margin:0;width:clamp(420px,31.3vw,640px);max-width:calc(100vw - 32px);height:calc(100vh - 32px);height:calc(100dvh - 32px);max-height:calc(100dvh - 32px);border:1px solid #e1e1e3;border-radius:21px;padding:0;background:#fff;color:#202124;font:15px/1.55 Inter,system-ui,sans-serif;box-shadow:-8px 12px 46px #0003;overflow:hidden}
     #cfa-ai-dialog:not([open]){display:none}
+    #cfa-ai-dialog[open]{animation:cfa-ai-ink-glow 1.6s cubic-bezier(.2,.65,.3,1) both}
+    @keyframes cfa-ai-ink-glow{
+      0%{border-color:#252527;box-shadow:-8px 12px 46px #0003,0 0 0 0 #09090bdd,0 0 4px 0 #09090b66}
+      24%{border-color:#56565a;box-shadow:-8px 12px 46px #0003,0 0 0 2px #09090b66,0 0 12px 4px #09090b44}
+      65%{border-color:#d1d1d4;box-shadow:-8px 12px 46px #0003,0 0 0 8px #09090b12,0 0 22px 8px #09090b12}
+      100%{border-color:#e1e1e3;box-shadow:-8px 12px 46px #0003,0 0 0 12px #09090b00,0 0 28px 12px #09090b00}
+    }
     #cfa-ai-dialog::backdrop{background:#20212445}
     #cfa-ai-dialog *{box-sizing:border-box}
     #cfa-ai-dialog .ai-shell{height:100%;display:flex;flex-direction:column;min-height:0}
@@ -155,7 +162,7 @@
     #cfa-ai-dialog #cfa-ai-send,#cfa-ai-dialog #cfa-ai-stop{font-size:12px;min-height:31px;border-radius:999px;padding:6px 12px;white-space:nowrap;flex:none}
     #cfa-ai-dialog [hidden]{display:none!important}
     @media(max-width:640px){#cfa-ai-launch{right:12px;bottom:calc(76px + env(safe-area-inset-bottom,0px))}#cfa-ai-dialog{top:6px;right:6px;bottom:6px;width:calc(100vw - 12px);max-width:unset;height:calc(100dvh - 12px);max-height:unset;border-radius:16px}#cfa-ai-dialog header{padding:12px 11px 10px}#cfa-ai-dialog .ai-title{font-size:18px}#cfa-ai-dialog .ai-status{padding:0 12px 10px}#cfa-ai-dialog .ai-controls{padding:9px 12px}#cfa-ai-dialog .ai-feed{padding:12px}#cfa-ai-dialog footer{padding:10px 12px calc(10px + env(safe-area-inset-bottom,0px))}}
-    @media(prefers-reduced-motion:reduce){#cfa-ai-dialog *,#cfa-ai-launch{transition:none!important}}
+    @media(prefers-reduced-motion:reduce){#cfa-ai-dialog[open]{animation:none!important}#cfa-ai-dialog *,#cfa-ai-launch{transition:none!important}}
   `;
   document.head.append(style);
   const launch=document.createElement('button');launch.id='cfa-ai-launch';launch.type='button';launch.textContent='✦ CFA AI';document.body.append(launch);
