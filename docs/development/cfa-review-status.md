@@ -1,6 +1,6 @@
 # CFA curriculum review status
 
-Batch 115 · 2026-12-06
+Batch 116 · 2026-12-08
 
 Internal development inventory and unresolved-source register. Not an exam-readiness score, independent academic validation, or a complete official LOS map.
 
@@ -18,6 +18,8 @@ Dedicated LevelI inventory: 67 modules / 216 original internally mapped outcome 
 | derivatives | 10 | 22 | partial; not independently reviewed |
 | alternatives | 7 | 22 | partial; not independently reviewed |
 | portfolio | 6 | 40 | partial; not independently reviewed |
+
+Institutional LevelIII author development is separate:2 units /13 source-outcome ordinal reconciliations,16 sections,6 cases,6 formulas,26 questions and14 named concepts. Independent academic/full-LevelIII review remains open.
 
 A zero in this dedicated artifact does not mean no teaching exists. Quantitative, FSA and Ethics already have legacy lessons, assessments and supplements; their exhaustive official-outcome mapping is still open.
 
@@ -75,9 +77,9 @@ Evidence: [curriculum/higher-level-gap-map-2027.json](../../curriculum/higher-le
 
 open · III · development
 
-Reconcile individual outcomes and develop institutional portfolios/SWF teaching inside the existing Portfolio course first;continue common-core gaps before optional depth. Track each pathway separately and count common core only once.
+Continue LevelIII currency-policy core,then evaluation/manager selection. Retain distinct common core/pathways and open independent academic/source review;do not equate author reconciliation with complete exam coverage.
 
-Batch115 inspects three public official2027 LevelIII PDFs and identifies28 shared-core module references plus8 PM,7 PrivateMarkets and7 PrivateWealth references. Existing teaching is linked as related background,not verified outcome coverage. No official outcome is marked fully reconciled. SWF belongs to common core;the PM endowment case is tracked separately.
+Batch115 inspects three public official2027 LevelIII PDFs and identifies28 shared-core module references plus8 PM,7 PrivateMarkets and7 PrivateWealth references. Existing teaching is linked as related background,not verified outcome coverage. No official outcome is marked fully reconciled. SWF belongs to common core;the PM endowment case is tracked separately. Batch116 adds two III-only Portfolio units for source groups10/12:16 sections,6 original worked cases,6 formulas,26 questions and14 named concepts. Thirteen source outcome ordinals are author-reconciled to evidence;independent academic review and full LevelIII/LES coverage remain open.
 
 Evidence: [curriculum/higher-level-gap-map-2027.json](../../curriculum/higher-level-gap-map-2027.json)
 
@@ -117,13 +119,13 @@ Evidence: [docs/development/cfa-curriculum.md](../../docs/development/cfa-curric
 
 ## Source access limits
 
-- [level-ii](https://www.cfainstitute.org/programs/cfa-program/candidate-resources/level-ii-exam): Official parent/topic index rechecked on2026-12-06. Linked2027 media65186 target remains unretrieved;full individual-outcome mapping pending. See higher-level-gap-map-2027.json for all ten topic gates.
+- [level-ii](https://www.cfainstitute.org/programs/cfa-program/candidate-resources/level-ii-exam): Official parent/topic index rechecked on2026-12-06. Linked2027 media65186 target remains unretrieved;full individual-outcome mapping pending. See higher-level-gap-map-2027.json for all ten topic gates. Retried linked target on2026-12-08;still unretrieved.
 - [level-iii](https://www.cfainstitute.org/programs/cfa-program/candidate-resources/level-iii-exam): Batch115 retrieved the public /sites/default/files/2027leveliii-{portfolio-management,private-markets,private-wealth}-pathwaytopicoutline_online.pdf documents. Three18-page outlines inspected;28 common-core plus8/7/7 pathway module references identified separately. Earlier media-alias failures no longer block source identification. Individual-outcome teaching reconciliation remains open.
 - [errata](https://www.cfainstitute.org/programs/candidate-resources/submit-errata): Official level/year source index inspected. No claim to have applied every linked notice.
 
 ## Next batch
 
-Batch 116: Reconcile LevelIII institutional/SWF core outcomes and develop an original institutional/SWF lesson,essential concepts and lesson-review questions inside the existing Portfolio course. Recheck LevelII2027 source access in parallel with the breadth queue.
+Batch 117: Reconcile LevelIII currency-management common-core outcomes and develop original core teaching,essential concepts and questions in the existing Derivatives course;recheck LevelII FSA source gate.
 
 Coverage first. Retain all completed development and IDs. Do not treat shared legacy level labels as dedicated coverage. Reconcile concepts and quiz placement with each delivery;optional depth stays deferred until core gaps are addressed.
 
