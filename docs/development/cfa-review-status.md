@@ -1,6 +1,6 @@
 # CFA curriculum review status
 
-Batch 116 · 2026-12-08
+Batch 117 · 2026-12-08
 
 Internal development inventory and unresolved-source register. Not an exam-readiness score, independent academic validation, or a complete official LOS map.
 
@@ -20,6 +20,8 @@ Dedicated LevelI inventory: 67 modules / 216 original internally mapped outcome 
 | portfolio | 6 | 40 | partial; not independently reviewed |
 
 Institutional LevelIII author development is separate:2 units /13 source-outcome ordinal reconciliations,16 sections,6 cases,6 formulas,26 questions and14 named concepts. Independent academic/full-LevelIII review remains open.
+
+Currency LevelIII author development is separate:1 unit /9 source-outcome ordinal reconciliations,13 sections,6 cases,6 formulas,18 questions and12 named concepts. Independent academic/full-LevelIII review remains open.
 
 A zero in this dedicated artifact does not mean no teaching exists. Quantitative, FSA and Ethics already have legacy lessons, assessments and supplements; their exhaustive official-outcome mapping is still open.
 
@@ -125,7 +127,7 @@ Evidence: [docs/development/cfa-curriculum.md](../../docs/development/cfa-curric
 
 ## Next batch
 
-Batch 117: Reconcile LevelIII currency-management common-core outcomes and develop original core teaching,essential concepts and questions in the existing Derivatives course;recheck LevelII FSA source gate.
+Batch 118: Reconcile LevelIII performance evaluation and manager-selection common-core outcomes,then develop original core teaching,concepts and questions inside Performance;keep the LevelII FSA2027 source-access gate open.
 
 Coverage first. Retain all completed development and IDs. Do not treat shared legacy level labels as dedicated coverage. Reconcile concepts and quiz placement with each delivery;optional depth stays deferred until core gaps are addressed.
 

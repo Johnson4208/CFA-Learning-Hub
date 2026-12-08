@@ -4,13 +4,14 @@ Updated: 8 December 2026. Role: CFA Curriculum Developer.
 
 ## Current direction · supersedes historical next-batch notes
 
-- Lesson Review was deployed through PR29 at57fb422;retain all subsequent independent quiz,formula,design,imagery and chatbox changes. Batch116 resumes core curriculum development from the current official master tree.
+- Lesson Review was deployed through PR29 at57fb422;retain all subsequent independent quiz,formula,design,imagery and chatbox changes. Batch117 continues core currency development from the current official master tree.
 
 - Batch116 adds two III-only common-core lessons inside Portfolio:institutional mandates and the original SWF risk case. Source/outcome reconciliation is authored evidence,not independent review or a full-LevelIII completion claim. Actual release state is recorded at the end of this checkpoint.
 - Preserve completed Batches100–113:four original LevelII Quantitative units,76 sections,88 formulas,44 cases,160 questions including112 numerical. Keep stable IDs,notes,completion and quiz data.
 - Practice Quiz owns questions,grading and explanations. Lesson/outcome navigation belongs inside existing Library courses;no separate learning-content piles on quiz pages.
 - Named Concept Library entries now synchronize recent concepts in addition to automatic section indexing;classify recent teaching as CFA core,application or optional extension with explicit2026 reference/2027 mapping pending. This is not a verified whole-course classification.
-- NextBatch117:reconcile and develop LevelIII currency-management common core inside Derivatives,then evaluation/manager selection. LevelII2027 FSA source access remains an open gate. Further Quant/ML EDA/algorithm depth remains deferred. No revised completion-count estimate.
+- Batch117 adds the III-only currency-management common-core lesson inside Derivatives with internal source-ordinal evidence,formulas,cases,lesson questions and named concepts.
+- NextBatch118:reconcile and develop LevelIII performance evaluation and manager selection inside Performance. LevelII2027 FSA source access remains an open gate. Further Quant/ML EDA/algorithm depth remains deferred. No revised completion-count estimate.
 
 ## Project Identity
 
@@ -402,3 +403,26 @@ User's latest clarification: keep the assigned role and operate in sync with the
 - Validation:all74 CFA Node files pass,including independent funding,PV-duration,EVE,cash coverage/net-sale and scenario-loss calculations,sign/unit/boundary checks,four bilingual reader renders,III-only formula/quiz/concept routes,idempotence and retained notes/drafts/completion. Four generated artifacts reproduce. Playwright passed the actual new courses in VI/EN,SWF quiz grading/mobile390px fit,14 concept dialogs and Formula Library fraction rendering with zero runtime errors;screenshots inspected.
 - Baseline check:two CFA tests already failed on untouched b18fa88 (old all-question assessment counts and raw source-math inside preview data attributes). Tests now validate the current approved one-question sessions/full retained banks and visible rendered math;production quiz/math source was not changed to satisfy them. Read-only Research QA fails navigation bridge both on untouched b18fa88 and this branch. Do not edit research/ to hide that independent issue or claim combined QA is green.
 - Publication is pending at this preparation checkpoint;actual commit,PR,merge,Pages and public-byte states follow after integration.
+
+### Batch 116 verified release state
+
+- Content head6f8e70ad5b45d18edf75bb30700326dea1115170;PR#47 merged at7a61318922b6f860ce2e76aa13f2359b41432824. Production tree f6ec84a2bdf23f5b5cab4ee37bd29fded988b715 exactly matches the tested tree. Pages run48010303042 succeeded. Thirteen sampled public files returned200 and matched local bytes,including the new lesson/map/guidance/plan plus preserved Research,Decision Lab,Concept Library,Lesson Review and Formula Library assets.
+- The new lesson browser suite also passed on the public site:four VI/EN readers,SWF quiz grading/mobile fit,14 named concept dialogs,Formula Library fractions and absence of new units in I/II;zero page runtime errors. Concept review distinguishes funded ratio from the currency surplus/deficit sometimes reported as funded status. This is scoped course verification,not whole-course academic certification.
+- All74 CFA Node files and four export checks passed. Read-only Research QA still fails navigation bridge on both the untouched b18fa88 baseline and this content tree;global Navigation QA48010304723 failed. Do not report combined QA green or alter the protected Research module to conceal it.
+- NextBatch117 remains LevelIII currency-management common core in Derivatives,followed by evaluation/manager selection. LevelII FSA source retrieval and all independent academic/full-LES gates stay open. Optional Quant/ML depth remains deferred.
+- Worktree: /workspace/scratch/002a215e9630/cfa-batch116 on work/cfa-batch116. Local content backup:checkpoint/cfa-b116-content-0331c29. The shared cfa-current worktree belongs to another developer;do not change its checkout. This release-state checkpoint is saved on the CFA feature branch for recovery/next integration,not a second production deployment.
+
+## Batch 117 · Currency management common core · 8 December 2026
+
+- Rechecked GitHub master7a613189 and fetched the owned CFA feature checkpoint616002c before editing. Work remains isolated in cfa-batch116;other developers’ shared checkout,Research,Decision Lab and independent quiz/math/chatbox renderers are untouched.
+- Read all nine currency-management outcomes in the official2027III common-core outline,physical page12/source-module ordinal18. Original short labels and ordinal evidence are stored separately;the public2026 refresher and historical BIS NDF article are background. No official prose/case/PDF redistribution or independent academic certification.
+- Adds one III-only lesson l3-currency-management to the existing Derivatives course:13 VI/EN sections,6 original cases,6 defined MathML formulas,18 original lesson-review MCQs including9 numerical,and12 named Concept Library entries. Existing units/IDs/state retained;no root teaching panels or lesson lists in Quiz.
+- Teaches quote direction,exact return versus approximate risk,IPS/overlay/hedge policy,forward funding and residual exposure,FX swap roll,cash collateral,currency strategy comparison/tactical changes,option trade-offs,cross/macro hedges and emerging-market NDF/fixing constraints. Case calculations explicitly distinguish translated value from transferable cash,initial versus terminal notional,covered parity versus a forecast,and zero premium versus zero economic cost.
+- Internal evidence covers9 source-outcome ordinals;verifiedOutcomeMappings remains0. Prior institutional/SWF and QuantII development is retained separately;all11 open work items remain open. Next118 is performance/manager-selection breadth. LevelII2027 source gate and optional Quant/ML deferral remain unchanged.
+- Validation and actual release state follow after checks;publication is not implied by this preparation note.
+
+### Batch 117 validation before integration
+
+- All75 CFA Node test files pass. Four generated artifacts reproduce. Focused tests independently recompute exact translation/carry/straddle/collar returns,forward funding,notional drift,cross-hedge residual variance and NDF fixing basis;they exercise both languages,III-only course/quiz/formula/concept routing,idempotence and retained legacy/institutional/state data.
+- Real Playwright passed two VI/EN reader renders,currency quiz grading and390px fit,all12 named concept dialogs and MathML fraction rendering in Formula Library with zero page runtime errors. Screenshots inspected. Scope is the new lesson and its integration,not full-site/device or academic certification.
+- Linked LevelII2027 media65186 remains unavailable on this retry. All11 review gates stay open. Read-only Research QA still fails the pre-existing navigation-bridge assertion;no Research source/tests were edited and no combined-green claim is made.
