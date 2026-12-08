@@ -93,18 +93,21 @@
     .cfa-ai-context-btn:hover{background:#f1f1f2}
     #cfa-ai-launch{position:fixed;z-index:49;right:20px;bottom:calc(22px + env(safe-area-inset-bottom,0px));box-shadow:0 5px 20px #0002;background:#202124;color:#fff;border-color:#202124;border-radius:999px;padding:12px 19px}
     #cfa-ai-launch:hover{background:#353639}
-    #cfa-ai-dialog{box-sizing:border-box;position:fixed;top:16px;right:16px;bottom:16px;left:auto;margin:0;width:clamp(420px,31.3vw,640px);max-width:calc(100vw - 32px);height:calc(100vh - 32px);height:calc(100dvh - 32px);max-height:calc(100dvh - 32px);border:1px solid #e1e1e3;border-radius:21px;padding:0;background:#fff;color:#202124;font:15px/1.55 Inter,system-ui,sans-serif;box-shadow:-8px 12px 46px #0003;overflow:hidden}
+    #cfa-ai-dialog{box-sizing:border-box;position:fixed;top:16px;right:16px;bottom:16px;left:auto;margin:0;width:clamp(420px,31.3vw,640px);max-width:calc(100vw - 32px);height:calc(100vh - 32px);height:calc(100dvh - 32px);max-height:calc(100dvh - 32px);border:1px solid #e1e1e3;border-radius:21px;padding:0;background:#fff;color:#202124;font:15px/1.55 Inter,system-ui,sans-serif;box-shadow:-8px 12px 46px #0003;overflow:visible}
     #cfa-ai-dialog:not([open]){display:none}
-    #cfa-ai-dialog[open]{animation:cfa-ai-ink-glow 1.6s cubic-bezier(.2,.65,.3,1) both}
-    @keyframes cfa-ai-ink-glow{
-      0%{border-color:#252527;box-shadow:-8px 12px 46px #0003,0 0 0 0 #09090bdd,0 0 4px 0 #09090b66}
-      24%{border-color:#56565a;box-shadow:-8px 12px 46px #0003,0 0 0 2px #09090b66,0 0 12px 4px #09090b44}
-      65%{border-color:#d1d1d4;box-shadow:-8px 12px 46px #0003,0 0 0 8px #09090b12,0 0 22px 8px #09090b12}
-      100%{border-color:#e1e1e3;box-shadow:-8px 12px 46px #0003,0 0 0 12px #09090b00,0 0 28px 12px #09090b00}
+    #cfa-ai-dialog .ai-sparks{position:absolute;inset:0;overflow:visible;pointer-events:none;z-index:2;user-select:none}
+    #cfa-ai-dialog .ai-spark{position:absolute;left:var(--x);top:var(--y);width:var(--size);height:var(--size);opacity:0;background:linear-gradient(140deg,#08090b 16%,#414145 43%,#99999f 49%,#171719 59%,#050506 85%);border-radius:50%;box-shadow:0 0 3px #0b0b0c38;pointer-events:none;will-change:transform,opacity}
+    #cfa-ai-dialog .ai-spark.star{border-radius:0;clip-path:polygon(50% 0%,62% 37%,100% 50%,62% 63%,50% 100%,38% 63%,0 50%,38% 37%);box-shadow:none}
+    #cfa-ai-dialog[open] .ai-spark{animation:cfa-ai-metallic-spark var(--duration) linear var(--delay) infinite both}
+    @keyframes cfa-ai-metallic-spark{
+      0%{opacity:0;transform:translate(-50%,-50%) rotate(var(--turn)) scale(.3)}
+      14%{opacity:var(--alpha);transform:translate(calc(-50% + var(--dx)*.12),calc(-50% + var(--dy)*.12)) rotate(var(--turn)) scale(1)}
+      42%{opacity:var(--alpha);transform:translate(calc(-50% + var(--dx)*.52),calc(-50% + var(--dy)*.52)) rotate(calc(var(--turn) + 32deg)) scale(.8)}
+      78%,100%{opacity:0;transform:translate(calc(-50% + var(--dx)),calc(-50% + var(--dy))) rotate(calc(var(--turn) + 65deg)) scale(.18)}
     }
     #cfa-ai-dialog::backdrop{background:#20212445}
     #cfa-ai-dialog *{box-sizing:border-box}
-    #cfa-ai-dialog .ai-shell{height:100%;display:flex;flex-direction:column;min-height:0}
+    #cfa-ai-dialog .ai-shell{height:100%;display:flex;flex-direction:column;min-height:0;overflow:hidden;border-radius:inherit;background:#fff}
     #cfa-ai-dialog header{flex:none;padding:14px 17px 11px;background:#fff;color:#202124;display:flex;align-items:center;justify-content:space-between;gap:10px}
     #cfa-ai-dialog .ai-row{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
     #cfa-ai-dialog .ai-identity{display:flex;align-items:center;gap:6px;min-width:0}
@@ -162,7 +165,7 @@
     #cfa-ai-dialog #cfa-ai-send,#cfa-ai-dialog #cfa-ai-stop{font-size:12px;min-height:31px;border-radius:999px;padding:6px 12px;white-space:nowrap;flex:none}
     #cfa-ai-dialog [hidden]{display:none!important}
     @media(max-width:640px){#cfa-ai-launch{right:12px;bottom:calc(76px + env(safe-area-inset-bottom,0px))}#cfa-ai-dialog{top:6px;right:6px;bottom:6px;width:calc(100vw - 12px);max-width:unset;height:calc(100dvh - 12px);max-height:unset;border-radius:16px}#cfa-ai-dialog header{padding:12px 11px 10px}#cfa-ai-dialog .ai-title{font-size:18px}#cfa-ai-dialog .ai-status{padding:0 12px 10px}#cfa-ai-dialog .ai-controls{padding:9px 12px}#cfa-ai-dialog .ai-feed{padding:12px}#cfa-ai-dialog footer{padding:10px 12px calc(10px + env(safe-area-inset-bottom,0px))}}
-    @media(prefers-reduced-motion:reduce){#cfa-ai-dialog[open]{animation:none!important}#cfa-ai-dialog *,#cfa-ai-launch{transition:none!important}}
+    @media(prefers-reduced-motion:reduce){#cfa-ai-dialog .ai-sparks{display:none!important}#cfa-ai-dialog *,#cfa-ai-launch{transition:none!important}}
   `;
   document.head.append(style);
   const launch=document.createElement('button');launch.id='cfa-ai-launch';launch.type='button';launch.textContent='✦ CFA AI';document.body.append(launch);
@@ -172,6 +175,29 @@
   <div id="cfa-ai-context" class="ai-row" hidden><div id="cfa-ai-context-name" style="flex:1"></div><button type="button" id="cfa-ai-clearcontext" aria-label="Remove context">×</button></div>
   <div class="ai-feed" id="cfa-ai-feed" role="log" aria-live="off"><section class="ai-message" id="cfa-ai-welcome"><span class="ai-welcome-mark" aria-hidden="true">✦</span><strong id="cfa-ai-intro"></strong><p class="ai-muted" id="cfa-ai-intro-sub"></p><div class="ai-row" id="cfa-ai-chips"></div></section></div>
   <footer><form id="cfa-ai-form"><div class="ai-composer"><textarea id="cfa-ai-input" maxlength="3500" rows="2"></textarea></div><div class="ai-footer-meta"><span class="ai-muted" id="cfa-ai-private"></span><span class="ai-muted" id="cfa-ai-hint"></span><button type="button" id="cfa-ai-stop" hidden></button><button class="ai-primary" type="submit" id="cfa-ai-send" aria-label="Send">Send ↑</button></div></form></footer></div>`;
+  // Decorative edge sparks: CSS-only motion, no animation loop or timers in JS.
+  const sparks=document.createElement('div');
+  sparks.className='ai-sparks';sparks.setAttribute('aria-hidden','true');
+  const edgeCounts=[13,10,7,7]; // left, right, top, bottom
+  let sparkSeed=43;
+  const sparkRand=()=>{sparkSeed=(sparkSeed*1664525+1013904223)>>>0;return sparkSeed/4294967296;};
+  for(let side=0;side<edgeCounts.length;side++){
+    const count=edgeCounts[side];
+    for(let i=0;i<count;i++){
+      const p=document.createElement('span'),star=i%4===0;
+      p.className='ai-spark'+(star?' star':'');
+      const along=(4+(i+.22+sparkRand()*.56)/count*92).toFixed(2)+'%';
+      const sideGap=side===0?12+sparkRand()*18:6+sparkRand()*9;
+      const tangent=(sparkRand()-.5)*15;
+      const dx=side===0?-sideGap:side===1?sideGap:tangent;
+      const dy=side===2?-sideGap:side===3?sideGap:tangent;
+      const duration=2.1+sparkRand()*2.2;
+      const vars={'--x':side===0?'0%':side===1?'100%':along,'--y':side===2?'0%':side===3?'100%':along,'--size':(star?4+sparkRand()*3:1.8+sparkRand()*2.1).toFixed(1)+'px','--dx':dx.toFixed(1)+'px','--dy':dy.toFixed(1)+'px','--turn':(sparkRand()*180).toFixed(0)+'deg','--alpha':(.42+sparkRand()*.4).toFixed(2),'--duration':duration.toFixed(2)+'s','--delay':(-sparkRand()*duration).toFixed(2)+'s'};
+      for(const [k,v] of Object.entries(vars))p.style.setProperty(k,v);
+      sparks.append(p);
+    }
+  }
+  dialog.append(sparks);
   document.body.append(dialog);
   const el=id=>$('#cfa-ai-'+id,dialog), input=el('input'), feed=el('feed'), modelSelect=el('model'), modeSelect=el('mode');
   function setStatus(text){const node=el('status');node.dataset.state=/^●/.test(text)?'ok':/^(Cannot connect|Chưa kết nối|Connection or model error|Lỗi kết nối)/.test(text)?'error':'idle';node.textContent=text.replace(/^●\s*/, '');}
