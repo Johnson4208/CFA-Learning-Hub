@@ -95,6 +95,17 @@
     #cfa-ai-launch:hover{background:#353639}
     #cfa-ai-dialog{box-sizing:border-box;position:fixed;top:16px;right:16px;bottom:16px;left:auto;margin:0;width:clamp(420px,31.3vw,640px);max-width:calc(100vw - 32px);height:calc(100vh - 32px);height:calc(100dvh - 32px);max-height:calc(100dvh - 32px);border:1px solid #e1e1e3;border-radius:21px;padding:0;background:#fff;color:#202124;font:15px/1.55 Inter,system-ui,sans-serif;box-shadow:-8px 12px 46px #0003;overflow:visible}
     #cfa-ai-dialog:not([open]){display:none}
+    #cfa-ai-dialog .ai-flames{position:absolute;inset:0;overflow:visible;pointer-events:none;z-index:0;user-select:none}
+    #cfa-ai-dialog .ai-flame{position:absolute;left:var(--fx);top:var(--fy);width:var(--fw);height:var(--fh);transform-origin:50% 100%;transform:translate(-50%,-100%) rotate(var(--fr));pointer-events:none}
+    #cfa-ai-dialog .ai-flame svg{display:block;width:100%;height:100%;overflow:visible;transform-origin:50% 100%;opacity:0;filter:drop-shadow(0 0 2px #0005)}
+    #cfa-ai-dialog[open] .ai-flame svg{animation:cfa-ai-black-flame var(--ft) ease-in-out var(--fd) infinite both}
+    @keyframes cfa-ai-black-flame{
+      0%,100%{opacity:.58;transform:scale(.94,.71) skewX(-8deg)}
+      21%{opacity:.88;transform:scale(1.06,1.12) skewX(6deg)}
+      47%{opacity:.72;transform:scale(.89,.83) skewX(-3deg)}
+      72%{opacity:.9;transform:scale(1.04,1.02) skewX(10deg)}
+    }
+    @media(max-width:640px){#cfa-ai-dialog .ai-flame{height:min(var(--fh),8px);width:min(var(--fw),32px)}}
     #cfa-ai-dialog .ai-sparks{position:absolute;inset:0;overflow:visible;pointer-events:none;z-index:2;user-select:none}
     #cfa-ai-dialog .ai-spark{position:absolute;left:var(--x);top:var(--y);width:var(--size);height:var(--size);opacity:0;background:linear-gradient(135deg,#030305 0%,#101012 39%,#c6c6cc 49%,#262629 57%,#030305 78%);border-radius:50%;box-shadow:0 0 2px #0007;pointer-events:none;will-change:transform,opacity}
     #cfa-ai-dialog .ai-spark.star{border-radius:0;clip-path:polygon(50% 0%,65% 34%,100% 50%,65% 66%,50% 100%,35% 66%,0 50%,35% 34%);box-shadow:none}
@@ -107,7 +118,7 @@
     }
     #cfa-ai-dialog::backdrop{background:#20212445}
     #cfa-ai-dialog *{box-sizing:border-box}
-    #cfa-ai-dialog .ai-shell{height:100%;display:flex;flex-direction:column;min-height:0;overflow:hidden;border-radius:inherit;background:#fff}
+    #cfa-ai-dialog .ai-shell{position:relative;z-index:1;height:100%;display:flex;flex-direction:column;min-height:0;overflow:hidden;border-radius:inherit;background:#fff}
     #cfa-ai-dialog header{flex:none;padding:14px 17px 11px;background:#fff;color:#202124;display:flex;align-items:center;justify-content:space-between;gap:10px}
     #cfa-ai-dialog .ai-row{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
     #cfa-ai-dialog .ai-identity{display:flex;align-items:center;gap:6px;min-width:0}
@@ -165,7 +176,7 @@
     #cfa-ai-dialog #cfa-ai-send,#cfa-ai-dialog #cfa-ai-stop{font-size:12px;min-height:31px;border-radius:999px;padding:6px 12px;white-space:nowrap;flex:none}
     #cfa-ai-dialog [hidden]{display:none!important}
     @media(max-width:640px){#cfa-ai-launch{right:12px;bottom:calc(76px + env(safe-area-inset-bottom,0px))}#cfa-ai-dialog{top:6px;right:6px;bottom:6px;width:calc(100vw - 12px);max-width:unset;height:calc(100dvh - 12px);max-height:unset;border-radius:16px}#cfa-ai-dialog header{padding:12px 11px 10px}#cfa-ai-dialog .ai-title{font-size:18px}#cfa-ai-dialog .ai-status{padding:0 12px 10px}#cfa-ai-dialog .ai-controls{padding:9px 12px}#cfa-ai-dialog .ai-feed{padding:12px}#cfa-ai-dialog footer{padding:10px 12px calc(10px + env(safe-area-inset-bottom,0px))}}
-    @media(prefers-reduced-motion:reduce){#cfa-ai-dialog .ai-sparks{display:none!important}#cfa-ai-dialog *,#cfa-ai-launch{transition:none!important}}
+    @media(prefers-reduced-motion:reduce){#cfa-ai-dialog .ai-sparks,#cfa-ai-dialog .ai-flames{display:none!important}#cfa-ai-dialog *,#cfa-ai-launch{transition:none!important}}
   `;
   document.head.append(style);
   const launch=document.createElement('button');launch.id='cfa-ai-launch';launch.type='button';launch.textContent='✦ CFA AI';document.body.append(launch);
@@ -197,6 +208,29 @@
       sparks.append(p);
     }
   }
+  // A second, lower decorative layer: soft, continuously flickering black flames.
+  const flames=document.createElement('div');flames.className='ai-flames';flames.setAttribute('aria-hidden','true');
+  const flameShapes=[
+    '<path fill="#101013" d="M16 58C6 58 2 51 4 42c2-9 9-12 8-22 5 5 6 10 5 15 8-7 7-19 3-33 15 12 20 29 16 40-1 8-9 16-20 16Z"/><path fill="#6a6a70" opacity=".42" d="M18 58c-8-4-9-10-6-16 5 3 7 1 9-5 2-6 3-11 2-16 8 11 9 21 5 29-2 5-6 7-10 8Z"/>',
+    '<path fill="#09090b" d="M17 58C7 58 1 51 3 41 5 32 14 29 10 13c9 5 13 13 11 23 9-6 11-19 8-32 10 14 12 30 6 42-4 8-10 12-18 12Z"/><path fill="#66666c" opacity=".38" d="M18 58c-8-5-10-10-6-16 3 4 6 2 9-3 3-5 4-11 5-15 5 10 6 19 2 26-3 5-6 7-10 8Z"/>',
+    '<path fill="#111114" d="M17 58C8 58 0 50 4 40c3-8 9-11 10-22 6 5 5 13 4 17 10-5 12-17 8-32 13 15 14 29 8 43-3 8-10 12-17 12Z"/><path fill="#55555c" opacity=".42" d="M18 58c-9-4-11-11-7-17 4 4 7 3 10-2 4-6 4-12 4-17 7 11 7 21 2 30-2 4-5 6-9 6Z"/>'
+  ];
+  const flameCounts=[18,15,9,9];
+  for(let side=0;side<flameCounts.length;side++){
+    const count=flameCounts[side];
+    for(let i=0;i<count;i++){
+      const f=document.createElement('span');f.className='ai-flame';
+      const along=(3.5+(i+.35+sparkRand()*.30)/count*93).toFixed(2)+'%';
+      const height=side===0?18+sparkRand()*27:9+sparkRand()*7;
+      const width=side<2?30+sparkRand()*27:26+sparkRand()*19;
+      const duration=1.35+sparkRand()*1.55;
+      const vars={'--fx':side===0?'0%':side===1?'100%':along,'--fy':side===2?'0%':side===3?'100%':along,'--fw':width.toFixed(1)+'px','--fh':height.toFixed(1)+'px','--fr':[-90,90,0,180][side]+'deg','--ft':duration.toFixed(2)+'s','--fd':(-sparkRand()*duration).toFixed(2)+'s'};
+      for(const [k,v] of Object.entries(vars))f.style.setProperty(k,v);
+      f.innerHTML='<svg viewBox="0 0 40 58" preserveAspectRatio="none" aria-hidden="true">'+flameShapes[i%flameShapes.length]+'</svg>';
+      flames.append(f);
+    }
+  }
+  dialog.append(flames);
   dialog.append(sparks);
   document.body.append(dialog);
   const el=id=>$('#cfa-ai-'+id,dialog), input=el('input'), feed=el('feed'), modelSelect=el('model'), modeSelect=el('mode');
