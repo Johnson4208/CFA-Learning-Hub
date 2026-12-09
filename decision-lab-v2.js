@@ -238,7 +238,7 @@ function renderLibrary(host){
 }
 function renderKnowledge(def){
  const r=readiness(def);
- return '<div class="dl2-knowledge">'+r.rows.map(x=>'<div><span>'+(x.ok?'✓':'○')+'</span><b>'+esc(tr(x.k.label))+'</b>'+(x.k.aliases?.length?'<button type="button" class="dl2-secondary" data-concept-term="'+esc(x.k.aliases[0])+'">'+esc(tr('Tra cứu|Look up'))+'</button>':'')+'</div>').join('')+'</div><div class="dl2-readiness-large"><strong>'+r.pct+'%</strong><span>'+esc(tr('Case readiness theo tiến độ đã đánh dấu|Case readiness from marked learning progress'))+'</span></div>';
+ return '<div class="dl2-knowledge">'+r.rows.map(x=>'<div><span>'+(x.ok?'✓':'○')+'</span><b>'+esc(tr(x.k.label))+'</b>'+(x.k.aliases?.length?'<button type="button" class="dl2-secondary" data-concept-key="'+esc(x.k.conceptKey||'')+'" data-concept-term="'+esc(x.k.aliases[0])+'">'+esc(tr('Tra cứu|Look up'))+'</button>':'')+'</div>').join('')+'</div><div class="dl2-readiness-large"><strong>'+r.pct+'%</strong><span>'+esc(tr('Case readiness theo tiến độ đã đánh dấu|Case readiness from marked learning progress'))+'</span></div>';
 }
 function openBrief(host,id){
  const def=C.cases[id];if(!def)return;
@@ -250,7 +250,7 @@ function openBrief(host,id){
  lockViewportTop();
  host.innerHTML='<section class="dl2-brief"><div class="dl2-brief-hero"'+heroStyle+'><button class="dl2-back" data-back>← '+esc(tr('Case Library|Case Library'))+'</button><div><span class="dl2-kicker">'+esc(def.company.industry)+'</span><h1>'+esc(tr(def.title))+'</h1><p>'+esc(def.company.name)+'</p><strong>'+esc(tr('Vai trò của bạn|Your role'))+': '+esc(def.company.role)+'</strong></div></div><aside class="dl2-brief-panel"><span class="dl2-kicker">MISSION</span><p class="dl2-mission">'+esc(tr(def.mission))+'</p>'+(dossier.situation?'<div class="dl2-dossier-intro"><h3>'+esc(tr('Bối cảnh công ty|Company situation'))+'</h3><p>'+esc(tr(dossier.situation))+'</p></div>':'')+(snapshot?'<div class="dl2-dossier-grid">'+snapshot+'</div>':'')+'<div class="dl2-start-state">'+universalCards({state:def.initialState},true)+'</div><h3 class="dl2-knowledge-title">'+esc(tr('Kiến thức khuyến nghị|Recommended knowledge'))+'</h3>'+renderKnowledge(def)+'<div class="dl2-brief-actions"><button class="dl2-primary" data-start>'+esc(active?tr('Tiếp tục case|Continue case'):done?tr('Xem Executive Debrief|View Executive Debrief'):tr('Bắt đầu case|Start case'))+'</button>'+(run?'<button class="dl2-secondary" data-restart>'+esc(done?tr('Chơi lại từ đầu|Replay from beginning'):tr('Bắt đầu lại|Restart'))+'</button>':'')+'</div><small>'+Object.keys(def.rounds).length+' '+esc(tr('vòng|rounds'))+' · '+esc(def.estimatedMinutes)+' min</small></aside></section>';
  host.querySelector('[data-back]').onclick=()=>renderLibrary(host);
- host.querySelectorAll('[data-concept-term]').forEach(b=>b.onclick=()=>window.CFA_CONCEPT_LIBRARY?.openTerm(b.dataset.conceptTerm));
+ host.querySelectorAll('[data-concept-term]').forEach(b=>b.onclick=()=>{const lib=window.CFA_CONCEPT_LIBRARY;if(b.dataset.conceptKey&&lib?.openKey(b.dataset.conceptKey))return;lib?.openTerm(b.dataset.conceptTerm)});
  host.querySelector('[data-start]').onclick=()=>done?renderDebrief(host,def,run):startOrResume(host,def);
  host.querySelector('[data-restart]')?.addEventListener('click',()=>{if(confirm(tr('Xóa tiến trình case này và bắt đầu lại?|Delete this case progress and restart?'))){clearRun(id);startOrResume(host,def,true)}});
 }
