@@ -1,6 +1,6 @@
 {
-  "batch": 117,
-  "checkedOn": "2026-12-08",
+  "batch": 118,
+  "checkedOn": "2026-12-09",
   "year": 2027,
   "scope": "Source/module gap register linked to existing Library courses. This is not a complete official outcome map, teaching completion percentage, or independent academic review. Short labels are internal curriculum labels, not official LOS prose.",
   "verifiedOutcomeMappings": 0,
@@ -664,14 +664,37 @@
         "sourceModuleOrdinal": 13,
         "physicalPage": 9,
         "sourceStatus": "module-identified",
-        "teachingStatus": "related-teaching-reconciliation-pending",
+        "teachingStatus": "original-development-internally-reconciled",
         "relatedLessons": [
           {
             "course": "performance",
             "unit": "attribution"
+          },
+          {
+            "course": "performance",
+            "unit": "l3-performance-evaluation"
           }
         ],
-        "verifiedOutcomeMappings": 0
+        "verifiedOutcomeMappings": 0,
+        "internalReconciliation": "curriculum/level3-performance-reconciliation-2027.json",
+        "internalOutcomeOrdinals": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16
+        ]
       },
       {
         "id": "iii-core-manager-diligence",
@@ -682,14 +705,31 @@
         "sourceModuleOrdinal": 14,
         "physicalPage": 10,
         "sourceStatus": "module-identified",
-        "teachingStatus": "related-teaching-reconciliation-pending",
+        "teachingStatus": "original-development-internally-reconciled",
         "relatedLessons": [
           {
             "course": "performance",
             "unit": "manager-selection"
+          },
+          {
+            "course": "performance",
+            "unit": "l3-manager-selection"
           }
         ],
-        "verifiedOutcomeMappings": 0
+        "verifiedOutcomeMappings": 0,
+        "internalReconciliation": "curriculum/level3-performance-reconciliation-2027.json",
+        "internalOutcomeOrdinals": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+        ]
       },
       {
         "id": "iii-core-reporting-standards",
@@ -1385,7 +1425,7 @@
     "asset-allocation": "Ưu tiên đối chiếu đầu vào, ràng buộc và các quyết định phân bổ trong khối hiện có.|Prioritize inputs, constraints and allocation decisions inside this course.",
     "portfolio": "Đã bổ sung bài danh mục tổ chức và case SWF trong khối này, kèm công thức, khái niệm và quiz theo bài. Đối chiếu nguồn là kiểm tra nội bộ; chưa xác nhận đủ Level III.|Institutional portfolio and SWF lessons now sit inside this course, with formulas, concepts and lesson quizzes. Source reconciliation is an author check, not confirmation of complete Level III coverage.",
     "fixed-income": "Phân biệt kiến thức nền trái phiếu, quản lý danh mục trong common core và chiến lược chủ động của pathway.|Separate bond background, common-core portfolio management and pathway-specific active strategies.",
-    "performance": "Đối chiếu quy trình đánh giá, thẩm định manager và chuẩn báo cáo trước khi bổ sung độ sâu.|Reconcile evaluation, manager diligence and reporting before adding further depth.",
+    "performance": "Đã bổ sung hai bài Level III về đánh giá hiệu quả và chọn/giám sát manager, với attribution, benchmark, risk, ratios, due diligence, vehicles và fees. Case, công thức, khái niệm và quiz nằm trong các mục có sẵn. Đối chiếu là nội bộ; GIPS và kiểm định độc lập còn mở.|Two Level III lessons now cover evaluation and manager selection/monitoring: attribution, benchmarks, risk, ratios, diligence, vehicles and fees. Cases, formulas, concepts and quizzes use the existing features. Reconciliation is internal; GIPS and independent review remain open.",
     "derivatives": "Đã bổ sung bài quản lý tỷ giá Level III trong khối này, từ exposure và IPS đến forward/FX swap, option, cross-hedge và NDF, kèm case, công thức, quiz và khái niệm. Đây là đối chiếu nguồn nội bộ; các phần phái sinh khác và kiểm định độc lập còn mở.|The Level III currency-management lesson now covers exposure and IPS through forwards/FX swaps, options, cross-hedges and NDFs, with cases, formulas, quizzes and concepts inside this course. This is author reconciliation; other derivatives areas and independent review remain open.",
     "ethics": "Đối chiếu tình huống theo cấp độ và kiểm soát tại công ty; nhãn Level III chưa chứng minh đủ yêu cầu.|Reconcile level-specific conduct cases and firm controls; a Level III label does not verify complete coverage.",
     "pathways": "Chọn một pathway khi ôn thi. Website vẫn phát triển cả ba; các case giới thiệu hiện có chưa phải ba chương trình chuyên sâu hoàn chỉnh.|Choose one pathway for exam preparation. The Hub will develop all three; current introductory cases are not complete pathway courses."
@@ -1396,10 +1436,9 @@
       "level": "III",
       "course": "performance",
       "groups": [
-        "iii-core-evaluation-process",
-        "iii-core-manager-diligence"
+        "iii-core-reporting-standards"
       ],
-      "action": "Reconcile evaluation/manager-selection outcomes,then develop core worked examples and assessment."
+      "action": "Reconcile common-core GIPS requirements against current official sources;develop original reporting/return/composite/verification examples inside the existing Performance course. Keep compliance claims distinct from teaching examples."
     },
     {
       "rank": 2,

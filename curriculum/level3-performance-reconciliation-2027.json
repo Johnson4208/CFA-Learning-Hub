@@ -1,0 +1,725 @@
+{
+  "batch": 118,
+  "checkedOn": "2026-12-09",
+  "level": "III",
+  "course": "performance",
+  "source": "https://www.cfainstitute.org/sites/default/files/2027leveliii-portfolio-management-pathwaytopicoutline_online.pdf",
+  "scope": "Original teaching and internal source-ordinal evidence for two 2027 common-core modules;not official LOS prose/cases,independent academic review or full Level III/LES coverage.",
+  "sourceInspection": {
+    "year": 2027,
+    "physicalPages": [
+      9,
+      10
+    ],
+    "commonModuleOrdinals": [
+      13,
+      14
+    ],
+    "outcomeCounts": [
+      16,
+      10
+    ],
+    "method": "Read all26 outcome statements in the public2027 common-core outline. Store ordinal locators and original compact labels,not official prose. The2026 refreshers and Stewart2013 fee discussion are identified as background. Numerical cases/contracts are original. Independent academic/full-LES review remains open.",
+    "levelIIRetry": "Linked media/65186/edit remains unavailable on2026-12-09;no2027 LevelII outcome completeness claimed."
+  },
+  "units": [
+    {
+      "id": "l3-performance-evaluation",
+      "title": "Level III · Đánh giá hiệu quả danh mục|Level III · Portfolio performance evaluation",
+      "level": "III",
+      "course": "performance",
+      "sourceModuleOrdinal": 13,
+      "sourcePhysicalPages": [
+        9
+      ],
+      "scopeStatus": "internally-reconciled-review-open",
+      "official2027VerifiedOutcomes": 0,
+      "outcomes": [
+        {
+          "internalId": "internal-2027-iii-m13-o1",
+          "sourceOutcomeOrdinal": 1,
+          "sourcePhysicalPages": [
+            9
+          ],
+          "label": "Three-part evaluation",
+          "sections": [
+            "l3pe-s1"
+          ],
+          "questions": [
+            "l3pe-q01",
+            "l3pe-q02"
+          ],
+          "cases": [
+            "l3pe-c1"
+          ],
+          "formulas": [],
+          "concepts": [
+            "l3pe-evaluation"
+          ],
+          "academic": "not-independently-reviewed",
+          "reviewStatus": "author-reconciled-review-open"
+        },
+        {
+          "internalId": "internal-2027-iii-m13-o2",
+          "sourceOutcomeOrdinal": 2,
+          "sourcePhysicalPages": [
+            9
+          ],
+          "label": "Attribution integrity",
+          "sections": [
+            "l3pe-s2"
+          ],
+          "questions": [
+            "l3pe-q03",
+            "l3pe-q04"
+          ],
+          "cases": [
+            "l3pe-c1"
+          ],
+          "formulas": [
+            "l3pe-f1"
+          ],
+          "concepts": [
+            "l3pe-reconciliation"
+          ],
+          "academic": "not-independently-reviewed",
+          "reviewStatus": "author-reconciled-review-open"
+        },
+        {
+          "internalId": "internal-2027-iii-m13-o3",
+          "sourceOutcomeOrdinal": 3,
+          "sourcePhysicalPages": [
+            9
+          ],
+          "label": "Return/risk and owner layers",
+          "sections": [
+            "l3pe-s3"
+          ],
+          "questions": [
+            "l3pe-q05",
+            "l3pe-q06"
+          ],
+          "cases": [
+            "l3pe-c1"
+          ],
+          "formulas": [],
+          "concepts": [
+            "l3pe-risk",
+            "l3pe-owner"
+          ],
+          "academic": "not-independently-reviewed",
+          "reviewStatus": "author-reconciled-review-open"
+        },
+        {
+          "internalId": "internal-2027-iii-m13-o4",
+          "sourceOutcomeOrdinal": 4,
+          "sourcePhysicalPages": [
+            9
+          ],
+          "label": "Data-method comparison",
+          "sections": [
+            "l3pe-s4"
+          ],
+          "questions": [
+            "l3pe-q07",
+            "l3pe-q08"
+          ],
+          "cases": [
+            "l3pe-c1"
+          ],
+          "formulas": [],
+          "concepts": [
+            "l3pe-data"
+          ],
+          "academic": "not-independently-reviewed",
+          "reviewStatus": "author-reconciled-review-open"
+        },
+        {
+          "internalId": "internal-2027-iii-m13-o5",
+          "sourceOutcomeOrdinal": 5,
+          "sourcePhysicalPages": [
+            9
+          ],
+          "label": "Three-effect return bridge",
+          "sections": [
+            "l3pe-s5"
+          ],
+          "questions": [
+            "l3pe-q09",
+            "l3pe-q10"
+          ],
+          "cases": [
+            "l3pe-c1"
+          ],
+          "formulas": [
+            "l3pe-f1"
+          ],
+          "concepts": [
+            "l3pe-brinson"
+          ],
+          "academic": "not-independently-reviewed",
+          "reviewStatus": "author-reconciled-review-open"
+        },
+        {
+          "internalId": "internal-2027-iii-m13-o6",
+          "sourceOutcomeOrdinal": 6,
+          "sourcePhysicalPages": [
+            9
+          ],
+          "label": "Bond-output interpretation",
+          "sections": [
+            "l3pe-s6"
+          ],
+          "questions": [
+            "l3pe-q11",
+            "l3pe-q12"
+          ],
+          "cases": [
+            "l3pe-c2"
+          ],
+          "formulas": [],
+          "concepts": [
+            "l3pe-reconciliation"
+          ],
+          "academic": "not-independently-reviewed",
+          "reviewStatus": "author-reconciled-review-open"
+        },
+        {
+          "internalId": "internal-2027-iii-m13-o7",
+          "sourceOutcomeOrdinal": 7,
+          "sourcePhysicalPages": [
+            9
+          ],
+          "label": "Risk-model choice",
+          "sections": [
+            "l3pe-s7"
+          ],
+          "questions": [
+            "l3pe-q13",
+            "l3pe-q14"
+          ],
+          "cases": [
+            "l3pe-c2"
+          ],
+          "formulas": [],
+          "concepts": [
+            "l3pe-risk"
+          ],
+          "academic": "not-independently-reviewed",
+          "reviewStatus": "author-reconciled-review-open"
+        },
+        {
+          "internalId": "internal-2027-iii-m13-o8",
+          "sourceOutcomeOrdinal": 8,
+          "sourcePhysicalPages": [
+            9
+          ],
+          "label": "Accountable decision layers",
+          "sections": [
+            "l3pe-s8"
+          ],
+          "questions": [
+            "l3pe-q15",
+            "l3pe-q16"
+          ],
+          "cases": [
+            "l3pe-c1"
+          ],
+          "formulas": [
+            "l3pe-f1"
+          ],
+          "concepts": [
+            "l3pe-owner"
+          ],
+          "academic": "not-independently-reviewed",
+          "reviewStatus": "author-reconciled-review-open"
+        },
+        {
+          "internalId": "internal-2027-iii-m13-o9",
+          "sourceOutcomeOrdinal": 9,
+          "sourcePhysicalPages": [
+            9
+          ],
+          "label": "Commitment-relative benchmark",
+          "sections": [
+            "l3pe-s9"
+          ],
+          "questions": [
+            "l3pe-q17",
+            "l3pe-q18"
+          ],
+          "cases": [
+            "l3pe-c3"
+          ],
+          "formulas": [
+            "l3pe-f6"
+          ],
+          "concepts": [
+            "l3pe-liability"
+          ],
+          "academic": "not-independently-reviewed",
+          "reviewStatus": "author-reconciled-review-open"
+        },
+        {
+          "internalId": "internal-2027-iii-m13-o10",
+          "sourceOutcomeOrdinal": 10,
+          "sourcePhysicalPages": [
+            9
+          ],
+          "label": "Asset benchmark families",
+          "sections": [
+            "l3pe-s10"
+          ],
+          "questions": [
+            "l3pe-q19",
+            "l3pe-q20"
+          ],
+          "cases": [
+            "l3pe-c3"
+          ],
+          "formulas": [],
+          "concepts": [
+            "l3pe-benchmark"
+          ],
+          "academic": "not-independently-reviewed",
+          "reviewStatus": "author-reconciled-review-open"
+        },
+        {
+          "internalId": "internal-2027-iii-m13-o11",
+          "sourceOutcomeOrdinal": 11,
+          "sourcePhysicalPages": [
+            9
+          ],
+          "label": "Benchmark quality tests",
+          "sections": [
+            "l3pe-s10"
+          ],
+          "questions": [
+            "l3pe-q21",
+            "l3pe-q22"
+          ],
+          "cases": [
+            "l3pe-c3"
+          ],
+          "formulas": [],
+          "concepts": [
+            "l3pe-benchmark"
+          ],
+          "academic": "not-independently-reviewed",
+          "reviewStatus": "author-reconciled-review-open"
+        },
+        {
+          "internalId": "internal-2027-iii-m13-o12",
+          "sourceOutcomeOrdinal": 12,
+          "sourcePhysicalPages": [
+            9
+          ],
+          "label": "Mismatch consequences",
+          "sections": [
+            "l3pe-s11"
+          ],
+          "questions": [
+            "l3pe-q23",
+            "l3pe-q24"
+          ],
+          "cases": [
+            "l3pe-c3"
+          ],
+          "formulas": [],
+          "concepts": [
+            "l3pe-benchmark"
+          ],
+          "academic": "not-independently-reviewed",
+          "reviewStatus": "author-reconciled-review-open"
+        },
+        {
+          "internalId": "internal-2027-iii-m13-o13",
+          "sourceOutcomeOrdinal": 13,
+          "sourcePhysicalPages": [
+            9
+          ],
+          "label": "Private/alternative comparison",
+          "sections": [
+            "l3pe-s12"
+          ],
+          "questions": [
+            "l3pe-q25",
+            "l3pe-q26"
+          ],
+          "cases": [
+            "l3pe-c3"
+          ],
+          "formulas": [],
+          "concepts": [
+            "l3pe-alternatives"
+          ],
+          "academic": "not-independently-reviewed",
+          "reviewStatus": "author-reconciled-review-open"
+        },
+        {
+          "internalId": "internal-2027-iii-m13-o14",
+          "sourceOutcomeOrdinal": 14,
+          "sourcePhysicalPages": [
+            9
+          ],
+          "label": "Ratio/path calculations",
+          "sections": [
+            "l3pe-s13",
+            "l3pe-s14"
+          ],
+          "questions": [
+            "l3pe-q27",
+            "l3pe-q28"
+          ],
+          "cases": [
+            "l3pe-c4",
+            "l3pe-c5"
+          ],
+          "formulas": [
+            "l3pe-f2",
+            "l3pe-f3",
+            "l3pe-f4",
+            "l3pe-f5"
+          ],
+          "concepts": [
+            "l3pe-sortino",
+            "l3pe-appraisal",
+            "l3pe-capture"
+          ],
+          "academic": "not-independently-reviewed",
+          "reviewStatus": "author-reconciled-review-open"
+        },
+        {
+          "internalId": "internal-2027-iii-m13-o15",
+          "sourceOutcomeOrdinal": 15,
+          "sourcePhysicalPages": [
+            9
+          ],
+          "label": "Inference limitations",
+          "sections": [
+            "l3pe-s15"
+          ],
+          "questions": [
+            "l3pe-q29",
+            "l3pe-q30"
+          ],
+          "cases": [
+            "l3pe-c4",
+            "l3pe-c5"
+          ],
+          "formulas": [],
+          "concepts": [
+            "l3pe-evaluation",
+            "l3pe-sortino"
+          ],
+          "academic": "not-independently-reviewed",
+          "reviewStatus": "author-reconciled-review-open"
+        },
+        {
+          "internalId": "internal-2027-iii-m13-o16",
+          "sourceOutcomeOrdinal": 16,
+          "sourcePhysicalPages": [
+            9
+          ],
+          "label": "Conditional skill assessment",
+          "sections": [
+            "l3pe-s16"
+          ],
+          "questions": [
+            "l3pe-q31",
+            "l3pe-q32"
+          ],
+          "cases": [
+            "l3pe-c1",
+            "l3pe-c2"
+          ],
+          "formulas": [],
+          "concepts": [
+            "l3pe-evaluation"
+          ],
+          "academic": "not-independently-reviewed",
+          "reviewStatus": "author-reconciled-review-open"
+        }
+      ],
+      "counts": {
+        "sections": 16,
+        "formulas": 6,
+        "cases": 5,
+        "questions": 32,
+        "numericalQuestions": 12
+      }
+    },
+    {
+      "id": "l3-manager-selection",
+      "title": "Level III · Lựa chọn và giám sát nhà quản lý|Level III · Manager selection and monitoring",
+      "level": "III",
+      "course": "performance",
+      "sourceModuleOrdinal": 14,
+      "sourcePhysicalPages": [
+        10
+      ],
+      "scopeStatus": "internally-reconciled-review-open",
+      "official2027VerifiedOutcomes": 0,
+      "outcomes": [
+        {
+          "internalId": "internal-2027-iii-m14-o1",
+          "sourceOutcomeOrdinal": 1,
+          "sourcePhysicalPages": [
+            10
+          ],
+          "label": "Mandate and diligence gates",
+          "sections": [
+            "l3ms-s1",
+            "l3ms-s2"
+          ],
+          "questions": [
+            "l3ms-q01",
+            "l3ms-q02"
+          ],
+          "cases": [
+            "l3ms-c1"
+          ],
+          "formulas": [],
+          "concepts": [
+            "l3ms-diligence"
+          ],
+          "academic": "not-independently-reviewed",
+          "reviewStatus": "author-reconciled-review-open"
+        },
+        {
+          "internalId": "internal-2027-iii-m14-o2",
+          "sourceOutcomeOrdinal": 2,
+          "sourcePhysicalPages": [
+            10
+          ],
+          "label": "Null-based decision errors",
+          "sections": [
+            "l3ms-s3"
+          ],
+          "questions": [
+            "l3ms-q03",
+            "l3ms-q04"
+          ],
+          "cases": [
+            "l3ms-c2"
+          ],
+          "formulas": [],
+          "concepts": [
+            "l3ms-errors"
+          ],
+          "academic": "not-independently-reviewed",
+          "reviewStatus": "author-reconciled-review-open"
+        },
+        {
+          "internalId": "internal-2027-iii-m14-o3",
+          "sourceOutcomeOrdinal": 3,
+          "sourcePhysicalPages": [
+            10
+          ],
+          "label": "Style evidence comparison",
+          "sections": [
+            "l3ms-s4"
+          ],
+          "questions": [
+            "l3ms-q05",
+            "l3ms-q06"
+          ],
+          "cases": [
+            "l3ms-c1"
+          ],
+          "formulas": [],
+          "concepts": [
+            "l3ms-style"
+          ],
+          "academic": "not-independently-reviewed",
+          "reviewStatus": "author-reconciled-review-open"
+        },
+        {
+          "internalId": "internal-2027-iii-m14-o4",
+          "sourceOutcomeOrdinal": 4,
+          "sourcePhysicalPages": [
+            10
+          ],
+          "label": "Conditional path diagnostics",
+          "sections": [
+            "l3ms-s5"
+          ],
+          "questions": [
+            "l3ms-q07",
+            "l3ms-q08"
+          ],
+          "cases": [
+            "l3pe-c5"
+          ],
+          "formulas": [],
+          "concepts": [
+            "l3ms-monitoring"
+          ],
+          "academic": "not-independently-reviewed",
+          "reviewStatus": "author-reconciled-review-open"
+        },
+        {
+          "internalId": "internal-2027-iii-m14-o5",
+          "sourceOutcomeOrdinal": 5,
+          "sourcePhysicalPages": [
+            10
+          ],
+          "label": "Philosophy/process/capacity",
+          "sections": [
+            "l3ms-s6"
+          ],
+          "questions": [
+            "l3ms-q09",
+            "l3ms-q10"
+          ],
+          "cases": [
+            "l3ms-c1"
+          ],
+          "formulas": [],
+          "concepts": [
+            "l3ms-process"
+          ],
+          "academic": "not-independently-reviewed",
+          "reviewStatus": "author-reconciled-review-open"
+        },
+        {
+          "internalId": "internal-2027-iii-m14-o6",
+          "sourceOutcomeOrdinal": 6,
+          "sourcePhysicalPages": [
+            10
+          ],
+          "label": "Behavioral team safeguards",
+          "sections": [
+            "l3ms-s7"
+          ],
+          "questions": [
+            "l3ms-q11",
+            "l3ms-q12"
+          ],
+          "cases": [
+            "l3ms-c2"
+          ],
+          "formulas": [],
+          "concepts": [
+            "l3ms-monitoring"
+          ],
+          "academic": "not-independently-reviewed",
+          "reviewStatus": "author-reconciled-review-open"
+        },
+        {
+          "internalId": "internal-2027-iii-m14-o7",
+          "sourceOutcomeOrdinal": 7,
+          "sourcePhysicalPages": [
+            10
+          ],
+          "label": "Vehicle economics and fit",
+          "sections": [
+            "l3ms-s8"
+          ],
+          "questions": [
+            "l3ms-q13",
+            "l3ms-q14"
+          ],
+          "cases": [
+            "l3ms-c3"
+          ],
+          "formulas": [
+            "l3ms-f2"
+          ],
+          "concepts": [
+            "l3ms-vehicle"
+          ],
+          "academic": "not-independently-reviewed",
+          "reviewStatus": "author-reconciled-review-open"
+        },
+        {
+          "internalId": "internal-2027-iii-m14-o8",
+          "sourceOutcomeOrdinal": 8,
+          "sourcePhysicalPages": [
+            10
+          ],
+          "label": "Contract rights and liquidity",
+          "sections": [
+            "l3ms-s9"
+          ],
+          "questions": [
+            "l3ms-q15",
+            "l3ms-q16"
+          ],
+          "cases": [
+            "l3ms-c3"
+          ],
+          "formulas": [],
+          "concepts": [
+            "l3ms-contract"
+          ],
+          "academic": "not-independently-reviewed",
+          "reviewStatus": "author-reconciled-review-open"
+        },
+        {
+          "internalId": "internal-2027-iii-m14-o9",
+          "sourceOutcomeOrdinal": 9,
+          "sourcePhysicalPages": [
+            10
+          ],
+          "label": "Three fee shapes",
+          "sections": [
+            "l3ms-s10"
+          ],
+          "questions": [
+            "l3ms-q17",
+            "l3ms-q18"
+          ],
+          "cases": [
+            "l3ms-c4"
+          ],
+          "formulas": [
+            "l3ms-f1"
+          ],
+          "concepts": [
+            "l3ms-contract"
+          ],
+          "academic": "not-independently-reviewed",
+          "reviewStatus": "author-reconciled-review-open"
+        },
+        {
+          "internalId": "internal-2027-iii-m14-o10",
+          "sourceOutcomeOrdinal": 10,
+          "sourcePhysicalPages": [
+            10
+          ],
+          "label": "Fee-order and recovery calculations",
+          "sections": [
+            "l3ms-s10",
+            "l3ms-s11"
+          ],
+          "questions": [
+            "l3ms-q19",
+            "l3ms-q20"
+          ],
+          "cases": [
+            "l3ms-c4",
+            "l3ms-c5"
+          ],
+          "formulas": [
+            "l3ms-f1",
+            "l3ms-f3"
+          ],
+          "concepts": [
+            "l3ms-contract",
+            "l3ms-hwm"
+          ],
+          "academic": "not-independently-reviewed",
+          "reviewStatus": "author-reconciled-review-open"
+        }
+      ],
+      "counts": {
+        "sections": 11,
+        "formulas": 3,
+        "cases": 5,
+        "questions": 20,
+        "numericalQuestions": 7
+      }
+    }
+  ]
+}

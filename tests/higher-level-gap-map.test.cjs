@@ -1,7 +1,7 @@
 const assert=require('node:assert/strict'),fs=require('node:fs'),vm=require('node:vm'),cp=require('node:child_process');
 const read=p=>fs.readFileSync(p,'utf8'),d=JSON.parse(read('curriculum/higher-level-gap-map-2027.json'));
 const c={console,window:null,state:{lang:'en',notes:[{text:'retain'}],deepCourseCompleted:['deep|portfolio|ips']},document:{documentElement:{lang:'en'}}};c.window=c;vm.createContext(c);const load=f=>vm.runInContext(read(f),c,{filename:f});
-for(const f of ['course-textbook.js','core-depth.js','concept-depth.js','level2-regression-foundations.js','level2-logistic-influence.js','level2-time-series.js','level2-machine-learning.js','learning-priority.js','level3-institutional-swf.js','level3-currency-management.js','deep-course.js'])load(f);
+for(const f of ['course-textbook.js','core-depth.js','concept-depth.js','level2-regression-foundations.js','level2-logistic-influence.js','level2-time-series.js','level2-machine-learning.js','learning-priority.js','level3-institutional-swf.js','level3-currency-management.js','level3-performance-selection.js','deep-course.js'])load(f);
 const before=JSON.stringify({state:c.state,chapters:c.CFA_TEXTBOOK.chapters,courses:c.CFA_CONCEPT_COURSES});
 load('curriculum-gap-guidance.js');load('study-organizer.js');
 assert.equal(d.verifiedOutcomeMappings,0);assert.equal(d.levelII.topics.length,10);
