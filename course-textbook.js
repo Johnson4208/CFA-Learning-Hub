@@ -10972,5 +10972,19 @@
   }
   valuationChapter13.sections.push(B('Dòng tiền tự do và giá trị cuối kỳ|Free cash flow and terminal value','FCFF = NOPAT + D&A − CapEx − tăng vốn lưu động hoạt động, theo định nghĩa nhất quán. FCFE = FCFF − lãi sau thuế + vay ròng trong mô hình đơn giản. Giá trị cuối kỳ tại năm n = FCFF năm n+1 / (WACC − g), với WACC > g và giả định ổn định. Vốn hóa = giá thị trường mỗi cổ phần × số cổ phần lưu hành. Nợ ròng thường là nợ trừ tiền theo định nghĩa công ty; không mặc định mọi tiền đều dư thừa.','FCFF = NOPAT + D&A − CapEx − increase in operating working capital on consistent definitions. FCFE = FCFF − after-tax interest + net borrowing in a simplified model. Terminal value at year n = year n+1 FCFF / (WACC − g), with WACC > g and stable assumptions. Market cap = market price per share × shares outstanding. Net debt commonly means debt less cash under company definitions; not all cash is necessarily excess.'));
   valuationChapter13.sections.push(B('Bài tập định giá tích hợp|Integrated valuation case','FCFF cuối năm 1 là 20, cuối năm 2 là 22; từ năm 3 tăng ổn định 2% mỗi năm, WACC 10%. TV cuối năm 2 = 22,44/0,08 = 280,5. EV = 20/1,1 + (22+280,5)/1,21 = 268,18. Nợ 80, tiền dư thừa 20, không có điều chỉnh khác: equity 208,18; 10 triệu cổ phần: 20,82 mỗi cổ phần nếu số liệu là triệu.','End-year-one FCFF 20, end-year-two FCFF 22; stable growth 2% from year three, WACC 10%. End-year-two TV = 22.44/0.08 = 280.5. EV = 20/1.1 + (22+280.5)/1.21 = 268.18. Debt 80, excess cash 20, no other adjustments: equity 208.18; ten million shares: 20.82 per share if amounts are in millions.'));
+  // Stable business hierarchy keys are independent of the displayed language.
+  const businessParentKeys={
+    'business-model':['Equity, shares and shareholders','Three separate classifications','Shareholder, stakeholder and creditor','From ownership to operations'],
+    'unit-economics':['Freemium, usage and consumables','Franchise and licensing'],
+    'industry-moat':['Group structure and value chain','Strategy and advantage'],
+    'operating-leverage':['Operating and financial leverage'],
+    'business-memo':['From earnings to value']
+  };
+  for(const [unit,keys] of Object.entries(businessParentKeys)){
+    for(const part of chapters['business-foundations'][unit].sections){
+      const key=part.title.split('|').pop();
+      if(keys.includes(key))part.businessHierarchyKey=key;
+    }
+  }
   window.CFA_TEXTBOOK={chapters,sources,formulas,formatEquation};
 })();
