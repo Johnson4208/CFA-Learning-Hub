@@ -1803,3 +1803,15 @@
 .dl2-brief-wide .dl2-wide-status .dl2-brief-actions{display:grid!important;grid-template-columns:minmax(0,1fr)!important;gap:8px!important}
 @media(max-width:900px){.dl2-brief-wide .dl2-wide-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.dl2-brief-wide .dl2-wide-status{grid-column:1/-1}}
 @media(max-width:600px){.dl2-brief-wide .dl2-brief-hero{height:auto!important;min-height:480px!important;flex-direction:column;justify-content:flex-end;align-items:stretch!important;padding:20px!important;gap:12px}.dl2-brief-wide .dl2-wide-title{max-width:100%}.dl2-brief-wide .dl2-wide-mission{width:100%;min-width:0;max-width:none}.dl2-brief-wide .dl2-wide-grid{grid-template-columns:minmax(0,1fr)}}
+
+
+/* Panoramic brief: prevent flex compression and preserve full metric labels. */
+.dl2-root.dl2-active .dl2-brief-wide>.dl2-wide-grid{flex:0 0 auto;min-width:0;width:100%;box-sizing:border-box}
+.dl2-brief-wide .dl2-wide-card .dl2-start-state{grid-template-columns:repeat(2,minmax(0,1fr))!important}
+.dl2-brief-wide .dl2-wide-card .dl2-start-state strong{white-space:normal!important;overflow:visible!important;text-overflow:clip!important;overflow-wrap:anywhere}
+.dl2-brief-wide .dl2-wide-card .dl2-dossier-grid small{font-size:9px!important;line-height:1.3!important;overflow-wrap:anywhere}
+.dl2-brief-wide .dl2-wide-card .dl2-dossier-grid strong{font-size:13px!important}
+.dl2-brief-wide .dl2-wide-status .dl2-readiness-large span{font-size:11px!important;line-height:1.4!important}
+.dl2-brief-wide .dl2-wide-status .dl2-brief-actions button{white-space:normal!important;line-height:1.3!important;min-height:38px!important}
+.dl2-brief-wide .dl2-wide-mission{max-height:calc(100% - 60px);overflow:auto;overscroll-behavior:contain}
+@media(max-width:600px){.dl2-root.dl2-active .dl2-brief-wide .dl2-brief-hero{height:auto!important;min-height:480px!important;padding-top:70px!important}.dl2-brief-wide .dl2-wide-mission{max-height:none;overflow:visible}.dl2-brief-wide .dl2-wide-status{grid-column:auto}}
