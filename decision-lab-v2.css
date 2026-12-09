@@ -1762,3 +1762,16 @@
 
 /* Case classification controls */
 .dl2-type-filters{display:flex;align-items:center;gap:3px;border:1px solid #deddd8;border-radius:999px;padding:3px;flex-wrap:wrap}.dl2-type-filters button{border:0;background:transparent;color:inherit;font:inherit;font-size:12px;padding:6px 10px;border-radius:999px;cursor:pointer;white-space:nowrap}.dl2-type-filters button[aria-pressed=true]{background:#e9e8e3;font-weight:600}.dl2-case-kind{padding:9px 12px;font-size:10px;letter-spacing:.06em;text-transform:uppercase;color:#626c78}.dl2-case-kind.historical{color:#8b692e}.dl2-case-search{flex-wrap:wrap}.dl2-search-box{min-width:180px;flex:1}.dl2-search-count{order:3}@media(max-width:600px){.dl2-type-filters{width:100%;justify-content:center}}
+
+
+/* Case brief readability and floating launcher clearance */
+.dl2-active .dl2-brief-panel .dl2-knowledge{grid-template-columns:minmax(0,1fr)!important;gap:5px!important}
+.dl2-active .dl2-brief-panel .dl2-knowledge>div{display:grid!important;grid-template-columns:12px minmax(0,1fr) auto!important;align-items:center!important;gap:8px!important;font-size:12px!important}
+.dl2-active .dl2-brief-panel .dl2-knowledge>div b{white-space:normal!important;overflow:visible!important;text-overflow:clip!important;overflow-wrap:anywhere;line-height:1.35}
+.dl2-active .dl2-brief-panel .dl2-knowledge .dl2-secondary{min-width:76px!important;min-height:32px!important;padding:6px 10px!important;white-space:nowrap!important;font-size:11px!important;line-height:1.2!important}
+.dl2-active .dl2-brief-panel .dl2-dossier-grid>div:only-child{grid-column:1/-1}
+.dl2-root .dl2-brief-panel .dl2-dossier-intro{min-height:0!important}
+.dl2-active .dl2-brief-panel .dl2-mission{line-height:1.5!important}
+.dl2-active .dl2-brief-panel{padding-bottom:88px!important;box-sizing:border-box!important}
+.dl2-active .dl2-brief-panel .dl2-brief-actions{grid-template-columns:minmax(0,1fr)!important}
+@media(min-width:600px){.dl2-active .dl2-brief-panel .dl2-brief-actions:has([data-restart]){grid-template-columns:minmax(0,1fr) auto!important}}
