@@ -1159,7 +1159,7 @@
     for(const [parentTitle,groupTitle,patterns] of hierarchy){
       const parent=sectionEntries.find(({part})=>part.businessHierarchyKey===parentTitle);
       if(!parent)continue;
-      const children=sectionEntries.filter(({part,i})=>i!==parent.i&&!childIndexes.has(i)&&patterns.some(pattern=>part.title.split('|').pop().toLowerCase().startsWith(pattern.toLowerCase())));
+      const children=sectionEntries.filter(({part,i})=>i!==parent.i&&!childIndexes.has(i)&&(part.businessParentKey?part.businessParentKey===parentTitle:patterns.some(pattern=>part.title.split('|').pop().toLowerCase().startsWith(pattern.toLowerCase()))));
       if(!children.length)continue;
       children.forEach(({i})=>childIndexes.add(i));
       if(!childGroups.has(parent.i))childGroups.set(parent.i,[]);
