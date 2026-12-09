@@ -1,6 +1,6 @@
 {
-  "batch": 117,
-  "checkedOn": "2026-12-08",
+  "batch": 118,
+  "checkedOn": "2026-12-09",
   "year": 2027,
   "scope": "Internal development inventory and unresolved-source register. Not an exam-readiness score, independent academic validation, or a complete official LOS map.",
   "counts": {
@@ -42,6 +42,17 @@
     "numericalQuestions": 9,
     "concepts": 12,
     "internallyReconciledSourceOutcomeOrdinals": 9,
+    "independentlyReviewedOutcomes": 0
+  },
+  "performanceDevelopment": {
+    "units": 2,
+    "sections": 27,
+    "formulas": 9,
+    "cases": 10,
+    "questions": 52,
+    "numericalQuestions": 19,
+    "concepts": 20,
+    "internallyReconciledSourceOutcomeOrdinals": 26,
     "independentlyReviewedOutcomes": 0
   },
   "topics": [
@@ -259,8 +270,8 @@
     }
   ],
   "nextBatch": {
-    "number": 118,
-    "focus": "Reconcile LevelIII performance evaluation and manager-selection common-core outcomes,then develop original core teaching,concepts and questions inside Performance;keep the LevelII FSA2027 source-access gate open.",
+    "number": 119,
+    "focus": "Reconcile LevelIII GIPS common-core reporting,return/composite and verification requirements,then develop original examples and practice inside Performance;keep LevelII2027 FSA source access open.",
     "policy": "Coverage first. Retain all completed development and IDs. Do not treat shared legacy level labels as dedicated coverage. Reconcile concepts and quiz placement with each delivery;optional depth stays deferred until core gaps are addressed."
   }
 }

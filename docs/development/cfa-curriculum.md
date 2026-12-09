@@ -1,17 +1,18 @@
 # CFA Curriculum development checkpoint
 
-Updated: 8 December 2026. Role: CFA Curriculum Developer.
+Updated: 9 December 2026. Role: CFA Curriculum Developer.
 
 ## Current direction · supersedes historical next-batch notes
 
-- Lesson Review was deployed through PR29 at57fb422;retain all subsequent independent quiz,formula,design,imagery and chatbox changes. Batch117 continues core currency development from the current official master tree.
+- Lesson Review was deployed through PR29 at57fb422;retain all subsequent independent quiz,formula,design,imagery and chatbox changes. Batch118 continues performance/manager core development from the current official master tree.
 
 - Batch116 adds two III-only common-core lessons inside Portfolio:institutional mandates and the original SWF risk case. Source/outcome reconciliation is authored evidence,not independent review or a full-LevelIII completion claim. Actual release state is recorded at the end of this checkpoint.
 - Preserve completed Batches100–113:four original LevelII Quantitative units,76 sections,88 formulas,44 cases,160 questions including112 numerical. Keep stable IDs,notes,completion and quiz data.
 - Practice Quiz owns questions,grading and explanations. Lesson/outcome navigation belongs inside existing Library courses;no separate learning-content piles on quiz pages.
 - Named Concept Library entries now synchronize recent concepts in addition to automatic section indexing;classify recent teaching as CFA core,application or optional extension with explicit2026 reference/2027 mapping pending. This is not a verified whole-course classification.
 - Batch117 adds the III-only currency-management common-core lesson inside Derivatives with internal source-ordinal evidence,formulas,cases,lesson questions and named concepts.
-- NextBatch118:reconcile and develop LevelIII performance evaluation and manager selection inside Performance. LevelII2027 FSA source access remains an open gate. Further Quant/ML EDA/algorithm depth remains deferred. No revised completion-count estimate.
+- Batch118 develops two III-only performance/manager lessons inside Performance with26 internally reconciled source-outcome ordinals. Independent academic/full-LevelIII review remains open.
+- NextBatch119:reconcile common-core GIPS reporting/return/composite/verification requirements inside Performance. LevelII2027 FSA source access remains an open gate. Further Quant/ML EDA/algorithm depth remains deferred. No revised completion-count estimate.
 
 ## Project Identity
 
@@ -434,3 +435,17 @@ User's latest clarification: keep the assigned role and operate in sync with the
 - Navigation QA48042021152 failed at the existing Run node research/qa.test.cjs preflight (navigation bridge),as on the previous baseline. Research code/tests,Decision Lab,shared renderers and their independent checkpoints are unchanged.
 - Next118:common-core performance evaluation and manager-selection reconciliation/original teaching inside Performance. Institutional/SWF,QuantII and currency development are retained separately;all11 review gates,LevelII2027 source access and independent academic/full-LES review remain open. Further optional Quant/ML depth remains deferred.
 - This release-state record is a feature-branch checkpoint for recovery and next integration,not a second website deployment. Worktree remains cfa-batch116 on work/cfa-batch116;the shared cfa-current checkout is another developer’s branch. Local tested content backup:checkpoint/cfa-b117-content-a6c6653.
+
+## Batch 118 · Performance evaluation and manager selection · 9 December 2026
+
+- Rechecked GitHub master443540d and fetched the owned CFA branch0e4795d before editing. Isolated worktree cfa-batch116/work/cfa-batch116 retains the prior release checkpoint. No changes to the shared checkout,Research,Decision Lab,their checkpoints,or independent renderers/design/chatbox.
+- Read all16 evaluation and10 manager-selection outcomes in the official2027III common-core outline,physical pages9–10,source-module ordinals13/14. Retain original compact labels/ordinal evidence,not official LOS prose/cases. The2026 public refreshers and Stewart2013 fee discussion (printed68/physical84) are background. Linked LevelII2027 media65186 remains unavailable on this retry.
+- Adds l3-performance-evaluation and l3-manager-selection to existing Performance:27 VI/EN sections,10 original cases,9 defined MathML formulas,52 original lesson-review MCQs including19 numerical,and20 named concepts. Existing unit IDs/order/state,quiz/concept/formula renderers and navigation are retained. No teaching lists added to Practice Quiz or root Library panels.
+- Cases reconcile Brinson–Fachler active1.5 points as0.4/0.8/0.3,owner0.4/within1.1 without double-counting;bond output totals0.5%;positive asset return can reduce funding;Sortino uses all observations;appraisal uses residual risk;capture uses matched geometric subsets;drawdown depth differs from recovery duration. Manager cases cover diligence,errors with explicit H0,style/capacity,bias,vehicle/contract fit and fee ordering/symmetry/HWM. Fictional contracts specify bases,flows,crystallization,hurdles and caps rather than imply universal terms/law.
+- Internally reconciles26 source-outcome ordinals but verifiedOutcomeMappings remains0;all11 open work items remain open. Prior QuantII,institutional/SWF and currency development are retained separately. Next119:GIPS breadth;optional Quant/ML depth remains deferred. Validation and actual release state follow after checks.
+
+### Batch 118 validation before integration
+
+- All76 CFA Node test files pass;four generated artifacts reproduce. Focused checks independently calculate the Brinson/owner bridge,bond sums,funding,Sortino/appraisal,capture,drawdown/recovery,vehicle cost scale and fee/HWM ordering. Boundary/sign/subset checks distinguish empty capture samples,negative capture,full-sample downside denominator and open recovery episodes. Data/state/idempotence/source-ordinal and four bilingual reader/III-only route checks pass.
+- Playwright passed all four VI/EN new-reader renders,both32/20-question lesson banks and grading,390px quiz fit,all20 named concept dialogs,Formula Library fractions and all9 formulas as well-formed MathML XML;zero page runtime errors. Screenshots inspected. These are scoped automated/interactive checks,not independent academic,full-device or whole-course certification.
+- Read-only Research QA still fails the existing navigation-bridge assertion,as previously recorded;protected Research/Decision Lab source/tests and shared renderer/design files are unchanged. No combined-green claim. Publication pending until the actual release record below.
