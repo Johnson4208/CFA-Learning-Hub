@@ -1759,3 +1759,6 @@
 .dl2-search-count{flex:none;color:#71717a;font-size:11px}
 .dl2-search-empty{grid-column:1/-1;padding:36px 16px;border:1px dashed #d4d4d8;border-radius:10px;color:#71717a;text-align:center;font-size:13px}
 @media(max-width:600px){.dl2-case-search{align-items:stretch;flex-direction:column;gap:7px;padding-top:13px}.dl2-search-box{width:100%}.dl2-search-count{text-align:right}}
+
+/* Case classification controls */
+.dl2-type-filters{display:flex;align-items:center;gap:3px;border:1px solid #deddd8;border-radius:999px;padding:3px;flex-wrap:wrap}.dl2-type-filters button{border:0;background:transparent;color:inherit;font:inherit;font-size:12px;padding:6px 10px;border-radius:999px;cursor:pointer;white-space:nowrap}.dl2-type-filters button[aria-pressed=true]{background:#e9e8e3;font-weight:600}.dl2-case-kind{padding:9px 12px;font-size:10px;letter-spacing:.06em;text-transform:uppercase;color:#626c78}.dl2-case-kind.historical{color:#8b692e}.dl2-case-search{flex-wrap:wrap}.dl2-search-box{min-width:180px;flex:1}.dl2-search-count{order:3}@media(max-width:600px){.dl2-type-filters{width:100%;justify-content:center}}
