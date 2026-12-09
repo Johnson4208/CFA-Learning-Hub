@@ -1838,3 +1838,25 @@
 .dl2-brief-wide .dl2-wide-status .dl2-brief-actions button{min-height:30px!important;padding:5px 8px!important}
 .dl2-brief-wide .dl2-wide-status{padding-bottom:52px}
 }
+
+
+/* Refined editorial briefing — restrained monochrome surfaces. */
+.dl2-brief-wide .dl2-wide-card{border:1px solid #e5e5e7;border-radius:10px;background:#fff;box-shadow:0 1px 3px #18181b05}
+.dl2-brief-wide .dl2-wide-card>h3{font-weight:600;letter-spacing:.055em;color:#52525b}
+.dl2-brief-wide .dl2-wide-card .dl2-start-state>.dl2-state-card{display:grid!important;grid-template-columns:24px minmax(0,1fr)!important;align-items:center!important;column-gap:8px!important;text-align:left!important}
+.dl2-brief-wide .dl2-wide-card .dl2-start-state .dl2-metric-copy{min-width:0}
+.dl2-brief-wide .dl2-wide-card .dl2-start-state small{font-size:9px!important;line-height:1.2!important}
+.dl2-brief-wide .dl2-wide-card .dl2-start-state>.dl2-state-card,.dl2-brief-wide .dl2-dossier-grid>div{background:#fafafa;border:1px solid #e9e9eb;border-radius:6px}
+.dl2-brief-wide .dl2-wide-card .dl2-knowledge>div{border-bottom:1px solid #f0f0f1}
+.dl2-brief-wide .dl2-wide-card .dl2-knowledge>div:last-child{border-bottom:0}
+.dl2-brief-wide .dl2-wide-card .dl2-knowledge button{border:1px solid #e2e2e5!important;border-radius:6px!important;background:#fff!important;font-weight:500!important}
+.dl2-brief-wide .dl2-wide-mission{background:rgba(24,24,27,.58);border-color:#ffffff24;backdrop-filter:blur(16px);box-shadow:0 8px 24px #0002}
+.dl2-brief-wide .dl2-wide-title h1{font-weight:500;letter-spacing:-.035em}
+.dl2-brief-wide .dl2-wide-status .dl2-readiness-large strong{border-width:3px;border-color:#e9e9eb}
+@media(min-width:1000px) and (min-height:600px){
+.dl2-root.dl2-active .dl2-brief.dl2-brief-wide{gap:12px!important}
+.dl2-root.dl2-active .dl2-brief-wide>.dl2-wide-grid{gap:12px}
+.dl2-brief-wide .dl2-wide-card .dl2-start-state>.dl2-state-card{min-height:38px!important;padding:5px 9px!important}
+.dl2-brief-wide .dl2-wide-card .dl2-knowledge>div{padding:5px 0!important}
+.dl2-brief-wide .dl2-wide-status .dl2-brief-actions button{min-height:32px!important;border-radius:6px!important}
+}
