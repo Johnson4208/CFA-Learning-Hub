@@ -1775,3 +1775,31 @@
 .dl2-active .dl2-brief-panel{padding-bottom:88px!important;box-sizing:border-box!important}
 .dl2-active .dl2-brief-panel .dl2-brief-actions{grid-template-columns:minmax(0,1fr)!important}
 @media(min-width:600px){.dl2-active .dl2-brief-panel .dl2-brief-actions:has([data-restart]){grid-template-columns:minmax(0,1fr) auto!important}}
+
+
+/* Shared panoramic case briefing */
+.dl2-root.dl2-active .dl2-brief.dl2-brief-wide{display:flex!important;flex-direction:column!important;gap:16px!important;background:#fafafa!important;border:0!important;border-radius:0!important;overflow:auto!important;padding:0 0 80px!important;box-sizing:border-box!important;scrollbar-width:thin}
+.dl2-brief-wide .dl2-brief-hero{flex:none!important;height:clamp(340px,52vh,580px)!important;min-height:340px!important;border-radius:12px;overflow:hidden;display:flex!important;justify-content:space-between;align-items:flex-end!important;gap:24px;padding:30px!important;box-sizing:border-box}
+.dl2-brief-wide .dl2-wide-title{max-width:58%;min-width:0}
+.dl2-brief-wide .dl2-wide-title h1{font-size:clamp(34px,4.3vw,68px);line-height:1.04;overflow-wrap:anywhere}
+.dl2-brief-wide .dl2-wide-title p{margin:8px 0 0}
+.dl2-brief-wide .dl2-wide-mission{align-self:center;width:30%;min-width:250px;max-width:460px;box-sizing:border-box;padding:18px;border:1px solid #ffffff30;border-radius:12px;background:rgba(20,20,24,.65);backdrop-filter:blur(12px);color:#fff}
+.dl2-brief-wide .dl2-wide-mission .dl2-kicker{color:#ddd}
+.dl2-brief-wide .dl2-wide-mission .dl2-mission{color:#fff;font-size:13px!important;line-height:1.5!important;margin:8px 0!important}
+.dl2-brief-wide .dl2-wide-mission .dl2-dossier-intro{background:none;border:0;border-top:1px solid #ffffff25;border-radius:0;padding:12px 0 0!important;min-height:0!important}
+.dl2-brief-wide .dl2-wide-mission .dl2-dossier-intro h3,.dl2-brief-wide .dl2-wide-mission .dl2-dossier-intro p{color:#fff;font-size:12px!important;line-height:1.5!important}
+.dl2-brief-wide .dl2-wide-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr) minmax(220px,.59fr);gap:16px;align-items:start}
+.dl2-brief-wide .dl2-wide-card{min-width:0;background:#fff;border:1px solid #e4e4e7;border-radius:12px;padding:16px;box-sizing:border-box}
+.dl2-brief-wide .dl2-wide-card>h3{font-size:11px;font-weight:600;text-transform:uppercase;letter-spacing:.04em;margin:0 0 14px;color:#3f3f46}
+.dl2-brief-wide .dl2-dossier-grid>div:only-child{grid-column:1/-1}
+.dl2-brief-wide .dl2-start-state{margin-top:6px}
+.dl2-brief-wide .dl2-wide-card .dl2-knowledge{grid-template-columns:minmax(0,1fr)!important;gap:0!important}
+.dl2-brief-wide .dl2-wide-card .dl2-knowledge>div{display:grid!important;grid-template-columns:12px minmax(0,1fr) auto!important;align-items:center!important;gap:8px!important;padding:9px 0;border-bottom:1px solid #eee;font-size:12px!important}
+.dl2-brief-wide .dl2-wide-card .dl2-knowledge>div b{white-space:normal!important;overflow:visible!important;text-overflow:clip!important;overflow-wrap:anywhere}
+.dl2-brief-wide .dl2-wide-card .dl2-knowledge button{min-width:68px;white-space:nowrap;padding:6px 9px!important;font-size:11px!important}
+.dl2-brief-wide .dl2-wide-status .dl2-readiness-large{display:grid!important;grid-template-columns:60px 1fr!important;border:0!important;padding:0 0 14px!important;margin:0!important;align-items:center}
+.dl2-brief-wide .dl2-wide-status .dl2-readiness-large strong{display:grid;place-items:center;width:56px;height:56px;border:4px solid #eee;border-radius:50%;font-size:18px!important}
+.dl2-brief-wide .dl2-wide-status>small{display:block;border-top:1px solid #eee;padding:12px 0;color:#52525b}
+.dl2-brief-wide .dl2-wide-status .dl2-brief-actions{display:grid!important;grid-template-columns:minmax(0,1fr)!important;gap:8px!important}
+@media(max-width:900px){.dl2-brief-wide .dl2-wide-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.dl2-brief-wide .dl2-wide-status{grid-column:1/-1}}
+@media(max-width:600px){.dl2-brief-wide .dl2-brief-hero{height:auto!important;min-height:480px!important;flex-direction:column;justify-content:flex-end;align-items:stretch!important;padding:20px!important;gap:12px}.dl2-brief-wide .dl2-wide-title{max-width:100%}.dl2-brief-wide .dl2-wide-mission{width:100%;min-width:0;max-width:none}.dl2-brief-wide .dl2-wide-grid{grid-template-columns:minmax(0,1fr)}}
