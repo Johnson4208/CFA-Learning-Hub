@@ -245,9 +245,9 @@ function render(){
  drawResults();
 }
 function openKey(key){
- const e=entries().find(x=>x.key===key);if(!e)return;
+ const e=entries().find(x=>x.key===key);if(!e)return false;
  const drawer=document.getElementById('los-drawer');if(drawer&&!drawer.classList.contains('hidden'))window.closeLosDrawer();
- level='all';course='all';mode='all';query='';page=1;switchTab('concepts');openDetail(e.id,null);
+ level='all';course='all';mode='all';query='';page=1;switchTab('concepts');openDetail(e.id,null);return true;
 }
 function openTerm(term){const q=norm(term).trim();if(!q)return;level='all';course='all';mode='all';page=1;query=term;switchTab('concepts');render();const matches=entries().filter(e=>e.title.split('|').some(t=>norm(t).trim()===q)||[e.alias].flat().some(t=>norm(t).trim()===q));if(matches.length===1)openDetail(matches[0].id,null);}
 window.CFA_CONCEPT_LIBRARY={render,openKey,openTerm};
