@@ -1922,3 +1922,33 @@ body:has(#view-quiz:not(.hidden) .dl2-active) #cfa-ai-launch,body:has(#view-quiz
 
 .dl2-root.dl2-active .dl2-immersive>.dl2-wide-grid>.dl2-wide-card{grid-column:1/-1!important;width:100%;min-width:0;max-width:100%;overflow-x:hidden!important;box-sizing:border-box}
 .dl2-immersive .dl2-wide-card .dl2-knowledge>div b,.dl2-immersive .dl2-wide-card .dl2-dossier-grid small{overflow-wrap:break-word!important;word-break:normal!important}
+
+
+/* Reference-matched cinematic briefing, scoped to case intros only. */
+.dl2-root.dl2-active .dl2-immersive .dl2-wide-card .dl2-start-state>.dl2-state-card{background:rgba(255,255,255,.055)!important;border:1px solid #ffffff20!important;box-shadow:none!important;display:block!important;padding:6px 8px!important;color:#fff!important;border-radius:6px!important}
+.dl2-immersive .dl2-start-state .dl2-metric-icon{float:left;margin-right:4px;height:12px}
+.dl2-immersive .dl2-start-state .dl2-metric-icon svg{width:11px!important;height:11px!important}
+.dl2-immersive .dl2-start-state .dl2-metric-copy{display:block!important}
+.dl2-immersive .dl2-start-state .dl2-metric-copy strong{display:block!important;clear:both;color:#fff!important;font-size:13px!important;line-height:1.25!important}
+.dl2-immersive .dl2-start-state .dl2-metric-copy small{color:#bfc1c6!important;font-weight:400!important}
+.dl2-immersive .dl2-wide-card{background:rgba(24,26,30,.64)!important;border:1px solid #ffffff22!important;border-radius:9px!important;backdrop-filter:blur(18px)}
+.dl2-immersive .dl2-wide-card>h3{font-weight:500!important;font-size:10px!important;letter-spacing:.025em!important}
+.dl2-immersive .dl2-wide-card .dl2-knowledge>div b{font-weight:400!important}
+.dl2-immersive .dl2-wide-card .dl2-knowledge button{font-weight:400!important;min-width:54px!important;min-height:20px!important;padding:2px 6px!important}
+.dl2-immersive .dl2-wide-card .dl2-knowledge>div{padding:3px 0!important;gap:5px!important}
+.dl2-immersive .dl2-wide-card{scrollbar-width:thin;scrollbar-color:#ffffff30 transparent}
+.dl2-immersive .dl2-wide-title h1{font-size:clamp(30px,3vw,52px)!important;font-weight:400!important;letter-spacing:-.025em!important}
+.dl2-immersive .dl2-wide-title>p{font-size:clamp(12px,1.1vw,17px)!important;font-weight:400!important}
+.dl2-immersive .dl2-wide-title .dl2-wide-mission{width:min(100%,34vw);min-width:0;background:rgba(24,25,28,.65)!important;border-radius:9px!important}
+.dl2-immersive .dl2-wide-mission .dl2-kicker{font-weight:400!important;letter-spacing:.04em!important}
+.dl2-immersive .dl2-wide-status .dl2-brief-actions button{font-weight:500!important}
+@media(min-width:1000px) and (min-height:600px){
+.dl2-root.dl2-active .dl2-brief.dl2-immersive{grid-template-columns:minmax(0,1fr) minmax(320px,30%)!important;padding:clamp(18px,2vw,32px)!important}
+.dl2-root.dl2-active .dl2-immersive>.dl2-wide-grid{grid-template-rows:auto minmax(0,1fr) auto!important;gap:10px!important}
+.dl2-immersive .dl2-wide-card .dl2-dossier-grid>div,.dl2-immersive .dl2-wide-card .dl2-start-state>.dl2-state-card{min-height:0!important;padding:5px 8px!important}
+.dl2-immersive .dl2-wide-card .dl2-dossier-grid strong{font-size:13px!important;line-height:1.25!important}
+.dl2-immersive .dl2-wide-status .dl2-readiness-large{padding-bottom:4px!important}
+.dl2-immersive .dl2-wide-status>small{padding:5px 0!important;font-size:11px!important}
+.dl2-immersive .dl2-wide-status .dl2-brief-actions button{min-height:26px!important}
+}
+@media(max-width:999px){.dl2-immersive .dl2-wide-title .dl2-wide-mission{width:100%}}
