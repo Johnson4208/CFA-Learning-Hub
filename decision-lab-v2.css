@@ -1888,3 +1888,22 @@ body:has(#view-quiz:not(.hidden) .dl2-active) #cfa-ai-launch,body:has(#view-quiz
 .dl2-advisor-actions{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0}
 .dl2-advisor button{border:1px solid #ddd;border-radius:7px;padding:8px 12px;background:#fafafa;color:#18181b}
 @media(max-width:999px),(max-height:599px){.dl2-root.dl2-active .dl2-brief.dl2-immersive{display:flex!important;flex-direction:column!important;overflow:auto!important;padding:12px!important}.dl2-root.dl2-active .dl2-immersive .dl2-brief-hero{position:relative!important;z-index:0;height:auto!important;min-height:420px!important;padding:60px 16px 16px!important;display:flex!important;align-items:flex-end!important}.dl2-immersive .dl2-brief-hero .dl2-wide-title{position:relative!important;inset:auto!important;width:100%}.dl2-root.dl2-active .dl2-immersive>.dl2-wide-grid{overflow:visible;flex:none}.dl2-immersive .dl2-wide-status{margin-top:0}}
+
+
+/* Immersive layout polish: reserve space for actions, not the disabled tutor. */
+.dl2-immersive .dl2-wide-status{padding-bottom:12px!important;flex-shrink:0}
+.dl2-immersive .dl2-wide-title,.dl2-immersive .dl2-back{z-index:3}
+.dl2-immersive .dl2-wide-card strong,.dl2-immersive .dl2-wide-card b{color:#fff}
+.dl2-immersive .dl2-wide-card .dl2-start-state svg{color:#ddd;stroke:currentColor}
+.dl2-immersive .dl2-wide-card .dl2-readiness-large{border-color:#ffffff20}
+.dl2-advisor-form{display:grid;gap:8px;margin:16px 0}
+.dl2-advisor-form textarea{box-sizing:border-box;width:100%;resize:vertical;border:1px solid #d4d4d8;border-radius:8px;padding:10px;font:inherit;background:#fafafa;color:#18181b}
+.dl2-advisor [data-advisor-hint]{line-height:1.5;white-space:pre-wrap}
+.dl2-advisor button:focus-visible,.dl2-immersive button:focus-visible{outline:2px solid #a1a1aa;outline-offset:2px}
+@media(min-width:1000px) and (min-height:600px){
+.dl2-root.dl2-active .dl2-immersive>.dl2-wide-grid{display:grid!important;grid-template-rows:minmax(0,auto) minmax(0,1fr) auto;overflow:hidden!important}
+.dl2-immersive .dl2-wide-card{min-height:0;overflow:auto;scrollbar-width:thin}
+.dl2-immersive .dl2-wide-status{margin-top:0;overflow:visible}
+.dl2-immersive .dl2-wide-status .dl2-readiness-large{grid-template-columns:36px minmax(0,1fr)!important}
+.dl2-immersive .dl2-wide-status .dl2-readiness-large strong{width:32px;height:32px;font-size:12px!important;border-width:2px}
+}
