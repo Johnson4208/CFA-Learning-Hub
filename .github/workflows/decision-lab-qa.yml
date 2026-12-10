@@ -1,0 +1,27 @@
+name: Decision Lab browser QA
+on:
+  push:
+    branches: [master]
+    paths:
+      - 'decision-lab*'
+      - 'ai-tutor.js'
+      - 'index.html'
+      - 'tests/decision-lab-brief.browser.cjs'
+      - '.github/workflows/decision-lab-qa.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  decision-lab:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: node --check decision-lab-v2.js
+      - run: node --check ai-tutor.js
+      - run: npm install --no-save --no-package-lock playwright@1.56.1
+      - run: npx playwright install --with-deps chromium
+      - run: node tests/decision-lab-brief.browser.cjs
