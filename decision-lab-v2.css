@@ -1974,3 +1974,19 @@ body:has(#view-quiz:not(.hidden) .dl2-active) #cfa-ai-launch,body:has(#view-quiz
 .dl2-immersive .dl2-wide-card .dl2-knowledge>div{gap:3px!important;font-size:10px!important}
 .dl2-immersive .dl2-wide-card .dl2-knowledge button{min-width:0!important}
 }
+
+
+/* Move readiness to the left narrative, freeing the knowledge panel. */
+.dl2-immersive .dl2-wide-card .dl2-knowledge{grid-template-columns:minmax(0,1fr)!important}
+.dl2-immersive .dl2-wide-card .dl2-knowledge>div{grid-template-columns:12px minmax(0,1fr) auto!important;padding:5px 0!important;font-size:12px!important;gap:8px!important}
+.dl2-immersive .dl2-wide-card .dl2-knowledge button{min-width:54px!important}
+@media(min-width:1000px) and (min-height:600px){
+.dl2-root.dl2-active .dl2-immersive>.dl2-wide-grid{grid-template-rows:auto minmax(0,1fr)!important;align-content:stretch!important}
+.dl2-root.dl2-active .dl2-immersive>.dl2-wide-grid>.dl2-wide-status{position:absolute!important;left:clamp(18px,2vw,32px);bottom:clamp(18px,2vw,32px);width:calc(68% - 64px);max-width:680px;display:grid!important;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:4px 12px;align-items:center;z-index:4}
+.dl2-immersive .dl2-wide-status>h3{grid-column:1/-1;margin:0!important}
+.dl2-immersive .dl2-wide-status .dl2-readiness-large{grid-column:1;grid-row:2;padding:0!important}
+.dl2-immersive .dl2-wide-status>small{grid-column:1;grid-row:3;border:0;padding:0!important}
+.dl2-immersive .dl2-wide-status .dl2-brief-actions{grid-column:2;grid-row:2/4;margin:0!important}
+.dl2-immersive .dl2-brief-hero .dl2-wide-title{bottom:132px!important}
+.dl2-root.dl2-active .dl2-immersive>.dl2-wide-grid>.dl2-wide-card:has(.dl2-knowledge){overflow-y:auto!important;align-self:start}
+}
