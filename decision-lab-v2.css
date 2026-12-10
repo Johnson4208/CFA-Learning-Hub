@@ -1952,3 +1952,5 @@ body:has(#view-quiz:not(.hidden) .dl2-active) #cfa-ai-launch,body:has(#view-quiz
 .dl2-immersive .dl2-wide-status .dl2-brief-actions button{min-height:26px!important}
 }
 @media(max-width:999px){.dl2-immersive .dl2-wide-title .dl2-wide-mission{width:100%}}
+
+@media(min-width:1000px) and (min-height:600px){#view-quiz:not(.hidden):has(.dl2-immersive){padding:0!important;background:#141417!important} .dl2-root.dl2-active:has(.dl2-immersive){padding:0!important;border:0!important;border-radius:0!important} .dl2-root.dl2-active .dl2-brief.dl2-immersive{border-radius:0!important;margin:0!important}}
