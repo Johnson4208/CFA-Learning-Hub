@@ -238,7 +238,7 @@ function renderLibrary(host){
 }
 function renderKnowledge(def,part='all'){
  const r=readiness(def);
- const knowledge='<div class="dl2-knowledge">'+r.rows.map(x=>'<div><span>'+(x.ok?'✓':'○')+'</span><b>'+esc(tr(x.k.label))+'</b>'+(x.k.aliases?.length?'<button type="button" class="dl2-secondary" data-concept-key="'+esc(x.k.conceptKey||'')+'" data-concept-term="'+esc(x.k.aliases[0])+'">'+esc(tr('Tra cứu|Look up'))+'</button>':'')+'</div>').join('')+'</div>'; const progress='<div class="dl2-readiness-large"><strong>'+r.pct+'%</strong><span>'+esc(tr('Case readiness theo tiến độ đã đánh dấu|Case readiness from marked learning progress'))+'</span></div>'; return part==='knowledge'?knowledge:part==='progress'?progress:knowledge+progress;
+ const knowledge='<div class="dl2-knowledge">'+r.rows.map(x=>'<div><span>'+(x.ok?'✓':'○')+'</span><b>'+esc(tr(x.k.label))+'</b>'+(x.k.aliases?.length?'<button type="button" class="dl2-secondary" data-concept-key="'+esc(x.k.conceptKey||'')+'" data-concept-term="'+esc(x.k.aliases[0])+'">'+esc(tr('Tra cứu|Look up'))+'</button>':'')+'</div>').join('')+'</div>'; const progress='<div class="dl2-readiness-large" style="--dl2-readiness:'+clamp(Number(r.pct)||0)+'%"><strong>'+r.pct+'%</strong><span>'+esc(tr('Case readiness theo tiến độ đã đánh dấu|Case readiness from marked learning progress'))+'</span></div>'; return part==='knowledge'?knowledge:part==='progress'?progress:knowledge+progress;
 }
 function openBrief(host,id){
  const def=C.cases[id];if(!def)return;
