@@ -1907,3 +1907,15 @@ body:has(#view-quiz:not(.hidden) .dl2-active) #cfa-ai-launch,body:has(#view-quiz
 .dl2-immersive .dl2-wide-status .dl2-readiness-large{grid-template-columns:36px minmax(0,1fr)!important}
 .dl2-immersive .dl2-wide-status .dl2-readiness-large strong{width:32px;height:32px;font-size:12px!important;border-width:2px}
 }
+
+
+/* Readiness ring and compact financial typography for immersive briefs. */
+.dl2-immersive .dl2-readiness-large strong{position:relative;isolation:isolate;border:0!important;background:conic-gradient(#fff var(--dl2-readiness,0%),#ffffff24 0);box-sizing:border-box}
+.dl2-immersive .dl2-readiness-large strong::before{content:"";position:absolute;inset:2px;border-radius:50%;background:#25262b;z-index:-1}
+.dl2-immersive .dl2-wide-card .dl2-state-card .dl2-metric-copy{display:flex;flex-direction:column;gap:2px}
+.dl2-immersive .dl2-wide-card .dl2-state-card .dl2-metric-icon{display:grid;place-items:center}
+.dl2-immersive .dl2-wide-card .dl2-state-card .dl2-metric-icon svg{width:17px;height:17px}
+.dl2-immersive .dl2-wide-card .dl2-metric-meter{display:none}
+.dl2-immersive .dl2-wide-card .dl2-dossier-grid strong,.dl2-immersive .dl2-wide-card .dl2-state-card strong{font-variant-numeric:tabular-nums;font-weight:600}
+.dl2-immersive .dl2-wide-status .dl2-primary:hover{background:#e5e5e5!important}
+.dl2-immersive .dl2-wide-card .dl2-knowledge button:hover,.dl2-immersive .dl2-wide-status .dl2-secondary:hover{background:#ffffff18!important}
