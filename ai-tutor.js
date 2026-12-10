@@ -390,11 +390,14 @@
     return {title:title.slice(0,220),key,body:selection||clean(spin.textContent).slice(0,1200)};
   }
   let minimized=false;
+  const inDecisionLab=()=>!!document.querySelector('#view-quiz:not(.hidden) .dl2-active');
   function open(element){
+    if(inDecisionLab())return;
     if(element)context=capture(element);else if(!dialog.open&&!minimized)context=null;
     minimized=false;
     labels();if(!dialog.open)dialog.showModal();input.focus();if(!controller)check();
   }
+  new MutationObserver(()=>{if(inDecisionLab()){if(dialog.open)dialog.close();if(controller&&!controller.signal.aborted)controller.abort();}}).observe(document.body,{subtree:true,childList:true,attributes:true,attributeFilter:['class']});
   launch.onclick=()=>open($('#course-unit-detail')?.getClientRects().length?$('#course-unit-detail'):null);
   el('minimize').onclick=()=>{minimized=true;dialog.close();};
   el('close').onclick=()=>{minimized=false;dialog.close();};el('clearcontext').onclick=()=>{context=null;showContext();};
@@ -425,6 +428,7 @@
     }finally{try{await reader.cancel()}catch{}reader.releaseLock();}
   }
   async function send(){
+    if(inDecisionLab())return;
     const q=input.value.trim();if(!q||controller)return;
     let c=new AbortController();controller=c;busy(true);input.value='';message('user',q);
     const a=message('assistant',t('Đang chuẩn bị…','Preparing…'));let answer='',rows=[];
