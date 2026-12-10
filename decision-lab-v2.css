@@ -1901,7 +1901,7 @@ body:has(#view-quiz:not(.hidden) .dl2-active) #cfa-ai-launch,body:has(#view-quiz
 .dl2-advisor [data-advisor-hint]{line-height:1.5;white-space:pre-wrap}
 .dl2-advisor button:focus-visible,.dl2-immersive button:focus-visible{outline:2px solid #a1a1aa;outline-offset:2px}
 @media(min-width:1000px) and (min-height:600px){
-.dl2-root.dl2-active .dl2-immersive>.dl2-wide-grid{display:grid!important;grid-template-rows:minmax(0,auto) minmax(0,1fr) auto;overflow:hidden!important}
+.dl2-root.dl2-active .dl2-immersive>.dl2-wide-grid{display:grid!important;grid-template-columns:minmax(0,1fr)!important;grid-template-rows:minmax(0,auto) minmax(0,1fr) auto!important;grid-auto-flow:row!important;align-items:stretch!important;overflow:hidden!important}
 .dl2-immersive .dl2-wide-card{min-height:0;overflow:auto;scrollbar-width:thin}
 .dl2-immersive .dl2-wide-status{margin-top:0;overflow:visible}
 .dl2-immersive .dl2-wide-status .dl2-readiness-large{grid-template-columns:36px minmax(0,1fr)!important}
@@ -1919,3 +1919,6 @@ body:has(#view-quiz:not(.hidden) .dl2-active) #cfa-ai-launch,body:has(#view-quiz
 .dl2-immersive .dl2-wide-card .dl2-dossier-grid strong,.dl2-immersive .dl2-wide-card .dl2-state-card strong{font-variant-numeric:tabular-nums;font-weight:600}
 .dl2-immersive .dl2-wide-status .dl2-primary:hover{background:#e5e5e5!important}
 .dl2-immersive .dl2-wide-card .dl2-knowledge button:hover,.dl2-immersive .dl2-wide-status .dl2-secondary:hover{background:#ffffff18!important}
+
+.dl2-root.dl2-active .dl2-immersive>.dl2-wide-grid>.dl2-wide-card{grid-column:1/-1!important;width:100%;min-width:0;max-width:100%;overflow-x:hidden!important;box-sizing:border-box}
+.dl2-immersive .dl2-wide-card .dl2-knowledge>div b,.dl2-immersive .dl2-wide-card .dl2-dossier-grid small{overflow-wrap:break-word!important;word-break:normal!important}
