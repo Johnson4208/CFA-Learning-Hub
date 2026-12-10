@@ -413,6 +413,7 @@ function attachCaseAdvisor(host){
  }catch(e){status.textContent=tr('AI cục bộ chưa khả dụng. Hãy dùng các gợi ý theo quy tắc ở trên.|Local AI unavailable. Use the rule-based hints above.');}finally{clearTimeout(timer);request=null;form.querySelector('button').disabled=false}
  };
  dialog.addEventListener('close',()=>request?.abort());
+ const cleanup=new MutationObserver(()=>{if(!dialog.isConnected){request?.abort();cleanup.disconnect();}});cleanup.observe(host,{childList:true});
  button.onclick=()=>dialog.showModal();dialog.querySelector('[data-close]').onclick=()=>dialog.close();
 }
 function renderGame(host,def,run){
